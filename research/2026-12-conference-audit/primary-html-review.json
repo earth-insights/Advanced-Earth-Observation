@@ -1,0 +1,1825 @@
+{
+  "schemaVersion": 1,
+  "papers": {
+    "2502.17066": {
+      "arxiv": "2502.17066",
+      "title": "DUNIA: Pixel-Sized Embeddings via Cross-Modal Alignment for Earth Observation Applications",
+      "source": "https://arxiv.org/html/2502.17066",
+      "checkedAt": "2026-12-06T16:31:12+00:00",
+      "downloadedPdf": false,
+      "status": "html-reviewed",
+      "resolvedUrl": "https://arxiv.org/html/2502.17066",
+      "sourceSha256": "e69a4eaf742b67b7ea759eb95011ab35ebbf2809c578be754b391b2722062214",
+      "sectionHeadings": [
+        "1 Introduction",
+        "2 Background & Contribution",
+        "2.1 Contrastive Learning",
+        "2.2 Self-Supervised Learning for EO",
+        "2.3 Multi-Modal Learning",
+        "2.4 Contribution",
+        "3 Approach",
+        "3.1 Pre-trained Model",
+        "3.2 Waveform Model",
+        "3.3 Multitemporal Image Processing Model",
+        "3.4 Pre-Training Objective",
+        "3.4.1 Pixel-Waveform Alignment",
+        "3.4.2 Pixel-Pixel Alignment",
+        "3.4.3 Reconstruction Losses",
+        "3.5 Waveform Generation",
+        "4 Experimental Evaluation",
+        "4.1 Experimental Setup",
+        "4.1.1 Datasets",
+        "4.1.2 Performance Evaluation",
+        "4.1.3 Competing Models.",
+        "4.2 Results",
+        "4.2.1 Zero-Shot Classification Performance",
+        "4.2.2 Fine-tuning Performance",
+        "5 Discussion",
+        "Acknowledgements",
+        "Impact Statement",
+        "References",
+        "Appendix A Implementation Details",
+        "A.1 Pre-Trained Model",
+        "A.2 Waveform Model",
+        "A.3 Multitemporal Image Processing Model",
+        "Appendix B Objective Functions.",
+        "Appendix C Waveform Generation",
+        "Appendix D Visual Comparison: Pixel vs. Patch Embeddings",
+        "Appendix E Model Configuration and Optimization",
+        "E.1 Model Configuration",
+        "E.2 Training, Inference, and Generation",
+        "Appendix F Experimental Settings",
+        "Appendix G Impact of Label Quantity on Performance",
+        "Appendix H Ablation Studies",
+        "H.1 Loss Choice",
+        "H.2 Using a Shared Decoder",
+        "H.3 Hierarchical VICReg Loss",
+        "H.4 Neighborhood Attention",
+        "H.5 Embedding sensitivity",
+        "H.6 Inference Runtime (Zero-Shot)",
+        "H.7 Impact of Input Size",
+        "H.8 Temporal Stability",
+        "H.9 Impact of S-2 and S-2 Input Images",
+        "H.10 Median Composites vs. Single-Date Images",
+        "Appendix I Further Results",
+        "Instructions for reporting errors"
+      ],
+      "bibliographyCount": 86,
+      "tableCount": 15,
+      "figureCount": 12,
+      "primaryReferencesMatchedToIndexedGraph": [
+        {
+          "targetOpenAlexId": "https://openalex.org/W4294042832",
+          "targetTitle": "A climate risk analysis of Earth’s forests in the 21st century",
+          "bibliographyAnchor": "bib.bib1",
+          "source": "https://arxiv.org/html/2502.17066#bib.bib1",
+          "checkedAt": "2026-12-06T16:31:12+00:00",
+          "referenceTextSha256": "40285bfac81949986730d450019f359bdf74f8c8e8e4ca4e85cee87f375a232b",
+          "method": "Exact normalized full title found in rendered arXiv bibliography; author/year/location identity remains separately curated."
+        },
+        {
+          "targetOpenAlexId": "https://openalex.org/W4380551082",
+          "targetTitle": "Deep Learning for Day Forecasts from Sparse Observations",
+          "bibliographyAnchor": "bib.bib2",
+          "source": "https://arxiv.org/html/2502.17066#bib.bib2",
+          "checkedAt": "2026-12-06T16:31:12+00:00",
+          "referenceTextSha256": "854c8b5b19df8132af53ac0dc2c2201e6528216dce1cd255f5207205704878b4",
+          "method": "Exact normalized full title found in rendered arXiv bibliography; author/year/location identity remains separately curated."
+        },
+        {
+          "targetOpenAlexId": "https://openalex.org/W2917551568",
+          "targetTitle": "A Theoretical Analysis of Contrastive Unsupervised Representation Learning",
+          "bibliographyAnchor": "bib.bib3",
+          "source": "https://arxiv.org/html/2502.17066#bib.bib3",
+          "checkedAt": "2026-12-06T16:31:12+00:00",
+          "referenceTextSha256": "e834ad63f9e0355a71fbf3ad84a24ff0a7e8ae4373b8d13b4a33f2c3ddf3e799",
+          "method": "Exact normalized full title found in rendered arXiv bibliography; author/year/location identity remains separately curated."
+        },
+        {
+          "targetOpenAlexId": "https://openalex.org/W2986405467",
+          "targetTitle": "Self-labelling via simultaneous clustering and representation learning",
+          "bibliographyAnchor": "bib.bib4",
+          "source": "https://arxiv.org/html/2502.17066#bib.bib4",
+          "checkedAt": "2026-12-06T16:31:12+00:00",
+          "referenceTextSha256": "acebbd8f5987854e267d3dc2b865b8398b2227c0c7d942506578076b82723234",
+          "method": "Exact normalized full title found in rendered arXiv bibliography; author/year/location identity remains separately curated."
+        },
+        {
+          "targetOpenAlexId": "https://openalex.org/W4394838889",
+          "targetTitle": "OmniSat: Self-supervised Modality Fusion for Earth Observation",
+          "bibliographyAnchor": "bib.bib6",
+          "source": "https://arxiv.org/html/2502.17066#bib.bib6",
+          "checkedAt": "2026-12-06T16:31:12+00:00",
+          "referenceTextSha256": "a3493eb6f30f9eadbc7f9c35ec25d3e8ff2be7b3a5cbd618c59b515609348796",
+          "method": "Exact normalized full title found in rendered arXiv bibliography; author/year/location identity remains separately curated."
+        },
+        {
+          "targetOpenAlexId": "https://openalex.org/W4312685069",
+          "targetTitle": "MultiMAE: Multi-modal Multi-task Masked Autoencoders",
+          "bibliographyAnchor": "bib.bib7",
+          "source": "https://arxiv.org/html/2502.17066#bib.bib7",
+          "checkedAt": "2026-12-06T16:31:12+00:00",
+          "referenceTextSha256": "c9586f83155c151aec27da2414add874551b3225f0b90159a57c64007b2da15f",
+          "method": "Exact normalized full title found in rendered arXiv bibliography; author/year/location identity remains separately curated."
+        },
+        {
+          "targetOpenAlexId": "https://openalex.org/W7133187299",
+          "targetTitle": "VLMo: Unified Vision-Language Pre-Training with Mixture-Of-Modality-Experts",
+          "bibliographyAnchor": "bib.bib8",
+          "source": "https://arxiv.org/html/2502.17066#bib.bib8",
+          "checkedAt": "2026-12-06T16:31:12+00:00",
+          "referenceTextSha256": "41f0555746ba9b6ff33305744eb264d59918717392bb79d65689eac62abdd352",
+          "method": "Exact normalized full title found in rendered arXiv bibliography; author/year/location identity remains separately curated."
+        },
+        {
+          "targetOpenAlexId": "https://openalex.org/W4286695273",
+          "targetTitle": "VICReg: Variance-Invariance-Covariance Regularization for Self-Supervised Learning",
+          "bibliographyAnchor": "bib.bib9",
+          "source": "https://arxiv.org/html/2502.17066#bib.bib9",
+          "checkedAt": "2026-12-06T16:31:12+00:00",
+          "referenceTextSha256": "ea3d68f9e3a909370322553239dbc7a14d3ebefed8dac262d6a831243c8136e2",
+          "method": "Exact normalized full title found in rendered arXiv bibliography; author/year/location identity remains separately curated."
+        },
+        {
+          "targetOpenAlexId": "https://openalex.org/W3030163527",
+          "targetTitle": "Language Models are Few-Shot Learners",
+          "bibliographyAnchor": "bib.bib11",
+          "source": "https://arxiv.org/html/2502.17066#bib.bib11",
+          "checkedAt": "2026-12-06T16:31:12+00:00",
+          "referenceTextSha256": "8e87507ec9852bcdca3418cdf393e51b76c4070ea80d01f757489f34192c3500",
+          "method": "Exact normalized full title found in rendered arXiv bibliography; author/year/location identity remains separately curated."
+        },
+        {
+          "targetOpenAlexId": "https://openalex.org/W3036224891",
+          "targetTitle": "Unsupervised Learning of Visual Features by Contrasting Cluster Assignments",
+          "bibliographyAnchor": "bib.bib12",
+          "source": "https://arxiv.org/html/2502.17066#bib.bib12",
+          "checkedAt": "2026-12-06T16:31:12+00:00",
+          "referenceTextSha256": "efa0f12befd308ecd52626bb32e817cc988883e824736622abc082f49c15cb40",
+          "method": "Exact normalized full title found in rendered arXiv bibliography; author/year/location identity remains separately curated."
+        },
+        {
+          "targetOpenAlexId": "https://openalex.org/W4367181824",
+          "targetTitle": "Individual Tree Species Identification Based on a Combination of Deep Learning and Traditional Features",
+          "bibliographyAnchor": "bib.bib14",
+          "source": "https://arxiv.org/html/2502.17066#bib.bib14",
+          "checkedAt": "2026-12-06T16:31:12+00:00",
+          "referenceTextSha256": "b978096edfb541b92e828650742e96b60e981e1a2907024f51ea8663e81c9075",
+          "method": "Exact normalized full title found in rendered arXiv bibliography; author/year/location identity remains separately curated."
+        },
+        {
+          "targetOpenAlexId": "https://openalex.org/W3034978746",
+          "targetTitle": "A Simple Framework for Contrastive Learning of Visual Representations",
+          "bibliographyAnchor": "bib.bib15",
+          "source": "https://arxiv.org/html/2502.17066#bib.bib15",
+          "checkedAt": "2026-12-06T16:31:12+00:00",
+          "referenceTextSha256": "ac730cd46d127a4c9d5d406930eb33d42ef8971dbe43003d1ac65d20a55d006f",
+          "method": "Exact normalized full title found in rendered arXiv bibliography; author/year/location identity remains separately curated."
+        },
+        {
+          "targetOpenAlexId": "https://openalex.org/W3171007011",
+          "targetTitle": "Exploring Simple Siamese Representation Learning",
+          "bibliographyAnchor": "bib.bib16",
+          "source": "https://arxiv.org/html/2502.17066#bib.bib16",
+          "checkedAt": "2026-12-06T16:31:12+00:00",
+          "referenceTextSha256": "337238f46d3618ed2c49023c6d3d1846658c3493cdf2041ea97762a0cf0a0b3e",
+          "method": "Exact normalized full title found in rendered arXiv bibliography; author/year/location identity remains separately curated."
+        },
+        {
+          "targetOpenAlexId": "https://openalex.org/W7133224204",
+          "targetTitle": "Symbolic Discovery of Optimization Algorithms",
+          "bibliographyAnchor": "bib.bib17",
+          "source": "https://arxiv.org/html/2502.17066#bib.bib17",
+          "checkedAt": "2026-12-06T16:31:12+00:00",
+          "referenceTextSha256": "1da461e81225091dde50f94e3937c9b8a959e11694e2cb6e133c742e095f3982",
+          "method": "Exact normalized full title found in rendered arXiv bibliography; author/year/location identity remains separately curated."
+        },
+        {
+          "targetOpenAlexId": "https://openalex.org/W7133201458",
+          "targetTitle": "SatMAE: Pre-Training Transformers for Temporal and Multi-Spectral Satellite Imagery",
+          "bibliographyAnchor": "bib.bib18",
+          "source": "https://arxiv.org/html/2502.17066#bib.bib18",
+          "checkedAt": "2026-12-06T16:31:12+00:00",
+          "referenceTextSha256": "6bf1312cea5155cb59aa159f74b3e069b32307b172179f6d67e6d73fee940cb4",
+          "method": "Exact normalized full title found in rendered arXiv bibliography; author/year/location identity remains separately curated."
+        },
+        {
+          "targetOpenAlexId": "https://openalex.org/W4386853599",
+          "targetTitle": "Mapping tropical forest degradation with deep learning and Planet NICFI data",
+          "bibliographyAnchor": "bib.bib19",
+          "source": "https://arxiv.org/html/2502.17066#bib.bib19",
+          "checkedAt": "2026-12-06T16:31:12+00:00",
+          "referenceTextSha256": "3a80431850ae51838cda216709d13273f48e6926de290ae84f946a64376976e3",
+          "method": "Exact normalized full title found in rendered arXiv bibliography; author/year/location identity remains separately curated."
+        },
+        {
+          "targetOpenAlexId": "https://openalex.org/W2963341956",
+          "targetTitle": "BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding",
+          "bibliographyAnchor": "bib.bib20",
+          "source": "https://arxiv.org/html/2502.17066#bib.bib20",
+          "checkedAt": "2026-12-06T16:31:12+00:00",
+          "referenceTextSha256": "96d58f0e38dceb62703cc2758705e929fb7c48298b4b9876798e36ce2de19869",
+          "method": "Exact normalized full title found in rendered arXiv bibliography; author/year/location identity remains separately curated."
+        },
+        {
+          "targetOpenAlexId": "https://openalex.org/W2896457183",
+          "targetTitle": "BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding",
+          "bibliographyAnchor": "bib.bib20",
+          "source": "https://arxiv.org/html/2502.17066#bib.bib20",
+          "checkedAt": "2026-12-06T16:31:12+00:00",
+          "referenceTextSha256": "96d58f0e38dceb62703cc2758705e929fb7c48298b4b9876798e36ce2de19869",
+          "method": "Exact normalized full title found in rendered arXiv bibliography; author/year/location identity remains separately curated."
+        },
+        {
+          "targetOpenAlexId": "https://openalex.org/W3003509779",
+          "targetTitle": "The Global Ecosystem Dynamics Investigation: High-resolution laser ranging of the Earth’s forests and topography",
+          "bibliographyAnchor": "bib.bib21",
+          "source": "https://arxiv.org/html/2502.17066#bib.bib21",
+          "checkedAt": "2026-12-06T16:31:12+00:00",
+          "referenceTextSha256": "ece2348dedf9c8d0b9f4cfdaeb0d864fee5e6706f35d979b9bd3688e3b471a8e",
+          "method": "Exact normalized full title found in rendered arXiv bibliography; author/year/location identity remains separately curated."
+        },
+        {
+          "targetOpenAlexId": "https://openalex.org/W4390244440",
+          "targetTitle": "Hy-TeC: a hybrid vision transformer model for high-resolution and large-scale mapping of canopy height",
+          "bibliographyAnchor": "bib.bib23",
+          "source": "https://arxiv.org/html/2502.17066#bib.bib23",
+          "checkedAt": "2026-12-06T16:31:12+00:00",
+          "referenceTextSha256": "3ed4aef9ec0ab65e5cc6ca386acdcdf32928de0e4184faf421d3475e635c2fa3",
+          "method": "Exact normalized full title found in rendered arXiv bibliography; author/year/location identity remains separately curated."
+        },
+        {
+          "targetOpenAlexId": "https://openalex.org/W7133192139",
+          "targetTitle": "CROMA: Remote Sensing Representations with Contrastive Radar-Optical Masked Autoencoders",
+          "bibliographyAnchor": "bib.bib25",
+          "source": "https://arxiv.org/html/2502.17066#bib.bib25",
+          "checkedAt": "2026-12-06T16:31:12+00:00",
+          "referenceTextSha256": "5ebaae44983af5a2b320c932e0b1af0b9cfa61292238adc076a60a51e3f5bed1",
+          "method": "Exact normalized full title found in rendered arXiv bibliography; author/year/location identity remains separately curated."
+        },
+        {
+          "targetOpenAlexId": "https://openalex.org/W7133192139",
+          "targetTitle": "CROMA: Remote Sensing Representations with Contrastive Radar-Optical Masked Autoencoders",
+          "bibliographyAnchor": "bib.bib26",
+          "source": "https://arxiv.org/html/2502.17066#bib.bib26",
+          "checkedAt": "2026-12-06T16:31:12+00:00",
+          "referenceTextSha256": "503ef9081d3dab6aefdf21f2471035366fac11deec194b9e9d293d9242443535",
+          "method": "Exact normalized full title found in rendered arXiv bibliography; author/year/location identity remains separately curated."
+        },
+        {
+          "targetOpenAlexId": "https://openalex.org/W3185151088",
+          "targetTitle": "Panoptic Segmentation of Satellite Image Time Series with Convolutional Temporal Attention Networks",
+          "bibliographyAnchor": "bib.bib27",
+          "source": "https://arxiv.org/html/2502.17066#bib.bib27",
+          "checkedAt": "2026-12-06T16:31:12+00:00",
+          "referenceTextSha256": "1b72c4cc04ca1bf4ab9c51a74c05c00f5828204d3fab8a7f5e080eeab70adb3e",
+          "method": "Exact normalized full title found in rendered arXiv bibliography; author/year/location identity remains separately curated."
+        },
+        {
+          "targetOpenAlexId": "https://openalex.org/W4409263561",
+          "targetTitle": "PureForest: A Large-Scale Aerial Lidar and Aerial Imagery Dataset for Tree Species Classification in Monospecific Forests",
+          "bibliographyAnchor": "bib.bib28",
+          "source": "https://arxiv.org/html/2502.17066#bib.bib28",
+          "checkedAt": "2026-12-06T16:31:12+00:00",
+          "referenceTextSha256": "5d110778c3d3ad545e31557523953eaa657d79c56aece741809fff152877e9d6",
+          "method": "Exact normalized full title found in rendered arXiv bibliography; author/year/location identity remains separately curated."
+        },
+        {
+          "targetOpenAlexId": "https://openalex.org/W4312372834",
+          "targetTitle": "Omnivore: A Single Model for Many Visual Modalities",
+          "bibliographyAnchor": "bib.bib29",
+          "source": "https://arxiv.org/html/2502.17066#bib.bib29",
+          "checkedAt": "2026-12-06T16:31:12+00:00",
+          "referenceTextSha256": "f6d97f883cc63df66560c89b2f82657a7d12c8e286d4b74ec95f20d74ede71b9",
+          "method": "Exact normalized full title found in rendered arXiv bibliography; author/year/location identity remains separately curated."
+        },
+        {
+          "targetOpenAlexId": "https://openalex.org/W3035060554",
+          "targetTitle": "Bootstrap your own latent: A new approach to self-supervised Learning",
+          "bibliographyAnchor": "bib.bib30",
+          "source": "https://arxiv.org/html/2502.17066#bib.bib30",
+          "checkedAt": "2026-12-06T16:31:12+00:00",
+          "referenceTextSha256": "b820f6d29716a3c1ce5d07568df4f5c3e5706e419291c0424020a55f6c756dc1",
+          "method": "Exact normalized full title found in rendered arXiv bibliography; author/year/location identity remains separately curated."
+        },
+        {
+          "targetOpenAlexId": "https://openalex.org/W3176445421",
+          "targetTitle": "Audioclip: Extending Clip to Image, Text and Audio",
+          "bibliographyAnchor": "bib.bib31",
+          "source": "https://arxiv.org/html/2502.17066#bib.bib31",
+          "checkedAt": "2026-12-06T16:31:12+00:00",
+          "referenceTextSha256": "4b5d32ef289bfdc3edc05344e475c2c817e3c3c777286c2042a139ab8ebafbd7",
+          "method": "Exact normalized full title found in rendered arXiv bibliography; author/year/location identity remains separately curated."
+        },
+        {
+          "targetOpenAlexId": "https://openalex.org/W4386075553",
+          "targetTitle": "Neighborhood Attention Transformer",
+          "bibliographyAnchor": "bib.bib32",
+          "source": "https://arxiv.org/html/2502.17066#bib.bib32",
+          "checkedAt": "2026-12-06T16:31:12+00:00",
+          "referenceTextSha256": "fafbc7f956ebae10af2b66642ea57e5acc028689e7207c0c216539eb01552ed3",
+          "method": "Exact normalized full title found in rendered arXiv bibliography; author/year/location identity remains separately curated."
+        },
+        {
+          "targetOpenAlexId": "https://openalex.org/W3035524453",
+          "targetTitle": "Momentum Contrast for Unsupervised Visual Representation Learning",
+          "bibliographyAnchor": "bib.bib33",
+          "source": "https://arxiv.org/html/2502.17066#bib.bib33",
+          "checkedAt": "2026-12-06T16:31:12+00:00",
+          "referenceTextSha256": "60dd5e96dd739212b1ae665a2af7797208c06515922d489eedb9912d8207b97a",
+          "method": "Exact normalized full title found in rendered arXiv bibliography; author/year/location identity remains separately curated."
+        },
+        {
+          "targetOpenAlexId": "https://openalex.org/W2976120863",
+          "targetTitle": "Combining Sentinel-1 and Sentinel-2 Satellite Image Time Series for land cover mapping via a multi-source deep learning architecture",
+          "bibliographyAnchor": "bib.bib34",
+          "source": "https://arxiv.org/html/2502.17066#bib.bib34",
+          "checkedAt": "2026-12-06T16:31:12+00:00",
+          "referenceTextSha256": "ab3ece2d00ac662e21be3dbe63a3eb5999ac00d4db0963835c21b2468592e247",
+          "method": "Exact normalized full title found in rendered arXiv bibliography; author/year/location identity remains separately curated."
+        },
+        {
+          "targetOpenAlexId": "https://openalex.org/W3134144764",
+          "targetTitle": "Perceiver: General Perception with Iterative Attention",
+          "bibliographyAnchor": "bib.bib35",
+          "source": "https://arxiv.org/html/2502.17066#bib.bib35",
+          "checkedAt": "2026-12-06T16:31:12+00:00",
+          "referenceTextSha256": "9bd0a54e19555f2de102457f357a3ca21403f23048fda0e154d67e12d106fc6f",
+          "method": "Exact normalized full title found in rendered arXiv bibliography; author/year/location identity remains separately curated."
+        },
+        {
+          "targetOpenAlexId": "https://openalex.org/W3126337491",
+          "targetTitle": "Scaling Up Visual and Vision-Language Representation Learning With Noisy Text Supervision",
+          "bibliographyAnchor": "bib.bib36",
+          "source": "https://arxiv.org/html/2502.17066#bib.bib36",
+          "checkedAt": "2026-12-06T16:31:12+00:00",
+          "referenceTextSha256": "46c8e9e7c6aaa3151344e5849e77625d0ff0f8b076e3b61585915c7c3da44aab",
+          "method": "Exact normalized full title found in rendered arXiv bibliography; author/year/location identity remains separately curated."
+        },
+        {
+          "targetOpenAlexId": "https://openalex.org/W7133244780",
+          "targetTitle": "Elucidating the Design Space of Diffusion-Based Generative Models",
+          "bibliographyAnchor": "bib.bib37",
+          "source": "https://arxiv.org/html/2502.17066#bib.bib37",
+          "checkedAt": "2026-12-06T16:31:12+00:00",
+          "referenceTextSha256": "3cb0c6018e83a05fd670038e3b509089ac54ff4976659d606ccae212cd78b799",
+          "method": "Exact normalized full title found in rendered arXiv bibliography; author/year/location identity remains separately curated."
+        },
+        {
+          "targetOpenAlexId": "https://openalex.org/W2604086375",
+          "targetTitle": "Deep Learning Classification of Land Cover and Crop Types Using Remote Sensing Data",
+          "bibliographyAnchor": "bib.bib39",
+          "source": "https://arxiv.org/html/2502.17066#bib.bib39",
+          "checkedAt": "2026-12-06T16:31:12+00:00",
+          "referenceTextSha256": "7d1de61a67ad7dda34ec593b4c25333e2bbb7a0d5041228fafc06f4c054b8e6a",
+          "method": "Exact normalized full title found in rendered arXiv bibliography; author/year/location identity remains separately curated."
+        },
+        {
+          "targetOpenAlexId": "https://openalex.org/W4387141420",
+          "targetTitle": "A high-resolution canopy height model of the Earth",
+          "bibliographyAnchor": "bib.bib40",
+          "source": "https://arxiv.org/html/2502.17066#bib.bib40",
+          "checkedAt": "2026-12-06T16:31:12+00:00",
+          "referenceTextSha256": "6a1c2c1d7ad776964a56e9c9e89523fe5c9b54e21500ecc8b7d5f6994ad65043",
+          "method": "Exact normalized full title found in rendered arXiv bibliography; author/year/location identity remains separately curated."
+        },
+        {
+          "targetOpenAlexId": "https://openalex.org/W4393159256",
+          "targetTitle": "Contrastive Tuning: A Little Help to Make Masked Autoencoders Forget",
+          "bibliographyAnchor": "bib.bib41",
+          "source": "https://arxiv.org/html/2502.17066#bib.bib41",
+          "checkedAt": "2026-12-06T16:31:12+00:00",
+          "referenceTextSha256": "27cbde597fbb78e7265cebe9e8fee1e6e217dab0cc6389332a5515e840854d9b",
+          "method": "Exact normalized full title found in rendered arXiv bibliography; author/year/location identity remains separately curated."
+        },
+        {
+          "targetOpenAlexId": "https://openalex.org/W4323663242",
+          "targetTitle": "Deep learning enables image-based tree counting, crown segmentation, and height prediction at national scale",
+          "bibliographyAnchor": "bib.bib42",
+          "source": "https://arxiv.org/html/2502.17066#bib.bib42",
+          "checkedAt": "2026-12-06T16:31:12+00:00",
+          "referenceTextSha256": "908efb74b75c82b130d1cc514fcefa8786c2129ddab33a33b8d4b7d05551c595",
+          "method": "Exact normalized full title found in rendered arXiv bibliography; author/year/location identity remains separately curated."
+        },
+        {
+          "targetOpenAlexId": "https://openalex.org/W4391835970",
+          "targetTitle": "Switch EMA: A Free Lunch for Better Flatness and Sharpness",
+          "bibliographyAnchor": "bib.bib43",
+          "source": "https://arxiv.org/html/2502.17066#bib.bib43",
+          "checkedAt": "2026-12-06T16:31:12+00:00",
+          "referenceTextSha256": "c83c2fdfdd7bf966495bd828aef35d9610f4bad1184957c7abf47fd22503ebcc",
+          "method": "Exact normalized full title found in rendered arXiv bibliography; author/year/location identity remains separately curated."
+        },
+        {
+          "targetOpenAlexId": "https://openalex.org/W4386766320",
+          "targetTitle": "The overlooked contribution of trees outside forests to tree cover and woody biomass across Europe",
+          "bibliographyAnchor": "bib.bib44",
+          "source": "https://arxiv.org/html/2502.17066#bib.bib44",
+          "checkedAt": "2026-12-06T16:31:12+00:00",
+          "referenceTextSha256": "4bb3ee53d3cf93ddb4301a49362dcb990fc0f9da67af905594be571f412386e4",
+          "method": "Exact normalized full title found in rendered arXiv bibliography; author/year/location identity remains separately curated."
+        },
+        {
+          "targetOpenAlexId": "https://openalex.org/W4200035802",
+          "targetTitle": "Neural network guided interpolation for mapping canopy height of China's forests by integrating GEDI and ICESat-2 data",
+          "bibliographyAnchor": "bib.bib45",
+          "source": "https://arxiv.org/html/2502.17066#bib.bib45",
+          "checkedAt": "2026-12-06T16:31:12+00:00",
+          "referenceTextSha256": "114f984eca46bbef666b07cdce85eccd634c0c0a8ac754c925d6be4e5d5f292a",
+          "method": "Exact normalized full title found in rendered arXiv bibliography; author/year/location identity remains separately curated."
+        },
+        {
+          "targetOpenAlexId": "https://openalex.org/W2908510526",
+          "targetTitle": "Decoupled Weight Decay Regularization",
+          "bibliographyAnchor": "bib.bib46",
+          "source": "https://arxiv.org/html/2502.17066#bib.bib46",
+          "checkedAt": "2026-12-06T16:31:12+00:00",
+          "referenceTextSha256": "d0a530c4dfad2c6c69496b8ad21a1ae8955eda03a40831a9643b056be3ad3991",
+          "method": "Exact normalized full title found in rendered arXiv bibliography; author/year/location identity remains separately curated."
+        },
+        {
+          "targetOpenAlexId": "https://openalex.org/W4285606530",
+          "targetTitle": "CLIP4Clip: An empirical study of CLIP for end to end video clip retrieval and captioning",
+          "bibliographyAnchor": "bib.bib47",
+          "source": "https://arxiv.org/html/2502.17066#bib.bib47",
+          "checkedAt": "2026-12-06T16:31:12+00:00",
+          "referenceTextSha256": "2eb5371477a3ece13cfcb75b3d23b02a1e52bc054e307e4f53aa604b560dde31",
+          "method": "Exact normalized full title found in rendered arXiv bibliography; author/year/location identity remains separately curated."
+        },
+        {
+          "targetOpenAlexId": "https://openalex.org/W4313026212",
+          "targetTitle": "Simple Open-Vocabulary Object Detection",
+          "bibliographyAnchor": "bib.bib48",
+          "source": "https://arxiv.org/html/2502.17066#bib.bib48",
+          "checkedAt": "2026-12-06T16:31:12+00:00",
+          "referenceTextSha256": "906bf85dff31ed3fc460e36678a45e591ff5f0b7eec76f861ccb82765fd1db75",
+          "method": "Exact normalized full title found in rendered arXiv bibliography; author/year/location identity remains separately curated."
+        },
+        {
+          "targetOpenAlexId": "https://openalex.org/W4387918190",
+          "targetTitle": "Estimation of forest height and biomass from open-access multi-sensor satellite imagery and GEDI Lidar data: high-resolution maps of metropolitan France",
+          "bibliographyAnchor": "bib.bib49",
+          "source": "https://arxiv.org/html/2502.17066#bib.bib49",
+          "checkedAt": "2026-12-06T16:31:12+00:00",
+          "referenceTextSha256": "e1dc0db40b08b46ea6af554f851afc96ac0fa0437c2891725f8ec2f20ae0b77c",
+          "method": "Exact normalized full title found in rendered arXiv bibliography; author/year/location identity remains separately curated."
+        },
+        {
+          "targetOpenAlexId": "https://openalex.org/W2115076670",
+          "targetTitle": "Evaluation of C-band SAR data for wetlands mapping",
+          "bibliographyAnchor": "bib.bib50",
+          "source": "https://arxiv.org/html/2502.17066#bib.bib50",
+          "checkedAt": "2026-12-06T16:31:12+00:00",
+          "referenceTextSha256": "1d220b2ee7bff6c4d453777306e98f11ddfe4c8ac54d445fd0f71779b510a701",
+          "method": "Exact normalized full title found in rendered arXiv bibliography; author/year/location identity remains separately curated."
+        },
+        {
+          "targetOpenAlexId": "https://openalex.org/W4402727177",
+          "targetTitle": "Rethinking Transformers Pre-training for Multi-Spectral Satellite Imagery",
+          "bibliographyAnchor": "bib.bib51",
+          "source": "https://arxiv.org/html/2502.17066#bib.bib51",
+          "checkedAt": "2026-12-06T16:31:12+00:00",
+          "referenceTextSha256": "d7cbffc04ae71551822c0c6784e2e7e1f650e245634012f31157ab409d49f337",
+          "method": "Exact normalized full title found in rendered arXiv bibliography; author/year/location identity remains separately curated."
+        },
+        {
+          "targetOpenAlexId": "https://openalex.org/W4399400544",
+          "targetTitle": "Estimating Canopy Height at Scale",
+          "bibliographyAnchor": "bib.bib52",
+          "source": "https://arxiv.org/html/2502.17066#bib.bib52",
+          "checkedAt": "2026-12-06T16:31:12+00:00",
+          "referenceTextSha256": "bc46933be9558b0df5da9c6bb3be05c6dcf9cb60c7a3323b9535c58444301b6f",
+          "method": "Exact normalized full title found in rendered arXiv bibliography; author/year/location identity remains separately curated."
+        },
+        {
+          "targetOpenAlexId": "https://openalex.org/W4407091796",
+          "targetTitle": "Capturing Temporal Dynamics in Large-Scale Canopy Tree Height Estimation",
+          "bibliographyAnchor": "bib.bib53",
+          "source": "https://arxiv.org/html/2502.17066#bib.bib53",
+          "checkedAt": "2026-12-06T16:31:12+00:00",
+          "referenceTextSha256": "95e33173ea0dc84e1dd33a5373bea4e7c1b5b3c426b5dd871c73af806347d74a",
+          "method": "Exact normalized full title found in rendered arXiv bibliography; author/year/location identity remains separately curated."
+        },
+        {
+          "targetOpenAlexId": "https://openalex.org/W4386076289",
+          "targetTitle": "CLIPPING: Distilling CLIP-Based Models with a Student Base for Video-Language Retrieval",
+          "bibliographyAnchor": "bib.bib54",
+          "source": "https://arxiv.org/html/2502.17066#bib.bib54",
+          "checkedAt": "2026-12-06T16:31:12+00:00",
+          "referenceTextSha256": "c81b11b17328a4eed5f47046ab934ce51a57c6e0722a756bc7d953f7d088b92f",
+          "method": "Exact normalized full title found in rendered arXiv bibliography; author/year/location identity remains separately curated."
+        },
+        {
+          "targetOpenAlexId": "https://openalex.org/W2900573306",
+          "targetTitle": "Temporal Convolutional Neural Network for the Classification of Satellite Image Time Series",
+          "bibliographyAnchor": "bib.bib55",
+          "source": "https://arxiv.org/html/2502.17066#bib.bib55",
+          "checkedAt": "2026-12-06T16:31:12+00:00",
+          "referenceTextSha256": "61fe299e4b576fedf1079c30f37d6d2d04a882f2e4978fbd3012ee04c4ea8752",
+          "method": "Exact normalized full title found in rendered arXiv bibliography; author/year/location identity remains separately curated."
+        },
+        {
+          "targetOpenAlexId": "https://openalex.org/W3196318247",
+          "targetTitle": "Train Short, Test Long: Attention with Linear Biases Enables Input Length Extrapolation",
+          "bibliographyAnchor": "bib.bib56",
+          "source": "https://arxiv.org/html/2502.17066#bib.bib56",
+          "checkedAt": "2026-12-06T16:31:12+00:00",
+          "referenceTextSha256": "8511f11ba2e90c89add4258972dcbe1eb9d7223b9353793d054a4a77ad8516cc",
+          "method": "Exact normalized full title found in rendered arXiv bibliography; author/year/location identity remains separately curated."
+        },
+        {
+          "targetOpenAlexId": "https://openalex.org/W3135367836",
+          "targetTitle": "Learning Transferable Visual Models From Natural Language Supervision",
+          "bibliographyAnchor": "bib.bib57",
+          "source": "https://arxiv.org/html/2502.17066#bib.bib57",
+          "checkedAt": "2026-12-06T16:31:12+00:00",
+          "referenceTextSha256": "fd74b7efb0096ac44a467fb5c19159f5b9d15be41fd666a7a6650c6d1c8efdd6",
+          "method": "Exact normalized full title found in rendered arXiv bibliography; author/year/location identity remains separately curated."
+        },
+        {
+          "targetOpenAlexId": "https://openalex.org/W4224035735",
+          "targetTitle": "Hierarchical Text-Conditional Image Generation with CLIP Latents",
+          "bibliographyAnchor": "bib.bib58",
+          "source": "https://arxiv.org/html/2502.17066#bib.bib58",
+          "checkedAt": "2026-12-06T16:31:12+00:00",
+          "referenceTextSha256": "e4842363311520de8e3469b369d0b947db01f381a4e25971c4f0f2f2190f0490",
+          "method": "Exact normalized full title found in rendered arXiv bibliography; author/year/location identity remains separately curated."
+        },
+        {
+          "targetOpenAlexId": "https://openalex.org/W3136635488",
+          "targetTitle": "Vision Transformers for Dense Prediction",
+          "bibliographyAnchor": "bib.bib59",
+          "source": "https://arxiv.org/html/2502.17066#bib.bib59",
+          "checkedAt": "2026-12-06T16:31:12+00:00",
+          "referenceTextSha256": "f8b122f3753c7233f7bcf61d6242bcf82bb777c74d1d9e477948bd729d435a64",
+          "method": "Exact normalized full title found in rendered arXiv bibliography; author/year/location identity remains separately curated."
+        },
+        {
+          "targetOpenAlexId": "https://openalex.org/W4390874379",
+          "targetTitle": "Scale-MAE: A Scale-Aware Masked Autoencoder for Multiscale Geospatial Representation Learning",
+          "bibliographyAnchor": "bib.bib60",
+          "source": "https://arxiv.org/html/2502.17066#bib.bib60",
+          "checkedAt": "2026-12-06T16:31:12+00:00",
+          "referenceTextSha256": "3093a53769fade6f199d2cdef504fa47b6144e13af1062ef213c1d0f378bd5cf",
+          "method": "Exact normalized full title found in rendered arXiv bibliography; author/year/location identity remains separately curated."
+        },
+        {
+          "targetOpenAlexId": "https://openalex.org/W4312933868",
+          "targetTitle": "High-Resolution Image Synthesis with Latent Diffusion Models",
+          "bibliographyAnchor": "bib.bib61",
+          "source": "https://arxiv.org/html/2502.17066#bib.bib61",
+          "checkedAt": "2026-12-06T16:31:12+00:00",
+          "referenceTextSha256": "9ec6d08b8c18f6163215db46d0f1b267abc98cd22c28336f7d3ee6d59b66d290",
+          "method": "Exact normalized full title found in rendered arXiv bibliography; author/year/location identity remains separately curated."
+        },
+        {
+          "targetOpenAlexId": "https://openalex.org/W3132280960",
+          "targetTitle": "Can deep learning beat numerical weather prediction?",
+          "bibliographyAnchor": "bib.bib62",
+          "source": "https://arxiv.org/html/2502.17066#bib.bib62",
+          "checkedAt": "2026-12-06T16:31:12+00:00",
+          "referenceTextSha256": "4953b68c27b2fcf0593bc8943b47594062531f85db76795436632e69617e0502",
+          "method": "Exact normalized full title found in rendered arXiv bibliography; author/year/location identity remains separately curated."
+        },
+        {
+          "targetOpenAlexId": "https://openalex.org/W4388275629",
+          "targetTitle": "FORMS: Forest Multiple Source height, wood volume, and biomass maps in France at 10 to 30 m resolution based on Sentinel-1, Sentinel-2, and Global Ecosystem Dynamics Investigation (GEDI) data with a deep learning approach",
+          "bibliographyAnchor": "bib.bib63",
+          "source": "https://arxiv.org/html/2502.17066#bib.bib63",
+          "checkedAt": "2026-12-06T16:31:12+00:00",
+          "referenceTextSha256": "faf8f5cd2a7ff7d3aabfd4efc8bc502fe541ff960a518d707619014073412e99",
+          "method": "Exact normalized full title found in rendered arXiv bibliography; author/year/location identity remains separately curated."
+        },
+        {
+          "targetOpenAlexId": "https://openalex.org/W2789541106",
+          "targetTitle": "Self-Attention with Relative Position Representations",
+          "bibliographyAnchor": "bib.bib64",
+          "source": "https://arxiv.org/html/2502.17066#bib.bib64",
+          "checkedAt": "2026-12-06T16:31:12+00:00",
+          "referenceTextSha256": "599e8e2464004b6e8fe039ac48cf96e984db2ad4dfd0000a975194cf63ebcb7c",
+          "method": "Exact normalized full title found in rendered arXiv bibliography; author/year/location identity remains separately curated."
+        },
+        {
+          "targetOpenAlexId": "https://openalex.org/W4366460484",
+          "targetTitle": "NaturalSpeech 2: Latent Diffusion Models are Natural and Zero-Shot Speech and Singing Synthesizers",
+          "bibliographyAnchor": "bib.bib65",
+          "source": "https://arxiv.org/html/2502.17066#bib.bib65",
+          "checkedAt": "2026-12-06T16:31:12+00:00",
+          "referenceTextSha256": "8410f753213b24c6d63f34132515c81380ffae0a3ef83e666fe9ab8826de165d",
+          "method": "Exact normalized full title found in rendered arXiv bibliography; author/year/location identity remains separately curated."
+        },
+        {
+          "targetOpenAlexId": "https://openalex.org/W1485009520",
+          "targetTitle": "Convolutional LSTM Network: A Machine Learning Approach for Precipitation Nowcasting",
+          "bibliographyAnchor": "bib.bib66",
+          "source": "https://arxiv.org/html/2502.17066#bib.bib66",
+          "checkedAt": "2026-12-06T16:31:12+00:00",
+          "referenceTextSha256": "efb98d1d3935c296bb8d857fafaaf8362c962e041a549df3c00034da6276f666",
+          "method": "Exact normalized full title found in rendered arXiv bibliography; author/year/location identity remains separately curated."
+        },
+        {
+          "targetOpenAlexId": "https://openalex.org/W4312910992",
+          "targetTitle": "FLAVA: A Foundational Language And Vision Alignment Model",
+          "bibliographyAnchor": "bib.bib67",
+          "source": "https://arxiv.org/html/2502.17066#bib.bib67",
+          "checkedAt": "2026-12-06T16:31:12+00:00",
+          "referenceTextSha256": "85e8a23bddddf642da5e05dcb2750c59bdfec7eff2b0c705fb6de33ac04fb58e",
+          "method": "Exact normalized full title found in rendered arXiv bibliography; author/year/location identity remains separately curated."
+        },
+        {
+          "targetOpenAlexId": "https://openalex.org/W4390872103",
+          "targetTitle": "The effectiveness of MAE pre-pretraining for billion-scale pretraining",
+          "bibliographyAnchor": "bib.bib68",
+          "source": "https://arxiv.org/html/2502.17066#bib.bib68",
+          "checkedAt": "2026-12-06T16:31:12+00:00",
+          "referenceTextSha256": "aebb8805c8f07b1d30feddfb4bc614070d8ece1bf51dc16eaa45eafa3aebc40a",
+          "method": "Exact normalized full title found in rendered arXiv bibliography; author/year/location identity remains separately curated."
+        },
+        {
+          "targetOpenAlexId": "https://openalex.org/W2962736171",
+          "targetTitle": "Deep Unsupervised Learning using Nonequilibrium Thermodynamics",
+          "bibliographyAnchor": "bib.bib69",
+          "source": "https://arxiv.org/html/2502.17066#bib.bib69",
+          "checkedAt": "2026-12-06T16:31:12+00:00",
+          "referenceTextSha256": "6a7da5e8fa018d6ab366aceaa0bfade8ae1bd82203edcf77bcd5ab4f510d5e0b",
+          "method": "Exact normalized full title found in rendered arXiv bibliography; author/year/location identity remains separately curated."
+        },
+        {
+          "targetOpenAlexId": "https://openalex.org/W4394597798",
+          "targetTitle": "OmniVec: Learning robust representations with cross modal sharing",
+          "bibliographyAnchor": "bib.bib70",
+          "source": "https://arxiv.org/html/2502.17066#bib.bib70",
+          "checkedAt": "2026-12-06T16:31:12+00:00",
+          "referenceTextSha256": "8e02e3b1abb26f37657236984fd41965edd7b0a80dc5892683f2edab5f52a415",
+          "method": "Exact normalized full title found in rendered arXiv bibliography; author/year/location identity remains separately curated."
+        },
+        {
+          "targetOpenAlexId": "https://openalex.org/W4388979610",
+          "targetTitle": "RoFormer: Enhanced transformer with Rotary Position Embedding",
+          "bibliographyAnchor": "bib.bib71",
+          "source": "https://arxiv.org/html/2502.17066#bib.bib71",
+          "checkedAt": "2026-12-06T16:31:12+00:00",
+          "referenceTextSha256": "c4696eae2651ffdca0ec4d0244b08b151e8cfde9e2be31765ca4998576e712f3",
+          "method": "Exact normalized full title found in rendered arXiv bibliography; author/year/location identity remains separately curated."
+        },
+        {
+          "targetOpenAlexId": "https://openalex.org/W4393161149",
+          "targetTitle": "Regeneration Learning: A Learning Paradigm for Data Generation",
+          "bibliographyAnchor": "bib.bib72",
+          "source": "https://arxiv.org/html/2502.17066#bib.bib72",
+          "checkedAt": "2026-12-06T16:31:12+00:00",
+          "referenceTextSha256": "fcbe552c0eb3fd3d6a0428975f380693ef3103e0f56b9759b85c7ac3a3f6f704",
+          "method": "Exact normalized full title found in rendered arXiv bibliography; author/year/location identity remains separately curated."
+        },
+        {
+          "targetOpenAlexId": "https://openalex.org/W4388448546",
+          "targetTitle": "Very high resolution canopy height maps from RGB imagery using self-supervised vision transformer and convolutional decoder trained on aerial lidar",
+          "bibliographyAnchor": "bib.bib73",
+          "source": "https://arxiv.org/html/2502.17066#bib.bib73",
+          "checkedAt": "2026-12-06T16:31:12+00:00",
+          "referenceTextSha256": "bc761f9b36906d57736dbb431b0e73228d459f301e10cd245f85240f2e99c5da",
+          "method": "Exact normalized full title found in rendered arXiv bibliography; author/year/location identity remains separately curated."
+        },
+        {
+          "targetOpenAlexId": "https://openalex.org/W2503752665",
+          "targetTitle": "Incidence angle normalization of Wide Swath SAR data for oceanographic applications",
+          "bibliographyAnchor": "bib.bib74",
+          "source": "https://arxiv.org/html/2502.17066#bib.bib74",
+          "checkedAt": "2026-12-06T16:31:12+00:00",
+          "referenceTextSha256": "6792f6f25bd3fa3e734a6b69cffbae2fd021f9d60ce497b94fd9ab4f4684053e",
+          "method": "Exact normalized full title found in rendered arXiv bibliography; author/year/location identity remains separately curated."
+        },
+        {
+          "targetOpenAlexId": "https://openalex.org/W2963799213",
+          "targetTitle": "Neural Discrete Representation Learning",
+          "bibliographyAnchor": "bib.bib75",
+          "source": "https://arxiv.org/html/2502.17066#bib.bib75",
+          "checkedAt": "2026-12-06T16:31:12+00:00",
+          "referenceTextSha256": "64e5f3d0d9e137d7151820dd3b86f534e2970807049235db61fcb069f55677e1",
+          "method": "Exact normalized full title found in rendered arXiv bibliography; author/year/location identity remains separately curated."
+        },
+        {
+          "targetOpenAlexId": "https://openalex.org/W4316664522",
+          "targetTitle": "Mapping Tropical Forest Cover and Deforestation with Planet NICFI Satellite Images and Deep Learning in Mato Grosso State (Brazil) from 2015 to 2021",
+          "bibliographyAnchor": "bib.bib77",
+          "source": "https://arxiv.org/html/2502.17066#bib.bib77",
+          "checkedAt": "2026-12-06T16:31:12+00:00",
+          "referenceTextSha256": "33e64032bf0c17ab4baa0b2c99eea406b4b36107eb8e6d55f7e5a4bb4924fd1e",
+          "method": "Exact normalized full title found in rendered arXiv bibliography; author/year/location identity remains separately curated."
+        },
+        {
+          "targetOpenAlexId": "https://openalex.org/W4403998581",
+          "targetTitle": "Decoupling Common and Unique Representations for Multimodal Self-supervised Learning",
+          "bibliographyAnchor": "bib.bib78",
+          "source": "https://arxiv.org/html/2502.17066#bib.bib78",
+          "checkedAt": "2026-12-06T16:31:12+00:00",
+          "referenceTextSha256": "e52d14114e847bee70a61770e2ded10c345813d36f7f95c6234d9e25fad0a3e4",
+          "method": "Exact normalized full title found in rendered arXiv bibliography; author/year/location identity remains separately curated."
+        },
+        {
+          "targetOpenAlexId": "https://openalex.org/W4392972327",
+          "targetTitle": "Investigating the Benefits of Projection Head for Representation Learning",
+          "bibliographyAnchor": "bib.bib80",
+          "source": "https://arxiv.org/html/2502.17066#bib.bib80",
+          "checkedAt": "2026-12-06T16:31:12+00:00",
+          "referenceTextSha256": "b975fdc5475d206a7d8d88a3ce9450b975ade0513f1dbd8c413f3c7d6169cdef",
+          "method": "Exact normalized full title found in rendered arXiv bibliography; author/year/location identity remains separately curated."
+        },
+        {
+          "targetOpenAlexId": "https://openalex.org/W4229042118",
+          "targetTitle": "CoCa: Contrastive Captioners are Image-Text Foundation Models",
+          "bibliographyAnchor": "bib.bib81",
+          "source": "https://arxiv.org/html/2502.17066#bib.bib81",
+          "checkedAt": "2026-12-06T16:31:12+00:00",
+          "referenceTextSha256": "82a7bc6c0dd9ac73b24ea5bca9a94b7c3e77f7760fef836246737e427ccd57cb",
+          "method": "Exact normalized full title found in rendered arXiv bibliography; author/year/location identity remains separately curated."
+        },
+        {
+          "targetOpenAlexId": "https://openalex.org/W3215626407",
+          "targetTitle": "Florence: A New Foundation Model for Computer Vision",
+          "bibliographyAnchor": "bib.bib82",
+          "source": "https://arxiv.org/html/2502.17066#bib.bib82",
+          "checkedAt": "2026-12-06T16:31:12+00:00",
+          "referenceTextSha256": "34cc2e77e3f24303a8d93c645d236a1cce1a98fb9767fa5405bf2073290b48d8",
+          "method": "Exact normalized full title found in rendered arXiv bibliography; author/year/location identity remains separately curated."
+        },
+        {
+          "targetOpenAlexId": "https://openalex.org/W4200550577",
+          "targetTitle": "SITS-Former: A pre-trained spatio-spectral-temporal representation model for Sentinel-2 time series classification",
+          "bibliographyAnchor": "bib.bib83",
+          "source": "https://arxiv.org/html/2502.17066#bib.bib83",
+          "checkedAt": "2026-12-06T16:31:12+00:00",
+          "referenceTextSha256": "fba77d301f7d4169c710baf628078e011331d3b80dba92c1c29318c433752f35",
+          "method": "Exact normalized full title found in rendered arXiv bibliography; author/year/location identity remains separately curated."
+        },
+        {
+          "targetOpenAlexId": "https://openalex.org/W3134652006",
+          "targetTitle": "Barlow Twins: Self-Supervised Learning via Redundancy Reduction",
+          "bibliographyAnchor": "bib.bib84",
+          "source": "https://arxiv.org/html/2502.17066#bib.bib84",
+          "checkedAt": "2026-12-06T16:31:12+00:00",
+          "referenceTextSha256": "d2bc959125ba3d24aaa7332f0669eb99fff89157ed69d5abaec78e59349ca2a5",
+          "method": "Exact normalized full title found in rendered arXiv bibliography; author/year/location identity remains separately curated."
+        },
+        {
+          "targetOpenAlexId": "https://openalex.org/W2899101283",
+          "targetTitle": "Joint Deep Learning for land cover and land use classification",
+          "bibliographyAnchor": "bib.bib85",
+          "source": "https://arxiv.org/html/2502.17066#bib.bib85",
+          "checkedAt": "2026-12-06T16:31:12+00:00",
+          "referenceTextSha256": "5bea05ba0cb7a73632f794c0e06a57a46cacdfd794e362488253ec01ae87ecfe",
+          "method": "Exact normalized full title found in rendered arXiv bibliography; author/year/location identity remains separately curated."
+        },
+        {
+          "targetOpenAlexId": "https://openalex.org/W7239508542",
+          "targetTitle": "Zero-CL: Instance and Feature decorrelation for negative-free symmetric contrastive learning",
+          "bibliographyAnchor": "bib.bib86",
+          "source": "https://arxiv.org/html/2502.17066#bib.bib86",
+          "checkedAt": "2026-12-06T16:31:12+00:00",
+          "referenceTextSha256": "a3fab78c51b144ff546f78e1ab11ba0de2ac496b7aaec81e135a2978de06b398",
+          "method": "Exact normalized full title found in rendered arXiv bibliography; author/year/location identity remains separately curated."
+        }
+      ],
+      "reviewedSectionEvidence": [
+        {
+          "heading": "2.1 Contrastive Learning",
+          "characters": 1704,
+          "sha256": "149192af4d0839a2c7ac77f68f6e9cb81988c088ef80b69ad579577913d610a2"
+        },
+        {
+          "heading": "4 Experimental Evaluation",
+          "characters": 12518,
+          "sha256": "3ad6a824f1208488671e703f89c3f3c6032037007b9578feca36247c558f9106"
+        },
+        {
+          "heading": "4.1 Experimental Setup",
+          "characters": 7038,
+          "sha256": "93c3651ec056d24b24741f26231731f101d9a852aac94912cbf067d0a4b28e2b"
+        },
+        {
+          "heading": "Appendix F Experimental Settings",
+          "characters": 4954,
+          "sha256": "09af7908f68dd8155d3692d96bd4bfb514c94d4f6550b702979e68f56a277337"
+        }
+      ]
+    },
+    "2310.06213": {
+      "arxiv": "2310.06213",
+      "title": "GeoLLM: Extracting Geospatial Knowledge from Large Language Models",
+      "source": "https://arxiv.org/html/2310.06213",
+      "checkedAt": "2026-12-06T16:31:16+00:00",
+      "downloadedPdf": false,
+      "status": "html-reviewed",
+      "resolvedUrl": "https://arxiv.org/html/2310.06213",
+      "sourceSha256": "4e32cdf400e2da06540d7e976d32ee542777f7f85dbd85620199dc9bff7fd58a",
+      "sectionHeadings": [
+        "1 Introduction",
+        "2 Related Work",
+        "3 Method",
+        "3.1 Minimum Viable Geospatial Prompt",
+        "3.2 Prompt with Map Data",
+        "3.3 Fine-tuning and Inference with Language Models",
+        "4 Experiments",
+        "4.1 Tasks and Sources",
+        "4.2 Baselines",
+        "4.3 Performance on Tasks",
+        "4.4 Ablations on the Prompt",
+        "5 Discussion",
+        "6 Conclusion",
+        "References",
+        "Appendix A Appendix",
+        "A.1 Additional Visualizations of Performance",
+        "A.2 Prompt Template",
+        "A.3 Language Model Finetuning Details",
+        "A.4 Few-Shot",
+        "A.5 Mean Absolute Error",
+        "A.6 Preliminary Investigation on Performance Bias",
+        "Instructions for reporting errors"
+      ],
+      "bibliographyCount": 68,
+      "tableCount": 5,
+      "figureCount": 10,
+      "primaryReferencesMatchedToIndexedGraph": [
+        {
+          "targetOpenAlexId": "https://openalex.org/W4311011933",
+          "targetTitle": "Spatial statistical machine learning models to assess the relationship between development vulnerabilities and educational factors in children in Queensland, Australia",
+          "bibliographyAnchor": "bib.bib4",
+          "source": "https://arxiv.org/html/2310.06213#bib.bib4",
+          "checkedAt": "2026-12-06T16:31:16+00:00",
+          "referenceTextSha256": "2dcdae1f15b8899cb6d240de33956a11af2d85e7fd48b353b4a21831fb7dde56",
+          "method": "Exact normalized full title found in rendered arXiv bibliography; author/year/location identity remains separately curated."
+        },
+        {
+          "targetOpenAlexId": "https://openalex.org/W2751694392",
+          "targetTitle": "Comprehensive survey of deep learning in remote sensing: theories, tools, and challenges for the community",
+          "bibliographyAnchor": "bib.bib5",
+          "source": "https://arxiv.org/html/2310.06213#bib.bib5",
+          "checkedAt": "2026-12-06T16:31:16+00:00",
+          "referenceTextSha256": "e83d58cd30a29c4a1ec0556edfe087118c9c0d39ab746cbc4d9e5597dafde876",
+          "method": "Exact normalized full title found in rendered arXiv bibliography; author/year/location identity remains separately curated."
+        },
+        {
+          "targetOpenAlexId": "https://openalex.org/W7131797834",
+          "targetTitle": "ChatGPT Is a Knowledgeable but Inexperienced Solver: An Investigation of Commonsense Problem in Large Language Models",
+          "bibliographyAnchor": "bib.bib6",
+          "source": "https://arxiv.org/html/2310.06213#bib.bib6",
+          "checkedAt": "2026-12-06T16:31:16+00:00",
+          "referenceTextSha256": "6e5dc3c4f7478b45f2427c04238b6c68a61054b3db9b88def1609cb3de67ebeb",
+          "method": "Exact normalized full title found in rendered arXiv bibliography; author/year/location identity remains separately curated."
+        },
+        {
+          "targetOpenAlexId": "https://openalex.org/W2173315138",
+          "targetTitle": "Predicting poverty and wealth from mobile phone metadata",
+          "bibliographyAnchor": "bib.bib7",
+          "source": "https://arxiv.org/html/2310.06213#bib.bib7",
+          "checkedAt": "2026-12-06T16:31:16+00:00",
+          "referenceTextSha256": "eba04c61217ad9c2a5c5c4af07890b738c08695e1d8c907c57e8c73240b42f6f",
+          "method": "Exact normalized full title found in rendered arXiv bibliography; author/year/location identity remains separately curated."
+        },
+        {
+          "targetOpenAlexId": "https://openalex.org/W3195577433",
+          "targetTitle": "On the Opportunities and Risks of Foundation Models",
+          "bibliographyAnchor": "bib.bib8",
+          "source": "https://arxiv.org/html/2310.06213#bib.bib8",
+          "checkedAt": "2026-12-06T16:31:16+00:00",
+          "referenceTextSha256": "918e0839cbbf52b0f5615ec15b1476cbe2f2d2e083ad8197ca43c977457f3eb0",
+          "method": "Exact normalized full title found in rendered arXiv bibliography; author/year/location identity remains separately curated."
+        },
+        {
+          "targetOpenAlexId": "https://openalex.org/W3030163527",
+          "targetTitle": "Language Models are Few-Shot Learners",
+          "bibliographyAnchor": "bib.bib9",
+          "source": "https://arxiv.org/html/2310.06213#bib.bib9",
+          "checkedAt": "2026-12-06T16:31:16+00:00",
+          "referenceTextSha256": "1c08056436e7bb744c39dcea9f029f378870ea9bc670454749dcf2ba37626690",
+          "method": "Exact normalized full title found in rendered arXiv bibliography; author/year/location identity remains separately curated."
+        },
+        {
+          "targetOpenAlexId": "https://openalex.org/W3043480203",
+          "targetTitle": "Using satellite imagery to understand and promote sustainable development",
+          "bibliographyAnchor": "bib.bib10",
+          "source": "https://arxiv.org/html/2310.06213#bib.bib10",
+          "checkedAt": "2026-12-06T16:31:16+00:00",
+          "referenceTextSha256": "2ea180414e64c6f23d82b8bc8ceec306f89ba349799687458388c746d0cd2ad7",
+          "method": "Exact normalized full title found in rendered arXiv bibliography; author/year/location identity remains separately curated."
+        },
+        {
+          "targetOpenAlexId": "https://openalex.org/W4200355014",
+          "targetTitle": "The role of alcohol outlet visits derived from mobile phone location data in enhancing domestic violence prediction at the neighborhood level",
+          "bibliographyAnchor": "bib.bib11",
+          "source": "https://arxiv.org/html/2310.06213#bib.bib11",
+          "checkedAt": "2026-12-06T16:31:16+00:00",
+          "referenceTextSha256": "329bf4687c39bc17df7c4b1ae6dd96147bf51cdbebd2d7a1a176a1f3b03f28ac",
+          "method": "Exact normalized full title found in rendered arXiv bibliography; author/year/location identity remains separately curated."
+        },
+        {
+          "targetOpenAlexId": "https://openalex.org/W2295598076",
+          "targetTitle": "XGBoost: A Scalable Tree Boosting System",
+          "bibliographyAnchor": "bib.bib12",
+          "source": "https://arxiv.org/html/2310.06213#bib.bib12",
+          "checkedAt": "2026-12-06T16:31:16+00:00",
+          "referenceTextSha256": "892ee3c2549816b0a6c2aab62ef898ce43bbbccd19ecb68fd902b4f2f685b5d5",
+          "method": "Exact normalized full title found in rendered arXiv bibliography; author/year/location identity remains separately curated."
+        },
+        {
+          "targetOpenAlexId": "https://openalex.org/W3165855014",
+          "targetTitle": "Microestimates of wealth for all low- and middle-income countries",
+          "bibliographyAnchor": "bib.bib13",
+          "source": "https://arxiv.org/html/2310.06213#bib.bib13",
+          "checkedAt": "2026-12-06T16:31:16+00:00",
+          "referenceTextSha256": "8a31f61fa2e802c5dd53150917f025a0df67ccd1b42694dc426daf0f2cb36635",
+          "method": "Exact normalized full title found in rendered arXiv bibliography; author/year/location identity remains separately curated."
+        },
+        {
+          "targetOpenAlexId": "https://openalex.org/W4386908184",
+          "targetTitle": "Language Modeling Is Compression",
+          "bibliographyAnchor": "bib.bib14",
+          "source": "https://arxiv.org/html/2310.06213#bib.bib14",
+          "checkedAt": "2026-12-06T16:31:16+00:00",
+          "referenceTextSha256": "725a05df83e735739a0f66c00174fac5a974026330e1ea793553b6b5039fabf8",
+          "method": "Exact normalized full title found in rendered arXiv bibliography; author/year/location identity remains separately curated."
+        },
+        {
+          "targetOpenAlexId": "https://openalex.org/W7133233472",
+          "targetTitle": "QLoRA: Efficient Finetuning of Quantized LLMs",
+          "bibliographyAnchor": "bib.bib16",
+          "source": "https://arxiv.org/html/2310.06213#bib.bib16",
+          "checkedAt": "2026-12-06T16:31:16+00:00",
+          "referenceTextSha256": "f05a3571e72eea115de460871fa5751752a93f18aed0fc6315e3a2be2bef8808",
+          "method": "Exact normalized full title found in rendered arXiv bibliography; author/year/location identity remains separately curated."
+        },
+        {
+          "targetOpenAlexId": "https://openalex.org/W2963341956",
+          "targetTitle": "BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding",
+          "bibliographyAnchor": "bib.bib17",
+          "source": "https://arxiv.org/html/2310.06213#bib.bib17",
+          "checkedAt": "2026-12-06T16:31:16+00:00",
+          "referenceTextSha256": "6a24f479511668c2f270b3ed718510c8fe98b3d8988187d4c1e7967be66b71bd",
+          "method": "Exact normalized full title found in rendered arXiv bibliography; author/year/location identity remains separately curated."
+        },
+        {
+          "targetOpenAlexId": "https://openalex.org/W2896457183",
+          "targetTitle": "BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding",
+          "bibliographyAnchor": "bib.bib17",
+          "source": "https://arxiv.org/html/2310.06213#bib.bib17",
+          "checkedAt": "2026-12-06T16:31:16+00:00",
+          "referenceTextSha256": "6a24f479511668c2f270b3ed718510c8fe98b3d8988187d4c1e7967be66b71bd",
+          "method": "Exact normalized full title found in rendered arXiv bibliography; author/year/location identity remains separately curated."
+        },
+        {
+          "targetOpenAlexId": "https://openalex.org/W3174266714",
+          "targetTitle": "Time-Aware Language Models as Temporal Knowledge Bases",
+          "bibliographyAnchor": "bib.bib18",
+          "source": "https://arxiv.org/html/2310.06213#bib.bib18",
+          "checkedAt": "2026-12-06T16:31:16+00:00",
+          "referenceTextSha256": "3f558cf314a36f8305794f62ef03a375e9b0946947582d8a4d2138a9182a812b",
+          "method": "Exact normalized full title found in rendered arXiv bibliography; author/year/location identity remains separately curated."
+        },
+        {
+          "targetOpenAlexId": "https://openalex.org/W2945260553",
+          "targetTitle": "Unified Language Model Pre-training for Natural Language Understanding and Generation",
+          "bibliographyAnchor": "bib.bib19",
+          "source": "https://arxiv.org/html/2310.06213#bib.bib19",
+          "checkedAt": "2026-12-06T16:31:16+00:00",
+          "referenceTextSha256": "feec30e7d65295a84879892f23c4aded8a99541eebf8469179424a0804da0f35",
+          "method": "Exact normalized full title found in rendered arXiv bibliography; author/year/location identity remains separately curated."
+        },
+        {
+          "targetOpenAlexId": "https://openalex.org/W2971600926",
+          "targetTitle": "Commonsense Knowledge Mining from Pretrained Models",
+          "bibliographyAnchor": "bib.bib21",
+          "source": "https://arxiv.org/html/2310.06213#bib.bib21",
+          "checkedAt": "2026-12-06T16:31:16+00:00",
+          "referenceTextSha256": "d1254644fc49071d9d2d6c3107f3271bf33b11fbe985deafe75fe184ba1ed213",
+          "method": "Exact normalized full title found in rendered arXiv bibliography; author/year/location identity remains separately curated."
+        },
+        {
+          "targetOpenAlexId": "https://openalex.org/W3199709353",
+          "targetTitle": "Prompt Tuning or Fine-Tuning - Investigating Relational Knowledge in Pre-Trained Language Models",
+          "bibliographyAnchor": "bib.bib22",
+          "source": "https://arxiv.org/html/2310.06213#bib.bib22",
+          "checkedAt": "2026-12-06T16:31:16+00:00",
+          "referenceTextSha256": "e6697fd37a5c3c22eb5363dbc1563dfedb597a98cd240f2cb0b1fd82de687463",
+          "method": "Exact normalized full title found in rendered arXiv bibliography; author/year/location identity remains separately curated."
+        },
+        {
+          "targetOpenAlexId": "https://openalex.org/W2194775991",
+          "targetTitle": "Deep Residual Learning for Image Recognition",
+          "bibliographyAnchor": "bib.bib23",
+          "source": "https://arxiv.org/html/2310.06213#bib.bib23",
+          "checkedAt": "2026-12-06T16:31:16+00:00",
+          "referenceTextSha256": "465f25a8793f3adcad582e64a6ba60040713c6862cdc4adcf8c7652aeab6d960",
+          "method": "Exact normalized full title found in rendered arXiv bibliography; author/year/location identity remains separately curated."
+        },
+        {
+          "targetOpenAlexId": "https://openalex.org/W2949650786",
+          "targetTitle": "Deep Residual Learning for Image Recognition",
+          "bibliographyAnchor": "bib.bib23",
+          "source": "https://arxiv.org/html/2310.06213#bib.bib23",
+          "checkedAt": "2026-12-06T16:31:16+00:00",
+          "referenceTextSha256": "465f25a8793f3adcad582e64a6ba60040713c6862cdc4adcf8c7652aeab6d960",
+          "method": "Exact normalized full title found in rendered arXiv bibliography; author/year/location identity remains separately curated."
+        },
+        {
+          "targetOpenAlexId": "https://openalex.org/W2769313216",
+          "targetTitle": "Can Human Development be Measured with Satellite Imagery?",
+          "bibliographyAnchor": "bib.bib24",
+          "source": "https://arxiv.org/html/2310.06213#bib.bib24",
+          "checkedAt": "2026-12-06T16:31:16+00:00",
+          "referenceTextSha256": "1e9461257cab4fa056cbb7309b46d7f71fb3ce43fc0574bf7b791769ab2fdab4",
+          "method": "Exact normalized full title found in rendered arXiv bibliography; author/year/location identity remains separately curated."
+        },
+        {
+          "targetOpenAlexId": "https://openalex.org/W3168867926",
+          "targetTitle": "LoRA: Low-Rank Adaptation of Large Language Models",
+          "bibliographyAnchor": "bib.bib26",
+          "source": "https://arxiv.org/html/2310.06213#bib.bib26",
+          "checkedAt": "2026-12-06T16:31:16+00:00",
+          "referenceTextSha256": "ec67a9817d2ac75bdfcc3d81d96fe2c142f649174c01bab1d176e56b6ca00121",
+          "method": "Exact normalized full title found in rendered arXiv bibliography; author/year/location identity remains separately curated."
+        },
+        {
+          "targetOpenAlexId": "https://openalex.org/W2749709243",
+          "targetTitle": "Extracting and analyzing semantic relatedness between cities using news articles",
+          "bibliographyAnchor": "bib.bib27",
+          "source": "https://arxiv.org/html/2310.06213#bib.bib27",
+          "checkedAt": "2026-12-06T16:31:16+00:00",
+          "referenceTextSha256": "31aa65bf7b3ad14f33bdff39cca8d6bb021ad56c6bf6842ed6ef8a862b2164dc",
+          "method": "Exact normalized full title found in rendered arXiv bibliography; author/year/location identity remains separately curated."
+        },
+        {
+          "targetOpenAlexId": "https://openalex.org/W2513506629",
+          "targetTitle": "Combining satellite imagery and machine learning to predict poverty",
+          "bibliographyAnchor": "bib.bib28",
+          "source": "https://arxiv.org/html/2310.06213#bib.bib28",
+          "checkedAt": "2026-12-06T16:31:16+00:00",
+          "referenceTextSha256": "df027ab3febedf750a9bf010a9690e46a5a85a4321af84b2b02a6b57eabe2c71",
+          "method": "Exact normalized full title found in rendered arXiv bibliography; author/year/location identity remains separately curated."
+        },
+        {
+          "targetOpenAlexId": "https://openalex.org/W2991382858",
+          "targetTitle": "How Can We Know What Language Models Know?",
+          "bibliographyAnchor": "bib.bib29",
+          "source": "https://arxiv.org/html/2310.06213#bib.bib29",
+          "checkedAt": "2026-12-06T16:31:16+00:00",
+          "referenceTextSha256": "28107f0bdefcdbb5ba8652460f5f049f0d055f2a50e8969c850ce7a381832c28",
+          "method": "Exact normalized full title found in rendered arXiv bibliography; author/year/location identity remains separately curated."
+        },
+        {
+          "targetOpenAlexId": "https://openalex.org/W2468328197",
+          "targetTitle": "Bag of Tricks for Efficient Text Classification",
+          "bibliographyAnchor": "bib.bib30",
+          "source": "https://arxiv.org/html/2310.06213#bib.bib30",
+          "checkedAt": "2026-12-06T16:31:16+00:00",
+          "referenceTextSha256": "3a6aef3123c7e48640f623c60779822e404adc560cf8c9d855a6dec94fbb7a55",
+          "method": "Exact normalized full title found in rendered arXiv bibliography; author/year/location identity remains separately curated."
+        },
+        {
+          "targetOpenAlexId": "https://openalex.org/W3001279689",
+          "targetTitle": "Scaling Laws for Neural Language Models",
+          "bibliographyAnchor": "bib.bib31",
+          "source": "https://arxiv.org/html/2310.06213#bib.bib31",
+          "checkedAt": "2026-12-06T16:31:16+00:00",
+          "referenceTextSha256": "ad31305f005170b750259eb37921c377519a556d80c9990bc11b527d1448ba78",
+          "method": "Exact normalized full title found in rendered arXiv bibliography; author/year/location identity remains separately curated."
+        },
+        {
+          "targetOpenAlexId": "https://openalex.org/W3102999298",
+          "targetTitle": "Birds have four legs?! NumerSense: Probing Numerical Commonsense Knowledge of Pre-Trained Language Models",
+          "bibliographyAnchor": "bib.bib32",
+          "source": "https://arxiv.org/html/2310.06213#bib.bib32",
+          "checkedAt": "2026-12-06T16:31:16+00:00",
+          "referenceTextSha256": "066457fb14a9e7160097f86aeaf705ecde398e45b68634ce5116f186202ed724",
+          "method": "Exact normalized full title found in rendered arXiv bibliography; author/year/location identity remains separately curated."
+        },
+        {
+          "targetOpenAlexId": "https://openalex.org/W3213280751",
+          "targetTitle": "Probing Across Time: What Does RoBERTa Know and When?",
+          "bibliographyAnchor": "bib.bib33",
+          "source": "https://arxiv.org/html/2310.06213#bib.bib33",
+          "checkedAt": "2026-12-06T16:31:16+00:00",
+          "referenceTextSha256": "78e83064947fc251e310daa93b6793e7db16f4845c6daa98e2fe8e9965198c68",
+          "method": "Exact normalized full title found in rendered arXiv bibliography; author/year/location identity remains separately curated."
+        },
+        {
+          "targetOpenAlexId": "https://openalex.org/W2965373594",
+          "targetTitle": "RoBERTa: A Robustly Optimized BERT Pretraining Approach",
+          "bibliographyAnchor": "bib.bib34",
+          "source": "https://arxiv.org/html/2310.06213#bib.bib34",
+          "checkedAt": "2026-12-06T16:31:16+00:00",
+          "referenceTextSha256": "f11dac403651e5cd87b162348a540ad39a9325d72c4c3a6faa575b9e51d648a6",
+          "method": "Exact normalized full title found in rendered arXiv bibliography; author/year/location identity remains separately curated."
+        },
+        {
+          "targetOpenAlexId": "https://openalex.org/W4367859967",
+          "targetTitle": "CSP: Self-Supervised Contrastive Spatial Pre-Training for Geospatial-Visual Representations",
+          "bibliographyAnchor": "bib.bib36",
+          "source": "https://arxiv.org/html/2310.06213#bib.bib36",
+          "checkedAt": "2026-12-06T16:31:16+00:00",
+          "referenceTextSha256": "70c0ea980be842d896847079f34eed42ea89019ab1be40d3b505eaa104582331",
+          "method": "Exact normalized full title found in rendered arXiv bibliography; author/year/location identity remains separately curated."
+        },
+        {
+          "targetOpenAlexId": "https://openalex.org/W4384010587",
+          "targetTitle": "Sphere2Vec: A general-purpose location representation learning over a spherical surface for large-scale geospatial predictions",
+          "bibliographyAnchor": "bib.bib37",
+          "source": "https://arxiv.org/html/2310.06213#bib.bib37",
+          "checkedAt": "2026-12-06T16:31:16+00:00",
+          "referenceTextSha256": "01b7a5370c971176e64139410bfea64273d692f1ab5859a3af90b5ffa81ecb51",
+          "method": "Exact normalized full title found in rendered arXiv bibliography; author/year/location identity remains separately curated."
+        },
+        {
+          "targetOpenAlexId": "https://openalex.org/W2790854320",
+          "targetTitle": "Characterizing agricultural drought in the Karamoja subregion of Uganda with meteorological and satellite-based indices",
+          "bibliographyAnchor": "bib.bib38",
+          "source": "https://arxiv.org/html/2310.06213#bib.bib38",
+          "checkedAt": "2026-12-06T16:31:16+00:00",
+          "referenceTextSha256": "f49dd1c84bbb99cdb5a0e325e985582bd7b26bc6ad40080596098f6c1b0dfaef",
+          "method": "Exact normalized full title found in rendered arXiv bibliography; author/year/location identity remains separately curated."
+        },
+        {
+          "targetOpenAlexId": "https://openalex.org/W3207319826",
+          "targetTitle": "P-Adapters: Robustly Extracting Factual Information from Language Models with Diverse Prompts",
+          "bibliographyAnchor": "bib.bib39",
+          "source": "https://arxiv.org/html/2310.06213#bib.bib39",
+          "checkedAt": "2026-12-06T16:31:16+00:00",
+          "referenceTextSha256": "71362aed9369482ad2d9ec0d8f21e9b34f9e9789141bc95e0a54cc76f5c43bc5",
+          "method": "Exact normalized full title found in rendered arXiv bibliography; author/year/location identity remains separately curated."
+        },
+        {
+          "targetOpenAlexId": "https://openalex.org/W3201542545",
+          "targetTitle": "A review of geospatial methods for population estimation and their use in constructing reproductive, maternal, newborn, child and adolescent health service indicators",
+          "bibliographyAnchor": "bib.bib40",
+          "source": "https://arxiv.org/html/2310.06213#bib.bib40",
+          "checkedAt": "2026-12-06T16:31:16+00:00",
+          "referenceTextSha256": "865f60777e7602b723c0b6a0ba9d84256c4d9cc09a71e6423f010cec98633a35",
+          "method": "Exact normalized full title found in rendered arXiv bibliography; author/year/location identity remains separately curated."
+        },
+        {
+          "targetOpenAlexId": "https://openalex.org/W2767828927",
+          "targetTitle": "Poverty Prediction with Public Landsat 7 Satellite Imagery and Machine Learning",
+          "bibliographyAnchor": "bib.bib47",
+          "source": "https://arxiv.org/html/2310.06213#bib.bib47",
+          "checkedAt": "2026-12-06T16:31:16+00:00",
+          "referenceTextSha256": "8c632cbce5fefd8e27fb37f3cd1b054fa3d2c7e358f4baa49c6ce8f0ede3ab58",
+          "method": "Exact normalized full title found in rendered arXiv bibliography; author/year/location identity remains separately curated."
+        },
+        {
+          "targetOpenAlexId": "https://openalex.org/W2971869958",
+          "targetTitle": "Language Models as Knowledge Bases?",
+          "bibliographyAnchor": "bib.bib48",
+          "source": "https://arxiv.org/html/2310.06213#bib.bib48",
+          "checkedAt": "2026-12-06T16:31:16+00:00",
+          "referenceTextSha256": "00ebae7af6c8e9ba4d5de3c8b9e1ef3cf0a5cb37b8b3155c92e0130677f4e498",
+          "method": "Exact normalized full title found in rendered arXiv bibliography; author/year/location identity remains separately curated."
+        },
+        {
+          "targetOpenAlexId": "https://openalex.org/W3166846774",
+          "targetTitle": "Learning How to Ask: Querying LMs with Mixtures of Soft Prompts",
+          "bibliographyAnchor": "bib.bib49",
+          "source": "https://arxiv.org/html/2310.06213#bib.bib49",
+          "checkedAt": "2026-12-06T16:31:16+00:00",
+          "referenceTextSha256": "830982c5d2e835b74f5baea101324b72786ae25bc8eb6717275c29bd2794989b",
+          "method": "Exact normalized full title found in rendered arXiv bibliography; author/year/location identity remains separately curated."
+        },
+        {
+          "targetOpenAlexId": "https://openalex.org/W3008686018",
+          "targetTitle": "How Much Knowledge Can You Pack Into the Parameters of a Language Model?",
+          "bibliographyAnchor": "bib.bib52",
+          "source": "https://arxiv.org/html/2310.06213#bib.bib52",
+          "checkedAt": "2026-12-06T16:31:16+00:00",
+          "referenceTextSha256": "b221fb6ef53d455f697c2d828336bbb6b5246750a5ecf80f1512cd34031e963c",
+          "method": "Exact normalized full title found in rendered arXiv bibliography; author/year/location identity remains separately curated."
+        },
+        {
+          "targetOpenAlexId": "https://openalex.org/W2753478003",
+          "targetTitle": "A Deep Learning Approach for Population Estimation from Satellite Imagery",
+          "bibliographyAnchor": "bib.bib53",
+          "source": "https://arxiv.org/html/2310.06213#bib.bib53",
+          "checkedAt": "2026-12-06T16:31:16+00:00",
+          "referenceTextSha256": "b6ecf4f3066c0e49fc273e871bbf409f2daadcfbf35911e5b0738a7b1c0b77ec",
+          "method": "Exact normalized full title found in rendered arXiv bibliography; author/year/location identity remains separately curated."
+        },
+        {
+          "targetOpenAlexId": "https://openalex.org/W2944736768",
+          "targetTitle": "Predicting Economic Development using Geolocated Wikipedia Articles",
+          "bibliographyAnchor": "bib.bib54",
+          "source": "https://arxiv.org/html/2310.06213#bib.bib54",
+          "checkedAt": "2026-12-06T16:31:16+00:00",
+          "referenceTextSha256": "d2c3de3473c59a08d82d8ef7b2ce0b9c96f29b699e6ecdd50d956c1eec9678f3",
+          "method": "Exact normalized full title found in rendered arXiv bibliography; author/year/location identity remains separately curated."
+        },
+        {
+          "targetOpenAlexId": "https://openalex.org/W2147194983",
+          "targetTitle": "The Use of Twitter to Track Levels of Disease Activity and Public Concern in the U.S. during the Influenza A H1N1 Pandemic",
+          "bibliographyAnchor": "bib.bib56",
+          "source": "https://arxiv.org/html/2310.06213#bib.bib56",
+          "checkedAt": "2026-12-06T16:31:16+00:00",
+          "referenceTextSha256": "d529012c008536fce6e310a248ec95ed5fb78a22a210615e5ac36454743d2344",
+          "method": "Exact normalized full title found in rendered arXiv bibliography; author/year/location identity remains separately curated."
+        },
+        {
+          "targetOpenAlexId": "https://openalex.org/W2949051063",
+          "targetTitle": "Development and Delivery of Species Distribution Models to Inform Decision-Making",
+          "bibliographyAnchor": "bib.bib57",
+          "source": "https://arxiv.org/html/2310.06213#bib.bib57",
+          "checkedAt": "2026-12-06T16:31:16+00:00",
+          "referenceTextSha256": "49fad32825a7007e133bb03d4c635e1ec9bd4904a179d5b79200cd544e6c8a7f",
+          "method": "Exact normalized full title found in rendered arXiv bibliography; author/year/location identity remains separately curated."
+        },
+        {
+          "targetOpenAlexId": "https://openalex.org/W3214627675",
+          "targetTitle": "Can Language Models be Biomedical Knowledge Bases?",
+          "bibliographyAnchor": "bib.bib58",
+          "source": "https://arxiv.org/html/2310.06213#bib.bib58",
+          "checkedAt": "2026-12-06T16:31:16+00:00",
+          "referenceTextSha256": "9b08074f1abca4cf4c81425dfc0e4b6907683fb36a644a75a3f945fd0088478a",
+          "method": "Exact normalized full title found in rendered arXiv bibliography; author/year/location identity remains separately curated."
+        },
+        {
+          "targetOpenAlexId": "https://openalex.org/W2582264034",
+          "targetTitle": "WorldPop, open data for spatial demography",
+          "bibliographyAnchor": "bib.bib59",
+          "source": "https://arxiv.org/html/2310.06213#bib.bib59",
+          "checkedAt": "2026-12-06T16:31:16+00:00",
+          "referenceTextSha256": "67fc24b576e2ca482585d3b2419c47801720068fe670aabec2823609f61f5a0e",
+          "method": "Exact normalized full title found in rendered arXiv bibliography; author/year/location identity remains separately curated."
+        },
+        {
+          "targetOpenAlexId": "https://openalex.org/W4384918448",
+          "targetTitle": "Llama 2: Open Foundation and Fine-Tuned Chat Models",
+          "bibliographyAnchor": "bib.bib60",
+          "source": "https://arxiv.org/html/2310.06213#bib.bib60",
+          "checkedAt": "2026-12-06T16:31:16+00:00",
+          "referenceTextSha256": "c2923401c1eebda2690a7b0b6c6a167fbe69ae00586d370a8969dda96cd0bd3c",
+          "method": "Exact normalized full title found in rendered arXiv bibliography; author/year/location identity remains separately curated."
+        },
+        {
+          "targetOpenAlexId": "https://openalex.org/W2555251031",
+          "targetTitle": "Cross-region traffic prediction for China on OpenStreetMap",
+          "bibliographyAnchor": "bib.bib62",
+          "source": "https://arxiv.org/html/2310.06213#bib.bib62",
+          "checkedAt": "2026-12-06T16:31:16+00:00",
+          "referenceTextSha256": "044b7863777344dbd5479e86490a1f5f30713a44037b23824c1c09b4cf0d2bdd",
+          "method": "Exact normalized full title found in rendered arXiv bibliography; author/year/location identity remains separately curated."
+        },
+        {
+          "targetOpenAlexId": "https://openalex.org/W3027716283",
+          "targetTitle": "Using publicly available satellite imagery and deep learning to understand economic well-being in Africa",
+          "bibliographyAnchor": "bib.bib63",
+          "source": "https://arxiv.org/html/2310.06213#bib.bib63",
+          "checkedAt": "2026-12-06T16:31:16+00:00",
+          "referenceTextSha256": "bd76f4ef9e1b7efd664735941a7e531b1697e678d483c428203a23798b45e00e",
+          "method": "Exact normalized full title found in rendered arXiv bibliography; author/year/location identity remains separately curated."
+        },
+        {
+          "targetOpenAlexId": "https://openalex.org/W3207745768",
+          "targetTitle": "SustainBench: Benchmarks for Monitoring the Sustainable Development Goals with Machine Learning",
+          "bibliographyAnchor": "bib.bib64",
+          "source": "https://arxiv.org/html/2310.06213#bib.bib64",
+          "checkedAt": "2026-12-06T16:31:16+00:00",
+          "referenceTextSha256": "4549fe92702ace9061da8f3cd9775bc3a4a1f220456f916097b7c29615d4a15a",
+          "method": "Exact normalized full title found in rendered arXiv bibliography; author/year/location identity remains separately curated."
+        },
+        {
+          "targetOpenAlexId": "https://openalex.org/W3100879603",
+          "targetTitle": "Do Language Embeddings capture Scales?",
+          "bibliographyAnchor": "bib.bib65",
+          "source": "https://arxiv.org/html/2310.06213#bib.bib65",
+          "checkedAt": "2026-12-06T16:31:16+00:00",
+          "referenceTextSha256": "f0ee15bd526e045f41960aa494c194ed5e679e5a71ba165ec9c2334d438ffbea",
+          "method": "Exact normalized full title found in rendered arXiv bibliography; author/year/location identity remains separately curated."
+        },
+        {
+          "targetOpenAlexId": "https://openalex.org/W3166986030",
+          "targetTitle": "Factual Probing Is [MASK]: Learning vs. Learning to Recall",
+          "bibliographyAnchor": "bib.bib68",
+          "source": "https://arxiv.org/html/2310.06213#bib.bib68",
+          "checkedAt": "2026-12-06T16:31:16+00:00",
+          "referenceTextSha256": "9287b3a5822d3be7ace7c0a77ccef76aec6a50735626718f2b0bd9adf879dc95",
+          "method": "Exact normalized full title found in rendered arXiv bibliography; author/year/location identity remains separately curated."
+        }
+      ],
+      "reviewedSectionEvidence": [
+        {
+          "heading": "2 Related Work",
+          "characters": 3853,
+          "sha256": "f46c26d27b1c525c21265d7f8e5facb51316e5f2530093cebcbd45523738db4a"
+        },
+        {
+          "heading": "3.1 Minimum Viable Geospatial Prompt",
+          "characters": 1496,
+          "sha256": "65abb29c416d1dd5e5868b98636115c42d676db44a24337cf3be0e8aa94eeab5"
+        },
+        {
+          "heading": "4 Experiments",
+          "characters": 10022,
+          "sha256": "61091cbecb36efaa1e5ffe39ab6ec6246742504030b5c979ee4813e1ad93cf12"
+        }
+      ]
+    },
+    "2501.00316": {
+      "arxiv": "2501.00316",
+      "title": "MapEval: A Map-Based Evaluation of Geo-Spatial Reasoning in Foundation Models",
+      "source": "https://arxiv.org/html/2501.00316",
+      "checkedAt": "2026-12-06T16:31:19+00:00",
+      "downloadedPdf": false,
+      "status": "html-reviewed",
+      "resolvedUrl": "https://arxiv.org/html/2501.00316",
+      "sourceSha256": "82723b12ccd5853f54194c4ad07d78193fdfe3f2419b72189d99dd11106a9492",
+      "sectionHeadings": [
+        "1 Introduction",
+        "2 Related Work",
+        "3 The MapEval Dataset",
+        "3.1 Design Principles",
+        "3.2 Tasks",
+        "3.3 Dataset Construction",
+        "3.4 Dataset Statistics and Analysis",
+        "4 Experiments",
+        "4.1 Experimental Protocol and Setup",
+        "4.2 Results and Analysis",
+        "4.2.1 MapEval-Textual",
+        "4.2.2 MapEval-API",
+        "4.2.3 MapEval-Visual",
+        "4.3 Qualitative Error Analysis",
+        "5 Addressing Failures and Enhancing Geospatial Reasoning in LLMs",
+        "6 Conclusion",
+        "Impact Statement",
+        "Acknowledgment",
+        "References",
+        "Appendix A Detailed Related Work",
+        "A.1 MapEval-Textual",
+        "A.2 MapEval-API",
+        "A.3 MapEval-Visual",
+        "Appendix B Data Collection Details",
+        "B.1 MapQaTor: Annotator Interface",
+        "B.2 Filtering via LLMs:",
+        "Appendix C Evaluation Details",
+        "C.1 Pseudo-Google Maps Environment",
+        "C.2 MapEval-Textual Evaluation",
+        "C.3 MapEval-API Evaluation",
+        "C.4 MapEval-Visual Evaluation",
+        "Appendix D Foundation Models’ Details",
+        "Appendix E Fine-grained Qualitative Error Analysis",
+        "E.1 MapEval-Textual",
+        "E.2 MapEval-API",
+        "E.3 MapEval-Visual",
+        "Appendix F Dataset Statistics and Analysis",
+        "F.1 Zoom Details",
+        "Appendix G Additional Experiment Results",
+        "G.1 Addressing Failures and Enhancing\nGeospatial Reasoning in LLMs",
+        "G.2 Open-Ended Evaluation",
+        "G.3 Fine-Tuning on MapEval",
+        "Appendix H Evaluation Results Visualization",
+        "H.1 MapEval-Textual",
+        "H.2 MapEval-API",
+        "H.3 MapEval-Visual",
+        "Appendix I Qualitative Examples",
+        "Instructions for reporting errors"
+      ],
+      "bibliographyCount": 54,
+      "tableCount": 13,
+      "figureCount": 43,
+      "primaryReferencesMatchedToIndexedGraph": [
+        {
+          "targetOpenAlexId": "https://openalex.org/W4390874514",
+          "targetTitle": "SatlasPretrain: A Large-Scale Dataset for Remote Sensing Image Understanding",
+          "bibliographyAnchor": "bib.bib8",
+          "source": "https://arxiv.org/html/2501.00316#bib.bib8",
+          "checkedAt": "2026-12-06T16:31:19+00:00",
+          "referenceTextSha256": "2e6f945e95bf490edde4ca83b7cb93f7af12af848b96b04afc2c7b7266783b2d",
+          "method": "Exact normalized full title found in rendered arXiv bibliography; author/year/location identity remains separately curated."
+        },
+        {
+          "targetOpenAlexId": "https://openalex.org/W4393002303",
+          "targetTitle": "On the Opportunities and Challenges of Foundation Models for GeoAI (Vision Paper)",
+          "bibliographyAnchor": "bib.bib31",
+          "source": "https://arxiv.org/html/2501.00316#bib.bib31",
+          "checkedAt": "2026-12-06T16:31:19+00:00",
+          "referenceTextSha256": "d2693a8c842c9ea7658ee1ded0d9bd75a9cb9b9c5702d9670ac06bd6894944fe",
+          "method": "Exact normalized full title found in rendered arXiv bibliography; author/year/location identity remains separately curated."
+        }
+      ],
+      "reviewedSectionEvidence": [
+        {
+          "heading": "2 Related Work",
+          "characters": 1838,
+          "sha256": "4986c34f53be7961b778d085876852b67bbe452e92bbf65ef9b7b45ae1326618"
+        },
+        {
+          "heading": "4 Experiments",
+          "characters": 10638,
+          "sha256": "34b535993d11713cf41ccf6efdbb34690f5650d5f95e895090ac64e8e6036eb6"
+        },
+        {
+          "heading": "4.1 Experimental Protocol and Setup",
+          "characters": 3251,
+          "sha256": "4c4e076766c95cbe3f47018f989f8d7e7e0fbace22a285f5e6e746299953d492"
+        },
+        {
+          "heading": "5 Addressing Failures and Enhancing Geospatial Reasoning in LLMs",
+          "characters": 4455,
+          "sha256": "697d4c2b3190f935d83b3bb54554c9d7414ccaad4ad5e8a348b862cdc1ef5502"
+        },
+        {
+          "heading": "Appendix A Detailed Related Work",
+          "characters": 6967,
+          "sha256": "7ddbb80b32b833f9e2377817a18caedc674e6b5ed951487bc32e2b1541a5528e"
+        },
+        {
+          "heading": "Appendix G Additional Experiment Results",
+          "characters": 5734,
+          "sha256": "097e76ac30f2a760d2983a361a827973f70787f589f920a2f638e62ef157c409"
+        },
+        {
+          "heading": "G.1 Addressing Failures and Enhancing\nGeospatial Reasoning in LLMs",
+          "characters": 3162,
+          "sha256": "365411e16ca823ca34060d0e7635cf21c27a017db50229831a016920dc9bf9cb"
+        }
+      ]
+    },
+    "2412.14428": {
+      "arxiv": "2412.14428",
+      "title": "WildSAT: Learning Satellite Image Representations from Wildlife Observations",
+      "source": "https://arxiv.org/html/2412.14428",
+      "checkedAt": "2026-12-06T16:31:24+00:00",
+      "downloadedPdf": false,
+      "status": "html-reviewed",
+      "resolvedUrl": "https://arxiv.org/html/2412.14428",
+      "sourceSha256": "fdd2633e51f593d415fe3a1ffad1c92f89e85467f8abc876f45d68df93e394cb",
+      "sectionHeadings": [
+        "1 Introduction",
+        "2 Related Work",
+        "3 Method",
+        "3.1 WildSAT",
+        "3.2 Training",
+        "3.3 Implementation Details",
+        "4 Dataset",
+        "5 Experiments",
+        "5.1 Satellite Image Classification and Segmentation",
+        "5.2 Bird Species Encounter Rate Prediction",
+        "5.3 Base Models",
+        "6 Results and Discussion",
+        "6.1 Classification and Segmentation Performance",
+        "6.2 Bird Species Encounter Rate Prediction",
+        "6.3 Zero-shot Image Retrieval",
+        "6.4 Ablations",
+        "6.5 Limitations",
+        "7 Conclusion",
+        "Acknowledgements.",
+        "References",
+        "Appendix A Datasets",
+        "A.1 Training Data Distribution",
+        "A.2 Satellite Image Evaluation Datasets",
+        "Appendix B Additional Implementation Details",
+        "WildSAT Training Details.",
+        "Satellite Image Filtering.",
+        "Multi-spectral Baselines.",
+        "Appendix C Additional Results",
+        "C.1 Satellite Image Classification",
+        "Linear Probing results.",
+        "ImageNet V1 results.",
+        "Multi-spectral results.",
+        "WildSAT outperforms CLIP-based models.",
+        "WildSAT reduces errors on habitat-related classes.",
+        "WildSAT is effective on zero-shot classification of habitat-related classes.",
+        "Satellite image segmentation results.",
+        "C.2 Additional Ablations",
+        "WildSAT improves models by covering model-specific gaps.",
+        "Location encoder ablation.",
+        "Parameter efficient fine-tuning (PEFT) preserves out-of-domain pre-training representations.",
+        "C.3 Zero-shot Retrieval",
+        "Instructions for reporting errors"
+      ],
+      "bibliographyCount": 84,
+      "tableCount": 13,
+      "figureCount": 8,
+      "primaryReferencesMatchedToIndexedGraph": [
+        {
+          "targetOpenAlexId": "https://openalex.org/W4390874514",
+          "targetTitle": "SatlasPretrain: A Large-Scale Dataset for Remote Sensing Image Understanding",
+          "bibliographyAnchor": "bib.bib5",
+          "source": "https://arxiv.org/html/2412.14428#bib.bib5",
+          "checkedAt": "2026-12-06T16:31:24+00:00",
+          "referenceTextSha256": "11e19c428490ef3b7ff0d08f98a3235aafe736c2db7fb29b4580b91ec11221e6",
+          "method": "Exact normalized full title found in rendered arXiv bibliography; author/year/location identity remains separately curated."
+        },
+        {
+          "targetOpenAlexId": "https://openalex.org/W3010977521",
+          "targetTitle": "Geo-Aware Networks for Fine-Grained Recognition",
+          "bibliographyAnchor": "bib.bib10",
+          "source": "https://arxiv.org/html/2412.14428#bib.bib10",
+          "checkedAt": "2026-12-06T16:31:24+00:00",
+          "referenceTextSha256": "30bcc031bc155365a774f8bd25997d5f6da274bbb480ef4737dd7dcdcfb731da",
+          "method": "Exact normalized full title found in rendered arXiv bibliography; author/year/location identity remains separately curated."
+        },
+        {
+          "targetOpenAlexId": "https://openalex.org/W7133201458",
+          "targetTitle": "SatMAE: Pre-Training Transformers for Temporal and Multi-Spectral Satellite Imagery",
+          "bibliographyAnchor": "bib.bib13",
+          "source": "https://arxiv.org/html/2412.14428#bib.bib13",
+          "checkedAt": "2026-12-06T16:31:24+00:00",
+          "referenceTextSha256": "2908e16a9aa8755bec6886cddb42c54e638d550ce8239744c4d0dd8485f3708e",
+          "method": "Exact normalized full title found in rendered arXiv bibliography; author/year/location identity remains separately curated."
+        },
+        {
+          "targetOpenAlexId": "https://openalex.org/W2108598243",
+          "targetTitle": "ImageNet: A large-scale hierarchical image database",
+          "bibliographyAnchor": "bib.bib14",
+          "source": "https://arxiv.org/html/2412.14428#bib.bib14",
+          "checkedAt": "2026-12-06T16:31:24+00:00",
+          "referenceTextSha256": "a136139a47655621b5f4038a0b1558901f78778aeeb5359474220b6858286c1d",
+          "method": "Exact normalized full title found in rendered arXiv bibliography; author/year/location identity remains separately curated."
+        },
+        {
+          "targetOpenAlexId": "https://openalex.org/W3094502228",
+          "targetTitle": "An Image is Worth 16x16 Words: Transformers for Image Recognition at Scale",
+          "bibliographyAnchor": "bib.bib17",
+          "source": "https://arxiv.org/html/2412.14428#bib.bib17",
+          "checkedAt": "2026-12-06T16:31:24+00:00",
+          "referenceTextSha256": "b544360dc814e2718a4789b018eb343c79ac1f29764c898c5aeea02264367ac4",
+          "method": "Exact normalized full title found in rendered arXiv bibliography; author/year/location identity remains separately curated."
+        },
+        {
+          "targetOpenAlexId": "https://openalex.org/W3119786062",
+          "targetTitle": "An Image is Worth 16x16 Words: Transformers for Image Recognition at Scale",
+          "bibliographyAnchor": "bib.bib17",
+          "source": "https://arxiv.org/html/2412.14428#bib.bib17",
+          "checkedAt": "2026-12-06T16:31:24+00:00",
+          "referenceTextSha256": "b544360dc814e2718a4789b018eb343c79ac1f29764c898c5aeea02264367ac4",
+          "method": "Exact normalized full title found in rendered arXiv bibliography; author/year/location identity remains separately curated."
+        },
+        {
+          "targetOpenAlexId": "https://openalex.org/W2194775991",
+          "targetTitle": "Deep Residual Learning for Image Recognition",
+          "bibliographyAnchor": "bib.bib26",
+          "source": "https://arxiv.org/html/2412.14428#bib.bib26",
+          "checkedAt": "2026-12-06T16:31:24+00:00",
+          "referenceTextSha256": "1ce5c06fb0d5cfe4706f0b8a92639b8f2a7ff1df3f23d53bd7179a21da692373",
+          "method": "Exact normalized full title found in rendered arXiv bibliography; author/year/location identity remains separately curated."
+        },
+        {
+          "targetOpenAlexId": "https://openalex.org/W2949650786",
+          "targetTitle": "Deep Residual Learning for Image Recognition",
+          "bibliographyAnchor": "bib.bib26",
+          "source": "https://arxiv.org/html/2412.14428#bib.bib26",
+          "checkedAt": "2026-12-06T16:31:24+00:00",
+          "referenceTextSha256": "1ce5c06fb0d5cfe4706f0b8a92639b8f2a7ff1df3f23d53bd7179a21da692373",
+          "method": "Exact normalized full title found in rendered arXiv bibliography; author/year/location identity remains separately curated."
+        },
+        {
+          "targetOpenAlexId": "https://openalex.org/W4409368417",
+          "targetTitle": "SatCLIP: Global, General-Purpose Location Embeddings with Satellite Imagery",
+          "bibliographyAnchor": "bib.bib35",
+          "source": "https://arxiv.org/html/2412.14428#bib.bib35",
+          "checkedAt": "2026-12-06T16:31:24+00:00",
+          "referenceTextSha256": "cd5fc2da22e8293b346e5791901f90d50c9801972c80fc8c87163d3f4cc7485a",
+          "method": "Exact normalized full title found in rendered arXiv bibliography; author/year/location identity remains separately curated."
+        },
+        {
+          "targetOpenAlexId": "https://openalex.org/W2604086375",
+          "targetTitle": "Deep Learning Classification of Land Cover and Crop Types Using Remote Sensing Data",
+          "bibliographyAnchor": "bib.bib37",
+          "source": "https://arxiv.org/html/2412.14428#bib.bib37",
+          "checkedAt": "2026-12-06T16:31:24+00:00",
+          "referenceTextSha256": "44083654f61d26f2aedcd7c16ddd906e8e3bc5c9a7dd44e0261266abd4886c7c",
+          "method": "Exact normalized full title found in rendered arXiv bibliography; author/year/location identity remains separately curated."
+        },
+        {
+          "targetOpenAlexId": "https://openalex.org/W4387141420",
+          "targetTitle": "A high-resolution canopy height model of the Earth",
+          "bibliographyAnchor": "bib.bib39",
+          "source": "https://arxiv.org/html/2412.14428#bib.bib39",
+          "checkedAt": "2026-12-06T16:31:24+00:00",
+          "referenceTextSha256": "9c061b4936680655646548b393fad2580c9026640171200887c47d6f8d5e3a3e",
+          "method": "Exact normalized full title found in rendered arXiv bibliography; author/year/location identity remains separately curated."
+        },
+        {
+          "targetOpenAlexId": "https://openalex.org/W2950121050",
+          "targetTitle": "Presence-Only Geographical Priors for Fine-Grained Image Classification",
+          "bibliographyAnchor": "bib.bib44",
+          "source": "https://arxiv.org/html/2412.14428#bib.bib44",
+          "checkedAt": "2026-12-06T16:31:24+00:00",
+          "referenceTextSha256": "49554d3c452b39debd17e36310a9a13c5ca0a65eff6a9db824bda7ecf1014aa0",
+          "method": "Exact normalized full title found in rendered arXiv bibliography; author/year/location identity remains separately curated."
+        },
+        {
+          "targetOpenAlexId": "https://openalex.org/W4367859967",
+          "targetTitle": "CSP: Self-Supervised Contrastive Spatial Pre-Training for Geospatial-Visual Representations",
+          "bibliographyAnchor": "bib.bib45",
+          "source": "https://arxiv.org/html/2412.14428#bib.bib45",
+          "checkedAt": "2026-12-06T16:31:24+00:00",
+          "referenceTextSha256": "445ae63b9c0e7c1460fbfbff1f068681295121a6a376fb5139f0e7d1e7a2c665",
+          "method": "Exact normalized full title found in rendered arXiv bibliography; author/year/location identity remains separately curated."
+        },
+        {
+          "targetOpenAlexId": "https://openalex.org/W3144483443",
+          "targetTitle": "Seasonal Contrast: Unsupervised Pre-Training from Uncurated Remote Sensing Data",
+          "bibliographyAnchor": "bib.bib48",
+          "source": "https://arxiv.org/html/2412.14428#bib.bib48",
+          "checkedAt": "2026-12-06T16:31:24+00:00",
+          "referenceTextSha256": "1cc0d7d8cd77c8f31aded4feb4d6902ae3bf1d93674a7ecc80931f3bb0b97378",
+          "method": "Exact normalized full title found in rendered arXiv bibliography; author/year/location identity remains separately curated."
+        },
+        {
+          "targetOpenAlexId": "https://openalex.org/W4297808394",
+          "targetTitle": "Representation Learning with Contrastive Predictive Coding",
+          "bibliographyAnchor": "bib.bib55",
+          "source": "https://arxiv.org/html/2412.14428#bib.bib55",
+          "checkedAt": "2026-12-06T16:31:24+00:00",
+          "referenceTextSha256": "319d517072c19df4d3dc3b0c66ee232921256efdd369a45f32e0f0e332900541",
+          "method": "Exact normalized full title found in rendered arXiv bibliography; author/year/location identity remains separately curated."
+        },
+        {
+          "targetOpenAlexId": "https://openalex.org/W3135367836",
+          "targetTitle": "Learning Transferable Visual Models From Natural Language Supervision",
+          "bibliographyAnchor": "bib.bib59",
+          "source": "https://arxiv.org/html/2412.14428#bib.bib59",
+          "checkedAt": "2026-12-06T16:31:24+00:00",
+          "referenceTextSha256": "c2e08a5058c1f27347d2cf3b1f264f77f004d615322ce8ea68155b5b8b16472f",
+          "method": "Exact normalized full title found in rendered arXiv bibliography; author/year/location identity remains separately curated."
+        },
+        {
+          "targetOpenAlexId": "https://openalex.org/W2986943971",
+          "targetTitle": "Bigearthnet: A Large-Scale Benchmark Archive for Remote Sensing Image Understanding",
+          "bibliographyAnchor": "bib.bib65",
+          "source": "https://arxiv.org/html/2412.14428#bib.bib65",
+          "checkedAt": "2026-12-06T16:31:24+00:00",
+          "referenceTextSha256": "8ee162ebc9ea59e7f9e145874dc8fef51343d471dc7ebb50dd15316ecfde0bcb",
+          "method": "Exact normalized full title found in rendered arXiv bibliography; author/year/location identity remains separately curated."
+        },
+        {
+          "targetOpenAlexId": "https://openalex.org/W2797977484",
+          "targetTitle": "The iNaturalist Species Classification and Detection Dataset",
+          "bibliographyAnchor": "bib.bib71",
+          "source": "https://arxiv.org/html/2412.14428#bib.bib71",
+          "checkedAt": "2026-12-06T16:31:24+00:00",
+          "referenceTextSha256": "1badaf66f1891a07221f7bf04b3a95be4ea1ebe8e150e1367090f4c3532de8cb",
+          "method": "Exact normalized full title found in rendered arXiv bibliography; author/year/location identity remains separately curated."
+        },
+        {
+          "targetOpenAlexId": "https://openalex.org/W1980038761",
+          "targetTitle": "Bag-of-visual-words and spatial extensions for land-use classification",
+          "bibliographyAnchor": "bib.bib78",
+          "source": "https://arxiv.org/html/2412.14428#bib.bib78",
+          "checkedAt": "2026-12-06T16:31:24+00:00",
+          "referenceTextSha256": "60ec7c98653821ec5853c15b4f4af12c822a68b09c33d87095011f355ed2d33c",
+          "method": "Exact normalized full title found in rendered arXiv bibliography; author/year/location identity remains separately curated."
+        }
+      ],
+      "reviewedSectionEvidence": [
+        {
+          "heading": "2 Related Work",
+          "characters": 4563,
+          "sha256": "93616762deb770b815e780916190b1df871f74446a4d92ed901fc16126e6b06a"
+        },
+        {
+          "heading": "5 Experiments",
+          "characters": 4287,
+          "sha256": "318439d9af568a5f3fdecca2611ca75f412c0039790a464f809cae599e449157"
+        },
+        {
+          "heading": "WildSAT reduces errors on habitat-related classes.",
+          "characters": 894,
+          "sha256": "d26dc5b22ef0988560b77f4115796e60068e3c54b9bcf1473488b52b1021a3c0"
+        },
+        {
+          "heading": "WildSAT is effective on zero-shot classification of habitat-related classes.",
+          "characters": 524,
+          "sha256": "36499095957e0249b706e1e46323c005e24abfaded12c8c8b4c7882c44b91d81"
+        },
+        {
+          "heading": "Parameter efficient fine-tuning (PEFT) preserves out-of-domain pre-training representations.",
+          "characters": 1256,
+          "sha256": "c27a1e29f1ff7459c099851e08a3a34f1eaa9f4e901d33f81356d8bd8ab6ab81"
+        }
+      ]
+    },
+    "2310.14478": {
+      "arxiv": "2310.14478",
+      "title": "GeoLM: Empowering Language Models for Geospatially Grounded Language Understanding",
+      "source": "https://arxiv.org/html/2310.14478",
+      "checkedAt": "2026-12-06T16:31:27+00:00",
+      "downloadedPdf": false,
+      "status": "html-reviewed",
+      "resolvedUrl": "https://arxiv.org/html/2310.14478",
+      "sourceSha256": "65b0c1a14ed2daf3d49db1349d7c1e6abf9b8bd01f1a065ee7388fca6917beaa",
+      "sectionHeadings": [
+        "1 Introduction",
+        "2 GeoLM",
+        "2.1 Representing Linguistic and Geospatial Context",
+        "2.2 Pretraining Corpora",
+        "2.3 Pretraining Tasks",
+        "2.4 Downstream Tasks",
+        "3 Experiments",
+        "3.1 Toponym Recognition",
+        "3.2 Toponym Linking",
+        "3.3 Geo-entity Typing",
+        "3.4 Geospatial Relation Extraction",
+        "3.5 Ablation Study",
+        "4 Related Work",
+        "5 Conclusion",
+        "Limitations",
+        "Ethics Statement",
+        "Acknowledgements",
+        "References",
+        "Appendix A Distribution of Geo-entities",
+        "Appendix B Comparison with Other Methods",
+        "Appendix C Trie",
+        "Appendix D GPT-3.5 Prompt",
+        "Instructions for reporting errors"
+      ],
+      "bibliographyCount": 53,
+      "tableCount": 7,
+      "figureCount": 6,
+      "primaryReferencesMatchedToIndexedGraph": [
+        {
+          "targetOpenAlexId": "https://openalex.org/W2963341956",
+          "targetTitle": "BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding",
+          "bibliographyAnchor": "bib.bib9",
+          "source": "https://arxiv.org/html/2310.14478#bib.bib9",
+          "checkedAt": "2026-12-06T16:31:27+00:00",
+          "referenceTextSha256": "9ffbeaebd1ddc9aa320fb3df117167db87c7badd6d50058ec61660b18496f1bc",
+          "method": "Exact normalized full title found in rendered arXiv bibliography; author/year/location identity remains separately curated."
+        },
+        {
+          "targetOpenAlexId": "https://openalex.org/W2896457183",
+          "targetTitle": "BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding",
+          "bibliographyAnchor": "bib.bib9",
+          "source": "https://arxiv.org/html/2310.14478#bib.bib9",
+          "checkedAt": "2026-12-06T16:31:27+00:00",
+          "referenceTextSha256": "9ffbeaebd1ddc9aa320fb3df117167db87c7badd6d50058ec61660b18496f1bc",
+          "method": "Exact normalized full title found in rendered arXiv bibliography; author/year/location identity remains separately curated."
+        },
+        {
+          "targetOpenAlexId": "https://openalex.org/W3156636935",
+          "targetTitle": "SimCSE: Simple Contrastive Learning of Sentence Embeddings",
+          "bibliographyAnchor": "bib.bib12",
+          "source": "https://arxiv.org/html/2310.14478#bib.bib12",
+          "checkedAt": "2026-12-06T16:31:27+00:00",
+          "referenceTextSha256": "00d84171bb9a64c42c740b3f1111c1b8effac0511ebd5a98a286cdb44dd40253",
+          "method": "Exact normalized full title found in rendered arXiv bibliography; author/year/location identity remains separately curated."
+        },
+        {
+          "targetOpenAlexId": "https://openalex.org/W3126337491",
+          "targetTitle": "Scaling Up Visual and Vision-Language Representation Learning With Noisy Text Supervision",
+          "bibliographyAnchor": "bib.bib26",
+          "source": "https://arxiv.org/html/2310.14478#bib.bib26",
+          "checkedAt": "2026-12-06T16:31:27+00:00",
+          "referenceTextSha256": "fd540182469a74009e058ce05031290e30cc380f942c9362e72dac794f6d5501",
+          "method": "Exact normalized full title found in rendered arXiv bibliography; author/year/location identity remains separately curated."
+        },
+        {
+          "targetOpenAlexId": "https://openalex.org/W2965373594",
+          "targetTitle": "RoBERTa: A Robustly Optimized BERT Pretraining Approach",
+          "bibliographyAnchor": "bib.bib34",
+          "source": "https://arxiv.org/html/2310.14478#bib.bib34",
+          "checkedAt": "2026-12-06T16:31:27+00:00",
+          "referenceTextSha256": "b040593cdbbfc8d7d8bd85cc9ea9052a73354649fc477ee33c4930c48bfcd553",
+          "method": "Exact normalized full title found in rendered arXiv bibliography; author/year/location identity remains separately curated."
+        },
+        {
+          "targetOpenAlexId": "https://openalex.org/W4297808394",
+          "targetTitle": "Representation Learning with Contrastive Predictive Coding",
+          "bibliographyAnchor": "bib.bib37",
+          "source": "https://arxiv.org/html/2310.14478#bib.bib37",
+          "checkedAt": "2026-12-06T16:31:27+00:00",
+          "referenceTextSha256": "c383e1b83c469937bb89d5e3608a1d5970f5890ad198921a783301dfcb2a183a",
+          "method": "Exact normalized full title found in rendered arXiv bibliography; author/year/location identity remains separately curated."
+        },
+        {
+          "targetOpenAlexId": "https://openalex.org/W3135367836",
+          "targetTitle": "Learning Transferable Visual Models From Natural Language Supervision",
+          "bibliographyAnchor": "bib.bib38",
+          "source": "https://arxiv.org/html/2310.14478#bib.bib38",
+          "checkedAt": "2026-12-06T16:31:27+00:00",
+          "referenceTextSha256": "9b1ff9537dcfc1393501fa9dcb5abd7cadef6694c4c7914ee9184a9cc7a48ecb",
+          "method": "Exact normalized full title found in rendered arXiv bibliography; author/year/location identity remains separately curated."
+        }
+      ],
+      "reviewedSectionEvidence": [
+        {
+          "heading": "2.1 Representing Linguistic and Geospatial Context",
+          "characters": 3370,
+          "sha256": "931ffd9a71d760a3b66db54c356c0d77ebf3a7d51616f3bc85ace6e290b04724"
+        },
+        {
+          "heading": "3 Experiments",
+          "characters": 11566,
+          "sha256": "17c7f34e8f35053c8113b3958d0e0bde763072e4a75de68aafa8f1d805cdc2bc"
+        },
+        {
+          "heading": "3.4 Geospatial Relation Extraction",
+          "characters": 1329,
+          "sha256": "dfb42c7a3f9f30cfee77abf9df6008e3448a60e6ed9c7a2359d5000bf48798a7"
+        },
+        {
+          "heading": "4 Related Work",
+          "characters": 3324,
+          "sha256": "0a7ac25cb693c23ad5cf3f9a8df13e5738c76d85b32642cbfc57653e05e196df"
+        }
+      ]
+    }
+  },
+  "updatedAt": "2026-12-06T16:31:27+00:00"
+}

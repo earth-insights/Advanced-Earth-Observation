@@ -162,6 +162,7 @@ See [Earth observation embeddings](embeddings.md) for TESSERA, VLM2GeoVec, Geo-E
 
 ## Ocean and Ecological Foundation Models
 
+- WildSAT: Learning Satellite Image Representations from Wildlife Observations. ICCV'2025. [[Paper](https://www.alphaxiv.org/abs/2412.14428)]
 - OceanMAE: A Foundation Model for Ocean Remote Sensing. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2604.08171)]
 - FLORO: A Multimodal Geospatial Foundation Model for Ecological Remote Sensing Across Sensors and Scales. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2605.28174)]
 

@@ -23,6 +23,7 @@ See also [agent evaluation](benchmarks.md#open-vocabulary-and-agent-evaluation).
 - REMSA: Foundation Model Selection for Remote Sensing via a Constraint-Aware Agent. arXiv'2025. [[Paper](https://www.alphaxiv.org/abs/2511.17442) | [Project](https://github.com/be-chen/REMSA)]
 - VICoT-Agent: A Vision-Interleaved Chain-of-Thought Framework for Interpretable Multimodal Reasoning and Scalable Remote Sensing Analysis. arXiv'2025. [[Paper](https://www.alphaxiv.org/abs/2511.20085)]
 - CangLing-KnowFlow: A Unified Knowledge-and-Flow-fused Agent for Comprehensive Remote Sensing Applications. arXiv'2025. [[Paper](https://www.alphaxiv.org/abs/2512.15231)]
+- Spatial-RAG: Spatial Retrieval Augmented Generation for Real-World Geospatial Reasoning Questions. Findings of ACL'2026. [[Paper](https://www.alphaxiv.org/abs/2502.18470)]
 - Earth-Agent: Unlocking the Full Landscape of Earth Observation with Agents. ICLR'2026. [[Paper](https://www.alphaxiv.org/abs/2509.23141) | [Code](https://github.com/opendatalab/Earth-Agent)]
 - IC-EO: Interpretable Code-based assistant for Earth Observation. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2602.00117)]
 - OpenEarthAgent: A Unified Framework for Tool-Augmented Geospatial Agents. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2602.17665) | [Project](https://github.com/mbzuai-oryx/OpenEarthAgent)]
@@ -42,6 +43,7 @@ See also [agent evaluation](benchmarks.md#open-vocabulary-and-agent-evaluation).
 
 ## Learning and Self-Evolution
 
+- RSMeM: Knowledge-Enhanced Memory Evolution for Remote Sensing Agents with Systematic Evaluation. ACL'2026. [[Paper](https://www.alphaxiv.org/abs/2607.24772)]
 - GeoForge: Non-Parametric Self-Evolving Agents for Earth-Observation Reasoning. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2608.10494)]
 - SimCRAFT: Distilling Remote Sensing Agents via Synthetic Trajectories and Contextual Retrieval-Augmented Fine-Tuning. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2608.30277)]
 - RingMoClaw: An Experience-Inspired Multi-Agent Framework for Self-Evolving Research in Remote Sensing. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2609.00814)]

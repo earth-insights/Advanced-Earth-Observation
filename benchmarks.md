@@ -53,3 +53,4 @@ Related model-specific evaluations are also listed under [vision-language models
 ## Geographic Knowledge and Bias Evaluation
 
 - Large Language Models are Geographically Biased. ICML'2024. [[Paper](https://www.alphaxiv.org/abs/2402.02680)]
+- MapEval: A Map-Based Evaluation of Geo-Spatial Reasoning in Foundation Models. ICML'2025. [[Paper](https://www.alphaxiv.org/abs/2501.00316)]

@@ -120,35 +120,37 @@
     "Resolve RobSense, EcoMapper, Mission Critical and PhySwin identities via author/OpenReview/alphaXiv exact-title search; do not mistake failed searches for absence."
   ],
   "lastBatch": {
-    "checkedAt": "2026-12-06T16:20:02+00:00",
+    "checkedAt": "2026-12-06T16:42:36+00:00",
     "addedPaperIds": [
-      "arxiv-2502.17066",
-      "arxiv-2408.14806",
-      "arxiv-2310.06213",
-      "arxiv-2310.06743",
-      "arxiv-2411.05420",
-      "arxiv-2402.02680",
-      "arxiv-2505.13731"
+      "arxiv-2501.00316",
+      "arxiv-2310.14478",
+      "arxiv-2412.13047",
+      "arxiv-2412.14428",
+      "arxiv-2509.16970",
+      "arxiv-2506.00600",
+      "arxiv-2601.17673",
+      "arxiv-2607.24772",
+      "arxiv-2502.18470"
     ],
-    "papersAfter": 535,
+    "papersAfter": 544,
     "publicationVerification": "pending",
     "validation": {
-      "tests": 42,
+      "tests": 45,
       "testsState": "passed",
-      "papers": 535,
-      "memberships": 568,
+      "papers": 544,
+      "memberships": 581,
       "topics": 21,
       "buildWarnings": 0,
       "diffCheck": "passed"
     }
   },
-  "lastUpdatedAt": "2026-12-06T16:21:05+00:00",
+  "lastUpdatedAt": "2026-12-06T16:45:13+00:00",
   "coverageSummary": {
-    "checkedAt": "2026-12-06T16:21:05+00:00",
-    "officialTitleIndexesScanned": 40,
-    "parsedTitleCount": 98157,
-    "candidateCount": 2266,
-    "coverageLevel": "Title screening plus three first-page abstract-aware arXiv queries and recorded citation expansions; semantic and candidate review remains incomplete."
+    "checkedAt": "2026-12-06T16:45:13+00:00",
+    "officialTitleIndexesScanned": 43,
+    "parsedTitleCount": 116761,
+    "candidateCount": 2967,
+    "coverageLevel": "Official title screening; six abstract-aware arXiv result pages; partial AAAI issue scans; recorded citation expansions and five primary-HTML bibliography checks. Candidate and semantic review remains incomplete."
   },
   "completedBatches": [
     {
@@ -180,6 +182,44 @@
         "testsState": "passed",
         "papers": 528,
         "memberships": 559,
+        "topics": 21,
+        "buildWarnings": 0,
+        "diffCheck": "passed"
+      }
+    },
+    {
+      "checkedAt": "2026-12-06T16:20:02+00:00",
+      "addedPaperIds": [
+        "arxiv-2502.17066",
+        "arxiv-2408.14806",
+        "arxiv-2310.06213",
+        "arxiv-2310.06743",
+        "arxiv-2411.05420",
+        "arxiv-2402.02680",
+        "arxiv-2505.13731"
+      ],
+      "papersAfter": 535,
+      "publicationVerification": {
+        "state": "verified",
+        "receipt": {
+          "checkedAt": "2026-12-06T16:22:29.202871+00:00",
+          "sha": "5181372884d5326bf6d274456345af0200ee47e9",
+          "papers": 535,
+          "alphaXivGuides": 517,
+          "newGuidesVerified": 7,
+          "publicCatalogMatchesLocal": true,
+          "responseCacheFiles": 0
+        },
+        "workflowRun": 47672525691,
+        "workflowConclusion": "success",
+        "completeStaticHtmlMatchesLocal": true,
+        "browserQa": "Rendered Earth System Modeling icon and filter verified; no undefined text or label overlap."
+      },
+      "validation": {
+        "tests": 42,
+        "testsState": "passed",
+        "papers": 535,
+        "memberships": 568,
         "topics": 21,
         "buildWarnings": 0,
         "diffCheck": "passed"

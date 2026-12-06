@@ -14811,6 +14811,287 @@
       "alphaXivUrl": "https://www.alphaxiv.org/abs/2505.13731",
       "alphaXivVerifiedAt": "2026-12-06",
       "authorSource": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/19b30d80dbb996efe36fd51a702800b7-Abstract-Conference.html"
+    },
+    "arxiv-2501.00316": {
+      "title": "MapEval: A Map-Based Evaluation of Geo-Spatial Reasoning in Foundation Models",
+      "arxiv": "2501.00316",
+      "arxivVersion": 2,
+      "year": 2025,
+      "venue": "ICML",
+      "authors": [
+        "Mahir Labib Dihan",
+        "Md Tanvir Hassan",
+        "Md Tanvir Parvez",
+        "Md Hasebul Hasan",
+        "Md Almash Alam",
+        "Muhammad Aamir Cheema",
+        "Mohammed Eunus Ali",
+        "Md Rizwan Parvez"
+      ],
+      "published": "2024-12-31T07:20:32Z",
+      "publicationDate": "2025",
+      "doi": "",
+      "abstract": "Recent advancements in foundation models have improved autonomous tool usage and reasoning, but their capabilities in map-based reasoning remain underexplored. To address this, we introduce MapEval, a benchmark designed to assess foundation models across three distinct tasks - textual, API-based, and visual reasoning - through 700 multiple-choice questions spanning 180 cities and 54 countries, covering spatial relationships, navigation, travel planning, and real-world map interactions. Unlike prior benchmarks that focus on simple location queries, MapEval requires models to handle long-context reasoning, API interactions, and visual map analysis, making it the most comprehensive evaluation framework for geospatial AI. On evaluation of 30 foundation models, including Claude-3.5-Sonnet, GPT-4o, and Gemini-1.5-Pro, none surpass 67% accuracy, with open-source models performing significantly worse and all models lagging over 20% behind human performance. These results expose critical gaps in spatial inference, as models struggle with distances, directions, route planning, and place-specific reasoning, highlighting the need for better geospatial AI to bridge the gap between foundation models and real-world navigation. All the resources are available at: https://mapeval.github.io/.",
+      "abstractSource": "arXiv metadata (CC0)",
+      "metadataSource": "https://arxiv.org/abs/2501.00316",
+      "venueSource": "https://proceedings.mlr.press/v267/dihan25a.html",
+      "identityUrls": [
+        "https://proceedings.mlr.press/v267/dihan25a.html",
+        "https://arxiv.org/abs/2501.00316",
+        "https://www.alphaxiv.org/abs/2501.00316"
+      ],
+      "verifiedAt": "2026-12-06",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2501.00316",
+      "alphaXivVerifiedAt": "2026-12-06",
+      "authorSource": "https://proceedings.mlr.press/v267/dihan25a.html"
+    },
+    "arxiv-2310.14478": {
+      "title": "GeoLM: Empowering Language Models for Geospatially Grounded Language Understanding",
+      "arxiv": "2310.14478",
+      "arxivVersion": 1,
+      "year": 2023,
+      "venue": "EMNLP",
+      "authors": [
+        "Zekun Li",
+        "Wenxuan Zhou",
+        "Yao-Yi Chiang",
+        "Muhao Chen"
+      ],
+      "published": "2023-10-23T01:20:01Z",
+      "publicationDate": "2023",
+      "doi": "",
+      "abstract": "Humans subconsciously engage in geospatial reasoning when reading articles. We recognize place names and their spatial relations in text and mentally associate them with their physical locations on Earth. Although pretrained language models can mimic this cognitive process using linguistic context, they do not utilize valuable geospatial information in large, widely available geographical databases, e.g., OpenStreetMap. This paper introduces GeoLM, a geospatially grounded language model that enhances the understanding of geo-entities in natural language. GeoLM leverages geo-entity mentions as anchors to connect linguistic information in text corpora with geospatial information extracted from geographical databases. GeoLM connects the two types of context through contrastive learning and masked language modeling. It also incorporates a spatial coordinate embedding mechanism to encode distance and direction relations to capture geospatial context. In the experiment, we demonstrate that GeoLM exhibits promising capabilities in supporting toponym recognition, toponym linking, relation extraction, and geo-entity typing, which bridge the gap between natural language processing and geospatial sciences. The code is publicly available at https://github.com/knowledge-computing/geolm.",
+      "abstractSource": "arXiv metadata (CC0)",
+      "metadataSource": "https://arxiv.org/abs/2310.14478",
+      "venueSource": "https://aclanthology.org/2023.emnlp-main.317/",
+      "identityUrls": [
+        "https://aclanthology.org/2023.emnlp-main.317/",
+        "https://arxiv.org/abs/2310.14478",
+        "https://www.alphaxiv.org/abs/2310.14478"
+      ],
+      "verifiedAt": "2026-12-06",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2310.14478",
+      "alphaXivVerifiedAt": "2026-12-06",
+      "conferenceTrack": "Main conference",
+      "authorSource": "https://aclanthology.org/2023.emnlp-main.317/"
+    },
+    "arxiv-2412.13047": {
+      "title": "Gaussian Splatting for Efficient Satellite Image Photogrammetry",
+      "arxiv": "2412.13047",
+      "arxivVersion": 2,
+      "year": 2025,
+      "venue": "CVPR",
+      "authors": [
+        "Luca Savant Aira",
+        "Gabriele Facciolo",
+        "Thibaud Ehret"
+      ],
+      "published": "2024-12-17T16:11:14Z",
+      "publicationDate": "2025",
+      "doi": "",
+      "abstract": "Recently, Gaussian splatting has emerged as a strong alternative to NeRF, demonstrating impressive 3D modeling capabilities while requiring only a fraction of the training and rendering time. In this paper, we show how the standard Gaussian splatting framework can be adapted for remote sensing, retaining its high efficiency. This enables us to achieve state-of-the-art performance in just a few minutes, compared to the day-long optimization required by the best-performing NeRF-based Earth observation methods. The proposed framework incorporates remote-sensing improvements from EO-NeRF, such as radiometric correction and shadow modeling, while introducing novel components, including sparsity, view consistency, and opacity regularizations.",
+      "abstractSource": "arXiv metadata (CC0)",
+      "metadataSource": "https://arxiv.org/abs/2412.13047",
+      "venueSource": "https://openaccess.thecvf.com/content/CVPR2025/html/Aira_Gaussian_Splatting_for_Efficient_Satellite_Image_Photogrammetry_CVPR_2025_paper.html",
+      "identityUrls": [
+        "https://openaccess.thecvf.com/content/CVPR2025/html/Aira_Gaussian_Splatting_for_Efficient_Satellite_Image_Photogrammetry_CVPR_2025_paper.html",
+        "https://arxiv.org/abs/2412.13047",
+        "https://www.alphaxiv.org/abs/2412.13047"
+      ],
+      "verifiedAt": "2026-12-06",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2412.13047",
+      "alphaXivVerifiedAt": "2026-12-06",
+      "authorSource": "https://openaccess.thecvf.com/content/CVPR2025/html/Aira_Gaussian_Splatting_for_Efficient_Satellite_Image_Photogrammetry_CVPR_2025_paper.html"
+    },
+    "arxiv-2412.14428": {
+      "title": "WildSAT: Learning Satellite Image Representations from Wildlife Observations",
+      "arxiv": "2412.14428",
+      "arxivVersion": 2,
+      "year": 2025,
+      "venue": "ICCV",
+      "authors": [
+        "Rangel Daroya",
+        "Elijah Cole",
+        "Oisin Mac Aodha",
+        "Grant Van Horn",
+        "Subhransu Maji"
+      ],
+      "published": "2024-12-19T00:52:25Z",
+      "publicationDate": "2025",
+      "doi": "",
+      "abstract": "Species distributions encode valuable ecological and environmental information, yet their potential for guiding representation learning in remote sensing remains underexplored. We introduce WildSAT, which pairs satellite images with millions of geo-tagged wildlife observations readily-available on citizen science platforms. WildSAT employs a contrastive learning approach that jointly leverages satellite images, species occurrence maps, and textual habitat descriptions to train or fine-tune models. This approach significantly improves performance on diverse satellite image recognition tasks, outperforming both ImageNet-pretrained models and satellite-specific baselines. Additionally, by aligning visual and textual information, WildSAT enables zero-shot retrieval, allowing users to search geographic locations based on textual descriptions. WildSAT surpasses recent cross-modal learning methods, including approaches that align satellite images with ground imagery or wildlife photos, demonstrating the advantages of our approach. Finally, we analyze the impact of key design choices and highlight the broad applicability of WildSAT to remote sensing and biodiversity monitoring.",
+      "abstractSource": "arXiv metadata (CC0)",
+      "metadataSource": "https://arxiv.org/abs/2412.14428",
+      "venueSource": "https://openaccess.thecvf.com/content/ICCV2025/html/Daroya_WildSAT_Learning_Satellite_Image_Representations_from_Wildlife_Observations_ICCV_2025_paper.html",
+      "identityUrls": [
+        "https://openaccess.thecvf.com/content/ICCV2025/html/Daroya_WildSAT_Learning_Satellite_Image_Representations_from_Wildlife_Observations_ICCV_2025_paper.html",
+        "https://arxiv.org/abs/2412.14428",
+        "https://www.alphaxiv.org/abs/2412.14428"
+      ],
+      "verifiedAt": "2026-12-06",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2412.14428",
+      "alphaXivVerifiedAt": "2026-12-06",
+      "authorSource": "https://openaccess.thecvf.com/content/ICCV2025/html/Daroya_WildSAT_Learning_Satellite_Image_Representations_from_Wildlife_Observations_ICCV_2025_paper.html"
+    },
+    "arxiv-2509.16970": {
+      "title": "LLM-Assisted Semantic Guidance for Sparsely Annotated Remote Sensing Object Detection",
+      "arxiv": "2509.16970",
+      "arxivVersion": 1,
+      "year": 2025,
+      "venue": "ICCV",
+      "authors": [
+        "Wei Liao",
+        "Chunyan Xu",
+        "Chenxu Wang",
+        "Zhen Cui"
+      ],
+      "published": "2025-09-21T08:05:43Z",
+      "publicationDate": "2025",
+      "doi": "",
+      "abstract": "Sparse annotation in remote sensing object detection poses significant challenges due to dense object distributions and category imbalances. Although existing Dense Pseudo-Label methods have demonstrated substantial potential in pseudo-labeling tasks, they remain constrained by selection ambiguities and inconsistencies in confidence estimation.In this paper, we introduce an LLM-assisted semantic guidance framework tailored for sparsely annotated remote sensing object detection, exploiting the advanced semantic reasoning capabilities of large language models (LLMs) to distill high-confidence pseudo-labels.By integrating LLM-generated semantic priors, we propose a Class-Aware Dense Pseudo-Label Assignment mechanism that adaptively assigns pseudo-labels for both unlabeled and sparsely labeled data, ensuring robust supervision across varying data distributions. Additionally, we develop an Adaptive Hard-Negative Reweighting Module to stabilize the supervised learning branch by mitigating the influence of confounding background information. Extensive experiments on DOTA and HRSC2016 demonstrate that the proposed method outperforms existing single-stage detector-based frameworks, significantly improving detection performance under sparse annotations.",
+      "abstractSource": "arXiv metadata (CC0)",
+      "metadataSource": "https://arxiv.org/abs/2509.16970",
+      "venueSource": "https://openaccess.thecvf.com/content/ICCV2025/html/Liao_LLM-Assisted_Semantic_Guidance_for_Sparsely_Annotated_Remote_Sensing_Object_Detection_ICCV_2025_paper.html",
+      "identityUrls": [
+        "https://openaccess.thecvf.com/content/ICCV2025/html/Liao_LLM-Assisted_Semantic_Guidance_for_Sparsely_Annotated_Remote_Sensing_Object_Detection_ICCV_2025_paper.html",
+        "https://arxiv.org/abs/2509.16970",
+        "https://www.alphaxiv.org/abs/2509.16970"
+      ],
+      "verifiedAt": "2026-12-06",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2509.16970",
+      "alphaXivVerifiedAt": "2026-12-06",
+      "authorSource": "https://openaccess.thecvf.com/content/ICCV2025/html/Liao_LLM-Assisted_Semantic_Guidance_for_Sparsely_Annotated_Remote_Sensing_Object_Detection_ICCV_2025_paper.html"
+    },
+    "arxiv-2506.00600": {
+      "title": "SatDreamer360: Multiview-Consistent Generation of Ground-Level Scenes from Satellite Imagery",
+      "arxiv": "2506.00600",
+      "arxivVersion": 2,
+      "year": 2026,
+      "venue": "ICLR",
+      "authors": [
+        "Xianghui Ze",
+        "Beiyi Zhu",
+        "Zhenbo Song",
+        "Jianfeng Lu",
+        "Yujiao Shi"
+      ],
+      "published": "2025-05-31T15:15:54Z",
+      "publicationDate": "2026",
+      "doi": "",
+      "abstract": "Generating multiview-consistent $360^\\circ$ ground-level scenes from satellite imagery is a challenging task with broad applications in simulation, autonomous navigation, and digital twin cities. Existing approaches primarily focus on synthesizing individual ground-view panoramas, often relying on auxiliary inputs like height maps or handcrafted projections, and struggle to produce multiview consistent sequences. In this paper, we propose SatDreamer360, a framework that generates geometrically consistent multi-view ground-level panoramas from a single satellite image, given a predefined pose trajectory. To address the large viewpoint discrepancy between ground and satellite images, we adopt a triplane representation to encode scene features and design a ray-based pixel attention mechanism that retrieves view-specific features from the triplane. To maintain multi-frame consistency, we introduce a panoramic epipolar-constrained attention module that aligns features across frames based on known relative poses. To support the evaluation, we introduce {VIGOR++}, a large-scale dataset for generating multi-view ground panoramas from a satellite image, by augmenting the original VIGOR dataset with more ground-view images and their pose annotations. Experiments show that SatDreamer360 outperforms existing methods in both satellite-to-ground alignment and multiview consistency.",
+      "abstractSource": "arXiv metadata (CC0)",
+      "metadataSource": "https://arxiv.org/abs/2506.00600",
+      "venueSource": "https://iclr.cc/virtual/2026/poster/10006703",
+      "identityUrls": [
+        "https://iclr.cc/virtual/2026/poster/10006703",
+        "https://arxiv.org/abs/2506.00600",
+        "https://www.alphaxiv.org/abs/2506.00600"
+      ],
+      "verifiedAt": "2026-12-06",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2506.00600",
+      "alphaXivVerifiedAt": "2026-12-06",
+      "conferenceTrack": "Main conference"
+    },
+    "arxiv-2601.17673": {
+      "title": "Uni-RS: A Spatially Faithful Unified Understanding and Generation Model for Remote Sensing",
+      "arxiv": "2601.17673",
+      "arxivVersion": 2,
+      "year": 2026,
+      "venue": "IJCAI",
+      "authors": [
+        "Weiyu Zhang",
+        "Yuan Hu",
+        "Yong Li",
+        "Yu Liu"
+      ],
+      "published": "2026-01-25T03:22:26Z",
+      "publicationDate": "2026",
+      "doi": "10.24963/ijcai.2026/231",
+      "abstract": "Unified remote sensing multimodal models exhibit a pronounced spatial reversal curse: Although they can accurately recognize and describe object locations in images, they often fail to faithfully execute the same spatial relations during text-to-image generation, where such relations constitute core semantic information in remote sensing. Motivated by this observation, we propose Uni-RS, the first unified multimodal model tailored for remote sensing, to explicitly address the spatial asymmetry between understanding and generation. Specifically, we first introduce explicit Spatial-Layout Planning to transform textual instructions into spatial layout plans, decoupling geometric planning from visual synthesis. We then impose Spatial-Aware Query Supervision to bias learnable queries toward spatial relations explicitly specified in the instruction. Finally, we develop Image-Caption Spatial Layout Variation to expose the model to systematic geometry-consistent spatial transformations. Extensive experiments across multiple benchmarks show that our approach substantially improves spatial faithfulness in text-to-image generation, while maintaining strong performance on multimodal understanding tasks like image captioning, visual grounding, and VQA tasks.",
+      "abstractSource": "arXiv metadata (CC0)",
+      "metadataSource": "https://arxiv.org/abs/2601.17673",
+      "venueSource": "https://ijcai.org/proceedings/2026/231",
+      "identityUrls": [
+        "https://ijcai.org/proceedings/2026/231",
+        "https://arxiv.org/abs/2601.17673",
+        "https://www.alphaxiv.org/abs/2601.17673"
+      ],
+      "verifiedAt": "2026-12-06",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2601.17673",
+      "alphaXivVerifiedAt": "2026-12-06",
+      "conferenceTrack": "Main Track",
+      "authorSource": "https://ijcai.org/proceedings/2026/231"
+    },
+    "arxiv-2607.24772": {
+      "title": "RSMeM: Knowledge-Enhanced Memory Evolution for Remote Sensing Agents with Systematic Evaluation",
+      "arxiv": "2607.24772",
+      "arxivVersion": 2,
+      "year": 2026,
+      "venue": "ACL",
+      "authors": [
+        "Bingxian Wu",
+        "Yu Zhang",
+        "Zonghao Guo",
+        "Tang Liu",
+        "Chen Qian",
+        "Yuxiang Lu",
+        "Xingbo Du",
+        "Yanghao Li",
+        "Yidan Zhang",
+        "Chi Chen",
+        "Ling Yao",
+        "Chenghu Zhou",
+        "Maosong Sun (孙茂松)"
+      ],
+      "published": "2026-06-11T04:23:18Z",
+      "publicationDate": "2026",
+      "doi": "",
+      "abstract": "Geoscience research requires complex analysis and domain expertise, with remote sensing (RS) observations as a key foundation. However, existing RS agents built on general-purpose LLMs remain largely domain-agnostic, resulting in brittle and error-prone workflows. Moreover, these failures are seldom consolidated into a reusable experience for subsequent analyses. To address this issue, we introduce RSMeM, a knowledge-enhanced memory evolution mechanism that bootstraps RS agents with pre-distilled domain knowledge and iteratively integrates online experience for robust multi-step tool execution. RSMeM is composed of two components: (i) Hierarchical Knowledge Grounding, which performs taxonomy-aware retrieval over a hierarchical domain corpus to guide planning and tool selection; and (ii) Failure-Aware Experience Refinement, which distills failure-annotated tool-use traces into reusable constraints for next-round tool execution. By iteratively employing these two processes, RS agents can evolve to absorb task-level domain knowledge and effectively translate it into instance-level execution experience. Extensive experiments on EarthBench demonstrate that RSMeM consistently improves tool-use performance and end-to-end answer across a diverse set of LLM backbones. Notably, RSMeM achieves a 6% accuracy improvement on DeepSeek-V3.2 with less than 1% additional experience tokens, demonstrating the strong knowledge density of our distilled experience.",
+      "abstractSource": "arXiv metadata (CC0)",
+      "metadataSource": "https://arxiv.org/abs/2607.24772",
+      "venueSource": "https://aclanthology.org/2026.acl-long.1519/",
+      "identityUrls": [
+        "https://aclanthology.org/2026.acl-long.1519/",
+        "https://arxiv.org/abs/2607.24772",
+        "https://www.alphaxiv.org/abs/2607.24772"
+      ],
+      "verifiedAt": "2026-12-06",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2607.24772",
+      "alphaXivVerifiedAt": "2026-12-06",
+      "conferenceTrack": "Main conference",
+      "authorSource": "https://aclanthology.org/2026.acl-long.1519/"
+    },
+    "arxiv-2502.18470": {
+      "title": "Spatial-RAG: Spatial Retrieval Augmented Generation for Real-World Geospatial Reasoning Questions",
+      "arxiv": "2502.18470",
+      "arxivVersion": 5,
+      "year": 2026,
+      "venue": "Findings of ACL",
+      "authors": [
+        "Dazhou Yu",
+        "Riyang Bao",
+        "Ruiyu Ning",
+        "Jinghong Peng",
+        "Gengchen Mai",
+        "Liang Zhao"
+      ],
+      "published": "2025-02-04T01:30:06Z",
+      "publicationDate": "2026",
+      "doi": "",
+      "abstract": "Answering real-world geospatial questions--such as finding restaurants along a travel route or amenities near a landmark--requires reasoning over both geographic relationships and semantic user intent. However, existing large language models (LLMs) lack spatial computing capabilities and access to up-to-date, ubiquitous real-world geospatial data, while traditional geospatial systems fall short in interpreting natural language. To bridge this gap, we introduce Spatial-RAG, a Retrieval-Augmented Generation (RAG) framework designed for geospatial question answering. Spatial-RAG integrates structured spatial databases with LLMs via a hybrid spatial retriever that combines sparse spatial filtering and dense semantic matching. It formulates the answering process as a multi-objective optimization over spatial and semantic relevance, identifying Pareto-optimal candidates and dynamically selecting the best response based on user intent. Experiments across multiple tourism and map-based QA datasets show that Spatial-RAG significantly improves accuracy, precision, and ranking performance over strong baselines.",
+      "abstractSource": "arXiv metadata (CC0)",
+      "metadataSource": "https://arxiv.org/abs/2502.18470",
+      "venueSource": "https://aclanthology.org/2026.findings-acl.539/",
+      "identityUrls": [
+        "https://aclanthology.org/2026.findings-acl.539/",
+        "https://arxiv.org/abs/2502.18470",
+        "https://www.alphaxiv.org/abs/2502.18470"
+      ],
+      "verifiedAt": "2026-12-06",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2502.18470",
+      "alphaXivVerifiedAt": "2026-12-06",
+      "conferenceTrack": "Findings",
+      "authorSource": "https://aclanthology.org/2026.findings-acl.539/"
     }
   }
 }

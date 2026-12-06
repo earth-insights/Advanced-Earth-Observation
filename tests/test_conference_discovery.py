@@ -55,6 +55,25 @@ class DiscoveryIndexTests(unittest.TestCase):
         self.assertEqual(len(papers), 1)
         self.assertIn('requires review', papers[0]['track'])
 
+    def test_downloads_reject_wrong_host_and_edition(self):
+        html = '<title>Downloads</title><h2>Downloads 2026</h2><a class="Poster" href="/virtual/2026/poster/2">Geo Model</a>'
+        with self.assertRaisesRegex(ValueError, 'host mismatch'):
+            parse_index(html, 'https://example.com/Downloads/2026', 'downloads', 'ICML', 2026)
+        with self.assertRaisesRegex(ValueError, 'edition|year'):
+            parse_index(html, 'https://icml.cc/Downloads/2025', 'downloads', 'ICML', 2025)
+
+    def test_downloads_preserve_track_uncertainty_and_filter_other_links(self):
+        html = '<title>Downloads</title><h2>Downloads 2026</h2><a class="Poster" href="/virtual/2026/poster/2">Geo Model</a><a class="Workshop" href="/virtual/2026/workshop/3">Geo Workshop</a><a class="Poster" href="/virtual/2025/poster/4">Old Geo Model</a>'
+        _, papers = parse_index(html, 'https://neurips.cc/Downloads/2026', 'downloads', 'NeurIPS', 2026)
+        self.assertEqual([p['title'] for p in papers], ['Geo Model'])
+        self.assertIn('individual track requires review', papers[0]['track'])
+
+    def test_eccv_accepted_list_excludes_login_and_other_years(self):
+        html = '<title>List of Accepted Papers</title><h2>ECCV 2026 Accepted Papers:</h2><a href="/accounts/login?nextp=/virtual/2026/poster/1">Login</a><a href="/virtual/2026/poster/2">Geo Model</a><a href="/virtual/2024/poster/3">Old Geo Model</a>'
+        _, papers = parse_index(html, 'https://eccv.ecva.net/Conferences/2026/AcceptedPapers', 'accepted-ecva', 'ECCV', 2026)
+        self.assertEqual([p['title'] for p in papers], ['Geo Model'])
+        self.assertEqual(papers[0]['track'], 'Main conference accepted list')
+
 
 if __name__ == '__main__':
     unittest.main()

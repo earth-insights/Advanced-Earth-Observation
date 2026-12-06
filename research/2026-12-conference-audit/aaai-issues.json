@@ -4,11 +4,531 @@
   "note": "Issue discovery only. The archive contains technical and additional tracks; review each issue heading and article before claiming main-conference coverage. No challenge was solved or bypassed: the initial loading screen resolved automatically. Python archive retrieval had previously returned HTTP 520.",
   "issueUrlPrefix": "https://ojs.aaai.org/index.php/AAAI/issue/view/",
   "pages": [
-    {"url":"https://ojs.aaai.org/index.php/AAAI/issue/archive","checkedAt":"2026-12-06T16:12:39.663Z","yearIssueIds":{"2026":[683,684,685,686,687,733,688,689,690,691,692,693,694,695,696,697,698,699,700,701,702,703,704,705,707]}},
-    {"url":"https://ojs.aaai.org/index.php/AAAI/issue/archive/2","checkedAt":"2026-12-06T16:13:05.265Z","yearIssueIds":{"2025":[624,625],"2026":[708,709,710,711,712,713,714,715,716,717,718,719,720,721,722,723,724,725,726,727,728,729,732]}},
-    {"url":"https://ojs.aaai.org/index.php/AAAI/issue/archive/3","checkedAt":"2026-12-06T16:13:06.034Z","yearIssueIds":{"2025":[626,627,628,629,630,631,632,633,634,635,636,637,638,639,640,641,642,652,644,645,646,647,648,649,650]}},
-    {"url":"https://ojs.aaai.org/index.php/AAAI/issue/archive/4","checkedAt":"2026-12-06T16:13:06.594Z","yearIssueIds":{"2023":[548,549,550],"2024":[576,577,578,579,580,581,582,583,584,585,586,587,588,589,590,591,592,593,594,595,596],"2025":[651]}},
-    {"url":"https://ojs.aaai.org/index.php/AAAI/issue/archive/5","checkedAt":"2026-12-06T16:13:08.044Z","yearIssueIds":{"2022":[507,508,509,510,511,512,513,514,519,520,521],"2023":[551,552,553,554,555,556,557,558,559,560]}}
+    {
+      "url": "https://ojs.aaai.org/index.php/AAAI/issue/archive",
+      "checkedAt": "2026-12-06T16:12:39.663Z",
+      "yearIssueIds": {
+        "2026": [
+          683,
+          684,
+          685,
+          686,
+          687,
+          733,
+          688,
+          689,
+          690,
+          691,
+          692,
+          693,
+          694,
+          695,
+          696,
+          697,
+          698,
+          699,
+          700,
+          701,
+          702,
+          703,
+          704,
+          705,
+          707
+        ]
+      }
+    },
+    {
+      "url": "https://ojs.aaai.org/index.php/AAAI/issue/archive/2",
+      "checkedAt": "2026-12-06T16:13:05.265Z",
+      "yearIssueIds": {
+        "2025": [
+          624,
+          625
+        ],
+        "2026": [
+          708,
+          709,
+          710,
+          711,
+          712,
+          713,
+          714,
+          715,
+          716,
+          717,
+          718,
+          719,
+          720,
+          721,
+          722,
+          723,
+          724,
+          725,
+          726,
+          727,
+          728,
+          729,
+          732
+        ]
+      }
+    },
+    {
+      "url": "https://ojs.aaai.org/index.php/AAAI/issue/archive/3",
+      "checkedAt": "2026-12-06T16:13:06.034Z",
+      "yearIssueIds": {
+        "2025": [
+          626,
+          627,
+          628,
+          629,
+          630,
+          631,
+          632,
+          633,
+          634,
+          635,
+          636,
+          637,
+          638,
+          639,
+          640,
+          641,
+          642,
+          652,
+          644,
+          645,
+          646,
+          647,
+          648,
+          649,
+          650
+        ]
+      }
+    },
+    {
+      "url": "https://ojs.aaai.org/index.php/AAAI/issue/archive/4",
+      "checkedAt": "2026-12-06T16:13:06.594Z",
+      "yearIssueIds": {
+        "2023": [
+          548,
+          549,
+          550
+        ],
+        "2024": [
+          576,
+          577,
+          578,
+          579,
+          580,
+          581,
+          582,
+          583,
+          584,
+          585,
+          586,
+          587,
+          588,
+          589,
+          590,
+          591,
+          592,
+          593,
+          594,
+          595,
+          596
+        ],
+        "2025": [
+          651
+        ]
+      }
+    },
+    {
+      "url": "https://ojs.aaai.org/index.php/AAAI/issue/archive/5",
+      "checkedAt": "2026-12-06T16:13:08.044Z",
+      "yearIssueIds": {
+        "2022": [
+          507,
+          508,
+          509,
+          510,
+          511,
+          512,
+          513,
+          514,
+          519,
+          520,
+          521
+        ],
+        "2023": [
+          551,
+          552,
+          553,
+          554,
+          555,
+          556,
+          557,
+          558,
+          559,
+          560
+        ]
+      }
+    }
   ],
-  "issueScans": {}
+  "issueScans": {
+    "683": {
+      "url": "https://ojs.aaai.org/index.php/AAAI/issue/view/683",
+      "year": 2026,
+      "track": "AAAI Technical Track on Application Domains I",
+      "checkedAt": "2026-12-06T16:23:10.234Z",
+      "parsedTitleCount": 94,
+      "candidateIds": [
+        "candidate-44a5bf3285db7948"
+      ],
+      "coverageLevel": "titles-only",
+      "method": "Normal browser DOM read of h3 article links; retain EO/geo and frontier-adjacent titles for later abstract screening. Obvious medical and generic spatiotemporal title hits excluded from retained candidates."
+    },
+    "684": {
+      "url": "https://ojs.aaai.org/index.php/AAAI/issue/view/684",
+      "year": 2026,
+      "track": "AAAI Technical Track on Application Domains II",
+      "checkedAt": "2026-12-06T16:23:45.933Z",
+      "parsedTitleCount": 94,
+      "candidateIds": [
+        "candidate-d1b27c095b0529d9"
+      ],
+      "coverageLevel": "titles-only",
+      "method": "Normal browser DOM read of h3 article links; retain EO/geo and frontier-adjacent titles for later abstract screening. Obvious medical and generic spatiotemporal title hits excluded from retained candidates."
+    },
+    "685": {
+      "url": "https://ojs.aaai.org/index.php/AAAI/issue/view/685",
+      "year": 2026,
+      "track": "AAAI Technical Track on Cognitive Modeling & Cognitive Systems",
+      "checkedAt": "2026-12-06T16:23:54.874Z",
+      "parsedTitleCount": 67,
+      "candidateIds": [],
+      "coverageLevel": "titles-only",
+      "method": "Normal browser DOM read of h3 article links; retain EO/geo and frontier-adjacent titles for later abstract screening. Obvious medical and generic spatiotemporal title hits excluded from retained candidates."
+    },
+    "686": {
+      "url": "https://ojs.aaai.org/index.php/AAAI/issue/view/686",
+      "year": 2026,
+      "track": "AAAI Technical Track on Computer Vision I",
+      "checkedAt": "2026-12-06T16:23:55.644Z",
+      "parsedTitleCount": 100,
+      "candidateIds": [
+        "candidate-a0d0a14729b37ce9",
+        "candidate-3bcc736c9c0b2393",
+        "candidate-870cde5922d32284",
+        "candidate-70be305406d45a65"
+      ],
+      "coverageLevel": "titles-only",
+      "method": "Normal browser DOM read of h3 article links; retain EO/geo and frontier-adjacent titles for later abstract screening. Obvious medical and generic spatiotemporal title hits excluded from retained candidates."
+    },
+    "687": {
+      "url": "https://ojs.aaai.org/index.php/AAAI/issue/view/687",
+      "year": 2026,
+      "track": "AAAI Technical Track on Computer Vision II",
+      "checkedAt": "2026-12-06T16:24:08.341Z",
+      "parsedTitleCount": 100,
+      "candidateIds": [
+        "candidate-bdc8397be94b73e0",
+        "candidate-382c97819372abb4",
+        "candidate-9c8745bbd09173db"
+      ],
+      "coverageLevel": "titles-only",
+      "method": "Normal browser DOM read of h3 article links; retain EO/geo and frontier-adjacent titles for later abstract screening. Obvious medical and generic spatiotemporal title hits excluded from retained candidates."
+    },
+    "733": {
+      "url": "https://ojs.aaai.org/index.php/AAAI/issue/view/733",
+      "year": 2026,
+      "track": "AAAI Technical Track on Computer Vision III",
+      "checkedAt": "2026-12-06T16:24:08.904Z",
+      "parsedTitleCount": 101,
+      "candidateIds": [
+        "candidate-9076cc87aaaaf33e",
+        "candidate-cfe701f2baf3b4d0",
+        "candidate-ed95fe021487ab0a",
+        "candidate-b8a8076d4530e1c1",
+        "candidate-e34bd47c1e388007"
+      ],
+      "coverageLevel": "titles-only",
+      "method": "Normal browser DOM read of h3 article links; retain EO/geo and frontier-adjacent titles for later abstract screening. Obvious medical and generic spatiotemporal title hits excluded from retained candidates."
+    },
+    "688": {
+      "url": "https://ojs.aaai.org/index.php/AAAI/issue/view/688",
+      "year": 2026,
+      "track": "AAAI Technical Track on Computer Vision IV",
+      "checkedAt": "2026-12-06T16:24:20.782Z",
+      "parsedTitleCount": 100,
+      "candidateIds": [
+        "candidate-b7a60365ed661cad",
+        "candidate-1b76af7b11541845",
+        "candidate-1b7430c8c95e42c7"
+      ],
+      "coverageLevel": "titles-only",
+      "method": "Normal browser DOM read of h3 article links; retain EO/geo and frontier-adjacent titles for later abstract screening. Obvious medical and generic spatiotemporal title hits excluded from retained candidates."
+    },
+    "689": {
+      "url": "https://ojs.aaai.org/index.php/AAAI/issue/view/689",
+      "year": 2026,
+      "track": "AAAI Technical Track on Computer Vision V",
+      "checkedAt": "2026-12-06T16:24:34.981Z",
+      "parsedTitleCount": 101,
+      "candidateIds": [
+        "candidate-2ea8cd8bcd9f51c7",
+        "candidate-7c62edd6ff8f240e",
+        "candidate-8e6cac93f4a986c8",
+        "candidate-3513a5d0e4f26ec4",
+        "candidate-465353cf1d7e4d64"
+      ],
+      "coverageLevel": "titles-only",
+      "method": "Normal browser DOM read of h3 article links; retain EO/geo and frontier-adjacent titles for later abstract screening. Obvious medical and generic spatiotemporal title hits excluded from retained candidates."
+    },
+    "695": {
+      "url": "https://ojs.aaai.org/index.php/AAAI/issue/view/695",
+      "year": 2026,
+      "track": "AAAI Technical Track on Computer Vision XI",
+      "checkedAt": "2026-12-06T16:26:23.643Z",
+      "parsedTitleCount": 101,
+      "candidateIds": [
+        "candidate-d45231fd4c971f02",
+        "candidate-248010cb27a7e20c",
+        "candidate-86a8a9cf6b33ff8d",
+        "candidate-4f9be696e660ce3a"
+      ],
+      "coverageLevel": "titles-only",
+      "method": "Normal browser DOM read of h3 article links; retain EO/geo and frontier-adjacent titles for later abstract screening. Obvious medical and generic spatiotemporal title hits excluded from retained candidates."
+    },
+    "690": {
+      "url": "https://ojs.aaai.org/index.php/AAAI/issue/view/690",
+      "year": 2026,
+      "track": "AAAI Technical Track on Computer Vision VI",
+      "checkedAt": "2026-12-06T16:29:21.822Z",
+      "parsedTitleCount": 101,
+      "candidateIds": [
+        "candidate-e1690a16c37499c3",
+        "candidate-adfe5af1d2bb39b0",
+        "candidate-dd8ba8528017f3eb",
+        "candidate-3104db0e25a9964e",
+        "candidate-9cc9c03d48fed8ac"
+      ],
+      "coverageLevel": "titles-only",
+      "method": "Normal browser DOM read of h3 article links; retain EO/geo and frontier-adjacent titles for later abstract screening. Obvious medical and generic spatiotemporal title hits excluded from retained candidates."
+    },
+    "691": {
+      "url": "https://ojs.aaai.org/index.php/AAAI/issue/view/691",
+      "year": 2026,
+      "track": "AAAI Technical Track on Computer Vision VII",
+      "checkedAt": "2026-12-06T16:29:22.412Z",
+      "parsedTitleCount": 100,
+      "candidateIds": [
+        "candidate-0893cd80ab73f658",
+        "candidate-ea5754ef95f79ee9",
+        "candidate-6ba2b8036fe7c65d",
+        "candidate-221d348529911515"
+      ],
+      "coverageLevel": "titles-only",
+      "method": "Normal browser DOM read of h3 article links; retain EO/geo and frontier-adjacent titles for later abstract screening. Obvious medical and generic spatiotemporal title hits excluded from retained candidates."
+    },
+    "692": {
+      "url": "https://ojs.aaai.org/index.php/AAAI/issue/view/692",
+      "year": 2026,
+      "track": "AAAI Technical Track on Computer Vision VIII",
+      "checkedAt": "2026-12-06T16:29:47.075Z",
+      "parsedTitleCount": 100,
+      "candidateIds": [
+        "candidate-972dff73958f0e76",
+        "candidate-b490506cde015c8b",
+        "candidate-f5816c62cf6df96c"
+      ],
+      "coverageLevel": "titles-only",
+      "method": "Normal browser DOM read of h3 article links; retain EO/geo and frontier-adjacent titles for later abstract screening. Obvious medical and generic spatiotemporal title hits excluded from retained candidates."
+    },
+    "693": {
+      "url": "https://ojs.aaai.org/index.php/AAAI/issue/view/693",
+      "year": 2026,
+      "track": "AAAI Technical Track on Computer Vision IX",
+      "checkedAt": "2026-12-06T16:29:47.722Z",
+      "parsedTitleCount": 100,
+      "candidateIds": [
+        "candidate-93c5050ad938323c",
+        "candidate-98a5cdfd8869dfda",
+        "candidate-04bec6d5d09c9907",
+        "candidate-02f5ff33e4475e9f",
+        "candidate-46f849501f7fabe5",
+        "candidate-675a628ca1d13474",
+        "candidate-5918a3493f0f3f11"
+      ],
+      "coverageLevel": "titles-only",
+      "method": "Normal browser DOM read of h3 article links; retain EO/geo and frontier-adjacent titles for later abstract screening. Obvious medical and generic spatiotemporal title hits excluded from retained candidates."
+    },
+    "694": {
+      "url": "https://ojs.aaai.org/index.php/AAAI/issue/view/694",
+      "year": 2026,
+      "track": "AAAI Technical Track on Computer Vision X",
+      "checkedAt": "2026-12-06T16:29:59.740Z",
+      "parsedTitleCount": 100,
+      "candidateIds": [
+        "candidate-61bdc2d68616a01e",
+        "candidate-c9e1ae410e3095ca"
+      ],
+      "coverageLevel": "titles-only",
+      "method": "Normal browser DOM read of h3 article links; retain EO/geo and frontier-adjacent titles for later abstract screening. Obvious medical and generic spatiotemporal title hits excluded from retained candidates."
+    },
+    "696": {
+      "url": "https://ojs.aaai.org/index.php/AAAI/issue/view/696",
+      "year": 2026,
+      "track": "AAAI Technical Track on Computer Vision XII",
+      "checkedAt": "2026-12-06T16:30:07.080Z",
+      "parsedTitleCount": 100,
+      "candidateIds": [
+        "candidate-7f0fc9746dfc13ab",
+        "candidate-8d3c8d8f76f15c12",
+        "candidate-00546884ad5978ca",
+        "candidate-1fccf369d55bd733",
+        "candidate-ed9be9c4484ddd9b",
+        "candidate-6a0b97317253bfcd",
+        "candidate-020b8aad84378450",
+        "candidate-33156ed25c14065b",
+        "candidate-9d4ad68855c0459c",
+        "candidate-d1b6585942f1e1fb",
+        "candidate-3b306fa25def1660"
+      ],
+      "coverageLevel": "titles-only",
+      "method": "Normal browser DOM read of h3 article links; retain EO/geo and frontier-adjacent titles for later abstract screening. Obvious medical and generic spatiotemporal title hits excluded from retained candidates."
+    },
+    "697": {
+      "url": "https://ojs.aaai.org/index.php/AAAI/issue/view/697",
+      "year": 2026,
+      "track": "AAAI Technical Track on Computer Vision XIII",
+      "checkedAt": "2026-12-06T16:32:45.584Z",
+      "parsedTitleCount": 109,
+      "candidateIds": [
+        "candidate-d63f24afa18babb4",
+        "candidate-de181e58ddae70ad"
+      ],
+      "coverageLevel": "titles-only",
+      "method": "Normal browser DOM read of h3 article links; retain EO/geo and frontier-adjacent titles for later abstract screening. Obvious medical and generic spatiotemporal title hits excluded from retained candidates."
+    },
+    "698": {
+      "url": "https://ojs.aaai.org/index.php/AAAI/issue/view/698",
+      "year": 2026,
+      "track": "AAAI Technical Track on Multiple technical tracks; individual article track requires review",
+      "checkedAt": "2026-12-06T16:32:53.219Z",
+      "parsedTitleCount": 102,
+      "candidateIds": [
+        "candidate-4ed64d04153e8490",
+        "candidate-18a31b534583beff",
+        "candidate-95b3220780808c42"
+      ],
+      "coverageLevel": "titles-only",
+      "method": "Normal browser DOM read of h3 article links; retain EO/geo and frontier-adjacent titles for later abstract screening. Obvious medical and generic spatiotemporal title hits excluded from retained candidates."
+    },
+    "699": {
+      "url": "https://ojs.aaai.org/index.php/AAAI/issue/view/699",
+      "year": 2026,
+      "track": "AAAI Technical Track on Data Mining & Knowledge Management II",
+      "checkedAt": "2026-12-06T16:33:08.457Z",
+      "parsedTitleCount": 90,
+      "candidateIds": [
+        "candidate-3c42d5e839d5a965",
+        "candidate-c957830be191dd2a",
+        "candidate-593814580e1ff2bc",
+        "candidate-d4db10387d5dc6f4",
+        "candidate-02ddf1b7a8fdcc84"
+      ],
+      "coverageLevel": "titles-only",
+      "method": "Normal browser DOM read of h3 article links; retain EO/geo and frontier-adjacent titles for later abstract screening. Obvious medical and generic spatiotemporal title hits excluded from retained candidates."
+    },
+    "700": {
+      "url": "https://ojs.aaai.org/index.php/AAAI/issue/view/700",
+      "year": 2026,
+      "track": "AAAI Technical Track on Data Mining & Knowledge Management III",
+      "checkedAt": "2026-12-06T16:33:17.038Z",
+      "parsedTitleCount": 84,
+      "candidateIds": [
+        "candidate-f0f025cae9026069",
+        "candidate-9d4bd5d276a422ed",
+        "candidate-c5188a99e2822847",
+        "candidate-acc1ec4285530b2e",
+        "candidate-16da8d6b0aee76d1",
+        "candidate-69408825c4cea93e"
+      ],
+      "coverageLevel": "titles-only",
+      "method": "Normal browser DOM read of h3 article links; retain EO/geo and frontier-adjacent titles for later abstract screening. Obvious medical and generic spatiotemporal title hits excluded from retained candidates."
+    },
+    "701": {
+      "url": "https://ojs.aaai.org/index.php/AAAI/issue/view/701",
+      "year": 2026,
+      "track": "AAAI Technical Track on Game Theory and Economic Paradigms",
+      "checkedAt": "2026-12-06T16:33:33.811Z",
+      "parsedTitleCount": 85,
+      "candidateIds": [
+        "candidate-366d8213f008e9b7"
+      ],
+      "coverageLevel": "titles-only",
+      "method": "Normal browser DOM read of h3 article links; retain EO/geo and frontier-adjacent titles for later abstract screening. Obvious medical and generic spatiotemporal title hits excluded from retained candidates."
+    },
+    "702": {
+      "url": "https://ojs.aaai.org/index.php/AAAI/issue/view/702",
+      "year": 2026,
+      "track": "AAAI Technical Track on Humans and AI",
+      "checkedAt": "2026-12-06T16:33:38.649Z",
+      "parsedTitleCount": 87,
+      "candidateIds": [],
+      "coverageLevel": "titles-only",
+      "method": "Normal browser DOM read of h3 article links; retain EO/geo and frontier-adjacent titles for later abstract screening. Obvious medical and generic spatiotemporal title hits excluded from retained candidates."
+    },
+    "703": {
+      "url": "https://ojs.aaai.org/index.php/AAAI/issue/view/703",
+      "year": 2026,
+      "track": "AAAI Technical Track on Intelligent Robotics",
+      "checkedAt": "2026-12-06T16:33:53.608Z",
+      "parsedTitleCount": 87,
+      "candidateIds": [
+        "candidate-e01c91bf1381833e",
+        "candidate-fca7477503cb218e",
+        "candidate-6695722568ae325e"
+      ],
+      "coverageLevel": "titles-only",
+      "method": "Normal browser DOM read of h3 article links; retain EO/geo and frontier-adjacent titles for later abstract screening. Obvious medical and generic spatiotemporal title hits excluded from retained candidates."
+    },
+    "704": {
+      "url": "https://ojs.aaai.org/index.php/AAAI/issue/view/704",
+      "year": 2026,
+      "track": "AAAI Technical Track on Knowledge Representation and Reasoning",
+      "checkedAt": "2026-12-06T16:33:57.977Z",
+      "parsedTitleCount": 67,
+      "candidateIds": [
+        "candidate-b0643d4f0432a3d3",
+        "candidate-ef038e8933a4d4cc",
+        "candidate-c1d6d5dbce718366",
+        "candidate-33e7f057c3b9f813"
+      ],
+      "coverageLevel": "titles-only",
+      "method": "Normal browser DOM read of h3 article links; retain EO/geo and frontier-adjacent titles for later abstract screening. Obvious medical and generic spatiotemporal title hits excluded from retained candidates."
+    },
+    "705": {
+      "url": "https://ojs.aaai.org/index.php/AAAI/issue/view/705",
+      "year": 2026,
+      "track": "AAAI Technical Track on Machine Learning I",
+      "checkedAt": "2026-12-06T16:34:06.633Z",
+      "parsedTitleCount": 102,
+      "candidateIds": [],
+      "coverageLevel": "titles-only",
+      "method": "Normal browser DOM read of h3 article links; retain EO/geo and frontier-adjacent titles for later abstract screening. Obvious medical and generic spatiotemporal title hits excluded from retained candidates."
+    },
+    "707": {
+      "url": "https://ojs.aaai.org/index.php/AAAI/issue/view/707",
+      "year": 2026,
+      "track": "AAAI Technical Track on Machine Learning II",
+      "checkedAt": "2026-12-06T16:34:07.227Z",
+      "parsedTitleCount": 103,
+      "candidateIds": [],
+      "coverageLevel": "titles-only",
+      "method": "Normal browser DOM read of h3 article links; retain EO/geo and frontier-adjacent titles for later abstract screening. Obvious medical and generic spatiotemporal title hits excluded from retained candidates."
+    }
+  },
+  "scanNote": "A browser execution timeout lost unpersisted intermediate observations. Only individually retained issue evidence is counted; all other issue entrances remain pending.",
+  "updatedAt": "2026-12-06T16:35:22+00:00"
 }

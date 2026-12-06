@@ -1,62 +1,64 @@
 {
   "updatedAt": "2026-12-06",
-  "batch": "conference-backfill-2022-2026-geospatial-and-earth-systems",
+  "batch": "conference-backfill-map-language-generation-and-memory",
   "addedPaperIds": [
-    "arxiv-2502.17066",
-    "arxiv-2408.14806",
-    "arxiv-2310.06213",
-    "arxiv-2310.06743",
-    "arxiv-2411.05420",
-    "arxiv-2402.02680",
-    "arxiv-2505.13731"
+    "arxiv-2501.00316",
+    "arxiv-2310.14478",
+    "arxiv-2412.13047",
+    "arxiv-2412.14428",
+    "arxiv-2509.16970",
+    "arxiv-2506.00600",
+    "arxiv-2601.17673",
+    "arxiv-2607.24772",
+    "arxiv-2502.18470"
   ],
   "papers": [
     {
-      "id": "arxiv-2502.17066",
-      "label": "Pixel-level cross-modal learning",
+      "id": "arxiv-2501.00316",
+      "label": "Map-based reasoning",
       "reason": {
-        "en": "Aligns pixel-sized satellite representations with full-waveform LiDAR for zero-shot environmental monitoring.",
-        "zh": "将像素级卫星表征与 full-waveform LiDAR 对齐，用于 zero-shot 环境监测。"
+        "en": "Evaluates map reasoning across text, API interactions and visual maps.",
+        "zh": "从文本、API 交互与视觉地图评估 foundation models 的地理空间推理。"
       }
     },
     {
-      "id": "arxiv-2408.14806",
-      "label": "Geospatial geometry encoding",
+      "id": "arxiv-2412.13047",
+      "label": "Efficient satellite photogrammetry",
       "reason": {
-        "en": "Uses Fourier magnitude and phase to encode points, polylines, and polygons in a shared representation.",
-        "zh": "用 Fourier 幅度与相位统一编码点、折线与多边形。"
+        "en": "Adapts Gaussian splatting to satellite photogrammetry with radiometric, shadow and consistency modeling.",
+        "zh": "将 Gaussian splatting 用于卫星摄影测量，结合辐射校正、阴影与一致性建模。"
       }
     },
     {
-      "id": "arxiv-2310.06213",
-      "label": "Geographic knowledge in LLMs",
+      "id": "arxiv-2412.14428",
+      "label": "Ecological representation learning",
       "reason": {
-        "en": "Combines LLM knowledge and OpenStreetMap context for geospatial prediction with limited local labels.",
-        "zh": "结合 LLM 知识与 OpenStreetMap 上下文，在本地标签有限时开展地理空间预测。"
+        "en": "Learns satellite representations from species observations and textual habitat descriptions.",
+        "zh": "利用物种观测及栖息地文本描述学习卫星影像表征。"
       }
     },
     {
-      "id": "arxiv-2411.05420",
-      "label": "Generalist weather modeling",
+      "id": "arxiv-2506.00600",
+      "label": "Satellite-to-ground generation",
       "reason": {
-        "en": "Unifies weather tasks and modalities through visual prompts and in-context learning.",
-        "zh": "通过 visual prompts 与 in-context learning 统一多种天气任务和模态。"
+        "en": "Generates consistent ground-level panorama sequences from a satellite image and camera trajectory.",
+        "zh": "从卫星影像和相机轨迹生成跨视角一致的地面全景序列。"
       }
     },
     {
-      "id": "arxiv-2402.02680",
-      "label": "Evaluating geographic bias",
+      "id": "arxiv-2601.17673",
+      "label": "Spatially faithful unified modeling",
       "reason": {
-        "en": "Measures spatial prediction errors and geographic biases in large language models.",
-        "zh": "评估大型语言模型在空间预测中的误差与地理偏差。"
+        "en": "Unifies remote-sensing understanding and generation with explicit spatial-layout planning.",
+        "zh": "通过显式空间布局规划，统一遥感影像理解与生成。"
       }
     },
     {
-      "id": "arxiv-2505.13731",
-      "label": "Distance-aware visual geolocation",
+      "id": "arxiv-2607.24772",
+      "label": "Knowledge and evolving memory",
       "reason": {
-        "en": "Uses multimodal candidate interactions and relative-distance ranking for worldwide image geolocation.",
-        "zh": "用多模态候选交互与相对距离排序，完成全球图像地理定位。"
+        "en": "Combines hierarchical geoscience knowledge with failure-aware memory for remote-sensing tool use.",
+        "zh": "结合层次化地学知识与失败感知记忆，改进遥感 Agent 的工具执行。"
       }
     }
   ]

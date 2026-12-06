@@ -52,6 +52,7 @@
 - Earth AI: Unlocking Geospatial Insights with Foundation Models and Cross-Modal Reasoning. arXiv'2025. [[Paper](https://www.alphaxiv.org/abs/2510.18318)]
 - SkyMoE: A Vision-Language Foundation Model for Enhancing Geospatial Interpretation with Mixture of Experts. arXiv'2025. [[Paper](https://www.alphaxiv.org/abs/2512.02517)]
 - FUSE-RSVLM: Feature Fusion Vision-Language Model for Remote Sensing. arXiv'2025. [[Paper](https://www.alphaxiv.org/abs/2512.24022) | [Project](https://github.com/Yunkaidang/RSVLM)]
+- Uni-RS: A Spatially Faithful Unified Understanding and Generation Model for Remote Sensing. IJCAI'2026. [[Paper](https://www.alphaxiv.org/abs/2601.17673)]
 - SkyNative: A Native Multimodal Architecture for Remote Sensing Vision-Language Understanding. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2605.17949)]
 - Earth-OneVision: Extending Remote Sensing Multimodal Large Language Models to More Sensor Modalities and Tasks. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2606.10819)]
 - Towards True Multispectral Vision-Language Models for Earth Observation. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2611.40970)]
@@ -77,5 +78,8 @@
 
 ## Geographic Knowledge and Spatial Reasoning
 
+- GeoLM: Empowering Language Models for Geospatially Grounded Language Understanding. EMNLP'2023. [[Paper](https://www.alphaxiv.org/abs/2310.14478)]
 - GeoLLM: Extracting Geospatial Knowledge from Large Language Models. ICLR'2024. [[Paper](https://www.alphaxiv.org/abs/2310.06213)]
 - Large Language Models are Geographically Biased. ICML'2024. [[Paper](https://www.alphaxiv.org/abs/2402.02680)]
+- MapEval: A Map-Based Evaluation of Geo-Spatial Reasoning in Foundation Models. ICML'2025. [[Paper](https://www.alphaxiv.org/abs/2501.00316)]
+- Spatial-RAG: Spatial Retrieval Augmented Generation for Real-World Geospatial Reasoning Questions. Findings of ACL'2026. [[Paper](https://www.alphaxiv.org/abs/2502.18470)]

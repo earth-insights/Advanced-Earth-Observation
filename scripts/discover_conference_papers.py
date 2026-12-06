@@ -55,17 +55,23 @@ def initial_coverage():
                    "note": "Verify that this edition exists and its proceedings are available; this row is a coverage target, not a claim of an annual event."}
             if venue == "CVPR" or venue == "ICCV" and year in (2023, 2025):
                 row.update(parser="cvf", url=f"https://openaccess.thecvf.com/{venue}{year}?day=all")
-            elif venue == "ECCV" and year in (2022, 2024, 2026):
+            elif venue == "ECCV" and year == 2026:
+                row.update(parser="accepted-ecva", url="https://eccv.ecva.net/Conferences/2026/AcceptedPapers")
+            elif venue == "ECCV" and year in (2022, 2024):
                 row.update(parser="ecva", url="https://www.ecva.net/papers.php")
             elif venue == "ICLR":
                 row.update(parser="iclr", url=f"https://iclr.cc/Downloads/{year}")
             elif venue == "IJCAI":
                 row.update(parser="ijcai", url=f"https://ijcai.org/proceedings/{year}/")
+            elif venue == "ICML" and year == 2026:
+                row.update(parser="downloads", url="https://icml.cc/Downloads/2026")
             elif venue == "ICML" and year in (2022, 2023, 2024, 2025):
                 volume = {2022: 162, 2023: 202, 2024: 235, 2025: 267}[year]
                 row.update(parser="pmlr", url=f"https://proceedings.mlr.press/v{volume}/")
             elif venue in ("ACL", "EMNLP", "NAACL"):
                 row.update(parser="acl", url=f"https://aclanthology.org/events/{venue.lower()}-{year}/")
+            elif venue == "NeurIPS" and year == 2026:
+                row.update(parser="downloads", url="https://neurips.cc/Downloads/2026")
             elif venue == "NeurIPS":
                 row.update(parser="neurips", url=f"https://proceedings.neurips.cc/paper_files/paper/{year}")
             rows.append(row)
@@ -110,6 +116,22 @@ def parse_index(source, url, parser, venue, year):
         for a in soup.select('a.Poster[href],a.Oral[href],a.Spotlight[href]'):
             if re.fullmatch(r"/virtual/" + str(year) + r"/(?:poster|oral|spotlight)/\d+", a["href"]):
                 records.append({"title": a.get_text(" ", strip=True), "url": urljoin(url, a["href"]), "track": "Main conference"})
+    elif parser == "accepted-ecva":
+        from urllib.parse import urlparse
+        if urlparse(url).hostname != "eccv.ecva.net" or f"ECCV {year} Accepted Papers:" not in soup.get_text(" ", strip=True):
+            raise ValueError("ECCV accepted-list identity mismatch")
+        for a in soup.select('a[href]'):
+            if re.fullmatch(r"/virtual/" + str(year) + r"/(?:poster|oral|spotlight)/\d+", a["href"]):
+                records.append({"title": a.get_text(" ", strip=True), "url": urljoin(url, a["href"]), "track": "Main conference accepted list"})
+    elif parser == "downloads":
+        from urllib.parse import urlparse
+        host = {"ICML": "icml.cc", "NeurIPS": "neurips.cc"}.get(venue)
+        if not host or urlparse(url).hostname != host or "Downloads " + str(year) not in soup.get_text(" ", strip=True):
+            raise ValueError("Conference download edition or host mismatch")
+        for a in soup.select('a.Poster[href],a.Oral[href],a.Spotlight[href]'):
+            if re.fullmatch(r"/virtual/" + str(year) + r"/(?:poster|oral|spotlight)/\d+", a["href"]):
+                records.append({"title": a.get_text(" ", strip=True), "url": urljoin(url, a["href"]),
+                                "track": "Official conference downloads; individual track requires review"})
     elif parser == "ijcai":
         if "International Joint Conference on Artificial Intelligence" not in title:
             raise ValueError("IJCAI proceedings identity mismatch")

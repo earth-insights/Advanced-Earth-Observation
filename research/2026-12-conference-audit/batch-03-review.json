@@ -1,0 +1,205 @@
+{
+  "checkedAt": "2026-12-06T16:42:36+00:00",
+  "papers": [
+    {
+      "candidate": "candidate-7f7fa758143e0e58",
+      "paperId": "arxiv-2501.00316",
+      "title": "MapEval: A Map-Based Evaluation of Geo-Spatial Reasoning in Foundation Models",
+      "checkedAt": "2026-12-06T16:42:36+00:00",
+      "decision": "include",
+      "reason": "MapEval directly tests foundation-model spatial reasoning and map tool use across real cities.",
+      "sources": [
+        "https://proceedings.mlr.press/v267/dihan25a.html",
+        "https://arxiv.org/abs/2501.00316"
+      ],
+      "basis": "Official proceedings/poster and primary abstract, exact-title arXiv identity, non-withdrawal and complete bilingual alphaXiv bodies.",
+      "conferenceTrack": null,
+      "memberships": [
+        {
+          "file": "benchmarks.md",
+          "section": "Geographic Knowledge and Bias Evaluation"
+        },
+        {
+          "file": "large_language_model.md",
+          "section": "Geographic Knowledge and Spatial Reasoning"
+        }
+      ]
+    },
+    {
+      "candidate": "candidate-cc59ba33137c19d6",
+      "paperId": "arxiv-2310.14478",
+      "title": "GeoLM: Empowering Language Models for Geospatially Grounded Language Understanding",
+      "checkedAt": "2026-12-06T16:42:36+00:00",
+      "decision": "include",
+      "reason": "Contrastive language/geospatial grounding and coordinate-aware representations advance GeoAI beyond visual recognition.",
+      "sources": [
+        "https://aclanthology.org/2023.emnlp-main.317/",
+        "https://arxiv.org/abs/2310.14478"
+      ],
+      "basis": "Official proceedings/poster and primary abstract, exact-title arXiv identity, non-withdrawal and complete bilingual alphaXiv bodies.",
+      "conferenceTrack": "Main conference",
+      "memberships": [
+        {
+          "file": "large_language_model.md",
+          "section": "Geographic Knowledge and Spatial Reasoning"
+        }
+      ]
+    },
+    {
+      "candidate": "candidate-2d21bec86e26fa8c",
+      "paperId": "arxiv-2412.13047",
+      "title": "Gaussian Splatting for Efficient Satellite Image Photogrammetry",
+      "checkedAt": "2026-12-06T16:42:36+00:00",
+      "decision": "include",
+      "reason": "Remote-sensing-specific Gaussian-splatting reconstruction substantially reduces optimization time relative to NeRF baselines.",
+      "sources": [
+        "https://openaccess.thecvf.com/content/CVPR2025/html/Aira_Gaussian_Splatting_for_Efficient_Satellite_Image_Photogrammetry_CVPR_2025_paper.html",
+        "https://arxiv.org/abs/2412.13047"
+      ],
+      "basis": "Official proceedings/poster and primary abstract, exact-title arXiv identity, non-withdrawal and complete bilingual alphaXiv bodies.",
+      "conferenceTrack": null,
+      "memberships": [
+        {
+          "file": "3D.md",
+          "section": "Satellite Photogrammetry and Gaussian Splatting"
+        }
+      ]
+    },
+    {
+      "candidate": "candidate-5bc3037502216832",
+      "paperId": "arxiv-2412.14428",
+      "title": "WildSAT: Learning Satellite Image Representations from Wildlife Observations",
+      "checkedAt": "2026-12-06T16:42:36+00:00",
+      "decision": "include",
+      "reason": "Wildlife occurrence and habitat language provide cross-modal supervision for satellite representation learning and zero-shot retrieval.",
+      "sources": [
+        "https://openaccess.thecvf.com/content/ICCV2025/html/Daroya_WildSAT_Learning_Satellite_Image_Representations_from_Wildlife_Observations_ICCV_2025_paper.html",
+        "https://arxiv.org/abs/2412.14428"
+      ],
+      "basis": "Official proceedings/poster and primary abstract, exact-title arXiv identity, non-withdrawal and complete bilingual alphaXiv bodies.",
+      "conferenceTrack": null,
+      "memberships": [
+        {
+          "file": "pretraining.md",
+          "section": "Ocean and Ecological Foundation Models"
+        }
+      ]
+    },
+    {
+      "candidate": "candidate-ecf1627cd22c3738",
+      "paperId": "arxiv-2509.16970",
+      "title": "LLM-Assisted Semantic Guidance for Sparsely Annotated Remote Sensing Object Detection",
+      "checkedAt": "2026-12-06T16:42:36+00:00",
+      "decision": "include",
+      "reason": "LLM-derived semantic priors drive class-aware pseudo-label assignment and hard-negative reweighting under sparse annotations.",
+      "sources": [
+        "https://openaccess.thecvf.com/content/ICCV2025/html/Liao_LLM-Assisted_Semantic_Guidance_for_Sparsely_Annotated_Remote_Sensing_Object_Detection_ICCV_2025_paper.html",
+        "https://arxiv.org/abs/2509.16970"
+      ],
+      "basis": "Official proceedings/poster and primary abstract, exact-title arXiv identity, non-withdrawal and complete bilingual alphaXiv bodies.",
+      "conferenceTrack": null,
+      "memberships": [
+        {
+          "file": "object_detection.md",
+          "section": "LLM-based Detection / Grounding"
+        }
+      ]
+    },
+    {
+      "candidate": "candidate-b83f09a1869dd48e",
+      "paperId": "arxiv-2506.00600",
+      "title": "SatDreamer360: Multiview-Consistent Generation of Ground-Level Scenes from Satellite Imagery",
+      "checkedAt": "2026-12-06T16:42:36+00:00",
+      "decision": "include",
+      "reason": "Triplane representations, ray attention and epipolar-constrained attention address satellite-to-ground geometric consistency.",
+      "sources": [
+        "https://iclr.cc/virtual/2026/poster/10006703",
+        "https://arxiv.org/abs/2506.00600"
+      ],
+      "basis": "Official proceedings/poster and primary abstract, exact-title arXiv identity, non-withdrawal and complete bilingual alphaXiv bodies.",
+      "conferenceTrack": "Main conference",
+      "memberships": [
+        {
+          "file": "image_generation.md",
+          "section": "Geographic Generative Models"
+        },
+        {
+          "file": "3D.md",
+          "section": "Generative Reconstruction and Scene Synthesis"
+        }
+      ]
+    },
+    {
+      "candidate": "candidate-567b0fcaca1c9525",
+      "paperId": "arxiv-2601.17673",
+      "title": "Uni-RS: A Spatially Faithful Unified Understanding and Generation Model for Remote Sensing",
+      "checkedAt": "2026-12-06T16:42:36+00:00",
+      "decision": "include",
+      "reason": "A unified understanding/generation model addresses spatial asymmetry through explicit planning and spatial supervision.",
+      "sources": [
+        "https://ijcai.org/proceedings/2026/231",
+        "https://arxiv.org/abs/2601.17673"
+      ],
+      "basis": "Official proceedings/poster and primary abstract, exact-title arXiv identity, non-withdrawal and complete bilingual alphaXiv bodies.",
+      "conferenceTrack": "Main Track",
+      "memberships": [
+        {
+          "file": "large_language_model.md",
+          "section": "Generalist and Multisensor Models"
+        },
+        {
+          "file": "image_generation.md",
+          "section": "World Models and Any-Modal Generation"
+        }
+      ]
+    },
+    {
+      "candidate": "candidate-f15e5a434ef38120",
+      "paperId": "arxiv-2607.24772",
+      "title": "RSMeM: Knowledge-Enhanced Memory Evolution for Remote Sensing Agents with Systematic Evaluation",
+      "checkedAt": "2026-12-06T16:42:36+00:00",
+      "decision": "include",
+      "reason": "Hierarchical knowledge grounding and experience refinement turn remote-sensing tool failures into reusable execution constraints.",
+      "sources": [
+        "https://aclanthology.org/2026.acl-long.1519/",
+        "https://arxiv.org/abs/2607.24772"
+      ],
+      "basis": "Official proceedings/poster and primary abstract, exact-title arXiv identity, non-withdrawal and complete bilingual alphaXiv bodies.",
+      "conferenceTrack": "Main conference",
+      "memberships": [
+        {
+          "file": "agent.md",
+          "section": "Learning and Self-Evolution"
+        }
+      ]
+    },
+    {
+      "candidate": "candidate-e395e671f738ac04",
+      "paperId": "arxiv-2502.18470",
+      "title": "Spatial-RAG: Spatial Retrieval Augmented Generation for Real-World Geospatial Reasoning Questions",
+      "checkedAt": "2026-12-06T16:42:36+00:00",
+      "decision": "include",
+      "reason": "Hybrid spatial filtering and dense semantic matching enable grounded geospatial question answering; accepted in Findings of ACL.",
+      "sources": [
+        "https://aclanthology.org/2026.findings-acl.539/",
+        "https://arxiv.org/abs/2502.18470"
+      ],
+      "basis": "Official proceedings/poster and primary abstract, exact-title arXiv identity, non-withdrawal and complete bilingual alphaXiv bodies.",
+      "conferenceTrack": "Findings",
+      "memberships": [
+        {
+          "file": "agent.md",
+          "section": "Tool Use and Geospatial Workflows"
+        },
+        {
+          "file": "large_language_model.md",
+          "section": "Geographic Knowledge and Spatial Reasoning"
+        }
+      ]
+    }
+  ],
+  "cacheCleanup": {
+    "files": 18,
+    "bytes": 209752
+  }
+}

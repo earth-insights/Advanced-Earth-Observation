@@ -23,6 +23,26 @@ It supplements the original library rather than replacing its editorial scope.
 - `guide-batch-02-ui.json`: accepted normal-UI overview requests and rendered
   Chinese-body checks for newly discovered papers, separate from the original
   506-paper retry baseline.
+- `guide-batch-03-ui.json` and `guide-batch-04-ui.json`: subsequent normal-UI
+  generation observations. A submitted request is not a completed guide.
+- `batch-03-review.json`: per-paper editorial decisions, conference-track
+  distinctions and justified section memberships for the third published batch.
+- `primary-html-review.json`: five primary-HTML inspections with document hashes,
+  section/table counts and bibliography-title matches to indexed citation edges.
+  A title match does not independently verify an author's identity or every edge.
+
+At the third batch, 43 official conference/year title indexes contained 116,761
+parsed titles. These produced a broad queue of 2,967 deduplicated candidates
+across all discovery sources, most still awaiting semantic review. Separately,
+25 actual AAAI 2026 issue pages were scanned (2,375 titles); 121 archive issue
+entrances had been discovered across 2022–2026. Entrance discovery and partial
+issue scans must not be presented as complete AAAI coverage.
+
+The public 2026 ICML/NeurIPS Downloads pages and ECCV accepted-paper list were
+followed from official navigation. Download-list entries retain individual-track
+uncertainty until reviewed. Three arXiv queries have two saved result pages each;
+their continuation offsets remain in `arxiv-search.json`. The withdrawn
+ClimAgent preprint is held rather than treated as an unavailable overview.
 
 The title index is deliberately broad. Medical cross-view papers, optimization
 overhead, ordinary camera restoration and unrelated uses of "maps" can appear

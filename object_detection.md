@@ -20,6 +20,7 @@
 - RemoteSAM: Towards Segment Anything for Earth Observation. ACMMM'2025. [[Paper](https://www.alphaxiv.org/abs/2505.18022) | [Code](https://github.com/1e12Leon/RemoteSAM)]
 - EarthMind: Towards Multi-Granular and Multi-Sensor Earth Observation with Large Multimodal Models. arXiv'2025. [[Paper](https://www.alphaxiv.org/abs/2506.01667) | [Code](https://github.com/shuyansy/EarthMind)]
 - GeoMag: A Vision-Language Model for Pixel-level Fine-Grained Remote Sensing Image Parsing. arXiv'2025. [[Paper](https://www.alphaxiv.org/abs/2507.05887)]
+- LLM-Assisted Semantic Guidance for Sparsely Annotated Remote Sensing Object Detection. ICCV'2025. [[Paper](https://www.alphaxiv.org/abs/2509.16970)]
 
 ## Open-World and Multimodal Detection
 

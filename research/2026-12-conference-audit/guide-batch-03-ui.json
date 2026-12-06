@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "batch": "conference-backfill-third-nine",
+  "method": "Normal signed-in alphaXiv overview generation controls. Existing complete guides were reused without generation. Full source bodies verified separately during import.",
+  "rateLimitObserved": false,
+  "generationRequests": [
+    {"arxiv": "2412.14428", "at": "2026-12-06T16:29:30.446Z", "accepted": true, "progressAt": "2026-12-06T16:29:45.899Z", "progressText": "正在阅读论文并核查来源…", "progressPercent": 17},
+    {"arxiv": "2601.17673", "at": "2026-12-06T16:32:27.774Z", "accepted": true, "progressText": "正在排队处理…", "progressPercent": 0}
+  ],
+  "chineseRenderedEvidence": [
+    {"arxiv": "2412.14428", "at": "2026-12-06T16:37:52.965Z", "url": "https://www.alphaxiv.org/abs/2412.14428#overview", "characters": 2581, "chineseCharacters": 1784, "images": 3, "mathElements": 0, "tables": 0, "headings": ["一种不同的监督来源", "WildSAT 如何训练编码器", "测试结果说明了什么", "局限性"]},
+    {"arxiv": "2601.17673", "at": "2026-12-06T16:37:52.982Z", "url": "https://www.alphaxiv.org/abs/2601.17673#overview", "characters": 2463, "chineseCharacters": 1618, "images": 3, "mathElements": 0, "tables": 0, "headings": ["理解不等于执行", "明确表达空间意图", "它能把东西放到指定位置吗？", "尚待解决的问题"]}
+  ],
+  "heldPapers": [
+    {"arxiv": "2604.16922", "reason": "Withdrawn preprint confirmed on primary arXiv landing page; no overview generation requested. This is not a rate-limit failure."}
+  ]
+}
