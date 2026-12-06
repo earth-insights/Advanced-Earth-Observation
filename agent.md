@@ -40,6 +40,7 @@ See also [agent evaluation](benchmarks.md#open-vocabulary-and-agent-evaluation).
 - Bringing Agentic Search to Earth Observation Data Discovery. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2607.02387)]
 - HiRS-Agent: A Hierarchical Multi-Agent System for Reliable Long-Horizon Remote Sensing Task Solving. ACMMM'2026. [[Paper](https://www.alphaxiv.org/abs/2608.30672) | [Project](https://github.com/IntelliSensing/HiRS-Agent)]
 - Earth-Agent-Pro: Towards Real-World Full-Chain Earth Observation with Agents. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2609.12533)]
+- CitySTAR: Agent-Driven Structured and Topology-Aware Reasoning for Open-Vocabulary Urban 3D Grounding. NeurIPS Poster'2026. [[Paper](https://www.alphaxiv.org/abs/2609.19911)]
 - WeaveAgent: A Two-Stage Tool-Routing Agent for Ultra-High-Resolution Remote Sensing Imagery. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2609.31234)]
 - RSure-Agent: Reliable Use of Tool Observations for Remote Sensing Agents. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2610.04836) | [Project](https://github.com/airs101/RSure-Agent)]
 - EORestore-Agent: Fidelity-Guided Agentic Restoration of Remote Sensing Images with Composite Degradations. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2610.06196)]
@@ -61,6 +62,7 @@ See also [agent evaluation](benchmarks.md#open-vocabulary-and-agent-evaluation).
 
 ## Embodied Geospatial Navigation
 
+- Aerial Vision-and-Dialog Navigation. Findings of ACL'2023. [[Paper](https://www.alphaxiv.org/abs/2205.12219)]
 - AerialVLN: Vision-and-Language Navigation for UAVs. ICCV'2023. [[Paper](https://www.alphaxiv.org/abs/2308.06735)]
 - VELMA: Verbalization Embodiment of LLM Agents for Vision and Language Navigation in Street View. AAAI'2024. [[Paper](https://www.alphaxiv.org/abs/2307.06082)]
 - GOMAA-Geo: GOal Modality Agnostic Active Geo-localization. NeurIPS'2024. [[Paper](https://www.alphaxiv.org/abs/2406.01917)]

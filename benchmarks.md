@@ -41,6 +41,7 @@ Related model-specific evaluations are also listed under [vision-language models
 - GeoHeight-Bench: Towards Height-Aware Multimodal Reasoning in Remote Sensing. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2603.25565)]
 - RSRCC: A Remote Sensing Regional Change Comprehension Benchmark Constructed via Retrieval-Augmented Best-of-𝑁 Ranking. NeurIPS'2026. [[Paper](https://www.alphaxiv.org/abs/2604.20623)]
 - SenseBench: A Benchmark for Remote Sensing Low-Level Visual Perception and Description in Large Vision-Language Models. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2605.10576) | [Project](https://github.com/Zhong-Chenchen/SenseBench)]
+- MMClima: A Framework for Multimodal Climate Science Data and Evaluation. ICML Poster'2026. [[Paper](https://www.alphaxiv.org/abs/2606.10194)]
 - TerraLogic: A Benchmark for Hierarchical Geospatial Reasoning in Earth Observation. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2607.12497) | [Project](https://github.com/Ireliya/TerraLogic)]
 - Benchmarking Answer-Grounding Consistency in Remote Sensing Visual Question Answering. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2610.13636) | [Project](https://github.com/pingggg516/AESP-Evaluation)]
 - RICapBench: A Fine-Grained Visual Understanding Benchmark Dataset for Vision-Language Models in Remote Sensing. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2611.16413) | [Project](https://github.com/Xldln/RICapBench)]

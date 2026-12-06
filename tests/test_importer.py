@@ -16,6 +16,29 @@ import import_alphaxiv as importer
 from test_overviews import imported_guide
 
 
+class SourceTextExtractionTests(unittest.TestCase):
+    def source(self, token):
+        return '<link rel="canonical" href="https://www.alphaxiv.org/abs/2401.00001"><section id="overview"><div class="markdown-content blog-post"><p>' + ('The reported localization metric is evaluated on held-out observations. ' * 5) + token + '</p></div></section>'
+
+    def test_preserves_metric_instead_of_email_protection_placeholder(self):
+        token = '<a class="__cf_email__" data-cfemail="90d1f3f3d0a0bea5a0" href="/cdn-cgi/l/email-protection">[email protected]</a>'
+        row = importer.extract_overview(self.source(token), '2401.00001', 'en', 'https://www.alphaxiv.org/abs/2401.00001')
+        self.assertIn('Acc@0.50', row['html'])
+        self.assertNotIn('email-protection', row['html'])
+        self.assertNotIn('[email protected]', row['html'])
+        self.assertEqual(row['sourceNormalizations']['cloudflareTextTokensDecoded'], 1)
+        self.assertEqual(len(row['sourceHtmlSha256']), 64)
+
+    def test_decoded_text_is_escaped_and_malformed_encoding_fails_closed(self):
+        raw = b'<script>alert(1)</script>'
+        encoded = bytes([37, *(value ^ 37 for value in raw)]).hex()
+        row = importer.extract_overview(self.source('<span data-cfemail="' + encoded + '">hidden</span>'), '2401.00001', 'en', 'https://www.alphaxiv.org/abs/2401.00001')
+        self.assertIn('&lt;script&gt;', row['html'])
+        self.assertNotIn('<script>', row['html'])
+        with self.assertRaisesRegex(ValueError, 'Invalid encoded source text'):
+            importer.extract_overview(self.source('<span data-cfemail="xyz">hidden</span>'), '2401.00001', 'en', 'https://www.alphaxiv.org/abs/2401.00001')
+
+
 class IncrementalImportTests(unittest.TestCase):
     def setUp(self):
         self.temp = tempfile.TemporaryDirectory()

@@ -19,6 +19,7 @@
 
 ## Data Assimilation and Inverse Modeling
 
+- Gaussian processes at the Helm(holtz): A more fluid model for ocean currents. ICML'2023. [[Paper](https://www.alphaxiv.org/abs/2302.10364)]
 - DiffDA: a Diffusion model for weather-scale Data Assimilation. ICML'2024. [[Paper](https://www.alphaxiv.org/abs/2401.05932)]
 - PrecipDiff: Leveraging Image Diffusion Models to Enhance Satellite-Based Precipitation Observations. AAAI AI for Social Impact'2025. [[Paper](https://www.alphaxiv.org/abs/2501.07447)]
 
@@ -27,6 +28,7 @@
 - SwinRDM: Integrate SwinRNN with Diffusion Model towards High-Resolution and High-Quality Weather Forecasting. AAAI'2023. [[Paper](https://www.alphaxiv.org/abs/2306.03110)]
 - Probabilistic Weather Forecasting with Hierarchical Graph Neural Networks. NeurIPS'2024. [[Paper](https://www.alphaxiv.org/abs/2406.04759)]
 - Probabilistic Emulation of a Global Climate Model with Spherical DYffusion. NeurIPS'2024. [[Paper](https://www.alphaxiv.org/abs/2406.14798)]
+- CoDiCast: Conditional Diffusion Model for Global Weather Forecasting with Uncertainty Quantification. IJCAI AI and Social Good'2025. [[Paper](https://www.alphaxiv.org/abs/2409.05975)]
 
 
 
@@ -42,3 +44,11 @@
 
 - MethaneMapper: Spectral Absorption Aware Hyperspectral Transformer for Methane Detection. CVPR'2023. [[Paper](https://www.alphaxiv.org/abs/2304.02767)]
 - Masked Mineral Modeling: Continent-Scale Mineral Prospecting via Geospatial Infilling. AAAI AI for Social Impact'2026. [[Paper](https://www.alphaxiv.org/abs/2511.09722)]
+
+## Neural Climate Data Representations
+
+- Compressing multidimensional weather and climate data into neural networks. ICLR'2023. [[Paper](https://www.alphaxiv.org/abs/2210.12538)]
+
+## Climate Science Data and Evaluation
+
+- MMClima: A Framework for Multimodal Climate Science Data and Evaluation. ICML Poster'2026. [[Paper](https://www.alphaxiv.org/abs/2606.10194)]

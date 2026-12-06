@@ -621,7 +621,79 @@
     "bytes": 388471
   },
   "independentMainPapers": 4,
-  "temporaryFulltextCleanup": "pending validation",
+  "temporaryFulltextCleanup": {
+    "checkedAt": "2026-12-06T19:41:32+00:00",
+    "files": [
+      {
+        "file": "C:\\Users\\liky1\\Documents\\Codex\\2026-12-06\\new-chat\\work\\conference-expansion-staging\\unmatched-fulltext\\candidate-2ed8a2ec36f8ccc4\\UrbanSparse-main.pdf",
+        "bytes": 528524
+      },
+      {
+        "file": "C:\\Users\\liky1\\Documents\\Codex\\2026-12-06\\new-chat\\work\\conference-expansion-staging\\unmatched-fulltext\\candidate-2ed8a2ec36f8ccc4\\main-text.txt",
+        "bytes": 97178
+      },
+      {
+        "file": "C:\\Users\\liky1\\Documents\\Codex\\2026-12-06\\new-chat\\work\\conference-expansion-staging\\unmatched-fulltext\\candidate-2ed8a2ec36f8ccc4\\method.webp",
+        "bytes": 56498
+      },
+      {
+        "file": "C:\\Users\\liky1\\Documents\\Codex\\2026-12-06\\new-chat\\work\\conference-expansion-staging\\unmatched-fulltext\\candidate-8a83881dfe63d40a\\main.pdf",
+        "bytes": 719927
+      },
+      {
+        "file": "C:\\Users\\liky1\\Documents\\Codex\\2026-12-06\\new-chat\\work\\conference-expansion-staging\\unmatched-fulltext\\candidate-8a83881dfe63d40a\\main-text.txt",
+        "bytes": 68465
+      },
+      {
+        "file": "C:\\Users\\liky1\\Documents\\Codex\\2026-12-06\\new-chat\\work\\conference-expansion-staging\\unmatched-fulltext\\candidate-8a83881dfe63d40a\\method.webp",
+        "bytes": 177414
+      },
+      {
+        "file": "C:\\Users\\liky1\\Documents\\Codex\\2026-12-06\\new-chat\\work\\conference-expansion-staging\\unmatched-fulltext\\candidate-acd6e2eb8e0106a7\\main.pdf",
+        "bytes": 2831553
+      },
+      {
+        "file": "C:\\Users\\liky1\\Documents\\Codex\\2026-12-06\\new-chat\\work\\conference-expansion-staging\\unmatched-fulltext\\candidate-acd6e2eb8e0106a7\\main-text.txt",
+        "bytes": 84295
+      },
+      {
+        "file": "C:\\Users\\liky1\\Documents\\Codex\\2026-12-06\\new-chat\\work\\conference-expansion-staging\\unmatched-fulltext\\candidate-acd6e2eb8e0106a7\\method.webp",
+        "bytes": 123244
+      },
+      {
+        "file": "C:\\Users\\liky1\\Documents\\Codex\\2026-12-06\\new-chat\\work\\conference-expansion-staging\\unmatched-fulltext\\candidate-c362930e8a76fe75\\main.pdf",
+        "bytes": 1532056
+      },
+      {
+        "file": "C:\\Users\\liky1\\Documents\\Codex\\2026-12-06\\new-chat\\work\\conference-expansion-staging\\unmatched-fulltext\\candidate-c362930e8a76fe75\\main-text.txt",
+        "bytes": 43048
+      },
+      {
+        "file": "C:\\Users\\liky1\\Documents\\Codex\\2026-12-06\\new-chat\\work\\conference-expansion-staging\\unmatched-fulltext\\candidate-c362930e8a76fe75\\page3-preview.png",
+        "bytes": 351938
+      },
+      {
+        "file": "C:\\Users\\liky1\\Documents\\Codex\\2026-12-06\\new-chat\\work\\conference-expansion-staging\\unmatched-fulltext\\candidate-c362930e8a76fe75\\method.webp",
+        "bytes": 38294
+      }
+    ],
+    "bytes": 6652434,
+    "formalGuideAndSiteAssetsRetained": true,
+    "additionalOutsideFolderPreviews": [
+      {
+        "name": "urban-preview.png",
+        "bytes": 55439
+      },
+      {
+        "name": "geovqa-preview.png",
+        "bytes": 195116
+      },
+      {
+        "name": "geoagent-preview.png",
+        "bytes": 213881
+      }
+    ]
+  },
   "validation": {
     "unittest": {
       "passed": 48,
@@ -645,5 +717,38 @@
       "methodFigureFile": "rendered and complete",
       "newLocalFigurePublicUrl": "verify after deployment"
     }
+  },
+  "publicationVerification": {
+    "checkedAt": "2026-12-06T19:39:35.521725+00:00",
+    "sha": "297dd9026572a4599f83929139c2939d4dd5c606",
+    "papers": 636,
+    "alphaXivGuides": 609,
+    "newGuidesVerified": 21,
+    "publicCatalogMatchesLocal": true,
+    "responseCacheFiles": 0,
+    "pagesRun": 47692556295,
+    "pagesConclusion": "success",
+    "methodFigures": [
+      {
+        "paperId": "paper-2ed8a2ec36f8cc",
+        "assetSha256": "94f62be1a04245b269fc13c53aac44006834a3ca7ba1c176202a94a7a6f298d2",
+        "publicAssetMatchesLocal": true
+      },
+      {
+        "paperId": "paper-8a83881dfe63d4",
+        "assetSha256": "574bd9748f3b5e71925f55b9878e176a742cc4f39c65cf6795ef7ff6b3cac9b8",
+        "publicAssetMatchesLocal": true
+      },
+      {
+        "paperId": "paper-acd6e2eb8e0106",
+        "assetSha256": "2676659ca926c49e48be15d843f9169396fa8f6861d097c89ad0baa39c0bd19b",
+        "publicAssetMatchesLocal": true
+      },
+      {
+        "paperId": "paper-c362930e8a76fe",
+        "assetSha256": "d5ea19f67482f4a9f8696c166e882be184e4e9897cdb53d914f5ddbe17e105e0",
+        "publicAssetMatchesLocal": true
+      }
+    ]
   }
 }

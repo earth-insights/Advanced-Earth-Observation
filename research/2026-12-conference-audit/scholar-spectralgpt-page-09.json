@@ -1,0 +1,80 @@
+{
+  "checkedAt": "2026-12-06T19:56:09+00:00",
+  "sourceUrl": "https://scholar.google.com/scholar?start=80&hl=en&scisbd=1&as_sdt=2005&sciodt=0,5&cites=11844459546479019649&scipsc=",
+  "source": "Normal Google Scholar cited-by GUI; explicit membership rather than related-paper suggestions.",
+  "seed": "SpectralGPT",
+  "direction": "cited-by",
+  "nextPageStart": 90,
+  "papers": [
+    {
+      "title": "Difference-Guided Multimodal Fusion Network for Coastal Wetland Classification with Hyperspectral and LiDAR Data",
+      "url": "https://ieeexplore.ieee.org/abstract/document/11753923/",
+      "decision": "hold",
+      "reason": "Task-specific architecture; inspect primary contribution before treating multimodal fusion as frontier generalization.",
+      "primaryIdentityVerified": false
+    },
+    {
+      "title": "From surveying, mapping and remote sensing to spatiotemporal intelligence: seventy years of development at Wuhan University",
+      "url": "https://www.tandfonline.com/doi/abs/10.1080/10095020.2026.2750014",
+      "decision": "hold",
+      "reason": "Institutional historical perspective; not prioritized over method and benchmark advances.",
+      "primaryIdentityVerified": false
+    },
+    {
+      "title": "Cross-view 이미지 지리적 위치 지정 데이터 세트 개요",
+      "url": "https://www.ygxb.ac.cn/en/fullText/10.11834/jrs.20254348%26detailLang=kor",
+      "decision": "hold",
+      "reason": "Resolve the primary canonical title, language and date before identity matching.",
+      "primaryIdentityVerified": false
+    },
+    {
+      "title": "Cross-Scene Spectral Instance Discovery: From pixel-level anomaly detection to cross-scene instance discovery in hyperspectral imagery",
+      "url": "https://ieeexplore.ieee.org/abstract/document/11746885/",
+      "decision": "candidate",
+      "reason": "Potential move from pixel anomaly scores to cross-scene instance discovery; independently verify first-party methods and generalization.",
+      "primaryIdentityVerified": false
+    },
+    {
+      "title": "AnyFusion: Train Once, Fuse Anywhere—Universal Unsupervised Hyperspectral–Multispectral Image Fusion via Wavelength-Aware Spectral Set Transformer",
+      "url": "https://ieeexplore.ieee.org/abstract/document/11745557/",
+      "decision": "candidate",
+      "reason": "Potential reusable wavelength-aware fusion across sensor configurations; verify universal-transfer claims from primary evidence.",
+      "primaryIdentityVerified": false
+    },
+    {
+      "title": "Sea ice classification based on multi-source heterogeneous data",
+      "url": "https://link.springer.com/article/10.1007/s12145-026-02259-8",
+      "decision": "hold",
+      "reason": "A conventional multisource application is insufficient without a distinct frontier methodological contribution.",
+      "primaryIdentityVerified": false
+    },
+    {
+      "title": "Recurrent Prompting With MambaFormer for Domain Generalized Few-Shot Hyperspectral Image Classification",
+      "url": "https://ieeexplore.ieee.org/abstract/document/11739622/",
+      "decision": "candidate",
+      "reason": "Domain-generalized few-shot prompting may be relevant; architecture naming alone does not establish inclusion.",
+      "primaryIdentityVerified": false
+    },
+    {
+      "title": "A Cross-Scale 3D Attention and Boundary-Aware Network for Sea–Land Segmentation",
+      "url": "https://www.mdpi.com/2313-433X/12/10/520",
+      "decision": "hold",
+      "reason": "Task-specific attention/boundary architecture; verify evidence of reusable/generalizable method before inclusion.",
+      "primaryIdentityVerified": false
+    },
+    {
+      "title": "VHPS: A Vulnerability-Aware Hybrid Protection Framework for Space-Borne Remote Sensing Models",
+      "url": "https://ieeexplore.ieee.org/abstract/document/11740715/",
+      "decision": "candidate",
+      "reason": "Onboard model robustness to radiation-induced bit flips is a potentially distinct reliability frontier; primary review pending.",
+      "primaryIdentityVerified": false
+    },
+    {
+      "title": "SA-DCM: Self-Adaptive Differentiable Clustering Method for Compression of Hyperspectral Image Classification Networks",
+      "url": "https://ieeexplore.ieee.org/abstract/document/11741227/",
+      "decision": "hold",
+      "reason": "Check generalizable model-efficiency contribution; a single-task network compressor is not automatically in scope.",
+      "primaryIdentityVerified": false
+    }
+  ]
+}

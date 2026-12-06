@@ -42,6 +42,22 @@ def extract_overview(source, identifier, language, url):
     if not body:
         absent = bool(section and any(text in section.get_text(" ", strip=True) for text in ("No overview yet", "暂无概述", "尚无概述", "还没有概述")))
         return {"status": "missing" if absent else "unavailable", "confirmedAbsent": absent, "url": url, "reason": "No overview yet" if absent else "Overview state could not be confirmed from the public page"}
+    source_html_sha256 = content_hash(body.decode_contents())
+    decoded_tokens = 0
+    # Match the source site's ordinary rendered text. Cloudflare also wraps
+    # scientific labels such as Acc@0.50 in its email-obfuscation markup.
+    # Decode before sanitizing, which intentionally discards data-* attributes.
+    for token in body.select('[data-cfemail]'):
+        encoded = token.get('data-cfemail', '')
+        if not re.fullmatch(r'(?:[0-9a-fA-F]{2}){2,}', encoded):
+            raise ValueError('Invalid encoded source text')
+        raw = bytes.fromhex(encoded)
+        try:
+            decoded = bytes(value ^ raw[0] for value in raw[1:]).decode('utf-8')
+        except UnicodeDecodeError as error:
+            raise ValueError('Invalid encoded source text') from error
+        token.replace_with(decoded)
+        decoded_tokens += 1
     for el in body.select("script,style,svg,.katex-html,[data-heading-control]"):
         el.decompose()
     for button in body.find_all("button"):
@@ -60,7 +76,7 @@ def extract_overview(source, identifier, language, url):
         return {"status": "missing-translation", "url": url, "reason": "Chinese route has no Chinese overview"}
     paragraphs = (plain_text(sanitize_html(str(paragraph), url)) for paragraph in body.find_all("p"))
     excerpt = next((value for value in paragraphs if len(value) > 30), text[:600])
-    return {"status": "available", "url": url, "html": html, "summary": excerpt, "sha256": content_hash(html), "textSha256": content_hash(text), "sourceTextSha256": content_hash(signature(body.get_text())), "characters": len(text), "headings": len(body.find_all(["h2", "h3", "h4"])), "title": soup.title.get_text(strip=True) if soup.title else ""}
+    return {"status": "available", "url": url, "html": html, "summary": excerpt, "sha256": content_hash(html), "textSha256": content_hash(text), "sourceTextSha256": content_hash(signature(body.get_text())), "sourceHtmlSha256": source_html_sha256, "sourceNormalizations": {"cloudflareTextTokensDecoded": decoded_tokens}, "characters": len(text), "headings": len(body.find_all(["h2", "h3", "h4"])), "title": soup.title.get_text(strip=True) if soup.title else ""}
 
 
 def fetch(identifier, language, args):
@@ -190,6 +206,9 @@ def install(report, cache, metadata, matches):
             for original, replacement in terms.items():
                 guide[language]["summary"] = guide[language]["summary"].replace(original, replacement)
             source["languages"][language] = {"url": data["url"], "checkedAt": data["checkedAt"], "sha256": content_hash(body), "originalSha256": data["sha256"], "kind": "alphaxiv", "terminology": terms}
+            for key in ("sourceHtmlSha256", "sourceNormalizations"):
+                if key in data:
+                    source["languages"][language][key] = data[key]
         path = ROOT / "data/guides" / (pid + ".json")
         path.write_text(json.dumps(guide, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
         count += 1

@@ -1,76 +1,70 @@
 {
   "updatedAt": "2026-12-06",
-  "batch": "conference-backfill-geographic-reasoning-uncertainty-and-environmental-observation",
+  "batch": "conference-backfill-aerial-3d-multimodal-detection-and-earth-systems",
   "addedPaperIds": [
-    "arxiv-2307.05845",
-    "arxiv-2404.18873",
-    "arxiv-2305.11080",
-    "arxiv-2506.13188",
-    "arxiv-2509.18173",
-    "arxiv-2506.00785",
-    "arxiv-2507.19586",
-    "arxiv-2408.12116",
-    "arxiv-2501.07447",
-    "arxiv-2508.03209",
-    "arxiv-2511.09722",
-    "arxiv-2112.09126",
-    "arxiv-2304.02767",
-    "arxiv-2203.12560",
-    "arxiv-2503.19202",
-    "arxiv-2503.07082",
-    "arxiv-2404.02638",
-    "paper-8a83881dfe63d4",
-    "paper-acd6e2eb8e0106",
-    "paper-c362930e8a76fe",
-    "paper-2ed8a2ec36f8cc"
+    "arxiv-2304.09704",
+    "arxiv-2403.11812",
+    "arxiv-2404.04823",
+    "arxiv-2501.09054",
+    "arxiv-2409.05975",
+    "arxiv-2210.12538",
+    "arxiv-2302.10364",
+    "arxiv-2603.01758",
+    "arxiv-2606.10194",
+    "arxiv-2607.01370",
+    "arxiv-2609.19911",
+    "arxiv-2205.02031",
+    "arxiv-2205.12219",
+    "arxiv-2211.14651",
+    "arxiv-2303.11851"
   ],
   "papers": [
     {
-      "id": "arxiv-2503.07082",
-      "label": "Transferable EO uncertainty",
+      "id": "arxiv-2609.19911",
+      "label": "Urban 3D grounding",
       "reason": {
-        "en": "EO-pretrained uncertainty transfers across data, geographic regions and downstream tasks.",
-        "zh": "研究 EO 预训练不确定性在数据、地域和下游任务之间的迁移。"
+        "en": "Structured tools and topology guide open-vocabulary grounding in city-scale point clouds.",
+        "zh": "通过结构化工具与拓扑关系，在城市尺度点云中进行 open-vocabulary grounding。"
       }
     },
     {
-      "id": "arxiv-2501.07447",
-      "label": "Satellite precipitation diffusion",
+      "id": "arxiv-2607.01370",
+      "label": "Lane-level map generation",
       "reason": {
-        "en": "Residual learning and diffusion connect precipitation bias correction with finer spatial detail.",
-        "zh": "结合 residual learning 与 diffusion，校正卫星降水偏差并恢复空间细节。"
+        "en": "Aerial-conditioned diffusion generates lane geometry and graph connectivity.",
+        "zh": "以航拍图像为条件，通过 diffusion 生成车道几何与图连接关系。"
       }
     },
     {
-      "id": "arxiv-2511.09722",
-      "label": "Geospatial mineral infilling",
+      "id": "arxiv-2603.01758",
+      "label": "Language-pivoted detection",
       "reason": {
-        "en": "Masked spatial reconstruction combines sparse mineral observations and auxiliary geophysical layers.",
-        "zh": "通过 masked spatial reconstruction 融合稀疏矿产观测与辅助地球物理数据。"
+        "en": "Language-pivoted pretraining connects heterogeneous remote-sensing modalities for detection.",
+        "zh": "通过 language-pivoted pretraining，连接异构遥感模态并支持目标检测。"
       }
     },
     {
-      "id": "arxiv-2507.19586",
-      "label": "Geospatial factuality",
+      "id": "arxiv-2501.09054",
+      "label": "Continuous super-resolution",
       "reason": {
-        "en": "A spatial knowledge graph separates and evaluates entity, relation and attribute hallucinations.",
-        "zh": "以空间知识图区分并评估实体、关系与属性层面的地理幻觉。"
+        "en": "Neural operators guide diffusion across continuously varying super-resolution scales.",
+        "zh": "通过 neural operator 引导 diffusion，支持连续变化的超分辨率尺度。"
       }
     },
     {
-      "id": "arxiv-2404.18873",
-      "label": "Global visual geolocation",
+      "id": "arxiv-2409.05975",
+      "label": "Probabilistic global weather",
       "reason": {
-        "en": "A large street-view dataset connects geographic coverage with localization granularity.",
-        "zh": "借助大规模街景数据，研究地理覆盖与定位粒度之间的联系。"
+        "en": "Conditional diffusion connects global forecasts with sampled uncertainty estimates.",
+        "zh": "通过 conditional diffusion 生成全球天气预报，并以采样估计不确定性。"
       }
     },
     {
-      "id": "paper-2ed8a2ec36f8cc",
-      "label": "Sparse urban representations",
+      "id": "arxiv-2606.10194",
+      "label": "Multimodal climate evaluation",
       "reason": {
-        "en": "Shared sparse–dense representations connect geo-textual retrieval with regional prediction.",
-        "zh": "通过共享 sparse–dense 表征，连接 geo-textual 检索与区域预测。"
+        "en": "Climate-science data connect multimodal evidence with grounded scientific evaluation.",
+        "zh": "以气候科学数据连接多模态证据与有依据的科学问答评估。"
       }
     }
   ]
