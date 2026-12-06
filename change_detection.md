@@ -4,8 +4,8 @@
 
 - UniRS: Unifying Multi-temporal Remote Sensing Tasks through Vision Language Models. arXiv'2024. [[Paper](https://arxiv.org/abs/2412.20742)]
 - TEOChat: A Large Vision-Language Assistant for Temporal Earth Observation Data. ICLR'2025. [[Paper](https://arxiv.org/abs/2410.06234) | [Code](https://github.com/ermongroup/TEOChat)]
-- Falcon: A Remote Sensing Vision-Language Foundation Model. arXiv'2025. [[Paper](https://arxiv.org/abs/2503.11070) | [Code](https://github.com/TianHuiLab/Falcon)]
 - CHOICE: Benchmarking the Remote Sensing Capabilities of Large Vision-Language Models. arXiv'2025. [[Paper](https://arxiv.org/abs/2411.18145) | [Code](https://github.com/ShawnAn-WHU/CHOICE)]
+- Falcon: A Remote Sensing Vision-Language Foundation Model. arXiv'2025. [[Paper](https://arxiv.org/abs/2503.11070) | [Code](https://github.com/TianHuiLab/Falcon)]
 - DynamicVL: Benchmarking Multimodal Large Language Models for Dynamic City Understanding. arXiv'2025. [[Paper](https://arxiv.org/abs/2505.21076)]
 - TAMMs: Temporal-Aware Multimodal Model for Satellite Image Change Understanding and Forecasting. arXiv'2025. [[Paper](https://arxiv.org/abs/2506.18862)]
 - DeltaVLM: Interactive Remote Sensing Image Change Analysis via Instruction-guided Difference Perception. arXiv'2025. [[Paper](https://arxiv.org/abs/2507.22346) | [Code](https://github.com/hanlinwu/DeltaVLM)]
@@ -15,29 +15,29 @@
 ## Change Detection Data Generation
 
 - Scalable multi-temporal remote sensing change data generation via simulating stochastic change process. ICCV'2023. [[Paper](https://openaccess.thecvf.com/content/ICCV2023/html/Zheng_Scalable_Multi-Temporal_Remote_Sensing_Change_Data_Generation_via_Simulating_Stochastic_ICCV_2023_paper.html) | [Code](https://github.com/Z-Zheng/Changen)]
-- Changen2: Multi-temporal remote sensing generative change foundation model. TPAMI'2024. [[Paper](https://ieeexplore.ieee.org/abstract/document/10713915) | [Code](https://github.com/Z-Zheng/pytorch-change-models)]
 - Changeanywhere: Sample generation for remote sensing change detection via semantic latent diffusion model. arXiv'2024. [[Paper](https://arxiv.org/abs/2404.08892) | [Code](https://github.com/tangkai-RS/ChangeAnywhere)]
+- Changen2: Multi-temporal remote sensing generative change foundation model. TPAMI'2024. [[Paper](https://ieeexplore.ieee.org/abstract/document/10713915) | [Code](https://github.com/Z-Zheng/pytorch-change-models)]
 - Syntheworld: A large-scale synthetic dataset for land cover mapping and building change detection. WACV'2024. [[Paper](https://openaccess.thecvf.com/content/WACV2024/html/Song_SyntheWorld_A_Large-Scale_Synthetic_Dataset_for_Land_Cover_Mapping_and_WACV_2024_paper.html) | [Code](https://github.com/JTRNEO/SyntheWorld)]
 - ChangeDiff: A Multi-Temporal Change Detection Data Generator with Flexible Text Prompts via Diffusion Model. AAAI'2025. [[Paper](https://ojs.aaai.org/index.php/AAAI/article/view/33058) | [Code](https://github.com/DZhaoXd/ChangeDiff)]
 - PRISM: Pseudo-Labeling and Region-Based Inpainting for Synthetic Change Detection Modeling. GRSL'2025. [[Paper](https://ieeexplore.ieee.org/abstract/document/11002524)]
 - The Change You Want To Detect: Semantic Change Detection In Earth Observation With Hybrid Data Generation. CVPR'2025. [[Paper](https://openaccess.thecvf.com/content/CVPR2025/html/Benidir_The_Change_You_Want_To_Detect_Semantic_Change_Detection_In_CVPR_2025_paper.html)]
+- Open-vocabulary generative vision-language models for creating a large-scale remote sensing change detection dataset. [[Paper](https://www.sciencedirect.com/science/article/pii/S0924271625001595?ref=pdf_download&fr=RR-2&rr=9dc7a1840bc03dbd) | [Code](http://gpcv.whu.edu.cn/data)]
 - ChangeBridge: Spatiotemporal Image Generation with Multimodal Controls for Remote Sensing. CVPR'2026. [[Paper](https://arxiv.org/abs/2507.04678)]
 - DreamCD: A change-label-free framework for change detection via a weakly conditional semantic diffusion model in optical VHR imagery. JAG'2026. [[Paper](https://www.sciencedirect.com/science/article/pii/S1569843226000415) | [Code](https://github.com/tangkai-RS/DreamCD)]
-- Open-vocabulary generative vision-language models for creating a large-scale remote sensing change detection dataset. [[Paper](https://www.sciencedirect.com/science/article/pii/S0924271625001595?ref=pdf_download&fr=RR-2&rr=9dc7a1840bc03dbd) | [Code](http://gpcv.whu.edu.cn/data)]
 
 ## Open-Vocabulary Change Detection
 
 - Segment change model (scm) for unsupervised change detection in vhr remote sensing images: a case study of buildings. IGARSS'2024. [[Paper](https://arxiv.org/abs/2312.16410) | [Code](https://github.com/StephenApX/UCD-SCM)]
-- DynamicEarth: How Far are We from Open-Vocabulary Change Detection? AAAI'2026. [[Paper](https://arxiv.org/abs/2501.12931) | [Code](https://likyoo.github.io/DynamicEarth)]
+- Semantic-CD: Remote Sensing Image Semantic Change Detection towards Open-vocabulary Setting. arXiv'2025. [[Paper](https://arxiv.org/abs/2501.06808)]
+- SegEarth-OV3: Exploring SAM 3 for Open-Vocabulary Semantic Segmentation in Remote Sensing Images. arXiv'2025. [[Paper](https://arxiv.org/abs/2512.08730) | [Code](https://github.com/earth-insights/SegEarth-OV-3)]
 - UniVCD: A New Method for Unsupervised Change Detection in the Open-Vocabulary Era. arXiv'2025. [[Paper](https://arxiv.org/pdf/2512.13089) | [Code](https://github.com/Die-Xie/UniVCD)]
+- DynamicEarth: How Far are We from Open-Vocabulary Change Detection? AAAI'2026. [[Paper](https://arxiv.org/abs/2501.12931) | [Code](https://likyoo.github.io/DynamicEarth)]
 - OmniOVCD: Streamlining Open-Vocabulary Change Detection with SAM 3.  arXiv'2026. [[Paper](https://arxiv.org/abs/2601.13895)]
+- OpenDPR: Open-Vocabulary Change Detection via Vision-Centric Diffusion-Guided Prototype Retrieval for Remote Sensing Imagery. arXiv'2026. [[Paper](https://arxiv.org/abs/2603.27645) | [Project](https://github.com/guoqi2002/OpenDPR)]
 - CoRegOVCD: Consistency-Regularized Open-Vocabulary Change Detection. arXiv'2026. [[Paper](https://arxiv.org/abs/2604.02160)]
 - Seg2Change: Adapting Open-Vocabulary Semantic Segmentation Model for Remote Sensing Change Detection. arXiv'2026. [[Paper](https://arxiv.org/abs/2604.11231) | [Code](https://github.com/yogurts-sy/Seg2Change)]
-- SegEarth-OV3: Exploring SAM 3 for Open-Vocabulary Semantic Segmentation in Remote Sensing Images. arXiv'2025. [[Paper](https://arxiv.org/abs/2512.08730) | [Code](https://github.com/earth-insights/SegEarth-OV-3)]
 - ReA-OVCD: Reliability-Aware Open-Vocabulary Change Detection via Semantic and Spatial Refinement. arXiv'2026. [[Paper](https://arxiv.org/abs/2606.20032) | [Code](https://github.com/Funny0101/ReA-OVCD)]
 - Look Back Before You Change: Exploring Multimodal LLM Feedback for Training-free Open-Vocabulary Change Detection. arXiv'2026. [[Paper](https://arxiv.org/abs/2611.38701)]
-- OpenDPR: Open-Vocabulary Change Detection via Vision-Centric Diffusion-Guided Prototype Retrieval for Remote Sensing Imagery. arXiv'2026. [[Paper](https://arxiv.org/abs/2603.27645) | [Project](https://github.com/guoqi2002/OpenDPR)]
-- Semantic-CD: Remote Sensing Image Semantic Change Detection towards Open-vocabulary Setting. arXiv'2025. [[Paper](https://arxiv.org/abs/2501.06808)]
 
 ## Question Answering and Grounding
 
@@ -45,15 +45,15 @@
 
 ## Foundation Models for Change Detection
 
-- RSBuilding: Towards General Remote Sensing Image Building Extraction and Change Detection with Foundation Model. arXiv'2024. [[Paper](https://arxiv.org/abs/2403.07564)]
-- Segment Any Change. arXiv'2024. [[Paper](https://arxiv.org/abs/2402.01188) | [Project](https://github.com/Z-Zheng/pytorch-change-models)]
 - Time Travelling Pixels: Bitemporal Features Integration with Foundation Model for Remote Sensing Image Change Detection. arXiv'2023. [[Paper](https://arxiv.org/abs/2312.16202)]
+- Segment Any Change. arXiv'2024. [[Paper](https://arxiv.org/abs/2402.01188) | [Project](https://github.com/Z-Zheng/pytorch-change-models)]
+- RSBuilding: Towards General Remote Sensing Image Building Extraction and Change Detection with Foundation Model. arXiv'2024. [[Paper](https://arxiv.org/abs/2403.07564)]
 
 ## Language-Guided Change Understanding
 
-- Referring Change Detection in Remote Sensing Imagery. arXiv'2025. [[Paper](https://arxiv.org/abs/2512.11719) | [Project](https://yilmazkorkmaz1.github.io/RCD/)]
-- BTCChat: Advancing Remote Sensing Bi-temporal Change Captioning with Multimodal Large Language Model. arXiv'2025. [[Paper](https://arxiv.org/abs/2509.05895) | [Project](https://github.com/IntelliSensing/BTCChat)]
-- CCExpert: Advancing MLLM Capability in Remote Sensing Change Captioning with Difference-Aware Integration and a Foundational Dataset. arXiv'2024. [[Paper](https://arxiv.org/abs/2411.11360) | [Project](https://github.com/Meize0729/CCExpert)]
-- CDChat: A Large Multimodal Model for Remote Sensing Change Description. arXiv'2024. [[Paper](https://arxiv.org/abs/2409.16261)]
-- ChangeChat: An Interactive Model for Remote Sensing Change Analysis via Multimodal Instruction Tuning. arXiv'2024. [[Paper](https://arxiv.org/abs/2409.08582) | [Project](https://github.com/hanlinwu/ChangeChat)]
 - Semantic-CC: Boosting Remote Sensing Image Change Captioning via Foundational Knowledge and Semantic Guidance. arXiv'2024. [[Paper](https://arxiv.org/abs/2407.14032)]
+- ChangeChat: An Interactive Model for Remote Sensing Change Analysis via Multimodal Instruction Tuning. arXiv'2024. [[Paper](https://arxiv.org/abs/2409.08582) | [Project](https://github.com/hanlinwu/ChangeChat)]
+- CDChat: A Large Multimodal Model for Remote Sensing Change Description. arXiv'2024. [[Paper](https://arxiv.org/abs/2409.16261)]
+- CCExpert: Advancing MLLM Capability in Remote Sensing Change Captioning with Difference-Aware Integration and a Foundational Dataset. arXiv'2024. [[Paper](https://arxiv.org/abs/2411.11360) | [Project](https://github.com/Meize0729/CCExpert)]
+- BTCChat: Advancing Remote Sensing Bi-temporal Change Captioning with Multimodal Large Language Model. arXiv'2025. [[Paper](https://arxiv.org/abs/2509.05895) | [Project](https://github.com/IntelliSensing/BTCChat)]
+- Referring Change Detection in Remote Sensing Imagery. arXiv'2025. [[Paper](https://arxiv.org/abs/2512.11719) | [Project](https://yilmazkorkmaz1.github.io/RCD/)]
