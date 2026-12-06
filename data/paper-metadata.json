@@ -22009,6 +22009,436 @@
       "verifiedAt": "2026-12-06",
       "officialPublicationDate": "2025",
       "pages": "3809-3818"
+    },
+    "arxiv-2303.17778": {
+      "title": "CrossLoc3D: Aerial-Ground Cross-Source 3D Place Recognition",
+      "arxiv": "2303.17778",
+      "arxivVersion": 2,
+      "year": 2023,
+      "venue": "ICCV",
+      "conferenceName": "ICCV",
+      "authors": [
+        "Tianrui Guan",
+        "Aswath Muthuselvam",
+        "Montana Hoover",
+        "Xijun Wang",
+        "Jing Liang",
+        "Adarsh Jagan Sathyamoorthy",
+        "Damon Conover",
+        "Dinesh Manocha"
+      ],
+      "published": "2023-03-31T02:50:52Z",
+      "publicationDate": "2023",
+      "doi": "",
+      "abstract": "We present CrossLoc3D, a novel 3D place recognition method that solves a large-scale point matching problem in a cross-source setting. Cross-source point cloud data corresponds to point sets captured by depth sensors with different accuracies or from different distances and perspectives. We address the challenges in terms of developing 3D place recognition methods that account for the representation gap between points captured by different sources. Our method handles cross-source data by utilizing multi-grained features and selecting convolution kernel sizes that correspond to most prominent features. Inspired by the diffusion models, our method uses a novel iterative refinement process that gradually shifts the embedding spaces from different sources to a single canonical space for better metric learning. In addition, we present CS-Campus3D, the first 3D aerial-ground cross-source dataset consisting of point cloud data from both aerial and ground LiDAR scans. The point clouds in CS-Campus3D have representation gaps and other features like different views, point densities, and noise patterns. We show that our CrossLoc3D algorithm can achieve an improvement of 4.74% - 15.37% in terms of the top 1 average recall on our CS-Campus3D benchmark and achieves performance comparable to state-of-the-art 3D place recognition method on the Oxford RobotCar. The code and CS-CAMPUS3D benchmark will be available at github.com/rayguan97/crossloc3d.",
+      "abstractSource": "arXiv metadata (CC0)",
+      "metadataSource": "https://arxiv.org/abs/2303.17778",
+      "venueSource": "https://openaccess.thecvf.com/content/ICCV2023/html/Guan_CrossLoc3D_Aerial-Ground_Cross-Source_3D_Place_Recognition_ICCV_2023_paper.html",
+      "authorSource": "https://openaccess.thecvf.com/content/ICCV2023/html/Guan_CrossLoc3D_Aerial-Ground_Cross-Source_3D_Place_Recognition_ICCV_2023_paper.html",
+      "identityUrls": [
+        "https://openaccess.thecvf.com/content/ICCV2023/html/Guan_CrossLoc3D_Aerial-Ground_Cross-Source_3D_Place_Recognition_ICCV_2023_paper.html",
+        "https://arxiv.org/abs/2303.17778",
+        "https://www.alphaxiv.org/abs/2303.17778"
+      ],
+      "verifiedAt": "2026-12-06",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2303.17778",
+      "alphaXivVerifiedAt": "2026-12-06",
+      "officialPublicationDate": "2023",
+      "pages": "11335-11344",
+      "officialAuthorStrings": [
+        "Guan, Tianrui",
+        "Muthuselvam, Aswath",
+        "Hoover, Montana",
+        "Wang, Xijun",
+        "Liang, Jing",
+        "Sathyamoorthy, Adarsh Jagan",
+        "Conover, Damon",
+        "Manocha, Dinesh"
+      ],
+      "projectLinkProvenance": [
+        {
+          "url": "https://github.com/rayguan97/crossloc3d",
+          "resolvedUrl": "https://github.com/rayguan97/crossloc3d",
+          "status": 200,
+          "source": "https://arxiv.org/html/2303.17778v2",
+          "checkedAt": "2026-12-06T23:00:37+00:00",
+          "title": "GitHub - rayguan97/crossloc3d: CrossLoc3D: Aerial-Ground Cross-Source 3D Place Recognition -- ICCV 2023 · GitHub"
+        }
+      ]
+    },
+    "arxiv-2307.08015": {
+      "title": "Boosting 3-DoF Ground-to-Satellite Camera Localization Accuracy via Geometry-Guided Cross-View Transformer",
+      "arxiv": "2307.08015",
+      "arxivVersion": 3,
+      "year": 2023,
+      "venue": "ICCV",
+      "conferenceName": "ICCV",
+      "authors": [
+        "Yujiao Shi",
+        "Fei Wu",
+        "Akhil Perincherry",
+        "Ankit Vora",
+        "Hongdong Li"
+      ],
+      "published": "2023-07-16T11:52:27Z",
+      "publicationDate": "2023",
+      "doi": "",
+      "abstract": "Image retrieval-based cross-view localization methods often lead to very coarse camera pose estimation, due to the limited sampling density of the database satellite images. In this paper, we propose a method to increase the accuracy of a ground camera's location and orientation by estimating the relative rotation and translation between the ground-level image and its matched/retrieved satellite image. Our approach designs a geometry-guided cross-view transformer that combines the benefits of conventional geometry and learnable cross-view transformers to map the ground-view observations to an overhead view. Given the synthesized overhead view and observed satellite feature maps, we construct a neural pose optimizer with strong global information embedding ability to estimate the relative rotation between them. After aligning their rotations, we develop an uncertainty-guided spatial correlation to generate a probability map of the vehicle locations, from which the relative translation can be determined. Experimental results demonstrate that our method significantly outperforms the state-of-the-art. Notably, the likelihood of restricting the vehicle lateral pose to be within 1m of its Ground Truth (GT) value on the cross-view KITTI dataset has been improved from $35.54\\%$ to $76.44\\%$, and the likelihood of restricting the vehicle orientation to be within $1^{\\circ}$ of its GT value has been improved from $19.64\\%$ to $99.10\\%$.",
+      "abstractSource": "arXiv metadata (CC0)",
+      "metadataSource": "https://arxiv.org/abs/2307.08015",
+      "venueSource": "https://openaccess.thecvf.com/content/ICCV2023/html/Shi_Boosting_3-DoF_Ground-to-Satellite_Camera_Localization_Accuracy_via_Geometry-Guided_Cross-View_Transformer_ICCV_2023_paper.html",
+      "authorSource": "https://openaccess.thecvf.com/content/ICCV2023/html/Shi_Boosting_3-DoF_Ground-to-Satellite_Camera_Localization_Accuracy_via_Geometry-Guided_Cross-View_Transformer_ICCV_2023_paper.html",
+      "identityUrls": [
+        "https://openaccess.thecvf.com/content/ICCV2023/html/Shi_Boosting_3-DoF_Ground-to-Satellite_Camera_Localization_Accuracy_via_Geometry-Guided_Cross-View_Transformer_ICCV_2023_paper.html",
+        "https://arxiv.org/abs/2307.08015",
+        "https://www.alphaxiv.org/abs/2307.08015"
+      ],
+      "verifiedAt": "2026-12-06",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2307.08015",
+      "alphaXivVerifiedAt": "2026-12-06",
+      "officialPublicationDate": "2023",
+      "pages": "21516-21526",
+      "officialAuthorStrings": [
+        "Shi, Yujiao",
+        "Wu, Fei",
+        "Perincherry, Akhil",
+        "Vora, Ankit",
+        "Li, Hongdong"
+      ],
+      "projectLinkProvenance": [
+        {
+          "url": "https://github.com/shiyujiao/Boosting3DoFAccuracy.git",
+          "resolvedUrl": "https://github.com/YujiaoShi/Boosting3DoFAccuracy",
+          "status": 200,
+          "source": "https://arxiv.org/html/2307.08015v3",
+          "checkedAt": "2026-12-06T23:00:40+00:00",
+          "title": "GitHub - YujiaoShi/Boosting3DoFAccuracy: ICCV2023: Boosting 3-DoF Ground-to-Satellite Camera Localization Accuracy via Geometry-Guided Cross-View Transformer · GitHub"
+        }
+      ]
+    },
+    "arxiv-2409.06471": {
+      "title": "Weakly-supervised Camera Localization by Ground-to-satellite Image Registration",
+      "arxiv": "2409.06471",
+      "arxivVersion": 1,
+      "year": 2024,
+      "venue": "ECCV",
+      "conferenceName": "ECCV",
+      "authors": [
+        "Yujiao Shi",
+        "HONGDONG LI",
+        "Akhil Perincherry",
+        "Ankit Vora"
+      ],
+      "published": "2024-09-10T12:57:16Z",
+      "publicationDate": "2024",
+      "doi": "",
+      "abstract": "The ground-to-satellite image matching/retrieval was initially proposed for city-scale ground camera localization. This work addresses the problem of improving camera pose accuracy by ground-to-satellite image matching after a coarse location and orientation have been obtained, either from the city-scale retrieval or from consumer-level GPS and compass sensors. Existing learning-based methods for solving this task require accurate GPS labels of ground images for network training. However, obtaining such accurate GPS labels is difficult, often requiring an expensive {\\color{black}Real Time Kinematics (RTK)} setup and suffering from signal occlusion, multi-path signal disruptions, \\etc. To alleviate this issue, this paper proposes a weakly supervised learning strategy for ground-to-satellite image registration when only noisy pose labels for ground images are available for network training. It derives positive and negative satellite images for each ground image and leverages contrastive learning to learn feature representations for ground and satellite images useful for translation estimation. We also propose a self-supervision strategy for cross-view image relative rotation estimation, which trains the network by creating pseudo query and reference image pairs. Experimental results show that our weakly supervised learning strategy achieves the best performance on cross-area evaluation compared to recent state-of-the-art methods that are reliant on accurate pose labels for supervision.",
+      "abstractSource": "arXiv metadata (CC0)",
+      "metadataSource": "https://arxiv.org/abs/2409.06471",
+      "venueSource": "https://www.ecva.net/papers/eccv_2024/papers_ECCV/html/1358_ECCV_2024_paper.php",
+      "authorSource": "https://www.ecva.net/papers/eccv_2024/papers_ECCV/html/1358_ECCV_2024_paper.php",
+      "identityUrls": [
+        "https://www.ecva.net/papers/eccv_2024/papers_ECCV/html/1358_ECCV_2024_paper.php",
+        "https://arxiv.org/abs/2409.06471",
+        "https://www.alphaxiv.org/abs/2409.06471"
+      ],
+      "verifiedAt": "2026-12-06",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2409.06471",
+      "alphaXivVerifiedAt": "2026-12-06",
+      "conferenceTrack": "Main conference",
+      "authorVersionProvenance": {
+        "conferenceAuthors": [
+          "Yujiao Shi",
+          "HONGDONG LI",
+          "Akhil Perincherry",
+          "Ankit Vora"
+        ],
+        "conferenceSource": "https://www.ecva.net/papers/eccv_2024/papers_ECCV/html/1358_ECCV_2024_paper.php",
+        "arxivAuthors": [
+          "Yujiao Shi",
+          "Hongdong Li",
+          "Akhil Perincherry",
+          "Ankit Vora"
+        ],
+        "arxivSource": "http://arxiv.org/abs/2409.06471v1",
+        "note": "Official bibliography retained; source-version and orthographic differences remain explicit."
+      },
+      "projectLinkProvenance": [
+        {
+          "url": "https://github.com/YujiaoShi/G2SWeakly.git",
+          "resolvedUrl": "https://github.com/YujiaoShi/G2SWeakly",
+          "status": 200,
+          "source": "https://arxiv.org/html/2409.06471v1",
+          "checkedAt": "2026-12-06T23:00:42+00:00",
+          "title": "GitHub - YujiaoShi/G2SWeakly: Code for ECCV2024: Weakly-supervised Camera Localization by Ground-to-satellite Image Registration · GitHub"
+        }
+      ]
+    },
+    "arxiv-2405.19836": {
+      "title": "The Merit of River Network Topology for Neural Flood Forecasting",
+      "arxiv": "2405.19836",
+      "arxivVersion": 1,
+      "year": 2024,
+      "venue": "ICML",
+      "conferenceName": "ICML",
+      "authors": [
+        "Nikolas Kirschstein",
+        "Yixuan Sun"
+      ],
+      "published": "2024-05-30T08:45:45Z",
+      "publicationDate": "2024-07",
+      "doi": "10.5555/3692070.3693060",
+      "abstract": "Climate change exacerbates riverine floods, which occur with higher frequency and intensity than ever. The much-needed forecasting systems typically rely on accurate river discharge predictions. To this end, the SOTA data-driven approaches treat forecasting at spatially distributed gauge stations as isolated problems, even within the same river network. However, incorporating the known topology of the river network into the prediction model has the potential to leverage the adjacency relationship between gauges. Thus, we model river discharge for a network of gauging stations with GNNs and compare the forecasting performance achieved by different adjacency definitions. Our results show that the model fails to benefit from the river network topology information, both on the entire network and small subgraphs. The learned edge weights correlate with neither of the static definitions and exhibit no regular pattern. Furthermore, the GNNs struggle to predict sudden, narrow discharge spikes. Our work hints at a more general underlying phenomenon of neural prediction not always benefitting from graphical structure and may inspire a systematic study of the conditions under which this happens.",
+      "abstractSource": "arXiv metadata (CC0)",
+      "metadataSource": "https://arxiv.org/abs/2405.19836",
+      "venueSource": "https://proceedings.mlr.press/v235/kirschstein24a.html",
+      "authorSource": "https://proceedings.mlr.press/v235/kirschstein24a.html",
+      "identityUrls": [
+        "https://proceedings.mlr.press/v235/kirschstein24a.html",
+        "https://arxiv.org/abs/2405.19836",
+        "https://www.alphaxiv.org/abs/2405.19836"
+      ],
+      "verifiedAt": "2026-12-06",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2405.19836",
+      "alphaXivVerifiedAt": "2026-12-06",
+      "officialPublicationDate": "2024-07-08",
+      "pages": "24713-24725"
+    },
+    "arxiv-2405.13796": {
+      "title": "Generalizing Weather Forecast to Fine-grained Temporal Scales via Physics-AI Hybrid Modeling",
+      "arxiv": "2405.13796",
+      "arxivVersion": 5,
+      "year": 2024,
+      "venue": "NeurIPS",
+      "conferenceName": "NeurIPS",
+      "authors": [
+        "Wanghan Xu",
+        "Fenghua Ling",
+        "Wenlong Zhang",
+        "Tao Han",
+        "Hao Chen",
+        "Wanli Ouyang",
+        "Lei Bai"
+      ],
+      "published": "2024-05-22T16:21:02Z",
+      "publicationDate": "2024-12",
+      "doi": "10.52202/079017-0734",
+      "abstract": "Data-driven artificial intelligence (AI) models have made significant advancements in weather forecasting, particularly in medium-range and nowcasting. However, most data-driven weather forecasting models are black-box systems that focus on learning data mapping rather than fine-grained physical evolution in the time dimension. Consequently, the limitations in the temporal scale of datasets prevent these models from forecasting at finer time scales. This paper proposes a physics-AI hybrid model (i.e., WeatherGFT) which generalizes weather forecasts to finer-grained temporal scales beyond training dataset. Specifically, we employ a carefully designed PDE kernel to simulate physical evolution on a small time scale (e.g., 300 seconds) and use a parallel neural networks with a learnable router for bias correction. Furthermore, we introduce a lead time-aware training framework to promote the generalization of the model at different lead times. The weight analysis of physics-AI modules indicates that physics conducts major evolution while AI performs corrections adaptively. Extensive experiments show that WeatherGFT trained on an hourly dataset, effectively generalizes forecasts across multiple time scales, including 30-minute, which is even smaller than the dataset's temporal resolution.",
+      "abstractSource": "arXiv metadata (CC0)",
+      "metadataSource": "https://arxiv.org/abs/2405.13796",
+      "venueSource": "https://proceedings.neurips.cc/paper_files/paper/2024/hash/298c3e32d7d402189444be2ff5d19979-Abstract-Conference.html",
+      "authorSource": "https://proceedings.neurips.cc/paper_files/paper/2024/hash/298c3e32d7d402189444be2ff5d19979-Abstract-Conference.html",
+      "identityUrls": [
+        "https://proceedings.neurips.cc/paper_files/paper/2024/hash/298c3e32d7d402189444be2ff5d19979-Abstract-Conference.html",
+        "https://arxiv.org/abs/2405.13796",
+        "https://www.alphaxiv.org/abs/2405.13796"
+      ],
+      "verifiedAt": "2026-12-06",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2405.13796",
+      "alphaXivVerifiedAt": "2026-12-06",
+      "conferenceTrack": "Main conference",
+      "officialPublicationDate": "2024-12-16",
+      "pages": "23325-23351",
+      "officialAuthorStrings": [
+        "Xu, Wanghan",
+        "Ling, Fenghua",
+        "Zhang, Wenlong",
+        "Han, Tao",
+        "Chen, Hao",
+        "Ouyang, Wanli",
+        "Bai, Lei"
+      ],
+      "projectLinkProvenance": [
+        {
+          "url": "https://github.com/black-yt/WeatherGFT",
+          "resolvedUrl": "https://github.com/black-yt/WeatherGFT",
+          "status": 200,
+          "source": "https://arxiv.org/html/2405.13796v5",
+          "checkedAt": "2026-12-06T23:00:44+00:00",
+          "title": "GitHub - black-yt/WeatherGFT: [NeurIPS'24] Generalizing Weather Forecast to Fine-grained Temporal Scales via Physics-AI Hybrid Modeling · GitHub"
+        }
+      ]
+    },
+    "arxiv-2305.14244": {
+      "title": "Federated Prompt Learning for Weather Foundation Models on Devices",
+      "arxiv": "2305.14244",
+      "arxivVersion": 2,
+      "year": 2024,
+      "venue": "IJCAI",
+      "conferenceName": "IJCAI",
+      "authors": [
+        "Shengchao Chen",
+        "Guodong Long",
+        "Tao Shen",
+        "Jing Jiang",
+        "Chengqi Zhang"
+      ],
+      "published": "2023-05-23T16:59:20Z",
+      "publicationDate": "2024",
+      "doi": "10.24963/ijcai.2024/638",
+      "abstract": "On-device intelligence for weather forecasting uses local deep learning models to analyze weather patterns without centralized cloud computing, holds significance for supporting human activates. Federated Learning is a promising solution for such forecasting by enabling collaborative model training without sharing raw data. However, it faces three main challenges that hinder its reliability: (1) data heterogeneity among devices due to geographic differences; (2) data homogeneity within individual devices and (3) communication overload from sending large model parameters for collaboration. To address these challenges, this paper propose Federated Prompt Learning for Weather Foundation Models on Devices (FedPoD), which enables devices to obtain highly customized models while maintaining communication efficiency. Concretely, our Adaptive Prompt Tuning leverages lightweight prompts guide frozen foundation model to generate more precise predictions, also conducts prompt-based multi-level communication to encourage multi-source knowledge fusion and regulate optimization. Additionally, Dynamic Graph Modeling constructs graphs from prompts, prioritizing collaborative training among devices with similar data distributions to against heterogeneity. Extensive experiments demonstrates FedPoD leads the performance among state-of-the-art baselines across various setting in real-world on-device weather forecasting datasets.",
+      "abstractSource": "arXiv metadata (CC0)",
+      "metadataSource": "https://arxiv.org/abs/2305.14244",
+      "venueSource": "https://ijcai.org/proceedings/2024/638",
+      "authorSource": "https://ijcai.org/proceedings/2024/638",
+      "identityUrls": [
+        "https://ijcai.org/proceedings/2024/638",
+        "https://arxiv.org/abs/2305.14244",
+        "https://www.alphaxiv.org/abs/2305.14244"
+      ],
+      "verifiedAt": "2026-12-06",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2305.14244",
+      "alphaXivVerifiedAt": "2026-12-06",
+      "conferenceTrack": "Proceedings; individual track requires review",
+      "officialPublicationDate": "2024",
+      "pages": "5772-5780",
+      "projectLinkProvenance": [
+        {
+          "url": "https://github.com/shengchaochen82/FedPoD",
+          "resolvedUrl": "https://github.com/shengchaochen82/FedPoD",
+          "status": 200,
+          "source": "https://arxiv.org/html/2305.14244v2",
+          "checkedAt": "2026-12-06T23:00:47+00:00",
+          "title": "GitHub - shengchaochen82/FedPoD: Official implement for IJCAI'24 paper ''Federated Prompt Learning for Weather Foundation Models on Devices''. · GitHub"
+        }
+      ]
+    },
+    "arxiv-2110.02871": {
+      "title": "ClimateGAN: Raising Climate Change Awareness by Generating Images of Floods",
+      "arxiv": "2110.02871",
+      "arxivVersion": 1,
+      "year": 2022,
+      "venue": "ICLR",
+      "conferenceName": "ICLR",
+      "authors": [
+        "Victor Schmidt",
+        "Alexandra Luccioni",
+        "Mélisande Teng",
+        "Tianyu Zhang",
+        "Alexia Reynaud",
+        "Sunand Raghupathi",
+        "Gautier Cosne",
+        "Adrien Juraver",
+        "Vahe Vardanyan",
+        "Alex Hernandez-Garcia",
+        "Yoshua Bengio"
+      ],
+      "published": "2021-10-06T15:54:57Z",
+      "publicationDate": "2022",
+      "doi": "",
+      "abstract": "Climate change is a major threat to humanity, and the actions required to prevent its catastrophic consequences include changes in both policy-making and individual behaviour. However, taking action requires understanding the effects of climate change, even though they may seem abstract and distant. Projecting the potential consequences of extreme climate events such as flooding in familiar places can help make the abstract impacts of climate change more concrete and encourage action. As part of a larger initiative to build a website that projects extreme climate events onto user-chosen photos, we present our solution to simulate photo-realistic floods on authentic images. To address this complex task in the absence of suitable training data, we propose ClimateGAN, a model that leverages both simulated and real data for unsupervised domain adaptation and conditional image generation. In this paper, we describe the details of our framework, thoroughly evaluate components of our architecture and demonstrate that our model is capable of robustly generating photo-realistic flooding.",
+      "abstractSource": "arXiv metadata (CC0)",
+      "metadataSource": "https://arxiv.org/abs/2110.02871",
+      "venueSource": "https://iclr.cc/virtual/2022/poster/6224",
+      "authorSource": "https://iclr.cc/virtual/2022/poster/6224",
+      "identityUrls": [
+        "https://iclr.cc/virtual/2022/poster/6224",
+        "https://arxiv.org/abs/2110.02871",
+        "https://www.alphaxiv.org/abs/2110.02871"
+      ],
+      "verifiedAt": "2026-12-06",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2110.02871",
+      "alphaXivVerifiedAt": "2026-12-06",
+      "conferenceTrack": "Main conference",
+      "officialStatus": "2022 Poster",
+      "presentationType": "Poster",
+      "authorVersionProvenance": {
+        "conferenceAuthors": [
+          "Victor Schmidt",
+          "Alexandra Luccioni",
+          "Mélisande Teng",
+          "Tianyu Zhang",
+          "Alexia Reynaud",
+          "Sunand Raghupathi",
+          "Gautier Cosne",
+          "Adrien Juraver",
+          "Vahe Vardanyan",
+          "Alex Hernandez-Garcia",
+          "Yoshua Bengio"
+        ],
+        "conferenceSource": "https://iclr.cc/virtual/2022/poster/6224",
+        "arxivAuthors": [
+          "Victor Schmidt",
+          "Alexandra Sasha Luccioni",
+          "Mélisande Teng",
+          "Tianyu Zhang",
+          "Alexia Reynaud",
+          "Sunand Raghupathi",
+          "Gautier Cosne",
+          "Adrien Juraver",
+          "Vahe Vardanyan",
+          "Alex Hernandez-Garcia",
+          "Yoshua Bengio"
+        ],
+        "arxivSource": "http://arxiv.org/abs/2110.02871v1",
+        "note": "Official bibliography retained; source-version and orthographic differences remain explicit."
+      }
+    },
+    "arxiv-2308.06198": {
+      "title": "DIG In: Evaluating Disparities in Image Generations with Indicators for Geographic Diversity",
+      "arxiv": "2308.06198",
+      "arxivVersion": 3,
+      "year": 2024,
+      "venue": "ICLR",
+      "conferenceName": "ICLR",
+      "authors": [
+        "Melissa Hall",
+        "Candace Ross",
+        "Adina Williams",
+        "Nicolas Carion",
+        "Michal Drozdzal",
+        "Adriana Romero-Soriano"
+      ],
+      "published": "2023-08-11T15:43:37Z",
+      "publicationDate": "2024",
+      "doi": "",
+      "abstract": "The unprecedented photorealistic results achieved by recent text-to-image generative systems and their increasing use as plug-and-play content creation solutions make it crucial to understand their potential biases. In this work, we introduce three indicators to evaluate the realism, diversity and prompt-generation consistency of text-to-image generative systems when prompted to generate objects from across the world. Our indicators complement qualitative analysis of the broader impact of such systems by enabling automatic and efficient benchmarking of geographic disparities, an important step towards building responsible visual content creation systems. We use our proposed indicators to analyze potential geographic biases in state-of-the-art visual content creation systems and find that: (1) models have less realism and diversity of generations when prompting for Africa and West Asia than Europe, (2) prompting with geographic information comes at a cost to prompt-consistency and diversity of generated images, and (3) models exhibit more region-level disparities for some objects than others. Perhaps most interestingly, our indicators suggest that progress in image generation quality has come at the cost of real-world geographic representation. Our comprehensive evaluation constitutes a crucial step towards ensuring a positive experience of visual content creation for everyone.",
+      "abstractSource": "arXiv metadata (CC0)",
+      "metadataSource": "https://arxiv.org/abs/2308.06198",
+      "venueSource": "https://iclr.cc/virtual/2024/poster/21751",
+      "authorSource": "https://iclr.cc/virtual/2024/poster/21751",
+      "identityUrls": [
+        "https://iclr.cc/virtual/2024/poster/21751",
+        "https://arxiv.org/abs/2308.06198",
+        "https://www.alphaxiv.org/abs/2308.06198"
+      ],
+      "verifiedAt": "2026-12-06",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2308.06198",
+      "alphaXivVerifiedAt": "2026-12-06",
+      "conferenceTrack": "Main conference",
+      "officialStatus": "2024 Poster",
+      "presentationType": "Poster",
+      "authorVersionProvenance": {
+        "conferenceAuthors": [
+          "Melissa Hall",
+          "Candace Ross",
+          "Adina Williams",
+          "Nicolas Carion",
+          "Michal Drozdzal",
+          "Adriana Romero-Soriano"
+        ],
+        "conferenceSource": "https://iclr.cc/virtual/2024/poster/21751",
+        "arxivAuthors": [
+          "Melissa Hall",
+          "Candace Ross",
+          "Adina Williams",
+          "Nicolas Carion",
+          "Michal Drozdzal",
+          "Adriana Romero Soriano"
+        ],
+        "arxivSource": "http://arxiv.org/abs/2308.06198v3",
+        "note": "Official bibliography retained; source-version and orthographic differences remain explicit."
+      },
+      "projectLinkProvenance": [
+        {
+          "url": "https://github.com/facebookresearch/DIG-In",
+          "resolvedUrl": "https://github.com/facebookresearch/DIG-In",
+          "status": 200,
+          "source": "https://arxiv.org/html/2308.06198v3",
+          "checkedAt": "2026-12-06T23:00:49+00:00",
+          "title": "GitHub - facebookresearch/DIG-In: This library supports evaluating disparities in generated image quality, diversity, and consistency between geographic regions. · GitHub"
+        }
+      ]
     }
   }
 }

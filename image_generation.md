@@ -58,3 +58,7 @@
 - Controllable Satellite-to-Street-View Synthesis with Precise Pose Alignment and Zero-Shot Environmental Control. ICLR'2025. [[Paper](https://www.alphaxiv.org/abs/2502.03498)]
 - EcoMapper: Generative Modeling for Climate-Aware Satellite Imagery. ICML'2025. [[Paper](https://proceedings.mlr.press/v267/goktepe25a.html)] [[Code](https://github.com/maltevb/ecomapper)]
 - SatDreamer360: Multiview-Consistent Generation of Ground-Level Scenes from Satellite Imagery. ICLR'2026. [[Paper](https://www.alphaxiv.org/abs/2506.00600)]
+
+## Climate Impact Visualization
+
+- ClimateGAN: Raising Climate Change Awareness by Generating Images of Floods. ICLR'2022. [[Paper](https://www.alphaxiv.org/abs/2110.02871)]

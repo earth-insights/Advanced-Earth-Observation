@@ -17,6 +17,7 @@
 - Scaling transformer neural networks for skillful and reliable medium-range weather forecasting. NeurIPS'2024. [[Paper](https://www.alphaxiv.org/abs/2312.03876)]
 - Earthfarseer: Versatile Spatio-Temporal Dynamical Systems Modeling in One Model. AAAI'2024. [[Paper](https://www.alphaxiv.org/abs/2312.08403)]
 - ClimODE: Climate and Weather Forecasting with Physics-informed Neural ODEs. ICLR'2024. [[Paper](https://www.alphaxiv.org/abs/2404.10024)]
+- Generalizing Weather Forecast to Fine-grained Temporal Scales via Physics-AI Hybrid Modeling. NeurIPS'2024. [[Paper](https://www.alphaxiv.org/abs/2405.13796) | [Code](https://github.com/black-yt/WeatherGFT)]
 - OneForecast: A Universal Framework for Global and Regional Weather Forecasting. ICML'2025. [[Paper](https://www.alphaxiv.org/abs/2502.00338)]
 - PIPE: Physics-Informed Position Encoding for Alignment of Satellite Images and Time Series in Typhoon Forecasting. NeurIPS'2025. [[Paper](https://www.alphaxiv.org/abs/2506.14786)]
 
@@ -72,8 +73,13 @@
 
 ## Hydrologic and Flood Modeling
 
+- The Merit of River Network Topology for Neural Flood Forecasting. ICML'2024. [[Paper](https://www.alphaxiv.org/abs/2405.19836)]
 - Pluvial Flood Emulation with Hydraulics-informed Message Passing. ICML'2024. [[Paper](https://proceedings.mlr.press/v235/kazadi24a.html)]
 
 ## Weather Forecast Quality and Interpretation
 
 - RadarQA: Multi-modal Quality Analysis of Weather Radar Forecasts. NeurIPS'2025. [[Paper](https://www.alphaxiv.org/abs/2508.12291)]
+
+## Federated and Parameter-Efficient Weather Adaptation
+
+- Federated Prompt Learning for Weather Foundation Models on Devices. IJCAI'2024. [[Paper](https://www.alphaxiv.org/abs/2305.14244) | [Code](https://github.com/shengchaochen82/FedPoD)]

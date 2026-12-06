@@ -1,52 +1,63 @@
 {
   "updatedAt": "2026-12-06",
-  "batch": "conference-backfill-city-generation-and-geographic-transfer",
+  "batch": "conference-backfill-earlier-geometry-weather-and-geographic-evaluation",
   "addedPaperIds": [
-    "paper-64c820337c1090",
-    "paper-8aedc05dbd4c7b",
-    "paper-2c2d648ca40076",
-    "paper-de97d399490bb1",
-    "paper-25e81caf8c84b1"
+    "arxiv-2303.17778",
+    "arxiv-2307.08015",
+    "arxiv-2409.06471",
+    "arxiv-2405.19836",
+    "arxiv-2405.13796",
+    "arxiv-2305.14244",
+    "arxiv-2110.02871",
+    "arxiv-2308.06198"
   ],
   "papers": [
     {
-      "id": "paper-64c820337c1090",
-      "label": "Geometry-aware city generation",
+      "id": "arxiv-2405.13796",
+      "label": "Forecasting between observed time steps",
       "reason": {
-        "en": "Satellite-derived structure guides consistent multiview generation and 3D reconstruction.",
-        "zh": "用卫星图像中的结构信息引导多视角生成与3D城市重建。"
+        "en": "Physics-AI hybrid dynamics generalize forecasts beyond the temporal resolution used in training.",
+        "zh": "以 physics-AI hybrid dynamics，将天气预报扩展到比训练观测更细的时间尺度。"
       }
     },
     {
-      "id": "paper-8aedc05dbd4c7b",
-      "label": "Multiscale geographic representations",
+      "id": "arxiv-2409.06471",
+      "label": "Localization with noisy pose labels",
       "reason": {
-        "en": "Hierarchical embeddings connect grids and geographic entities for adapted environmental forecasting.",
-        "zh": "以层级地理表示连接 grid 与不同边界实体，支持环境预测。"
+        "en": "Weak supervision and relative-rotation self-supervision refine ground-to-satellite camera localization.",
+        "zh": "用弱监督与相对旋转自监督，从含噪位姿标签学习 ground-to-satellite 精细定位。"
       }
     },
     {
-      "id": "paper-2c2d648ca40076",
-      "label": "Language-regularized LiDAR localization",
+      "id": "arxiv-2405.19836",
+      "label": "When does river topology help?",
       "reason": {
-        "en": "Pose-aware training cues transfer into a single-scan LiDAR-only coordinate regressor.",
-        "zh": "将位姿文本训练信号迁移到单帧 LiDAR-only 坐标回归。"
+        "en": "A controlled neural flood-forecasting study tests the value of physical graph connections.",
+        "zh": "通过受控的神经洪水预报实验，检验物理河网连接的实际价值。"
       }
     },
     {
-      "id": "paper-de97d399490bb1",
-      "label": "Compact geographic retrieval",
+      "id": "arxiv-2308.06198",
+      "label": "Geographic diversity in generation",
       "reason": {
-        "en": "Semantic distillation and nested prefixes offer several descriptor budgets from one model.",
-        "zh": "通过语义 distillation 与 nested prefixes，让同一模型支持多种描述子预算。"
+        "en": "Country- and region-level indicators evaluate representation disparities in generated imagery.",
+        "zh": "以国家与地区层面的指标，评估生成图像中的地理表征差异。"
       }
     },
     {
-      "id": "paper-25e81caf8c84b1",
-      "label": "Continual remote-sensing detection",
+      "id": "arxiv-2303.17778",
+      "label": "Bridging aerial and ground point clouds",
       "reason": {
-        "en": "Selective replay and query transport address sequential remote-sensing domain shifts.",
-        "zh": "结合选择性 replay 与 query transport，处理遥感检测的连续域变化。"
+        "en": "Cross-source 3D descriptors address differences in viewpoint, density and sensor characteristics.",
+        "zh": "以 cross-source 3D descriptors，应对空地之间的视角、点密度与传感器差异。"
+      }
+    },
+    {
+      "id": "arxiv-2305.14244",
+      "label": "Personalized weather models on devices",
+      "reason": {
+        "en": "Federated prompt adaptation shares lightweight knowledge across geographically diverse devices.",
+        "zh": "以 federated prompt adaptation，在地理分布不同的设备间共享轻量知识。"
       }
     }
   ]

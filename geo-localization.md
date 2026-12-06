@@ -48,3 +48,12 @@
 ## Compact Semantic Place Recognition
 
 - Efficient Visual Place Recognition Through Multimodal Semantic Knowledge Integration. ICCV'2025. [[Paper](https://openaccess.thecvf.com/content/ICCV2025/html/Zhang_Efficient_Visual_Place_Recognition_Through_Multimodal_Semantic_Knowledge_Integration_ICCV_2025_paper.html)]
+
+## Cross-Source 3D Place Recognition
+
+- CrossLoc3D: Aerial-Ground Cross-Source 3D Place Recognition. ICCV'2023. [[Paper](https://www.alphaxiv.org/abs/2303.17778) | [Code](https://github.com/rayguan97/crossloc3d)]
+
+## Geometry-Guided and Weakly Supervised Localization
+
+- Boosting 3-DoF Ground-to-Satellite Camera Localization Accuracy via Geometry-Guided Cross-View Transformer. ICCV'2023. [[Paper](https://www.alphaxiv.org/abs/2307.08015) | [Code](https://github.com/shiyujiao/Boosting3DoFAccuracy.git)]
+- Weakly-supervised Camera Localization by Ground-to-satellite Image Registration. ECCV'2024. [[Paper](https://www.alphaxiv.org/abs/2409.06471) | [Code](https://github.com/YujiaoShi/G2SWeakly.git)]

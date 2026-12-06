@@ -48056,7 +48056,3654 @@
           "excerptCharacters": 479
         }
       ]
+    },
+    "2303.17778": {
+      "arxiv": "2303.17778",
+      "candidate": "candidate-b6cd237e0677b6f2",
+      "title": "CrossLoc3D: Aerial-Ground Cross-Source 3D Place Recognition",
+      "source": "https://arxiv.org/html/2303.17778v2",
+      "checkedAt": "2026-12-06T22:53:23+00:00",
+      "downloadedPdf": false,
+      "status": "primary-bibliography-parsed",
+      "resolvedUrl": "https://arxiv.org/html/2303.17778v2",
+      "sourceSha256": "04914f3b5dc36ea0cfaa86fb1a730bb4ad3246eb8090c6996755586c4d26f2bc",
+      "sectionHeadings": [
+        "1 Introduction",
+        "2 Related Work",
+        "2.1 2D and 3D Place Recognition",
+        "2.2 Multi-View Localization",
+        "2.3 3D Cross-Source Matching",
+        "3 Problem Definition",
+        "4 Method",
+        "4.1 Overview",
+        "4.2 Multi-grained Features with Selection",
+        "4.3 Iterative Refinement",
+        "4.4 Vector of Locally Aggregated Descriptors",
+        "4.5 Triplet Margin Loss for Metric Learning",
+        "5 CS-Campus3D Dataset",
+        "6 Experiments and Evaluations",
+        "6.1 Dataset and Evaluation Metric",
+        "6.2 Implementation Details",
+        "6.3 Comparisons",
+        "6.4 Ablation Study",
+        "7 Conclusions, Limitations, and Future Work",
+        "8 More Details on CS-Campus3D Collection",
+        "9 Implementation Details on CrossLoc3D",
+        "10 Inference Visualizations",
+        "References",
+        "Instructions for reporting errors"
+      ],
+      "bibliographyCount": 39,
+      "parsedBibliographyTitles": 38,
+      "tableCount": 8,
+      "figureCount": 8,
+      "references": [
+        {
+          "title": "https://imap.maryland.gov/pages/lidar-download ",
+          "year": null,
+          "source": "https://arxiv.org/html/2303.17778v2#bib.bib1",
+          "referenceTextSha256": "0b85385bde44f23fab2b6fee9be900d39f837d00ebc6905b2ca7cb768105649c"
+        },
+        {
+          "title": "Netvlad: Cnn architecture for weakly supervised place recognition",
+          "year": 2016,
+          "source": "https://arxiv.org/html/2303.17778v2#bib.bib2",
+          "referenceTextSha256": "cb8afe2ad1b951a513f1407eec2f27c8434c82102564ef5decf2433a601ce180"
+        },
+        {
+          "title": "Cold diffusion: Inverting arbitrary image transforms without noise",
+          "year": 2022,
+          "source": "https://arxiv.org/html/2303.17778v2#bib.bib4",
+          "referenceTextSha256": "059ee638eac4a6198978dc52545186b71cfb107f40377d37046888225e7e9781"
+        },
+        {
+          "title": "4d spatio-temporal convnets: Minkowski convolutional neural networks",
+          "year": 2019,
+          "source": "https://arxiv.org/html/2303.17778v2#bib.bib5",
+          "referenceTextSha256": "1fdc311a6e143256cfac7d3566d5952e338120a78cb405cd34898b6ddf959ca3"
+        },
+        {
+          "title": "Scalable place recognition under appearance change for autonomous\ndriving",
+          "year": 2019,
+          "source": "https://arxiv.org/html/2303.17778v2#bib.bib6",
+          "referenceTextSha256": "133510b0a150c800b5eb71e53d4f6005201569a0bacf397aff4564c3710081fe"
+        },
+        {
+          "title": "Dh3d: Deep hierarchical 3d descriptors for robust large-scale 6dof\nrelocalization",
+          "year": 2020,
+          "source": "https://arxiv.org/html/2303.17778v2#bib.bib7",
+          "referenceTextSha256": "e6298c6167a0ff28b1c64e2e9f6b39104af735d58d944aea96674f65210e8b86"
+        },
+        {
+          "title": "Svt-net: Super light-weight sparse voxel transformer for large scale\nplace recognition",
+          "year": 2022,
+          "source": "https://arxiv.org/html/2303.17778v2#bib.bib8",
+          "referenceTextSha256": "fdf568a729d7562a113a453e0b69472df05d5fcdaf10fe938cecc5e9de115093"
+        },
+        {
+          "title": "X-view: Graph-based semantic multi-view localization",
+          "year": 2018,
+          "source": "https://arxiv.org/html/2303.17778v2#bib.bib9",
+          "referenceTextSha256": "3fd6f37fbfc2cae0553df1d9ea17d0e3d98ba881a25477464d4e5c3d23d31fb2"
+        },
+        {
+          "title": "Beyond self-attention: External attention using two linear layers for\nvisual tasks",
+          "year": 2021,
+          "source": "https://arxiv.org/html/2303.17778v2#bib.bib10",
+          "referenceTextSha256": "6a71a4262c69568d842a9aa7140de37272c5d63551b89e4c96f3a4a46df78b4e"
+        },
+        {
+          "title": "Denoising diffusion probabilistic models",
+          "year": 2020,
+          "source": "https://arxiv.org/html/2303.17778v2#bib.bib11",
+          "referenceTextSha256": "abcf0ddd6987a1d6d978840d507189e0ce40bbd32af2b7f6cc3c35abf44b682e"
+        },
+        {
+          "title": "Feature-metric registration: A fast semi-supervised approach for\nrobust point cloud registration without correspondences",
+          "year": 2020,
+          "source": "https://arxiv.org/html/2303.17778v2#bib.bib12",
+          "referenceTextSha256": "f37d2416419121067f3edd80bfed46315359a7de8777f743691ccb76ba225480"
+        },
+        {
+          "title": "A comprehensive survey on point cloud registration",
+          "year": 2021,
+          "source": "https://arxiv.org/html/2303.17778v2#bib.bib13",
+          "referenceTextSha256": "63fad4a91eb9e1ab31a6bfc540ee81928e6d35dadb1ec2aaa3fd1ab153afdf29"
+        },
+        {
+          "title": "A coarse-to-fine algorithm for registration in 3d street-view\ncross-source point clouds",
+          "year": 2016,
+          "source": "https://arxiv.org/html/2303.17778v2#bib.bib14",
+          "referenceTextSha256": "f51087dc31241e57c32a42f4cc61113eeb4fe8feea096ad9b03bf0a254b79d6f"
+        },
+        {
+          "title": "Pyramid point cloud transformer for large-scale place recognition",
+          "year": 2021,
+          "source": "https://arxiv.org/html/2303.17778v2#bib.bib15",
+          "referenceTextSha256": "acb570565cd68d9e7e9a1f9e33622a08194f35ad25e510d9e92f0c082b89cc96"
+        },
+        {
+          "title": "Aggregating local descriptors into a compact image representation",
+          "year": 2010,
+          "source": "https://arxiv.org/html/2303.17778v2#bib.bib16",
+          "referenceTextSha256": "9295f07b8d17ad67ceaf80fdff06e4c3f94a261ef63c61519c1d35c566c100ca"
+        },
+        {
+          "title": "Minkloc3d: Point cloud based large-scale place recognition",
+          "year": 2021,
+          "source": "https://arxiv.org/html/2303.17778v2#bib.bib17",
+          "referenceTextSha256": "fc988eed298e089f195eb7029aac3908e282065a8ff29dbcb1e7cb59a5f241f5"
+        },
+        {
+          "title": "Improving point cloud based place recognition with ranking-based loss\nand large batch training",
+          "year": 2022,
+          "source": "https://arxiv.org/html/2303.17778v2#bib.bib18",
+          "referenceTextSha256": "2f48cdc0cf68143383718cb0e26b5581fac49acc035337bb1862f0bc456f2573"
+        },
+        {
+          "title": "Lpd-net: 3d point cloud learning for large-scale place recognition\nand environment analysis",
+          "year": 2019,
+          "source": "https://arxiv.org/html/2303.17778v2#bib.bib19",
+          "referenceTextSha256": "519453532b877cda49121ffd6e26a4c1a58f926cbaea728ed443494b0915052d"
+        },
+        {
+          "title": "1 Year, 1000km: The Oxford RobotCar Dataset",
+          "year": 2017,
+          "source": "https://arxiv.org/html/2303.17778v2#bib.bib20",
+          "referenceTextSha256": "9124be2d9a6dc40cb1b6e4b9d4ca84ad4035c53cb12d4e2fb0f451f63c0c7721"
+        },
+        {
+          "title": "Orb-slam2: An open-source slam system for monocular, stereo, and\nrgb-d cameras",
+          "year": 2017,
+          "source": "https://arxiv.org/html/2303.17778v2#bib.bib21",
+          "referenceTextSha256": "5921ff4296ec78ede2a3765d6a3f53c4724927c2e8fb9e3b8b22c006438899c7"
+        },
+        {
+          "title": "Pointnet: Deep learning on point sets for 3d classification and\nsegmentation",
+          "year": 2016,
+          "source": "https://arxiv.org/html/2303.17778v2#bib.bib22",
+          "referenceTextSha256": "52ab8b0378ffc80ee26386562c771dc0470e963e45935acc465209adb765b79e",
+          "arxiv": "1612.00593"
+        },
+        {
+          "title": "Denoising diffusion implicit models",
+          "year": 2021,
+          "source": "https://arxiv.org/html/2303.17778v2#bib.bib23",
+          "referenceTextSha256": "5085bfc69efc55998f0c2187f0a976b620da3a7bf11af66b639fddb889959df4"
+        },
+        {
+          "title": "Get to the Point: Learning Lidar Place Recognition and Metric\nLocalisation Using Overhead Imagery",
+          "year": 2021,
+          "source": "https://arxiv.org/html/2303.17778v2#bib.bib24",
+          "referenceTextSha256": "efb92b952906b2bed061bef640d2bed91f2b3b4903b0a37448fef90538241c64"
+        },
+        {
+          "title": "Get to the point: Learning lidar place recognition and metric\nlocalisation using overhead imagery",
+          "year": 2021,
+          "source": "https://arxiv.org/html/2303.17778v2#bib.bib25",
+          "referenceTextSha256": "e52c5fc068327d2c7ee6c19ee17db3493cb2b5e37a954cac34835b20518471ac"
+        },
+        {
+          "title": "Coming down to earth: Satellite-to-street view synthesis for\ngeo-localization",
+          "year": 2021,
+          "source": "https://arxiv.org/html/2303.17778v2#bib.bib26",
+          "referenceTextSha256": "40cf76d55b63be0e64d483b4ebcc8fd9a6ea7ab9db516a593276c669a2b2ec18"
+        },
+        {
+          "title": "Pointnetvlad: Deep point cloud based retrieval for large-scale place\nrecognition",
+          "year": 2018,
+          "source": "https://arxiv.org/html/2303.17778v2#bib.bib27",
+          "referenceTextSha256": "ee130cd70eaedb0655fdc0c0f6d422ffd316fcc6aad914236cfbc0ed02d75b5c"
+        },
+        {
+          "title": "Towards linear-time incremental structure from motion",
+          "year": 2013,
+          "source": "https://arxiv.org/html/2303.17778v2#bib.bib28",
+          "referenceTextSha256": "f1839b7351b314b379c8271f358c3de86c639117518db4280af3e90ecad51868"
+        },
+        {
+          "title": "Sampling matters in deep embedding learning",
+          "year": 2017,
+          "source": "https://arxiv.org/html/2303.17778v2#bib.bib29",
+          "referenceTextSha256": "1a86f4233cf373896e9fe4d9c13e11c875cdd480a3194b50bf2c8c4020d71b0f"
+        },
+        {
+          "title": "Soe-net: A self-attention and orientation encoding network for point\ncloud based place recognition",
+          "year": 2021,
+          "source": "https://arxiv.org/html/2303.17778v2#bib.bib30",
+          "referenceTextSha256": "2faf0c3e4b363304eabf8f32ca06013248ed7374f58ddd750a128fc9634541fb"
+        },
+        {
+          "title": "Visual cross-view metric localization with dense uncertainty\nestimates",
+          "year": 2022,
+          "source": "https://arxiv.org/html/2303.17778v2#bib.bib31",
+          "referenceTextSha256": "e2ccf8aa7b7880cf085425b449990d9861bc019558f2af7a0e9c9710616c4518"
+        },
+        {
+          "title": "Transloc3d : Point cloud based large-scale place recognition using\nadaptive receptive fields",
+          "year": 2021,
+          "source": "https://arxiv.org/html/2303.17778v2#bib.bib32",
+          "referenceTextSha256": "75df997d85b18cec040de6661a96a238608f8312a8ed8144af054b67aaabd693"
+        },
+        {
+          "title": "Semantic maps for cross-view relocalization of terrestrial to uav\npoint clouds",
+          "year": 2022,
+          "source": "https://arxiv.org/html/2303.17778v2#bib.bib33",
+          "referenceTextSha256": "ae39ca95d67fd02d65d269f7d162af546d038d3e84465f67086e6f0d064a7b82"
+        },
+        {
+          "title": "Cross-view geo-localization with layer-to-layer transformer",
+          "year": 2021,
+          "source": "https://arxiv.org/html/2303.17778v2#bib.bib34",
+          "referenceTextSha256": "f9cd71a3519218285161867a170b35636ba8e071fce53a2097a8d34d0c6c456d"
+        },
+        {
+          "title": "Pcan: 3d attention map learning using contextual information for\npoint cloud based retrieval",
+          "year": 2019,
+          "source": "https://arxiv.org/html/2303.17778v2#bib.bib35",
+          "referenceTextSha256": "691b54b3ed80da433d424ef524495ec3811ad5f87feba9d913e3d7344d997723"
+        },
+        {
+          "title": "Visual place recognition: A survey from deep learning perspective",
+          "year": 2021,
+          "source": "https://arxiv.org/html/2303.17778v2#bib.bib36",
+          "referenceTextSha256": "f17805885beb1dd9a3761a50bb36653b548d988f3c52698a5f177aec2f48f9f6"
+        },
+        {
+          "title": "Transgeo: Transformer is all you need for cross-view image\ngeo-localization",
+          "year": 2022,
+          "source": "https://arxiv.org/html/2303.17778v2#bib.bib37",
+          "referenceTextSha256": "a1543f57213dd4ed495d686ba37673d593e7a2899008aeeba3b45a2cd0b9c98b"
+        },
+        {
+          "title": "Vigor: Cross-view image geo-localization beyond one-to-one retrieval",
+          "year": 2021,
+          "source": "https://arxiv.org/html/2303.17778v2#bib.bib38",
+          "referenceTextSha256": "8e8243bb0dd9b53ce31d1491af4f7536c319e688be4036925a1b426819d2cfca"
+        },
+        {
+          "title": "Minkloc3d-si: 3d lidar place recognition with sparse convolutions,\nspherical coordinates, and intensity",
+          "year": 2021,
+          "source": "https://arxiv.org/html/2303.17778v2#bib.bib39",
+          "referenceTextSha256": "b680bdb2611e4d0500a1a068397e8a04f5201d3494c7ed098e7987fca67812c9"
+        }
+      ],
+      "frontierReferenceCandidates": [
+        {
+          "candidate": "candidate-0399a30f9895e0ec",
+          "title": "Visual cross-view metric localization with dense uncertainty\nestimates",
+          "year": 2022,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2303.17778v2#bib.bib31",
+          "existingPaperId": null
+        },
+        {
+          "candidate": "candidate-863ebd8bda5c84d4",
+          "title": "Semantic maps for cross-view relocalization of terrestrial to uav\npoint clouds",
+          "year": 2022,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2303.17778v2#bib.bib33",
+          "existingPaperId": null
+        },
+        {
+          "candidate": "candidate-dd5d78b92b1e56b4",
+          "title": "Transgeo: Transformer is all you need for cross-view image\ngeo-localization",
+          "year": 2022,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2303.17778v2#bib.bib37",
+          "existingPaperId": "arxiv-2204.00097"
+        }
+      ],
+      "reviewedSectionEvidence": [
+        {
+          "heading": "2 Related Work",
+          "sha256": "b7e59f2ca711f5934eaa70a4c1b764d3ce4e207018f3a10e029f7109ab8ec3e6",
+          "excerptCharacters": 1500
+        },
+        {
+          "heading": "4.2 Multi-grained Features with Selection",
+          "sha256": "7e4554adb093919b36d0ad015e8c6aca2635f5a318e89548d876d9ac45c22e03",
+          "excerptCharacters": 1500
+        },
+        {
+          "heading": "6 Experiments and Evaluations",
+          "sha256": "24f4f4f25ea2331e703b4400a6a5206364ba1862817f5b98e699f44dfbda2924",
+          "excerptCharacters": 1500
+        }
+      ]
+    },
+    "2307.08015": {
+      "arxiv": "2307.08015",
+      "candidate": "candidate-8a9eed45a084c25e",
+      "title": "Boosting 3-DoF Ground-to-Satellite Camera Localization Accuracy via Geometry-Guided Cross-View Transformer",
+      "source": "https://arxiv.org/html/2307.08015v3",
+      "checkedAt": "2026-12-06T22:53:28+00:00",
+      "downloadedPdf": false,
+      "status": "primary-bibliography-parsed",
+      "resolvedUrl": "https://arxiv.org/html/2307.08015v3",
+      "sourceSha256": "6e303f331f262c03b81a768c82e9b3da1087a5f39d7be7cd72506e8fdb50f81d",
+      "sectionHeadings": [
+        "1 Introduction",
+        "2 Related Works",
+        "3 Boosting 3-DoF Camera Pose Accuracy",
+        "3.1 Method Overview",
+        "3.2 Overhead-view feature synthesis",
+        "3.3 Neural pose optimizer",
+        "3.4 Uncertainty-guided spatial correlation",
+        "3.5 Training objective",
+        "4 Experiments",
+        "4.1 Comparison with the state-of-the-art",
+        "4.2 Model analysis",
+        "5 Discussion and Conclusion",
+        "References",
+        "Appendix A Performance on Log3-6 in Ford Multi-AV",
+        "Appendix B Why Ground-to-Satellite Synthesis",
+        "Appendix C Additional Model Analysis",
+        "Appendix D Number of Iterations of the Proposed Neural Pose Optimizer",
+        "Appendix E Different Initial Values",
+        "Orientation.",
+        "Location.",
+        "Appendix F Weakness Discussions",
+        "Instructions for reporting errors"
+      ],
+      "bibliographyCount": 50,
+      "parsedBibliographyTitles": 50,
+      "tableCount": 15,
+      "figureCount": 7,
+      "references": [
+        {
+          "title": "Ford multi-av seasonal dataset",
+          "year": 2020,
+          "source": "https://arxiv.org/html/2307.08015v3#bib.bib1",
+          "referenceTextSha256": "a600a1b5da8a7e3dfc4f66e9385e6760ad9d746f9c71f280d0dfb121a292c0dd"
+        },
+        {
+          "title": "Ground-to-aerial image geo-localization with a hard exemplar\nreweighting triplet loss",
+          "year": 2019,
+          "source": "https://arxiv.org/html/2307.08015v3#bib.bib2",
+          "referenceTextSha256": "e07dfd6a7e6a7f586e7f09ac0574942be24c579ea2f9e71fd4c365d7ec0d2282"
+        },
+        {
+          "title": "Semantic cross-view matching",
+          "year": 2015,
+          "source": "https://arxiv.org/html/2307.08015v3#bib.bib3",
+          "referenceTextSha256": "3f7d1df89f75a6dd35d31c56a2e59b567724cfac782b3a62c52f625ac633b160"
+        },
+        {
+          "title": "Persformer: 3d lane detection via perspective transformer and the\nopenlane benchmark",
+          "year": 2022,
+          "source": "https://arxiv.org/html/2307.08015v3#bib.bib4",
+          "referenceTextSha256": "240ab89d17b74c04df9fb5273fd24189c2e70691c013d1a5898089aedfb93479",
+          "arxiv": "2203.11089"
+        },
+        {
+          "title": "Fs-net: Fast shape-based network for category-level 6d object pose\nestimation with decoupled rotation mechanism",
+          "year": 2021,
+          "source": "https://arxiv.org/html/2307.08015v3#bib.bib5",
+          "referenceTextSha256": "1dbcf7923f1ed9b364ee0d51f0ce1e13f346ffc587c79037a6a56240393becdc"
+        },
+        {
+          "title": "Re-emission and satellite aerial maps applied to vehicle localization\non urban environments",
+          "year": 2015,
+          "source": "https://arxiv.org/html/2307.08015v3#bib.bib6",
+          "referenceTextSha256": "9e9197f1fdd6a74753699691fc0ec397a9cda66ca129eb186eacd674140e0e7f"
+        },
+        {
+          "title": "Imagenet: A large-scale hierarchical image database",
+          "year": 2009,
+          "source": "https://arxiv.org/html/2307.08015v3#bib.bib7",
+          "referenceTextSha256": "bf49ec0d2572df2c79da7d57a12f7d58e87ec5b43cc7aa5730ead0a31afeb1dc"
+        },
+        {
+          "title": "Uncertainty-aware vision-based metric cross-view geolocalization",
+          "year": 2022,
+          "source": "https://arxiv.org/html/2307.08015v3#bib.bib8",
+          "referenceTextSha256": "6ec4a2b422b869e50a59da05caac765269bc02068beef849e1c62f0cacdbaab0",
+          "arxiv": "2211.12145"
+        },
+        {
+          "title": "Vision meets robotics: The kitti dataset",
+          "year": 2013,
+          "source": "https://arxiv.org/html/2307.08015v3#bib.bib9",
+          "referenceTextSha256": "05180e06a483ca3795c99f05568c0e8ce36d12f87a68c2ea5c6f717a6ebac0e4"
+        },
+        {
+          "title": "Cvm-net: Cross-view matching network for image-based ground-to-aerial\ngeo-localization",
+          "year": 2018,
+          "source": "https://arxiv.org/html/2307.08015v3#bib.bib10",
+          "referenceTextSha256": "932b449a9a1d176566fb905098e935921de34ec4a10efd2e9e7979b87904175b"
+        },
+        {
+          "title": "Geometric loss functions for camera pose regression with deep\nlearning",
+          "year": 2017,
+          "source": "https://arxiv.org/html/2307.08015v3#bib.bib11",
+          "referenceTextSha256": "1ca0a3f553b54a8dd629230609de86836226b53638e0a5ef4fd4bc39ba518e25"
+        },
+        {
+          "title": "Low-drift visual odometry in structured environments by decoupling\nrotational and translational motion",
+          "year": 2018,
+          "source": "https://arxiv.org/html/2307.08015v3#bib.bib12",
+          "referenceTextSha256": "ea6afba55e5ecfb256df95e0bab132066c3a418e147c3b872119d3d0c1f11fbe"
+        },
+        {
+          "title": "Slicematch: Geometry-guided aggregation for cross-view pose\nestimation",
+          "year": 2022,
+          "source": "https://arxiv.org/html/2307.08015v3#bib.bib13",
+          "referenceTextSha256": "5d47dbfc46f432a670e0f484992a4e6b2d85920211cb3deaba146ac1ac34e866",
+          "arxiv": "2211.14651"
+        },
+        {
+          "title": "Sat2vid: Street-view panoramic video synthesis from a single\nsatellite image",
+          "year": 2021,
+          "source": "https://arxiv.org/html/2307.08015v3#bib.bib14",
+          "referenceTextSha256": "81f148237f84b8d001d445bf5ba97bccddbe56cf5aecfe9b5f10cb9cb9df72ff"
+        },
+        {
+          "title": "Bevformer: Learning bird’s-eye-view representation from multi-camera\nimages via spatiotemporal transformers",
+          "year": 2022,
+          "source": "https://arxiv.org/html/2307.08015v3#bib.bib15",
+          "referenceTextSha256": "d6bfa405843aa342e7b8320beb0c3679f3aec2b7e4e8251b359d9da4dfc57faf",
+          "arxiv": "2203.17270"
+        },
+        {
+          "title": "Cross-view image geolocalization",
+          "year": 2013,
+          "source": "https://arxiv.org/html/2307.08015v3#bib.bib16",
+          "referenceTextSha256": "7ec02db5c8fc434285da15db2dcb9464c8457a11c547ef1c150eb30fc4fdb823"
+        },
+        {
+          "title": "Lending orientation to neural networks for cross-view\ngeo-localization",
+          "year": 2019,
+          "source": "https://arxiv.org/html/2307.08015v3#bib.bib17",
+          "referenceTextSha256": "c252f29487165c88a2af4392ce0a1088710f4f19c2e09c6ca3971d10934a6c2a"
+        },
+        {
+          "title": "Swin transformer: Hierarchical vision transformer using shifted\nwindows",
+          "year": 2021,
+          "source": "https://arxiv.org/html/2307.08015v3#bib.bib18",
+          "referenceTextSha256": "6e566a86fcd6ef7c5c305335c8fe708dc8dd6cf3da3106dfab2d956f996b8e58"
+        },
+        {
+          "title": "Geometry-aware satellite-to-ground image synthesis for urban areas",
+          "year": 2020,
+          "source": "https://arxiv.org/html/2307.08015v3#bib.bib19",
+          "referenceTextSha256": "4a3663f6483eccb8383d2b5e758bbae0397b4ad9cc6e0dc200c935d971f16718"
+        },
+        {
+          "title": "1 year, 1000 km: The oxford robotcar dataset",
+          "year": 2017,
+          "source": "https://arxiv.org/html/2307.08015v3#bib.bib20",
+          "referenceTextSha256": "4c209b1e560445e93e92fad01ff71be9780fa0da4f7ac034838fa3cce4a42398"
+        },
+        {
+          "title": "Localization of a smart infrastructure fisheye camera in a prior map\nfor autonomous vehicles",
+          "year": 2022,
+          "source": "https://arxiv.org/html/2307.08015v3#bib.bib21",
+          "referenceTextSha256": "4195688f52f84be4924bc3728337a30b3614a3e1a160c523f3c2ce00ff372600"
+        },
+        {
+          "title": "Semantic image based geolocation given a map",
+          "year": 2016,
+          "source": "https://arxiv.org/html/2307.08015v3#bib.bib22",
+          "referenceTextSha256": "0b94ccab79871efbaeda1b8e0bcac2ba5a4716501d092f246ea3a84ba13ebafc",
+          "arxiv": "1609.00278"
+        },
+        {
+          "title": "Cross-view image synthesis using conditional gans",
+          "year": 2018,
+          "source": "https://arxiv.org/html/2307.08015v3#bib.bib23",
+          "referenceTextSha256": "d1efcc35ca7ccc7bba84c22da16d16629e6e31ecdc409f0dec0e77006dc982f5"
+        },
+        {
+          "title": "Cross-view image synthesis using geometry-guided conditional gans",
+          "year": 2019,
+          "source": "https://arxiv.org/html/2307.08015v3#bib.bib24",
+          "referenceTextSha256": "53ee5568bf8469b5cae479decb1191cb1b45e787aee3439c33c6826ea18b81a1"
+        },
+        {
+          "title": "Bridging the domain gap for ground-to-aerial image matching",
+          "year": 2019,
+          "source": "https://arxiv.org/html/2307.08015v3#bib.bib25",
+          "referenceTextSha256": "0653e14eaf54a485508f5e3a997c64d5f107881500876c4aca5d016039a37f10"
+        },
+        {
+          "title": "Predicting semantic map representations from images using pyramid\noccupancy networks. in 2020 ieee",
+          "year": 2020,
+          "source": "https://arxiv.org/html/2307.08015v3#bib.bib26",
+          "referenceTextSha256": "9ac6f982265d98d55a293eb1f478c7773cc307cb5c5c0ee44a1e2128a500c90f"
+        },
+        {
+          "title": "Translating images into maps",
+          "year": 2022,
+          "source": "https://arxiv.org/html/2307.08015v3#bib.bib27",
+          "referenceTextSha256": "4b2614e7e5195c541dc15abe04db72388a767f5087b924358c8d920ac7f929de"
+        },
+        {
+          "title": "Geometry-guided street-view panorama synthesis from satellite\nimagery",
+          "year": 2021,
+          "source": "https://arxiv.org/html/2307.08015v3#bib.bib28",
+          "referenceTextSha256": "190159af2b74f8f279d083cb1f0ccb767a98ea77c8ac5bd5bdd47249b216b24d",
+          "arxiv": "2103.01623"
+        },
+        {
+          "title": "Beyond cross-view image retrieval: Highly accurate vehicle\nlocalization using satellite image",
+          "year": 2022,
+          "source": "https://arxiv.org/html/2307.08015v3#bib.bib29",
+          "referenceTextSha256": "ed3a3e717c6cdb85479ab99d266079f02f4a40ea8a33cf38379c5fd9ae407bbd"
+        },
+        {
+          "title": "Spatial-aware feature aggregation for image based cross-view\ngeo-localization",
+          "year": 2019,
+          "source": "https://arxiv.org/html/2307.08015v3#bib.bib30",
+          "referenceTextSha256": "9827d52d71da925a4b6b750784b2e00850fd0360f178b26b0abecd0e97912c5f"
+        },
+        {
+          "title": "Where am I looking at? joint location and orientation estimation by\ncross-view matching",
+          "year": 2020,
+          "source": "https://arxiv.org/html/2307.08015v3#bib.bib31",
+          "referenceTextSha256": "c415768b11b02adf4856f794d19d48886200c5e967bfe600de7f14f1a881b3c3"
+        },
+        {
+          "title": "Optimal feature transport for cross-view image geo-localization",
+          "year": 2020,
+          "source": "https://arxiv.org/html/2307.08015v3#bib.bib32",
+          "referenceTextSha256": "9d7383bec44592cfca2d2f125daff041514df43c568371465aba239a2cb6035f"
+        },
+        {
+          "title": "Very deep convolutional networks for large-scale image recognition",
+          "year": 2014,
+          "source": "https://arxiv.org/html/2307.08015v3#bib.bib33",
+          "referenceTextSha256": "db7c4736d16b5b08af763d77cea64bc04ef7368e73b3a6deab2d8bf1aa693848"
+        },
+        {
+          "title": "Geocapsnet: Ground to aerial view image geo-localization using\ncapsule network",
+          "year": 2019,
+          "source": "https://arxiv.org/html/2307.08015v3#bib.bib34",
+          "referenceTextSha256": "003ec7807e0770c729bfffb7b94e468e560c85f1c4f33f6edb43f2b02c802c4a"
+        },
+        {
+          "title": "Multi-channel attention selection gan with cascaded semantic guidance\nfor cross-view image translation",
+          "year": 2019,
+          "source": "https://arxiv.org/html/2307.08015v3#bib.bib35",
+          "referenceTextSha256": "1cfd6264d4eed2292bfeb98a22b955b3875e0c19c530bc91615506c6fe730dc1"
+        },
+        {
+          "title": "Rsl-net: Localising in satellite images from a radar on the ground",
+          "year": 2020,
+          "source": "https://arxiv.org/html/2307.08015v3#bib.bib36",
+          "referenceTextSha256": "c13d298dc01e43c139e3be57511dc70dd2d11dd0a1c9059244f3cc07bce6a556"
+        },
+        {
+          "title": "Self-supervised learning for using overhead imagery as maps in\noutdoor range sensor localization",
+          "year": 2021,
+          "source": "https://arxiv.org/html/2307.08015v3#bib.bib37",
+          "referenceTextSha256": "c0d9c0d40dfd569026bbcff8d8589a4804d047c7dec292b3b8587c0a6bb39373"
+        },
+        {
+          "title": "Coming down to earth: Satellite-to-street view synthesis for\ngeo-localization",
+          "year": 2021,
+          "source": "https://arxiv.org/html/2307.08015v3#bib.bib38",
+          "referenceTextSha256": "35e7ef25da367a0ec379080b4e6beaa0734e434530f2cc9e4d64ed89f21ba089"
+        },
+        {
+          "title": "Localizing and orienting street views using overhead imagery",
+          "year": 2016,
+          "source": "https://arxiv.org/html/2307.08015v3#bib.bib39",
+          "referenceTextSha256": "7c1fca5a9212519f46a6421413ccd5b897d82bddd7e4602fe129569fa45d5fc7"
+        },
+        {
+          "title": "Aerial imagery based lidar localization for autonomous vehicles",
+          "year": 2003,
+          "source": "https://arxiv.org/html/2307.08015v3#bib.bib40",
+          "referenceTextSha256": "6a53043e9662eb5b651298f3b8272ace03a6069418be040f40f92dc7ba979a00",
+          "arxiv": "2003.11192"
+        },
+        {
+          "title": "On the location dependence of convolutional neural network features",
+          "year": 2015,
+          "source": "https://arxiv.org/html/2307.08015v3#bib.bib41",
+          "referenceTextSha256": "60b06286249a9e19daab230e2c4fc5a83b04debe2d4c7dfd714bf2704cb696a2"
+        },
+        {
+          "title": "Wide-area image geolocalization with aerial reference imagery",
+          "year": 2015,
+          "source": "https://arxiv.org/html/2307.08015v3#bib.bib42",
+          "referenceTextSha256": "9c313429f1bb335ec1ece6fdfff9449d24b23aa35ddc690779f4b8c5186d9ac2"
+        },
+        {
+          "title": "Visual cross-view metric localization with dense uncertainty\nestimates",
+          "year": 2022,
+          "source": "https://arxiv.org/html/2307.08015v3#bib.bib43",
+          "referenceTextSha256": "4f2db5ccbd978335e77bd53245d0d4351a2cac438f90c2d19e8f5134d4bf2bb9"
+        },
+        {
+          "title": "Cross-view geo-localization with layer-to-layer transformer",
+          "year": 2021,
+          "source": "https://arxiv.org/html/2307.08015v3#bib.bib44",
+          "referenceTextSha256": "b7ea7351634dd00700f62115f2ace9dcdbda48a802413dc03e80954794e4183f"
+        },
+        {
+          "title": "Predicting ground-level scene layout from aerial imagery",
+          "year": 2017,
+          "source": "https://arxiv.org/html/2307.08015v3#bib.bib45",
+          "referenceTextSha256": "cf3259dc5262383a856604574b714d9fd3028be76dd7dd4d3aee2fb9535a0eac"
+        },
+        {
+          "title": "Robust inverse perspective mapping based on vanishing point",
+          "year": 2014,
+          "source": "https://arxiv.org/html/2307.08015v3#bib.bib46",
+          "referenceTextSha256": "e939dd56a4e79d44c6d861386cc65714b442ca441a98d7285d245a5351e51ec5"
+        },
+        {
+          "title": "Cross-view transformers for real-time map-view semantic segmentation",
+          "year": 2022,
+          "source": "https://arxiv.org/html/2307.08015v3#bib.bib47",
+          "referenceTextSha256": "bddea9b19e5b8c1bae59b9df2547257de2232b4a986c74df86f7d3757616e49d"
+        },
+        {
+          "title": "Transgeo: Transformer is all you need for cross-view image\ngeo-localization",
+          "year": 2022,
+          "source": "https://arxiv.org/html/2307.08015v3#bib.bib48",
+          "referenceTextSha256": "e7b28215b563f0c4908e0c151655a7b97571201c8d8e9a94419b0509fb3cbfe0"
+        },
+        {
+          "title": "Revisiting street-to-aerial view image geo-localization and\norientation estimation",
+          "year": 2021,
+          "source": "https://arxiv.org/html/2307.08015v3#bib.bib49",
+          "referenceTextSha256": "5717200f975fe852ba200ffbdd9821a53fae2aee33e6019b43cb28bbdc458de9"
+        },
+        {
+          "title": "Vigor: Cross-view image geo-localization beyond one-to-one retrieval",
+          "year": 2021,
+          "source": "https://arxiv.org/html/2307.08015v3#bib.bib50",
+          "referenceTextSha256": "75d7af14fe9eb9aef841a770bb99008ba6bf5febe4e1deaa2f3e687286554567"
+        }
+      ],
+      "frontierReferenceCandidates": [
+        {
+          "candidate": "candidate-9b653c923f17787c",
+          "title": "Uncertainty-aware vision-based metric cross-view geolocalization",
+          "year": 2022,
+          "arxiv": "2211.12145",
+          "source": "https://arxiv.org/html/2307.08015v3#bib.bib8",
+          "existingPaperId": null
+        },
+        {
+          "candidate": "candidate-db326e7b9bfec472",
+          "title": "Slicematch: Geometry-guided aggregation for cross-view pose\nestimation",
+          "year": 2022,
+          "arxiv": "2211.14651",
+          "source": "https://arxiv.org/html/2307.08015v3#bib.bib13",
+          "existingPaperId": "arxiv-2211.14651"
+        },
+        {
+          "candidate": "candidate-a5648e8817d80379",
+          "title": "Bevformer: Learning bird’s-eye-view representation from multi-camera\nimages via spatiotemporal transformers",
+          "year": 2022,
+          "arxiv": "2203.17270",
+          "source": "https://arxiv.org/html/2307.08015v3#bib.bib15",
+          "existingPaperId": null
+        },
+        {
+          "candidate": "candidate-9c9ab4a4f3f1a973",
+          "title": "Localization of a smart infrastructure fisheye camera in a prior map\nfor autonomous vehicles",
+          "year": 2022,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2307.08015v3#bib.bib21",
+          "existingPaperId": null
+        },
+        {
+          "candidate": "candidate-7a079183786a13bc",
+          "title": "Translating images into maps",
+          "year": 2022,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2307.08015v3#bib.bib27",
+          "existingPaperId": null
+        },
+        {
+          "candidate": "candidate-1909369b4592eeab",
+          "title": "Beyond cross-view image retrieval: Highly accurate vehicle\nlocalization using satellite image",
+          "year": 2022,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2307.08015v3#bib.bib29",
+          "existingPaperId": null
+        },
+        {
+          "candidate": "candidate-0399a30f9895e0ec",
+          "title": "Visual cross-view metric localization with dense uncertainty\nestimates",
+          "year": 2022,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2307.08015v3#bib.bib43",
+          "existingPaperId": null
+        },
+        {
+          "candidate": "candidate-71fab46982fb26d7",
+          "title": "Cross-view transformers for real-time map-view semantic segmentation",
+          "year": 2022,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2307.08015v3#bib.bib47",
+          "existingPaperId": null
+        },
+        {
+          "candidate": "candidate-dd5d78b92b1e56b4",
+          "title": "Transgeo: Transformer is all you need for cross-view image\ngeo-localization",
+          "year": 2022,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2307.08015v3#bib.bib48",
+          "existingPaperId": "arxiv-2204.00097"
+        }
+      ],
+      "reviewedSectionEvidence": [
+        {
+          "heading": "2 Related Works",
+          "sha256": "b8c071b953a09e7039f57af02ca7d504d0efef5bca3ac513ec4d940daadff37e",
+          "excerptCharacters": 1500
+        },
+        {
+          "heading": "3.2 Overhead-view feature synthesis",
+          "sha256": "4a75a35341f0eb9841a38efb616fb285fc08b4b36e468248e5a8da9d647cf4e8",
+          "excerptCharacters": 1500
+        },
+        {
+          "heading": "3.4 Uncertainty-guided spatial correlation",
+          "sha256": "d10391d10d9443d1ad9173a04dbda1a23d4f6f2527571dd1d37298f6461efedc",
+          "excerptCharacters": 1500
+        },
+        {
+          "heading": "4 Experiments",
+          "sha256": "97c37a072047e3322fb5ef335c0ccb90aac9a8c8475b6fd00b1af2230d7aa960",
+          "excerptCharacters": 1500
+        },
+        {
+          "heading": "4.2 Model analysis",
+          "sha256": "f4784826c3fa216d8539ea843ed69700f6a7344397c3016356c2a9fc2ccb46b7",
+          "excerptCharacters": 1398
+        }
+      ]
+    },
+    "2409.06471": {
+      "arxiv": "2409.06471",
+      "candidate": "candidate-aaded8ef9cbb7fc7",
+      "title": "Weakly-supervised Camera Localization by Ground-to-satellite Image Registration",
+      "source": "https://arxiv.org/html/2409.06471v1",
+      "checkedAt": "2026-12-06T22:53:32+00:00",
+      "downloadedPdf": false,
+      "status": "primary-bibliography-parsed",
+      "resolvedUrl": "https://arxiv.org/html/2409.06471v1",
+      "sourceSha256": "00180188d38b12f18a6046dacc78520f6d5dba6f47a98672a5096200e267308d",
+      "sectionHeadings": [
+        "1 Introduction",
+        "2 Related Work",
+        "2.1 Cross-view image-based localization",
+        "2.2 Self/weakly-supervised learning",
+        "3 Method",
+        "3.1 Rotation Estimation by Self-supervision",
+        "3.2 Translation Estimation by Deep Metric Learning",
+        "4 Experiments",
+        "4.1 Ablation Study",
+        "4.2 Different overhead-view projections",
+        "4.3 Comparison with the state-of-the-art",
+        "5 Conclusion",
+        "Acknowledgements",
+        "References",
+        "Appendix 0.A Sensitiveness to Coarse Pose Errors",
+        "Appendix 0.B Performance with Increasing Amounts of Data as Supervision",
+        "Appendix 0.C Semi-supervised Setting",
+        "Appendix 0.D Sharing Feature Extractors or Not at Different Scenarios",
+        "Appendix 0.E Performance on the Ford Dataset",
+        "Appendix 0.F Visual Explanation of the Spatial Correlation Process",
+        "Appendix 0.G Stage-wise Training VS. End-to-end Training",
+        "Appendix 0.H Angle ambiguity at 0 ∘ & 0^{\\circ}\\& 360 ∘ 360^{\\circ} , why not rotation matrix?",
+        "Appendix 0.I Comparison Between Projecting Features and Images",
+        "Appendix 0.J Model Size and Evaluation Speed Comparison",
+        "Appendix 0.K Limitations",
+        "Appendix 0.L Potential Negative Impact",
+        "Instructions for reporting errors"
+      ],
+      "bibliographyCount": 60,
+      "parsedBibliographyTitles": 0,
+      "tableCount": 14,
+      "figureCount": 14,
+      "references": [],
+      "frontierReferenceCandidates": [],
+      "reviewedSectionEvidence": [
+        {
+          "heading": "2 Related Work",
+          "sha256": "2d5ee78391afa30c02f4e00f26b85a2f1cd3d92c5b1e1243122204c80960a880",
+          "excerptCharacters": 1500
+        },
+        {
+          "heading": "3.2 Translation Estimation by Deep Metric Learning",
+          "sha256": "000ab8742775026f54cec0422bd3eb445d5e4809230ace2a09ae3f0ea658bd1b",
+          "excerptCharacters": 1500
+        },
+        {
+          "heading": "4 Experiments",
+          "sha256": "805bc028f5ebee51a835767fa099fac7b43ea1838d6785da519d1e298f4b3a03",
+          "excerptCharacters": 1500
+        },
+        {
+          "heading": "4.2 Different overhead-view projections",
+          "sha256": "b86dd4562f882a27552d095254dd804f1f350db404eba23a1b89204ece996ac6",
+          "excerptCharacters": 1500
+        }
+      ]
+    },
+    "2405.19836": {
+      "arxiv": "2405.19836",
+      "candidate": "candidate-2ef494948f672fe2",
+      "title": "The Merit of River Network Topology for Neural Flood Forecasting",
+      "source": "https://arxiv.org/html/2405.19836v1",
+      "checkedAt": "2026-12-06T22:53:35+00:00",
+      "downloadedPdf": false,
+      "status": "primary-bibliography-parsed",
+      "resolvedUrl": "https://arxiv.org/html/2405.19836v1",
+      "sourceSha256": "172f259fe08de8f8329f19464f299df96bbd5cdaa47f17ff4e0bb231d01044bf",
+      "sectionHeadings": [
+        "1 Introduction",
+        "2 Related Work",
+        "3 Methodology",
+        "3.1 Data Preprocessing",
+        "3.2 The Forecasting Task",
+        "4 Experiments",
+        "4.1 Experimental Setup",
+        "4.2 River Topology Comparison",
+        "4.3 Learning the Weights",
+        "4.4 Small-scale Subnetworks",
+        "4.5 Worst Gauge Investigation",
+        "5 Conclusion",
+        "Impact Statement",
+        "Acknowledgements",
+        "References",
+        "Appendix A Appendix",
+        "A.1 Preprocessing Algorithms",
+        "A.2 Learned Edge Weights Statistics",
+        "A.3 Subnetwork Results",
+        "A.4 Effect of Window Size and Lead Time",
+        "Instructions for reporting errors"
+      ],
+      "bibliographyCount": 30,
+      "parsedBibliographyTitles": 26,
+      "tableCount": 24,
+      "figureCount": 10,
+      "references": [
+        {
+          "title": "The CAMELS data set: catchment attributes and meteorology for\nlarge-sample studies",
+          "year": 2017,
+          "source": "https://arxiv.org/html/2405.19836v1#bib.bib1",
+          "referenceTextSha256": "1ba9824af549ff63cbb5596bb2ec9b37917dc339c9bef24f171c3b5c1d347975"
+        },
+        {
+          "title": "The CAMELS-CL dataset: catchment attributes and meteorology for\nlarge sample studies – Chile dataset",
+          "year": 2018,
+          "source": "https://arxiv.org/html/2405.19836v1#bib.bib2",
+          "referenceTextSha256": "0e0ef0cc9af9e0e8f0981c53d228c96698e7334256b8f6462b7a7307daeff8a9"
+        },
+        {
+          "title": "CAMELS-BR: hydrometeorological time series and landscape\nattributes for 897 catchments in Brazil",
+          "year": 2020,
+          "source": "https://arxiv.org/html/2405.19836v1#bib.bib4",
+          "referenceTextSha256": "629272743b4c2a61a0eb1fe1ecddae992a3efeeb4b5f9c1b7c518d0b97c75c92"
+        },
+        {
+          "title": "Flood Forecasting Using Machine Learning Methods ",
+          "year": 2019,
+          "source": "https://arxiv.org/html/2405.19836v1#bib.bib5",
+          "referenceTextSha256": "b66c7381f3b04ec52f9a010a76d490fac23bd219f3f9cd086917f2556750425e"
+        },
+        {
+          "title": "Simple and Deep Graph Convolutional Networks",
+          "year": 2020,
+          "source": "https://arxiv.org/html/2405.19836v1#bib.bib6",
+          "referenceTextSha256": "47fd78e9059c919765596e8bc03b4f992a1344dd097bc842bb9bfea4ac2ffc9c"
+        },
+        {
+          "title": "CAMELS-GB: hydrometeorological time series and landscape\nattributes for 671 catchments in Great Britain",
+          "year": 2020,
+          "source": "https://arxiv.org/html/2405.19836v1#bib.bib7",
+          "referenceTextSha256": "1a77c1cd37266cce9a3447bc9f9321f5da2a7915b36898b38c5224606dcafff8"
+        },
+        {
+          "title": "CAMELS-AUS: hydrometeorological time series and landscape\nattributes for 222 catchments in Australia",
+          "year": 2021,
+          "source": "https://arxiv.org/html/2405.19836v1#bib.bib8",
+          "referenceTextSha256": "986af802bd8b9d11ea77c920b2515d81d19d9f9df7d1dfbfa48d485cb125e2ac"
+        },
+        {
+          "title": "Deep learning rainfall–runoff predictions of extreme events",
+          "year": 2022,
+          "source": "https://arxiv.org/html/2405.19836v1#bib.bib9",
+          "referenceTextSha256": "e0b87cbeae9f538877b5881068f6ba1a0a979a2dde58aa0ffe293be52ff6cbe6"
+        },
+        {
+          "title": "Delving Deep into Rectifiers: Surpassing Human-Level\nPerformance on ImageNet Classification",
+          "year": 2015,
+          "source": "https://arxiv.org/html/2405.19836v1#bib.bib10",
+          "referenceTextSha256": "3737439bc18e40764c841aa1bc84879085091c89de3fdeb10762e720ff53bc08"
+        },
+        {
+          "title": "Adam: A Method for Stochastic Optimization",
+          "year": 2015,
+          "source": "https://arxiv.org/html/2405.19836v1#bib.bib12",
+          "referenceTextSha256": "2e31d2884144ec1d7d45705b164e47f30389bbaaac0d48869c837cf19bdfd81a"
+        },
+        {
+          "title": "Semi-Supervised Classification with Graph Convolutional\nNetworks",
+          "year": 2017,
+          "source": "https://arxiv.org/html/2405.19836v1#bib.bib13",
+          "referenceTextSha256": "13f8cf41363389b8d9a80af654790015ede9fc7931ff29e2c2dcb0873d6dec51"
+        },
+        {
+          "title": "LamaH-CE: LArge-SaMple DAta for Hydrology and\nEnvironmental Sciences for Central Europe",
+          "year": 2021,
+          "source": "https://arxiv.org/html/2405.19836v1#bib.bib14",
+          "referenceTextSha256": "3d225a36ee3a2e790b78f7b0f4b9422ded5689f75e167e0680b2740a51492e54"
+        },
+        {
+          "title": "Toward Improved Predictions in Ungauged Basins: Exploiting\nthe Power of Machine Learning",
+          "year": 2019,
+          "source": "https://arxiv.org/html/2405.19836v1#bib.bib15",
+          "referenceTextSha256": "47b15dd7c2b3dd0cdc1279659db76ea20038115c36cfd1a9a7a6f86391dec792"
+        },
+        {
+          "title": "Towards learning universal, regional, and local hydrological\nbehaviors via machine learning applied to large-sample datasets",
+          "year": 2019,
+          "source": "https://arxiv.org/html/2405.19836v1#bib.bib16",
+          "referenceTextSha256": "7f74bc9e994d9d6fd60c48f2000205841f3dd8f70006da8fad82c368523de662"
+        },
+        {
+          "title": "Large-scale river network modeling using Graph Neural Networks",
+          "year": 2021,
+          "source": "https://arxiv.org/html/2405.19836v1#bib.bib17",
+          "referenceTextSha256": "b0839c02b6cb1a3161805d3c5b7eb8e26f6363067fc84dbb38247313a18744a6"
+        },
+        {
+          "title": "Flood Prediction Using Machine Learning Models:\nLiterature Review",
+          "year": 2018,
+          "source": "https://arxiv.org/html/2405.19836v1#bib.bib19",
+          "referenceTextSha256": "d132a65d7434c024989be2ae5614442728838f9f252f1ab1a535425b84d88617"
+        },
+        {
+          "title": "River flow forecasting through conceptual models part I — A\ndiscussion of principles",
+          "year": 1970,
+          "source": "https://arxiv.org/html/2405.19836v1#bib.bib20",
+          "referenceTextSha256": "1152e1a7b599137f7c50be71caa2b39c9779c6c0aee2bdf7b834134d7bf82d1b"
+        },
+        {
+          "title": "ML-based Flood Forecasting: Advances in Scale, Accuracy\nand Reach",
+          "year": 2020,
+          "source": "https://arxiv.org/html/2405.19836v1#bib.bib21",
+          "referenceTextSha256": "853baca845739b62a2fd04c2f320052516f3d622032f1ec5ba82dd898bfbe2b1"
+        },
+        {
+          "title": "Flood forecasting with machine learning models in an operational\nframework",
+          "year": 2022,
+          "source": "https://arxiv.org/html/2405.19836v1#bib.bib22",
+          "referenceTextSha256": "7899ed19f945cdf55eb0074894265dc5f6faec1c3cae15fa095f4ea56b4978b2"
+        },
+        {
+          "title": "Graph Neural Networks Exponentially Lose Expressive Power\nfor Node Classification",
+          "year": 2020,
+          "source": "https://arxiv.org/html/2405.19836v1#bib.bib23",
+          "referenceTextSha256": "2ae50f5398e1ca8623cd178db2a620747cb64d890774a25c6a0b50a88d0c6775"
+        },
+        {
+          "title": "A comprehensive review of deep learning applications in hydrology and\nwater resources",
+          "year": 2020,
+          "source": "https://arxiv.org/html/2405.19836v1#bib.bib25",
+          "referenceTextSha256": "4173e913bf83072a404ad7911edcc3b80c849fa12a75a80707343c8b72c05931"
+        },
+        {
+          "title": "Directed Acyclic Graph Neural Networks",
+          "year": 2021,
+          "source": "https://arxiv.org/html/2405.19836v1#bib.bib26",
+          "referenceTextSha256": "1ea6510983954cffc62cb936c5d73b70f989d525d313e0bfee44c7e7b6cfe920"
+        },
+        {
+          "title": "Global Assessment Report on Disaster Risk Reduction –\nOur World at Risk: Transforming Governance for a Resilient\nFuture",
+          "year": 2022,
+          "source": "https://arxiv.org/html/2405.19836v1#bib.bib27",
+          "referenceTextSha256": "110e0a7fa569966063db1eb94dd1f8a8b0d5ac2e8732e3552f05c59a09c6e9b0"
+        },
+        {
+          "title": "Graph Attention Networks",
+          "year": 2017,
+          "source": "https://arxiv.org/html/2405.19836v1#bib.bib28",
+          "referenceTextSha256": "e78b4786a7a9f67f64437306816d9ea32b23e31e4d64b2e1d56f69b9b1ae7eff"
+        },
+        {
+          "title": "Numerical methods for shallow-water flow , volume 13",
+          "year": 1994,
+          "source": "https://arxiv.org/html/2405.19836v1#bib.bib29",
+          "referenceTextSha256": "7bf9ef252d0b8f975763e26763d99ddd41ce82309a922288f66cf0ebc5024849"
+        },
+        {
+          "title": "Computational River Dynamics ",
+          "year": 2007,
+          "source": "https://arxiv.org/html/2405.19836v1#bib.bib30",
+          "referenceTextSha256": "13ea0b90e91a24cf9946d07f90540c8f19b307939aab6396c5284906a0f2e04a"
+        }
+      ],
+      "frontierReferenceCandidates": [
+        {
+          "candidate": "candidate-c66a8a79e78d9e93",
+          "title": "Flood forecasting with machine learning models in an operational\nframework",
+          "year": 2022,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2405.19836v1#bib.bib22",
+          "existingPaperId": null
+        }
+      ],
+      "reviewedSectionEvidence": [
+        {
+          "heading": "2 Related Work",
+          "sha256": "39abcdf7fe32b47b9f52195285a5b8bcf62ac4b7829f41cff2c4ff4a383c7462",
+          "excerptCharacters": 1500
+        },
+        {
+          "heading": "3.2 The Forecasting Task",
+          "sha256": "49c7cbfe76b75835106c83208df3a6dcaa4e5ce96a851e0c187312be239c7476",
+          "excerptCharacters": 1500
+        },
+        {
+          "heading": "4 Experiments",
+          "sha256": "0b6c12f0454ff43dfcedbedabf0783c86b83476417d74a7c85590d4a787005e3",
+          "excerptCharacters": 1500
+        },
+        {
+          "heading": "4.1 Experimental Setup",
+          "sha256": "0b6c12f0454ff43dfcedbedabf0783c86b83476417d74a7c85590d4a787005e3",
+          "excerptCharacters": 1500
+        },
+        {
+          "heading": "4.2 River Topology Comparison",
+          "sha256": "2a2f56dfff20c7e3903a519bc4acf369127bbfd55b0f8387d2e989bcb4c9d748",
+          "excerptCharacters": 1257
+        }
+      ]
+    },
+    "2405.13796": {
+      "arxiv": "2405.13796",
+      "candidate": "candidate-e069e7fa3516eb05",
+      "title": "Generalizing Weather Forecast to Fine-grained Temporal Scales via Physics-AI Hybrid Modeling",
+      "source": "https://arxiv.org/html/2405.13796v5",
+      "checkedAt": "2026-12-06T22:53:39+00:00",
+      "downloadedPdf": false,
+      "status": "primary-bibliography-parsed",
+      "resolvedUrl": "https://arxiv.org/html/2405.13796v5",
+      "sourceSha256": "e5f064b5f00fb9398b0c1335be025f24d4b56cb9be6dd6ebbb4e692b7b08aabd",
+      "sectionHeadings": [
+        "1 Introduction",
+        "2 Related Work",
+        "Data-driven Weather Forecasting.",
+        "Physical Neural Networks.",
+        "3 Method",
+        "3.1 Problem Formulation",
+        "3.2 WeatherGFT Overview",
+        "3.3 PDE Kernel",
+        "3.4 HybridBlock with Adaptive Router",
+        "3.5 Lead Time Conditional Decoder",
+        "3.6 Multiple Lead Time Training",
+        "4 Experiment",
+        "4.1 Experimental Setup",
+        "Dataset.",
+        "Tasks.",
+        "Baseline Methods.",
+        "Implementation Details.",
+        "4.2 Skillful Medium-Range Forecasts by WeatherGFT",
+        "4.3 Generalizing to Fine-grained Time Scale for Nowcasting",
+        "4.4 Weather Forecasts can Benefit from Physics and AI via WeatherGFT",
+        "4.5 Ablation Studies",
+        "5 Conclusion",
+        "Acknowledgements",
+        "References",
+        "Appendix A PDE Solver",
+        "Appendix B Implementation of Integrals and Differentials",
+        "Appendix C Hyperparameter Details",
+        "Appendix D Additional Experiments",
+        "D.1 Prediction Bias Evaluation",
+        "D.2 Prediction Energy Evaluation",
+        "D.3 Router Weights and Features Norm Change",
+        "Appendix E Code Of Ethics and Broader Impacts",
+        "Appendix F Safeguard of Model",
+        "Appendix G Assets",
+        "NeurIPS Paper Checklist",
+        "Instructions for reporting errors"
+      ],
+      "bibliographyCount": 62,
+      "parsedBibliographyTitles": 61,
+      "tableCount": 6,
+      "figureCount": 10,
+      "references": [
+        {
+          "title": "Deep learning for day forecasts from sparse observations",
+          "year": 2023,
+          "source": "https://arxiv.org/html/2405.13796v5#bib.bib1",
+          "referenceTextSha256": "b63ca70bc946d513b3cdfd8a96285b27ff50fb1851637ef88849dbe2aafa26b9",
+          "arxiv": "2306.06079"
+        },
+        {
+          "title": "The rise of data-driven weather forecasting: A first statistical assessment of machine learning-based weather forecasts in an operational-like context",
+          "year": 2024,
+          "source": "https://arxiv.org/html/2405.13796v5#bib.bib2",
+          "referenceTextSha256": "81a5e64c96329f0dd5dc8aec621dd9e5278fd3413e55952b244b8d50606a796d"
+        },
+        {
+          "title": "Accurate medium-range global weather forecasting with 3d neural networks",
+          "year": 2023,
+          "source": "https://arxiv.org/html/2405.13796v5#bib.bib3",
+          "referenceTextSha256": "8960e13da15c3772373ef98853aa66c8e855edb6a3f4153ccf501d0da3d40a4a"
+        },
+        {
+          "title": "Nowcasting of precipitation systems",
+          "year": 1989,
+          "source": "https://arxiv.org/html/2405.13796v5#bib.bib4",
+          "referenceTextSha256": "7f45e8e4980e5f46ba2a2d2478c7e66599c0c9d01b44d631284fe97bfae3c3f0"
+        },
+        {
+          "title": "Physics-informed neural networks (pinns) for fluid mechanics: A review",
+          "year": 2021,
+          "source": "https://arxiv.org/html/2405.13796v5#bib.bib5",
+          "referenceTextSha256": "caed4e6329c00373665d78dafb9036c9c1468b97faecc5527924d9fc4c08ad59"
+        },
+        {
+          "title": "Scaling physics-informed hard constraints with mixture-of-experts",
+          "year": 2024,
+          "source": "https://arxiv.org/html/2405.13796v5#bib.bib6",
+          "referenceTextSha256": "15dbf3a4e662abd31174c3c019dc2d21674e3901f24f68ca72087d68f6ace2e6",
+          "arxiv": "2402.13412"
+        },
+        {
+          "title": "Fengwu: Pushing the skillful global medium-range weather forecast beyond 10 days lead",
+          "year": 2023,
+          "source": "https://arxiv.org/html/2405.13796v5#bib.bib7",
+          "referenceTextSha256": "a7aac880f5d9ce4324a659d1c2d5d2ea8e56776e9003d9784494a6ed441476bb",
+          "arxiv": "2304.02948"
+        },
+        {
+          "title": "Towards an end-to-end artificial intelligence driven global weather forecasting system",
+          "year": 2023,
+          "source": "https://arxiv.org/html/2405.13796v5#bib.bib8",
+          "referenceTextSha256": "9374cf887226c96cdd9eecadc35c0db3d51d35201922d2993c6e5da4ac6572dd",
+          "arxiv": "2312.12462"
+        },
+        {
+          "title": "Fuxi: a cascade machine learning forecasting system for 15-day global weather forecast",
+          "year": 2023,
+          "source": "https://arxiv.org/html/2405.13796v5#bib.bib9",
+          "referenceTextSha256": "f4b369dbe1669b08935a6dded2a232706d24f860e49d1897e2af00ca03b82101"
+        },
+        {
+          "title": "Nvidia a100 gpu: Performance & innovation for gpu computing",
+          "year": 2020,
+          "source": "https://arxiv.org/html/2405.13796v5#bib.bib10",
+          "referenceTextSha256": "eb0a3adb80a78ca94242844792f0f6bebcd5bf773ee0a4886fb7931e04476129"
+        },
+        {
+          "title": "Combining distribution-based neural networks to predict weather forecast probabilities",
+          "year": 2021,
+          "source": "https://arxiv.org/html/2405.13796v5#bib.bib11",
+          "referenceTextSha256": "c4b68e182c1414ae1de7fa68569996f5d83583ff4e9db8bcf49a727b5a848054"
+        },
+        {
+          "title": "Simvp: Simpler yet better video prediction",
+          "year": 2022,
+          "source": "https://arxiv.org/html/2405.13796v5#bib.bib12",
+          "referenceTextSha256": "4629f0fa378e57790a9aaa26ca8ea3464f302c7c3b1cb58b37cea2ae226e7437"
+        },
+        {
+          "title": "Earthformer: Exploring space-time transformers for earth system forecasting",
+          "year": 2022,
+          "source": "https://arxiv.org/html/2405.13796v5#bib.bib13",
+          "referenceTextSha256": "5962074083d8adfe642f0c9f55df799ab6b16b6d38a0eb56422497a6a5b78e34"
+        },
+        {
+          "title": "Cascast: Skillful high-resolution precipitation nowcasting via cascaded modelling",
+          "year": 2024,
+          "source": "https://arxiv.org/html/2405.13796v5#bib.bib14",
+          "referenceTextSha256": "5de5d8fa1bcccf3a78766b044630144525887d7a3652b52568a9039208a3d256",
+          "arxiv": "2402.04290"
+        },
+        {
+          "title": "Postcast: Generalizable postprocessing for precipitation nowcasting via unsupervised blurriness modeling",
+          "year": 2024,
+          "source": "https://arxiv.org/html/2405.13796v5#bib.bib15",
+          "referenceTextSha256": "636e914302633fc8c7a5b3d5335f595d4d6a1d5fa8b963a789ea92e41bd34522",
+          "arxiv": "2410.05805"
+        },
+        {
+          "title": "Adaptive fourier neural operators: Efficient token mixers for transformers",
+          "year": 2021,
+          "source": "https://arxiv.org/html/2405.13796v5#bib.bib16",
+          "referenceTextSha256": "26e7c7879dd40fa5e350ea921593a65cd2b4a17c5f47e3e08de25d5b384d42b0",
+          "arxiv": "2111.13587"
+        },
+        {
+          "title": "A survey of methods for explaining black box models",
+          "year": 2018,
+          "source": "https://arxiv.org/html/2405.13796v5#bib.bib17",
+          "referenceTextSha256": "586aa015b5bed859d54461fe23ccd9bc32868b99816bb6727aae39a29b626b6c"
+        },
+        {
+          "title": "Weather-5k: A large-scale global station weather dataset towards comprehensive time-series forecasting benchmark",
+          "year": 2024,
+          "source": "https://arxiv.org/html/2405.13796v5#bib.bib18",
+          "referenceTextSha256": "225a814ca018fc4debb6fadefa7ce691ff9b61bb2054e2a9fffacfd8e825988e",
+          "arxiv": "2406.14399"
+        },
+        {
+          "title": "Fengwu-ghr: Learning the kilometer-scale medium-range global weather forecasting",
+          "year": 2024,
+          "source": "https://arxiv.org/html/2405.13796v5#bib.bib19",
+          "referenceTextSha256": "13892a5f84a5e1a0b5d434e4c5a9fa21f21f25eb5f97cddb558033f32e42fe41",
+          "arxiv": "2402.00059"
+        },
+        {
+          "title": "Cra5: Extreme compression of era5 for portable global climate and weather research via an efficient variational transformer",
+          "year": 2024,
+          "source": "https://arxiv.org/html/2405.13796v5#bib.bib20",
+          "referenceTextSha256": "85b7c5fb6a9387249326a01cb48c93889daaa625948245a1fa1dafe71de74f22",
+          "arxiv": "2405.03376"
+        },
+        {
+          "title": "Deep residual learning for image recognition",
+          "year": 2016,
+          "source": "https://arxiv.org/html/2405.13796v5#bib.bib21",
+          "referenceTextSha256": "e755775313d45bd078e0689a565be881a8fbf3fd2cd70e7ffa1b68a17fd62e1f"
+        },
+        {
+          "title": "The era5 global reanalysis",
+          "year": 1999,
+          "source": "https://arxiv.org/html/2405.13796v5#bib.bib22",
+          "referenceTextSha256": "1d306d49b31e45a95605633f106ec217b083f5b13ce561da5dcc4e88d46a876b"
+        },
+        {
+          "title": "The vanishing gradient problem during learning recurrent neural nets and problem solutions",
+          "year": 1998,
+          "source": "https://arxiv.org/html/2405.13796v5#bib.bib23",
+          "referenceTextSha256": "6e5aae21dc9d47d144ba36a8851fe3c1b4c952a2aeef44c5a9aae3f4f7352ca6"
+        },
+        {
+          "title": "An investigation on joint data assimilation of a radar network and ground-based profiling platforms for forecasting convective storms",
+          "year": 2049,
+          "source": "https://arxiv.org/html/2405.13796v5#bib.bib24",
+          "referenceTextSha256": "f69df9abeae47d84893b033c817f0f6bdb3524ae554fde95891a23564872be08"
+        },
+        {
+          "title": "Ordinary differential equations ",
+          "year": 1956,
+          "source": "https://arxiv.org/html/2405.13796v5#bib.bib26",
+          "referenceTextSha256": "1b4a8cf0b02432c6b9e6a6cf0329bd4e3b6e8a806fc85bdbfbabbdcd25147e15"
+        },
+        {
+          "title": "A unified pyramid recurrent network for video frame interpolation",
+          "year": 2023,
+          "source": "https://arxiv.org/html/2405.13796v5#bib.bib27",
+          "referenceTextSha256": "641cc01edd53a512ce4768964690a1f642be701f798c783c41f1e24cab85fe1f"
+        },
+        {
+          "title": "Flavr: Flow-agnostic video representations for fast frame interpolation",
+          "year": 2071,
+          "source": "https://arxiv.org/html/2405.13796v5#bib.bib28",
+          "referenceTextSha256": "726bb1b7be6e0c35d9eb0628ad0b69b6a4e62616bb548da57368a45643266de0"
+        },
+        {
+          "title": "Forecasting global weather with graph neural networks",
+          "year": 2022,
+          "source": "https://arxiv.org/html/2405.13796v5#bib.bib29",
+          "referenceTextSha256": "da544208b17c76647c8ce9db61e256be3071a4bc702fd071653fd9b7c04a4bae",
+          "arxiv": "2202.07575"
+        },
+        {
+          "title": "Numerical weather prediction",
+          "year": 2002,
+          "source": "https://arxiv.org/html/2405.13796v5#bib.bib30",
+          "referenceTextSha256": "e177a0a93aaf8d84a14a2d36cb8e05038807e71b5cbfc862283462e9e3a30f70"
+        },
+        {
+          "title": "Neural general circulation models",
+          "year": 2023,
+          "source": "https://arxiv.org/html/2405.13796v5#bib.bib31",
+          "referenceTextSha256": "1f1f61a1c282447f6e73ba9d316bcd1888d3be2c54df4138a33e504682ffca92",
+          "arxiv": "2311.07222"
+        },
+        {
+          "title": "Fourcastnet: Accelerating global high-resolution weather forecasting using adaptive fourier neural operators",
+          "year": 2023,
+          "source": "https://arxiv.org/html/2405.13796v5#bib.bib32",
+          "referenceTextSha256": "408c7a9ee01dca602df7a65f910b0b5c6a75f14a13d3527c6fd761a4c17ec90f"
+        },
+        {
+          "title": "Learning skillful medium-range global weather forecasting",
+          "year": 2023,
+          "source": "https://arxiv.org/html/2405.13796v5#bib.bib33",
+          "referenceTextSha256": "3e32d2d3c5a8e80326666cad36ef099cb46474b2f04e2b2ea909c26b65076b43"
+        },
+        {
+          "title": "Study on the role of annual movements of arabian subtropical high pressure in the late start of precipitation in southern and southwestern iran",
+          "year": 2069,
+          "source": "https://arxiv.org/html/2405.13796v5#bib.bib34",
+          "referenceTextSha256": "699e4fe24e42bc76d998247561eeb45083c3fba042081f7e46650c8fc0a28832"
+        },
+        {
+          "title": "Deepphysinet: Bridging deep learning and atmospheric physics for accurate and continuous weather modeling",
+          "year": 2024,
+          "source": "https://arxiv.org/html/2405.13796v5#bib.bib35",
+          "referenceTextSha256": "ad2c74dbb9685557a0efa1dd0cd9a36060863278397ea0667402e7cb2b66e00c",
+          "arxiv": "2401.04125"
+        },
+        {
+          "title": "Convergence analysis of two-layer neural networks with relu activation",
+          "year": 2017,
+          "source": "https://arxiv.org/html/2405.13796v5#bib.bib36",
+          "referenceTextSha256": "4e9933d86b4778c6ea2847805f71f365074f98e79a762a2074cb4487cc375a1e"
+        },
+        {
+          "title": "Physics-informed neural operator for learning partial differential equations",
+          "year": 2021,
+          "source": "https://arxiv.org/html/2405.13796v5#bib.bib37",
+          "referenceTextSha256": "9ac5a1b2c1c0d147379428253c98f03d3142f838babfefa9ba4ca475a89d9bb9"
+        },
+        {
+          "title": "Is artificial intelligence providing the second revolution for weather forecasting?",
+          "year": 2024,
+          "source": "https://arxiv.org/html/2405.13796v5#bib.bib38",
+          "referenceTextSha256": "8f315ebe4c9b72943467edb610131b211c93c12d19a52295d565cf0447017c6b",
+          "arxiv": "2401.16669"
+        },
+        {
+          "title": "Swin transformer: Hierarchical vision transformer using shifted windows",
+          "year": 2021,
+          "source": "https://arxiv.org/html/2405.13796v5#bib.bib39",
+          "referenceTextSha256": "7acf3872de89a96bc740571019ef977b56e067aff0b2fa7610a9db78d8d29cce"
+        },
+        {
+          "title": "A pattern recognition approach to understanding the multi-layer perception",
+          "year": 1987,
+          "source": "https://arxiv.org/html/2405.13796v5#bib.bib40",
+          "referenceTextSha256": "36ea25b4ac95155b2e5ddd71dd00a890aef984e6be8b6a2aded7d9fd5535c667"
+        },
+        {
+          "title": "Preciplstm: A meteorological spatiotemporal lstm for precipitation nowcasting",
+          "year": 2022,
+          "source": "https://arxiv.org/html/2405.13796v5#bib.bib41",
+          "referenceTextSha256": "627ecbb90458ee529c701022947cd257bc1fa54d6e0d43dfa3c3cb83055ce1a3"
+        },
+        {
+          "title": "Permute, quantize, and fine-tune: Efficient compression of neural networks",
+          "year": 2021,
+          "source": "https://arxiv.org/html/2405.13796v5#bib.bib42",
+          "referenceTextSha256": "cbdda94aaa50a918cfd92fc617e231d7956132f156c0203e15701a7827db3a12"
+        },
+        {
+          "title": "Scaling transformer neural networks for skillful and reliable medium-range weather forecasting",
+          "year": 2023,
+          "source": "https://arxiv.org/html/2405.13796v5#bib.bib43",
+          "referenceTextSha256": "a0ea3af43b52648220dcfe1f2ca57dc440b52c3be42d39b27a4981a1708ddd65",
+          "arxiv": "2312.03876"
+        },
+        {
+          "title": "Ofaf-convlstm: an optical flow attention fusion-convlstm model for precipitation nowcasting",
+          "year": 2021,
+          "source": "https://arxiv.org/html/2405.13796v5#bib.bib44",
+          "referenceTextSha256": "b74b56363cf36dde27b34adf88a32b82820f18e9e45a522b0c5f049fce521ed1"
+        },
+        {
+          "title": "Atmospheric circulation statistics , volume 5",
+          "year": 1971,
+          "source": "https://arxiv.org/html/2405.13796v5#bib.bib45",
+          "referenceTextSha256": "582096b5988adb30486db9cb3ff182f7d6d229b3c9522db0c732be3c9c68e9b6"
+        },
+        {
+          "title": "User guide to ecmwf forecast products",
+          "year": 2007,
+          "source": "https://arxiv.org/html/2405.13796v5#bib.bib46",
+          "referenceTextSha256": "237b8bd99540deb03e811d864ddb4237cbf598522a291ed0d537873616311646"
+        },
+        {
+          "title": "Weatherbench: a benchmark data set for data-driven weather forecasting",
+          "year": 2020,
+          "source": "https://arxiv.org/html/2405.13796v5#bib.bib47",
+          "referenceTextSha256": "95edf079e612a7a2c12c6c11014f1b0a82c47e47ad6dbe66414bc2a00cd9a14b"
+        },
+        {
+          "title": "Progressive distillation for fast sampling of diffusion models",
+          "year": 2022,
+          "source": "https://arxiv.org/html/2405.13796v5#bib.bib48",
+          "referenceTextSha256": "64aacbab6bd49ee7dd14927b99cea1591036251cf8eeca96c473314e37e5aca7",
+          "arxiv": "2202.00512"
+        },
+        {
+          "title": "Denoising diffusion implicit models",
+          "year": 2010,
+          "source": "https://arxiv.org/html/2405.13796v5#bib.bib49",
+          "referenceTextSha256": "2e880fa31db0ef40b65f14a139496351983aa92272b33446b96b8945965be701",
+          "arxiv": "2010.02502"
+        },
+        {
+          "title": "Partial differential equations: An introduction ",
+          "year": 2007,
+          "source": "https://arxiv.org/html/2405.13796v5#bib.bib50",
+          "referenceTextSha256": "0f2b98227c28533f061f9188fc6df7b5edaae138ab8dc19884592e9b4c434e3e"
+        },
+        {
+          "title": "Physics-informed neural network method for solving one-dimensional advection equation using pytorch",
+          "year": 2022,
+          "source": "https://arxiv.org/html/2405.13796v5#bib.bib51",
+          "referenceTextSha256": "0627e86fa7cb6c3462b7488da03146f86699dcbfec075c23fbf69d127f772ee6"
+        },
+        {
+          "title": "Attention is all you need",
+          "year": 2017,
+          "source": "https://arxiv.org/html/2405.13796v5#bib.bib52",
+          "referenceTextSha256": "c133efebf26f7fd42b6ba8617e5f68cc241e59ca1c476b870247fdbb61ace397"
+        },
+        {
+          "title": "Climode: Climate and weather forecasting with physics-informed neural odes",
+          "year": 2024,
+          "source": "https://arxiv.org/html/2405.13796v5#bib.bib53",
+          "referenceTextSha256": "cd2d72c1d50b5821453f40a6b8cb1f82fc9fb380fd7766b93d961be8a3482748",
+          "arxiv": "2404.10024"
+        },
+        {
+          "title": "Medium-and long-range forecasting",
+          "year": 1989,
+          "source": "https://arxiv.org/html/2405.13796v5#bib.bib54",
+          "referenceTextSha256": "19730fb32b1421e08b553141479590bcae9ef6277af29a198c8e1b194bca3e07"
+        },
+        {
+          "title": "Predbench: Benchmarking spatio-temporal prediction across diverse disciplines",
+          "year": 2024,
+          "source": "https://arxiv.org/html/2405.13796v5#bib.bib55",
+          "referenceTextSha256": "9c843c0beb845a91ee2f6b1ff772c7b28a7660ad1fd2bc3fa37908534aab0d88",
+          "arxiv": "2407.08418"
+        },
+        {
+          "title": "Towards a self-contained data-driven global weather forecasting framework",
+          "year": 2023,
+          "source": "https://arxiv.org/html/2405.13796v5#bib.bib56",
+          "referenceTextSha256": "d4359bb2a08ec6ec5fcce1ff144f6a02e750e8e902751f774338d2355adc8a4a"
+        },
+        {
+          "title": "Fengwu-4dvar: Coupling the data-driven weather forecasting model with 4d variational assimilation",
+          "year": 2023,
+          "source": "https://arxiv.org/html/2405.13796v5#bib.bib57",
+          "referenceTextSha256": "89f3a6a3a0dc8003e8dbe3f30fddbbb3ebd1297b0f6bc0bc8b3bf1cfb739d8e2",
+          "arxiv": "2312.12455"
+        },
+        {
+          "title": "Extremecast: Boosting extreme value prediction for global weather forecast",
+          "year": 2024,
+          "source": "https://arxiv.org/html/2405.13796v5#bib.bib58",
+          "referenceTextSha256": "e7731c598abed04b1cc6cb79b915bff7e1dcf4df76d633332c96c21cb0594939",
+          "arxiv": "2402.01295"
+        },
+        {
+          "title": "Comparative study of cnn and rnn for natural language processing",
+          "year": 2017,
+          "source": "https://arxiv.org/html/2405.13796v5#bib.bib59",
+          "referenceTextSha256": "22d0409d9666b0ff97a3496fd3454d3fc9a39228d2ffa536f5d18c7baf51b3df",
+          "arxiv": "1702.01923"
+        },
+        {
+          "title": "A review of recurrent neural networks: Lstm cells and network architectures",
+          "year": 2019,
+          "source": "https://arxiv.org/html/2405.13796v5#bib.bib60",
+          "referenceTextSha256": "6d3adb8ee25435917f7dbb5ca0f0483eb1a4d3d4b963a267de145a4ee24f8bf7"
+        },
+        {
+          "title": "A spine segmentation method under an arbitrary field of view based on 3d swin transformer",
+          "year": 2023,
+          "source": "https://arxiv.org/html/2405.13796v5#bib.bib61",
+          "referenceTextSha256": "075ae2d66d3d34d4df5cc6c348242f4a0c1629160553ae3ddc6d3fedab427e67"
+        },
+        {
+          "title": "Graph neural networks: A review of methods and applications",
+          "year": 2020,
+          "source": "https://arxiv.org/html/2405.13796v5#bib.bib62",
+          "referenceTextSha256": "19ab9c25b2925e3a40afebb643d9e692c06206933bfecb742260dd28e87df70d"
+        }
+      ],
+      "frontierReferenceCandidates": [
+        {
+          "candidate": "candidate-6b2c2cacb6abf411",
+          "title": "The rise of data-driven weather forecasting: A first statistical assessment of machine learning-based weather forecasts in an operational-like context",
+          "year": 2024,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2405.13796v5#bib.bib2",
+          "existingPaperId": null
+        },
+        {
+          "candidate": "candidate-6008513e7b5222ac",
+          "title": "Accurate medium-range global weather forecasting with 3d neural networks",
+          "year": 2023,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2405.13796v5#bib.bib3",
+          "existingPaperId": null
+        },
+        {
+          "candidate": "candidate-7b98065c02aacf1a",
+          "title": "Fengwu: Pushing the skillful global medium-range weather forecast beyond 10 days lead",
+          "year": 2023,
+          "arxiv": "2304.02948",
+          "source": "https://arxiv.org/html/2405.13796v5#bib.bib7",
+          "existingPaperId": null
+        },
+        {
+          "candidate": "candidate-2ccb8fa6fce05939",
+          "title": "Towards an end-to-end artificial intelligence driven global weather forecasting system",
+          "year": 2023,
+          "arxiv": "2312.12462",
+          "source": "https://arxiv.org/html/2405.13796v5#bib.bib8",
+          "existingPaperId": null
+        },
+        {
+          "candidate": "candidate-dbfbdb515c4b56f7",
+          "title": "Fuxi: a cascade machine learning forecasting system for 15-day global weather forecast",
+          "year": 2023,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2405.13796v5#bib.bib9",
+          "existingPaperId": null
+        },
+        {
+          "candidate": "candidate-b815e2aecddbb601",
+          "title": "Earthformer: Exploring space-time transformers for earth system forecasting",
+          "year": 2022,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2405.13796v5#bib.bib13",
+          "existingPaperId": "arxiv-2207.05833"
+        },
+        {
+          "candidate": "candidate-add64068dc826f82",
+          "title": "Cascast: Skillful high-resolution precipitation nowcasting via cascaded modelling",
+          "year": 2024,
+          "arxiv": "2402.04290",
+          "source": "https://arxiv.org/html/2405.13796v5#bib.bib14",
+          "existingPaperId": null
+        },
+        {
+          "candidate": "candidate-955b023eec0ab6a4",
+          "title": "Postcast: Generalizable postprocessing for precipitation nowcasting via unsupervised blurriness modeling",
+          "year": 2024,
+          "arxiv": "2410.05805",
+          "source": "https://arxiv.org/html/2405.13796v5#bib.bib15",
+          "existingPaperId": null
+        },
+        {
+          "candidate": "candidate-252a7de3db16bc16",
+          "title": "Weather-5k: A large-scale global station weather dataset towards comprehensive time-series forecasting benchmark",
+          "year": 2024,
+          "arxiv": "2406.14399",
+          "source": "https://arxiv.org/html/2405.13796v5#bib.bib18",
+          "existingPaperId": null
+        },
+        {
+          "candidate": "candidate-8f9125cceea17e06",
+          "title": "Fengwu-ghr: Learning the kilometer-scale medium-range global weather forecasting",
+          "year": 2024,
+          "arxiv": "2402.00059",
+          "source": "https://arxiv.org/html/2405.13796v5#bib.bib19",
+          "existingPaperId": null
+        },
+        {
+          "candidate": "candidate-a086bad83b9091ec",
+          "title": "Cra5: Extreme compression of era5 for portable global climate and weather research via an efficient variational transformer",
+          "year": 2024,
+          "arxiv": "2405.03376",
+          "source": "https://arxiv.org/html/2405.13796v5#bib.bib20",
+          "existingPaperId": null
+        },
+        {
+          "candidate": "candidate-a0a36a95fa1e6c3b",
+          "title": "Forecasting global weather with graph neural networks",
+          "year": 2022,
+          "arxiv": "2202.07575",
+          "source": "https://arxiv.org/html/2405.13796v5#bib.bib29",
+          "existingPaperId": null
+        },
+        {
+          "candidate": "candidate-794534b87fdf4eb8",
+          "title": "Fourcastnet: Accelerating global high-resolution weather forecasting using adaptive fourier neural operators",
+          "year": 2023,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2405.13796v5#bib.bib32",
+          "existingPaperId": null
+        },
+        {
+          "candidate": "candidate-55c4fec84926b3a9",
+          "title": "Learning skillful medium-range global weather forecasting",
+          "year": 2023,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2405.13796v5#bib.bib33",
+          "existingPaperId": null
+        },
+        {
+          "candidate": "candidate-2578252f9cc5eddc",
+          "title": "Deepphysinet: Bridging deep learning and atmospheric physics for accurate and continuous weather modeling",
+          "year": 2024,
+          "arxiv": "2401.04125",
+          "source": "https://arxiv.org/html/2405.13796v5#bib.bib35",
+          "existingPaperId": null
+        },
+        {
+          "candidate": "candidate-d260a60a0cf2ac6a",
+          "title": "Is artificial intelligence providing the second revolution for weather forecasting?",
+          "year": 2024,
+          "arxiv": "2401.16669",
+          "source": "https://arxiv.org/html/2405.13796v5#bib.bib38",
+          "existingPaperId": null
+        },
+        {
+          "candidate": "candidate-d804413402b95ffc",
+          "title": "Preciplstm: A meteorological spatiotemporal lstm for precipitation nowcasting",
+          "year": 2022,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2405.13796v5#bib.bib41",
+          "existingPaperId": null
+        },
+        {
+          "candidate": "candidate-b379ab453705df81",
+          "title": "Scaling transformer neural networks for skillful and reliable medium-range weather forecasting",
+          "year": 2023,
+          "arxiv": "2312.03876",
+          "source": "https://arxiv.org/html/2405.13796v5#bib.bib43",
+          "existingPaperId": "arxiv-2312.03876"
+        },
+        {
+          "candidate": "candidate-bbecb2842ce16178",
+          "title": "Climode: Climate and weather forecasting with physics-informed neural odes",
+          "year": 2024,
+          "arxiv": "2404.10024",
+          "source": "https://arxiv.org/html/2405.13796v5#bib.bib53",
+          "existingPaperId": "arxiv-2404.10024"
+        },
+        {
+          "candidate": "candidate-3b99a79567a60f9d",
+          "title": "Predbench: Benchmarking spatio-temporal prediction across diverse disciplines",
+          "year": 2024,
+          "arxiv": "2407.08418",
+          "source": "https://arxiv.org/html/2405.13796v5#bib.bib55",
+          "existingPaperId": null
+        },
+        {
+          "candidate": "candidate-c62bf3c40a955445",
+          "title": "Towards a self-contained data-driven global weather forecasting framework",
+          "year": 2023,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2405.13796v5#bib.bib56",
+          "existingPaperId": null
+        },
+        {
+          "candidate": "candidate-d345c6d7f6218145",
+          "title": "Fengwu-4dvar: Coupling the data-driven weather forecasting model with 4d variational assimilation",
+          "year": 2023,
+          "arxiv": "2312.12455",
+          "source": "https://arxiv.org/html/2405.13796v5#bib.bib57",
+          "existingPaperId": null
+        },
+        {
+          "candidate": "candidate-a8169f035619bce8",
+          "title": "Extremecast: Boosting extreme value prediction for global weather forecast",
+          "year": 2024,
+          "arxiv": "2402.01295",
+          "source": "https://arxiv.org/html/2405.13796v5#bib.bib58",
+          "existingPaperId": null
+        }
+      ],
+      "reviewedSectionEvidence": [
+        {
+          "heading": "2 Related Work",
+          "sha256": "466ed49dc47cdb95f34afc191f2882a81cc1989ec133be862ded785174c31aaf",
+          "excerptCharacters": 1500
+        },
+        {
+          "heading": "3.2 WeatherGFT Overview",
+          "sha256": "8a9a1f0a85a42ba6abea6d61e03aa387067069ae28ae87f9da68f2a8c9e03758",
+          "excerptCharacters": 1500
+        },
+        {
+          "heading": "3.4 HybridBlock with Adaptive Router",
+          "sha256": "16bbc3b35d463a60d38757515a94e6929872d432e65632f0e35a6507adc282ff",
+          "excerptCharacters": 1500
+        },
+        {
+          "heading": "4 Experiment",
+          "sha256": "567b74bf6277b3d1004fc884419e64437fecf1135a61025af46938d57cb656a4",
+          "excerptCharacters": 1500
+        },
+        {
+          "heading": "4.1 Experimental Setup",
+          "sha256": "71a727fc38e5fb53dce41c8886b15f9725b526958c27210e23c3ab02ec5c8a4b",
+          "excerptCharacters": 1500
+        },
+        {
+          "heading": "4.2 Skillful Medium-Range Forecasts by WeatherGFT",
+          "sha256": "55ddb1f90f1310838b6a4effa8c306d481a42c19c70169dc82ef438cd00904f1",
+          "excerptCharacters": 1409
+        },
+        {
+          "heading": "Appendix D Additional Experiments",
+          "sha256": "6eec1b132fcb847acb2ab88db83ec6d1bdc142aa9a26fbc02490ba2afae107d5",
+          "excerptCharacters": 831
+        }
+      ]
+    },
+    "2305.14244": {
+      "arxiv": "2305.14244",
+      "candidate": "candidate-5d3ceba444c186d9",
+      "title": "Federated Prompt Learning for Weather Foundation Models on Devices",
+      "source": "https://arxiv.org/html/2305.14244v2",
+      "checkedAt": "2026-12-06T22:53:44+00:00",
+      "downloadedPdf": false,
+      "status": "primary-bibliography-parsed",
+      "resolvedUrl": "https://arxiv.org/html/2305.14244v2",
+      "sourceSha256": "d800c05d82b64eb9bba14cf6e4629129f657dbbb574653970234091f7ac8c5c1",
+      "sectionHeadings": [
+        "1 Introduction",
+        "Main Contributions.",
+        "2 Related Work",
+        "Weather Forecasting.",
+        "Personalized Federated Learning.",
+        "3 Preliminaries and Problem Formulation",
+        "Weather Forecasting.",
+        "On-device Weather Forecasting based on FL.",
+        "4 Methodology",
+        "Adaptive Prompt Tuning.",
+        "Local Optimization from Multi-Task Perspective.",
+        "Dynamic Graph Modeling for Global Aggregation.",
+        "Optimization for FedPoD .",
+        "5 Theorems and Proofs",
+        "6 Experiments",
+        "Datasets.",
+        "Baselines.",
+        "Implementation.",
+        "6.1 Main Results",
+        "6.2 Framework Analysis",
+        "Ablation Study.",
+        "Privacy.",
+        "Hyper-parameter Sensitivity.",
+        "7 Conclusion and Future Works",
+        "Appendix A Missing Information",
+        "A.1 Related Works",
+        "Foundation Models",
+        "Prompt Learning.",
+        "A.2 Detailed Information about Dataset",
+        "AvePRE.",
+        "SurTEMP.",
+        "SurUPS.",
+        "A.3 Baselines",
+        "FedAvg.",
+        "FedProx.",
+        "pFedMe.",
+        "Per-FedAvg.",
+        "FedATT.",
+        "APFL.",
+        "FedAMP.",
+        "SFL.",
+        "PromptFL.",
+        "MetePFL.",
+        "Appendix B Foundation Model, Graphs, and Setting",
+        "B.1 Pre-trained Foundation Model",
+        "Architecture",
+        "Pre-Training Strategy",
+        "B.2 Optimization of FedPoD",
+        "Optimization for FedPoD .",
+        "B.3 Implementation",
+        "Setup of Local Updating.",
+        "Setup of Dynamic Graph Modeling.",
+        "B.4 Evaluation Metrics",
+        "Appendix C Theorems and Proofs",
+        "Appendix D Other Discussion",
+        "D.1 Limitation",
+        "D.2 Privacy",
+        "D.3 Additional Experiments",
+        "D.4 Scalability for Large-scale Deployment",
+        "D.5 Handling Extreme Weather Events",
+        "D.6 Physical Meaning of Prompts",
+        "D.7 Trade-offs between Performance and Communication Overhead",
+        "References",
+        "Instructions for reporting errors"
+      ],
+      "bibliographyCount": 52,
+      "parsedBibliographyTitles": 51,
+      "tableCount": 10,
+      "figureCount": 1,
+      "references": [
+        {
+          "title": "On the opportunities and risks of foundation models",
+          "year": 2021,
+          "source": "https://arxiv.org/html/2305.14244v2#bib.bib1",
+          "referenceTextSha256": "754b77f24230851627cd846af60b9488a029eeb42a092c2b305934ed5cc76075",
+          "arxiv": "2108.07258"
+        },
+        {
+          "title": "End-to-end object detection with transformers",
+          "year": 2020,
+          "source": "https://arxiv.org/html/2305.14244v2#bib.bib2",
+          "referenceTextSha256": "ea1b44c96df0399cc00bf4e69f177f584ecc8bf766ca8655d218f389f6839abd"
+        },
+        {
+          "title": "A comprehensive review on device-to-device communication paradigm: trends, challenges and applications",
+          "year": 2020,
+          "source": "https://arxiv.org/html/2305.14244v2#bib.bib3",
+          "referenceTextSha256": "f46c16f70f6c563e38684fdbf797c0c1eaa64b2aab8175ceaa4e495cf2ded98b"
+        },
+        {
+          "title": "An integrated approach for weather forecasting over internet of things: A brief review",
+          "year": 2017,
+          "source": "https://arxiv.org/html/2305.14244v2#bib.bib4",
+          "referenceTextSha256": "f58381926d66663a34f24df303d1e99b9e72cb30b91f09ca1a1ad61586d64ea7"
+        },
+        {
+          "title": "Comparison between arima and ann models used in short-term wind speed forecasting",
+          "year": 2011,
+          "source": "https://arxiv.org/html/2305.14244v2#bib.bib5",
+          "referenceTextSha256": "bf1777c181d894ec41dfa7b90a7f8f92e4ec259f6b2abc0216067d3a98e786ee"
+        },
+        {
+          "title": "Personalized federated learning with graph",
+          "year": 2022,
+          "source": "https://arxiv.org/html/2305.14244v2#bib.bib6",
+          "referenceTextSha256": "423c6db4a7f1e23123aaecec3e2c7925f0cb41463f6d044b4ac04e6b9edcb465",
+          "arxiv": "2203.00829"
+        },
+        {
+          "title": "Foundation models for weather and climate data understanding: A comprehensive survey",
+          "year": 2023,
+          "source": "https://arxiv.org/html/2305.14244v2#bib.bib7",
+          "referenceTextSha256": "242d48826f0d86e4ce50c9e6671a0d3f28e0fc41e3c4e9f6230347ad6885e759",
+          "arxiv": "2312.03014"
+        },
+        {
+          "title": "Prompt federated learning for weather forecasting: Toward foundation models on meteorological data",
+          "year": 2023,
+          "source": "https://arxiv.org/html/2305.14244v2#bib.bib8",
+          "referenceTextSha256": "a85153e6c97d14501eab733da40565cfc1c47e0ef762e850842da2bc5fcac74a",
+          "arxiv": "2301.09152"
+        },
+        {
+          "title": "Tempee: Temporal-spatial parallel transformer for radar echo extrapolation beyond auto-regression",
+          "year": 2023,
+          "source": "https://arxiv.org/html/2305.14244v2#bib.bib9",
+          "referenceTextSha256": "58d99196709e7af1a93962f636277b2330dd0250114120480552db936825b3d6",
+          "arxiv": "2304.14131"
+        },
+        {
+          "title": "Exploiting shared representations for personalized federated learning",
+          "year": 2021,
+          "source": "https://arxiv.org/html/2305.14244v2#bib.bib10",
+          "referenceTextSha256": "cc87af79355fcd5e36e7239d5a7177ff384820ce4c225f52fe5786e5ce068ebd"
+        },
+        {
+          "title": "Adaptive personalized federated learning",
+          "year": 2020,
+          "source": "https://arxiv.org/html/2305.14244v2#bib.bib11",
+          "referenceTextSha256": "bc8328c8f2dbc1ef1ad47b315d8ba96c0381332d34c413ccf559e5dfa93c2d65",
+          "arxiv": "2003.13461"
+        },
+        {
+          "title": "Bert: Pre-training of deep bidirectional transformers for language understanding",
+          "year": 2018,
+          "source": "https://arxiv.org/html/2305.14244v2#bib.bib12",
+          "referenceTextSha256": "97f08fdf3a874aff924384576c8b7769b583c3bc3375216a70778403040a7dc3",
+          "arxiv": "1810.04805"
+        },
+        {
+          "title": "An image is worth 16x16 words: Transformers for image recognition at scale",
+          "year": 2020,
+          "source": "https://arxiv.org/html/2305.14244v2#bib.bib13",
+          "referenceTextSha256": "c9fd84ea3816c65e9f59cb5e2589ccdce0faee6e6e031ea07d45667d1623f67d",
+          "arxiv": "2010.11929"
+        },
+        {
+          "title": "Personalized federated learning with theoretical guarantees: A model-agnostic meta-learning approach",
+          "year": 2020,
+          "source": "https://arxiv.org/html/2305.14244v2#bib.bib14",
+          "referenceTextSha256": "1aab3a6067a192c4ada3ad272ab9c6e764dd5452fe54f5757cdd0424a40e9869"
+        },
+        {
+          "title": "A deep hybrid model for weather forecasting",
+          "year": 2015,
+          "source": "https://arxiv.org/html/2305.14244v2#bib.bib15",
+          "referenceTextSha256": "8019c078c59aefbc4bd8a17daa7e123b05b0544b7bddee5cb4ae54ba008f5537"
+        },
+        {
+          "title": "Promptfl: Let federated participants cooperatively learn prompts instead of models–federated learning in age of foundation model",
+          "year": 2022,
+          "source": "https://arxiv.org/html/2305.14244v2#bib.bib16",
+          "referenceTextSha256": "d27013b01d0fa3cb8ac24db6750b3490baa909fbe7fed7b472c2af00d1d16787",
+          "arxiv": "2208.11625"
+        },
+        {
+          "title": "Promptfl: Let federated participants cooperatively learn prompts instead of models-federated learning in age of foundation model",
+          "year": 2023,
+          "source": "https://arxiv.org/html/2305.14244v2#bib.bib17",
+          "referenceTextSha256": "bcf8f19cf6e6c1c433ce88b3011bf4de1af7d8f433a885c1ba5226d9f25c33a3"
+        },
+        {
+          "title": "Climate change impact on available water resources obtained using multiple global climate and hydrology models",
+          "year": 2013,
+          "source": "https://arxiv.org/html/2305.14244v2#bib.bib18",
+          "referenceTextSha256": "f25bb443b8e85f215d970d599b0e813a103a7f44621344fe733d99f098430a31"
+        },
+        {
+          "title": "Lower bounds and optimal algorithms for personalized federated learning",
+          "year": 2020,
+          "source": "https://arxiv.org/html/2305.14244v2#bib.bib19",
+          "referenceTextSha256": "6370d73faa3e01df158b735d0223b8e0917909aa2579aaefbda1a8dd6142878c"
+        },
+        {
+          "title": "Personalized cross-silo federated learning on non-iid data",
+          "year": 2021,
+          "source": "https://arxiv.org/html/2305.14244v2#bib.bib20",
+          "referenceTextSha256": "f6936113330cc69a4b38206698260b3c41cf6e4a2999acc1489fdd4619014872"
+        },
+        {
+          "title": "Decentralized knowledge acquisition for mobile internet applications",
+          "year": 2020,
+          "source": "https://arxiv.org/html/2305.14244v2#bib.bib22",
+          "referenceTextSha256": "5cc22fb1efe4b98890eb772ccf0f0fdc5956467b72df7415293e34df3344b20a"
+        },
+        {
+          "title": "Global climate change impacts in the United States: a state of knowledge report from the US Global Change Research Program ",
+          "year": 2009,
+          "source": "https://arxiv.org/html/2305.14244v2#bib.bib23",
+          "referenceTextSha256": "8f4d103805581cf580a2eeb7bc8ab34a231410b1d0073a6baef2590343529822"
+        },
+        {
+          "title": "Multi-task learning using uncertainty to weigh losses for scene geometry and semantics",
+          "year": 2018,
+          "source": "https://arxiv.org/html/2305.14244v2#bib.bib24",
+          "referenceTextSha256": "edf60e35eab30a165ce2775468a13d5e360f0441eb932d6c0a9b3d3ead61fbb7"
+        },
+        {
+          "title": "Heat, human performance, and occupational health: a key issue for the assessment of global climate change impacts",
+          "year": 2016,
+          "source": "https://arxiv.org/html/2305.14244v2#bib.bib25",
+          "referenceTextSha256": "c0aca2e0063373221614a0b4de59eb14fae6f7661d5c80902ed24741554cb260"
+        },
+        {
+          "title": "Federated optimization in heterogeneous networks",
+          "year": 2020,
+          "source": "https://arxiv.org/html/2305.14244v2#bib.bib26",
+          "referenceTextSha256": "9eff4d01150e08858f7f66c305ddf0e77c81677ca0e4c0553f7b79e191e10b97"
+        },
+        {
+          "title": "Ditto: Fair and robust federated learning through personalization",
+          "year": 2021,
+          "source": "https://arxiv.org/html/2305.14244v2#bib.bib27",
+          "referenceTextSha256": "1e416786d97f1e4c7cde6050cf807ee58767ce44d6a45df9bc9c61ac5a45c3e8"
+        },
+        {
+          "title": "Fedbn: Federated learning on non-iid features via local batch normalization",
+          "year": 2021,
+          "source": "https://arxiv.org/html/2305.14244v2#bib.bib28",
+          "referenceTextSha256": "485aca003587988461ff5cc2f7b1acbd994e9b82269fa853b41a5337e4e48d7e",
+          "arxiv": "2102.07623"
+        },
+        {
+          "title": "Visual prompt based personalized federated learning",
+          "year": 2023,
+          "source": "https://arxiv.org/html/2305.14244v2#bib.bib29",
+          "referenceTextSha256": "395ba7e395722986e52bf5e73707d3c9ac91c70579cc12cac3315d1aaf14c2ec",
+          "arxiv": "2303.08678"
+        },
+        {
+          "title": "Communication-efficient learning of deep networks from decentralized data",
+          "year": 2017,
+          "source": "https://arxiv.org/html/2305.14244v2#bib.bib30",
+          "referenceTextSha256": "4753afb6da28dd463d72c81e47763d3ee0f4b5167f8b508b96486e4ea76424ac"
+        },
+        {
+          "title": "Federated evaluation and tuning for on-device personalization: System design & applications",
+          "year": 2021,
+          "source": "https://arxiv.org/html/2305.14244v2#bib.bib31",
+          "referenceTextSha256": "6e5ee45188264f98b6923330d535501b876edce3af68af0d796b23097cb5a7b9",
+          "arxiv": "2102.08503"
+        },
+        {
+          "title": "Learning transferable visual models from natural language supervision",
+          "year": 2021,
+          "source": "https://arxiv.org/html/2305.14244v2#bib.bib32",
+          "referenceTextSha256": "0d98ea252d9ecc4f9f061dd937f14c668fc025a5bbe5bde4b3c1e0ecd0c4bb40"
+        },
+        {
+          "title": "The cosine-haversine formula",
+          "year": 1957,
+          "source": "https://arxiv.org/html/2305.14244v2#bib.bib33",
+          "referenceTextSha256": "0543d324ecf9b965220e2fe5c130ebb6e450ce1847d2008c59ab7b01165702c6"
+        },
+        {
+          "title": "Time series prediction using support vector machines: a survey",
+          "year": 2009,
+          "source": "https://arxiv.org/html/2305.14244v2#bib.bib34",
+          "referenceTextSha256": "97f1878aaea783ac242dcf3330e92808ab8571d2e18c5dcb957f99e9398e585b"
+        },
+        {
+          "title": "Exploiting cloze questions for few shot text classification and natural language inference",
+          "year": 2020,
+          "source": "https://arxiv.org/html/2305.14244v2#bib.bib35",
+          "referenceTextSha256": "276088fa887c4c245fab8ca491104465c48007a3ee80923c83334db7efbf65f2",
+          "arxiv": "2001.07676"
+        },
+        {
+          "title": "Convolutional lstm network: A machine learning approach for precipitation nowcasting",
+          "year": 2015,
+          "source": "https://arxiv.org/html/2305.14244v2#bib.bib36",
+          "referenceTextSha256": "eb002d0c5b98c639b259fe87a27f207fecf853d790dd168a31a7a279eadf9c61"
+        },
+        {
+          "title": "Autoprompt: Eliciting knowledge from language models with automatically generated prompts",
+          "year": 2020,
+          "source": "https://arxiv.org/html/2305.14244v2#bib.bib37",
+          "referenceTextSha256": "bed5419748ef3b24f142efed0cfe051ddf91d436e622b29993ab193a00c2a3b2",
+          "arxiv": "2010.15980"
+        },
+        {
+          "title": "Personalized federated learning with moreau envelopes",
+          "year": 2020,
+          "source": "https://arxiv.org/html/2305.14244v2#bib.bib38",
+          "referenceTextSha256": "2d6bae16920f3c202396b196d1d33138eb95a289eb65a1e6d26c5b0229294cff"
+        },
+        {
+          "title": "Federated learning from pre-trained models: A contrastive learning approach",
+          "year": 2022,
+          "source": "https://arxiv.org/html/2305.14244v2#bib.bib39",
+          "referenceTextSha256": "490dda9dcc79550a6d61d5807b457901eda6733417fad2f98c02bfa8b34f293f",
+          "arxiv": "2209.10083"
+        },
+        {
+          "title": "Numerical weather prediction (nwp) and hybrid arma/ann model to predict global radiation",
+          "year": 2012,
+          "source": "https://arxiv.org/html/2305.14244v2#bib.bib40",
+          "referenceTextSha256": "e04f65319b48a74af52e4d6cb01639b9c94355b532b0257d90afc2a5b39d1dbd"
+        },
+        {
+          "title": "A prompt pattern catalog to enhance prompt engineering with chatgpt",
+          "year": 2023,
+          "source": "https://arxiv.org/html/2305.14244v2#bib.bib41",
+          "referenceTextSha256": "718f113823ada83dcc10f3258a298b4a6e1cc85376910470e5bc6a2a0ff54175",
+          "arxiv": "2302.11382"
+        },
+        {
+          "title": "Autoformer: Decomposition transformers with auto-correlation for long-term series forecasting",
+          "year": 2021,
+          "source": "https://arxiv.org/html/2305.14244v2#bib.bib42",
+          "referenceTextSha256": "4ee3e43dd34e103042312f2d54b4f905c35fe3a9c7353edaa3d606221699527a"
+        },
+        {
+          "title": "Feddm: Iterative distribution matching for communication-efficient federated learning",
+          "year": 2023,
+          "source": "https://arxiv.org/html/2305.14244v2#bib.bib43",
+          "referenceTextSha256": "f3e918abd076bbff9765ebc3a618c6630e82b22e221ab07ad798b21b7703246c"
+        },
+        {
+          "title": "Prompt-based time series forecasting: A new task and dataset",
+          "year": 2022,
+          "source": "https://arxiv.org/html/2305.14244v2#bib.bib44",
+          "referenceTextSha256": "fadc7b674d6ad18cfca9aad159fea28cc8466d3ce246f6ed65c5ef1a3deca820",
+          "arxiv": "2210.08964"
+        },
+        {
+          "title": "Cpt: Colorful prompt tuning for pre-trained vision-language models",
+          "year": 2021,
+          "source": "https://arxiv.org/html/2305.14244v2#bib.bib45",
+          "referenceTextSha256": "c7bcf3aa967f3bf3b3721b4f0b7e473a4a957c12c40ed466265a5a30dd516315",
+          "arxiv": "2109.11797"
+        },
+        {
+          "title": "Spatio-temporal graph convolutional networks: A deep learning framework for traffic forecasting",
+          "year": 2017,
+          "source": "https://arxiv.org/html/2305.14244v2#bib.bib46",
+          "referenceTextSha256": "645a2911fd23c70c24bf13a4ee96748f3fec930e98220cef11ed8ab9694e6e14",
+          "arxiv": "1709.04875"
+        },
+        {
+          "title": "Unified vision and language prompt learning",
+          "year": 2022,
+          "source": "https://arxiv.org/html/2305.14244v2#bib.bib47",
+          "referenceTextSha256": "78c79484cc531c43068d4e4c5f28fe4a867c2938da16a09f0216e140f1b7467e",
+          "arxiv": "2210.07225"
+        },
+        {
+          "title": "Personalized federated learning with first order model optimization",
+          "year": 2020,
+          "source": "https://arxiv.org/html/2305.14244v2#bib.bib48",
+          "referenceTextSha256": "4f14cccbbba568c082fc6ee9554ee0df857cd1f9bc2276a9079e4004c86f9675",
+          "arxiv": "2012.08565"
+        },
+        {
+          "title": "Reduce communication costs and preserve privacy: Prompt tuning method in federated learning",
+          "year": 2022,
+          "source": "https://arxiv.org/html/2305.14244v2#bib.bib49",
+          "referenceTextSha256": "ed5c5cd4416f6daebbd0d03780e3691e1c0126aedde43ee48b7576480f6104ba",
+          "arxiv": "2208.12268"
+        },
+        {
+          "title": "Informer: Beyond efficient transformer for long sequence time-series forecasting",
+          "year": 2021,
+          "source": "https://arxiv.org/html/2305.14244v2#bib.bib50",
+          "referenceTextSha256": "6f0c9235cb8920490d8835fe5df4073d89b7baba59289905eff2ed4bf4fbacd1"
+        },
+        {
+          "title": "Towards robust blind face restoration with codebook lookup transformer",
+          "year": 2022,
+          "source": "https://arxiv.org/html/2305.14244v2#bib.bib51",
+          "referenceTextSha256": "9f36f7dbdb12966f0bc8a4ac02393bfcc5eac20bbcb529e65d12300ef5e21c01"
+        },
+        {
+          "title": "Fedformer: Frequency enhanced decomposed transformer for long-term series forecasting",
+          "year": 2022,
+          "source": "https://arxiv.org/html/2305.14244v2#bib.bib52",
+          "referenceTextSha256": "c16e15755fd6603c484ffd96d01e4d12d72c174ac682ed218da635da59264b70",
+          "arxiv": "2201.12740"
+        }
+      ],
+      "frontierReferenceCandidates": [
+        {
+          "candidate": "candidate-e64dee2324320c8f",
+          "title": "Foundation models for weather and climate data understanding: A comprehensive survey",
+          "year": 2023,
+          "arxiv": "2312.03014",
+          "source": "https://arxiv.org/html/2305.14244v2#bib.bib7",
+          "existingPaperId": null
+        },
+        {
+          "candidate": "candidate-1aeb97920adfe6be",
+          "title": "Prompt federated learning for weather forecasting: Toward foundation models on meteorological data",
+          "year": 2023,
+          "arxiv": "2301.09152",
+          "source": "https://arxiv.org/html/2305.14244v2#bib.bib8",
+          "existingPaperId": "arxiv-2301.09152"
+        }
+      ],
+      "reviewedSectionEvidence": [
+        {
+          "heading": "2 Related Work",
+          "sha256": "32155f4418ac2ed536960d8b7eb94a6bc8f1eeab7308017e8f36487ba0d6bc5a",
+          "excerptCharacters": 1500
+        },
+        {
+          "heading": "6 Experiments",
+          "sha256": "87b344bea962b0a32f7d327d2aad0f768879d2aa96d684c0284313548c063ba6",
+          "excerptCharacters": 1500
+        },
+        {
+          "heading": "A.1 Related Works",
+          "sha256": "fca9d4bd3acdcc555517fe85e8044a18db3cb97fae9f0ce301985bfd6087e1b4",
+          "excerptCharacters": 1500
+        },
+        {
+          "heading": "D.3 Additional Experiments",
+          "sha256": "7ea744ebb129550e60d318c4123fd9e907dc4b26b37784f5931a126fdf5f58ea",
+          "excerptCharacters": 724
+        }
+      ]
+    },
+    "2110.02871": {
+      "arxiv": "2110.02871",
+      "candidate": "candidate-db63017b53b47b3e",
+      "title": "ClimateGAN: Raising Climate Change Awareness by Generating Images of Floods",
+      "source": "https://arxiv.org/html/2110.02871v1",
+      "checkedAt": "2026-12-06T22:53:48+00:00",
+      "downloadedPdf": false,
+      "status": "primary-bibliography-parsed",
+      "resolvedUrl": "https://arxiv.org/html/2110.02871v1",
+      "sourceSha256": "af5b19870a260baed7237e66d12f5755cca22a719afbc002aa98c07b32b5918c",
+      "sectionHeadings": [
+        "1 Introduction",
+        "2 Related Work",
+        "3 Creating Images of Floods",
+        "3.1 Data",
+        "3.1.1 Real Data",
+        "3.1.2 Simulated Data",
+        "3.2 Masker",
+        "3.3 Painter",
+        "4 Evaluation Method",
+        "4.1 Masker Evaluation",
+        "4.1.1 Metrics",
+        "4.1.2 Ablation Study",
+        "4.2 Comparables",
+        "5 Results",
+        "5.1 Masker Evaluation",
+        "5.2 Human Evaluation",
+        "6 Limitations and Improvements",
+        "7 Conclusion",
+        "References",
+        "Appendix A Simulated data",
+        "Appendix B Losses",
+        "B.1 Depth Decoder",
+        "B.2 Segmentation Decoder",
+        "B.3 Flood Mask Decoder",
+        "Appendix C Masker Evaluation",
+        "C.1 Test Set Collection and Annotation",
+        "C.2 Metrics",
+        "C.3 Ablation Study",
+        "Appendix D Human Evaluation Results",
+        "Appendix E Carbon Impact",
+        "Appendix F Full ClimateGAN Architecture",
+        "Appendix G Supplementary Images",
+        "Instructions for reporting errors"
+      ],
+      "bibliographyCount": 66,
+      "parsedBibliographyTitles": 64,
+      "tableCount": 4,
+      "figureCount": 21,
+      "references": [
+        {
+          "title": "Short-and long-term effects of embodied experiences in immersive\nvirtual environments on environmental locus of control and behavior",
+          "year": 2014,
+          "source": "https://arxiv.org/html/2110.02871v1#bib.bib1",
+          "referenceTextSha256": "b17aeca55e0e84484e33fdcd873e02eb09e5fa4fb02a69511d63538046f2b398"
+        },
+        {
+          "title": "The effect of empathy in proenvironmental attitudes and behaviors",
+          "year": 2007,
+          "source": "https://arxiv.org/html/2110.02871v1#bib.bib3",
+          "referenceTextSha256": "92538ab8708b7c10488ed869a080572d1acf84e5ddad0f836b39ba47c0024915"
+        },
+        {
+          "title": "Climate visuals: A mixed methods investigation of public perceptions\nof climate images in three countries",
+          "year": 2016,
+          "source": "https://arxiv.org/html/2110.02871v1#bib.bib4",
+          "referenceTextSha256": "2998434aa1fedb9cc3cff144e7f27c86f1520ed0e96a721ccfbb29d8a2129ed2"
+        },
+        {
+          "title": "Deeplab: Semantic image segmentation with deep convolutional nets,\natrous convolution, and fully connected crfs",
+          "year": 2017,
+          "source": "https://arxiv.org/html/2110.02871v1#bib.bib5",
+          "referenceTextSha256": "945fdc6dcc67441739ae27be0e1512c2ae6609557d0e32476975862f9c32e34e"
+        },
+        {
+          "title": "Encoder-decoder with atrous separable convolution for semantic image\nsegmentation",
+          "year": 2018,
+          "source": "https://arxiv.org/html/2110.02871v1#bib.bib6",
+          "referenceTextSha256": "9fbdbc9fc24c9264c220b5101f6fc41560bec6056cb4fefe7959bf13b173b9ef"
+        },
+        {
+          "title": "The Cityscapes Dataset for Semantic Urban Scene\nUnderstanding",
+          "year": 2016,
+          "source": "https://arxiv.org/html/2110.02871v1#bib.bib7",
+          "referenceTextSha256": "7c08d084ea3c02138790cc5a0e7d8a0b650d2e7a1e1b73e8bdce96e288acaf37"
+        },
+        {
+          "title": "Multi-task learning with deep neural networks: A survey",
+          "year": 2020,
+          "source": "https://arxiv.org/html/2110.02871v1#bib.bib8",
+          "referenceTextSha256": "8369dd49308420de880d035666915ec61316865c74b89b481c13503207a0a067"
+        },
+        {
+          "title": "Development and evaluation of a framework for global flood hazard\nmapping",
+          "year": 2016,
+          "source": "https://arxiv.org/html/2110.02871v1#bib.bib9",
+          "referenceTextSha256": "7fae7d3672957ccc63c42890cf629f917d5525992eec047d18ac40b8887b0f06"
+        },
+        {
+          "title": "Bootstrap methods: another look at the jackknife",
+          "year": 1992,
+          "source": "https://arxiv.org/html/2110.02871v1#bib.bib10",
+          "referenceTextSha256": "3c42d250ff210895ac6a0c930e2f6c576ffea8c7d91b116a26634eb3e945444c"
+        },
+        {
+          "title": "Adversarial text-to-image synthesis: A review",
+          "year": 2021,
+          "source": "https://arxiv.org/html/2110.02871v1#bib.bib11",
+          "referenceTextSha256": "61c1cd2aaccea7e95e65f937926396fb50e7ffca4f453e832f21be546e83720f",
+          "arxiv": "2101.09983"
+        },
+        {
+          "title": "Unsupervised Domain Adaptation by Backpropagation",
+          "year": 2015,
+          "source": "https://arxiv.org/html/2110.02871v1#bib.bib12",
+          "referenceTextSha256": "dab25abec605bc3bc5df4b7f954f795d1c88a7cc4e090a2295349997fbc7b157"
+        },
+        {
+          "title": "Visualization for supporting individual climate change adaptation\nplanning: Assessment of a web-based tool",
+          "year": 2017,
+          "source": "https://arxiv.org/html/2110.02871v1#bib.bib13",
+          "referenceTextSha256": "b652e03e4f634274af42ffec308f0a9acb0a01b0b920f99e86f84daeb6e2c5aa"
+        },
+        {
+          "title": "Migration induced by sea-level rise could reshape the us population\nlandscape",
+          "year": 2017,
+          "source": "https://arxiv.org/html/2110.02871v1#bib.bib14",
+          "referenceTextSha256": "5cf23ddd0ab0bba33064a5878ab96872334f9c7bcf96c79b4b2b5de6c7363fdf"
+        },
+        {
+          "title": "Communicating local climate risks online through an interactive data\nvisualization",
+          "year": 2017,
+          "source": "https://arxiv.org/html/2110.02871v1#bib.bib15",
+          "referenceTextSha256": "c8563dd3d8570270553d21d58adeb100af1309b10deebdd5c3630029f881103e"
+        },
+        {
+          "title": "Gans trained by a two time-scale update rule converge to a local nash\nequilibrium",
+          "year": 2017,
+          "source": "https://arxiv.org/html/2110.02871v1#bib.bib16",
+          "referenceTextSha256": "df635f48a80ad638f4499d4cdf4265b2f2db150c139567c9fe127761d9cd2707"
+        },
+        {
+          "title": "Impacts of 1.5 c global warming on natural and human systems",
+          "year": 2018,
+          "source": "https://arxiv.org/html/2110.02871v1#bib.bib17",
+          "referenceTextSha256": "afe3fbe88f2f848015670a79a3f5909ca64f37ef61f20ec00949ea1ccb53a6e3"
+        },
+        {
+          "title": "CyCADA: Cycle-Consistent Adversarial Domain Adaptation",
+          "year": 2017,
+          "source": "https://arxiv.org/html/2110.02871v1#bib.bib18",
+          "referenceTextSha256": "509612315299bd24d2865e6187e76a603e2397fb8e651496e5cc32496d489024",
+          "arxiv": "1711.03213"
+        },
+        {
+          "title": "Inferring semantic layout for hierarchical text-to-image synthesis",
+          "year": 2018,
+          "source": "https://arxiv.org/html/2110.02871v1#bib.bib19",
+          "referenceTextSha256": "6afed04ce16dfb1d53265647bfe165a9b87627ed284fda04fc8f40a617f762a3"
+        },
+        {
+          "title": "Multimodal Unsupervised Image-to-Image Translation",
+          "year": 2018,
+          "source": "https://arxiv.org/html/2110.02871v1#bib.bib20",
+          "referenceTextSha256": "fdb8b2674e130ff0278704132e265accc29d6b21bf8cf0a41ddbadaf1ef8cb6a",
+          "arxiv": "1804.04732"
+        },
+        {
+          "title": "Image-to-image translation with conditional adversarial networks",
+          "year": 2017,
+          "source": "https://arxiv.org/html/2110.02871v1#bib.bib21",
+          "referenceTextSha256": "cbf531f6f16abb2b2e4f2eae21c5147e860a7e513526e6b966711a7223db40a9"
+        },
+        {
+          "title": "Perceptual losses for real-time style transfer and super-resolution",
+          "year": 2016,
+          "source": "https://arxiv.org/html/2110.02871v1#bib.bib22",
+          "referenceTextSha256": "485fd3487e0f8745cd6231be62db317d8d059fc06704a3bb1b526d9e808319d7",
+          "arxiv": "1603.08155"
+        },
+        {
+          "title": "Multi-task learning using uncertainty to weigh losses for scene\ngeometry and semantics",
+          "year": 2018,
+          "source": "https://arxiv.org/html/2110.02871v1#bib.bib23",
+          "referenceTextSha256": "2b4208d56a4eff3873751e95b22318d29cb5bde08ef040a8ed33f5a47cbd9e88"
+        },
+        {
+          "title": "Flood depth mapping in street photos with image processing and deep\nneural networks",
+          "year": 2021,
+          "source": "https://arxiv.org/html/2110.02871v1#bib.bib24",
+          "referenceTextSha256": "0724a6349684422373d3c7bd85f8dd912459969209b9e06e25be3ba333f3e51c"
+        },
+        {
+          "title": "Quantifying the Carbon Emissions of Machine Learning",
+          "year": 2019,
+          "source": "https://arxiv.org/html/2110.02871v1#bib.bib25",
+          "referenceTextSha256": "8177052d60442bec3076333b733d24567340432b4f447bd0619746b1c7c51834",
+          "arxiv": "1910.09700"
+        },
+        {
+          "title": "Towards robust monocular depth estimation: Mixing datasets for\nzero-shot cross-dataset transfer",
+          "year": 2019,
+          "source": "https://arxiv.org/html/2110.02871v1#bib.bib26",
+          "referenceTextSha256": "88aec64f54e22cf4729cb9903843d3795e8fd2c9a66cb28fd52bf381be3eb961"
+        },
+        {
+          "title": "Photo-Realistic Single Image Super-Resolution Using a\nGenerative Adversarial Network",
+          "year": 2016,
+          "source": "https://arxiv.org/html/2110.02871v1#bib.bib27",
+          "referenceTextSha256": "ebbd8961e9090cadae467cef7279cb6d814450750336bbc9e58bb15a111d3758",
+          "arxiv": "1609.04802"
+        },
+        {
+          "title": "Imagining climate change: The role of implicit associations and\naffective psychological distancing in climate change responses",
+          "year": 2014,
+          "source": "https://arxiv.org/html/2110.02871v1#bib.bib28",
+          "referenceTextSha256": "b96b2de136bc383eeda60880d0692e51eccf3e401352af3f8c398143dbab60b5"
+        },
+        {
+          "title": "Weather gan: Multi-domain weather translation using generative\nadversarial networks",
+          "year": 2021,
+          "source": "https://arxiv.org/html/2110.02871v1#bib.bib29",
+          "referenceTextSha256": "5eff4ed139071ecbad76a0ac8572434df32ffa15f89a80372100ea19232ba97d",
+          "arxiv": "2103.05422"
+        },
+        {
+          "title": "Unsupervised image-to-image translation networks",
+          "year": 2017,
+          "source": "https://arxiv.org/html/2110.02871v1#bib.bib30",
+          "referenceTextSha256": "48460c33e04388275c999670674b95094b1d280d7e46f725667b4ae431d65f59"
+        },
+        {
+          "title": "Few-shot unsupervised image-to-image translation",
+          "year": 2019,
+          "source": "https://arxiv.org/html/2110.02871v1#bib.bib31",
+          "referenceTextSha256": "003719d5a90f8ef0c56ce6666a8f6793ec3e8999c7ea1bd62030c67bcbd3de7b"
+        },
+        {
+          "title": "End-to-end multi-task learning with attention",
+          "year": 2019,
+          "source": "https://arxiv.org/html/2110.02871v1#bib.bib32",
+          "referenceTextSha256": "2d88a7b5c2ebf230ddca569853da25af3086f03ca5899286200b66ce394ada48"
+        },
+        {
+          "title": "Attentive single-tasking of multiple tasks",
+          "year": 2019,
+          "source": "https://arxiv.org/html/2110.02871v1#bib.bib33",
+          "referenceTextSha256": "3a6184084a808a3b8084b78fc35ffc6bbf0860264e3df3e9f2e0ed57ab5cb60a"
+        },
+        {
+          "title": "Conditional generative adversarial nets",
+          "year": 2014,
+          "source": "https://arxiv.org/html/2110.02871v1#bib.bib34",
+          "referenceTextSha256": "c96bd7a50125dbedd142ee99265ac14ef454d2fc4e7b2773bf03cd5fefc519c8",
+          "arxiv": "1411.1784"
+        },
+        {
+          "title": "InstaGAN: Instance-aware Image-to-Image Translation",
+          "year": 2018,
+          "source": "https://arxiv.org/html/2110.02871v1#bib.bib35",
+          "referenceTextSha256": "ad0f449b81db847a3c0732352abc1ba82eaf14c4f838c217b6197e3a96c4c88a",
+          "arxiv": "1812.10889"
+        },
+        {
+          "title": "Climate change effects at your doorstep: Geographic visualization to\nsupport nordic homeowners in adapting to climate change",
+          "year": 2016,
+          "source": "https://arxiv.org/html/2110.02871v1#bib.bib36",
+          "referenceTextSha256": "97788e6e5fa53e6a83bdc6c8854091e1d6a00c16c134f691d81cc05fe1483854"
+        },
+        {
+          "title": "The mapillary vistas dataset for semantic understanding of street\nscenes",
+          "year": 2017,
+          "source": "https://arxiv.org/html/2110.02871v1#bib.bib37",
+          "referenceTextSha256": "f1c9da68e5e77e1452dd158ebe65eb0599e79721ddca65fa64af60b566d818a4"
+        },
+        {
+          "title": "Future coastal population growth and exposure to sea-level rise and\ncoastal flooding-a global assessment",
+          "year": 2015,
+          "source": "https://arxiv.org/html/2110.02871v1#bib.bib38",
+          "referenceTextSha256": "94c9bed73f53967f5fc6608f25b86af64aaf9b2ba871bf327e03f709fe204960"
+        },
+        {
+          "title": "A Survey on Transfer Learning",
+          "year": 2010,
+          "source": "https://arxiv.org/html/2110.02871v1#bib.bib39",
+          "referenceTextSha256": "92e0f90ae94ac8160c9503ab998d2cba0e88c40b5b87c1d2d9ef43b5fb2c6511"
+        },
+        {
+          "title": "Semantic Image Synthesis with Spatially-Adaptive\nNormalization",
+          "year": 2019,
+          "source": "https://arxiv.org/html/2110.02871v1#bib.bib40",
+          "referenceTextSha256": "1767a0e5345df653ab386b3c2fdc08c3a3efc937329ff3b21788ef9e767436f1",
+          "arxiv": "1903.07291"
+        },
+        {
+          "title": "Contrastive learning for conditional image synthesis",
+          "year": 2020,
+          "source": "https://arxiv.org/html/2110.02871v1#bib.bib41",
+          "referenceTextSha256": "f0f0ab177580ffca4d804ced4bd7ac8a148df14ec76dcf479d44ba61906d7bce"
+        },
+        {
+          "title": "A practical introduction to the bootstrap: a versatile method to make\ninferences by using data-driven simulations",
+          "year": 2019,
+          "source": "https://arxiv.org/html/2110.02871v1#bib.bib42",
+          "referenceTextSha256": "85b15ab4bc1900c9e3e0839dc0dfbcaa9d57a0757ab06f580e21ff62c29adda9"
+        },
+        {
+          "title": "Improved techniques for training gans",
+          "year": 2016,
+          "source": "https://arxiv.org/html/2110.02871v1#bib.bib43",
+          "referenceTextSha256": "8cca608dd1e4d5c642fdadc6122dd10931e97af9c017fc662a289673986a695e",
+          "arxiv": "1606.03498"
+        },
+        {
+          "title": "Detecting floodwater on roadways from image data with handcrafted\nfeatures and deep transfer learning",
+          "year": 2019,
+          "source": "https://arxiv.org/html/2110.02871v1#bib.bib44",
+          "referenceTextSha256": "2cb45e9190c16b21c1658766937686d6eb8b72b1d1b1fbf88c218713080cd395"
+        },
+        {
+          "title": "Visualizing the consequences of climate change using cycle-consistent\nadversarial networks",
+          "year": 2019,
+          "source": "https://arxiv.org/html/2110.02871v1#bib.bib45",
+          "referenceTextSha256": "01470d379f719d89da96e8acb91887fdaac3f07b11f3bb9378639833f8026436",
+          "arxiv": "1905.03709"
+        },
+        {
+          "title": "pytorch-fid: FID Score for PyTorch",
+          "year": 2020,
+          "source": "https://arxiv.org/html/2110.02871v1#bib.bib47",
+          "referenceTextSha256": "628f0136f0470037327f5830170696ca375f891d0e4d892337e2fb3c174d475a"
+        },
+        {
+          "title": "Perspective taking, environmental concern, and the moderating role of\ndispositional empathy",
+          "year": 2007,
+          "source": "https://arxiv.org/html/2110.02871v1#bib.bib48",
+          "referenceTextSha256": "74da9d2380eaef21afe8a74057e1cdd9c94f66250957fd72891d5a61a86ad2e3"
+        },
+        {
+          "title": "Visualizing climate change: a guide to visual communication of\nclimate change and developing local solutions ",
+          "year": 2012,
+          "source": "https://arxiv.org/html/2110.02871v1#bib.bib49",
+          "referenceTextSha256": "4794b3397d5e006aea0e20f17f77557ac6745fba86f997c979e426b79cef10d2"
+        },
+        {
+          "title": "The psychological distance of climate change",
+          "year": 2012,
+          "source": "https://arxiv.org/html/2110.02871v1#bib.bib50",
+          "referenceTextSha256": "55a4c594ad2dc147787e5a8810f9d82798b9e72d94ae952c1dd59111144a64ea"
+        },
+        {
+          "title": "Energy and policy considerations for deep learning in nlp",
+          "year": 2019,
+          "source": "https://arxiv.org/html/2110.02871v1#bib.bib51",
+          "referenceTextSha256": "59561d6936fc38cd3157b8d72ee7e1bc81faca5b9456aec9658febbd31cb9756",
+          "arxiv": "1906.02243"
+        },
+        {
+          "title": "Attention-guided generative adversarial networks for unsupervised\nimage-to-image translation",
+          "year": 2019,
+          "source": "https://arxiv.org/html/2110.02871v1#bib.bib52",
+          "referenceTextSha256": "7fe3b87c57e7ce58c2d4237d992ec6b7b1d74e873e9b558ba6f4d1bc072b17ef"
+        },
+        {
+          "title": "Hierarchical multi-scale attention for semantic segmentation",
+          "year": 2020,
+          "source": "https://arxiv.org/html/2110.02871v1#bib.bib53",
+          "referenceTextSha256": "f3782ca00e8b503fb1b9312699c0023e08e8ecfc46d953727cddfc41dae18a54",
+          "arxiv": "2005.10821"
+        },
+        {
+          "title": "A note on the evaluation of generative models",
+          "year": 2015,
+          "source": "https://arxiv.org/html/2110.02871v1#bib.bib54",
+          "referenceTextSha256": "b7e60f506230a6ad4550ee225e6a38313bbf2d2cfcc666b3f4f18983f631dcd0",
+          "arxiv": "1511.01844"
+        },
+        {
+          "title": "Information retrieval, 2nd edbutterworths",
+          "year": 1979,
+          "source": "https://arxiv.org/html/2110.02871v1#bib.bib55",
+          "referenceTextSha256": "44721309435aefbabe9fd450e2c7361a867ca05a2b6678a39e6583eb6df34d89"
+        },
+        {
+          "title": "Global probabilistic projections of extreme sea levels show\nintensification of coastal flood hazard",
+          "year": 2018,
+          "source": "https://arxiv.org/html/2110.02871v1#bib.bib56",
+          "referenceTextSha256": "ec6efc97e5d598cc94269f0ae6b8f60deb0d3d71e866da594ffa49ecbffd61b5"
+        },
+        {
+          "title": "ADVENT: Adversarial Entropy Minimization for Domain\nAdaptation in Semantic Segmentation",
+          "year": 2018,
+          "source": "https://arxiv.org/html/2110.02871v1#bib.bib57",
+          "referenceTextSha256": "d920918e9c8d81a05ade555f3a24b6e42badf774c86f2a7c04542ab0235e7674",
+          "arxiv": "1811.12833"
+        },
+        {
+          "title": "DADA: Depth-aware Domain Adaptation in Semantic\nSegmentation",
+          "year": 2019,
+          "source": "https://arxiv.org/html/2110.02871v1#bib.bib58",
+          "referenceTextSha256": "cbb40a6d1af3c2830d0f632ecaa5a00a10b13492db60fdc10e933cdf34051822",
+          "arxiv": "1904.01886"
+        },
+        {
+          "title": "The 2019 report of the lancet countdown on health and climate change:\nensuring that the health of a child born today is not defined by a changing\nclimate",
+          "year": 2019,
+          "source": "https://arxiv.org/html/2110.02871v1#bib.bib59",
+          "referenceTextSha256": "f65c75e484ba710439f5f9fba3b5e6b00c42c345aaf897390926296592cc8ee4"
+        },
+        {
+          "title": "Modular vehicle control for transferring semantic information between\nweather conditions using gans",
+          "year": 2018,
+          "source": "https://arxiv.org/html/2110.02871v1#bib.bib60",
+          "referenceTextSha256": "f12700e85c613b2a1ad019d4476cabe9c8497f28afb9eeaca398f331cbfce090"
+        },
+        {
+          "title": "Introduction to robust estimation and hypothesis testing ",
+          "year": 2011,
+          "source": "https://arxiv.org/html/2110.02871v1#bib.bib61",
+          "referenceTextSha256": "690b8fa499b7fb1cd0e7632d471a4e9a4e74e9c8b3efe5b8e48e00250643e2a6"
+        },
+        {
+          "title": "Dualgan: Unsupervised dual learning for image-to-image translation",
+          "year": 2017,
+          "source": "https://arxiv.org/html/2110.02871v1#bib.bib62",
+          "referenceTextSha256": "61239aa606fcbda03458f02f0b7bf7170709a8fbdd5038b2567bbe4877a59782"
+        },
+        {
+          "title": "Gradient surgery for multi-task learning",
+          "year": 2020,
+          "source": "https://arxiv.org/html/2110.02871v1#bib.bib63",
+          "referenceTextSha256": "a47bfdc06f1f4979376e9295b3181e5d323364f026eebdb505e4d8dc5a8ca839"
+        },
+        {
+          "title": "Hype: A benchmark for human eye perceptual evaluation of generative\nmodels",
+          "year": 2019,
+          "source": "https://arxiv.org/html/2110.02871v1#bib.bib64",
+          "referenceTextSha256": "0cd2e2dfc4f5ac0973f6b75c915492d1c7611ce87fb6c47249a41996abd86df3",
+          "arxiv": "1904.01121"
+        },
+        {
+          "title": "Unpaired Image-to-Image Translation using Cycle-Consistent\nAdversarial Networks",
+          "year": 2017,
+          "source": "https://arxiv.org/html/2110.02871v1#bib.bib65",
+          "referenceTextSha256": "9396e9a45553472d9f0777dafef640242b3878ae80efd28c57a141097f04c3f2",
+          "arxiv": "1703.10593"
+        },
+        {
+          "title": "Sean: Image synthesis with semantic region-adaptive normalization",
+          "year": 2020,
+          "source": "https://arxiv.org/html/2110.02871v1#bib.bib66",
+          "referenceTextSha256": "c13d4b9ad7328b1ccebb7322ac1278195c87e3e5de01d3821145b2a425a52426"
+        }
+      ],
+      "frontierReferenceCandidates": [],
+      "reviewedSectionEvidence": [
+        {
+          "heading": "2 Related Work",
+          "sha256": "874579c99b451c249ae0d2152408b633bebfaa55f95f7f6e461a246f2347fb1d",
+          "excerptCharacters": 1500
+        },
+        {
+          "heading": "3.2 Masker",
+          "sha256": "c35689fed16b61f51d314f8c975883bf5d3cc7ae320434a6bff6592b6f2fa2dc",
+          "excerptCharacters": 1500
+        },
+        {
+          "heading": "4.2 Comparables",
+          "sha256": "ab31c69fe4a0e5d65a155c7a2bbd7c16917a647c7c24da2d8cea9eaf370666c0",
+          "excerptCharacters": 1044
+        }
+      ]
+    },
+    "2308.06198": {
+      "arxiv": "2308.06198",
+      "candidate": "candidate-5556cb9a1e159c0c",
+      "title": "DIG In: Evaluating Disparities in Image Generations with Indicators for Geographic Diversity",
+      "source": "https://arxiv.org/html/2308.06198v3",
+      "checkedAt": "2026-12-06T22:53:53+00:00",
+      "downloadedPdf": false,
+      "status": "primary-bibliography-parsed",
+      "resolvedUrl": "https://arxiv.org/html/2308.06198v3",
+      "sourceSha256": "1c09152c5bc45030a8686a1f17cff959f72675d51b24e23ddee353471887780c",
+      "sectionHeadings": [
+        "1 Introduction",
+        "2 Related work",
+        "3 Experimental Set-up",
+        "3.1 Reference, real world datasets",
+        "3.2 Models",
+        "3.3 Querying text-to-image generative systems to obtain datasets of generated images",
+        "4 Geodiversity indicators",
+        "4.1 Realism, diversity and consistency metrics",
+        "4.2 Region Indicator",
+        "4.3 Object-Region Indicator",
+        "4.4 Object Consistency Indicator",
+        "5 Results and observations",
+        "5.1 Region Indicator",
+        "5.2 Region-Object Indicator",
+        "5.3 Object Consistency Indicator",
+        "6 Limitations and Mitigation Directions",
+        "6.1 Limitations",
+        "6.2 Mitigation Directions",
+        "7 Conclusion",
+        "Acknowledgments",
+        "References",
+        "Appendix A Appendix",
+        "A.1 Reference Datasets",
+        "A.2 Additional Details: Region Indicator",
+        "A.3 Additional Details: Region-Object Indicator",
+        "A.4 Additional Details: Object Consistency Indicator",
+        "A.5 Additional Example Images",
+        "A.6 Preliminary Mitigation Analyses",
+        "Instructions for reporting errors"
+      ],
+      "bibliographyCount": 59,
+      "parsedBibliographyTitles": 57,
+      "tableCount": 1,
+      "figureCount": 206,
+      "references": [
+        {
+          "title": "How well can text-to-image generative models understand ethical\nnatural language interventions?",
+          "year": 2022,
+          "source": "https://arxiv.org/html/2308.06198v3#bib.bib1",
+          "referenceTextSha256": "f91e6474f0ea24df5342e7f6e7f75c84d8646362001438a189c4d8ff878bd679"
+        },
+        {
+          "title": "Inspecting the geographical representativeness of images from\ntext-to-image models",
+          "year": 2023,
+          "source": "https://arxiv.org/html/2308.06198v3#bib.bib2",
+          "referenceTextSha256": "17b23338cd92801bc78de4e3e352a9d12b77f6d49931e587b06ec19f46d29350",
+          "arxiv": "2305.11080"
+        },
+        {
+          "title": "Easily accessible text-to-image generation amplifies demographic\nstereotypes at large scale",
+          "year": 2022,
+          "source": "https://arxiv.org/html/2308.06198v3#bib.bib3",
+          "referenceTextSha256": "a99adc57517b77bf1149e6acc60b4e5909cc0e8c9fe8df28a8f8759f9cefc5aa"
+        },
+        {
+          "title": "Multimodal datasets: misogyny, pornography, and malignant\nstereotypes",
+          "year": 2021,
+          "source": "https://arxiv.org/html/2308.06198v3#bib.bib4",
+          "referenceTextSha256": "730a23eb26a946c2b7d29b4fc9854deddeb39f514f3c7a6182c74d823f7bd6f4",
+          "arxiv": "2110.01963"
+        },
+        {
+          "title": "Stereotyping Norwegian salmon: An inventory of pitfalls in fairness\nbenchmark datasets",
+          "year": 2021,
+          "source": "https://arxiv.org/html/2308.06198v3#bib.bib5",
+          "referenceTextSha256": "940ea84387d1f696fddc1012eef7d5caa8df4abd904afafc46896342942fff5f"
+        },
+        {
+          "title": "Gender shades: Intersectional accuracy disparities in commercial\ngender classification",
+          "year": 2018,
+          "source": "https://arxiv.org/html/2308.06198v3#bib.bib6",
+          "referenceTextSha256": "964902f3688caabbe9adff7b1bdd3e184130d4d86987ef853b9156689fbd0193"
+        },
+        {
+          "title": "Instance-conditioned gan",
+          "year": 2021,
+          "source": "https://arxiv.org/html/2308.06198v3#bib.bib7",
+          "referenceTextSha256": "3f419b82c3ee77c0fac0f20533f4a1175080344d027a9f3c932df8cc68a56468"
+        },
+        {
+          "title": "Dall-eval: Probing the reasoning skills and social biases of\ntext-to-image generative transformers",
+          "year": 2022,
+          "source": "https://arxiv.org/html/2308.06198v3#bib.bib8",
+          "referenceTextSha256": "e4e9e2bf60ae3d372446509f23fb6ecb63cf673bf1ac4967a0e9e9dd76218758",
+          "arxiv": "2202.04053"
+        },
+        {
+          "title": "Does object recognition work for everyone?",
+          "year": 2019,
+          "source": "https://arxiv.org/html/2308.06198v3#bib.bib9",
+          "referenceTextSha256": "005a9a7e366a6e6e80db35579bea57a6bf1369ec84b5faade5ca706f0bbfac0f",
+          "arxiv": "1906.02659"
+        },
+        {
+          "title": "On the evaluation of conditional gans",
+          "year": 2019,
+          "source": "https://arxiv.org/html/2308.06198v3#bib.bib10",
+          "referenceTextSha256": "87a2aa858b10280ce63699c849601cd75c55e1756caf8115e8951d55ce1f4267",
+          "arxiv": "1907.08175"
+        },
+        {
+          "title": "The vendi score: A diversity evaluation metric for machine learning",
+          "year": 2022,
+          "source": "https://arxiv.org/html/2308.06198v3#bib.bib11",
+          "referenceTextSha256": "4e8770eb420b53c5bbbb29f3b831fb886c36947cb187797a7cbd7ca8ab679972"
+        },
+        {
+          "title": "Fair diffusion: Instructing text-to-image generation models on\nfairness",
+          "year": 2023,
+          "source": "https://arxiv.org/html/2308.06198v3#bib.bib12",
+          "referenceTextSha256": "5c2959dbf02fc052c20d7a0dbb552ba8f93d16ccc0fd76987c2eb735a8e9cfe6"
+        },
+        {
+          "title": "Make-a-scene: Scene-based text-to-image generation with human priors",
+          "year": 2022,
+          "source": "https://arxiv.org/html/2308.06198v3#bib.bib13",
+          "referenceTextSha256": "40021391b8567594968fb323582a6a53f578ba7632bec23c4ffe3ba462555496"
+        },
+        {
+          "title": "Imagenet-trained cnns are biased towards texture; increasing shape\nbias improves accuracy and robustness",
+          "year": 2022,
+          "source": "https://arxiv.org/html/2308.06198v3#bib.bib15",
+          "referenceTextSha256": "53661dbd3fba952767ec1aa9fe2d77d244de3142c9790558a494035f7a9ff09b"
+        },
+        {
+          "title": "Fairness indicators for systematic assessments of visual feature\nextractors",
+          "year": 2022,
+          "source": "https://arxiv.org/html/2308.06198v3#bib.bib16",
+          "referenceTextSha256": "f2e31127d59b6247227a857cba7bccae51325ad1cfa22cae0dbad0b223336456"
+        },
+        {
+          "title": "Pinpointing why object recognition performance degrades across income\nlevels and geographies",
+          "year": 2023,
+          "source": "https://arxiv.org/html/2308.06198v3#bib.bib17",
+          "referenceTextSha256": "45a932b086588b1e4d85bca570c05d55bfe3f96298857ed848a4b108601954a8"
+        },
+        {
+          "title": "Towards reliable assessments of demographic disparities in\nmulti-label image classifiers",
+          "year": 2023,
+          "source": "https://arxiv.org/html/2308.06198v3#bib.bib18",
+          "referenceTextSha256": "3f6940cd9c9d9f5b02f4ac5fa968af7eaeb707645346105b801dfaa0a47c173f"
+        },
+        {
+          "title": "Vision-language models performing zero-shot tasks exhibit\ngender-based disparities",
+          "year": 2023,
+          "source": "https://arxiv.org/html/2308.06198v3#bib.bib19",
+          "referenceTextSha256": "1389a6541ea98db8911ef87b1f70d30e3b143c89fb363aa0ac912d9e664dd270",
+          "arxiv": "2301.11100"
+        },
+        {
+          "title": "Towards measuring fairness in ai: the casual conversations dataset",
+          "year": 2021,
+          "source": "https://arxiv.org/html/2308.06198v3#bib.bib20",
+          "referenceTextSha256": "a9ce13cab962b95643aaf86fb75d492dda0d4574cc73c90fae42edf7cce44cf5"
+        },
+        {
+          "title": "Is synthetic data from generative models ready for image recognition?",
+          "year": 2022,
+          "source": "https://arxiv.org/html/2308.06198v3#bib.bib21",
+          "referenceTextSha256": "14bf5e00ce31fa5bebee7dbece062a6f38013b894ccaf4b9af388d591ce335e2",
+          "arxiv": "2210.07574"
+        },
+        {
+          "title": "Women also snowboard: Overcoming bias in captioning models",
+          "year": 2018,
+          "source": "https://arxiv.org/html/2308.06198v3#bib.bib22",
+          "referenceTextSha256": "1c576e26fa621c784bc0b037758d765a2b00c9966c18cecf0bb1aa49ae71b56c"
+        },
+        {
+          "title": "Clipscore: A reference-free evaluation metric for image captioning",
+          "year": 2021,
+          "source": "https://arxiv.org/html/2308.06198v3#bib.bib23",
+          "referenceTextSha256": "bccc8450f07dc25ca08c58bdf4111aa04369f303a5191c56df7ae33693ae0b62",
+          "arxiv": "2104.08718"
+        },
+        {
+          "title": "Gans trained by a two time-scale update rule converge to a local nash\nequilibrium",
+          "year": 2017,
+          "source": "https://arxiv.org/html/2308.06198v3#bib.bib24",
+          "referenceTextSha256": "7c98d7975fac4689924b9c6694b8f85c4b29b7eb65f1331a88e12379f03d78f8"
+        },
+        {
+          "title": "Gans trained by a two time-scale update rule converge to a nash\nequilibrium",
+          "year": 2017,
+          "source": "https://arxiv.org/html/2308.06198v3#bib.bib25",
+          "referenceTextSha256": "6e40b710b191c3d1e71dcaef4a924c64f2a2b43728fabdc394e39f2bc1bcccee",
+          "arxiv": "1706.08500"
+        },
+        {
+          "title": "Tifa: Accurate and interpretable text-to-image faithfulness\nevaluation with question answering",
+          "year": 2023,
+          "source": "https://arxiv.org/html/2308.06198v3#bib.bib26",
+          "referenceTextSha256": "d306879390247cad863de18cbec88bb02c6c4b27293645249a92b864e92c4751",
+          "arxiv": "2303.11897"
+        },
+        {
+          "title": "Improved precision and recall metric for assessing generative models",
+          "year": 2019,
+          "source": "https://arxiv.org/html/2308.06198v3#bib.bib27",
+          "referenceTextSha256": "11513744a7e1cdf0c4ec49b8e80ff2b78c9072dc5e77a3a389a1df8defd9e3b1"
+        },
+        {
+          "title": "The role of imagenet classes in fréchet inception distance",
+          "year": 2023,
+          "source": "https://arxiv.org/html/2308.06198v3#bib.bib28",
+          "referenceTextSha256": "acb05ba611315d7128bdd8825907a7f9c419a5ad665bb4721042ce8c3dbb5325"
+        },
+        {
+          "title": "Stable bias: Analyzing societal representations in diffusion models",
+          "year": 2023,
+          "source": "https://arxiv.org/html/2308.06198v3#bib.bib29",
+          "referenceTextSha256": "6ba94180eb364d47f142abbbd77be11353f5cef9a7b03935bc094125075629b7"
+        },
+        {
+          "title": "Model cards for model reporting",
+          "year": 2018,
+          "source": "https://arxiv.org/html/2308.06198v3#bib.bib30",
+          "referenceTextSha256": "31ba6c8b6842e9985433d48c9ad20d112a44f9b9a8f9561f3f8ab61f43e95dac",
+          "arxiv": "1810.03993"
+        },
+        {
+          "title": "Reliable fidelity and diversity metrics for generative models",
+          "year": 2020,
+          "source": "https://arxiv.org/html/2308.06198v3#bib.bib31",
+          "referenceTextSha256": "3afddfb3f1c1a76c50bfb452d1ec7a2a6c0e01c5e3dfaf70e3544832def1c08d",
+          "arxiv": "2002.09797"
+        },
+        {
+          "title": "GLIDE: towards photorealistic image generation and editing with\ntext-guided diffusion models",
+          "year": 2021,
+          "source": "https://arxiv.org/html/2308.06198v3#bib.bib32",
+          "referenceTextSha256": "b67092460b235cd2127bfbf0d1bdf110773bba844ee7444ff04e81339738f6f1",
+          "arxiv": "2112.10741"
+        },
+        {
+          "title": "Dinov2: Learning robust visual features without supervision",
+          "year": 2023,
+          "source": "https://arxiv.org/html/2308.06198v3#bib.bib33",
+          "referenceTextSha256": "a035aadc8e569c8bbc3507d41f8802c281b36124fd90d826e4e3f4ad7f12a290"
+        },
+        {
+          "title": "The casual conversations v2 dataset",
+          "year": 2023,
+          "source": "https://arxiv.org/html/2308.06198v3#bib.bib34",
+          "referenceTextSha256": "9556077eb816357886817defd7caf467f9e0d140ca6a85435c5d0a9fba580f0c",
+          "arxiv": "2303.04838"
+        },
+        {
+          "title": "Learning transferable visual models from natural language\nsupervision",
+          "year": 2021,
+          "source": "https://arxiv.org/html/2308.06198v3#bib.bib35",
+          "referenceTextSha256": "0e7877183abc76445d0e1cbf49d93ca4af5efd004d36b54b6f97a6fa9b93d49b"
+        },
+        {
+          "title": "Geode: a geographically diverse evaluation dataset for object\nrecognition",
+          "year": 2023,
+          "source": "https://arxiv.org/html/2308.06198v3#bib.bib36",
+          "referenceTextSha256": "7d24ccdb4760602290d830fa85e39ab372714c428d1326cad2bf30d9fa19069a"
+        },
+        {
+          "title": "Hierarchical text-conditional image generation with clip latents",
+          "year": 2022,
+          "source": "https://arxiv.org/html/2308.06198v3#bib.bib37",
+          "referenceTextSha256": "6cd57244f238c995b957dc1ed1d95b13c96afd536fc09f93a5512a23a20f0ad4"
+        },
+        {
+          "title": "Classification accuracy score for conditional generative models",
+          "year": 2019,
+          "source": "https://arxiv.org/html/2308.06198v3#bib.bib38",
+          "referenceTextSha256": "699a0eeb4c842cb3f36c120e2eb8e5425e4b60913a4a9685ad2dc0562a6f52ee",
+          "arxiv": "1905.10887"
+        },
+        {
+          "title": "Does progress on object recognition benchmarks improve real-world\ngeneralization?",
+          "year": 2023,
+          "source": "https://arxiv.org/html/2308.06198v3#bib.bib39",
+          "referenceTextSha256": "3b50f62b9d8d748f7b76b38752629f7545f665b8628f7fc540ca3e52bd4ed69a"
+        },
+        {
+          "title": "The dollar street dataset: Images representing the geographic and\nsocioeconomic diversity of the world",
+          "year": 2022,
+          "source": "https://arxiv.org/html/2308.06198v3#bib.bib40",
+          "referenceTextSha256": "9a6486f2318839fec8260327fa2997ae31d9ab6e86705e5ed5d6b2cf016599c1"
+        },
+        {
+          "title": "High-resolution image synthesis with latent diffusion models",
+          "year": 2021,
+          "source": "https://arxiv.org/html/2308.06198v3#bib.bib41",
+          "referenceTextSha256": "a0ddae4bc58792b235b535c8c86edf11738e0cc0469a59ee13dd9164ae2a9117",
+          "arxiv": "2112.10752"
+        },
+        {
+          "title": "Measuring social biases in grounded vision and language embeddings",
+          "year": 2021,
+          "source": "https://arxiv.org/html/2308.06198v3#bib.bib42",
+          "referenceTextSha256": "79273c0f90d4790c9ade4476c8d1f431467f2c4751d2c3f4c0c572cddb268fd7"
+        },
+        {
+          "title": "Photorealistic text-to-image diffusion models with deep language\nunderstanding",
+          "year": 2022,
+          "source": "https://arxiv.org/html/2308.06198v3#bib.bib43",
+          "referenceTextSha256": "2e9f9d21f5e7de21d84e07367df5678aec7a3ce8cdbeffa9338aa129a8e04420"
+        },
+        {
+          "title": "Assessing Generative Models via Precision and Recall",
+          "year": 2018,
+          "source": "https://arxiv.org/html/2308.06198v3#bib.bib44",
+          "referenceTextSha256": "b521a493b1f810ec07c1e8c2c4a86e7f8d0dd7d77083fed0cae07a71dc3fe2ff"
+        },
+        {
+          "title": "Improved techniques for training gans",
+          "year": 2016,
+          "source": "https://arxiv.org/html/2308.06198v3#bib.bib45",
+          "referenceTextSha256": "721d22454c42c8ea9b55f07ea02ddc9b33a1735f00ba37059625ca24bc0313f6"
+        },
+        {
+          "title": "A step toward more inclusive people annotations for fairness",
+          "year": 2021,
+          "source": "https://arxiv.org/html/2308.06198v3#bib.bib46",
+          "referenceTextSha256": "2f8b497a7b137b78aa8473a4b739077a388e2d687964351e944e365a94f20bf0"
+        },
+        {
+          "title": "Pragmatic versus form-based accounts of referential contrast:\nEvidence for effects of informativity expectations",
+          "year": 2003,
+          "source": "https://arxiv.org/html/2308.06198v3#bib.bib47",
+          "referenceTextSha256": "98936002979e4b4bf018ae3daf4d61a68c449d37c7abfd3153e4720c38723750"
+        },
+        {
+          "title": "No classification without representation: Assessing geodiversity\nissues in open data sets for the developing world",
+          "year": 2017,
+          "source": "https://arxiv.org/html/2308.06198v3#bib.bib48",
+          "referenceTextSha256": "40f46c0d46c9fdd25ade151d5bee3971d561c732d3bc9e123cd1740812719e0e"
+        },
+        {
+          "title": "Revisiting weakly supervised pre-training of visual perception\nmodels",
+          "year": 2022,
+          "source": "https://arxiv.org/html/2308.06198v3#bib.bib50",
+          "referenceTextSha256": "c1f8cbb6be94d96cd7be8b7fff5eece6d309f5b17bfd573ec337712aa0c3b5b9",
+          "arxiv": "2201.08371"
+        },
+        {
+          "title": "\"i’m sorry to hear that\": Finding new biases in language models with\na holistic descriptor dataset",
+          "year": 2022,
+          "source": "https://arxiv.org/html/2308.06198v3#bib.bib51",
+          "referenceTextSha256": "ecbc654410959f158f89ce2de3c5960d2a72e8154eab46798dbbc8a885c8d119"
+        },
+        {
+          "title": "Worst of both worlds: Biases compound in pre-trained\nvision-and-language models",
+          "year": 2021,
+          "source": "https://arxiv.org/html/2308.06198v3#bib.bib52",
+          "referenceTextSha256": "42ce8ef008f3a0de51155be13901e1614258c64a8d112c547d41db66d0d9c2fc",
+          "arxiv": "2104.08666"
+        },
+        {
+          "title": "Image representations learned with unsupervised pre-training contain\nhuman-like biases",
+          "year": 2021,
+          "source": "https://arxiv.org/html/2308.06198v3#bib.bib53",
+          "referenceTextSha256": "2a5b7bcc7c196b2cc0b12d0d2f7de77721f382113f08a0398a437761fe8c4ee7"
+        },
+        {
+          "title": "Exposing flaws of generative model evaluation metrics and their\nunfair treatment of diffusion models",
+          "year": 2023,
+          "source": "https://arxiv.org/html/2308.06198v3#bib.bib54",
+          "referenceTextSha256": "2c4936f04e090e6670c6029ae73edd576932c4d7fbe23968a287af202c8163eb"
+        },
+        {
+          "title": "Rethinking the inception architecture for computer vision",
+          "year": 2015,
+          "source": "https://arxiv.org/html/2308.06198v3#bib.bib55",
+          "referenceTextSha256": "229219a20eede191144150390125c538a5b65456deb2c09a244ac42658204c77",
+          "arxiv": "1512.00567"
+        },
+        {
+          "title": "Markedness in visual semantic ai",
+          "year": 2022,
+          "source": "https://arxiv.org/html/2308.06198v3#bib.bib56",
+          "referenceTextSha256": "3929f745683c7aad2422a622b95d700cfe78715d2884d5f9a7208ee9a35c0b52"
+        },
+        {
+          "title": "American == white in multimodal language-and-image ai",
+          "year": 2022,
+          "source": "https://arxiv.org/html/2308.06198v3#bib.bib57",
+          "referenceTextSha256": "b3320e9d9952c5eebd28ea562b8da027de514fd98379311e274781743ef08d2b"
+        },
+        {
+          "title": "The unreasonable effectiveness of deep features as a perceptual\nmetric",
+          "year": 2018,
+          "source": "https://arxiv.org/html/2308.06198v3#bib.bib58",
+          "referenceTextSha256": "904a4ae4336c9da09e19bec869ccf8db8492e49ab8b189ef24ca3fd9e9fca148"
+        },
+        {
+          "title": "Men also like shopping: Reducing gender bias amplification using\ncorpus-level constraints",
+          "year": 2017,
+          "source": "https://arxiv.org/html/2308.06198v3#bib.bib59",
+          "referenceTextSha256": "998b13e682c69f0c9b97e0260595a0508f3e098a518563266753662c4f9ef0f2"
+        }
+      ],
+      "frontierReferenceCandidates": [
+        {
+          "candidate": "candidate-e26da10da8f3e1dc",
+          "title": "Inspecting the geographical representativeness of images from\ntext-to-image models",
+          "year": 2023,
+          "arxiv": "2305.11080",
+          "source": "https://arxiv.org/html/2308.06198v3#bib.bib2",
+          "existingPaperId": "arxiv-2305.11080"
+        },
+        {
+          "candidate": "candidate-accd7526a0685f58",
+          "title": "Geode: a geographically diverse evaluation dataset for object\nrecognition",
+          "year": 2023,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2308.06198v3#bib.bib36",
+          "existingPaperId": null
+        },
+        {
+          "candidate": "candidate-8318bae7c4aa0ae8",
+          "title": "The dollar street dataset: Images representing the geographic and\nsocioeconomic diversity of the world",
+          "year": 2022,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2308.06198v3#bib.bib40",
+          "existingPaperId": null
+        }
+      ],
+      "reviewedSectionEvidence": [
+        {
+          "heading": "2 Related work",
+          "sha256": "74d94d9da206fef189eca0ff9e4813620c75300d315b2a4869e71f794dfbdb0b",
+          "excerptCharacters": 1500
+        },
+        {
+          "heading": "3 Experimental Set-up",
+          "sha256": "65984a5e8bc21d826da4d731a35a9444b8b7ec67ab82d438a4c5236ac2920a86",
+          "excerptCharacters": 1500
+        },
+        {
+          "heading": "3.2 Models",
+          "sha256": "8239878a39f93da958e63c84948389327f58ec8f8501b97fb6995f5e7ec51fa4",
+          "excerptCharacters": 1500
+        },
+        {
+          "heading": "4.2 Region Indicator",
+          "sha256": "f688ee52c8adb63e1cb601dd878a35930cab13ed302c48512b2311953226c75d",
+          "excerptCharacters": 1500
+        }
+      ]
+    },
+    "2206.07047": {
+      "arxiv": "2206.07047",
+      "candidate": "candidate-fbbcae968a058458",
+      "title": "RGB-Multispectral Matching: Dataset, Learning Methodology, Evaluation",
+      "source": "https://arxiv.org/html/2206.07047v1",
+      "checkedAt": "2026-12-06T22:53:57+00:00",
+      "downloadedPdf": false,
+      "status": "primary-bibliography-parsed",
+      "resolvedUrl": "https://arxiv.org/html/2206.07047v1",
+      "sourceSha256": "5d1a4ad72c73b5c29694e3af1a44acbf9a7282aef4b236731fc2881f6bb0f9fc",
+      "sectionHeadings": [
+        "1 Introduction",
+        "2 Related Work",
+        "3 RGB-MS Dataset",
+        "3.1 Camera Setup",
+        "3.2 Annotation Pipeline",
+        "4 Cross-Spectral Matching",
+        "4.1 Problem Statement",
+        "4.2 Deep Cross-Spectral Network",
+        "4.3 Proxy Label Distillation",
+        "5 Experimental Results",
+        "5.1 Additional Datasets",
+        "5.2 Implementation Details",
+        "5.3 Evaluation Metrics",
+        "5.4 Results",
+        "6 Conclusion, Limitations and Future work",
+        "References",
+        "Instructions for reporting errors"
+      ],
+      "bibliographyCount": 81,
+      "parsedBibliographyTitles": 79,
+      "tableCount": 2,
+      "figureCount": 4,
+      "references": [
+        {
+          "title": "Neural disparity refinement for arbitrary resolution stereo",
+          "year": 2021,
+          "source": "https://arxiv.org/html/2206.07047v1#bib.bib1",
+          "referenceTextSha256": "77dcf79c845d85a6ea1f90fbf6c9bfbbce90bc8368d2f459709be9c3adcbab49"
+        },
+        {
+          "title": "Reversing the cycle: self-supervised deep stereo through enhanced\nmonocular distillation",
+          "year": 2020,
+          "source": "https://arxiv.org/html/2206.07047v1#bib.bib2",
+          "referenceTextSha256": "60f5082a9cc8882a6cfbfd66dbf8c9f2b6d6a94c20d219e035332683e333137f"
+        },
+        {
+          "title": "Detection of counterfeit banknotes using multispectral images",
+          "year": 2018,
+          "source": "https://arxiv.org/html/2206.07047v1#bib.bib3",
+          "referenceTextSha256": "be15746a133d4d631818d5680d8188025cb73d2562d8b3cb6ceb431db7b74d3f"
+        },
+        {
+          "title": "A multispectral imaging system to assess meat quality",
+          "year": 2018,
+          "source": "https://arxiv.org/html/2206.07047v1#bib.bib4",
+          "referenceTextSha256": "788d1f681e819067fa133153f4b8518ea23a345e3f73f899a224e2eb15aeaa66"
+        },
+        {
+          "title": "Recresnet: A recurrent residual cnn architecture for disparity map\nenhancement",
+          "year": 2018,
+          "source": "https://arxiv.org/html/2206.07047v1#bib.bib5",
+          "referenceTextSha256": "9c01d169100f5f5e680a20f6872b0761a19ac103fbee54a2710020ece3652bfa"
+        },
+        {
+          "title": "Multispectral filter-wheel cameras: Geometric distortion model and\ncompensation algorithms",
+          "year": 2008,
+          "source": "https://arxiv.org/html/2206.07047v1#bib.bib8",
+          "referenceTextSha256": "5f7ce724090d99808d1028fc30d10bc6c74cfe761bd1f057e49cabf145111253"
+        },
+        {
+          "title": "Matching-space stereo networks for cross-domain generalization",
+          "year": 2020,
+          "source": "https://arxiv.org/html/2206.07047v1#bib.bib9",
+          "referenceTextSha256": "af95481dde1c03f8372f1955f120675f5c24352e34c9f4118b404e489d063462"
+        },
+        {
+          "title": "Boosting structure consistency for multispectral and multimodal image\nregistration",
+          "year": 2020,
+          "source": "https://arxiv.org/html/2206.07047v1#bib.bib10",
+          "referenceTextSha256": "f4bfc152abaaabd7f38dd922d67cdf652a29d40eb34e462d69730eb4fd883e71"
+        },
+        {
+          "title": "High resolution multispectral video capture with a hybrid camera\nsystem",
+          "year": 2011,
+          "source": "https://arxiv.org/html/2206.07047v1#bib.bib11",
+          "referenceTextSha256": "43a5718d15727187012d223896b4d9fbce6f6e92d310866de32f627d2fb531c6"
+        },
+        {
+          "title": "Pyramid stereo matching network",
+          "year": 2018,
+          "source": "https://arxiv.org/html/2206.07047v1#bib.bib12",
+          "referenceTextSha256": "ea1e46768e40e7c4f2837e62321fd09df0d90f0334f80952c5715aa93bb6cef5"
+        },
+        {
+          "title": "A deep visual correspondence embedding model for stereo matching\ncosts",
+          "year": 2015,
+          "source": "https://arxiv.org/html/2206.07047v1#bib.bib13",
+          "referenceTextSha256": "1029ef60bd26286dad51183a83e64fdcfc485bb33801068e34b1d1ce7570e644"
+        },
+        {
+          "title": "Improving the kinect by cross-modal stereo",
+          "year": 2011,
+          "source": "https://arxiv.org/html/2206.07047v1#bib.bib14",
+          "referenceTextSha256": "f558c2da1ea2df03bb2f559e8666d2c7ecab5acb734b3c519623cc370c1254dc"
+        },
+        {
+          "title": "Analysis of multispectral images of paintings",
+          "year": 2006,
+          "source": "https://arxiv.org/html/2206.07047v1#bib.bib15",
+          "referenceTextSha256": "178a17c1212b305aefd54728d6d36ed487361dd51dcfb11e640958af03f83f4d"
+        },
+        {
+          "title": "Spacetime stereo: A unifying framework for depth from triangulation",
+          "year": 2003,
+          "source": "https://arxiv.org/html/2206.07047v1#bib.bib16",
+          "referenceTextSha256": "62d7feaf591f5eae5f12d2bf556ee9a1a259a1df9f5615f52040511ea420dd8a"
+        },
+        {
+          "title": "Real-time semantic stereo matching",
+          "year": 2020,
+          "source": "https://arxiv.org/html/2206.07047v1#bib.bib17",
+          "referenceTextSha256": "8131c93aa0cab1521281b3239b4afa47a85276137cf23c35676bacf356d35269"
+        },
+        {
+          "title": "Comparison between three registration methods in the case of\nnon-georeferenced close-range multispectral images",
+          "year": 2021,
+          "source": "https://arxiv.org/html/2206.07047v1#bib.bib18",
+          "referenceTextSha256": "5458836592d7a6d01cee3b8b7160b00985699c53d08da507d642ec9997723238"
+        },
+        {
+          "title": "Fast stereo disparity maps refinement by fusion of data-based and\nmodel-based estimations",
+          "year": 2019,
+          "source": "https://arxiv.org/html/2206.07047v1#bib.bib19",
+          "referenceTextSha256": "d9d2bdd2ed7e9dd87419d4ec8060d2528120f1aa42435c1b0543874a02357354"
+        },
+        {
+          "title": "Xspectra¡sup¿®¡/sup¿: The most advanced real time food contaminants\ndetector",
+          "year": 2017,
+          "source": "https://arxiv.org/html/2206.07047v1#bib.bib20",
+          "referenceTextSha256": "e5d407973d318859710a0cdd93f773f1a54adbadb53a42a4551c03184ac9b8a9"
+        },
+        {
+          "title": "A new target identification measurement based on multi-spectral\nimaging",
+          "year": 2019,
+          "source": "https://arxiv.org/html/2206.07047v1#bib.bib21",
+          "referenceTextSha256": "5bf38afef9483d1a5681e520cb975a4bd9ca50bf7074a29002055c40c3f01ce4"
+        },
+        {
+          "title": "Camera array for multi-spectral imaging",
+          "year": 2020,
+          "source": "https://arxiv.org/html/2206.07047v1#bib.bib22",
+          "referenceTextSha256": "e1c1f78f7c7d19b9c8c1224b2a3000a5df6cadc651c14e71b50b020a170e9f82"
+        },
+        {
+          "title": "Detect, replace, refine: Deep structured prediction for pixel wise\nlabeling",
+          "year": 2017,
+          "source": "https://arxiv.org/html/2206.07047v1#bib.bib23",
+          "referenceTextSha256": "f6d150cae5fe381f32f101a91895749fa314cd8b4e9c6856cbb2b35cdf7e4a3f"
+        },
+        {
+          "title": "Unsupervised monocular depth estimation with left-right consistency",
+          "year": 2017,
+          "source": "https://arxiv.org/html/2206.07047v1#bib.bib24",
+          "referenceTextSha256": "86a71975532cb7f1e9980f8ca1a4a53c8fa8e6be725e9544155c185e26291732"
+        },
+        {
+          "title": "Digging into self-supervised monocular depth estimation",
+          "year": 2019,
+          "source": "https://arxiv.org/html/2206.07047v1#bib.bib25",
+          "referenceTextSha256": "b8510ae73e12347c8ec7803091dbc2f94ff621cdd60c09c01dc70544eb200de8"
+        },
+        {
+          "title": "Group-wise correlation stereo network",
+          "year": 2019,
+          "source": "https://arxiv.org/html/2206.07047v1#bib.bib26",
+          "referenceTextSha256": "00b45b7572ef9f34f2dfd0c29be04b1201c59d25518645cccf8dbf43a9e9b746"
+        },
+        {
+          "title": "Real-time hyperspectral stereo processing for the generation of 3d\ndepth information",
+          "year": 2018,
+          "source": "https://arxiv.org/html/2206.07047v1#bib.bib27",
+          "referenceTextSha256": "c74aefcd65662622542e427dec16159fc840bccdbf40fb2364d9d7662daa9652"
+        },
+        {
+          "title": "Robust stereo matching using adaptive normalized cross-correlation",
+          "year": 2010,
+          "source": "https://arxiv.org/html/2206.07047v1#bib.bib28",
+          "referenceTextSha256": "272982d55345cf68a6d90d808990fb2aa4815e65386905f4a79701c49f8170e2"
+        },
+        {
+          "title": "Joint depth map and color consistency estimation for stereo images\nwith different illuminations and cameras",
+          "year": 2012,
+          "source": "https://arxiv.org/html/2206.07047v1#bib.bib29",
+          "referenceTextSha256": "ab4d8728c5207bc2a63b504bee742b8b99133bbe579049cbee6fe699b32bf0e7"
+        },
+        {
+          "title": "Evaluation of cost functions for stereo matching",
+          "year": 2007,
+          "source": "https://arxiv.org/html/2206.07047v1#bib.bib30",
+          "referenceTextSha256": "ba757d503b0fd005eb2dd736fa636693a1edba00e695d23680cc0c5171e3ba67"
+        },
+        {
+          "title": "Multispectral pedestrian detection: Benchmark dataset and baseline",
+          "year": 2015,
+          "source": "https://arxiv.org/html/2206.07047v1#bib.bib31",
+          "referenceTextSha256": "218d34c81c1b4e6e7daaa3bdc525ed3d50af1438cef9d4b47bcfc89746a9493d"
+        },
+        {
+          "title": "Occlusions, motion and depth boundaries with a generic network for\ndisparity, optical flow or scene flow estimation",
+          "year": 2018,
+          "source": "https://arxiv.org/html/2206.07047v1#bib.bib32",
+          "referenceTextSha256": "8d98e6a3fbf947435a5c9041440168e89caf774b91c3681d2352c7cdc3dab8b2"
+        },
+        {
+          "title": "Left-right comparative recurrent model for stereo matching",
+          "year": 2018,
+          "source": "https://arxiv.org/html/2206.07047v1#bib.bib33",
+          "referenceTextSha256": "55ca23700f950e717a3541632eda70f5f5b21e116f66b4c9b681c3aedd4d45bd"
+        },
+        {
+          "title": "End-to-end learning of geometry and context for deep stereo\nregression",
+          "year": 2017,
+          "source": "https://arxiv.org/html/2206.07047v1#bib.bib34",
+          "referenceTextSha256": "dcda2910a53954c2e07bbf96744924ae9fabfe70283867fa4b6013bbb965cb8c"
+        },
+        {
+          "title": "Smartphone-based multispectral imaging: system development and\npotential for mobile skin diagnosis",
+          "year": 2016,
+          "source": "https://arxiv.org/html/2206.07047v1#bib.bib35",
+          "referenceTextSha256": "9aff43b584c3bd0efb37c3d9253c48087508f078b2639348f7c1a32dfc942377"
+        },
+        {
+          "title": "Dasc: Robust dense descriptor for multi-modal and multi-spectral\ncorrespondence estimation",
+          "year": 2016,
+          "source": "https://arxiv.org/html/2206.07047v1#bib.bib36",
+          "referenceTextSha256": "fc410071beccce9d2843249668a317e657de8ef66cdee1ab33deed78c65e4335"
+        },
+        {
+          "title": "Deep self-correlation descriptor for dense cross-modal\ncorrespondence",
+          "year": 2016,
+          "source": "https://arxiv.org/html/2206.07047v1#bib.bib37",
+          "referenceTextSha256": "f57c5c0e3f1f5dcbab685374f967f93468d1a9f0dd43accb237751d343b687fe"
+        },
+        {
+          "title": "Adam: A method for stochastic optimization",
+          "year": 2015,
+          "source": "https://arxiv.org/html/2206.07047v1#bib.bib38",
+          "referenceTextSha256": "971a07f231548389f1f339fc154c4949314ea4699392aa554b394c137c6314f8"
+        },
+        {
+          "title": "Towards noncontact skin melanoma selection by multispectral imaging\nanalysis",
+          "year": 2011,
+          "source": "https://arxiv.org/html/2206.07047v1#bib.bib39",
+          "referenceTextSha256": "7779b2ab3ebe3bfb9ebf74595081cdf7ab5a5deecf541323411072aa24eccf53"
+        },
+        {
+          "title": "Bridging stereo matching and optical flow via spatiotemporal\ncorrespondence",
+          "year": 2019,
+          "source": "https://arxiv.org/html/2206.07047v1#bib.bib40",
+          "referenceTextSha256": "1639d083358a72c6631eef80b8ccd35b9e0b578338eac1dbfc6c49e982a910a2"
+        },
+        {
+          "title": "Multispectral filter arrays: Recent advances and practical\nimplementation",
+          "year": 2014,
+          "source": "https://arxiv.org/html/2206.07047v1#bib.bib41",
+          "referenceTextSha256": "af86109340e361235762b438d34b7c323faca1e6107353bc923eae5099cc3620"
+        },
+        {
+          "title": "Learning for disparity estimation through feature constancy",
+          "year": 2018,
+          "source": "https://arxiv.org/html/2206.07047v1#bib.bib42",
+          "referenceTextSha256": "2b5ebab658346e542dc85978cc53eb2b5afcfb63b6f9ef4646ae1f06150a9643"
+        },
+        {
+          "title": "Optimized projection pattern supplementing stereo systems",
+          "year": 2009,
+          "source": "https://arxiv.org/html/2206.07047v1#bib.bib43",
+          "referenceTextSha256": "731f82305af1658fcdf0c9e1504f109ac4eecfe964e3fc8d048e0d2342b4ff89"
+        },
+        {
+          "title": "RAFT-Stereo: Multilevel Recurrent Field Transforms for Stereo\nMatching",
+          "year": 2021,
+          "source": "https://arxiv.org/html/2206.07047v1#bib.bib44",
+          "referenceTextSha256": "bb517b86712504c9a0e1ddceb68a3ea171b6555a3fcb53ed01efa57a2cefcefd",
+          "arxiv": "2109.07547"
+        },
+        {
+          "title": "Efficient deep learning for stereo matching",
+          "year": 2016,
+          "source": "https://arxiv.org/html/2206.07047v1#bib.bib45",
+          "referenceTextSha256": "1067415a106060c7b1fc341bad16d7b50c9b12a42a96154b50ae96c05f9b62dc"
+        },
+        {
+          "title": "A large dataset to train convolutional networks for disparity,\noptical flow, and scene flow estimation",
+          "year": 2016,
+          "source": "https://arxiv.org/html/2206.07047v1#bib.bib46",
+          "referenceTextSha256": "3854dd014a9b731e05ce60a4a220cd1743aa7c278e7bd715089aadcac3db1ba7"
+        },
+        {
+          "title": "Multimodal dense stereo matching",
+          "year": 2018,
+          "source": "https://arxiv.org/html/2206.07047v1#bib.bib47",
+          "referenceTextSha256": "ea0e20606c3ae421e8d7ac0a200df8bb5623ccc36eccfd4f62a00028c83b25b1"
+        },
+        {
+          "title": "New sub-pixel interpolation functions for accurate real-time\nstereo-matching algorithms",
+          "year": 2015,
+          "source": "https://arxiv.org/html/2206.07047v1#bib.bib48",
+          "referenceTextSha256": "69efc2db978b6f96c055aec141b75432b800cd51e0f0d4df6e01b81a87f3429a"
+        },
+        {
+          "title": "Cascade residual learning: A two-stage convolutional neural network\nfor stereo matching",
+          "year": 2017,
+          "source": "https://arxiv.org/html/2206.07047v1#bib.bib49",
+          "referenceTextSha256": "6fe003475f00bb1f15166a1dead237901a1cc3ca696318140debf5f102de4351"
+        },
+        {
+          "title": "On cross-spectral stereo matching using dense gradient features",
+          "year": 2012,
+          "source": "https://arxiv.org/html/2206.07047v1#bib.bib50",
+          "referenceTextSha256": "271e4800713b9745aeb2c64ebf13af95b8aca831f8545688608b709d5a4eabc1"
+        },
+        {
+          "title": "On the confidence of stereo matching in a deep-learning era: a\nquantitative evaluation",
+          "year": 2021,
+          "source": "https://arxiv.org/html/2206.07047v1#bib.bib51",
+          "referenceTextSha256": "af53527424a370e0e780f1cbacdf81494db566051afd06177849f177be05f7f1"
+        },
+        {
+          "title": "Continual adaptation for deep stereo",
+          "year": 2021,
+          "source": "https://arxiv.org/html/2206.07047v1#bib.bib52",
+          "referenceTextSha256": "617de8cf6b53e3f3029bbbedb3154730457348d7de9bbf471a5f5a2bbd807ff6"
+        },
+        {
+          "title": "On the synergies between machine learning and binocular stereo for\ndepth estimation from images: a survey",
+          "year": 2021,
+          "source": "https://arxiv.org/html/2206.07047v1#bib.bib53",
+          "referenceTextSha256": "137e0404870bbf61eebaaa41a5a3240b06b4e0db0cc16dc781227a4f1369ef49"
+        },
+        {
+          "title": "Hyperspectral and multispectral imaging for evaluating food safety\nand quality",
+          "year": 2013,
+          "source": "https://arxiv.org/html/2206.07047v1#bib.bib54",
+          "referenceTextSha256": "0dd8c57a000ebacb63a94e9c83b284725a6bed0a4576a4b695cdc8853f5919c5"
+        },
+        {
+          "title": "High-resolution stereo datasets with subpixel-accurate ground truth",
+          "year": 2014,
+          "source": "https://arxiv.org/html/2206.07047v1#bib.bib55",
+          "referenceTextSha256": "a587e1828a0b47d6663912d50487ee61c9eb35ac37d452f31264f39198be07b9"
+        },
+        {
+          "title": "A taxonomy and evaluation of dense two-frame stereo correspondence\nalgorithms",
+          "year": 2002,
+          "source": "https://arxiv.org/html/2206.07047v1#bib.bib56",
+          "referenceTextSha256": "e2283c59a42091e992b21e3063762caa572fe2a9a1c523c1666a3d0f3cfdabf7"
+        },
+        {
+          "title": "Patch based confidence prediction for dense disparity map",
+          "year": 2016,
+          "source": "https://arxiv.org/html/2206.07047v1#bib.bib57",
+          "referenceTextSha256": "eb991c2898a8d86cff89ed9983fc6f953c2ba1eadd24453f4c06d76e866ab20c"
+        },
+        {
+          "title": "SGM-Nets: Semi-global matching with neural networks",
+          "year": 2017,
+          "source": "https://arxiv.org/html/2206.07047v1#bib.bib58",
+          "referenceTextSha256": "b3bbb4441fc2d68446990496e42a8cf51b7ae8084163868d4086c2f4b757eeb8"
+        },
+        {
+          "title": "Multi-modal and multi-spectral registration for natural images",
+          "year": 2014,
+          "source": "https://arxiv.org/html/2206.07047v1#bib.bib59",
+          "referenceTextSha256": "0ce17f9d0c7aa21c85bf739648ecc86554bbd8f173abe9274b9aceafce1383ab"
+        },
+        {
+          "title": "Cfnet: Cascade and fused cost volume for robust stereo matching",
+          "year": 2021,
+          "source": "https://arxiv.org/html/2206.07047v1#bib.bib60",
+          "referenceTextSha256": "2573528998ed96dff2b16a5ba1c4907923c09043c10b7782b02f3d0e859506cc"
+        },
+        {
+          "title": "Edgestereo: A context integrated residual pyramid network for stereo\nmatching",
+          "year": 2018,
+          "source": "https://arxiv.org/html/2206.07047v1#bib.bib61",
+          "referenceTextSha256": "0a65c4e01a8cbf196332a3f17fa7fae115e8c5255fcd8f15b7a835e2a1348441"
+        },
+        {
+          "title": "A compact, high-speed, and low-cost hyperspectral imager",
+          "year": 2012,
+          "source": "https://arxiv.org/html/2206.07047v1#bib.bib62",
+          "referenceTextSha256": "dba8bceaaecb86025a5191d0bd55f509523e1ecfc47515c318b7ba34143c1502"
+        },
+        {
+          "title": "Unsupervised adaptation for deep stereo",
+          "year": 2017,
+          "source": "https://arxiv.org/html/2206.07047v1#bib.bib63",
+          "referenceTextSha256": "39deeaa4385e91f3f49dcbbcf5432695926798ac0d121aee897d0550d793c27a"
+        },
+        {
+          "title": "Unsupervised domain adaptation for depth prediction from images",
+          "year": 2020,
+          "source": "https://arxiv.org/html/2206.07047v1#bib.bib64",
+          "referenceTextSha256": "48ae25623345d470d3cb52afc5504c43951435439acc6b9874658499efdcf7fa"
+        },
+        {
+          "title": "Real-time self-adaptive deep stereo",
+          "year": 2019,
+          "source": "https://arxiv.org/html/2206.07047v1#bib.bib65",
+          "referenceTextSha256": "3872b3f6dc0c5b301ebf0e71472a440fd331c653411c13ac7e9d1e86dca034fc"
+        },
+        {
+          "title": "Learning monocular depth estimation infusing traditional stereo\nknowledge",
+          "year": 2019,
+          "source": "https://arxiv.org/html/2206.07047v1#bib.bib66",
+          "referenceTextSha256": "efb8f4851b9d7ce49825cdc96a184f0543a25d2cb31ec187ed7dad34591f1d3f"
+        },
+        {
+          "title": "Smd-nets: Stereo mixture density networks",
+          "year": 2021,
+          "source": "https://arxiv.org/html/2206.07047v1#bib.bib67",
+          "referenceTextSha256": "b6e0d79e8c7339bbb64fc46c4062a5994feb0d38b408beeb9c8702638b38c793"
+        },
+        {
+          "title": "Learning confidence measures in the wild",
+          "year": 2017,
+          "source": "https://arxiv.org/html/2206.07047v1#bib.bib68",
+          "referenceTextSha256": "9c050cab3c3c0a1e962998cbb864aac471be9341d019d089596ad4b05a03dc09"
+        },
+        {
+          "title": "Leafspec: An accurate and portable hyperspectral corn leaf imager",
+          "year": 2020,
+          "source": "https://arxiv.org/html/2206.07047v1#bib.bib69",
+          "referenceTextSha256": "46e0fb4561e31c3183d40f263aaf578b82935ca8ed74b82e417603e5d7cc104b"
+        },
+        {
+          "title": "Unos: Unified unsupervised optical-flow and stereo-depth estimation\nby watching videos",
+          "year": 2019,
+          "source": "https://arxiv.org/html/2206.07047v1#bib.bib70",
+          "referenceTextSha256": "b7576453f10a3adb3680306da72c7d2a9f856d5fe51dda63e13a12538ff0308d"
+        },
+        {
+          "title": "Hierarchical deep stereo matching on high-resolution images",
+          "year": 2019,
+          "source": "https://arxiv.org/html/2206.07047v1#bib.bib71",
+          "referenceTextSha256": "15baf12ad18a20ff911b24dfbbe37e2af0fcb66a0b7df21fa44f26ade8f9cadc"
+        },
+        {
+          "title": "Segstereo: Exploiting semantic information for disparity estimation",
+          "year": 2018,
+          "source": "https://arxiv.org/html/2206.07047v1#bib.bib72",
+          "referenceTextSha256": "22016fb80d308ff965bd2ec1cec49a8d96bff2d595b4e75c070e3cf7fa0c27cf"
+        },
+        {
+          "title": "Data-driven multispectral image registration",
+          "year": 2018,
+          "source": "https://arxiv.org/html/2206.07047v1#bib.bib73",
+          "referenceTextSha256": "376b14290e4a9e67c5954996431d201c63ea72b5fd0fb56e6fcad3c2aac89b89"
+        },
+        {
+          "title": "Non-parametric local transforms for computing visual correspondence",
+          "year": 1994,
+          "source": "https://arxiv.org/html/2206.07047v1#bib.bib74",
+          "referenceTextSha256": "2c39d2b0cbb9cc06815494fa93a8dfc1795cbcfd1fc119c223adc4f7179d5df0"
+        },
+        {
+          "title": "Stereo matching by training a convolutional neural network to compare\nimage patches",
+          "year": 2016,
+          "source": "https://arxiv.org/html/2206.07047v1#bib.bib75",
+          "referenceTextSha256": "575cdd1d981053ca412dd3041ef1d3d780f18326003f59fe241dd58f996c0bf4"
+        },
+        {
+          "title": "GA-Net: Guided aggregation net for end-to-end stereo matching",
+          "year": 2019,
+          "source": "https://arxiv.org/html/2206.07047v1#bib.bib76",
+          "referenceTextSha256": "9b180f208d8567e87e57c1ce3e5d73437df0b0d28cde12c13589dabe6b65b90c"
+        },
+        {
+          "title": "Domain-invariant stereo matching networks",
+          "year": 2020,
+          "source": "https://arxiv.org/html/2206.07047v1#bib.bib77",
+          "referenceTextSha256": "91b96b066804a74d70f210381cc2233955be68a1e6817aaa8c799f0c91351dd2"
+        },
+        {
+          "title": "Deep material-aware cross-spectral stereo matching",
+          "year": 1916,
+          "source": "https://arxiv.org/html/2206.07047v1#bib.bib78",
+          "referenceTextSha256": "bb8edab89fbd63c9c13ff221cfc6684b419bc6c018e2ce29c540caafcd305932"
+        },
+        {
+          "title": "Spectral–spatial residual network for hyperspectral image\nclassification: A 3-d deep learning framework",
+          "year": 2018,
+          "source": "https://arxiv.org/html/2206.07047v1#bib.bib79",
+          "referenceTextSha256": "4030f72e35ae58cc114b8281253b8ad9bcc6fe42639d74eb224f4cbff5352af4"
+        },
+        {
+          "title": "Unsupervised learning of stereo matching",
+          "year": 2017,
+          "source": "https://arxiv.org/html/2206.07047v1#bib.bib80",
+          "referenceTextSha256": "34a15ad49acdf3f932005d07bd6ffb6fe6c286ca87ffb0eb6dace33f3a82ca9f"
+        },
+        {
+          "title": "Crops classification from sentinel-2a multi-spectral remote sensing\nimages based on convolutional neural networks",
+          "year": 2018,
+          "source": "https://arxiv.org/html/2206.07047v1#bib.bib81",
+          "referenceTextSha256": "9666e564220cebeab92e009232f8c5c8ca260a1b796050fa1a3093b0a95e687b"
+        }
+      ],
+      "frontierReferenceCandidates": [],
+      "reviewedSectionEvidence": [
+        {
+          "heading": "2 Related Work",
+          "sha256": "7e1ef552cb4ea6e43bc33702cdce531e0d1d5d06254d3b444113ca529293c6a4",
+          "excerptCharacters": 1500
+        },
+        {
+          "heading": "3.2 Annotation Pipeline",
+          "sha256": "8ecd6ea1026264e3ed637e9b2a2ad3b19f0954cbbf3777c380dcfd3e31cfc3ef",
+          "excerptCharacters": 1500
+        },
+        {
+          "heading": "4.2 Deep Cross-Spectral Network",
+          "sha256": "b248ec5de2114a4f7eba5f42462a58369bfc8c8d9bc9c4d0129ff192a670ba00",
+          "excerptCharacters": 1500
+        },
+        {
+          "heading": "5 Experimental Results",
+          "sha256": "ddfe6bbc787e72c0c0dd408fc5f2250f7ccd64db1f5593ddb8e938d155515d52",
+          "excerptCharacters": 1500
+        }
+      ]
     }
   },
-  "updatedAt": "2026-12-06T22:17:39+00:00"
+  "updatedAt": "2026-12-06T22:53:57+00:00"
 }
