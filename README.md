@@ -39,9 +39,9 @@ If you find any errors, or you wish to add some papers, please feel free to cont
 - Paper Name. Venue'Year. [[Paper](https://example.org/paper) | [Code](https://github.com/owner/repository)]
 ```
 
-Use the exact paper title and a primary paper link. Add an author-maintained code or project link when available. If a publication venue/year is unconfirmed, use the first arXiv posting year; submission or review does not imply acceptance. Related entries may appear in more than one relevant topic.
+Use the exact paper title and a link to the paper. For arXiv papers, prefer the corresponding alphaXiv abstract page after verifying that it exists; otherwise keep the original arXiv link. Add an author-maintained code or project link when available. If a publication venue/year is unconfirmed, use the first arXiv posting year; submission or review does not imply acceptance. Related entries may appear in more than one relevant topic.
 
-Papers are ordered from oldest to newest within each section, using the listed publication year (or the first arXiv year when no year is listed). Within the same year, papers with arXiv links follow first-submission order; entries with only a year follow at the end of that year in their existing relative order.
+Papers are ordered from oldest to newest within each section, using the listed publication year (or the first arXiv year when no year is listed). Within the same year, papers with arXiv identifiers follow first-submission order; entries with only a year follow at the end of that year in their existing relative order.
 
 <!--
 ----
