@@ -1,0 +1,118 @@
+"""Offline checks for incremental overview imports and temporary-file cleanup."""
+from __future__ import annotations
+
+import contextlib
+import io
+import json
+from pathlib import Path
+import sys
+import tempfile
+import unittest
+from unittest.mock import patch
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
+import guide_content as gc
+import import_alphaxiv as importer
+from test_overviews import imported_guide
+
+
+class IncrementalImportTests(unittest.TestCase):
+    def setUp(self):
+        self.temp = tempfile.TemporaryDirectory()
+        self.addCleanup(self.temp.cleanup)
+        self.base = Path(self.temp.name)
+        self.root, self.cache = self.base / "repo", self.base / "cache"
+        (self.root / "data/guides").mkdir(parents=True)
+        self.cache.mkdir()
+        self.addCleanup(patch.stopall)
+        patch.object(importer, "ROOT", self.root).start()
+        self.ids = ["arxiv-2401.0000" + str(i) for i in range(1, 4)]
+        self.metadata = {pid: {"arxiv": pid.removeprefix("arxiv-")} for pid in self.ids}
+        self.old_guide = imported_guide(self.ids[0])
+        self.path(self.ids[0]).write_text(json.dumps(self.old_guide), encoding="utf-8")
+        for pid in self.ids[1:]:
+            self.path(pid).write_text(json.dumps({"id": pid, "basis": "abstract"}), encoding="utf-8")
+        self.previous = {"checkedAt": "2026-12-06T00:00:00+00:00", "imported": 1, "papers": {
+            self.ids[0]: {"arxiv": "2401.00001", "en": {"status": "available"}, "zh": {"status": "available"}},
+            **{pid: {"arxiv": self.metadata[pid]["arxiv"], "en": {"status": "missing"}, "zh": {"status": "not-checked"}} for pid in self.ids[1:]}}}
+        self.audit.write_text(json.dumps(self.previous), encoding="utf-8")
+
+    @property
+    def audit(self):
+        return self.root / "data/alphaxiv-status.json"
+
+    def path(self, pid):
+        return self.root / "data/guides" / (pid + ".json")
+
+    def ready_row(self, pid):
+        identifier = self.metadata[pid]["arxiv"]
+        row = {"arxiv": identifier}
+        for language in ("en", "zh"):
+            body = self.old_guide[language]["html"]
+            data = {"status": "available", "identifier": identifier, "language": language,
+                    "html": body, "summary": "Verified source excerpt.", "sha256": gc.content_hash(body),
+                    "url": "https://www.alphaxiv.org/" + ("zh/" if language == "zh" else "") + "abs/" + identifier,
+                    "checkedAt": "2026-12-06T01:00:00+00:00"}
+            (self.cache / (identifier + "." + language + ".json")).write_text(json.dumps(data), encoding="utf-8")
+            row[language] = {key: value for key, value in data.items() if key not in ("html", "summary")}
+        return row
+
+    def install(self, rows):
+        report = {"checkedAt": "2026-12-06T01:00:00+00:00", "papers": rows}
+        with contextlib.redirect_stdout(io.StringIO()):
+            importer.install(report, self.cache, self.metadata, {})
+        return report, json.loads(self.audit.read_text(encoding="utf-8"))
+
+    def test_partial_apply_preserves_unselected_guides_and_full_audit(self):
+        original = self.path(self.ids[0]).read_bytes()
+        pending = self.ready_row(self.ids[2])
+        pending["zh"] = {"status": "missing-translation"}
+        report, audit = self.install({self.ids[1]: self.ready_row(self.ids[1]), self.ids[2]: pending})
+        self.assertEqual(set(audit["papers"]), set(self.metadata))
+        self.assertEqual(audit["imported"], 2)
+        self.assertEqual(audit["papers"][self.ids[0]], self.previous["papers"][self.ids[0]])
+        self.assertEqual(self.path(self.ids[0]).read_bytes(), original)
+        self.assertEqual(json.loads(self.path(self.ids[1]).read_text(encoding="utf-8"))["basis"], "alphaxiv-overview")
+        self.assertEqual(json.loads(self.path(self.ids[2]).read_text(encoding="utf-8"))["basis"], "abstract")
+        self.assertEqual(audit["papers"][self.ids[2]], pending)
+
+    def test_failed_recheck_keeps_published_overview_and_records_attempt(self):
+        original = self.path(self.ids[0]).read_bytes()
+        failed = {"arxiv": "2401.00001", "en": {"status": "unavailable"}, "zh": {"status": "not-checked"}}
+        _, audit = self.install({self.ids[0]: failed})
+        self.assertEqual(audit["imported"], 1)
+        self.assertEqual(audit["papers"][self.ids[0]]["en"]["status"], "available")
+        self.assertEqual(audit["papers"][self.ids[0]]["lastCheck"], failed)
+        self.assertEqual(self.path(self.ids[0]).read_bytes(), original)
+
+    def test_partial_apply_without_complete_previous_audit_fails_before_writing(self):
+        row = self.ready_row(self.ids[1])
+        self.audit.unlink()
+        before = self.path(self.ids[1]).read_bytes()
+        with self.assertRaisesRegex(ValueError, "full-library audit"):
+            self.install({self.ids[1]: row})
+        self.assertEqual(self.path(self.ids[1]).read_bytes(), before)
+
+    def test_changed_response_cache_is_not_published(self):
+        row = self.ready_row(self.ids[1])
+        path = self.cache / "2401.00002.en.json"
+        data = json.loads(path.read_text(encoding="utf-8"))
+        data["html"] += "Tampered text."
+        path.write_text(json.dumps(data))
+        with self.assertRaisesRegex(ValueError, "checksum"):
+            self.install({self.ids[1]: row})
+        self.assertEqual(json.loads(self.path(self.ids[1]).read_text(encoding="utf-8"))["basis"], "abstract")
+
+    def test_cleanup_only_removes_identified_responses_outside_repository(self):
+        row = self.ready_row(self.ids[1])
+        unrelated = self.cache / "notes.json"
+        unrelated.write_text('{"keep":true}')
+        report, _ = self.install({self.ids[1]: row})
+        result = importer.clean_cache(report, self.cache)
+        self.assertEqual(result["files"], 2)
+        self.assertGreater(result["bytes"], 0)
+        self.assertTrue(unrelated.exists())
+        self.assertTrue(self.path(self.ids[1]).exists())
+        self.assertEqual(importer.clean_cache(report, self.cache)["files"], 0)
+        with self.assertRaisesRegex(ValueError, "outside the repository"):
+            importer.clean_cache(report, self.root / "data/guides")

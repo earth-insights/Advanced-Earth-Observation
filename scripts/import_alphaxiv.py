@@ -3,6 +3,7 @@
 Network-only maintenance utility: pip install requests beautifulsoup4.
 Never requests generation of new overviews, signs in, or bypasses access checks.
 Downloads are cached outside the repository; normal builds remain offline.
+Generation uses the signed-in website separately; this utility imports the result.
 """
 from __future__ import annotations
 
@@ -107,10 +108,14 @@ def run(args):
     matches_path = ROOT / "data/alphaxiv-matches.json"
     matches = json.loads(matches_path.read_text(encoding="utf-8")) if matches_path.exists() else {}
     jobs = [(pid, paper.get("arxiv") or matches.get(pid, {}).get("arxiv")) for pid, paper in metadata.items()]
-    if args.apply and (args.ids or args.limit < sum(bool(identifier) for _, identifier in jobs)):
-        raise ValueError("Use a complete run with --apply so the public audit covers the full library")
     if args.ids:
-        jobs = [(pid, arxiv) for pid, arxiv in jobs if pid in args.ids.split(",")]
+        requested = set(args.ids.split(","))
+        if not requested <= metadata.keys():
+            raise ValueError("Unknown paper IDs: " + ", ".join(sorted(requested - metadata.keys())))
+        jobs = [(pid, arxiv) for pid, arxiv in jobs if pid in requested]
+    if args.pending_only:
+        jobs = [(pid, arxiv) for pid, arxiv in jobs
+                if json.loads((ROOT / "data/guides" / (pid + ".json")).read_text(encoding="utf-8")).get("basis") != "alphaxiv-overview"]
     jobs = [(pid, arxiv) for pid, arxiv in jobs if arxiv][:args.limit]
     results = {}
 
@@ -140,21 +145,31 @@ def run(args):
     (args.cache.parent / "audit.json").write_text(json.dumps(report, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     if args.apply:
         install(report, args.cache, metadata, matches)
+        if args.clean_cache:
+            print(json.dumps({"cacheCleanup": clean_cache(report, args.cache)}), flush=True)
     print(json.dumps({"complete": True, "checked": len(results), "bilingual": sum(v["en"]["status"] == v["zh"]["status"] == "available" for v in results.values()), "cache": str(args.cache)}), flush=True)
 
 
 def install(report, cache, metadata, matches):
-    pending = [pid for pid, row in report["papers"].items() if row["en"]["status"] == "available" and row["zh"]["status"] != "available"]
-    if pending:
-        raise ValueError("Existing English overviews need a complete Chinese translation before import: " + ", ".join(pending))
+    audit_path = ROOT / "data/alphaxiv-status.json"
+    previous = json.loads(audit_path.read_text(encoding="utf-8")) if audit_path.exists() else {"papers": {}}
+    expected = {pid for pid, paper in metadata.items() if paper.get("arxiv") or matches.get(pid, {}).get("arxiv")}
+    if not set(report["papers"]) <= metadata.keys():
+        raise ValueError("Overview report contains unknown paper IDs")
+    if set(report["papers"]) != expected and set(previous["papers"]) != set(metadata):
+        raise ValueError("An incremental import requires an existing full-library audit")
     count = 0
     for pid, row in report["papers"].items():
-        if row["en"]["status"] != "available":
+        if row["en"]["status"] != "available" or row["zh"]["status"] != "available":
             continue
         source = {"name": "alphaXiv", "arxiv": row["arxiv"], "languages": {}}
         guide = {"id": pid, "basis": "alphaxiv-overview", "source": source}
         for language in ("en", "zh"):
             data = json.loads((cache / (row["arxiv"] + "." + language + ".json")).read_text(encoding="utf-8"))
+            if data.get("identifier") != row["arxiv"] or data.get("language") != language or data.get("status") != "available":
+                raise ValueError("Overview cache identity mismatch: " + pid + "/" + language)
+            if data.get("sha256") != content_hash(data["html"]) or row[language].get("sha256") != data["sha256"]:
+                raise ValueError("Overview cache checksum mismatch: " + pid + "/" + language)
             # mspace is an empty MathML element, not an HTML void element.
             body = re.sub(r'(<mspace\b[^>]*>)(?!</mspace>)', r'\1</mspace>', data["html"])
             body = sanitize_html(body, data["url"])
@@ -181,12 +196,48 @@ def install(report, cache, metadata, matches):
     statuses = {}
     for pid, paper in metadata.items():
         if pid in report["papers"]:
-            statuses[pid] = report["papers"][pid]
+            latest = report["papers"][pid]
+            old = previous["papers"].get(pid, {})
+            guide_path = ROOT / "data/guides" / (pid + ".json")
+            installed = guide_path.exists() and json.loads(guide_path.read_text(encoding="utf-8")).get("basis") == "alphaxiv-overview"
+            complete = latest["en"]["status"] == latest["zh"]["status"] == "available"
+            if installed and not complete:
+                if old.get("en", {}).get("status") != "available" or old.get("zh", {}).get("status") != "available":
+                    raise ValueError("Cannot preserve installed overview without its provenance: " + pid)
+                statuses[pid] = {**old, "lastCheck": latest}
+            else:
+                statuses[pid] = latest
+        elif pid in previous["papers"]:
+            statuses[pid] = previous["papers"][pid]
         else:
             statuses[pid] = {"status": "unmatched", "checkedAt": matches.get(pid, {}).get("checkedAt"), "reason": "No verified alphaXiv identifier; original sourced guide retained"}
-    audit = {"checkedAt": report["checkedAt"], "imported": count, "papers": statuses}
-    (ROOT / "data/alphaxiv-status.json").write_text(json.dumps(audit, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-    print(json.dumps({"imported": count, "existingGuidesRetained": len(metadata) - count}), flush=True)
+    total = sum(row.get("en", {}).get("status") == row.get("zh", {}).get("status") == "available" for row in statuses.values())
+    audit = {"checkedAt": report["checkedAt"], "imported": total, "papers": statuses}
+    audit_path.write_text(json.dumps(audit, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    print(json.dumps({"importedThisRun": count, "imported": total, "existingGuidesRetained": len(metadata) - total}), flush=True)
+
+
+def clean_cache(report, cache):
+    """Remove only this import's identified temporary response files after apply."""
+    cache = cache.resolve()
+    if cache.is_relative_to(ROOT.resolve()):
+        raise ValueError("Temporary overview cache must be outside the repository")
+    removed, size = 0, 0
+    for row in report["papers"].values():
+        identifier = row["arxiv"]
+        if not re.fullmatch(r"\d{4}\.\d{4,5}(?:v\d+)?", identifier):
+            raise ValueError("Invalid cache identifier")
+        for language in ("en", "zh"):
+            path = cache / (identifier + "." + language + ".json")
+            if not path.is_file() or path.is_symlink() or not path.resolve().is_relative_to(cache):
+                continue
+            data = json.loads(path.read_text(encoding="utf-8"))
+            if data.get("identifier") != identifier or data.get("language") != language:
+                continue
+            size += path.stat().st_size
+            path.unlink()
+            removed += 1
+    return {"files": removed, "bytes": size}
 
 
 if __name__ == "__main__":
@@ -197,6 +248,8 @@ if __name__ == "__main__":
     parser.add_argument("--interval", type=float, default=0.5)
     parser.add_argument("--limit", type=int, default=10000)
     parser.add_argument("--ids", default="")
+    parser.add_argument("--pending-only", action="store_true", help="Check only papers that have not yet imported an alphaXiv overview")
     parser.add_argument("--recheck", action="store_true")
-    parser.add_argument("--apply", action="store_true", help="Write verified bilingual overviews and the audit after all checks finish")
+    parser.add_argument("--apply", action="store_true", help="Merge verified bilingual overviews into the full-library audit; retain incomplete guides")
+    parser.add_argument("--clean-cache", action="store_true", help="After successful apply, remove identified temporary response files outside the repository")
     run(parser.parse_args())

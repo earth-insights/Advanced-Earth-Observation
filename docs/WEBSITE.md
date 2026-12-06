@@ -113,8 +113,15 @@ pages after removing a paper; GitHub Actions always builds in a clean checkout.
   timestamp, original checksum, and published checksum are recorded per language.
   Technical terms such as Agent and Transformer are retained in Chinese text.
 - When alphaXiv has no existing overview, retain the original notes based on the
-  stated abstract, paper, or author material. Never label an independent guide
-  as an alphaXiv original. An inaccessible page is not evidence of absence.
+  stated source while requesting generation through the signed-in paper page's
+  normal **Generate overview** control. Confirm that the request is accepted;
+  a queued request is not a completed overview. Check back for the finished
+  English body and its Chinese version, then import both. Do not submit a second
+  request for an already queued paper. Login, quota, and generation failures
+  remain pending work, not evidence that the paper is absent from alphaXiv.
+  Write an independent guide only after checking that alphaXiv has no matching
+  paper, using its identifier, DOI, title, and aliases where available. Never
+  label an independent guide as an alphaXiv original.
 - `data/alphaxiv-status.json` records the checked overview state for every paper;
   `data/alphaxiv-matches.json` records verified identifiers for publisher-linked
   entries without changing stable paper IDs or repository chronology.
@@ -125,6 +132,33 @@ pages after removing a paper; GitHub Actions always builds in a clean checkout.
   repository, and does not request new overview generation. Check unresolved
   states and translate any missing Chinese version before applying. Normal
   builds remain offline and require only Python standard-library modules.
+- A `/zh/abs/` URL can still display an English overview. When this happens,
+  use the paper's language menu and select **中文** to request the normal
+  alphaXiv translation, then verify the Chinese body before importing it.
+  Do not treat a Chinese URL alone as a completed Chinese translation.
+- `data/alphaxiv-generation.json` records the existing-library generation pass.
+  Its queued observations are historical request receipts, not assertions that
+  generation completed or remains active. Read `data/alphaxiv-status.json` for
+  the latest checked body, translation, and import state. Recheck existing
+  requests before deciding whether a new generation request is needed. Keep
+  a generating paper tab open until it completes or reports an error; do not
+  assume that the initial queued animation establishes a durable background
+  job after navigation. Use small batches and respect rate-limit messages.
+- For an existing library, use
+  `python scripts/import_alphaxiv.py --pending-only --recheck --apply --clean-cache`
+  to check unfinished papers and merge complete bilingual results without
+  rewriting the previously imported guides. `--ids <stable-id>,...` can restrict
+  a batch. An incremental apply requires the existing full-library audit.
+  Missing translations stay pending and keep the previous guide. Failed
+  rechecks preserve a previously published overview and its provenance.
+- Do not download a paper PDF when an alphaXiv overview exists or is being
+  generated. Prefer online first-party material for independent guides. If a
+  public paper must be downloaded, use temporary task storage and remove the
+  downloaded body and extracted full text after reading and verification.
+  Do not retain PDF archives or extra copies. Keep the published guides,
+  metadata, source URLs, and checksums. `--clean-cache` removes only identified
+  response files outside the repository after a successful import; it never
+  deletes the committed guide data.
 - The catalog contains brief bilingual excerpts. Full overviews are loaded
   per paper in the dialog; both complete languages are also rendered into each
   static paper page. Headings, tables, figures, links, and native MathML are
