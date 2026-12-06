@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2501.13925",
+  "basis": "abstract",
+  "en": {
+    "question": "How can remote sensing multimodal dialogue connect its responses to precise pixel masks in high-resolution imagery?",
+    "method": "GeoPixel provides end-to-end pixel grounding with interleaved conversational masks and supports up to 4K imagery in arbitrary aspect ratios. GeoPixelD supplies grounded dialogue data through a semiautomatic process using set-of-marks prompting and remote-sensing-specific spatial priors.",
+    "contribution": "Experiments report stronger single-target and multitarget segmentation than existing LMMs. The work combines granular supervision with high-resolution processing to address small objects, overhead viewpoints, and scale variation in grounded conversations."
+  },
+  "zh": {
+    "question": "如何让遥感多模态对话中的回答对应高分辨率影像上的精确像素掩膜？",
+    "method": "GeoPixel 以端到端方式支持对话中交错生成掩膜，可处理任意宽高比的最高 4K 影像；GeoPixelD 使用 set-of-marks prompt 与遥感空间先验，通过半自动流程构建定位对话数据。",
+    "contribution": "实验报告其单目标和多目标分割优于已有 LMM，展示了细粒度监督与高分辨率处理对俯视场景、小目标及尺度变化下定位对话的作用。"
+  }
+}

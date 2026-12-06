@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2503.13814",
+  "basis": "abstract",
+  "en": {
+    "question": "How can a remote sensing world model combine hyperspectral, LiDAR, and text data when labeled examples are limited?",
+    "method": "FusDreamer uses latent Diffusion fusion and multimodal generation as a shared representation container. An open-world knowledge-guided consistency projection aligns language and visual features through contrastive learning, while multitask combinatorial optimization guides feature learning and the Diffusion process.",
+    "contribution": "Experiments on four datasets report advantages in multimodal classification, suggesting that shared generative knowledge and prompt-based semantic alignment can improve label efficiency across heterogeneous remote sensing measurements."
+  },
+  "zh": {
+    "question": "标注样本有限时，遥感 world model 如何融合高光谱、LiDAR 与文本数据？",
+    "method": "FusDreamer 以潜在 Diffusion 融合和多模态生成构建共享表示容器，通过开放世界知识引导的一致性投影进行图文对比对齐，再以多任务组合优化协同约束特征学习与 Diffusion 过程。",
+    "contribution": "四个数据集的实验报告了多模态分类优势，说明共享生成知识与基于 prompt 的语义对齐有助于提高异构遥感观测下的标注利用效率。"
+  }
+}

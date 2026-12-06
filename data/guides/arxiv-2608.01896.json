@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2608.01896",
+  "basis": "abstract",
+  "en": {
+    "question": "How can large generative EO models learn geographic constraints directly instead of inheriting natural-image perspective biases?",
+    "method": "GeoCore-9B trains a Flow Matching Diffusion Transformer from scratch on EO imagery, conditioned on text and continuous geospatial metadata. A frozen specialist teacher supplies structural priors through Geospatial Semantic Alignment during training.",
+    "contribution": "Evaluations cover visual and geographic fidelity plus adaptation to cloud removal and SAR-to-optical translation, illustrating EO-native generative pretraining with teacher guidance that adds no inference-time component."
+  },
+  "zh": {
+    "question": "大型 EO 生成模型如何直接学习地理约束，减少自然图像先验带来的视角偏差？",
+    "method": "GeoCore-9B 从 EO 数据训练 Flow Matching Diffusion Transformer，以文本及连续地理元数据为条件，并在训练中用冻结领域 teacher 的结构先验进行 Geospatial Semantic Alignment。",
+    "contribution": "评估覆盖视觉与地理结构质量，以及去云和 SAR-to-optical 转换等适配任务，展示无需增加推理组件的教师指导如何支持 EO 原生生成预训练。"
+  }
+}

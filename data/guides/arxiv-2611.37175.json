@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2611.37175",
+  "basis": "abstract",
+  "en": {
+    "question": "How can segmentation inference settings adapt to individual images when useful operators interact and sometimes reduce accuracy?",
+    "method": "AdaSeg constructs FLAIR-Operator to connect image evidence and initial configurations with measured operator effects. A vision-language policy learns through supervised tuning and reinforcement learning to select configurations from image content and prediction feedback for execution by a frozen segmenter.",
+    "contribution": "Across eight remote sensing benchmarks, the method reports 59.9% average mIoU, demonstrating the benefit of image-adaptive configuration over assuming that dataset-level operator gains apply to every image."
+  },
+  "zh": {
+    "question": "当推理算子存在交互且可能降低局部精度时，如何为每幅影像选择合适的分割配置？",
+    "method": "AdaSeg 构建 FLAIR-Operator，将影像证据、初始配置与实测算子效果关联；视觉语言策略经过监督微调和强化学习，根据影像内容及预测反馈选择配置，交由冻结分割器执行。",
+    "contribution": "八个遥感基准上的平均 mIoU 为 59.9%，说明按影像自适应配置比将数据集层面的算子收益直接套用于所有影像更有效。"
+  }
+}

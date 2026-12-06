@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2312.06960",
+  "basis": "abstract",
+  "en": {
+    "question": "Can satellite vision-language models be trained without manually annotating satellite images with text?",
+    "method": "The method uses co-located ground-level imagery as an intermediate bridge. A remote sensing image encoder aligns with CLIP's image representation using matched ground and satellite views, transferring language-compatible structure without satellite caption supervision.",
+    "contribution": "Models trained at two resolutions support zero-shot classification, retrieval, segmentation, and visual question answering, with reported advantages over supervised VLM baselines in the evaluated remote sensing tasks."
+  },
+  "zh": {
+    "question": "不为卫星影像人工编写文本，能否仍然训练具备语言理解能力的遥感 VLM？",
+    "method": "该方法把同位置地面照片作为中间桥梁，利用 ground-satellite 图像对，将遥感 encoder 对齐到 CLIP 的视觉表示空间，从而迁移与语言兼容的结构。",
+    "contribution": "两个分辨率下的模型支持 zero-shot 分类、检索、分割和 VQA，并在所测任务中优于比较的有监督 VLM，展示了无卫星文本标注的跨视角迁移潜力。"
+  }
+}

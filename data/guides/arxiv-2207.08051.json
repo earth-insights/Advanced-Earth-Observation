@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2207.08051",
+  "basis": "abstract",
+  "en": {
+    "question": "How should masked autoencoding exploit satellite imagery's temporal observations and multiple spectral bands?",
+    "method": "SatMAE adds temporal embeddings and masks patches independently across dates. For multispectral inputs, it groups bands and assigns spectral positional encodings, allowing reconstruction-based pretraining to use the structure of satellite measurements.",
+    "contribution": "The authors report improved supervised and transfer performance on land-cover and segmentation tasks, establishing a practical way to adapt MAE pretraining beyond ordinary RGB images."
+  },
+  "zh": {
+    "question": "Masked autoencoding 应如何利用卫星影像的多时相与多光谱结构？",
+    "method": "SatMAE 引入时间 Embedding，在不同时相独立遮蔽 patch；对于多光谱输入，则采用波段分组和光谱位置编码，使重建式预训练能够利用卫星观测特有的结构。",
+    "contribution": "论文在地表覆盖和语义分割等任务上报告迁移收益，为 MAE 从普通 RGB 图像扩展到卫星数据提供了可操作的设计。"
+  }
+}

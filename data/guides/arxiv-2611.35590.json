@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2611.35590",
+  "basis": "abstract",
+  "en": {
+    "question": "Can reasoning segmentation distinguish which targets to localize from how their masks should be grouped?",
+    "method": "GeoScope separates atomic target localization and group assembly through a structured plan. Joint Mask-Token Readout conditions later targets on earlier context to reduce duplicate localization. GeoScope-Bench pairs instructions on the same image to probe controlled changes.",
+    "contribution": "Evaluations assess target identity, extent, membership, partition, and paraphrasing, with reported gains on the new benchmark and existing referring tasks, making grouping behavior directly testable."
+  },
+  "zh": {
+    "question": "reasoning segmentation 能否分别理解目标选择，以及多个 mask 应如何组合输出？",
+    "method": "GeoScope 通过结构化计划分离原子目标定位与分组组装，并将目标片段放入联合 mask-token 序列，利用先前上下文减少重复定位；配套 benchmark 对同图指令进行成对比较。",
+    "contribution": "评估覆盖身份、范围、成员、划分和改写等变化，报告新旧任务上的提升，使正确覆盖前景却错误分组的问题能够被单独识别。"
+  }
+}

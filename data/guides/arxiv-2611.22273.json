@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2611.22273",
+  "basis": "abstract",
+  "en": {
+    "question": "Must strong SAR backbones always require expensive domain-specific pretraining, or can modern MLLM encoders be specialized efficiently?",
+    "method": "SARVIA adapts a general MLLM through self-supervised visual questions with computable answers, combining spatial tasks with SAR measurements and SAR-optical correspondences. Low-rank adapters are jointly trained with loss-driven task sampling, after which the visual encoder is exported independently.",
+    "contribution": "The reported detection and segmentation gains with brief adaptation support reusable specialization of general encoders as an alternative to repeatedly training dedicated SAR foundation models."
+  },
+  "zh": {
+    "question": "强 SAR backbone 是否一定需要昂贵的专门预训练，还是可以高效地适配现有 MLLM encoder？",
+    "method": "SARVIA 构造答案可计算的 self-supervised 视觉问题，结合空间任务、SAR 测量与 SAR—光学对应，通过损失驱动采样联合训练低秩 Adapter，再独立导出视觉 encoder。",
+    "contribution": "短时适配后报告的检测与分割优势表明，复用通用能力并进行专门化训练，可以成为反复训练专用 SAR Foundation Model 的替代路线。"
+  }
+}

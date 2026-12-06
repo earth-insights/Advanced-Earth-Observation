@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2502.09598",
+  "basis": "abstract",
+  "en": {
+    "question": "How can remote sensing vision-language data capture scientific context across sensors, scales, places, and time?",
+    "method": "GAIA curates imagery and associated text from remote sensing sources, then generates multiple scientifically oriented captions with GPT-4o prompts. Its design balances geographic and temporal coverage while representing different sensing modalities and applications.",
+    "contribution": "Fine-tuning experiments with CLIP and BLIP2 report benefits for classification, retrieval, and captioning, illustrating how richer contextual descriptions can improve domain adaptation beyond metadata-only image annotations."
+  },
+  "zh": {
+    "question": "遥感图文数据如何同时表达跨传感器、尺度、地域和时间的科学语境？",
+    "method": "GAIA 从遥感来源整理图像及配套文本，再通过设计的 GPT-4o prompt 为图像生成多条科学导向描述，兼顾全球与时间分布，并覆盖不同模态和应用现象。",
+    "contribution": "CLIP 与 BLIP2 微调实验报告分类、检索和描述能力改善，展示丰富语境相比仅强调日期与地点的标注，对遥感视觉语言适配的价值。"
+  }
+}

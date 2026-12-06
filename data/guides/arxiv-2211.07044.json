@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2211.07044",
+  "basis": "abstract",
+  "en": {
+    "question": "What kind of unlabeled satellite corpus supports self-supervised representations beyond natural-image pretraining?",
+    "method": "SSL4EO-S12 assembles globally distributed Sentinel-1 and Sentinel-2 imagery across modalities and seasons. The study applies several self-supervised methods, including contrastive, self-distillation, and masked-reconstruction approaches, to this shared data resource.",
+    "contribution": "Downstream comparisons show results close to or above supervised alternatives and benefits over other pretraining datasets, establishing an openly reusable foundation for studying data and algorithm choices in Earth observation."
+  },
+  "zh": {
+    "question": "怎样的无标注卫星数据能支持超越自然图像预训练的 self-supervised 表示？",
+    "method": "SSL4EO-S12 汇集全球范围、多季节的 Sentinel-1 与 Sentinel-2 数据，提供多模态预训练语料，并在同一资源上评估对比学习、自蒸馏和 masked reconstruction 等多种方法。",
+    "contribution": "下游比较显示其结果接近或超过监督训练方案，并优于部分已有预训练数据；公开数据、代码和模型为研究 EO 数据选择与学习方法提供共同基础。"
+  }
+}

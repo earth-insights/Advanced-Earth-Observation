@@ -1,0 +1,15 @@
+{
+  "id": "paper-3598dc67b71ab2",
+  "basis": "abstract",
+  "en": {
+    "question": "How can satellite-conditioned generation keep neighboring ground views mutually consistent rather than synthesizing each view independently?",
+    "method": "The approach augments a frozen latent Diffusion model with satellite-guided denoising for scene layout and satellite-temporal denoising for camera motion. A large satellite-ground perspective dataset supports training and evaluation.",
+    "contribution": "Perceptual and temporal comparisons report realistic, coherent multiview outputs, connecting geographic scene conditioning with motion-aware generation for ground-view sequences derived from overhead observations."
+  },
+  "zh": {
+    "question": "卫星条件生成如何保持相邻地面视图一致，而不是逐张独立合成？",
+    "method": "方法在冻结 latent Diffusion 上加入卫星引导去噪与时间去噪模块，分别提供场景布局和相机运动条件，并构建大规模卫星地面视角配对数据。",
+    "contribution": "感知及时间指标比较报告多视图真实感与连贯性改善，将地理场景条件和运动建模结合，为从俯视观测生成连续地景提供方案。"
+  },
+  "editorialAbstract": "This work generates consistent ground-view sequences from satellite observations using a frozen latent Diffusion backbone. Separate conditioning modules supply overhead scene structure and camera-motion information, while a large paired dataset supports evaluation of perceptual realism and coherence between neighboring generated views."
+}

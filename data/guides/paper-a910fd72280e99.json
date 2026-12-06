@@ -1,0 +1,14 @@
+{
+  "id": "paper-a910fd72280e99",
+  "basis": "abstract",
+  "en": {
+    "question": "Can stable material and texture cues provide useful supervision without manually labeling satellite images?",
+    "method": "MATTER compares spatially aligned observations of unchanged regions across time, encouraging representations that remain consistent under illumination and viewpoint differences. Its learning bias connects surface appearance with downstream semantics.",
+    "contribution": "Experiments on change detection, classification, and segmentation report improved transfer and faster convergence, showing the value of domain-specific invariances in self-supervised pretraining."
+  },
+  "zh": {
+    "question": "稳定的材质与纹理线索能否为卫星影像提供无需人工标签的监督？",
+    "method": "MATTER 比较不变区域在不同时刻的空间对齐观测，学习对光照及视角差异保持一致的表示，把表面外观与下游语义联系起来。",
+    "contribution": "变化检测、分类和分割实验报告迁移效果及收敛速度改善，说明自监督预训练的约束应反映遥感特有的不变性，并服务具体任务。"
+  }
+}

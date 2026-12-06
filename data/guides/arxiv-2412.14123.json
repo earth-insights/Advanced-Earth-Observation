@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2412.14123",
+  "basis": "abstract",
+  "en": {
+    "question": "Can a single model learn from Earth observation datasets with different sensors, scales, and resolutions?",
+    "method": "AnySat combines a joint embedding predictive architecture with scale-adaptive spatial encoders. It jointly pretrains on the heterogeneous GeoPlex collection, then evaluates the shared representation through fine-tuning and probing on internal and external environmental tasks.",
+    "contribution": "The model reports strong results across land cover, vegetation, crop, change, and hazard-related settings. Its main contribution is a unified self-supervised approach that relaxes fixed input configurations and makes heterogeneous observations usable within one geospatial backbone."
+  },
+  "zh": {
+    "question": "单个模型能否共同学习传感器、尺度和分辨率均不一致的地球观测数据？",
+    "method": "AnySat 将 JEPA 与尺度自适应空间编码器结合，在异构 GeoPlex 数据集合上联合自监督训练，再通过 fine-tuning 和 probing 评估内部及外部环境任务的迁移表现。",
+    "contribution": "模型在土地覆盖、植被、作物、变化与灾害相关设置中报告了较强结果。其核心是放宽固定输入配置的约束，让异构观测能够在同一地理空间 backbone 中共同学习。"
+  }
+}

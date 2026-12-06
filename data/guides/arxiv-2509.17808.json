@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2509.17808",
+  "basis": "abstract",
+  "en": {
+    "question": "Can a model infer plausible neighboring satellite views from a central observation and a requested direction?",
+    "method": "The work defines remote sensing world modeling as direction-conditioned spatial extrapolation. RemoteBAGEL is fine-tuned for this task, while RSWISE evaluates generated adjacent tiles for visual quality and semantic instruction compliance across several scene types.",
+    "contribution": "Comparisons report gains over generative baselines, establishing a testable spatial extrapolation setting for remote sensing rather than equating realistic image generation alone with geographic reasoning."
+  },
+  "zh": {
+    "question": "模型能否根据中心遥感观测和方向指令，推断相邻区域的合理影像？",
+    "method": "研究将遥感 world modeling 定义为方向条件空间外推，微调 RemoteBAGEL 生成相邻图块，并用 RSWISE 在多类场景中联合评估视觉质量和语义指令遵循。",
+    "contribution": "与生成 baseline 的比较报告改善，为遥感空间外推建立可测试任务，使生成图像是否符合指定方位与场景语义成为明确的评估内容。"
+  }
+}

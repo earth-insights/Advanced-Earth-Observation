@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2604.21127",
+  "basis": "abstract",
+  "en": {
+    "question": "How can hyperspectral foundation models process dense atmospheric observations efficiently, including cloudy scenes?",
+    "method": "HyperFM combines attention within and across spectral groups with hybrid parameter decomposition to model spectral-spatial relationships at lower cost. The study also releases HyperFM250K using PACE observations containing both clear and cloudy conditions.",
+    "contribution": "Reported improvements on atmospheric cloud-property retrieval tasks support specialized spectral organization and efficient parameterization, broadening hyperspectral pretraining beyond cloud-free surface observations."
+  },
+  "zh": {
+    "question": "高光谱 Foundation Model 如何高效处理包含云场景的密集大气观测？",
+    "method": "HyperFM 结合光谱组内与组间注意力，以及混合参数分解，在控制成本的同时建模光谱—空间关系；HyperFM250K 则提供晴空和有云的 PACE 观测。",
+    "contribution": "云属性反演任务的结果支持专门的光谱组织与高效参数化，将高光谱预训练扩展到晴空地表之外的大气应用。"
+  }
+}

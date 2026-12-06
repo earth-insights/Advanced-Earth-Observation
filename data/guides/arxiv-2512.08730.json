@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2512.08730",
+  "basis": "abstract",
+  "en": {
+    "question": "How far can frozen SAM 3 support open-vocabulary segmentation and change analysis in remote sensing?",
+    "method": "SegEarth-OV3 fuses semantic-head and instance-head outputs, uses category presence scores to suppress absent classes, and verifies change jointly at instance and pixel levels. The pipeline requires no task training.",
+    "contribution": "Evaluations span 2D segmentation, change detection, and 3D segmentation datasets, revealing how SAM 3’s unified recognition and mask prediction can address dense targets and large geospatial vocabularies."
+  },
+  "zh": {
+    "question": "冻结的 SAM 3 能在多大范围内支持遥感 open-vocabulary 分割与变化分析？",
+    "method": "SegEarth-OV3 融合语义 head 与实例 head 的结果，利用 presence score 过滤场景中不存在的类别，并从实例和像素两个层面联合验证变化，整个流程无需任务训练。",
+    "contribution": "实验覆盖二维语义分割、变化检测与三维分割，探索 SAM 3 统一识别和 mask 预测能力对遥感密集目标及大类别词表的适用性。"
+  }
+}

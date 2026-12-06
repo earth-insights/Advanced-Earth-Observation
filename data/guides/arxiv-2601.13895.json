@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2601.13895",
+  "basis": "abstract",
+  "en": {
+    "question": "Can open-vocabulary change detection avoid the feature mismatch introduced by combining several unrelated pretrained models?",
+    "method": "OmniOVCD builds on SAM 3 alone. Its Synergistic Fusion to Instance Decoupling strategy first combines semantic, instance, and presence outputs into land-cover masks, then splits these masks into instances for comparison across dates.",
+    "contribution": "Experiments on LEVIR-CD, WHU-CD, S2Looking, and SECOND report leading results. The design aims to retain category recognition and cross-image instance consistency within a single promptable model for accurate change masks."
+  },
+  "zh": {
+    "question": "open-vocabulary 变化检测能否避免多个不同预训练模型组合造成的特征失配？",
+    "method": "OmniOVCD 仅依托 SAM 3，通过 Synergistic Fusion to Instance Decoupling 策略先融合语义、实例与存在性输出形成地物掩膜，再拆分为实例进行跨时相比较。",
+    "contribution": "LEVIR-CD、WHU-CD、S2Looking 和 SECOND 上的实验报告了领先结果，体现了在单个可提示模型内同时保持类别识别与跨影像实例一致性的价值。"
+  }
+}

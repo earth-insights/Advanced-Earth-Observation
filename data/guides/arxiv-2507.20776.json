@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2507.20776",
+  "basis": "abstract",
+  "en": {
+    "question": "How can one remote sensing instruction-following model reason across optical, SAR, infrared, satellite, and UAV observations?",
+    "method": "RingMo-Agent uses the RS-VL3M multimodal dataset, modality-separated embedding layers, and task-specific tokens. A token-based hidden-state decoding mechanism supports spatial tasks while reducing interference between heterogeneous sensing inputs.",
+    "contribution": "Experiments report benefits for both visual understanding and more demanding analytical tasks across platforms. The work expands remote sensing vision-language modeling from relatively homogeneous perception datasets toward a unified model for diverse modalities, acquisition viewpoints, and instruction-driven reasoning."
+  },
+  "zh": {
+    "question": "一个遥感指令模型如何跨光学、SAR、红外及卫星、无人机平台进行理解与推理？",
+    "method": "RingMo-Agent 结合 RS-VL3M 多模态数据、模态分离 Embedding 层和任务专用 token，并以基于 token 的隐状态解码支持空间任务，减少异构输入之间的干扰。",
+    "contribution": "实验报告模型兼顾视觉理解和更复杂分析任务，并能跨平台泛化。该工作将相对同质数据上的遥感 VLM 推进到面向多模态、多视角和指令驱动推理的统一模型。"
+  }
+}

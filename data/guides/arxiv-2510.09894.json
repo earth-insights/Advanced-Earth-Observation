@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2510.09894",
+  "basis": "abstract",
+  "en": {
+    "question": "How can physically oriented Earth embeddings become interpretable representations of human activity and urban function?",
+    "method": "AETHER aligns AlphaEarth embeddings with Points of Interest using cross-modal contrastive learning and within-modality multiscale consistency. This incorporates POI-derived functional semantics and connects the spatial representation to natural-language descriptions.",
+    "contribution": "Experiments in London and Singapore report improvements across urban analysis tasks and enable language-conditioned spatial retrieval. The work shows a lightweight route for enriching existing Earth observation embeddings with human-centered urban information rather than replacing their underlying physical representations."
+  },
+  "zh": {
+    "question": "主要编码物理环境的地球 Embeddings，如何表达人的活动与城市功能？",
+    "method": "AETHER 将 AlphaEarth Embeddings 与 POI 信息进行跨模态对比对齐，并引入模态内多尺度一致性，把城市功能语义融入空间表征，同时建立自然语言访问接口。",
+    "contribution": "伦敦与新加坡的实验报告多项城市分析任务受益，并支持语言条件空间检索。该框架以轻量方式丰富已有地球观测 Embeddings，而非重新训练一套替代其物理环境表征的模型。"
+  }
+}

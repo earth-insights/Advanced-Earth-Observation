@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2405.15587",
+  "basis": "abstract",
+  "en": {
+    "question": "How can users search a remote sensing archive with an example image plus a textual modification?",
+    "method": "The paper introduces composed image retrieval for overhead imagery and combines image-to-image similarity with text-to-image similarity using an existing VLM. No extra training is required to express changes in attributes or context.",
+    "contribution": "A dedicated benchmark tests color, density, shape, quantity, existence, and context edits, demonstrating a retrieval interface that describes the desired result relative to an example rather than from scratch."
+  },
+  "zh": {
+    "question": "用户如何通过示例图像加一段修改说明，检索遥感影像档案？",
+    "method": "该研究将 composed image retrieval 引入遥感，利用已有 VLM 融合图像间相似度与图文相似度，无需额外训练，即可表达相对于示例的属性或背景变化。",
+    "contribution": "配套 benchmark 覆盖颜色、密度、形状、数量、存在性和上下文修改，检验这种相对描述式检索，让用户不必从零完整描述期望影像。"
+  }
+}

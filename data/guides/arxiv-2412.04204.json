@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2412.04204",
+  "basis": "abstract",
+  "en": {
+    "question": "Do geospatial foundation models remain effective across diverse regions, sensors, resolutions, and annotation budgets?",
+    "method": "PANGAEA provides an extensible evaluation protocol spanning datasets, tasks, sensor modalities, spatial resolutions, and temporal settings. It compares public geospatial models with supervised baselines, including UNet and vanilla ViT, and examines limited-label scenarios.",
+    "contribution": "The study finds that foundation models do not consistently outperform supervised alternatives. By broadening geographic and technical coverage, PANGAEA makes transfer limitations visible and offers reproducible infrastructure for more representative comparisons of geospatial models."
+  },
+  "zh": {
+    "question": "地理空间 foundation models 在不同地区、传感器、分辨率和标注规模下是否仍然有效？",
+    "method": "PANGAEA 构建可扩展评测协议，覆盖多数据集、任务、模态、空间分辨率及时序设置，并将公开模型与 UNet、原始 ViT 等监督基线比较，考察少标注场景。",
+    "contribution": "研究发现 foundation models 并非始终优于监督模型。更广泛的地理和技术覆盖让迁移边界得以显现，也为后续研究提供了可复现、更加贴近多样地球观测条件的比较基础。"
+  }
+}

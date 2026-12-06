@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2507.19280",
+  "basis": "abstract",
+  "en": {
+    "question": "How can one remote sensing reasoning workflow address complex instructions across object, region, and pixel outputs without separate task-specific decoders?",
+    "method": "RemoteReasoner trains an MLLM with reinforcement learning to interpret instructions and localize targets. Task-transformation strategies convert its predictions into several granularities and output formats at inference, without additional task-specific fine-tuning.",
+    "contribution": "Experiments report leading multigranularity reasoning performance, including robust results on unseen tasks and out-of-distribution categories. The framework emphasizes autonomous inference paths and shared reasoning capabilities across different geospatial tasks."
+  },
+  "zh": {
+    "question": "如何让一个遥感推理流程理解复杂指令，并在无需专用解码器的情况下输出目标、区域和像素级结果？",
+    "method": "RemoteReasoner 通过强化学习训练 MLLM 解析指令和定位目标，再用任务转换策略在推理阶段生成不同粒度及格式的输出，无需针对各任务额外微调。",
+    "contribution": "实验报告了多粒度推理中的领先表现，并在未见任务与分布外类别上保持较强能力，强调自主推理路径与跨地理空间任务共享能力。"
+  }
+}

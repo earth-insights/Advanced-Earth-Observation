@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2406.12479",
+  "basis": "abstract",
+  "en": {
+    "question": "What instruction data helps general multimodal foundation models acquire detailed remote sensing understanding and higher-level reasoning?",
+    "method": "RS-GPT4V combines existing datasets with GPT-4V-generated instruction-following examples. Unified question-answer pairs cover tasks such as captioning and localization; hierarchical local-to-global descriptions capture attributes and spatial relationships, while multi-turn dialogues supply reasoning-oriented supervision.",
+    "contribution": "Fine-tuning results indicate improved fine-grained descriptions, positioning the dataset as an adaptation resource for general MLLMs rather than a collection limited to a single remote sensing task."
+  },
+  "zh": {
+    "question": "怎样的指令数据能够让通用 multimodal foundation model 获得细粒度遥感理解和高层推理能力？",
+    "method": "RS-GPT4V 结合已有数据与 GPT-4V 生成的指令问答，统一 captioning、定位等任务；通过局部到全局的分层描述编码属性和空间关系，并加入多轮问答作为推理监督。",
+    "contribution": "微调实验表明模型能够描述更细致的影像信息。该数据集为通用 MLLM 的遥感领域适配提供了多任务资源，而非仅服务单一解译任务。"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2601.16011",
+  "basis": "abstract",
+  "en": {
+    "question": "Can a single Earth observation checkpoint adapt its computational cost and feature resolution at inference time?",
+    "method": "THOR unifies Sentinel-1, Sentinel-2, and Sentinel-3 observations across their native resolutions. Randomizing patch sizes and image sizes during pretraining allows the same weights to operate with different patch configurations when deployed.",
+    "contribution": "The reported results are strong in varied downstream settings, including limited-label evaluation. The model’s distinguishing contribution is compute-adaptive feature generation, giving users a resolution-versus-cost choice without training a separate model for every input configuration."
+  },
+  "zh": {
+    "question": "同一个地球观测 checkpoint 能否在推理时调整计算开销与特征分辨率？",
+    "method": "THOR 在统一模型中处理 Sentinel-1、Sentinel-2 和 Sentinel-3 的原生分辨率观测，并在预训练时随机改变 patch 与输入尺寸，使同一组权重适配不同部署配置。",
+    "contribution": "研究报告模型在多种下游设置，尤其少标注场景中表现较强。其特点是计算自适应特征生成，让用户无需为每种输入配置重新训练模型，即可权衡空间细节与计算成本。"
+  }
+}

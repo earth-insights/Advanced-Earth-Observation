@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2608.16614",
+  "basis": "abstract",
+  "en": {
+    "question": "Do strong benchmark scores imply that geospatial foundation models provide trustworthy confidence estimates under distribution shift?",
+    "method": "The authors compare frozen encoders across classification and segmentation datasets, varying corruption and examining calibration alongside accuracy. They analyze representation changes with CKA and test uncertainty methods and confidence-based abstention.",
+    "contribution": "The results expose overconfidence under shift and show that common uncertainty remedies do not reliably remove it, arguing for evaluations spanning multiple conditions and reliability measures rather than accuracy-only rankings."
+  },
+  "zh": {
+    "question": "在干净测试集上精度较高的地理空间 Foundation Models，遇到分布偏移后是否仍能给出可信的置信度？",
+    "method": "作者对多个冻结编码器开展分类与分割评测，同时分析扰动强度、校准误差和表示变化，并检验温度缩放、ensemble 等不确定性方法及拒绝预测策略。",
+    "contribution": "结果揭示了分布偏移下的过度自信，常用补救措施也未能稳定解决问题；论文因此主张同时考察多种条件与可靠性指标，避免只凭平均精度排名。"
+  }
+}

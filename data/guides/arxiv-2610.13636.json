@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2610.13636",
+  "basis": "abstract",
+  "en": {
+    "question": "Does a model’s localized visual evidence actually support its remote sensing question-answering response?",
+    "method": "The Answer-Evidence Support Protocol applies evidence rules to existence, counting, and comparison questions. The authors also construct G-RSVQA with reference answers and complete related object annotations, then examine several grounded vision-language models.",
+    "contribution": "The evaluation exposes unsupported answers even when textual answers are correct. This separates answer-grounding consistency from answer accuracy or localization quality, giving researchers a more direct way to assess whether visual explanations justify the model’s own conclusions."
+  },
+  "zh": {
+    "question": "遥感视觉问答模型给出的定位证据，是否真正支持其文字答案？",
+    "method": "Answer-Evidence Support Protocol 针对存在性、计数和比较问题定义证据支持规则，并配套包含参考答案及完整相关目标标注的 G-RSVQA，测试多个带 grounding 的 VLM。",
+    "contribution": "评测发现即使答案正确，模型提供的视觉证据也可能无法支撑该答案。该方法将答案与证据的一致性从回答精度、定位质量中独立出来，便于更直接判断模型解释是否可信。"
+  }
+}

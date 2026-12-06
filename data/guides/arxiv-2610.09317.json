@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2610.09317",
+  "basis": "abstract",
+  "en": {
+    "question": "Should semantic understanding and sensor-specific reconstruction share the same token stream in SAR–optical pretraining?",
+    "method": "SAREO-FM separates modality tokens used for masked reconstruction from learnable semantic queries supervised by a pretrained vision model. Both streams interact inside a shared encoder, so semantics remain grounded in actual SAR and optical observations.",
+    "contribution": "The reported transfer results support this division of supervision for individual modalities and show additional benefits when complementary SAR and optical inputs are jointly available."
+  },
+  "zh": {
+    "question": "SAR—光学预训练中，语义理解与传感器重建是否应由同一 token 流承担？",
+    "method": "SAREO-FM 将用于遮蔽重建的模态 token，与接受预训练视觉模型监督的语义 query 分开，两者仍在共享编码器内交互，使语义获得真实观测支撑。",
+    "contribution": "迁移结果支持这种监督解耦方式；除单模态应用外，SAR 与光学联合输入还能利用互补观测进一步获益。"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2604.02160",
+  "basis": "abstract",
+  "en": {
+    "question": "How can training-free change detection compare a queried concept across dates when raw semantic responses are poorly calibrated?",
+    "method": "CoRegOVCD converts responses into competition-aware concept posteriors and measures their temporal discrepancy. Geometry-aware verification and regional consensus suppress unsupported signals and improve spatial continuity without explicit instance matching.",
+    "contribution": "Building and multiclass benchmarks report gains over earlier training-free approaches, presenting calibrated semantic differences as an alternative to directly subtracting unstable concept scores across observations."
+  },
+  "zh": {
+    "question": "原始语义响应跨时相不稳定时，training-free 方法如何比较用户指定概念的变化？",
+    "method": "CoRegOVCD 将响应校准为具有类别竞争意识的概念后验，再计算时相差异；通过几何结构验证与区域共识抑制缺乏支持的信号，增强空间连贯性，无需显式实例匹配。",
+    "contribution": "建筑及多类别 benchmark 报告相对已有 training-free 方法的提升，展示用校准后的语义差异构建查询特定变化证据的途径。"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2504.03254",
+  "basis": "abstract",
+  "en": {
+    "question": "How can VLMs acquire the specialized visual and physical knowledge needed to interpret SAR imagery through language?",
+    "method": "SARLANG-1M assembles over one million image-text pairs from more than 59 cities, covering varied resolutions, object categories, land covers, captions, and question-answering tasks. The study fine-tunes mainstream VLMs on this SAR-focused resource.",
+    "contribution": "Experiments report substantial interpretation gains and performance comparable to human experts within the evaluated setting. The benchmark supplies domain-specific supervision for flexible SAR interaction, addressing the mismatch between radar appearances and RGB-dominated VLM training."
+  },
+  "zh": {
+    "question": "VLM 如何获得通过语言解译 SAR 影像所需的专门视觉与物理知识？",
+    "method": "SARLANG-1M 汇集来自 59 个以上城市的百万级图文对，覆盖多种分辨率、目标类别、地表类型、描述和问答任务，并用于微调主流 VLM。",
+    "contribution": "实验报告了显著解译提升，在所评估设置下达到接近人类专家的表现。该资源为灵活 SAR 交互提供领域监督，缓解雷达外观与以 RGB 为主的模型训练之间的差距。"
+  }
+}

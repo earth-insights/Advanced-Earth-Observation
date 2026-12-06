@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2605.17949",
+  "basis": "abstract",
+  "en": {
+    "question": "Can remote sensing vision-language reasoning benefit from processing visual evidence and text within a native shared autoregressive sequence?",
+    "method": "SkyNative embeds image patches directly as visual tokens alongside text. Modality-specific projections, normalization, and feed-forward transformations retain their distinct characteristics, while shared causal self-attention enables interaction between visual context and language reasoning.",
+    "contribution": "Experiments report strong dense small-object perception, large-image understanding, reasoning, and robustness across HRRSD, RSHR reasoning, and OmniEarth, motivating native multimodal architectures for detailed spatial inference in remote sensing."
+  },
+  "zh": {
+    "question": "将视觉证据与文本放入原生共享的自回归序列，能否改善遥感视觉语言推理？",
+    "method": "SkyNative 用轻量 patch Embedding 直接生成视觉 token，与文本共同建模。不同模态使用专属投影、归一化及前馈变换，同时共享因果自注意力，使语言推理直接访问视觉上下文。",
+    "contribution": "在 HRRSD、RSHR reasoning 和 OmniEarth 上，实验报告了密集小目标感知、大图理解、推理及鲁棒性方面的较强表现，为精细空间分析提供架构探索。"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2311.07113",
+  "basis": "abstract",
+  "en": {
+    "question": "How can foundation-model pretraining exploit spectral remote sensing data rather than treating it as ordinary RGB imagery?",
+    "method": "SpectralGPT uses a three-dimensional generative pretrained Transformer to couple spatial and spectral information. Progressive training accommodates varied image sizes, resolutions, temporal sequences, and regions, while multiple reconstruction targets capture spectral ordering.",
+    "contribution": "The pretrained models improve the reported scene classification, semantic segmentation, and change detection tasks. The work emphasizes spectral structure and flexible data ingestion as ingredients for scaling reusable geoscience representations across heterogeneous observations."
+  },
+  "zh": {
+    "question": "Foundation-model 预训练如何真正利用遥感光谱信息，而非把影像当作普通 RGB 图像？",
+    "method": "SpectralGPT 采用三维生成式预训练 Transformer 耦合空间与光谱信息，以渐进训练适应不同尺寸、分辨率、时间序列和区域，并通过多目标重建学习光谱顺序结构。",
+    "contribution": "模型在所报告的场景分类、语义分割和变化检测任务上获得改善。研究强调，光谱结构建模与灵活的数据接入方式，是从异构遥感观测中学习可复用地学表征的重要条件。"
+  }
+}

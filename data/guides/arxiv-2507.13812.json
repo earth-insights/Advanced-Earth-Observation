@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2507.13812",
+  "basis": "abstract",
+  "en": {
+    "question": "Can one backbone serve multiple remote sensing modalities without the redundant parameters of separate encoders?",
+    "method": "SkySense V2 uses a shared Transformer with adaptive patch merging and learnable modality prompts to accommodate resolution differences and diversify features. A remote-sensing-oriented self-supervised objective and mixture-of-experts module further support multimodal learning.",
+    "contribution": "Across a broad task evaluation, the authors report improved generalization over SkySense, linking parameter sharing with adaptations tailored to complex remote sensing scenes."
+  },
+  "zh": {
+    "question": "能否用一个共享骨干处理多种遥感模态，减少独立编码器造成的参数冗余？",
+    "method": "SkySense V2 结合统一 Transformer、自适应 patch 合并和可学习模态提示，适应不同分辨率并丰富特征；同时采用遥感专用自监督策略和 MoE 模块。",
+    "contribution": "多任务评估报告其泛化优于 SkySense，说明共享参数与面向复杂遥感语义的专门设计可以共同发挥作用。"
+  }
+}

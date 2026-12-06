@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2508.11919",
+  "basis": "abstract",
+  "en": {
+    "question": "Can spectral and temporal information from a single satellite pixel support useful language-compatible representations?",
+    "method": "TimeSenCLIP aligns multispectral Sentinel-2 time series with geotagged ground-level imagery through cross-view temporal contrastive learning. It avoids textual annotation and prioritizes temporal and spectral signatures over the spatial context emphasized by high-resolution VLM architectures.",
+    "contribution": "The framework investigates a lightweight route to remote sensing time-series understanding, testing how far single-pixel observations can support varied tasks without depending on image captions or large spatial image patches."
+  },
+  "zh": {
+    "question": "单个卫星像素的光谱与时间变化，能否形成有用的语言兼容表示，而不依赖丰富空间上下文？",
+    "method": "TimeSenCLIP 通过跨视角时序对比学习，将 Sentinel-2 多光谱时间序列与带地理标签的地面影像对齐，不需要文本标注，并突出光谱与时序特征。",
+    "contribution": "该框架探索轻量级遥感 time-series VLM，考察单像素观测在多种任务中的信息潜力，为中分辨率影像提供区别于高分辨率空间主导模型的路线。"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2509.05895",
+  "basis": "abstract",
+  "en": {
+    "question": "How can bi-temporal captioning explicitly model temporal relationships while preserving a model’s single-image understanding?",
+    "method": "BTCChat adds a Change Extraction module to capture temporal features and spatial-semantic differences. Prompt Augmentation supplies contextual clues that direct attention toward relevant spatial details rather than relying on simple image-pair concatenation.",
+    "contribution": "Reported change-captioning and VQA results support explicit temporal feature modeling within a multitask MLLM, linking pairwise change interpretation with continued single-image analysis."
+  },
+  "zh": {
+    "question": "双时相描述如何显式建模时间关系，同时保持模型对单幅图像的理解能力？",
+    "method": "BTCChat 通过 Change Extraction 模块提取时序特征与空间语义变化，并用 Prompt Augmentation 加入上下文线索，引导模型关注相关细节，超越简单拼接影像对的处理方式。",
+    "contribution": "变化描述与 VQA 实验报告较强表现，支持在 MLLM 中专门建模双时相联系，同时继续提供单图解释能力。"
+  }
+}

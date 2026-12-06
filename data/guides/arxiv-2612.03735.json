@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2612.03735",
+  "basis": "abstract",
+  "en": {
+    "question": "How should benchmarks judge agents that work with live Earth observation resources and produce scientific outputs?",
+    "method": "PhiLiveBench combines human-validated tasks with an MCP tool ecosystem and single- or multi-agent execution. It scores outcomes according to answer type, using numerical checks, rubrics and artifact inspection, while evaluating tool and agent trajectories separately.",
+    "contribution": "The results show that plausible procedures, EO specialization and delegation do not automatically yield scientifically verifiable answers or successful cross-agent synthesis."
+  },
+  "zh": {
+    "question": "面对实时地球观测资源和科学产物，如何评估 Agent 的实际可靠性？",
+    "method": "PhiLiveBench 将人工核验任务与 MCP 工具生态结合，分别考察单 Agent 和多 Agent 执行；根据答案类型采用数值验证、评分标准和产物检查，同时独立评分执行轨迹。",
+    "contribution": "结果表明，合理的调用步骤、领域专门化或任务委派都不必然产生可核验答案，科学有效性需要单独检验。"
+  }
+}

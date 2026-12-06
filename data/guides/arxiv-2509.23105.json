@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2509.23105",
+  "basis": "abstract",
+  "en": {
+    "question": "How can interactive remote sensing models describe, classify, count, and locate changes within one framework?",
+    "method": "ChangeIMTI supplies multitask instructions for four complementary change-understanding tasks. ChangeVG combines a fine-grained spatial branch with a high-level semantic branch, using the resulting dual-granularity representations as auxiliary prompts during VLM instruction tuning.",
+    "contribution": "Experiments across all four tasks report advantages, including stronger change-caption quality than the cited Semantic-CC baseline. The work links spatial evidence and semantic summaries to richer interaction with bi-temporal imagery."
+  },
+  "zh": {
+    "question": "如何在统一交互框架中描述、分类、计数并定位遥感变化？",
+    "method": "ChangeIMTI 为四类互补变化理解任务提供指令数据；ChangeVG 采用细粒度空间分支与高层语义分支，将双粒度表示作为辅助 prompt，指导 VLM 指令微调。",
+    "contribution": "四类任务的实验均报告了优势，变化描述综合质量优于对照 Semantic-CC。研究说明空间证据与语义概括结合，有助于实现更丰富的双时相影像交互理解。"
+  }
+}

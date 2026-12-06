@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2507.16716",
+  "basis": "abstract",
+  "en": {
+    "question": "Can better generated captions improve remote sensing VLMs more efficiently than simply enlarging noisy image-text datasets?",
+    "method": "MpGI first produces detailed descriptions from several perspectives with MLLMs, then uses an LLM to integrate them. The resulting HQRS-IT-210K corpus trains contrastive HQRS-CLIP and generative RS-CoCa models.",
+    "contribution": "The reported downstream and captioning gains emphasize data quality and complementary descriptions, providing a practical route to stronger discriminative and generative models with more economical training data."
+  },
+  "zh": {
+    "question": "相比不断增加低质量图文数据，更好的自动描述能否更高效地增强遥感 VLM？",
+    "method": "MpGI 先用 MLLM 从不同视角生成详细描述，再由 LLM 整合，构建 HQRS-IT-210K，并据此训练对比式 HQRS-CLIP 和生成式 RS-CoCa。",
+    "contribution": "下游与描述生成结果强调了数据质量和互补视角的价值，为以更经济的训练数据同时改进判别与生成模型提供流程。"
+  }
+}

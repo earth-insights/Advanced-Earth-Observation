@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2512.05025",
+  "basis": "abstract",
+  "en": {
+    "question": "Can users choose the spatial detail of a multimodal Earth observation representation at inference time?",
+    "method": "RAMEN treats modality and spatial-temporal resolution as explicit inputs and makes output spatial resolution controllable. One shared Transformer learns through masked reconstruction across heterogeneous sources instead of requiring sensor-specific encoders.",
+    "contribution": "The reported transfer to known and unseen sensor configurations supports adjustable representations that let users trade spatial precision against computational expense within a common latent space."
+  },
+  "zh": {
+    "question": "用户能否在推理时直接选择多模态地球观测表征的空间精细程度？",
+    "method": "RAMEN 将模态、空间和时间分辨率作为显式输入，并把输出空间分辨率设为可控参数；统一 Transformer 通过异构数据的遮蔽重建学习共享特征。",
+    "contribution": "已知与未见传感器配置的迁移结果支持可调分辨率表征，使用户能够在同一潜在空间内权衡空间精度与计算成本。"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "id": "paper-07109a8be862d8",
+  "basis": "abstract",
+  "en": {
+    "question": "How can users invoke several remote sensing models through an ordinary image-and-language request?",
+    "method": "Remote Sensing ChatGPT uses an LLM to interpret intent, plan subtasks, call visual models iteratively, and assemble responses. Designed visual cues communicate image information to the language-based planner.",
+    "contribution": "Examples demonstrate varied interpretation workflows and extensibility through additional specialist models, presenting tool orchestration as a way to make remote sensing analysis more accessible without requiring users to specify each technical operation."
+  },
+  "zh": {
+    "question": "用户如何通过图像和自然语言请求，调用多种遥感模型完成分析？",
+    "method": "Remote Sensing ChatGPT 用 LLM 理解意图、规划子任务、迭代调用视觉模型并组织答复，再通过设计的视觉线索将图像信息传入语言规划过程。",
+    "contribution": "示例展示多类解释流程及接入新模型的扩展方式，以工具编排降低用户逐步指定技术操作的需求，探索更易使用的遥感交互接口。"
+  }
+}

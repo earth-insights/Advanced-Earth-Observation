@@ -1,0 +1,15 @@
+{
+  "id": "paper-49ce2ccfed3df0",
+  "basis": "abstract",
+  "en": {
+    "question": "Can remote sensing VQA reason about object relationships rather than only recognizing their categories and locations?",
+    "method": "EarthVQA combines imagery, semantic masks, and planning-oriented questions. SOBA uses segmentation-derived object cues, object-guided attention, and bidirectional relational modeling, with a numerical difference loss supporting counting.",
+    "contribution": "Reported comparisons show gains in question answering, establishing paired data and modeling resources for object-centric judgments, counts, and more comprehensive urban and rural analysis."
+  },
+  "zh": {
+    "question": "遥感 VQA 能否理解对象关系，而不仅识别类别和位置？",
+    "method": "EarthVQA 结合影像、语义 mask 与城乡治理问题；SOBA 利用分割对象线索、对象引导 attention 和双向关系建模，并以数值差异损失改进计数。",
+    "contribution": "实验报告问答性能提升，提供对象中心判断、数量统计与综合分析的数据和方法，推动地球视觉从地物提取进一步走向复杂关系推理。"
+  },
+  "editorialAbstract": "EarthVQA introduces an object-centered dataset and SOBA framework for relational remote sensing questions. Segmentation cues and cross-object attention support reasoning, while a counting-specific loss addresses numerical answers, enabling evaluation of richer geographic analysis than category recognition alone."
+}

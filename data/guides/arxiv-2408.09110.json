@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2408.09110",
+  "basis": "abstract",
+  "en": {
+    "question": "How can open-vocabulary object detection move beyond natural-image training to locate new concepts in remote sensing scenes?",
+    "method": "The Locate Anything on Earth task is supported by LAE-1M, assembled through collection, automatic annotation, and unification of multiple datasets. LAE-DINO adds dynamic vocabulary construction during training and visually guided text-prompt learning to improve semantic features.",
+    "contribution": "Experiments on DIOR, DOTAv2.0, and the new LAE-80C benchmark demonstrate benefits from both the expanded training corpus and model design, providing infrastructure for broader-category remote sensing detection."
+  },
+  "zh": {
+    "question": "如何让主要依靠自然影像训练的 open-vocabulary 检测器，在遥感场景中定位新的目标概念？",
+    "method": "Locate Anything on Earth 通过采集、自动标注和整合多个数据集构建 LAE-1M；LAE-DINO 使用训练时动态词表和视觉引导文本 prompt 学习，增强语义表示。",
+    "contribution": "DIOR、DOTAv2.0 及新建 LAE-80C 上的实验展示了大规模训练数据与模型设计各自的收益，为覆盖更广类别的遥感目标检测提供数据和方法基础。"
+  }
+}

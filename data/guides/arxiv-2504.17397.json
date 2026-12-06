@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2504.17397",
+  "basis": "abstract",
+  "en": {
+    "question": "When can parameter-efficient adaptation replace full fine-tuning of large geospatial foundation models?",
+    "method": "The study compares PEFT techniques across model architectures and EO datasets, examining accuracy, unseen-region generalization, training time, and memory. Additional experiments assess decoder design and metadata use, and the evaluated methods are integrated into TerraTorch.",
+    "contribution": "The results show that PEFT can match or surpass full adaptation in the tested settings while reducing resource requirements, offering practical guidance for accessible and scalable foundation-model deployment."
+  },
+  "zh": {
+    "question": "大型地理空间 Foundation Models 在什么条件下可以用 PEFT 替代全参数 fine-tuning？",
+    "method": "研究跨模型架构与 EO 数据集比较 PEFT，联合考察精度、未见地区泛化、训练时间和内存，并分析 decoder 与 metadata 的配置影响，将相关方法集成进 TerraTorch。",
+    "contribution": "结果表明，在所测试场景中 PEFT 可以达到或超过全参数适配效果，同时降低资源需求，为更易获得、可扩展的 Foundation Model 应用提供了实践依据。"
+  }
+}

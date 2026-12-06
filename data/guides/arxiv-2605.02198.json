@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2605.02198",
+  "basis": "abstract",
+  "en": {
+    "question": "How can Diffusion-based remote sensing superresolution retain perceptual quality under tight compute budgets?",
+    "method": "SlimDiffSR builds an uncertainty-guided single-step teacher, prunes redundant components, and introduces efficient operations for frequency detail, directional structure, and global aggregation. Distribution matching transfers teacher features to the smaller student.",
+    "contribution": "Benchmark comparisons report a favorable speed-quality tradeoff, showing how remote sensing structure and distillation can reduce generation cost while preserving useful reconstruction behavior relative to lightweight alternatives."
+  },
+  "zh": {
+    "question": "计算预算有限时，Diffusion 遥感超分辨率如何兼顾速度与感知质量？",
+    "method": "SlimDiffSR 先以不确定性感知 timestep 构建单步 teacher，再裁剪冗余模块，并针对频率细节、方向结构和全局联系设计轻量运算，借助分布匹配将特征蒸馏给 student。",
+    "contribution": "benchmark 比较报告较好的速度与质量平衡，说明遥感结构先验与 distillation 可以共同降低生成成本，同时保持有用的重建能力。"
+  }
+}

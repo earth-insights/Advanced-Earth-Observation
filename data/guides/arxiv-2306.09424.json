@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2306.09424",
+  "basis": "abstract",
+  "en": {
+    "question": "How can self-supervised pretraining make deep-learning representations more accessible across the long Landsat observation record?",
+    "method": "SSL4EO-L supplies five million Landsat image patches spanning multiple sensors and product levels. The study also refreshes cloud-detection datasets, adds benchmarks for earlier sensors, and trains Landsat foundation models evaluated on semantic segmentation tasks.",
+    "contribution": "Datasets and weights are distributed through TorchGeo, supporting reproducible transfer learning where labels are scarce. The work broadens foundation-model resources beyond commonly studied satellite platforms to the decades-long Landsat archive."
+  },
+  "zh": {
+    "question": "如何通过自监督预训练，让深度表示更广泛地用于长期 Landsat 观测记录？",
+    "method": "SSL4EO-L 提供覆盖多个传感器和产品级别的五百万个 Landsat 图块，同时更新云检测数据、补充早期传感器基准，并训练 foundation model 在语义分割任务中评估。",
+    "contribution": "数据与权重通过 TorchGeo 分发，支持标注稀缺场景下可复现的迁移学习，将地球观测 foundation model 资源扩展到具有数十年历史的 Landsat 档案。"
+  }
+}

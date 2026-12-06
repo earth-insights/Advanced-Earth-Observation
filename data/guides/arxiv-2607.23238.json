@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2607.23238",
+  "basis": "abstract",
+  "en": {
+    "question": "What reconstruction target yields SAR representations that are both stable to speckle and useful across spatial scales?",
+    "method": "SARATR-X-v2 combines fixed structural extractors with different receptive fields, ranging from local aggregation to directional region contrast. Learnable weights merge these operators into a common supervision signal for masked image modeling.",
+    "contribution": "The authors report strong transfer across classification, detection, and segmentation, together with reduced sensitivity of supervision to synthetic speckle. The work frames physical stability and semantic scale coverage as complementary requirements for designing SAR pretraining targets rather than simply reconstructing pixels."
+  },
+  "zh": {
+    "question": "怎样的重建目标既能抵抗 SAR speckle，又能覆盖下游任务需要的不同空间尺度？",
+    "method": "SARATR-X-v2 组合多种感受野的固定结构提取器，从局部聚合到方向性区域对比，再通过可学习权重融合为 masked image modeling 的统一监督信号。",
+    "contribution": "作者报告分类、检测和分割迁移表现较强，监督目标对模拟 speckle 的敏感性也降低。研究将物理稳定性与语义尺度覆盖视为互补要求，为超越像素重建的 SAR 预训练目标设计提供依据。"
+  }
+}

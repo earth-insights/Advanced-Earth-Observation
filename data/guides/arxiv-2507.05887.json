@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2507.05887",
+  "basis": "abstract",
+  "en": {
+    "question": "How can remote sensing VLMs retain small-object and pixel-level detail without processing every high-resolution region equally?",
+    "method": "GeoMag adjusts its attention scope according to prompt semantics. Task-driven multigranularity resolution adjustment reduces detail in irrelevant regions, while prompt-guided semantic cropping strengthens representations of important areas, suppressing background redundancy and reducing computation.",
+    "contribution": "Comparisons across ten benchmarks report strong pixel-level parsing alongside competitive image- and region-level performance, suggesting that task-dependent visual allocation can reconcile fine detail with efficient high-resolution interpretation."
+  },
+  "zh": {
+    "question": "遥感 VLM 如何保留小目标与像素细节，又避免对高分辨率影像所有区域投入相同计算？",
+    "method": "GeoMag 根据 prompt 语义动态调整关注范围：任务驱动的多粒度分辨率调节降低无关区域细节，语义引导裁剪强化相关区域，从而压缩背景冗余与处理开销。",
+    "contribution": "作者在十个 benchmark 上报告其像素级解析表现较强，同时保持图像和区域级任务的竞争力，说明按任务分配视觉分辨率有助于兼顾精细理解与效率。"
+  }
+}

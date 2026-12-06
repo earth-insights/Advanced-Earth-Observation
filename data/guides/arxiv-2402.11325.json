@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2402.11325",
+  "basis": "abstract",
+  "en": {
+    "question": "How can natural-language descriptions make globally distributed Sentinel-2 imagery easier to interpret and useful for vision-language pretraining?",
+    "method": "ChatEarthNet combines Sentinel-2 images with ESA WorldCover semantic labels to construct detailed prompts for ChatGPT-generated captions. Manual inspection and correction improve the resulting image-text pairs, with separate collections generated using ChatGPT-3.5 and GPT-4V.",
+    "contribution": "The globally distributed dataset provides detailed land-cover descriptions for training geospatial vision-language foundation models and evaluating large VLMs, while helping connect non-expert questions with the complex information contained in satellite observations."
+  },
+  "zh": {
+    "question": "如何用自然语言描述帮助理解全球 Sentinel-2 影像，并支持视觉语言预训练？",
+    "method": "ChatEarthNet 将 Sentinel-2 影像与 ESA WorldCover 语义标签结合，构造详细 prompt 生成 ChatGPT 描述，再经人工检查和修正提高质量，分别提供 ChatGPT-3.5 与 GPT-4V 生成的数据。",
+    "contribution": "全球分布的图文对包含细致地表描述，可用于地理空间视觉语言 foundation model 训练及大型 VLM 评估，也为非专业用户理解卫星观测提供语言桥梁。"
+  }
+}

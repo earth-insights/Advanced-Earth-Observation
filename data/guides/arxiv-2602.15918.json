@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2602.15918",
+  "basis": "abstract",
+  "en": {
+    "question": "How well do multimodal LLMs reason about metric geometry and topology in georeferenced Earth imagery?",
+    "method": "EarthSpatialBench expands beyond bounding-box grounding to include polylines, polygons, distance and direction reasoning, and systematic topological relationships. Its questions range from individual objects and object pairs to aggregate groups, with references provided as text, overlays, or explicit coordinates.",
+    "contribution": "Experiments on open and proprietary models expose spatial-reasoning limitations and provide a broader evaluation basis for geospatial interactions requiring both visual interpretation and geometric computation."
+  },
+  "zh": {
+    "question": "面对带地理参照的地球影像，多模态 LLM 能否同时理解视觉内容、定量几何与拓扑关系？",
+    "method": "EarthSpatialBench 超越单纯的 bounding-box Grounding，加入折线、多边形、距离方向推理和系统拓扑关系；问题覆盖单目标、目标对及组合群体，并支持文本、可视覆盖和坐标引用。",
+    "contribution": "对开放及闭源模型的实验揭示了空间推理短板，为需要结合视觉辨认与几何计算的地理空间系统提供了更完整的评价基础。"
+  }
+}

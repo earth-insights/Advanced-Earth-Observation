@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2507.07527",
+  "basis": "abstract",
+  "en": {
+    "question": "How can a multimodal foundation model be specialized efficiently for tasks that use only a subset of its sensing modalities?",
+    "method": "MAPEX pretrains modality experts through modality-conditioned token routing. At adaptation time, modality-aware pruning retains the experts relevant to the task's inputs and removes the others, reducing the burden of fine-tuning and deployment.",
+    "contribution": "The reported comparisons show competitive performance across remote sensing datasets while offering a practical bridge between broadly pretrained models and narrower operational sensor requirements."
+  },
+  "zh": {
+    "question": "多模态 Foundation Model 如何高效适配只使用部分传感器模态的下游任务？",
+    "method": "MAPEX 在预训练阶段通过模态条件化 token 路由形成专门化专家，下游再按所需模态剪枝，仅保留相关专家，从而降低微调与部署负担。",
+    "contribution": "多数据集比较报告了具有竞争力的表现，使大规模多模态预训练能力能够更经济地服务于输入范围较窄的实际遥感任务。"
+  }
+}

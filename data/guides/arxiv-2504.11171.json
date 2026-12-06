@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2504.11171",
+  "basis": "abstract",
+  "en": {
+    "question": "How can Earth observation models combine multimodal understanding with flexible generation between different data types?",
+    "method": "TerraMind pretrains on multiple geospatial modalities using early fusion at both token and pixel scales. Its Thinking-in-Modalities procedure generates additional modality data during fine-tuning or inference to enrich the information available for prediction.",
+    "contribution": "The reported results support zero-shot and few-shot use as well as strong performance on PANGAEA. The work connects fine spatial detail with cross-modal context and releases an open generative foundation-model framework for Earth observation."
+  },
+  "zh": {
+    "question": "地球观测模型如何同时具备多模态理解与不同数据类型之间的灵活生成能力？",
+    "method": "TerraMind 在多个地理空间模态上进行 token 与像素双尺度 early fusion 预训练；Thinking-in-Modalities 则在适配或推理时生成额外模态，为预测补充信息。",
+    "contribution": "所报告结果支持 zero-shot、few-shot 应用及 PANGAEA 上的较强表现。该工作将精细空间细节与跨模态上下文联系起来，并开放生成式地球观测 foundation-model 资源。"
+  }
+}

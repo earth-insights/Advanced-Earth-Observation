@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2505.11822",
+  "basis": "abstract",
+  "en": {
+    "question": "How can drone-to-satellite localization separate stable place content from appearance changes caused by viewpoint?",
+    "method": "CVD models cross-view features as jointly influenced by content and viewpoint, then explicitly disentangles those factors. An independence constraint reduces mutual information within each view, while cross-view reconstruction recombines paired factors to preserve their intended semantics.",
+    "contribution": "The authors report robust gains across localization benchmarks, viewpoints, and altitudes, presenting a plug-in representation module that improves matching and can reduce inference latency in existing pipelines."
+  },
+  "zh": {
+    "question": "无人机到卫星定位如何分离稳定地点内容与视角变化引起的外观差异？",
+    "method": "CVD 将跨视角特征视为内容和视角共同作用的表征，并显式解耦两者：通过独立性约束降低同视角因素间互信息，再交叉组合配对因素进行重建，以保持各自语义。",
+    "contribution": "作者在多种定位 benchmark、视角及高度设置中报告了稳健改善；该模块可接入现有流程，并在提升跨视角匹配的同时降低推理时延。"
+  }
+}

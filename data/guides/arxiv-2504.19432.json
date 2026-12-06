@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2504.19432",
+  "basis": "abstract",
+  "en": {
+    "question": "Can one generative framework translate both ways between satellite imagery and maps while retaining geographic structure?",
+    "method": "EarthMapper uses coordinate embeddings and geo-conditioned multiscale autoregression, reinforced by semantic infusion for feature consistency. Adaptive key-point guidance balances precision and diversity during inference, and CNSatMap provides aligned training and evaluation pairs.",
+    "contribution": "Experiments assess realism, semantic agreement, and structural fidelity, alongside zero-shot generation tasks, demonstrating a shared approach to geographic abstraction and visually detailed satellite synthesis."
+  },
+  "zh": {
+    "question": "同一生成框架能否双向转换卫星影像与地图，并保持地理结构？",
+    "method": "EarthMapper 结合坐标 Embedding 与地理条件多尺度 autoregression，通过 semantic infusion 保持特征一致，并在推理时以自适应关键点指导平衡精度与多样性；CNSatMap 提供配对数据。",
+    "contribution": "实验评估真实感、语义一致性及结构保真，并探索 zero-shot 生成任务，检验地图抽象与卫星细节合成能否在统一框架中协作。"
+  }
+}

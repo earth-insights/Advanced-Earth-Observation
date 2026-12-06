@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2504.09203",
+  "basis": "abstract",
+  "en": {
+    "question": "How can SAM’s spatial features improve open-vocabulary segmentation under remote sensing orientation and scale changes?",
+    "method": "AerOSeg builds image-text correlations from rotated inputs and domain prompts, refines them with SAM-guided spatial processing, and uses semantic back-projection to propagate useful information. A multiscale attention-aware decoder generates the final masks.",
+    "contribution": "Tests on three remote sensing benchmarks report improved open-vocabulary performance, connecting prompt-based category recognition with SAM’s spatial representations rather than relying on either component alone."
+  },
+  "zh": {
+    "question": "SAM 的空间特征如何帮助 open-vocabulary 分割适应遥感方向和尺度变化？",
+    "method": "AerOSeg 从旋转输入与领域 prompt 计算图文相关特征，以 SAM 特征引导空间细化，并借助语义反投影模块及损失传递语义信息，最终通过多尺度 attention decoder 生成 mask。",
+    "contribution": "三个遥感 benchmark 的实验报告性能改善，检验图文类别关联与 SAM 空间表示的结合对未见类别分割的价值。"
+  }
+}

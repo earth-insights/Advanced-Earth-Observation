@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2509.14104",
+  "basis": "abstract",
+  "en": {
+    "question": "Can remote sensing foundation models reduce both computational cost and redundant pretraining data without sacrificing useful transfer?",
+    "method": "CSMoE extends a cross-sensor masked autoencoder with Soft Mixture-of-Experts, combining modality-specific processing with shared representations. A thematic-climatic sampling strategy selects a smaller training corpus while retaining geographic and environmental diversity.",
+    "contribution": "Classification, segmentation, and retrieval results remain competitive with compared foundation models at lower computational demand, showing that expert routing and diversity-preserving data selection address complementary sources of pretraining inefficiency."
+  },
+  "zh": {
+    "question": "遥感 Foundation Models 能否同时降低模型计算和训练数据冗余，而不明显损害迁移能力？",
+    "method": "CSMoE 为跨传感器 Masked Autoencoder 引入 Soft Mixture-of-Experts，兼顾模态专属处理与共享表示；主题—气候描述驱动采样则在缩减数据时保留地理与环境多样性。",
+    "contribution": "分类、分割和检索结果在较低计算需求下保持竞争力，表明 Expert 路由与保持多样性的数据筛选，可以分别缓解模型和数据两方面的低效。"
+  }
+}

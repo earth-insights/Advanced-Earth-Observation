@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2402.01188",
+  "basis": "abstract",
+  "en": {
+    "question": "Can SAM become a general change detector without retraining on paired temporal annotations?",
+    "method": "AnyChange introduces bi-temporal latent matching, using similarities within and between images in SAM’s feature space to identify changed segments. A point-query mechanism additionally focuses detection on an object of interest.",
+    "contribution": "Zero-shot experiments test unseen change types and distributions, while sparse point supervision supports object-centric use. The work shows that temporal comparison can be added by exploiting structure already present in segmentation foundation-model features."
+  },
+  "zh": {
+    "question": "SAM 能否无需双时相标注训练，就获得通用变化检测能力？",
+    "method": "AnyChange 通过 bitemporal latent matching 利用 SAM 特征空间中图像内部及图像之间的语义相似性，识别发生改变的分割区域；点查询机制进一步支持以目标为中心的变化分析。",
+    "contribution": "实验覆盖未见变化类型和数据分布，并探索稀疏点提示的使用，说明分割 foundation model 已有的表示结构可用于 training-free 时间比较。"
+  }
+}

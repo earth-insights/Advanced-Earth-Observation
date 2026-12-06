@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2311.15153",
+  "basis": "abstract",
+  "en": {
+    "question": "Which self-supervised targets suit SAR recognition when speckle noise and small objects undermine generic reconstruction signals?",
+    "method": "SAR-JEPA predicts multi-scale SAR gradient representations of hidden context from locally masked image patches. This couples a joint-Embedding predictive architecture with domain-specific target features and mask design, explicitly accommodating SAR texture and target-size characteristics.",
+    "contribution": "Vehicle, ship, and aircraft recognition experiments report stronger performance than compared self-supervised alternatives, indicating that physically relevant prediction targets can improve the use of growing unlabeled SAR collections."
+  },
+  "zh": {
+    "question": "SAR 中的斑点噪声与小目标会削弱通用学习信号，什么 self-supervised 预测目标更适合目标识别？",
+    "method": "SAR-JEPA 采用 Joint-Embedding Predictive Architecture，从局部 masked patch 预测未见区域的多尺度 SAR 梯度表示，将领域特征、局部掩膜与多尺度设计结合起来。",
+    "contribution": "车辆、船舶和飞机识别实验报告了相对比较 SSL 方法的优势，说明选择符合 SAR 特性的预测目标，有助于更有效地利用大规模无标注数据。"
+  }
+}

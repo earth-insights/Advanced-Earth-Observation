@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2311.15826",
+  "basis": "abstract",
+  "en": {
+    "question": "How can a remote sensing conversational model answer both whole-image and region-specific questions with explicit spatial grounding?",
+    "method": "GeoChat builds domain-specific instruction data from existing remote sensing datasets and supports region inputs alongside scene-level dialogue. Its responses can reference object coordinates, enabling captioning, question answering and referring detection within a common conversation interface.",
+    "contribution": "The reported zero-shot evaluations support combining holistic interpretation with localized evidence, addressing high-resolution imagery's small objects and large scale variations."
+  },
+  "zh": {
+    "question": "遥感对话模型如何同时回答整图与区域问题，并给出明确空间 Grounding？",
+    "method": "GeoChat 从已有遥感数据构建领域指令，支持场景级对话和区域输入，回答中可引用对象坐标，在统一交互界面内开展描述、问答与指代表达检测。",
+    "contribution": "zero-shot 评估支持整体解译与局部证据的结合，回应高分辨率影像中小目标众多、尺度变化显著的特点。"
+  }
+}

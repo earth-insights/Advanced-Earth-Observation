@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2612.03331",
+  "basis": "abstract",
+  "en": {
+    "question": "How do downstream models use geospatial embeddings, rather than merely what information those embeddings contain?",
+    "method": "Geospatial Concept Attribution projects expected-gradient explanations onto named concept directions learned from labeled covariates. Greedy selection and symmetric orthonormalization produce compact additive contributions while retaining an explicit residual for unexplained attribution.",
+    "contribution": "The method yields location-level explanations, regional summaries, and groups sharing similar attribution patterns. Across the reported models and targets, a small concept set captures much attribution variation, making predictions interpretable through familiar surface properties instead of opaque embedding dimensions."
+  },
+  "zh": {
+    "question": "下游模型究竟如何使用地理空间 Embeddings，而不仅是其中包含哪些信息？",
+    "method": "Geospatial Concept Attribution 将 expected gradients 投影到由标注地理变量学习的命名概念方向，通过贪心选择和对称正交化形成紧凑、可加的贡献，并显式保留未解释残差。",
+    "contribution": "方法支持单位置解释、区域汇总和相似归因模式分组。所报告实验中少量概念覆盖较多归因变化，使预测可以用熟悉的地表属性解释，而不只面对缺乏物理意义的向量维度。"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2603.02080",
+  "basis": "abstract",
+  "en": {
+    "question": "How should dense Earth embeddings be pooled when labels describe an entire patch or region rather than individual pixels?",
+    "method": "The study builds EuroSAT-Embed from fixed AlphaEarth, OlmoEarth and TESSERA products, then compares training-free and fitted aggregation strategies under random and geographic splits. It contrasts mean pooling with richer distributional statistics and covariance features.",
+    "contribution": "Reported gains show that within-region variation matters for spatial generalization, making pooling an important downstream design choice even when the underlying encoder cannot be changed."
+  },
+  "zh": {
+    "question": "标签对应整幅 patch 或区域时，应如何汇聚像素级 Earth Embeddings？",
+    "method": "研究基于 AlphaEarth、OlmoEarth 和 TESSERA 构建 EuroSAT-Embed，在随机及地理划分下比较均值、分布统计、协方差等免训练或拟合式汇聚。",
+    "contribution": "结果显示区域内部差异有助于空间泛化；即便底层编码器固定，pooling 仍是影响下游表现的重要设计选择。"
+  }
+}

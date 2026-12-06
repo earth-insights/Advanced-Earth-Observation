@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2603.08063",
+  "basis": "abstract",
+  "en": {
+    "question": "Can an LVLM improve UAV geolocalization by reasoning jointly about candidate satellite views rather than comparing independent embeddings alone?",
+    "method": "SkyLink is a plug-in reranking framework that models visual-semantic relationships between UAV queries and satellite candidates. Its relational-aware loss uses soft labels so that near-positive pairs receive more nuanced supervision, improving training stability and discrimination.",
+    "contribution": "The authors report ranking gains across multiple retrieval backbones and benchmarks, suggesting that explicit inter-view relational modeling can complement the initial feature-based search stage."
+  },
+  "zh": {
+    "question": "LVLM 能否通过联合理解 UAV 与卫星候选的关系，改善仅依赖独立 Embedding 的地理定位？",
+    "method": "SkyLink 是可插拔 reranking 框架，利用 LVLM 建模跨视角视觉语义关系；relational-aware loss 采用软标签，对接近正确位置的图像对提供更细致监督，改善训练稳定性与区分能力。",
+    "contribution": "作者在多个检索 backbone 和 benchmark 上报告排序提升，说明显式跨视角关系建模能够补充初始特征检索，提高复杂场景中的定位候选排序质量。"
+  }
+}

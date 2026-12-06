@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2401.09712",
+  "basis": "abstract",
+  "en": {
+    "question": "Can instruction tuning unify remote sensing captioning, grounding, and dialogue without adding a different encoder for every task?",
+    "method": "SkyEyeGPT aligns remote sensing visual features with a language-model decoder and trains on a curated instruction-following corpus containing single-task and multi-task conversations. Two-stage tuning develops instruction following and multi-turn interaction at different spatial granularities.",
+    "contribution": "Experiments on image- and region-level benchmarks report strong performance, suggesting that careful instruction data and a simple shared alignment architecture can support varied open-ended remote sensing tasks."
+  },
+  "zh": {
+    "question": "不为每项任务增加专用 encoder，instruction tuning 能否统一遥感 caption、Grounding 与对话？",
+    "method": "SkyEyeGPT 将遥感视觉特征投影到语言 decoder，利用包含单任务及多任务对话的指令语料训练，再通过两阶段 tuning 加强不同空间粒度的指令遵循和多轮交互。",
+    "contribution": "图像与区域级 benchmark 的结果显示，精心整理的指令数据和简洁共享对齐架构，可以共同支持多种开放式遥感视觉语言任务。"
+  }
+}

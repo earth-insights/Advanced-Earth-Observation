@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2507.16535",
+  "basis": "abstract",
+  "en": {
+    "question": "How can generative models create 3D Earth scenes at geographic scales without prohibitive geometry and texture costs?",
+    "method": "EarthCrafter pairs Aerial-Earth3D's curated multiview scenes with separate sparse latent representations for geometry and textured Gaussian splats. Condition-aware flow-matching models generate these factors independently from semantic inputs, imagery, or no explicit condition.",
+    "contribution": "The authors report improvements in very large-scale generation and demonstrate applications from guided urban layouts to terrain synthesis, emphasizing data diversity and decoupled compression as complementary scaling mechanisms."
+  },
+  "zh": {
+    "question": "如何在避免几何与纹理计算成本失控的前提下，生成地理尺度的三维地球场景？",
+    "method": "EarthCrafter 基于 Aerial-Earth3D 多视角场景，将几何与带纹理 Gaussian splats 分别压缩到稀疏 latent space，再以 condition-aware flow matching 根据语义、图像或无条件输入独立建模。",
+    "contribution": "作者报告其在超大尺度生成上具有优势，并展示城市布局与地形合成应用，强调丰富地形数据和解耦压缩共同支持三维生成扩展。"
+  }
+}

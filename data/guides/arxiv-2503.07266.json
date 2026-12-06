@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2503.07266",
+  "basis": "abstract",
+  "en": {
+    "question": "How can SAM2 understand textual descriptions and receive effective dense prompts for remote sensing referring segmentation?",
+    "method": "RS2-SAM2 jointly encodes images and text to form aligned Embeddings and multimodal class tokens. Bidirectional hierarchical fusion adapts SAM2 features to remote sensing, while a mask-prompt generator converts visual features and class tokens into pseudo-mask guidance.",
+    "contribution": "Experiments on several referring-segmentation benchmarks report leading performance, showing how feature alignment and generated dense prompts can bridge general segmentation capabilities with language-specified targets in overhead imagery."
+  },
+  "zh": {
+    "question": "如何让 SAM2 理解遥感文本描述，并获得适合指代分割的稠密 prompt？",
+    "method": "RS2-SAM2 联合编码图像和文本，生成对齐 Embedding 与多模态类别 token；双向层次融合完成遥感特征适配，掩膜 prompt 生成器再将视觉特征和类别 token 转换为伪掩膜指导。",
+    "contribution": "多个指代分割基准报告了领先表现，说明特征对齐与稠密 prompt 生成能够连接通用分割能力和俯视影像中由语言指定的目标。"
+  }
+}

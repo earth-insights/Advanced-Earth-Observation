@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2602.23678",
+  "basis": "abstract",
+  "en": {
+    "question": "How can researchers obtain comparable remote sensing embeddings despite inconsistent model interfaces and input requirements?",
+    "method": "The rs-embed Python library offers a region-centered interface for requesting representations from supported models at chosen locations and time ranges. Batch processing extends this common access pattern to larger-scale generation and evaluation.",
+    "contribution": "The library addresses the engineering cost of using and benchmarking heterogeneous model releases, making representation access more consistent without prescribing a new foundation-model architecture."
+  },
+  "zh": {
+    "question": "模型接口和输入规范各异时，研究者如何便捷获取可比较的遥感 Embedding？",
+    "method": "rs-embed 提供以兴趣区域为中心的 Python 接口，按位置和时间范围调用受支持模型，并通过批处理扩展到大规模特征生成与评估。",
+    "contribution": "这一工具主要降低不同模型发布形式带来的工程成本，使表征访问与基准比较更加一致，而非提出新的 Foundation Model 架构。"
+  }
+}

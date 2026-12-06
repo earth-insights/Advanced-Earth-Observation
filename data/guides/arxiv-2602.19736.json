@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2602.19736",
+  "basis": "abstract",
+  "en": {
+    "question": "How can Diffusion super-resolution process arbitrarily large remote sensing scenes without seams or loss of generated detail?",
+    "method": "InfScene-SR corrects the noise-variance erosion caused by averaging overlapping stochastic denoising tiles. Spatially-Decoupled Variance Correction expresses fusion as independent tile-local contributions accumulated in one pass, enabling parallel execution across GPUs without per-step global normalization.",
+    "contribution": "On aerial-image super-resolution, the authors report simultaneous sharpness, seam continuity, and observation faithfulness, with downstream vegetation-segmentation results illustrating the practical value of preserving scene-wide consistency."
+  },
+  "zh": {
+    "question": "Diffusion 超分辨率如何处理任意大小遥感场景，同时避免拼接缝和细节模糊？",
+    "method": "InfScene-SR 针对重叠图块随机去噪时的平均融合会削弱噪声方差这一问题，提出 Spatially-Decoupled Variance Correction，将融合改写为独立图块贡献的一次累积，支持多 GPU 并行。",
+    "contribution": "作者在航拍超分辨率中报告清晰度、接缝连续性和观测忠实度的兼顾，并通过下游植被分割展示整景一致性的实际价值。"
+  }
+}

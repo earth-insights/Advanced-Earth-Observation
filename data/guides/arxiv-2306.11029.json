@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2306.11029",
+  "basis": "abstract",
+  "en": {
+    "question": "How can remote sensing models gain language-aligned representations that support retrieval and zero-shot use?",
+    "method": "RemoteCLIP converts heterogeneous detection and segmentation annotations into captions and adds UAV imagery to scale image-text training. Contrastive language-image learning then aligns visual features with semantic text embeddings across several model sizes.",
+    "contribution": "The authors report broad improvements across classification, retrieval and counting tasks, demonstrating the value of repurposing existing labels to train language-capable remote sensing representations."
+  },
+  "zh": {
+    "question": "如何让遥感模型获得可用于检索和 zero-shot 任务的语言对齐表征？",
+    "method": "RemoteCLIP 将检测框和分割等异构标注转换为描述文本，并加入无人机影像扩充图文预训练，以对比语言—图像学习对齐视觉特征和文本语义。",
+    "contribution": "分类、检索与计数等评估报告了广泛收益，说明重新利用已有标注能够有效支持具备语言能力的遥感模型训练。"
+  }
+}

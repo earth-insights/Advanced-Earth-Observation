@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2508.01731",
+  "basis": "abstract",
+  "en": {
+    "question": "Can pretrained optical foundation models generalize to diverse spectral imagery without extensive new spectral pretraining?",
+    "method": "SpectralX first combines masked reconstruction, a spatial-spectral Hyper Tokenizer, and attribute-oriented adapter experts. A second segmentation stage adds an attribute-refining adapter that uses higher-level representations to query useful lower-level features.",
+    "contribution": "The parameter-efficient adaptation targets new regions and seasons, showing how task-relevant spectral attributes can be extracted through staged training while retaining an existing remote sensing backbone."
+  },
+  "zh": {
+    "question": "已有光学 foundation model 能否通过轻量适配处理多种光谱影像，而无需大规模重新预训练？",
+    "method": "SpectralX 第一阶段结合 masked reconstruction、空间光谱 Hyper Tokenizer 与属性导向 adapter 专家；第二阶段面向语义分割加入属性细化 adapter，以高层表示查询有用的低层特征。",
+    "contribution": "该两阶段参数高效方案面向新区域和新季节的泛化，探索复用遥感 backbone 并按任务选择光谱属性的适配路径。"
+  }
+}

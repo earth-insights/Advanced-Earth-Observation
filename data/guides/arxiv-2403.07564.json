@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2403.07564",
+  "basis": "abstract",
+  "en": {
+    "question": "Can building extraction and building-change detection share a foundation model that generalizes across remote sensing scenes?",
+    "method": "RSBuilding combines pretrained visual knowledge, multilevel feature sampling, and a task-prompted cross-attention decoder to integrate spatial and temporal evidence. Federated training accommodates datasets with missing task annotations, allowing complementary supervision across the two tasks.",
+    "contribution": "Trained on up to 245,000 images, the model handles both tasks and reports robust zero-shot generalization. The study shows how joint representation and heterogeneous supervision can improve reusable building understanding."
+  },
+  "zh": {
+    "question": "建筑提取与建筑变化检测能否共享一个可跨遥感场景泛化的 foundation model？",
+    "method": "RSBuilding 结合预训练视觉知识、多层特征采样和任务 prompt 引导的跨注意力解码器，整合时空证据；联邦式训练处理部分任务标注缺失的数据，使两类监督相互补充。",
+    "contribution": "模型使用最多 24.5 万幅影像训练，可同时完成两项任务并报告较强 zero-shot 泛化，展示了统一表示及异构监督对通用建筑理解的作用。"
+  }
+}

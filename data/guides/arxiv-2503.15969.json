@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2503.15969",
+  "basis": "abstract",
+  "en": {
+    "question": "What is gained by training Earth observation vision-language models on multispectral data instead of limiting inputs to visible bands?",
+    "method": "Llama3-MS-CLIP uses contrastive pretraining with Sentinel-2 image-caption pairs. A scalable caption pipeline combines an MLLM with Overture Maps information and expert validation, enabling evaluation of multispectral zero-shot classification and retrieval.",
+    "contribution": "The reported improvements over RGB-based alternatives demonstrate that additional spectral channels can contribute meaningful language-aligned information rather than merely increasing input dimensionality."
+  },
+  "zh": {
+    "question": "地球观测 VLM 使用多光谱数据，而非只看可见光波段，能带来什么收益？",
+    "method": "Llama3-MS-CLIP 在 Sentinel-2 图文数据上开展对比预训练；可扩展描述流程结合 MLLM、Overture Maps 信息和专家验证，并评估多光谱 zero-shot 分类与检索。",
+    "contribution": "相较 RGB 方法的报告收益说明，额外光谱通道可以提供有价值的语言对齐信息，而不只是增加输入维度。"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2401.16822",
+  "basis": "abstract",
+  "en": {
+    "question": "How can one multimodal language model interpret imagery from several remote sensing sensor types and tasks?",
+    "method": "EarthGPT combines enhanced visual perception, cross-modal mutual comprehension, and unified instruction tuning. Its MMRS-1M collection reorganizes diverse existing remote sensing datasets into optical, SAR, and infrared image-text instructions.",
+    "contribution": "Experiments report strong performance across multiple interpretation tasks relative to specialist models and other MLLMs. The work provides a unified instruction-learning route for multisensor remote sensing, connecting domain data organization with open-set reasoning rather than maintaining separate models for each sensor."
+  },
+  "zh": {
+    "question": "单个多模态语言模型如何统一理解多种遥感传感器和任务？",
+    "method": "EarthGPT 结合增强视觉感知、跨模态相互理解及统一 instruction tuning，并将已有多种遥感数据整理为 MMRS-1M，覆盖光学、SAR 和红外图文指令。",
+    "contribution": "实验报告模型在多类解译任务中优于所比较的专用模型与 MLLM。其价值是以统一指令学习连接多传感器领域数据和 open-set 推理，减少为不同输入分别维护专用模型的需求。"
+  }
+}

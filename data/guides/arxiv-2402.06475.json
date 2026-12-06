@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2402.06475",
+  "basis": "abstract",
+  "en": {
+    "question": "How can large pretrained language models support both remote sensing image descriptions and retrieval from natural-language queries?",
+    "method": "RS-CapRet connects a remote-sensing-adapted contrastive image encoder to a large decoder language model through trainable linear layers. Training combines existing captioning datasets while keeping the major pretrained components frozen.",
+    "contribution": "The method achieves competitive or leading captioning and retrieval results. Qualitative examples also show interleaved image-text dialogue, suggesting an accessible way for non-experts to query Earth observation imagery using shared visual-language representations."
+  },
+  "zh": {
+    "question": "如何利用大规模预训练语言模型，同时实现遥感影像描述与自然语言检索？",
+    "method": "RS-CapRet 通过可训练线性层，连接经过遥感对比学习适配的影像编码器与大型语言解码器；训练整合已有描述数据集，并冻结主要预训练模块。",
+    "contribution": "方法在描述生成和检索任务中取得有竞争力或领先的结果。定性示例还展示了交错图文对话，为非专业用户以自然语言查询地球观测影像提供了途径。"
+  }
+}

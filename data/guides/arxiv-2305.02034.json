@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2305.02034",
+  "basis": "abstract",
+  "en": {
+    "question": "Can existing detection annotations and SAM efficiently supply pixel-level data for remote sensing pretraining?",
+    "method": "SAMRS converts remote sensing object detection datasets into a large segmentation resource through a SAM-based annotation pipeline. It retains object category, location, and instance information to support multiple downstream task formulations.",
+    "contribution": "Dataset analysis and preliminary pretraining experiments show the value of task-aligned segmentation data before fine-tuning, offering a scalable approach to expanding pixel supervision when manual remote sensing annotation is costly."
+  },
+  "zh": {
+    "question": "已有检测标注和 SAM 能否高效补充遥感预训练所需的像素级数据？",
+    "method": "SAMRS 以 SAM 为核心，将遥感目标检测数据转换成大规模分割资源，同时保留类别、位置和实例信息，支持语义分割、实例分割与检测等任务。",
+    "contribution": "数据分析和初步预训练实验展示任务相关分割数据在微调前的价值，为人工像素标注成本较高的遥感场景提供可扩展的数据构建途径。"
+  }
+}

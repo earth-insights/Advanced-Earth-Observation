@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2605.10576",
+  "basis": "abstract",
+  "en": {
+    "question": "Can VLMs diagnose physical degradations in remote sensing images instead of producing fluent but weakly grounded quality descriptions?",
+    "method": "SenseBench builds a physics-informed taxonomy of remote sensing degradation and evaluates complementary perception and diagnostic-description tasks. Its instances cover both reference-based and no-reference settings, allowing visual recognition of artifacts to be distinguished from verbal explanations.",
+    "contribution": "The study identifies biased natural-image priors, failures with combined distortions, and mismatches between fluent descriptions and actual perception, motivating diagnostic evaluation beyond scalar image-quality scores."
+  },
+  "zh": {
+    "question": "VLM 能否真正识别遥感影像的物理退化，而不是生成流畅却缺乏视觉依据的质量描述？",
+    "method": "SenseBench 依据成像物理建立退化层次分类，同时设计客观感知与主观诊断描述两类评测，涵盖有参考及无参考情形，将识别影像缺陷与解释缺陷的能力分开考察。",
+    "contribution": "实验揭示自然图像先验偏差、多重失真下的失效，以及语言流畅度与感知准确性之间的错位，推动评价超越单一图像质量分数。"
+  }
+}

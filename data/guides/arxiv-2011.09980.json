@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2011.09980",
+  "basis": "abstract",
+  "en": {
+    "question": "Can the spatial and temporal structure of geolocated imagery improve self-supervised representation learning?",
+    "method": "The method treats observations of the same location at different times as positive contrastive pairs and uses geographic coordinates to define additional pretext learning. Evaluation covers classification, detection and segmentation, with further transfer to geotagged natural images.",
+    "contribution": "The reported results narrow the contrastive-versus-supervised performance gap and demonstrate that geographic metadata can act as useful training supervision."
+  },
+  "zh": {
+    "question": "地理定位影像的时空结构，能否为自监督表征学习提供更有效的信号？",
+    "method": "方法将同一地点不同时刻的观测构造成对比正样本，并利用地理位置设计辅助预训练任务；实验覆盖分类、检测和分割，也扩展到带地理标记的自然图像。",
+    "contribution": "结果表明，地理元数据可转化为有用监督，缩小对比学习与监督学习的差距，而非仅作为影像的附属信息。"
+  }
+}

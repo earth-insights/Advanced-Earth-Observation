@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2510.19579",
+  "basis": "abstract",
+  "en": {
+    "question": "How can training with multiple sensor modalities improve a model that will receive only one modality at deployment?",
+    "method": "The proposed co-learning framework combines contrastive learning with modality-discriminative objectives, organizing representations into information shared across sensors and information specific to each modality. It is designed to avoid fixing a single downstream task or a particular inference-time sensor in advance.",
+    "contribution": "Classification and regression experiments report consistent benefits when training modalities become unavailable at inference, supporting collaborative training for flexible single-modality EO deployment."
+  },
+  "zh": {
+    "question": "训练阶段能够获取多种传感器数据，但部署时只有一种模态，怎样仍然利用跨模态协作提升预测？",
+    "method": "该 co-learning 框架结合对比学习和模态判别目标，把内部表示组织为模态共享与模态专属信息，设计上不限定某一个下游任务或固定的推理传感器。",
+    "contribution": "分类与回归实验表明，多模态训练能够持续改善单模态推理表现，为现实中传感器可用性变化较大的 EO 应用提供了灵活的训练方案。"
+  }
+}

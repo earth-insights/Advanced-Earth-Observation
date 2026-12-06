@@ -1,0 +1,15 @@
+{
+  "id": "doi-3db37dad425991",
+  "basis": "project-description",
+  "en": {
+    "question": "How can a CLIP-style foundation model connect SAR imagery with natural-language descriptions for flexible cross-modal use?",
+    "method": "The official SARCLIP project describes contrastive language-image pretraining specialized for SAR. It provides a SAR image-caption dataset, pretrained weights, and scripts for text-conditioned classification, cross-modal retrieval, and image-text inference, including configurable class names and prompt templates.",
+    "contribution": "These released resources support experimentation with language-guided SAR interpretation and reuse of a shared image-text representation. Configurable text templates and runnable workflows offer a practical entry point for exploring classification and retrieval without designing a separate output head for every requested category."
+  },
+  "zh": {
+    "question": "CLIP 式 foundation model 如何连接 SAR 影像与自然语言描述，支持灵活跨模态应用？",
+    "method": "SARCLIP 官方项目介绍了面向 SAR 的图文对比预训练，并提供影像描述数据集、预训练权重及分类、跨模态检索和图文推理脚本，支持配置类别名与 prompt 模板。",
+    "contribution": "这些资源支持语言引导 SAR 解译及共享图文表示的复用。可配置文本模板与可运行流程，为探索分类和检索提供实践入口，无需为每种查询类别分别设计专用输出头。"
+  },
+  "editorialAbstract": "SARCLIP brings contrastive image-language modeling to SAR imagery, with public project resources for zero-shot classification, cross-modal retrieval, and image-text inference. Its documentation provides pretrained weights, a caption dataset, and runnable workflows for exploring language-guided radar image interpretation."
+}

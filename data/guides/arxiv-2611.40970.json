@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2611.40970",
+  "basis": "abstract",
+  "en": {
+    "question": "How can an Earth observation VLM gain real value from multispectral bands while retaining dense visual capabilities?",
+    "method": "LEO aligns a multispectral backbone with DINOv3, reuses the frozen dino-txt text encoder, and adapts vision-side class projection heads using image-text pairs. An optional land-cover patch objective adds dense semantic guidance.",
+    "contribution": "Classification and open-vocabulary segmentation evaluations report benefits over RGB-only inputs and competing multispectral models, emphasizing spectral information that remains useful beyond global image classification."
+  },
+  "zh": {
+    "question": "地球观测 VLM 如何真正利用额外光谱波段，同时保持稠密视觉理解能力？",
+    "method": "LEO 将多光谱 backbone 与 DINOv3 对齐，复用冻结的 dino-txt 文本 encoder，再用多光谱图文对适配视觉侧类别投影头；可选的土地覆盖 patch loss 进一步加入稠密语义指导。",
+    "contribution": "zero-shot 分类和 open-vocabulary 分割实验比较多光谱、RGB 及现有模型，报告额外波段的实际收益，并检验分类适配后稠密任务能力的保留。"
+  }
+}

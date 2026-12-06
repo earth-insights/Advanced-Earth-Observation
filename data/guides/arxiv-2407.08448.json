@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2407.08448",
+  "basis": "abstract",
+  "en": {
+    "question": "How can satellite time-series encoders produce comparable features despite irregular and unaligned observation schedules?",
+    "method": "ALISE uses a flexible query mechanism to project spatio-spectral-temporal observations into a shared learned temporal space. A multi-view self-supervised setup combines instance discrimination with masked autoencoding, preserving relevant variation while aligning the latent representation.",
+    "contribution": "Crop segmentation, land-cover segmentation, and unsupervised crop-change experiments suggest that this alignment improves linear-probing performance relative to earlier self-supervised time-series methods, addressing an important obstacle in operational satellite analysis."
+  },
+  "zh": {
+    "question": "卫星时间序列的采样不规则且彼此不同步，encoder 怎样仍然输出可以相互比较的表示？",
+    "method": "ALISE 通过灵活的 query 机制，把空间、光谱和时间信息投影到共同的学习型时间空间，再以多视角框架联合实例区分与 Masked Autoencoding。",
+    "contribution": "作物分割、土地覆盖分割及无监督作物变化检测结果表明，对齐表示有利于 linear probing，回应了真实卫星业务中观测时间不齐的关键问题。"
+  }
+}

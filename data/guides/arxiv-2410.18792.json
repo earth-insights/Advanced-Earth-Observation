@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2410.18792",
+  "basis": "abstract",
+  "en": {
+    "question": "How can LLMs generate coherent geospatial analysis programs when spatial constraints and unfamiliar library calls create frequent errors?",
+    "method": "GeoAgent integrates code execution, static analysis and retrieval-augmented generation within Monte Carlo tree search. A dedicated benchmark spans data acquisition, analysis and visualization, including both single- and multi-turn interactions.",
+    "contribution": "The reported improvements in function use and task completion support structured search and feedback rather than relying exclusively on the model's memorized knowledge of geospatial programming."
+  },
+  "zh": {
+    "question": "面对空间约束和不熟悉的库函数，LLM 如何生成连贯可靠的地理分析程序？",
+    "method": "GeoAgent 在 Monte Carlo tree search 中整合代码解释器、静态分析和 RAG，并以包含数据获取、分析、可视化及多轮交互的专门基准进行评估。",
+    "contribution": "函数调用和任务完成结果支持结构化搜索与执行反馈，说明复杂地理编程不能仅依赖 LLM 记忆中的库知识。"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2503.07588",
+  "basis": "abstract",
+  "en": {
+    "question": "How can an LVLM inspect very large remote sensing images without losing small details or processing every image tile?",
+    "method": "A text-aware Region Focus Module identifies relevant locations within a Dynamic Image Pyramid. Its outputs guide coarse-to-fine tile selection and visual token pruning. The authors also construct LRS-VQA with diverse questions and images reaching 27,328 pixels along one dimension.",
+    "contribution": "Across four datasets, the approach reports better accuracy than existing high-resolution strategies under matched training data, alongside improved efficiency relative to other token-reduction methods."
+  },
+  "zh": {
+    "question": "如何让 LVLM 理解大幅遥感影像，同时保留细节并控制处理所有图块带来的开销？",
+    "method": "方法在 Dynamic Image Pyramid 中利用文本感知的 Region Focus Module 定位关键区域，再引导由粗到细的图块选择与视觉 token 剪枝；同时构建包含多类问题及超大影像的 LRS-VQA。",
+    "contribution": "在四个数据集上，该方法在相同训练数据条件下优于已有高分辨率策略，并相较其他 token 压缩方法展现更好的效率。"
+  }
+}

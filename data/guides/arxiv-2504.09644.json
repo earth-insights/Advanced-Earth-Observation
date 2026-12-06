@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2504.09644",
+  "basis": "abstract",
+  "en": {
+    "question": "How can remote sensing systems segment targets described implicitly through spatial context, domain knowledge, or user intent?",
+    "method": "The work defines geospatial pixel reasoning and builds EarthReason with manually annotated masks and implicit questions. SegEarth-R1 combines a hierarchical visual encoder, an LLM, and a mask generator, using visual-token compression and description-to-multiscale feature projection for large imagery.",
+    "contribution": "Reported reasoning and referring-segmentation results show the value of connecting language interpretation directly to pixel masks when explicit category or object descriptions are insufficient."
+  },
+  "zh": {
+    "question": "当用户通过空间背景、领域知识或隐含意图描述目标时，遥感系统如何定位对应像素？",
+    "method": "研究定义 geospatial pixel reasoning，并构建含人工 mask 与隐式问答的 EarthReason。SegEarth-R1 联合分层视觉编码器、LLM 与 mask generator，通过视觉 token 压缩及描述到多尺度特征的投影处理大型影像。",
+    "contribution": "作者在推理分割和指代分割中报告了较强结果，说明语言理解与像素预测的直接连接有助于处理不明确给出类别的查询。"
+  }
+}

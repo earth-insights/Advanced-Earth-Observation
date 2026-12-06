@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2508.10104",
+  "basis": "abstract",
+  "en": {
+    "question": "How can self-supervised visual representations scale while preserving useful dense features over long training?",
+    "method": "DINOv3 combines large-scale data and model preparation with Gram anchoring to prevent dense-feature degradation. Further post-training adjustments address resolution flexibility, model size, and text alignment, producing a family of general visual encoders.",
+    "contribution": "The report describes strong transfer across diverse vision settings without task-specific fine-tuning, including natural and aerial imagery. Its contribution is a scalable self-supervised recipe and reusable model suite rather than a remote-sensing-only architecture."
+  },
+  "zh": {
+    "question": "自监督视觉模型如何扩大规模，同时避免长期训练使密集特征退化？",
+    "method": "DINOv3 结合数据与模型规模扩展，引入 Gram anchoring 稳定密集特征，并通过训练后的调整增强分辨率适应性、模型规模选择及文本对齐能力，形成一组通用视觉编码器。",
+    "contribution": "技术报告展示了自然图像与航拍等多类场景中的迁移能力。其贡献在于可扩展的自监督训练方法及可复用模型系列，而非只针对遥感设计的专用架构。"
+  }
+}

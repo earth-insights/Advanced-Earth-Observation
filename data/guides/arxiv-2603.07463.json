@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2603.07463",
+  "basis": "abstract",
+  "en": {
+    "question": "Can spectral knowledge make masked multispectral pretraining focus on semantically informative regions?",
+    "method": "SIGMAE uses spectral indices as priors for dynamic token masking. Its curriculum-style strategy scores patches by semantic richness and internal heterogeneity, progressively adjusting training difficulty instead of masking every patch with equal probability.",
+    "contribution": "The reported evaluations show improvements across classification, segmentation, extraction, and change detection, including limited-label settings. The method connects domain spectral indices with representation learning, aiming to reduce redundant computation while strengthening spatial-spectral structure in the learned features."
+  },
+  "zh": {
+    "question": "光谱知识能否让多光谱掩膜预训练更关注语义信息丰富的区域？",
+    "method": "SIGMAE 将光谱指数作为动态 token masking 的先验，依据 patch 的语义丰富度与内部异质性进行 curriculum 式选择，逐步调整训练难度，而非对所有位置等概率遮挡。",
+    "contribution": "所报告评测覆盖分类、分割、目标提取和变化检测，并包含少标注设置。该方法把领域光谱指标与表征学习连接起来，在减少冗余计算的同时强化特征中的空间—光谱结构。"
+  }
+}

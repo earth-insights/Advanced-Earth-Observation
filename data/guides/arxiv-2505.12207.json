@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2505.12207",
+  "basis": "abstract",
+  "en": {
+    "question": "How well do current multimodal models understand the varied objects, spatial relations, and reasoning demands of agricultural imagery?",
+    "method": "AgroMind combines multiple agricultural data sources into questions spanning spatial perception, object understanding, scene understanding, and reasoning. Its evaluation design includes crop identification, health monitoring, and environmental interpretation.",
+    "contribution": "Testing open and closed models reveals uneven agricultural competence, particularly for spatial reasoning and fine-grained recognition. The benchmark provides a structured basis for diagnosing domain knowledge and perception gaps."
+  },
+  "zh": {
+    "question": "现有 LMM 能否理解农业遥感中的目标、空间关系及需要领域知识的推理问题？",
+    "method": "AgroMind 将多个农业数据源统一处理并完善标注，围绕空间感知、目标理解、场景理解和场景推理组织任务，涵盖作物识别、健康监测与环境分析等问题。",
+    "contribution": "对开源及闭源模型的评估揭示能力分布不均，空间推理和细粒度识别尤为突出；该 benchmark 为分析农业领域知识与视觉理解的不足建立统一参照。"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2506.19656",
+  "basis": "abstract",
+  "en": {
+    "question": "Can mature video codecs reduce the storage burden of multichannel Earth-system data without harming downstream learning?",
+    "method": "xarrayvideo encodes spatial-temporal datasets as videos through ffmpeg, exploiting redundancy across space, time, and spectral channels. The study evaluates compression fidelity and redistributes selected datasets in a machine-learning-ready format.",
+    "contribution": "Experiments on satellite and climate data show large size reductions with retained reconstruction quality, while tested forecasting and segmentation tasks show no performance loss, linking storage efficiency to practical scientific usability."
+  },
+  "zh": {
+    "question": "成熟的视频 codec 能否压缩多通道地球系统数据，同时保持下游学习效果？",
+    "method": "xarrayvideo 通过 ffmpeg 将时空数据编码为视频，利用空间、时间及光谱冗余，并评估压缩保真度，将部分数据重新发布为便于机器学习使用的格式。",
+    "contribution": "卫星与气候数据实验显示显著存储缩减，所测试的反射率预测和土地覆盖分割未出现性能损失，将压缩质量与科研任务中的实际可用性联系起来。"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2508.12409",
+  "basis": "abstract",
+  "en": {
+    "question": "Can semi-supervised segmentation become a scalable pretraining strategy for remote sensing foundation models?",
+    "method": "S5 selects unlabeled Earth observation data using entropy filtering and diversity expansion to construct RS4P-1M. It scales semi-supervised segmentation into S4 pretraining, then uses a Mixture-of-Experts approach for parameter-efficient adaptation across multiple datasets.",
+    "contribution": "The authors report improved land-cover segmentation and object detection, with strong results across their evaluated benchmarks. The framework connects abundant unlabeled imagery with dense prediction pretraining and provides an alternative route to scaling remote sensing representations."
+  },
+  "zh": {
+    "question": "半监督分割能否扩展为遥感 foundation models 的预训练范式？",
+    "method": "S5 通过熵过滤与多样性扩展筛选无标注地球观测数据，构建 RS4P-1M，并把半监督分割扩展为 S4 pretraining，随后利用 Mixture-of-Experts 在多个数据集上进行参数高效适配。",
+    "contribution": "作者报告土地覆盖分割和目标检测均得到改善。该框架将丰富的无标注影像与密集预测预训练连接起来，提供了扩大遥感表征学习规模的另一条路径。"
+  }
+}

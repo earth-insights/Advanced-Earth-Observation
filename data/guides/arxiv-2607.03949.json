@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2607.03949",
+  "basis": "abstract",
+  "en": {
+    "question": "How should a fixed compute budget be allocated when scaling pixel-wise Earth observation foundation models?",
+    "method": "TESSERA v2 conducts controlled scaling experiments within one Barlow Twins family, then trains large teachers and distills them into compact students. Matryoshka embeddings allow downstream users to select shorter prefixes for reduced storage.",
+    "contribution": "The study finds that pretraining loss is a weak model-selection signal and recommends scaling encoder and data together while keeping the projector fixed. It couples this training guidance with compact, flexible embedding products for practical large-area deployment."
+  },
+  "zh": {
+    "question": "像素级地球观测 foundation models 扩展时，有限计算预算应如何分配？",
+    "method": "TESSERA v2 在固定 Barlow Twins 模型家族内开展受控规模实验，训练大型 teacher 并蒸馏为紧凑 student，再以 Matryoshka Embeddings 支持截取较短向量前缀、减少存储。",
+    "contribution": "研究发现预训练损失不能可靠预测下游表现，建议编码器与数据共同扩展而固定 projector。该工作同时提供规模选择依据与更轻量、灵活的 Embedding 部署方式。"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2603.29271",
+  "basis": "abstract",
+  "en": {
+    "question": "Why should open-vocabulary remote sensing segmentation reason jointly over image regions instead of predicting each patch independently?",
+    "method": "ConInfer models semantic dependencies between spatial units and incorporates global contextual cues during training-free inference. Its joint prediction mechanism uses the spatial and semantic correlations present in large remote sensing scenes.",
+    "contribution": "Experiments report improved segmentation and object extraction over independent VLM-based baselines, highlighting inference-time context as a complement to feature enhancement and visual-language alignment."
+  },
+  "zh": {
+    "question": "为什么遥感 open-vocabulary 分割需要联合分析多个区域，而不是独立预测每个 patch？",
+    "method": "ConInfer 在 training-free 推理中显式建模空间单元之间的语义依赖，并引入全局上下文，使各区域预测利用大幅遥感场景固有的空间与语义关联。",
+    "contribution": "多个数据集的分割及目标提取实验报告相对独立预测 baseline 的改善，说明除优化特征与跨模态对齐外，推理阶段的上下文组织也是提升一致性和泛化的途径。"
+  }
+}

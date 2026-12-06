@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2506.18946",
+  "basis": "abstract",
+  "en": {
+    "question": "Can pretrained text-to-image Diffusion models improve language-guided segmentation of remote sensing targets with varied scales, orientations, and ambiguous semantics?",
+    "method": "DiffRIS adapts pretrained Diffusion representations using a context-perception adapter that refines language features through scene context and object reasoning. A progressive cross-modal decoder iteratively aligns descriptions with image regions through multiscale interactions.",
+    "contribution": "Experiments on RRSIS-D, RefSegRS, and RISBench report leading results across standard metrics, supporting adaptive reuse of generative-model semantics for precise remote sensing delineation rather than image generation itself."
+  },
+  "zh": {
+    "question": "预训练文生图 Diffusion 模型能否改善尺度、方向多变且语义模糊的遥感指代分割？",
+    "method": "DiffRIS 通过上下文感知 adapter，利用场景全局信息和目标推理细化语言特征；渐进式跨模态解码器再通过多尺度交互，迭代对齐文本描述与影像区域。",
+    "contribution": "RRSIS-D、RefSegRS 和 RISBench 的标准指标均报告领先表现，说明生成模型的语义知识可经适配用于精确遥感目标描绘，而不仅用于生成影像。"
+  }
+}

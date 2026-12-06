@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2409.08582",
+  "basis": "abstract",
+  "en": {
+    "question": "How can remote sensing change analysis answer user-specific questions about what changed, how much, and where?",
+    "method": "ChangeChat applies multimodal instruction tuning to bi-temporal imagery. Its ChangeChat-87k dataset combines rule-generated and GPT-assisted instructions for tasks including change description, category-specific quantification, and localization.",
+    "contribution": "Experiments present interactive analysis as a shared vision-language task with competitive results on individual applications, extending change interpretation beyond standalone pixel masks or fixed captions to a query-driven dialogue interface."
+  },
+  "zh": {
+    "question": "遥感变化分析如何回答用户关于变化类型、数量和位置的具体问题？",
+    "method": "ChangeChat 面向双时相影像进行多模态 instruction tuning，使用结合规则生成和 GPT 辅助构建的 ChangeChat-87k，覆盖变化描述、特定类别量化及定位等交互。",
+    "contribution": "实验展示交互式变化理解在具体任务上的竞争力，使用户能够通过问题探索影像变化，为固定 mask 与静态描述之外的分析提供统一视觉语言接口。"
+  }
+}

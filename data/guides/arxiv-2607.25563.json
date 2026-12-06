@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2607.25563",
+  "basis": "abstract",
+  "en": {
+    "question": "Can poor text queries explain open-vocabulary segmentation failures that appear to be visual recognition problems?",
+    "method": "The study examines class-name rephrasing and uses a few labeled examples for textual inversion on a frozen segmentation model. Learned textual addresses replace inadequate natural-language queries, while inference continues to use text inputs alone.",
+    "contribution": "Experiments across remote sensing datasets show substantial recovery on affected classes and gains over few-shot visual prompting, emphasizing the accessibility of category concepts within the embedding space."
+  },
+  "zh": {
+    "question": "open-vocabulary 分割失误是否有时源自文本查询，而非模型无法辨认视觉目标？",
+    "method": "研究分析类别名称改写的作用，并在冻结分割模型上用少量样本进行 textual inversion，学习自然语言改写难以提供的文本表示；推理时仍仅输入文本查询。",
+    "contribution": "多个遥感数据集的实验显示部分困难类别明显改善，并优于所比较的 few-shot 视觉提示方法，强调类别在视觉语言 Embedding 空间中的查询方式。"
+  }
+}

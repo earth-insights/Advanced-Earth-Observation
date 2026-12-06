@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2406.06776",
+  "basis": "abstract",
+  "en": {
+    "question": "How can foundation-model training combine affordable historical satellite data with newer high-resolution commercial imagery?",
+    "method": "SeeFar curates multi-resolution imagery from public and commercial satellites, standardizing formats, spectral bands, and metadata. The collection uses cloud-optimized GeoTIFF patches with blue, green, red, and near-infrared bands across several spatial resolutions.",
+    "contribution": "The dataset is designed to support satellite-agnostic geospatial models and more flexible inference inputs. Its contribution is a consistent preprocessing and data-access resource rather than a claim that one trained model has already solved cross-satellite generalization."
+  },
+  "zh": {
+    "question": "foundation model 训练如何结合成本较低的历史卫星数据与新的高分辨率商业影像？",
+    "method": "SeeFar 整合公共和商业卫星的多分辨率影像，统一格式、波段和元数据，以云优化 GeoTIFF 图块提供蓝、绿、红、近红外四波段及多种空间分辨率。",
+    "contribution": "该数据资源旨在支持不依赖特定卫星的地理空间模型与灵活推理输入，主要贡献是标准化预处理和一致数据访问，为跨卫星训练提供基础。"
+  }
+}

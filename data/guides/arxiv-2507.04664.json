@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2507.04664",
+  "basis": "abstract",
+  "en": {
+    "question": "Can an MLLM extract clean vector building contours directly instead of relying on segmentation followed by polygon conversion and refinement?",
+    "method": "VectorLLM combines a visual foundation backbone, an MLP connector, and an LLM with learnable position Embeddings. It predicts contours corner by corner, with training studies covering pretraining, supervised fine-tuning, and preference optimization.",
+    "contribution": "Experiments on WHU, WHU-Mix, and CrowdAI report substantial gains over previous methods. Zero-shot examples on aircraft, water bodies, and oil tanks suggest potential for broader object-contour extraction through shared sequential modeling."
+  },
+  "zh": {
+    "question": "MLLM 能否直接提取规整建筑矢量轮廓，简化分割、矢量化和多边形修正流程？",
+    "method": "VectorLLM 结合视觉 foundation backbone、MLP 连接器与 LLM，并加入可学习位置 Embedding，逐角点预测轮廓；研究比较预训练、监督微调及偏好优化策略。",
+    "contribution": "WHU、WHU-Mix 和 CrowdAI 上报告了明显提升。飞机、水体及油罐的 zero-shot 示例进一步展示了以共享序列建模扩展不同目标轮廓提取的潜力。"
+  }
+}

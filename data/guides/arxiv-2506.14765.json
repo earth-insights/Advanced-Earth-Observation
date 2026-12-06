@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2506.14765",
+  "basis": "abstract",
+  "en": {
+    "question": "How do pretraining data scale, model architecture, and model size interact in geospatial representation learning?",
+    "method": "The authors train CNN, Transformer, and Mamba families across three satellite-data scales, then evaluate density regression and land-cover segmentation on PhilEO Bench. They also introduce FastTOM and compare results with existing geospatial foundation models.",
+    "contribution": "CNNs remain competitive with few labels, whereas larger-scale pretraining favors ViT-UPerNet, particularly for segmentation. Mamba shows efficiency potential but needs further scaling. Released data, models, and code support reproducible exploration of these trade-offs."
+  },
+  "zh": {
+    "question": "预训练数据规模、架构和参数量如何共同影响地理空间表征学习？",
+    "method": "研究在三个卫星数据规模上比较 CNN、Transformer 与 Mamba，并在 PhilEO Bench 上评测密度回归和土地覆盖分割，同时发布 FastTOM 数据并与已有模型对照。",
+    "contribution": "结果显示少标注条件下 CNN 仍有竞争力，而更大规模预训练更有利于 ViT-UPerNet 的分割表现。Mamba 展示效率潜力但仍需扩展验证，公开资源便于继续研究这些规模权衡。"
+  }
+}

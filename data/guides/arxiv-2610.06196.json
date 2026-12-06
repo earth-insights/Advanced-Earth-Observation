@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2610.06196",
+  "basis": "abstract",
+  "en": {
+    "question": "How can an image-restoration Agent choose tool order and stopping points without a clean reference image at inference?",
+    "method": "EORestore-Agent diagnoses residual degradations with a VLM and compares candidate tool outputs using a learned relative-quality scorer. A step is accepted only when predicted quality changes satisfy a fidelity-oriented rule; otherwise the current image is retained.",
+    "contribution": "Experiments on composite degradations report benefits over retrained all-in-one baselines, showing the value of explicit per-step verification rather than uncontrolled sequences of restoration operations."
+  },
+  "zh": {
+    "question": "推理时没有干净参考影像，复原 Agent 怎样决定工具顺序，并判断何时应停止处理？",
+    "method": "EORestore-Agent 用 VLM 识别剩余退化，再由学习型相对质量评分器比较候选工具输出；仅在预测变化满足保真规则时接受步骤，否则保留当前影像。",
+    "contribution": "复合退化实验报告了相对重新训练的一体化 baseline 的改善，说明显式逐步核验，比不受约束地串联复原操作更有助于保护影像质量。"
+  }
+}

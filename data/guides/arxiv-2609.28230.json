@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2609.28230",
+  "basis": "abstract",
+  "en": {
+    "question": "How can language grounding represent remote sensing objects whose arbitrary orientations make horizontal boxes imprecise?",
+    "method": "The O²-VG family includes a discriminative cross-modal Transformer, a universal oriented-proposal model with cached retrieval embeddings, and an autoregressive VLM using proposals as prompts and parallel box-token prediction. DIOR-R-RSVG supplies image-expression-oriented-box triplets.",
+    "contribution": "The authors report advantages across multiple benchmarks, offering complementary discriminative and generative routes for language-conditioned localization that preserves object orientation rather than only coarse horizontal extent."
+  },
+  "zh": {
+    "question": "遥感目标方向任意，如何让语言 grounding 超越不够贴合的水平框？",
+    "method": "O²-VG 系列包含跨模态 Transformer、支持 Embedding 缓存检索的通用旋转 proposal 模型，以及以 proposal 为提示、并行预测框 token 的 autoregressive VLM；DIOR-R-RSVG 提供图像、表达与旋转框三元组。",
+    "contribution": "作者在多个 benchmark 上报告了优势，形成覆盖判别式与生成式模型的互补方案，使语言定位能够同时表达目标位置与朝向。"
+  }
+}

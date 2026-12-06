@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2408.01812",
+  "basis": "abstract",
+  "en": {
+    "question": "How can aerial images be synthesized from street views despite large viewpoint differences and urban occlusion?",
+    "method": "SkyDiffusion transforms street imagery through Curved-BEV and a many-to-one mapping strategy, then uses a BEV-guided Diffusion model to generate overhead views. Ground2Aerial-3 supplies varied application settings, including disasters, low-altitude UAV scenes, and historical satellite imagery.",
+    "contribution": "Experiments across natural, suburban, urban, and application-specific datasets report more realistic and content-consistent aerial synthesis than existing methods, linking geometric viewpoint conversion with generative scene completion."
+  },
+  "zh": {
+    "question": "面对巨大的视角差异和城市遮挡，如何从街景合成航空俯视影像？",
+    "method": "SkyDiffusion 通过 Curved-BEV 和多对一映射转换街景，再以 BEV 引导的 Diffusion 模型生成俯视图；Ground2Aerial-3 覆盖灾害、低空 UAV 场景和历史卫星影像等应用。",
+    "contribution": "自然、郊区、城市及专门应用数据集上的实验报告了更真实且内容更一致的合成结果，展示了几何视角转换与生成式场景补全相结合的作用。"
+  }
+}

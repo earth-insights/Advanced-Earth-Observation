@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2603.09551",
+  "basis": "abstract",
+  "en": {
+    "question": "How can intermediate remote sensing reasoning steps be checked for visual faithfulness and improved with additional inference-time computation?",
+    "method": "GeoSolver creates token-level supervision through entropy-guided tree search and injected visual hallucinations, then trains the GeoPRM process reward model. Process-Aware Tree-GRPO combines tree exploration with faithfulness-weighted rewards to assign credit to individual reasoning steps.",
+    "contribution": "The authors report strong benchmark results and show that GeoPRM can verify candidates for both GeoSolver and general VLMs, enabling transferable test-time scaling."
+  },
+  "zh": {
+    "question": "如何核验遥感推理中间步骤是否忠于影像，并通过增加推理计算改善结果？",
+    "method": "GeoSolver 利用熵引导的树搜索与视觉幻觉注入构建 token 级过程监督，训练 GeoPRM；再以 Process-Aware Tree-GRPO 结合树状探索和忠实度加权奖励，为中间步骤分配训练信号。",
+    "contribution": "作者报告了较强 benchmark 结果，并展示 GeoPRM 可用于自身模型及通用 VLM 的候选验证，支持跨模型的 test-time scaling。"
+  }
+}

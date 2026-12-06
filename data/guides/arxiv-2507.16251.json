@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2507.16251",
+  "basis": "abstract",
+  "en": {
+    "question": "How can large remote sensing images be converted into coherent geographic vectors without the fragmentation caused by patchwise processing?",
+    "method": "HoliTracer first uses local-to-global context attention to improve segmentation over large scenes. A Mask Contour Reformer reconstructs polygons, and a Polygon Sequence Tracer converts their contours into vertex sequences within a holistic vectorization pipeline.",
+    "contribution": "Experiments on buildings, water bodies, and roads report advantages over comparison methods, highlighting the value of preserving scene context throughout segmentation and vector extraction for high-precision mapping."
+  },
+  "zh": {
+    "question": "如何将大型遥感影像转为完整地理矢量，避免逐图块处理造成碎片化？",
+    "method": "HoliTracer 先以局部到全局的 context attention 改善整景分割，再用 Mask Contour Reformer 重建 polygon，通过 Polygon Sequence Tracer 追踪顶点序列，形成整体矢量化流程。",
+    "contribution": "作者在建筑、水体和道路数据上报告了较强表现，说明从分割到矢量提取持续保留全局上下文，有助于高精度制图并减少图块边界引起的对象割裂。"
+  }
+}

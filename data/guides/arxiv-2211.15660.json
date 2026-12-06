@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2211.15660",
+  "basis": "abstract",
+  "en": {
+    "question": "What pretraining data can capture remote sensing’s broad task diversity and very different spatial scales?",
+    "method": "SatlasPretrain combines Sentinel-2 and NAIP imagery with extensive annotations spanning many categories and label formats. The study compares baseline methods and a proposed approach, examining sensor-diverse time series and the use of long-range spatial context.",
+    "contribution": "Pretraining on the dataset improves downstream performance over the tested alternatives. Beyond its scale, the resource supports research into transferable representations across heterogeneous imagery, label structures, and monitoring tasks, with released weights and code for further comparison."
+  },
+  "zh": {
+    "question": "怎样的预训练数据才能覆盖遥感任务丰富的语义和跨度很大的空间尺度？",
+    "method": "SatlasPretrain 联合 Sentinel-2 与 NAIP 影像，提供多类别、多种标注形式的大规模数据；研究比较基线及所提方法，关注异构传感器时间序列处理与长距离空间上下文利用。",
+    "contribution": "实验报告该数据集上的预训练提升了下游表现。其价值不仅在数据规模，还在于支持跨影像类型、标注结构和监测任务的可迁移表征研究，并提供模型权重和代码方便比较。"
+  }
+}

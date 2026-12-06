@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2509.18711",
+  "basis": "abstract",
+  "en": {
+    "question": "Can frozen general foundation models ground open-vocabulary expressions in remote sensing imagery without task-specific fine-tuning?",
+    "method": "RSVG-ZeroOV starts with VLM image-text attention to identify semantically relevant regions, adds Diffusion-model priors to recover object structure and shape, and evolves the combined attention to suppress irrelevant activations and produce cleaner segmentation masks.",
+    "contribution": "The authors report improvements over weakly supervised and zero-shot alternatives, showing how complementary pretrained models can support flexible language-driven localization without collecting a dedicated grounding training set."
+  },
+  "zh": {
+    "question": "无需任务微调，冻结的通用 foundation model 能否在遥感影像中定位 open-vocabulary 描述？",
+    "method": "RSVG-ZeroOV 先利用 VLM 图文 attention 寻找语义相关区域，再引入 Diffusion model 补充目标结构与形状，最后通过 attention evolution 抑制无关激活，得到更干净的分割 mask。",
+    "contribution": "作者报告其优于所比较的弱监督及 zero-shot 方法，说明不同预训练模型的互补先验能够支持灵活语言定位，并降低专门 grounding 数据收集的需要。"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2504.12110",
+  "basis": "abstract",
+  "en": {
+    "question": "Are LLM Agents reliable enough to answer Earth observation questions by writing and executing analysis code?",
+    "method": "UnivEARTH frames article-derived EO questions as a coding benchmark using Google Earth Engine. The study examines execution failures, JavaScript versus Python interfaces, documentation availability, and a Reflexion workflow across several language-model backbones.",
+    "contribution": "Although reflection improves results, the reported accuracy and frequent runtime errors expose a substantial reliability gap, making executable geospatial analysis a stronger test of Agent competence than fluent natural-language answers alone."
+  },
+  "zh": {
+    "question": "LLM Agent 能否可靠地编写并执行地球观测代码，从真实分析中回答问题？",
+    "method": "UnivEARTH 将 Earth Observatory 文章中的问题转为 Google Earth Engine 编程 benchmark，分析运行错误、JavaScript 与 Python 接口、文档支持，以及 Reflexion 工作流的影响。",
+    "contribution": "反思机制虽改善了表现，但准确性和代码执行失败仍暴露出明显可靠性差距，说明可执行地理分析比单纯流畅的自然语言回答更能检验 Agent 能力。"
+  }
+}

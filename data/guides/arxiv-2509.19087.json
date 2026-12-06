@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2509.19087",
+  "basis": "abstract",
+  "en": {
+    "question": "Can a general multimodal model trained for RGB images exploit additional spectral bands without further training?",
+    "method": "The study adapts multispectral observations into a visual space accessible to the model and supplements the inputs with domain-specific instructions. Gemini 2.5 serves as the example for this training-free, zero-shot strategy.",
+    "contribution": "Land-use and land-cover experiments report gains from the adapted inputs, illustrating a route to using specialized sensor information through general models without building a separate multispectral training pipeline."
+  },
+  "zh": {
+    "question": "只接受常规视觉输入的通用多模态模型，能否在不训练的条件下利用多光谱信息？",
+    "method": "研究将多光谱观测适配到模型能够理解的视觉空间，并通过指令注入领域信息，以 Gemini 2.5 展示 training-free、zero-shot 的处理路径；摘要未给出转换的具体细节。",
+    "contribution": "土地利用与土地覆盖分类实验报告性能提升，说明专用传感器信息可以通过输入适配和领域 prompt 与通用模型结合，降低另行训练多光谱模型的需求。"
+  }
+}

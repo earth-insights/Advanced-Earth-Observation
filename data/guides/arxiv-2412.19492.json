@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2412.19492",
+  "basis": "abstract",
+  "en": {
+    "question": "How can remote sensing segmentation move beyond a fixed vocabulary while retaining domain-specific visual knowledge?",
+    "method": "The work introduces LandDiscover50K and GSNet. A dual-stream encoder extracts specialist remote sensing and general vision-language features; vocabulary-guided fusion combines them, and a residual-preservation decoder aggregates multiple feature sources into semantic masks.",
+    "contribution": "The authors report improvements over comparison methods and benefits from the new dataset, presenting specialist-generalist fusion as a way to support flexible textual categories in remote sensing segmentation."
+  },
+  "zh": {
+    "question": "遥感语义分割如何摆脱固定类别集合，同时保留领域模型对影像的专门理解？",
+    "method": "研究推出 LandDiscover50K 与 GSNet。双流编码器分别提取遥感专用模型和通用 VLM 特征，由可变词汇引导特征融合，再通过保留残差信息的 decoder 汇聚多源特征并预测 mask。",
+    "contribution": "作者报告该方法优于对比模型，新数据集也能提升 open-vocabulary 分割表现，说明领域知识与通用语义能力的融合有助于灵活类别制图。"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2510.22665",
+  "basis": "abstract",
+  "en": {
+    "question": "How can SAR foundation models acquire language-level semantics despite scarce paired data and a large gap from natural imagery?",
+    "method": "SARVLM aggregates image-text supervision into SARVLM-1M and uses optical remote sensing as an intermediate domain in two-stage transfer. Its components include SARCLIP and SARCap, with ensemble-based generalization and detection extensions also evaluated.",
+    "contribution": "Experiments across retrieval, recognition, classification, detection, localization, and captioning report improved SAR interpretation, positioning optical-domain bridging as a practical mechanism for transferring broad visual-language knowledge into radar imagery."
+  },
+  "zh": {
+    "question": "SAR 图文配对稀缺、又与自然影像差异显著，Foundation Models 怎样获得更强的语言级语义能力？",
+    "method": "SARVLM 汇集 SARVLM-1M 图文数据，通过以光学遥感为中间域的两阶段迁移训练 SARCLIP 和 SARCap，并研究 ensemble 泛化及检测扩展。",
+    "contribution": "检索、识别、分类、检测、定位和 caption 等评测报告了解译改善，说明光学域桥接可以帮助通用视觉语言知识适应雷达影像。"
+  }
+}

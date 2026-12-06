@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2309.15535",
+  "basis": "abstract",
+  "en": {
+    "question": "How can satellite image-text pairs be extracted efficiently from a web-scale collection dominated by unrelated imagery?",
+    "method": "The work uses an anchor dataset to identify satellite-like images within LAION-5B, followed by additional filtering. It documents the acquisition procedure and the resulting collection's characteristics, producing LAION-EO with high-pixel-resolution satellite imagery paired with web text.",
+    "contribution": "Its main contribution is a domain-subset extraction approach and released Earth observation dataset, illustrating how broad web corpora can be repurposed for specialized image-language research."
+  },
+  "zh": {
+    "question": "面对以无关图像为主的超大规模网络语料，如何高效提取卫星图像及对应文本？",
+    "method": "该研究利用 anchor dataset 在 LAION-5B 中识别卫星图像，再进行进一步筛选，形成包含高像素分辨率卫星影像与网络文本配对的 LAION-EO，并介绍其采集流程和数据特点。",
+    "contribution": "其主要贡献是面向特定领域的子集提取方法与公开地球观测资源，展示了如何将通用网络图文语料转化为专门的遥感视觉语言研究数据。"
+  }
+}

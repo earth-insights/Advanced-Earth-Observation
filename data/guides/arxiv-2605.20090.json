@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2605.20090",
+  "basis": "abstract",
+  "en": {
+    "question": "How can one generative model support multiple remote sensing modalities without a separate translator for every modality pair?",
+    "method": "MetaEarth-MM first infers a shared latent scene from available observations, then generates requested modalities from that scene representation. EarthMM supplies millions of globally distributed images and aligned pairs for joint generation and any-to-any translation across five modalities.",
+    "contribution": "Experiments report strong generation and generalization across tasks, together with downstream benefits at both data and representation levels. Scene-centered modeling provides a scalable alternative to direct appearance mapping between isolated modality pairs."
+  },
+  "zh": {
+    "question": "如何用一个生成模型处理多种遥感模态，而无需为每对模态建立独立转换器？",
+    "method": "MetaEarth-MM 先从可用观测推断共享潜在场景，再据此生成目标模态；EarthMM 提供全球百万级影像与对齐配对，支持五种模态的联合生成和任意方向转换。",
+    "contribution": "实验报告了跨任务生成和泛化能力，并在数据及表示层面帮助下游应用，说明围绕共同场景建模有助于扩展多模态生成，而非逐对学习外观映射。"
+  }
+}

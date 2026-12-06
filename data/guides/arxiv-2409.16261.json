@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2409.16261",
+  "basis": "abstract",
+  "en": {
+    "question": "How can a large multimodal model describe changes between two remote sensing images when suitable instruction data are scarce?",
+    "method": "CDChat introduces a change-description instruction dataset for fine-tuning on bi-temporal imagery. The authors adapt LLaVA-1.5 with limited architectural modifications and train it to produce descriptions that explicitly compare the two observations.",
+    "contribution": "The study reports improved change descriptions over existing remote sensing multimodal systems, addressing a temporal capability that single-image instruction tuning does not readily provide and supplying data for conversational analysis of landscape evolution."
+  },
+  "zh": {
+    "question": "适合的指令数据稀缺时，如何让大型多模态模型描述两幅遥感影像之间的变化？",
+    "method": "CDChat 构建面向双时相影像的变化描述指令数据，并对 LLaVA-1.5 进行少量结构调整后微调，使模型学习明确比较两次观测并生成变化说明。",
+    "contribution": "研究报告其变化描述优于已有遥感多模态系统，补充了单影像指令微调难以直接获得的时序能力，同时为以对话方式分析地表演变提供了配套数据。"
+  }
+}

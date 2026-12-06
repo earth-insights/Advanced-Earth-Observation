@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2406.17998",
+  "basis": "abstract",
+  "en": {
+    "question": "Can realistic temporal image sequences and change labels be generated from single-date imagery to reduce expensive change-detection annotation?",
+    "method": "Changen2 models stochastic change through a probabilistic graphical formulation separating event simulation from semantic synthesis. A resolution-scalable Diffusion Transformer generates image time series and labels from labeled or unlabeled single-temporal images, supplying supervision for downstream change models.",
+    "contribution": "Experiments report spatial and temporal scalability, strong transfer, and useful zero-shot change detection. The generative foundation model therefore supports change-task learning by synthesizing training data rather than only supplying pretrained features."
+  },
+  "zh": {
+    "question": "能否从单时相影像生成真实时序影像与变化标签，减少昂贵的变化检测标注？",
+    "method": "Changen2 用概率图模型将随机变化分解为事件模拟与语义合成，再通过分辨率可扩展的 Diffusion Transformer，从有标注或无标注单时相影像生成时间序列及标签，为下游模型提供监督。",
+    "contribution": "实验报告了时空可扩展性、较强迁移和 zero-shot 变化检测能力，说明生成式 foundation model 可通过合成训练数据支持变化任务学习。"
+  }
+}

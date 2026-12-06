@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2502.09356",
+  "basis": "abstract",
+  "en": {
+    "question": "How can one model represent remote sensing observations whose modalities and relevant object scales vary widely?",
+    "method": "Galileo uses a multimodal spatiotemporal Transformer trained through masked modeling. Separate global and local contrastive objectives use different prediction targets and masking patterns, encouraging both broader semantic structure and fine-scale information across flexible inputs.",
+    "contribution": "The authors report strong results across multiple benchmarks and task types, suggesting that complementary scales of self-supervision can support a generalist encoder rather than separate specialist models."
+  },
+  "zh": {
+    "question": "同一个模型如何表示模态众多、目标尺度差异巨大的遥感观测？",
+    "method": "Galileo 采用多模态时空 Transformer 和 masked modeling，以不同的目标与遮蔽策略分别构建全局、局部对比损失，使表征兼顾大范围语义与细节。",
+    "contribution": "多项基准结果支持互补尺度自监督的价值，说明通用编码器可以在多种任务上与专用模型竞争，而不必逐类另行设计。"
+  }
+}

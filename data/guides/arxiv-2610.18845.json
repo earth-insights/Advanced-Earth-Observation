@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2610.18845",
+  "basis": "abstract",
+  "en": {
+    "question": "Can a coding Agent autonomously design and improve EO models when success is specified by an executable verifier?",
+    "method": "The framework describes each task through a harness defining permitted resources and a verifier defining success. A general coding Agent then builds models and recursively improves them using feedback, with experiments covering several EO task types and resource conditions.",
+    "contribution": "The authors report strong task results and label efficiency, proposing that researchers shift effort toward trustworthy harnesses and verifiers that can exploit future improvements in general-purpose Agents."
+  },
+  "zh": {
+    "question": "如果用可执行 verifier 定义成功条件，coding Agent 能否自主设计并反复改进地球观测模型？",
+    "method": "该框架用 harness 规定可用资源，用 verifier 判断任务成功，再由通用 coding Agent 根据反馈递归改进模型，并在多种 EO 任务及资源条件下测试。",
+    "contribution": "作者报告了较强的任务表现和标签效率，提出研究者可以更多关注可信评测环境与 verifier 的设计，让 EO 建模过程受益于通用 Agent 能力的持续提升。"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2607.15942",
+  "basis": "abstract",
+  "en": {
+    "question": "Does strong remote sensing VLM performance require specialized architectures, or can diverse training data and tasks suffice?",
+    "method": "The model keeps a general VLM architecture and trains a single policy to produce textual answers or call a localization tool. Multi-task reinforcement learning uses adaptive rewards across QA, captioning, detection, and segmentation.",
+    "contribution": "Broad evaluations associate scaling gains with task-level data diversity across several input types, offering evidence for a simple architecture combined with substantial, heterogeneous supervision."
+  },
+  "zh": {
+    "question": "高性能遥感 VLM 是否必须依赖专门结构，还是可由数据规模与任务多样性驱动？",
+    "method": "研究保留通用 VLM 结构，用单一语言 policy 选择直接回答或调用定位工具；借助自适应任务奖励进行多任务 reinforcement learning，联合问答、描述、检测和分割。",
+    "contribution": "实验覆盖高分辨率、多时相、多模态和多视角输入，观察数据扩展收益与任务内多样性的关联，为通用结构配合大规模异构训练提供证据。"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2512.11719",
+  "basis": "abstract",
+  "en": {
+    "question": "How can users request specific types of remote sensing change without a model being tied to a fixed semantic label set?",
+    "method": "The Referring Change Detection task uses natural-language prompts to select desired transitions. RCDNet performs cross-modal fusion, while the Diffusion-based RCDGen creates category-specific post-change images and masks from pre-change images without requiring semantic segmentation annotations.",
+    "contribution": "Experiments across multiple datasets demonstrate targeted, scalable change detection. Combining language-conditioned recognition with synthetic data addresses limited supervision and class imbalance while allowing more flexible definitions of the changes that matter."
+  },
+  "zh": {
+    "question": "用户如何指定感兴趣的遥感变化类型，而不受固定语义标签集约束？",
+    "method": "Referring Change Detection 通过自然语言 prompt 选择特定转变。RCDNet 执行跨模态融合，基于 Diffusion 的 RCDGen 则仅从变化前影像生成指定类别的变化后影像和掩膜，无需语义分割标注。",
+    "contribution": "多数据集实验展示了有针对性且可扩展的变化检测。语言条件识别与合成数据结合，缓解监督不足和类别不平衡，并支持更灵活的变化定义。"
+  }
+}

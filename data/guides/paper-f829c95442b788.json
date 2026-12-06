@@ -1,0 +1,14 @@
+{
+  "id": "paper-f829c95442b788",
+  "basis": "abstract",
+  "en": {
+    "question": "How can change interpretation combine detailed masks, semantic descriptions, and follow-up analysis under user instructions?",
+    "method": "Change-Agent connects an LLM with a dual-branch interpretation model for detection and captioning. Bi-temporal iterative interaction improves visual features, while LEVIR-MCI supplies paired change masks and textual supervision.",
+    "contribution": "Experiments evaluate simultaneous detection and description, and interactive examples extend toward counting and cause analysis, linking complementary visual outputs to an instruction-driven interface for understanding surface change."
+  },
+  "zh": {
+    "question": "变化解译如何在用户指令下结合精细 mask、语义描述和后续分析？",
+    "method": "Change-Agent 将 LLM 与检测、描述双分支模型相连，通过双时相迭代交互增强特征，并用 LEVIR-MCI 的变化 mask 和文本共同监督。",
+    "contribution": "实验评估同时检测与描述的效果，交互示例进一步涉及计数及成因分析，使互补的视觉输出通过统一接口支持更完整的地表变化理解。"
+  }
+}

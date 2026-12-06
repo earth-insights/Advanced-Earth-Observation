@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2309.16020",
+  "basis": "abstract",
+  "en": {
+    "question": "Can global image geolocation avoid both an enormous image gallery and the discretization errors of geographic classification?",
+    "method": "GeoCLIP aligns images directly with GPS embeddings in a contrastive retrieval framework. A continuous location encoder uses random Fourier features and a hierarchical construction to capture geographic information at multiple resolutions.",
+    "contribution": "Benchmark and limited-data results support image-to-coordinate retrieval, while text-query demonstrations illustrate how a CLIP image backbone can connect geographic embeddings with broader semantic queries."
+  },
+  "zh": {
+    "question": "全球图像定位能否同时避开庞大图库和地理网格分类的离散误差？",
+    "method": "GeoCLIP 采用对比式图像—GPS 检索，利用随机 Fourier 特征与分层位置编码，在连续坐标空间中表示多尺度地理信息。",
+    "contribution": "基准与少数据实验支持这一定位方式；借助 CLIP 图像骨干的文本查询展示，还说明地理 Embedding 可与更广泛的语义检索联系起来。"
+  }
+}

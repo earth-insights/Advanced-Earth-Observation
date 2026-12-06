@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2611.06105",
+  "basis": "abstract",
+  "en": {
+    "question": "How can SAR self-supervision learn discriminative semantics while stabilizing corresponding local features against radiometric noise?",
+    "method": "XuanJian-DINOSAR adapts DINOv2 with global distillation, local masked modeling, and feature-distribution regularization. An additional consistency branch aligns spatially corresponding patch tokens between weak teacher views and strongly perturbed student views with intensity changes and multiplicative speckle.",
+    "contribution": "Classification and detection experiments report strong transfer. The design combines global semantic learning with location-matched perturbation consistency, directly addressing a SAR-specific stability issue that pixel reconstruction or fixed structural targets do not fully capture."
+  },
+  "zh": {
+    "question": "SAR 自监督学习如何兼顾语义判别性与对应局部特征对辐射噪声的稳定性？",
+    "method": "XuanJian-DINOSAR 在 DINOv2 上结合全局蒸馏、局部掩膜建模和特征分布正则化，额外分支将弱增强 teacher 与施加强度变化、乘性 speckle 的 student 对应 patch token 对齐。",
+    "contribution": "分类与检测实验报告较强迁移表现。该设计把全局语义学习与同位置扰动一致性结合，直接处理仅靠像素重建或固定结构目标尚不能充分覆盖的 SAR 稳定性问题。"
+  }
+}

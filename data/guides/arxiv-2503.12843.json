@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2503.12843",
+  "basis": "abstract",
+  "en": {
+    "question": "How can geospatial Transformers scale to more spectral channels and sensor modalities without prohibitive spatial-spectral attention costs?",
+    "method": "LESS ViT factorizes spatial-spectral attention through low-dimensional components combined with a Kronecker product. Continuous position-channel Embeddings preserve physical channel information, while local perception masks constrain computation. A hyperspectral masked-autoencoding setup and GFM-Bench support evaluation.",
+    "contribution": "The reported results combine competitive multimodal performance with stronger cross-satellite generalization and efficiency, proposing an extensible architecture for heterogeneous raster data rather than a fixed-channel encoder."
+  },
+  "zh": {
+    "question": "随着波段与模态增加，地理空间 Transformer 怎样避免空间—光谱 Attention 的高计算成本？",
+    "method": "LESS ViT 以低维空间和光谱分量的 Kronecker 积近似 Attention，结合连续位置—通道 Embedding 与局部 perception mask，并通过高光谱 Masked Autoencoding 和 GFM-Bench 评价。",
+    "contribution": "结果兼顾了多模态性能、跨卫星泛化和效率，为异构 raster 数据提供了更灵活的架构路线，而不再依赖固定波段数量的 encoder。"
+  }
+}

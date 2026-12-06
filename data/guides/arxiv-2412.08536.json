@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2412.08536",
+  "basis": "abstract",
+  "en": {
+    "question": "Can ground-level photographs help language-image models interpret Sentinel-2 scenes with richer prompts than generic satellite descriptions?",
+    "method": "SenCLIP aligns Sentinel-2 imagery with colocated ground photographs collected across Europe. Evaluation compares aerial and ground-level prompt styles for zero-shot land-use and land-cover mapping on EuroSAT and BigEarthNet.",
+    "contribution": "The reported accuracy gains show how cross-view supervision can transfer familiar ground-image semantics to satellite observations and support more flexible textual querying."
+  },
+  "zh": {
+    "question": "地面照片能否帮助 VLM 用更丰富的提示理解 Sentinel-2 场景？",
+    "method": "SenCLIP 利用欧洲范围内地理配对的地面照片与 Sentinel-2 影像开展表征对齐，并在 EuroSAT、BigEarthNet 的 zero-shot 地表制图中比较航拍和地面视角提示。",
+    "contribution": "结果显示跨视角监督能够把地面图像语义迁移到卫星观测，为超越通用卫星描述、使用自由文本查询提供支持。"
+  }
+}

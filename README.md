@@ -8,6 +8,16 @@
 
 We prioritize research that directly advances remote sensing and Earth observation through agents, large language and vision-language models, open-world/open-vocabulary learning, foundation models, reusable embeddings, and related generative methods. Broad benchmarks, enabling datasets, surveys, and studies of generalization are included; routine applications of an existing model are selected sparingly.
 
+## Research Atlas
+
+**[Browse the interactive research library →](https://earth-insights.github.io/Advanced-Earth-Observation/)**
+
+Explore the collection through 20 research themes, full-text search, year and code filters, and an optional reading list stored in your browser. Every paper has a permanent page, a sourced abstract or original research brief, independent AI reading notes in English and Chinese, and a copyable BibTeX citation. Papers appear from oldest to newest by default.
+
+中英文导读按研究问题、核心方法和研究价值组织，保留 Transformer、Agent、VLM 等技术术语。每篇均标注依据和论文入口；有可核验 alphaXiv 页面时提供对应链接。
+
+The Markdown topic files remain the editorial source of truth. See [website maintenance](docs/WEBSITE.md) for the data format, provenance policy, local preview, and automatic deployment.
+
 ## Topics
 
 - [Surveys and Perspectives](surveys.md)

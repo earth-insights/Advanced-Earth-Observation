@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2408.01946",
+  "basis": "abstract",
+  "en": {
+    "question": "How can masked pretraining account for the arbitrary object orientations that distinguish remote sensing imagery from many natural-image datasets?",
+    "method": "MA3E inserts randomly oriented crops into training images and learns to reconstruct the original scene. An optimal-transport reconstruction objective associates rotated crop patches with suitable original patches, reducing biases from forcing inappropriate patch correspondences.",
+    "contribution": "The reported gains across remote sensing datasets and downstream tasks support angle-aware pretraining as a means of learning representations less sensitive to object rotation."
+  },
+  "zh": {
+    "question": "遥感目标具有任意朝向，Masked 预训练怎样显式学习这一特性，而不是沿用自然影像中的方向假设？",
+    "method": "MA3E 通过随机旋转裁剪构造训练输入，再重建原始场景；Optimal Transport 损失为旋转 crop 的 patch 寻找合适的原图对应，减少直接重建带来的匹配偏差。",
+    "contribution": "多数据集、多个下游任务的实验显示其具有竞争力，说明 angle-aware 预训练有助于学习对目标方向变化更稳健的遥感表示。"
+  }
+}

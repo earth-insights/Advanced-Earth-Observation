@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2510.15869",
+  "basis": "abstract",
+  "en": {
+    "question": "How can explorable urban 3D scenes combine satellite-derived geometry with realistic close-up appearance without expensive 3D training annotations?",
+    "method": "Skyfall-GS joins satellite reconstruction with open-domain Diffusion refinement. A curriculum-driven iterative process progressively improves geometric completeness and photorealistic texture, using readily available overhead imagery as the structural foundation for city-block-scale generation.",
+    "contribution": "Experiments report more consistent geometry across views and more realistic textures than compared approaches. The hybrid framework also supports real-time immersive exploration, targeting embodied applications and interactive urban environments."
+  },
+  "zh": {
+    "question": "如何无需昂贵三维训练标注，就将卫星几何与真实近景外观结合为可探索城市三维场景？",
+    "method": "Skyfall-GS 将卫星重建与通用 Diffusion 细化结合，采用课程驱动的迭代策略，逐步补全几何并增强真实纹理，以易获取的俯视影像作为街区级生成结构基础。",
+    "contribution": "实验报告其跨视角几何一致性和纹理真实性优于对照方法，同时支持实时沉浸式探索，面向具身应用及交互城市环境。"
+  }
+}

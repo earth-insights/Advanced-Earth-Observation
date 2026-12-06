@@ -1,0 +1,14 @@
+{
+  "id": "paper-9f29ce3bd2797d",
+  "basis": "abstract",
+  "en": {
+    "question": "Can foundation-model selection avoid fine-tuning every candidate on every potential remote sensing task?",
+    "method": "The study introduces capabilities encoding to predict downstream model performance from an encoded description of its abilities. The method targets comparisons across the growing range of Earth observation foundation models.",
+    "contribution": "Experiments explore cheaper selection for new tasks and use the same perspective to reassess existing research, offering an efficiency-oriented evaluation approach rather than proposing another universally superior pretrained backbone."
+  },
+  "zh": {
+    "question": "选择遥感 foundation model 时，能否避免逐个模型、逐项任务地完整微调？",
+    "method": "研究提出 capabilities encoding，用能力编码预测下游表现，面向持续增长且各有优势的地球观测模型建立比较方式。",
+    "contribution": "实验探索新任务中的低成本模型选择，并据此重新审视已有工作，为评估提供效率导向思路；重点是帮助研究者判断模型与任务的匹配关系，而非再训练一个统一 backbone。"
+  }
+}

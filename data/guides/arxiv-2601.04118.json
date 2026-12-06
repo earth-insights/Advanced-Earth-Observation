@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2601.04118",
+  "basis": "abstract",
+  "en": {
+    "question": "How can remote sensing VLMs avoid reaching correct answers through faulty reasoning or positional shortcuts?",
+    "method": "GeoReason constructs a benchmark of geometric and expert-informed reasoning trajectories. Training combines supervised knowledge initialization with consistency-aware reinforcement learning; an option-permutation strategy supplies a logical-consistency reward designed to keep final decisions aligned with verifiable reasoning traces.",
+    "contribution": "The authors report improvements in reasoning performance, interpretability, and cognitive reliability, emphasizing agreement between intermediate logic and the final answer rather than answer correctness alone."
+  },
+  "zh": {
+    "question": "遥感 VLM 如何避免推理链错误、却依赖位置捷径得到正确答案的现象？",
+    "method": "GeoReason 基于几何元素与专家知识构建推理轨迹，先进行监督知识初始化，再引入 consistency-aware reinforcement learning。其逻辑一致性奖励利用选项置换，促使最终判断与可核验的推理过程保持一致。",
+    "contribution": "作者报告该方法改善了推理表现、解释性与认知可靠性，核心在于让中间逻辑和最终回答形成一致的证据链。"
+  }
+}

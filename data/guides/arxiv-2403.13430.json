@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2403.13430",
+  "basis": "abstract",
+  "en": {
+    "question": "Can pretraining on several dense prediction tasks reduce the mismatch between remote sensing pretraining and downstream applications?",
+    "method": "MTP shares an encoder across task-specific decoders and jointly pretrains semantic segmentation, instance segmentation, and rotated detection on SAMRS. The resulting convolutional and Transformer backbones are subsequently adapted to classification, detection, segmentation, and change detection.",
+    "contribution": "Experiments across multiple datasets report advantages over similarly sized alternatives and competitiveness with larger models, supporting multi-task supervision as a useful foundation-model initialization strategy."
+  },
+  "zh": {
+    "question": "遥感预训练通常围绕分类或实例区分展开，多种密集预测任务的联合监督能否减少与下游应用的差异？",
+    "method": "MTP 用共享 encoder 与任务专属 decoder，在 SAMRS 上联合预训练语义分割、实例分割和旋转目标检测，并将卷积及 Transformer backbone 迁移至多类遥感任务。",
+    "contribution": "多个数据集上的结果显示，其表现优于相近规模的比较模型，并能与更大模型竞争，说明多任务监督是构建遥感 Foundation Model 的有效路径。"
+  }
+}

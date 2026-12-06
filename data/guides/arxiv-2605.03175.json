@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2605.03175",
+  "basis": "abstract",
+  "en": {
+    "question": "Can remote sensing imagery be segmented with an open vocabulary without fine-tuning on remote sensing image datasets?",
+    "method": "CAFe-DINO builds on DINOv3 and DINO.txt, adding cost aggregation and training-free upsampling of text-image similarity scores. Its fine-tuning uses a remote-sensing-targeted subset of COCO-Stuff rather than remote sensing imagery, relying on the backbone's transferable visual representation.",
+    "contribution": "The authors report competitive advantages over remote-sensing-tuned open-vocabulary methods, suggesting strong generic features plus suitable aggregation can reduce domain-specific dense-label requirements."
+  },
+  "zh": {
+    "question": "不在遥感影像上微调，能否完成具有竞争力的 open-vocabulary 语义分割？",
+    "method": "CAFe-DINO 基于 DINOv3 与 DINO.txt，通过 cost aggregation 和无需训练的上采样改善文本—图像相似度图；训练仅使用面向遥感类别筛选的 COCO-Stuff 子集，依赖 backbone 的可迁移表征。",
+    "contribution": "作者报告其优于部分使用遥感数据微调的方法，说明强通用特征结合合适的空间聚合，有望减少遥感领域密集标注与专门适配的需求。"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2309.07207",
+  "basis": "abstract",
+  "en": {
+    "question": "Can autoregressive Transformer pretraining learn to forecast satellite reflectance while producing reusable temporal features?",
+    "method": "EarthPT trains a decoder Transformer directly on Earth observation sequences using self-supervised next-step prediction. It forecasts pixel-level surface reflectance across spectral bands and examines the semantic information contained in the learned embeddings.",
+    "contribution": "The reported vegetation-index forecasts improve on historical-averaging baselines, while the embeddings suggest downstream land-use potential. The study introduces an observation-sequence modeling direction analogous to language modeling, although its claims about further scaling are presented as a prospective opportunity rather than established evidence."
+  },
+  "zh": {
+    "question": "Autoregressive Transformer 能否预测卫星反射率，并同时学习可复用时序特征？",
+    "method": "EarthPT 采用 decoder Transformer，以自监督的后续观测预测训练地球观测序列，预测像素级多波段地表反射率，并检验所学 Embeddings 是否包含语义信息。",
+    "contribution": "植被指数预测优于所比较的历史平均基线，Embedding 也展示土地利用应用潜力。该工作提出类似语言建模的观测序列路线，但更大规模扩展仍是研究展望，而非已经验证的结论。"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2401.10786",
+  "basis": "abstract",
+  "en": {
+    "question": "How can satellite imagery support a consistent 3D urban scene that can be rendered from arbitrary viewpoints?",
+    "method": "Sat2Scene generates point-level texture colors for a supplied geometry using 3D Diffusion, then converts the result into a neural scene representation through a feed-forward process. Neural rendering produces views from the resulting shared scene.",
+    "contribution": "City-scale experiments evaluate street-view sequences and cross-view scenes, linking single-frame realism with inter-frame consistency rather than generating unrelated images for each requested viewpoint."
+  },
+  "zh": {
+    "question": "卫星影像如何支持可从任意视角渲染、且保持一致的三维城市场景？",
+    "method": "Sat2Scene 对给定几何利用 3D Diffusion 生成点级纹理颜色，再以前馈方式转换为神经场景表示，通过 neural rendering 从同一场景获得不同视角。",
+    "contribution": "城市尺度实验评估街景序列和跨视角场景，将单帧真实感与帧间一致性联系起来，探索由卫星观测构建共享三维生成表示的能力。"
+  }
+}

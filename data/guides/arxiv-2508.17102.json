@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2508.17102",
+  "basis": "abstract",
+  "en": {
+    "question": "How can geospatial pixel reasoning reduce dense-mask supervision while generalizing beyond its training distribution?",
+    "method": "GRASP cascades an MLLM with a pretrained segmentation model and uses PRIME reinforcement learning to align reasoning with grounding. BoP-Rewards replaces dense labels with boxes and positive points, evaluating both parsable output structure and localization accuracy; GRASP-1k tests out-of-domain reasoning.",
+    "contribution": "The authors report strong in-domain results and larger out-of-domain gains, supporting structured policy learning with cheaper supervision as an alternative training route."
+  },
+  "zh": {
+    "question": "地理空间像素推理如何减少密集 mask 标注，并改善训练分布之外的泛化？",
+    "method": "GRASP 将 MLLM 与预训练分割模型级联，以 PRIME reinforcement learning 对齐推理和 grounding；BoP-Rewards 使用框与正点替代密集标签，同时核验输出结构和定位准确性，并推出域外测试集 GRASP-1k。",
+    "contribution": "作者报告了较强域内表现及明显域外提升，说明结构化策略学习与较低成本奖励可为像素推理提供另一种训练路径。"
+  }
+}

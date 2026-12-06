@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2411.17984",
+  "basis": "abstract",
+  "en": {
+    "question": "Can a remote sensing foundation model capture broad spatial structure more efficiently than attention-heavy alternatives?",
+    "method": "RS-vHeat models regional correlations through a heat-conduction operator with a global receptive field. It combines this mechanism with hierarchical frequency-domain masking and reconstruction across domains to learn multimodal scene representations through self-supervision.",
+    "contribution": "The authors report improvements in memory use, throughput, and task performance across several datasets, presenting physics-inspired diffusion as an alternative design principle for efficient high-resolution remote sensing backbones."
+  },
+  "zh": {
+    "question": "遥感 Foundation Model 能否以低于高成本 Attention 的代价，捕获大范围目标结构与空间关联？",
+    "method": "RS-vHeat 借鉴热传导，用具备全局感受野的 Heat Conduction Operator 模拟区域关联，再结合频域分层 masking 和多域重建开展 self-supervised 学习。",
+    "contribution": "作者在多项任务中报告了内存、吞吐量和精度方面的改善，说明物理过程启发的扩散机制可以成为高分辨率遥感 backbone 的另一种高效设计方向。"
+  }
+}

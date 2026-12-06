@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2204.05381",
+  "basis": "abstract",
+  "en": {
+    "question": "How can self-supervised Vision Transformers learn representations that work across SAR and optical imagery?",
+    "method": "DINO-MM concatenates spatially aligned SAR and optical channels, then randomly removes channels from one modality during augmentation. DINO-style teacher-student distillation therefore sees optical-only, SAR-only, and combined views while learning without manual labels.",
+    "contribution": "Experiments on BigEarthNet-MM support both the ViT backbone and this multimodal training strategy. The approach offers a straightforward route to representations that capture information within each sensor modality and shared information across modalities."
+  },
+  "zh": {
+    "question": "自监督 Vision Transformer 如何同时学习 SAR 与光学影像的有效表征？",
+    "method": "DINO-MM 将配准的 SAR 和光学通道合并，并在增强时随机屏蔽某一模态的通道，使 DINO 式 teacher-student 蒸馏同时接触纯光学、纯 SAR 及联合视图，无需人工标注。",
+    "contribution": "BigEarthNet-MM 上的实验支持 ViT backbone 与这种多模态训练策略的作用。该方法以相对直接的方式学习各模态内部特征以及传感器之间共享的信息。"
+  }
+}

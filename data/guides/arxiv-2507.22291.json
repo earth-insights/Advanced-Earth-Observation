@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2507.22291",
+  "basis": "abstract",
+  "en": {
+    "question": "How can sparse physical labels be converted into accurate maps without building a separate large model for each mapping task?",
+    "method": "AlphaEarth Foundations integrates spatial, temporal, and measurement context from multiple Earth observation sources into a general Embedding field. Annual analysis-ready layers make the learned representation directly reusable rather than requiring users to rerun the complete model pipeline.",
+    "contribution": "Across diverse mapping evaluations, the reported Embeddings outperform compared feature representations without retraining, supporting local-to-global mapping and monitoring with limited labeled observations."
+  },
+  "zh": {
+    "question": "面对稀疏的实地标签，怎样避免为每项制图任务重新建立大型模型，同时保持准确性与效率？",
+    "method": "AlphaEarth Foundations 将多源地球观测的空间、时间和测量上下文汇聚为通用 Embedding field，并以年度、可分析的图层形式提供复用。",
+    "contribution": "多样化制图评测显示，其 Embeddings 无需重新训练即可优于比较的特征方案，为标签有限时从局地到全球的制图及动态监测提供了共同表示。"
+  }
+}

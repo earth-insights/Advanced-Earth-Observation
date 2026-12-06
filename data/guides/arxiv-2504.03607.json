@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2504.03607",
+  "basis": "abstract",
+  "en": {
+    "question": "Can cloud removal become more efficient by starting from the cloudy observation rather than pure noise?",
+    "method": "DB-CR models a Diffusion bridge directly between cloudy and cloud-free distributions. A two-branch backbone with dedicated cross-modality fusion blocks extracts complementary optical and SAR features to guide restoration.",
+    "contribution": "Evaluation on SEN12MS-CR reports high-quality recovery with efficient computation, supporting a restoration-specific generative trajectory and explicit sensor fusion for estimating obscured optical content."
+  },
+  "zh": {
+    "question": "去云是否可以直接从有云观测出发，使生成恢复路径更高效？",
+    "method": "DB-CR 在有云与无云图像分布之间建立 Diffusion bridge，并以双分支 backbone 及专门的跨模态融合模块提取光学和 SAR 互补特征，指导被遮挡区域恢复。",
+    "contribution": "SEN12MS-CR 实验报告高质量及计算效率，检验面向恢复任务的生成路径与显式传感融合，如何共同支持光学内容估计。"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2501.10144",
+  "basis": "abstract",
+  "en": {
+    "question": "How can multispectral satellite observations improve language-grounded scene representation when RGB imagery is ambiguous?",
+    "method": "Spectral LLaVA keeps the SpectralGPT vision backbone frozen and learns a lightweight projection for vision-language alignment. Using BigEarthNet v2, it compares RGB and multispectral scene descriptions and evaluates linear-probe classification alongside joint description and classification.",
+    "contribution": "The results support using spectral information to produce more informative descriptions and semantically refine pretrained features in difficult environmental scenes."
+  },
+  "zh": {
+    "question": "当 RGB 信息不足时，多光谱观测如何改善语言驱动的场景表征？",
+    "method": "Spectral LLaVA 冻结 SpectralGPT 视觉骨干，仅优化轻量投影层完成图文对齐，在 BigEarthNet v2 上比较 RGB 与多光谱描述，并评估线性分类及联合描述生成。",
+    "contribution": "结果支持利用额外光谱信息刻画复杂环境，同时将预训练特征调整为更具语义意义的表征。"
+  }
+}

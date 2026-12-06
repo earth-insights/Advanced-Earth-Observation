@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2505.21089",
+  "basis": "abstract",
+  "en": {
+    "question": "How can VLMs be assessed and trained for disasters that vary across hazard types, regions, and sensing conditions?",
+    "method": "DisasterM3 combines bi-temporal optical and SAR observations with instructions progressing from object recognition and damage assessment to relational reasoning and reports. Evaluation of general and remote sensing VLMs is followed by domain fine-tuning.",
+    "contribution": "Results expose cross-sensor and damage-counting difficulties, while training on the corpus improves multiple tasks and transfer across sensors and disasters, providing a focused resource for disaster response modeling."
+  },
+  "zh": {
+    "question": "面对灾种、地域和观测条件差异，如何评估并训练用于灾害分析的 VLM？",
+    "method": "DisasterM3 结合双时相光学与 SAR 影像，构建从目标识别、损伤评估到关系推理和长篇报告的指令任务，先评估多类 VLM，再进行领域微调。",
+    "contribution": "结果揭示跨传感器和受损目标计数等困难，使用该语料训练后多任务表现及跨灾种迁移改善，为灾害响应中的遥感视觉语言研究提供专门资源。"
+  }
+}

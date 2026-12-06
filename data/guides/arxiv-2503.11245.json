@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2503.11245",
+  "basis": "abstract",
+  "en": {
+    "question": "Can overhead imagery replace costly prior 3D maps for large-scale LiDAR place recognition?",
+    "method": "L2RSI aligns LiDAR point-cloud submaps with remote sensing image submaps in a semantic feature space. A particle-estimation probability-propagation method refines localization using temporal and spatial context, supported by the newly assembled LiRSI-XA dataset.",
+    "contribution": "Experiments report accurate top-ranked localization across a 100-square-kilometer retrieval area and cross-scene generalization without fine-tuning. The framework uses widely available aerial imagery as a lower-cost map proxy for cross-modal localization."
+  },
+  "zh": {
+    "question": "俯视遥感影像能否替代昂贵先验三维地图，实现大范围 LiDAR 地点识别？",
+    "method": "L2RSI 在语义特征空间对齐点云子图与遥感影像子图，再用基于粒子估计的概率传播整合时空信息、细化位置，并构建 LiRSI-XA 配对数据集。",
+    "contribution": "实验报告了百平方公里检索范围内较准确的首位定位，以及无需微调的跨场景泛化，展示了以广泛可得航空影像作为低成本地图代理的跨模态定位方法。"
+  }
+}

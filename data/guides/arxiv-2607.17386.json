@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2607.17386",
+  "basis": "abstract",
+  "en": {
+    "question": "How can an MLLM allocate video tokens to segment small, ambiguous UAV targets under changing aerial viewpoints?",
+    "method": "SkyVLaM derives sparse tokens through a temporal-basis perceiver, regularizes them for complementary temporal information, and selects a coherent dense clip for high-resolution inspection. Its SkyVid dataset supports grounded video conversations and referring video-object segmentation with pixel annotations.",
+    "contribution": "Experiments report more effective visual-token use and improved language-conditioned UAV segmentation, combining broad temporal coverage with detailed local inspection instead of uniformly processing every video frame at high resolution."
+  },
+  "zh": {
+    "question": "MLLM 如何分配视频 token，在变化航空视角下分割微小且外观模糊的 UAV 目标？",
+    "method": "SkyVLaM 通过时间基感知器生成稀疏 token，以正则化鼓励互补时序信息，并选择连贯稠密片段进行高分辨率检查；SkyVid 为定位对话和指代视频目标分割提供像素标注。",
+    "contribution": "实验报告了更有效的视觉 token 利用及更好的语言条件 UAV 分割，结合广泛时间覆盖与局部细节检查，避免所有帧均以高分辨率统一处理。"
+  }
+}

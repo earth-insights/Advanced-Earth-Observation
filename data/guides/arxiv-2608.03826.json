@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2608.03826",
+  "basis": "abstract",
+  "en": {
+    "question": "Can one embedding space support heterogeneous urban queries involving views, regions, semantics, and temporal changes?",
+    "method": "GeoMEB standardizes many geospatial matching tasks across retrieval, question answering, classification, change detection, and grounding. Geo-Embed adapts a shared vision-language backbone for instruction-conditioned query-target matching across images, text, regions, and masks.",
+    "contribution": "The model achieves the strongest overall performance among the compared embedders on the proposed benchmark. The work argues for organizing geospatial embedding learning around explicit relationships between queries and targets rather than treating every task as generic image-text similarity."
+  },
+  "zh": {
+    "question": "同一个 Embedding 空间能否支持涉及视角、区域、语义与时间变化的城市查询？",
+    "method": "GeoMEB 统一检索、问答、分类、变化检测及 grounding 等匹配任务；Geo-Embed 则用共享 vision-language backbone，在指令条件下匹配单图、多图、文本、区域和掩膜等异构输入。",
+    "contribution": "该模型在所建 benchmark 中取得所比较 Embedders 的最佳总体表现。研究强调应明确建模 query-target 关系，而非把所有地理空间任务都简化为普通图文相似度计算。"
+  }
+}

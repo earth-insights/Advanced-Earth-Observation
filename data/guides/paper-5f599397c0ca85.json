@@ -1,0 +1,14 @@
+{
+  "id": "paper-5f599397c0ca85",
+  "basis": "abstract",
+  "en": {
+    "question": "How can aerial object detectors recognize categories beyond their annotated training vocabulary without collecting extensive new labels?",
+    "method": "CastDet uses a student-teacher self-learning framework with RemoteCLIP as an additional semantic teacher. It jointly improves class-agnostic proposals and novel-category classification, while a dynamic label queue maintains useful pseudo-labels during minibatch training.",
+    "contribution": "Experiments on aerial datasets configured for open-vocabulary evaluation report stronger novel-class detection, showing how remotely adapted image-language knowledge can support vocabulary expansion within an end-to-end detector."
+  },
+  "zh": {
+    "question": "航拍目标检测如何超越已标注类别，而不必为每个新类别收集大量标签？",
+    "method": "CastDet 在 student-teacher 自学习中引入 RemoteCLIP 作为额外语义 teacher，同时改善类别无关 proposal 与新类别识别，并通过动态标签队列维护 batch 训练中的高质量伪标签。",
+    "contribution": "作者在按 open-vocabulary 设置评估的航拍数据上报告了新类别检测提升，展示遥感图文知识如何融入端到端 detector，支持目标词汇扩展。"
+  }
+}

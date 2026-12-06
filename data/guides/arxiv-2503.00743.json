@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2503.00743",
+  "basis": "abstract",
+  "en": {
+    "question": "Can learned quality assessment make synthetic remote sensing image-text data more useful than simply collecting more pairs?",
+    "method": "The paper trains a scoring model from remote sensing preference data and uses its rankings to select training examples. It also applies the scorer to reinforcement learning and best-of-N response selection.",
+    "contribution": "Experiments find that a highly ranked subset can outperform full-data training and CLIP-score selection for CLIP and a larger VLM, highlighting data quality as an actionable training resource."
+  },
+  "zh": {
+    "question": "合成遥感图文数据是否可以通过学习式质量评价，比单纯扩大数据量更有效地支持 VLM？",
+    "method": "研究利用遥感图文偏好数据训练评分模型，按分数筛选训练样本，并进一步将其用于 reinforcement learning 与 best-of-N 推理选择，形成贯穿训练和推理的质量信号。",
+    "contribution": "实验显示高分子集可优于全量训练及 CLIP 分数筛选，覆盖 CLIP 和更大的 VLM，说明有针对性的数据筛选能够提高合成数据的使用效率。"
+  }
+}

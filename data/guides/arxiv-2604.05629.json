@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2604.05629",
+  "basis": "abstract",
+  "en": {
+    "question": "Can a language-conditioned foundation model replace separate restoration systems for different remote sensing sensors and degradations?",
+    "method": "LLaRS aligns heterogeneous bands with optimal transport, processes features through spatial, spectral, and attention-based expert layers, and balances multitask training dynamically. LLaRS1M combines paired observations and synthetic degradations with natural-language instructions.",
+    "contribution": "Restoration and enhancement experiments report broad gains and efficient transfer to unseen data, demonstrating how shared low-level processing can remain adaptable to task prompts and heterogeneous sensor bands."
+  },
+  "zh": {
+    "question": "语言条件 foundation model 能否统一不同遥感传感器和退化类型的恢复任务？",
+    "method": "LLaRS 以 optimal transport 对齐异构波段，通过空间、光谱和 attention 专家层处理特征，并动态平衡多任务训练；LLaRS1M 将真实配对观测、合成退化及自然语言指令结合。",
+    "contribution": "多种恢复与增强实验报告提升，参数高效微调检验未见数据适配，展示共享低层视觉处理对任务 prompt 和多源波段的灵活响应。"
+  }
+}

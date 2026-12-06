@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2503.11070",
+  "basis": "abstract",
+  "en": {
+    "question": "Can one compact vision-language foundation model support remote sensing interpretation at image, region, and pixel scales?",
+    "method": "Falcon represents diverse tasks through natural-language prompts and text outputs. It is instruction-tuned with Falcon_SFT, a large multitask collection combining multiresolution, multiview imagery, diverse instructions, and hierarchical annotations that receive sampled manual verification.",
+    "contribution": "The authors report broad performance across 14 tasks and 67 datasets with a 0.7B-parameter model, presenting a unified resource for remote sensing understanding and reasoning."
+  },
+  "zh": {
+    "question": "一个紧凑的视觉语言 foundation model，能否同时处理图像、区域和像素尺度的遥感解译？",
+    "method": "Falcon 用自然语言指令和文本输出统一多种任务，并以 Falcon_SFT 进行 instruction tuning。该数据集包含多分辨率、多视角影像、多样指令与分层标注，且经过人工抽样核验。",
+    "contribution": "作者在 14 类任务、67 个数据集上报告了具有竞争力的结果，说明 0.7B 参数模型也可支持广泛的遥感理解与推理任务。"
+  }
+}

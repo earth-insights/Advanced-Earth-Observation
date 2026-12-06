@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2306.16269",
+  "basis": "abstract",
+  "en": {
+    "question": "How can SAM perform automatic, category-aware instance segmentation on remote sensing images without manually supplied prompts?",
+    "method": "RSPrompter learns to generate suitable prompts for the pretrained Segment Anything Model and incorporates semantic category information. The authors also develop and compare related instance-segmentation variants informed by other SAM adaptation approaches.",
+    "contribution": "Experiments on WHU building, NWPU VHR-10, and SSDD validate the learned-prompt strategy. The study demonstrates how a broadly pretrained, category-agnostic segmenter can be adapted into an automated remote sensing instance-segmentation system."
+  },
+  "zh": {
+    "question": "如何让 SAM 在无需人工 prompt 的情况下，自动完成具有类别语义的遥感实例分割？",
+    "method": "RSPrompter 学习为预训练 Segment Anything Model 生成适当 prompt，并引入语义类别信息；研究还结合 SAM 社区的适配思路构建相关实例分割变体进行比较。",
+    "contribution": "WHU building、NWPU VHR-10 和 SSDD 上的实验验证了可学习 prompt 的效果，展示了将通用、类别无关分割器转化为自动遥感实例分割系统的途径。"
+  }
+}

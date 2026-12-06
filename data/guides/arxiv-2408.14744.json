@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2408.14744",
+  "basis": "abstract",
+  "en": {
+    "question": "Can open geographic data and LLMs provide richly described remote sensing imagery without large manual annotation efforts?",
+    "method": "RSTeller combines imagery obtained through Google Earth Engine with OpenStreetMap information and LLM-generated captions. The workflow produces paired descriptions at scale and evaluates their usefulness through continual pretraining of existing vision-language models.",
+    "contribution": "Reported scene-understanding gains support a scalable data-construction strategy that converts openly available geographic semantics into useful multimodal supervision."
+  },
+  "zh": {
+    "question": "开放地理数据与 LLM 能否减少生成丰富遥感图文标注所需的人工工作？",
+    "method": "RSTeller 将 Google Earth Engine 影像、OpenStreetMap 信息和 LLM 描述生成结合，以可扩展流程构建图文配对，并通过现有 VLM 的持续预训练检验数据价值。",
+    "contribution": "场景理解实验支持将开放地理语义转化为多模态监督的思路，为降低领域专家和人工描述成本提供实际路径。"
+  }
+}

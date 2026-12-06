@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2609.22834",
+  "basis": "abstract",
+  "en": {
+    "question": "Which lost spatial cues prevent image-level vision-language models from producing precise open-vocabulary remote sensing masks?",
+    "method": "SatOV restores spatial priors without training at two stages. Residual QQ Attention combines intermediate-layer Query-Key attention with final Query-Query attention to recover structure, while Spatially Modulated Upsampling uses the original high-resolution RGB image to guide texture and boundary reconstruction.",
+    "contribution": "Results on four datasets support improvements in training-free segmentation, linking better dense predictions to recovering both structural relationships and fine spatial detail."
+  },
+  "zh": {
+    "question": "面向图像级识别的 VLM 丢失了哪些空间信息，导致遥感 open-vocabulary mask 不够精确？",
+    "method": "SatOV 无需训练，在两个阶段恢复空间先验：Residual QQ Attention 融合中间层 Query-Key 与末层 Query-Query attention 以恢复结构；Spatially Modulated Upsampling 利用原始高分辨率 RGB 引导纹理和边界重建。",
+    "contribution": "四个数据集的结果支持其改善密集预测的效果，强调结构关系与细粒度空间分辨率需要协同恢复。"
+  }
+}

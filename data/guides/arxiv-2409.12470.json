@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2409.12470",
+  "basis": "abstract",
+  "en": {
+    "question": "How can hyperspectral synthesis become controllable without sacrificing spectral fidelity when training images are scarce?",
+    "method": "HSIGene uses latent Diffusion with multiple conditioning inputs. Its data augmentation first upsamples hyperspectral images through RGB superresolution and a Rectangular Guided Attention Network, then crops richer spatial patches for training.",
+    "contribution": "Experiments show realistic synthetic hyperspectral data supporting denoising and superresolution, connecting controllable generation with a strategy for expanding spatial diversity while retaining the spectral information needed for downstream restoration."
+  },
+  "zh": {
+    "question": "高光谱训练数据有限时，如何实现可控生成并保持光谱保真？",
+    "method": "HSIGene 基于 latent Diffusion 支持多条件控制；数据增强先进行 RGB 波段超分辨率，再通过 Rectangular Guided Attention Network 引导高光谱超分辨率，最后裁剪获得更丰富的训练 patch。",
+    "contribution": "实验展示合成高光谱数据对去噪及超分辨率任务的支持，将可控生成与兼顾光谱信息的空间多样性扩展相结合。"
+  }
+}

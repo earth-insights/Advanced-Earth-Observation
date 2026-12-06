@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2602.17665",
+  "basis": "abstract",
+  "en": {
+    "question": "How can geospatial Agents coordinate visual, spectral, and GIS operations while preserving spatial correctness across long reasoning traces?",
+    "method": "OpenEarthAgent standardizes tools under an executable registry and trains on structured satellite-question trajectories. Deterministic replay checks whether generated steps run correctly, combining raster and GIS functions with spectral-index analysis within a consistent callable interface.",
+    "contribution": "The reported results show improved tool-driven geospatial reasoning across application domains, with released traces and models providing a reproducible basis for studying interpretable and spatially grounded EO Agents."
+  },
+  "zh": {
+    "question": "地理空间 Agent 怎样协调视觉、光谱与 GIS 操作，并在多步推理中保持空间正确性？",
+    "method": "OpenEarthAgent 用统一的可执行 registry 管理工具，根据卫星影像问答轨迹训练策略，再通过确定性 replay 检查步骤是否可运行，将 raster、GIS 与光谱指数分析纳入一致接口。",
+    "contribution": "所报告的跨应用结果显示工具推理有所改善，开放轨迹与模型也为研究可解释、空间 Grounding 可靠的 EO Agent 提供了可复现基础。"
+  }
+}

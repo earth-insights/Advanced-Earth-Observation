@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2505.16793",
+  "basis": "abstract",
+  "en": {
+    "question": "How robust are Earth observation foundation models when input imagery contains realistic visual or geometric corruption?",
+    "method": "REOBench evaluates masked-modeling, contrastive and vision-language pretrained systems across six tasks and twelve corruption types on high-resolution optical imagery. It compares how degradation changes with task, architecture, model scale and perturbation type.",
+    "contribution": "The findings expose substantial sensitivity to corrupted inputs, with comparatively stronger robustness from vision-language models in multimodal tasks, motivating reliability-focused evaluation beyond clean-image accuracy."
+  },
+  "zh": {
+    "question": "面对真实的外观退化或几何扰动，地球观测 Foundation Models 是否仍然可靠？",
+    "method": "REOBench 在高分辨率光学影像上设置六类任务和十二种扰动，比较 masked modeling、对比学习与视觉语言预训练，并分析任务、架构、规模和扰动类型的影响。",
+    "contribution": "结果揭示干净数据上的高精度并不等同于鲁棒性；VLM 在部分多模态任务中表现较稳健，为面向可靠性的模型评估提供参照。"
+  }
+}

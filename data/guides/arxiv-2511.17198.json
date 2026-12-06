@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2511.17198",
+  "basis": "abstract",
+  "en": {
+    "question": "How should specialized Agents be organized when geospatial workflows have strict dependencies and numerous intermediate products?",
+    "method": "HTAM arranges sub-Agents in a hierarchy that mirrors a domain's task-dependency graph rather than imitating social roles. EarthAgent instantiates the framework, while GeoPlan-bench evaluates realistic multi-step planning through tool choice, path similarity, and logical completeness.",
+    "contribution": "The reported comparisons favor this task-centered organization over established Agent frameworks, suggesting that procedural structure is a useful architectural prior for dependable domain-specific autonomy."
+  },
+  "zh": {
+    "question": "地理空间流程存在严格依赖和大量中间产物时，专门 Agent 系统应怎样组织，才能保证程序逻辑？",
+    "method": "HTAM 不以角色扮演划分协作，而让 sub-Agents 的层级对应领域任务依赖图。EarthAgent 实现该框架，GeoPlan-bench 则评价工具选择、路径相似度与逻辑完整性。",
+    "contribution": "比较实验支持这种任务中心结构，说明把专业流程本身作为架构先验，有助于构建更可靠的领域自主系统。"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2504.04988",
+  "basis": "abstract",
+  "en": {
+    "question": "How can remote sensing VLMs answer questions requiring landmark context and external knowledge beyond generic scene descriptions?",
+    "method": "The work builds RSWK, pairing satellite images of landmarks across many countries with domain and world knowledge. RS-RAG embeds image-text knowledge into a shared vector database, retrieves and reranks relevant entries, and inserts them into knowledge-augmented prompts for response generation.",
+    "contribution": "Reported gains in captioning, classification, and visual question answering suggest that multimodal retrieval can ground remote sensing responses in richer contextual information."
+  },
+  "zh": {
+    "question": "当问题需要地标背景和外部知识时，遥感 VLM 如何突破通用场景描述的限制？",
+    "method": "研究构建 RSWK，将多国地标卫星影像与遥感及世界知识配对。RS-RAG 通过共享向量空间建立多模态知识库，再检索、重排序相关内容，并组织成增强 prompt 引导回答。",
+    "contribution": "作者在 captioning、分类和 VQA 中报告了提升，说明多模态检索能够为复杂或依赖上下文的遥感问答提供更丰富的知识依据。"
+  }
+}

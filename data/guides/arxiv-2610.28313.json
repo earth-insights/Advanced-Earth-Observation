@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2610.28313",
+  "basis": "abstract",
+  "en": {
+    "question": "Can a single encoder inherit complementary capabilities from foundation models trained with different objectives, sensors, and resolutions?",
+    "method": "Pangaea-Latents exposes frozen representations from several GFMs alongside reproduced baselines to examine their overlap. GeoMixture then aligns a vision Transformer to multiple teacher representations through a multi-representation alignment objective.",
+    "contribution": "The preliminary results indicate that diverse model features are neither redundant nor entirely separate, and that combined alignment can improve cross-task consistency even when it does not maximize performance on every individual task."
+  },
+  "zh": {
+    "question": "不同训练目标、模态和分辨率产生的 Foundation Model 能力是否互补，一个 encoder 能否同时继承这些优势？",
+    "method": "Pangaea-Latents 提供多种 GFM 的冻结表示及复现 baseline，用于分析表示重叠；GeoMixture 再通过多表示对齐目标，将 vision Transformer 对齐到多个模型。",
+    "contribution": "初步结果表明，这些特征既非完全冗余，也非彼此分离；联合对齐可以换取更稳定的跨任务表现，但不意味着每个单项任务都达到最高精度。"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2306.03831",
+  "basis": "abstract",
+  "en": {
+    "question": "How can researchers evaluate whether pretrained models generalize across meaningful Earth monitoring tasks?",
+    "method": "GEO-Bench assembles twelve curated tasks spanning classification and segmentation. The authors adapt these datasets for model evaluation, provide a consistent procedure for measuring and aggregating performance, and compare twenty baseline models.",
+    "contribution": "The contribution is a shared evaluation foundation for remote sensing pretraining research. Its task diversity and reporting methodology help researchers compare model transfer more reliably than isolated results from a single downstream application."
+  },
+  "zh": {
+    "question": "如何判断预训练模型能否跨越多种有实际意义的地球监测任务泛化？",
+    "method": "GEO-Bench 汇集分类和分割两类共十二项任务，针对模型评测整理数据，提供统一的测试和结果汇总方法，并比较二十个基线模型。",
+    "contribution": "这项工作的核心是建立遥感预训练研究的共同评测基础。多任务设计与统一报告方式有助于比较表征的迁移能力，减少仅凭单一下游应用结果判断模型优劣所带来的偏差。"
+  }
+}

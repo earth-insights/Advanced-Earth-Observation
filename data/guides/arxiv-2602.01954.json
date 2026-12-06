@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2602.01954",
+  "basis": "abstract",
+  "en": {
+    "question": "Are category names sufficient to specify remote sensing detection targets when their meaning varies across applications?",
+    "method": "RS-MPOD adds exemplar-based visual prompts to open-vocabulary detection. A visual prompt encoder extracts appearance cues, and a fusion module combines them with text when available, also permitting category specification without textual input.",
+    "contribution": "Standard, cross-dataset, and fine-grained evaluations show benefits under semantic ambiguity and distribution shifts, presenting visual examples as another practical way to define the desired category."
+  },
+  "zh": {
+    "question": "当类别语义随应用改变时，仅靠名称是否足以指定遥感检测目标？",
+    "method": "RS-MPOD 在 open-vocabulary 检测中加入基于实例的 visual prompt，由专门 encoder 提取外观线索；有文本时通过融合模块联合使用，也支持不依赖文本的类别指定。",
+    "contribution": "标准、跨数据集和细粒度评估显示视觉提示在语义歧义及分布变化下的作用，为研究者使用示例定义目标类别提供灵活途径。"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2611.27110",
+  "basis": "abstract",
+  "en": {
+    "question": "Can remote sensing agents retain newly acquired tools and successful workflow knowledge across tasks without changing model parameters?",
+    "method": "RemoteEvolver treats the external harness as editable infrastructure. Execution feedback triggers acquisition of missing tools and turns verified successes into reusable skills, which jointly inform planning and execution on later tasks.",
+    "contribution": "The reported benchmark gains under complete and incomplete toolsets support capability expansion outside the base model, rather than limiting learning to rearranging a fixed collection of tools."
+  },
+  "zh": {
+    "question": "不更新模型参数，遥感 Agent 能否持续保留新工具与成功流程经验？",
+    "method": "RemoteEvolver 将外部 harness 视为可编辑基础设施，利用执行反馈补充缺失工具，并将核验成功的任务经验提炼为可复用技能，支持后续规划与执行。",
+    "contribution": "完整及不完整工具条件下的基准收益支持模型外部能力扩展，使经验积累不再局限于重排固定工具集合。"
+  }
+}

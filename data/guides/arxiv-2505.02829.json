@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2505.02829",
+  "basis": "abstract",
+  "en": {
+    "question": "Can language-guided models identify and segment satellite-image targets described through implicit, multi-object reasoning?",
+    "method": "LISAt combines scene description, visual question answering, and reasoning segmentation in a remote sensing VLM. Training uses the curated GRES reasoning-segmentation annotations and the larger PreGRES multimodal question-answering resource.",
+    "contribution": "Reported comparisons show gains on description and reasoning segmentation tasks, indicating the value of domain-specific examples that connect complex user instructions to the objects and pixels they refer to."
+  },
+  "zh": {
+    "question": "语言模型能否理解隐含涉及多个目标的指令，并在卫星影像中给出对应分割？",
+    "method": "LISAt 在遥感 VLM 中结合场景描述、视觉问答和 reasoning segmentation，通过 GRES 的推理分割标注及更大规模的 PreGRES 多模态问答数据进行训练。",
+    "contribution": "实验在描述与推理分割任务中报告相对已有模型的提升，展示将复杂用户指令、目标关系与像素 mask 联系起来的领域数据，对遥感语言交互的作用。"
+  }
+}

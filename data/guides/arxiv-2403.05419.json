@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2403.05419",
+  "basis": "abstract",
+  "en": {
+    "question": "How can masked Transformer pretraining exploit scale information while remaining applicable to optical and multispectral satellite images?",
+    "method": "SatMAE++ reconstructs imagery at multiple scales, extending the masked-autoencoding framework with convolutional upsampling blocks. This design incorporates scale structure during pretraining and permits additional reconstruction scales to be introduced without restricting learning to a single sensor modality.",
+    "contribution": "Experiments across several datasets report improvements over compared approaches, indicating that multi-scale reconstruction is useful for satellite representations beyond a single-resolution pretraining objective."
+  },
+  "zh": {
+    "question": "Masked Transformer 预训练怎样利用尺度信息，同时适用于光学和多光谱卫星影像？",
+    "method": "SatMAE++ 在 MAE 框架中加入卷积上采样模块，要求模型进行多尺度重建，并允许继续扩展重建尺度，使预训练不再忽略遥感影像中的尺度结构。",
+    "contribution": "多个数据集上的实验报告了相对比较方法的提升，说明多尺度重建对卫星表示学习具有价值，也为兼顾不同影像模态的 Transformer 预训练提供了简洁方案。"
+  }
+}

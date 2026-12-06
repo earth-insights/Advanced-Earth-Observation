@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2604.10721",
+  "basis": "abstract",
+  "en": {
+    "question": "Can a generative MLLM become an effective retriever for text-described ground scenes and satellite imagery?",
+    "method": "The framework uses parameter-efficient fine-tuning to optimize internal MLLM representations for cross-modal retrieval while retaining pretrained multimodal knowledge. Systematic comparisons examine backbone and feature aggregation choices without redesigning the overall architecture.",
+    "contribution": "Results on geolocation retrieval benchmarks report strong recall with relatively few trainable parameters, offering practical evidence for adapting semantic generative models into scalable cross-view embedding systems."
+  },
+  "zh": {
+    "question": "生成式 MLLM 能否转化为文本街景描述与卫星影像之间的有效检索器？",
+    "method": "该框架通过 parameter-efficient fine-tuning 优化 MLLM 内部检索表示，保留已有多模态知识，并系统比较 backbone 与特征聚合选择，无需重新设计整体结构。",
+    "contribution": "地理定位检索 benchmark 报告以较少可训练参数取得较强召回，说明语义生成模型可适配为跨视角 Embedding 系统，并为实际模型选择提供依据。"
+  }
+}

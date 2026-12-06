@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2503.23330",
+  "basis": "abstract",
+  "en": {
+    "question": "How can remote sensing MLLMs precisely locate small objects while describing each object’s fine-grained attributes?",
+    "method": "EagleVision introduces an Attribute Disentangle module that learns separate visual tokens for distinct attributes. EVAttrs-95K supplies object-level instruction supervision, while EVBench evaluates attribute understanding alongside detection.",
+    "contribution": "Experiments report leading performance on fine-grained detection and object attributes. The study argues that localization and attribute comprehension reinforce one another, extending remote sensing MLLMs beyond coarse descriptions of entire images."
+  },
+  "zh": {
+    "question": "如何让遥感 MLLM 精确定位小目标，并描述每个目标的细粒度属性？",
+    "method": "EagleVision 引入 Attribute Disentangle 模块，以相互区分的视觉 token 表达不同属性；EVAttrs-95K 为目标级指令微调提供监督，EVBench 用于评估检测与属性理解。",
+    "contribution": "实验报告了细粒度检测及目标属性理解方面的领先表现，说明定位和属性理解可以相互促进，帮助遥感 MLLM 从整图粗略描述迈向更具体的目标分析。"
+  }
+}

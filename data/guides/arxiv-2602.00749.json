@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2602.00749",
+  "basis": "abstract",
+  "en": {
+    "question": "Can autoregressive generation restore hyperspectral images more efficiently while retaining structure under mixed degradations?",
+    "method": "HSI-VAR progressively models spatial and spectral dependencies through visual autoregression. Latent-condition alignment supports semantic consistency, degradation-aware guidance encodes mixtures of corruptions in Embedding space, and a spatial-spectral adaptation module refines reconstruction during decoding.",
+    "contribution": "Across nine all-in-one restoration benchmarks, the authors report improved accuracy and substantial speed advantages over Diffusion methods, proposing progressive generation as a practical alternative to long iterative restoration chains."
+  },
+  "zh": {
+    "question": "面对混合退化，autoregressive 生成能否更高效地恢复高光谱影像并保留结构？",
+    "method": "HSI-VAR 通过 visual autoregression 渐进建模空间与光谱依赖，结合 latent-condition 对齐、在 Embedding 空间表达混合退化的引导，以及解码阶段的空间光谱适配模块。",
+    "contribution": "作者在九个 all-in-one 恢复 benchmark 上报告精度提升及相对 Diffusion 的明显速度优势，为高维高光谱影像提供了长迭代恢复流程之外的生成式方案。"
+  }
+}

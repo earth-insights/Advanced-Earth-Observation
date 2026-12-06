@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2310.00022",
+  "basis": "abstract",
+  "en": {
+    "question": "How can masked pretraining preserve context in dense remote sensing scenes without a clearly isolated foreground object?",
+    "method": "CtxMIM uses a Siamese setup with two patch sets and a context-enhanced generative branch. Context-consistency constraints guide reconstruction, encouraging object- and pixel-level features without requiring particular geographic or temporal relationships between samples.",
+    "contribution": "The reported transfer across classification, detection and segmentation tasks supports context-aware reconstruction as a route to broadly useful remote sensing representations."
+  },
+  "zh": {
+    "question": "在对象密集且缺少明确前景的遥感场景中，遮蔽预训练如何保留上下文？",
+    "method": "CtxMIM 通过孪生结构处理两组 patch，并加入上下文增强生成分支，以一致性约束引导重建；其训练不依赖特定地理或时间关系。",
+    "contribution": "分类、检测与分割等迁移实验支持这一设计，表明结合场景上下文的重建可同时促进对象级和像素级表征学习。"
+  }
+}

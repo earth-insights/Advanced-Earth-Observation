@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2507.10403",
+  "basis": "abstract",
+  "en": {
+    "question": "How can text retrieval search both SAR and multispectral archives rather than remain confined to RGB satellite imagery?",
+    "method": "CLOSP introduces the CrisisLandMark corpus and uses textual annotations to connect unpaired optical and SAR images in a shared Embedding space. Its geographic extension, GeoCLOSP, additionally incorporates coordinates to capture location-dependent information.",
+    "contribution": "The experiments report stronger retrieval and semantic transfer into SAR, while distinguishing the general semantic strengths of CLOSP from GeoCLOSP's benefits for geographically specific crisis events and rare features."
+  },
+  "zh": {
+    "question": "文本检索怎样同时利用 SAR 与多光谱卫星档案，而不局限于 RGB 影像？",
+    "method": "CLOSP 构建 CrisisLandMark 语料，用文本桥接非配对的光学与 SAR 观测，在统一 Embedding 空间中对齐两者；GeoCLOSP 进一步加入地理坐标。",
+    "contribution": "实验报告了更强检索能力及向 SAR 的语义迁移，并区分了 CLOSP 的一般语义优势和 GeoCLOSP 对地点相关灾害事件、稀有地理特征的专门优势。"
+  }
+}

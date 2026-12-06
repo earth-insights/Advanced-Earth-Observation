@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2611.19146",
+  "basis": "abstract",
+  "en": {
+    "question": "Can correct regions within an image help repair visually similar regions that open-vocabulary segmentation misclassifies?",
+    "method": "Puzzle iteratively revisits predictions using their history and a visual-similarity prior. A lightweight controller adjusts which patches supply information and how strongly others rely on them, with adaptive stopping and a frozen segmentation model.",
+    "contribution": "Experiments report transferable gains across models and datasets without retraining the controller, showing how repeated inference can exploit useful evidence already present in an image’s initial predictions."
+  },
+  "zh": {
+    "question": "同图中已正确识别的区域，能否帮助纠正视觉相似区域的 open-vocabulary 分割错误？",
+    "method": "Puzzle 结合预测历史和视觉相似先验迭代推理，以轻量 controller 调节各 patch 提供信息的贡献及对相似区域的依赖，并自适应决定停止时机，保持分割模型冻结。",
+    "contribution": "跨模型、跨数据集实验报告可迁移提升，无需重新训练 controller，说明初次预测中已有的正确证据可以继续用于后续修正。"
+  }
+}

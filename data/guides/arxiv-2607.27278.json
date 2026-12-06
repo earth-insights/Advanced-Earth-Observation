@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2607.27278",
+  "basis": "abstract",
+  "en": {
+    "question": "How should open-vocabulary Earth observation be evaluated beyond narrow labels and simple text prompts?",
+    "method": "OVEarth-Bench expands hierarchical category coverage and query diversity, including positive and negative expressions, referring phrases, and reasoning requests. It assesses mask and box localization under a unified zero-shot protocol across general and Earth-observation-specific methods.",
+    "contribution": "Broader categories stabilize rankings, while MLLM-based approaches perform strongest overall in the reported comparison. The benchmark reveals limited current capability and challenges the assumption that domain specialization necessarily produces better open-vocabulary localization."
+  },
+  "zh": {
+    "question": "开放词汇地球观测应如何超越狭窄类别集与简单文本提示进行评测？",
+    "method": "OVEarth-Bench 扩展层次类别覆盖与查询多样性，加入正负表达、指代表达和推理问题，在统一 zero-shot 协议下评估通用及遥感专用方法的掩膜与边界框定位。",
+    "contribution": "更广的类别覆盖使模型排名更稳定，所测方法中基于 MLLM 的方案总体最强。结果揭示当前能力仍有限，也提醒研究者不能直接把领域专用设计等同于更强的 open-vocabulary 定位。"
+  }
+}

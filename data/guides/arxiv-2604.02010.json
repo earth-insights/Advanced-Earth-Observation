@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2604.02010",
+  "basis": "abstract",
+  "en": {
+    "question": "How can DINO’s spatial detail improve CLIP-based remote sensing segmentation without disrupting language-aligned semantics?",
+    "method": "DR-Seg separates CLIP channels into semantics-dominated and structure-dominated subspaces, then applies targeted DINO-guided structural enhancement. Prior-driven graph rectification refines spatial predictions, while uncertainty-guided fusion balances the refined branch against the original CLIP branch.",
+    "contribution": "Experiments across eight benchmarks report leading open-vocabulary segmentation performance, supporting selective structural correction rather than treating every CLIP feature channel as equally suitable for geometric modification."
+  },
+  "zh": {
+    "question": "如何利用 DINO 的空间细节改善 CLIP 遥感分割，同时保留语言对齐的语义信息？",
+    "method": "DR-Seg 将 CLIP 通道拆分为语义主导与结构主导子空间，针对性地引入 DINO 结构增强；先验驱动的图校正细化预测，再通过不确定性感知融合整合校正分支与原始 CLIP 分支。",
+    "contribution": "八个基准的实验报告了领先的 open-vocabulary 分割表现，支持根据通道功能进行选择性结构修正，而非统一改造全部特征。"
+  }
+}

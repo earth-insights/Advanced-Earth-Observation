@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2507.06231",
+  "basis": "abstract",
+  "en": {
+    "question": "Does separating target localization from boundary extraction improve referring segmentation in complex remote sensing scenes?",
+    "method": "RSRefSeg 2 uses CLIP to generate coarse semantic localization prompts, then directs SAM to produce detailed masks. A cascaded second-order prompter decomposes text embeddings into complementary subspaces to reduce incorrect activation when multiple entities are described.",
+    "contribution": "Tests on referring segmentation benchmarks report gains in mask accuracy and complex semantic interpretation, supporting explicit collaboration between alignment and segmentation foundation models."
+  },
+  "zh": {
+    "question": "将目标定位与边界提取分开，能否改善复杂遥感场景中的指代分割？",
+    "method": "RSRefSeg 2 先利用 CLIP 生成粗定位语义 prompt，再引导 SAM 输出精细 mask；级联二阶 prompter 将文本 Embedding 分解到互补语义子空间，减少多实体描述引起的错误激活。",
+    "contribution": "多个指代分割 benchmark 的实验报告精度与复杂语义理解改善，支持由对齐模型和分割 foundation model 分工协作的设计。"
+  }
+}

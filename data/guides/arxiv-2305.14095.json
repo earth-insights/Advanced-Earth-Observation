@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2305.14095",
+  "basis": "abstract",
+  "en": {
+    "question": "How can CLIP adapt to specialist domains when paired captions are scarce but additional unlabeled images are available?",
+    "method": "S-CLIP generates caption-level pseudo-labels through optimal transport between paired and unpaired images. A complementary keyword-level objective uses nearby labeled examples with partial-label learning, allowing image collections without captions to contribute to contrastive training.",
+    "contribution": "Experiments across specialist domains, including remote sensing, show improved zero-shot classification and retrieval with fewer image-text pairs, offering an alternative to acquiring extensive domain-specific caption supervision."
+  },
+  "zh": {
+    "question": "专业领域中图文配对数据不足、但仍有大量未配文影像时，CLIP 应怎样利用这些额外数据？",
+    "method": "S-CLIP 通过 paired 与 unpaired 影像间的 Optimal Transport 生成 caption 级伪标签，再结合邻近样本关键词和 partial-label learning，为对比训练提供互补监督。",
+    "contribution": "包括遥感在内的多个领域实验显示，该方法能用更少图文对改善 zero-shot 分类与检索，为减少专门 caption 标注需求提供了路径。"
+  }
+}

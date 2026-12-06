@@ -1,0 +1,15 @@
+{
+  "id": "paper-830ba501be3da9",
+  "basis": "abstract",
+  "en": {
+    "question": "How can a single remote sensing image produce region-adapted change supervision without paired observations?",
+    "method": "PRISM obtains building masks with a foundation model, removes selected regions, and uses generative inpainting to synthesize plausible alternative landscapes. Morphological processing and descriptive prompts integrate modified content with its surroundings.",
+    "contribution": "Experiments evaluate reduced annotation dependence and cross-region adaptability, treating controlled object removal as a scalable source of synthetic temporal pairs for unsupervised change detection modeling."
+  },
+  "zh": {
+    "question": "单幅遥感影像如何生成适合当地环境的变化监督，而无需双时相配对？",
+    "method": "PRISM 用 foundation model 获取建筑 mask，移除选定区域，再通过 generative inpainting 合成合理景观，结合形态学处理与描述 prompt 使修改融入周边。",
+    "contribution": "实验评估标注需求与跨区域适应性，将受控目标移除转化为合成时间对，为无监督变化建模提供可扩展的数据来源。"
+  },
+  "editorialAbstract": "PRISM creates synthetic change pairs from single images by masking buildings and inpainting alternative landscapes. Foundation-model segmentation, morphological processing, and text guidance support context-aware modifications, with experiments examining annotation savings and adaptation across regions for unsupervised change detection."
+}

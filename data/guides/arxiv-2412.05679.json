@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2412.05679",
+  "basis": "abstract",
+  "en": {
+    "question": "How can one compact remote sensing VLM understand whole images, localized regions, individual pixels, and changes between images?",
+    "method": "RSUniVLM combines a Granularity-oriented Mixture of Experts architecture with instruction data assembled from remote sensing and general datasets. Its approximately one-billion-parameter model covers localization, visual question answering, segmentation, and multi-image analysis.",
+    "contribution": "Experiments report strong performance across these tasks, including change detection and change captioning, suggesting that different spatial granularities can share a unified end-to-end model."
+  },
+  "zh": {
+    "question": "如何让一个紧凑的遥感 VLM 同时理解整幅影像、局部区域、像素以及多幅影像之间的变化？",
+    "method": "RSUniVLM 采用面向粒度的 Mixture of Experts 架构，并整合遥感与通用数据集构建指令数据。约十亿参数的模型覆盖定位、视觉问答、分割及多影像分析。",
+    "contribution": "实验报告了跨任务的较强表现，包括变化检测和变化描述，表明不同空间粒度的理解任务可以统一到一个端到端模型中。"
+  }
+}

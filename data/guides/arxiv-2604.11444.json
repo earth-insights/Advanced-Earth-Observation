@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2604.11444",
+  "basis": "abstract",
+  "en": {
+    "question": "How can SAR imagery be generated globally while preserving both geographic scene structure and realistic scattering textures?",
+    "method": "HuiYanEarth-SAR combines AlphaEarth-based geospatial priors with implicit scattering-characteristic modeling. Geographic coordinates condition the generation process, with the priors controlling macroscopic structure and scattering modeling supporting fine-scale radar appearance.",
+    "contribution": "The paper presents a foundation-model approach to geographically conditioned SAR simulation and scene creation. It connects geographic knowledge with scattering-aware generation to address data scarcity and support higher-confidence Earth digital twins."
+  },
+  "zh": {
+    "question": "如何在全球 SAR 影像生成中，同时保留地理场景结构与真实散射纹理？",
+    "method": "HuiYanEarth-SAR 将基于 AlphaEarth 的地理空间先验与隐式散射特征建模结合，仅以地理坐标作为生成条件，由先验控制宏观结构，并通过散射建模约束细尺度雷达外观。",
+    "contribution": "研究提出面向地理条件 SAR 模拟与场景创建的 foundation model 路径，连接地理知识和散射感知生成，为缓解数据稀缺及构建高可信地球数字孪生提供技术支持。"
+  }
+}

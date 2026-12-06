@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2604.23166",
+  "basis": "abstract",
+  "en": {
+    "question": "Can satellite representations track local wealth changes when household surveys are sparse and labels become outdated?",
+    "method": "Tempov learns from bi-temporal Landsat pairs through self-supervision and adapts to survey labels with parameter-efficient fine-tuning. The evaluation includes forecasting beyond observed label dates, retrospective estimation, and long-term change tracking across countries and an Africa-wide setting.",
+    "contribution": "Reported gains under temporal shift and limited labels support using routinely acquired imagery for more timely wealth monitoring, while the generated maps reveal substantial spatial variation in economic change."
+  },
+  "zh": {
+    "question": "家庭调查稀疏、标签快速过时时，卫星表示能否持续刻画地方财富水平及其长期变化？",
+    "method": "Tempov 从双时相 Landsat 影像对进行 self-supervised 学习，再以参数高效方式适配调查标签，评价跨年份预测、历史回溯和长期变化追踪，并扩展到跨国及非洲整体场景。",
+    "contribution": "结果显示其在时间偏移和少量标签下具有优势，生成地图揭示了经济变化的空间差异，为更及时、可扩展的财富监测提供了方法基础。"
+  }
+}

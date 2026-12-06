@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2410.19965",
+  "basis": "abstract",
+  "en": {
+    "question": "What does it take to train billion-parameter foundation models for high-resolution satellite imagery outside industrial laboratories?",
+    "method": "OReole-FM combines high-resolution optical data with high-performance computing to pretrain large Vision Transformers. The study examines model variants on classification, segmentation, and detection, while documenting dataset construction, initialization choices, and practical training challenges.",
+    "contribution": "The experiments emphasize that increasing parameter count requires corresponding data scaling. By describing implementation details often omitted from model papers, the work offers practical guidance for geospatial researchers planning larger-scale training and reproducible evaluation."
+  },
+  "zh": {
+    "question": "工业实验室之外的研究团队，如何训练十亿参数级高分辨率卫星 foundation models？",
+    "method": "OReole-FM 联合高分辨率光学数据与高性能计算预训练大型 Vision Transformer，在分类、分割和检测任务上比较模型变体，并讨论数据集构建、初始化及训练中的技术难点。",
+    "contribution": "实验强调参数规模扩展需要相应的数据扩展。文章补充许多模型论文较少呈现的工程细节，为地理空间领域开展更大规模训练及可复现评测提供实践参考。"
+  }
+}

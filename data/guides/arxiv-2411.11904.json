@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2411.11904",
+  "basis": "abstract",
+  "en": {
+    "question": "Can one remote sensing visual-grounding model flexibly return horizontal boxes, oriented boxes, or pixel masks?",
+    "method": "GeoGround unifies these output forms within a large vision-language framework. Its Text-Mask technique provides pixel-level outputs without customizing the VLM architecture, while prompt-assisted and geometry-guided learning encourage consistency between different supervisory signals and geometric representations.",
+    "contribution": "Results across four grounding tasks indicate performance comparable with specialized methods on multiple benchmarks, supporting a shared interface for locating object position, orientation, and shape from language."
+  },
+  "zh": {
+    "question": "同一个遥感 visual-grounding 模型，能否按需返回水平框、旋转框或像素 mask？",
+    "method": "GeoGround 在统一 VLM 中支持三类输出，以 Text-Mask 技术提供像素级结果，无需定制 VLM 架构；同时通过 prompt-assisted 与 geometry-guided learning 增强不同监督及几何表达之间的一致性。",
+    "contribution": "作者在四项 grounding 任务上报告了可与专用方法匹敌的表现，表明自然语言可通过共享接口灵活定位目标的位置、朝向和形状。"
+  }
+}

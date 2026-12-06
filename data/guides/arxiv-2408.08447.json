@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2408.08447",
+  "basis": "abstract",
+  "en": {
+    "question": "What data and model adaptations are needed to develop globally useful hyperspectral foundation models?",
+    "method": "SpectralEarth assembles geographically distributed, partly multitemporal EnMAP observations and adds spectral adapters to standard vision backbones for self-supervised training. It also constructs downstream evaluation datasets for land cover, crops and tree species.",
+    "contribution": "The reported results demonstrate transfer across tasks and sensors, while the released corpus addresses a major data bottleneck in scaling hyperspectral representation learning."
+  },
+  "zh": {
+    "question": "构建具有全球适用性的高光谱 Foundation Models，需要怎样的数据与模型适配？",
+    "method": "SpectralEarth 汇集全球分布且部分包含多时相的 EnMAP 观测，在通用视觉骨干上加入光谱适配器开展自监督训练，并构建地表覆盖、作物和树种评测数据。",
+    "contribution": "结果支持跨任务与跨传感器迁移，开放语料也缓解了高光谱表征学习难以规模化的数据瓶颈。"
+  }
+}

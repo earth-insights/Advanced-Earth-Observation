@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2606.10819",
+  "basis": "abstract",
+  "en": {
+    "question": "Can one compact remote sensing MLLM cover different sensor physics, temporal inputs, and spatial output formats?",
+    "method": "Earth-OneVision unifies six sensor modalities and cross-sensor fusion. Its design combines full-granularity vision-language alignment, a shared serialization of spatial outputs, and progressive adaptation that separates viewpoint differences from imaging-physics differences. Training uses the large MMRS-OneVision question-answer dataset.",
+    "contribution": "The authors report competitive results across nine task categories with a 2B model, including comparisons with larger remote sensing MLLMs, supporting broader multimodal integration."
+  },
+  "zh": {
+    "question": "一个紧凑的遥感 MLLM，能否同时理解不同传感器、时间信息及多种空间输出？",
+    "method": "Earth-OneVision 统一六类传感模态与跨传感器融合，结合全粒度视觉语言对齐、空间输出序列化和渐进式模态适配，分别处理视角差异与成像物理差异，并利用 MMRS-OneVision 问答数据训练。",
+    "contribution": "作者报告 2B 模型在九类任务中达到有竞争力的表现，部分指标可匹敌更大遥感 MLLM，为多传感器信息的统一理解提供了方案。"
+  }
+}

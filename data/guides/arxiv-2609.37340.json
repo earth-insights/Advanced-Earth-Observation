@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2609.37340",
+  "basis": "abstract",
+  "en": {
+    "question": "How can promptable vision priors be reused for hyperspectral tasks when spatial detail and reliable dense labels are limited?",
+    "method": "HyperSAM combines physics-informed hyperspectral synthesis with adaptation of SAM3. A frozen RGB branch guides a trainable spectral encoder through feature injection, with an MoE mask refiner and confidence-based sample selection to reduce noisy pseudo-label effects.",
+    "contribution": "Evaluations across several hyperspectral applications report strong generalization, suggesting that carefully synthesized supervision and selective adaptation can be more valuable than simply increasing noisy hyperspectral training data."
+  },
+  "zh": {
+    "question": "高光谱数据缺少精细标注与空间细节时，怎样复用通用视觉模型的交互和几何先验？",
+    "method": "HyperSAM 将物理启发的高光谱合成与 SAM3 适配结合，用冻结 RGB 分支向可训练光谱 encoder 注入特征，再以 MoE 掩膜细化和置信样本选择减轻伪标签噪声。",
+    "contribution": "多项高光谱应用评测显示了较强泛化，说明高质量合成监督与选择性适配，可能比单纯扩大含噪训练数据更有效。"
+  }
+}

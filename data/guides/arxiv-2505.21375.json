@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2505.21375",
+  "basis": "abstract",
+  "en": {
+    "question": "How can remote sensing MLLMs handle ultra-high-resolution imagery despite scarce training examples and rapidly growing token counts?",
+    "method": "GeoLLaVA-8K combines new SuperRS-VQA and HighRS-VQA datasets with Background Token Pruning and Anchored Token Selection. These mechanisms retain object-centered content while reducing redundant tokens, within a LLaVA-based architecture supporting inputs up to 8K by 8K.",
+    "contribution": "The model reports leading results on XLRS-Bench, demonstrating the combined value of higher-resolution instruction data and selective visual token processing for detailed Earth observation dialogue."
+  },
+  "zh": {
+    "question": "如何让遥感 MLLM 在高分辨率训练数据稀缺、token 数量急剧增长的情况下处理超高分辨率影像？",
+    "method": "GeoLLaVA-8K 将新建的 SuperRS-VQA、HighRS-VQA 与 Background Token Pruning、Anchored Token Selection 结合，在保留目标关键信息的同时压缩冗余 token，支持最高 8K×8K 输入。",
+    "contribution": "模型在 XLRS-Bench 上报告了领先表现，展示了高分辨率指令数据与选择性 token 处理对精细地球观测对话的共同价值。"
+  }
+}

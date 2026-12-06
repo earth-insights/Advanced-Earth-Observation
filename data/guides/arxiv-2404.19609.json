@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2404.19609",
+  "basis": "abstract",
+  "en": {
+    "question": "How well can a pretrained geospatial Vision Transformer fill cloud-covered pixels in multispectral satellite time series?",
+    "method": "The study compares fine-tuning Prithvi with training a conditional GAN from scratch. Real cloud masks are applied to satellite-image sequences, and both systems learn to reconstruct the concealed observations using the remaining temporal and spatial context.",
+    "contribution": "Evaluation combines structural similarity, absolute error, and visual inspection, providing a controlled comparison of foundation-model adaptation and conventional generative training for cloud-gap imputation rather than proposing an entirely new architecture."
+  },
+  "zh": {
+    "question": "预训练地理 Vision Transformer 对多光谱卫星时间序列中的云遮挡补全有多大帮助？",
+    "method": "研究比较 Prithvi 微调与从头训练 conditional GAN：利用真实云 mask 遮挡影像序列，让模型根据剩余时间与空间上下文重建缺失像素。",
+    "contribution": "评估结合结构相似度、绝对误差及视觉检查，为 foundation-model 适配与传统生成模型训练提供受控比较，重点考察补全准确性及上下文保持能力，而非另行设计全新网络。"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2305.01118",
+  "basis": "abstract",
+  "en": {
+    "question": "How can abundant image geotags provide useful supervision when semantic category annotations are expensive?",
+    "method": "CSP trains separate image and location encoders with contrastive objectives, using co-occurrence between photographs and their coordinates to learn transferable geospatial representations. The resulting location information can support pretraining, downstream fine-tuning, and inference.",
+    "contribution": "Experiments on species and satellite-image classification report gains under different label budgets, showing that spatial context can complement visual appearance when objects are difficult to distinguish using imagery alone."
+  },
+  "zh": {
+    "question": "图像类别标注昂贵，但地理标签丰富，怎样直接把位置信息转化为可迁移的学习信号？",
+    "method": "CSP 使用独立的图像与位置 encoder，通过对比目标学习两者的对应关系，所得地理空间表示可用于预训练、下游 fine-tuning 与推理。",
+    "contribution": "在物种图像和卫星图像分类中的实验显示，不同标注预算下均可获得收益；当目标外观相近时，空间上下文能够补充单纯视觉特征难以提供的区分信息。"
+  }
+}

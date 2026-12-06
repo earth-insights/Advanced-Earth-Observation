@@ -1,0 +1,14 @@
+{
+  "id": "paper-5850d6d0d98085",
+  "basis": "abstract",
+  "en": {
+    "question": "How can a large plain Vision Transformer process expansive remote sensing scenes and arbitrarily oriented objects efficiently?",
+    "method": "Rotated varied-size window attention replaces full attention with adaptable windows that collect diverse context. The design reduces memory and computation while fitting the spatial characteristics of overhead imagery.",
+    "contribution": "Detection results and additional classification and segmentation tests report strong transfer, with complexity and data-efficiency analyses supporting architectural adaptation of scalable Transformers to remote sensing foundation-model training."
+  },
+  "zh": {
+    "question": "大型普通 Vision Transformer 如何高效处理大幅遥感场景与任意方向目标？",
+    "method": "方法以旋转可变尺寸窗口 attention 替代全局计算，从多样窗口提取上下文，同时降低内存和计算需求，适应俯视影像的空间特征。",
+    "contribution": "检测及分类、分割实验报告较强表现，复杂度与数据效率分析检验迁移收益，为将可扩展 Transformer 改造为遥感 foundation model 提供方案。"
+  }
+}

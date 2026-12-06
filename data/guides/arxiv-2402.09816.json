@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2402.09816",
+  "basis": "abstract",
+  "en": {
+    "question": "How can CLIP be extended beyond RGB remote sensing while accounting for its domain shift from natural imagery?",
+    "method": "The two-stage procedure first patches CLIP through robust fine-tuning, then distills its visual and text knowledge into an encoder for another remote sensing modality. Cross-modal alignment expands the shared embedding space without task-specific parameters or training from scratch.",
+    "contribution": "Reported classification and retrieval gains suggest that preserving general CLIP knowledge can complement domain and modality adaptation."
+  },
+  "zh": {
+    "question": "如何应对自然图像到遥感的分布偏移，并将 CLIP 扩展到 RGB 之外的模态？",
+    "method": "方法先通过稳健微调对 CLIP 进行 patching，再将视觉与文本编码器知识蒸馏至其他遥感模态编码器，以跨模态对齐扩展共享 Embedding 空间。",
+    "contribution": "分类和检索收益表明，保留通用 CLIP 知识可以与领域适配互补；该流程不需从头训练或引入任务专用参数。"
+  }
+}

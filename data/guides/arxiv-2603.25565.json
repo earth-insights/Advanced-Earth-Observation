@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2603.25565",
+  "basis": "abstract",
+  "en": {
+    "question": "Can Earth observation multimodal models reason about vertical structure rather than only planar appearance?",
+    "method": "GeoHeight-Bench pairs optical observations with height information across pixel, object, and scene reasoning, with a harder terrain extension. A VLM-driven construction pipeline uses human verification, while GeoHeightChat transfers implicit geometric height priors into an optical LMM.",
+    "contribution": "Current models struggle with height reasoning, and height-prior alignment helps many evaluated tasks. Slope reasoning and terrain-dependent flood susceptibility remain difficult, providing concrete targets for models that must interpret three-dimensional geographic structure."
+  },
+  "zh": {
+    "question": "地球观测多模态模型能否理解垂直结构，而不仅是平面外观？",
+    "method": "GeoHeight-Bench 将光学影像与高度信息结合，覆盖像素、目标和场景级推理，并扩展至更难的地形任务；数据生成经过人工核验，GeoHeightChat 则把隐式高度几何先验迁入光学 LMM。",
+    "contribution": "评测显示高度推理仍较薄弱，先验对齐能改善多数相关任务，但坡度分析和地形相关洪涝易感性判断仍具挑战，为三维地理理解提供了明确研究目标。"
+  }
+}

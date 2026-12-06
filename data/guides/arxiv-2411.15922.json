@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2411.15922",
+  "basis": "abstract",
+  "en": {
+    "question": "How can a single hyperspectral restoration model handle diverse and composite degradations while adapting RGB-derived vision-language knowledge?",
+    "method": "PromptHSI combines frequency-aware feature modulation with VLM-guided prompt learning. Text prompts are decomposed into intensity and bias controllers, narrowing the restoration search space while addressing the representation gap between ordinary RGB imagery and hyperspectral observations.",
+    "contribution": "Experiments across degradation settings report strong fine-detail recovery and global-information restoration. The framework extends all-in-one prompt-based restoration to hyperspectral data rather than requiring a separate model for each degradation type."
+  },
+  "zh": {
+    "question": "单个高光谱恢复模型如何处理多种及复合退化，并适配来自 RGB 的视觉语言知识？",
+    "method": "PromptHSI 结合频率感知特征调制与 VLM 引导的 prompt 学习，将文本 prompt 分解为强度和偏置控制器，缩小恢复搜索空间，同时缓解普通 RGB 与高光谱表示之间的领域差异。",
+    "contribution": "多种退化条件的实验报告了细节及全局信息恢复优势，将统一 prompt 恢复扩展到高光谱影像，减少针对每类退化分别建模的需求。"
+  }
+}

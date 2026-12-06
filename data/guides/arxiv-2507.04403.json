@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2507.04403",
+  "basis": "abstract",
+  "en": {
+    "question": "How can a single satellite image support generation of detailed city-scale 3D structures despite ambiguous underlying geometry?",
+    "method": "Sat2City combines sparse voxel representations with cascaded latent Diffusion. A Re-Hash operation produces multiscale feature grids at the VAE bottleneck, while inverse sampling supports smooth appearance optimization. Training uses a newly synthesized city dataset paired with satellite-view height maps.",
+    "contribution": "Evaluation on this dataset reports higher-fidelity 3D cities than existing generation models, presenting a representation and generative pipeline for applications such as digital twins and virtual urban environments."
+  },
+  "zh": {
+    "question": "单幅卫星影像存在几何歧义时，如何生成细致的城市级三维结构？",
+    "method": "Sat2City 将稀疏体素表示与级联潜在 Diffusion 结合，在 VAE 瓶颈通过 Re-Hash 构建多尺度特征网格，并用逆采样支持平滑外观优化；训练依托新建合成城市及卫星视角高度图配对数据。",
+    "contribution": "该数据集上的评估报告其三维城市保真度优于已有生成模型，为数字孪生和虚拟城市环境提供了表示与生成流程。"
+  }
+}

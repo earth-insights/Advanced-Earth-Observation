@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2405.10160",
+  "basis": "abstract",
+  "en": {
+    "question": "How can remote sensing image-text retrieval resist semantic noise and changes in the query vocabulary?",
+    "method": "PriorCLIP uses spatial and temporal progressive attention to refine image and text representations. Coarse-to-fine image-text training builds prior representations, while a cluster-based contrastive attribution loss structures relationships between classes in the shared embedding space.",
+    "contribution": "Closed- and open-domain retrieval evaluations report improvements, connecting visual-prior guidance and semantic relation constraints to more robust retrieval under domain shifts and long-tail concepts."
+  },
+  "zh": {
+    "question": "遥感图文检索如何抵抗语义噪声，以及查询词汇和领域的变化？",
+    "method": "PriorCLIP 通过空间与时间 progressive attention 分别细化视觉和文本表示，以粗到细图文训练学习先验，并使用基于聚类的对比 Attribution Loss 约束共享 Embedding 中的类别关系。",
+    "contribution": "闭域和开放域检索实验报告提升，检验视觉先验与语义关系约束对长尾概念、词表变化及跨域检索的作用。"
+  }
+}

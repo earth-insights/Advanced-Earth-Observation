@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2404.08892",
+  "basis": "abstract",
+  "en": {
+    "question": "Can readily available single-date semantic imagery reduce the need to annotate paired change detection data?",
+    "method": "ChangeAnywhere uses a semantic latent Diffusion model to synthesize bi-temporal examples from single-temporal images. Generation distinguishes semantic changes from plausible appearance variation within unchanged classes and produces labels alongside image pairs.",
+    "contribution": "The resulting ChangeAnywhere-100K supports transfer experiments that improve zero-shot and few-shot change detection, showing how semantic constraints can turn simpler annotations into useful temporal training data."
+  },
+  "zh": {
+    "question": "易获取的单时相语义影像，能否降低双时相变化检测数据的标注需求？",
+    "method": "ChangeAnywhere 使用 semantic latent Diffusion 从单时相影像生成双时相样本及标签，分别约束语义发生改变的区域，以及同语义条件下合理的外观变化。",
+    "contribution": "基于合成 ChangeAnywhere-100K 的迁移实验报告 zero-shot 与 few-shot 变化检测提升，展示如何把较易获得的语义标注转化为时间变化训练资源。"
+  }
+}

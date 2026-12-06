@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2502.08168",
+  "basis": "abstract",
+  "en": {
+    "question": "What training and evaluation resource can help VLMs understand SAR imagery rather than relying mainly on natural-image expertise?",
+    "method": "SARChat-2M provides a large multimodal dialogue collection with varied SAR scenes and detailed target annotations. Its associated benchmark covers interpretation tasks including visual understanding and object detection, and evaluates a range of mainstream VLMs.",
+    "contribution": "The authors report evidence supporting the dataset's effectiveness, offering a domain-specific resource and a broader example of how multimodal datasets can be developed for specialized remote sensing modalities."
+  },
+  "zh": {
+    "question": "怎样的训练与评估资源能够帮助 VLM 理解 SAR，而不主要依赖自然图像知识？",
+    "method": "SARChat-2M 构建大规模 SAR 多模态对话数据，覆盖多样场景并提供细致目标标注；配套 benchmark 包含视觉理解、目标检测等解译任务，并对多种主流 VLM 进行实验。",
+    "contribution": "作者报告了数据集有效性的证据，为 SAR 专门领域的视觉语言学习提供资源，也展示了面向其他遥感垂直模态构建多模态数据与能力评估的方法思路。"
+  }
+}

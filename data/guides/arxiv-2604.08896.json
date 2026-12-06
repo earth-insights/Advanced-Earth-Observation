@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2604.08896",
+  "basis": "abstract",
+  "en": {
+    "question": "What prevents language models from reaching expert-level multimodal reasoning in geoscience and remote sensing?",
+    "method": "GeoMMBench covers diverse geoscience disciplines, sensors, and question-answering tasks to diagnose knowledge, perception, and reasoning gaps. GeoMMAgent then coordinates retrieval, perception, and reasoning with specialized remote sensing models and tools.",
+    "contribution": "The reported multi-agent system outperforms standalone LLMs in the evaluated setting. Together, the benchmark and Agent framework suggest that combining domain tools with language-model coordination is a practical route toward handling heterogeneous geospatial problems."
+  },
+  "zh": {
+    "question": "哪些能力缺口限制了语言模型在地学与遥感中的专家级多模态理解？",
+    "method": "GeoMMBench 覆盖不同学科、传感器和问答任务，诊断领域知识、视觉 grounding 与推理不足；GeoMMAgent 则通过多 Agent 协同，把检索、感知和推理与专用遥感模型及工具结合。",
+    "contribution": "实验中该系统优于独立 LLM。benchmark 与 Agent 框架共同表明，语言模型协调下的领域工具整合，是处理异构地理空间问题的一条有效技术路线。"
+  }
+}

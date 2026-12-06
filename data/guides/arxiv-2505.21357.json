@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2505.21357",
+  "basis": "abstract",
+  "en": {
+    "question": "How can agricultural foundation models represent field textures and crop phenology at several spatial and temporal scales?",
+    "method": "AgriFM modifies Video Swin Transformer so temporal downsampling follows spatial scaling, then pretrains on long sequences from multiple satellite sources using land-cover products as supervision. A flexible decoder fuses the resulting hierarchical representations.",
+    "contribution": "Crop-mapping evaluations report gains over general remote sensing foundation models and conventional approaches, supporting jointly hierarchical spatial-temporal processing for both short phenological transitions and growing-season context."
+  },
+  "zh": {
+    "question": "农业 foundation model 如何同时表达多尺度田块纹理与作物物候过程？",
+    "method": "AgriFM 修改 Video Swin Transformer，使时间下采样与空间缩放同步，并利用多卫星长时序及土地覆盖产品监督进行预训练，再通过灵活 decoder 融合分层表示。",
+    "contribution": "作物制图评估报告相对通用遥感 foundation model 和常规方法的提升，支持联合层次化时空处理，以兼顾短期物候变化与完整生长季语境。"
+  }
+}

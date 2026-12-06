@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2512.24022",
+  "basis": "abstract",
+  "en": {
+    "question": "How can a remote sensing VLM preserve fine image details throughout extended language processing?",
+    "method": "The abstract describes MF-RSVLM: multiscale visual features combine global scene context with local structure, and recurrent visual injection keeps image evidence available during generation. These mechanisms address both feature extraction and visual forgetting.",
+    "contribution": "Evaluations on classification, captioning, and VQA report strong results, connecting improved scene detail representation with more persistent grounding in visual evidence across the language model."
+  },
+  "zh": {
+    "question": "遥感 VLM 如何在较深的语言处理过程中持续保留细粒度图像信息？",
+    "method": "该条目摘要将模型称为 MF-RSVLM：先学习多尺度视觉表示，融合全局上下文与局部细节，再以循环视觉特征注入机制，让生成过程持续接收图像证据，缓解 visual forgetting。",
+    "contribution": "分类、图像描述与 VQA 实验报告较强表现，检验多尺度特征提取和持续视觉约束的联合作用，尤其关注遥感场景中的微小与复杂结构。"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2505.18022",
+  "basis": "abstract",
+  "en": {
+    "question": "Can one Earth observation perception model recognize and localize diverse targets through flexible input and output interfaces?",
+    "method": "RemoteSAM combines an automatic data engine with a unified formulation centered on referring-expression segmentation. Its image-text-mask training collection covers varied categories and attributes, allowing classification, detection, segmentation, and grounding to share one model without task-specific heads.",
+    "contribution": "The authors report strong results and efficiency on multiple perception benchmarks, highlighting scalable data generation and a shared segmentation interface as complementary routes toward general Earth observation models."
+  },
+  "zh": {
+    "question": "能否让同一个地球观测模型通过灵活接口，识别并定位多种类别及属性的目标？",
+    "method": "RemoteSAM 将自动数据引擎与以 referring-expression segmentation 为核心的任务统一方式结合。其图像、文本、mask 数据覆盖多样类别和属性，使分类、检测、分割与 grounding 共用模型而无需专门任务头。",
+    "contribution": "作者在多个感知 benchmark 上报告了较强效果和效率，表明可扩展的数据生产与共享分割接口能够共同支撑通用遥感感知模型。"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2503.06312",
+  "basis": "abstract",
+  "en": {
+    "question": "How can a vision-language model handle Earth observation inputs with different modalities and spectral-band configurations?",
+    "method": "DOFA-CLIP uses one dynamically adaptable Transformer backbone, supported by the GeoLangBind-2M image-text dataset. Vision-model-enhanced contrastive training strengthens spatial awareness, and modality-aware knowledge agglomeration refines the transfer of visual teacher features.",
+    "contribution": "The authors report strong zero-shot performance across varied sensors, unseen modalities, and band counts. The work combines flexible input handling with language alignment, addressing a central scalability problem of CLIP-style models tied to a single remote sensing modality."
+  },
+  "zh": {
+    "question": "VLM 如何统一处理地球观测中不同模态与不同光谱波段配置？",
+    "method": "DOFA-CLIP 采用动态适配的统一 Transformer backbone，并构建 GeoLangBind-2M 图文数据；视觉模型增强的对比训练改善空间感知，模态感知知识聚合则细化视觉 teacher 特征的迁移。",
+    "contribution": "作者报告模型在多传感器、未见模态和不同波段数量下具备较强 zero-shot 能力。该工作把灵活输入与语言对齐结合起来，缓解 CLIP 类遥感模型局限于单一模态的问题。"
+  }
+}

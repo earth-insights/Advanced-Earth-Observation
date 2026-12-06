@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2503.23771",
+  "basis": "abstract",
+  "en": {
+    "question": "How well do multimodal LLMs perceive and reason over remote sensing scenes at realistic, extremely high image resolutions?",
+    "method": "XLRS-Bench combines very large images with manually checked annotations, aided by a semi-automatic captioning system. Its 16 subtasks separate ten perceptual capabilities from six reasoning capabilities, emphasizing complex relationships, decision-relevant understanding, and spatiotemporal changes.",
+    "contribution": "Evaluations of general and remote sensing MLLMs expose a substantial gap between existing model capabilities and demanding real-world imagery, providing a broader diagnostic benchmark."
+  },
+  "zh": {
+    "question": "面对接近真实应用尺度的超高分辨率遥感影像，multimodal LLM 的感知和推理能力究竟如何？",
+    "method": "XLRS-Bench 使用平均尺寸很大的影像，借助半自动 captioner 辅助人工精细标注。16 个子任务分别覆盖十类感知能力与六类推理能力，关注复杂语义关系、决策信息及空间和时间变化。",
+    "contribution": "对通用及遥感 MLLM 的评测显示，现有模型距离复杂实际应用仍有明显差距；该 benchmark 为定位能力短板提供了更全面的依据。"
+  }
+}

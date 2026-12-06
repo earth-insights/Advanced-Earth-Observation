@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2611.08003",
+  "basis": "abstract",
+  "en": {
+    "question": "Which pretraining regimes transfer effectively to very-high-resolution imagery rather than the coarser scales common in satellite pretraining?",
+    "method": "VHR-Bench compares frozen encoders across ten fine-resolution datasets and different label budgets. The study contrasts broad natural-image, satellite-scale and VHR-specific pretraining, then continues DINOv3 pretraining on a separate VHR image collection.",
+    "contribution": "Its findings favor combining broadly learned visual features with targeted VHR adaptation, while showing that resolution and label availability affect which encoder is most useful."
+  },
+  "zh": {
+    "question": "哪些预训练策略真正适合超高分辨率遥感，而非仅适合较粗尺度的卫星影像？",
+    "method": "VHR-Bench 在十个细分辨率数据集和不同标注预算下比较冻结编码器，考察自然图像、卫星尺度与 VHR 专用预训练，并进一步用独立 VHR 数据继续预训练 DINOv3。",
+    "contribution": "结果支持先学习广泛视觉能力、再进行 VHR 专门化的路径，同时显示影像尺度和标注数量会影响最优编码器的选择。"
+  }
+}

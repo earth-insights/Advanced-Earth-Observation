@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2605.12678",
+  "basis": "abstract",
+  "en": {
+    "question": "Can current publications establish a dependable ranking of geospatial foundation models when their evaluation protocols differ?",
+    "method": "The authors audit published studies for inconsistent comparisons, unmatched pretraining configurations, and missing model weights. They propose shared evaluation tasks, explicit baseline provenance, uncertainty reporting, licensed weight release, a common harness, and controls separating data, architecture, and algorithmic effects.",
+    "contribution": "The paper argues that improving evaluation coordination is necessary before small benchmark differences can guide model selection or substantiate claims of progress."
+  },
+  "zh": {
+    "question": "不同论文采用不同训练数据与评测协议时，现有结果能否支持可靠的地理空间 Foundation Model 排名？",
+    "method": "作者审计了已有研究中的结果分歧、预训练配置差异和权重开放情况，并提出共享任务、明确 baseline 来源、报告方差、发布许可清晰的权重、统一评测工具和因素控制等建议。",
+    "contribution": "论文将可比性不足视为社区协作问题，提醒研究者在用细小精度差异判断模型优劣之前，先建立一致、可复现的评价基础。"
+  }
+}

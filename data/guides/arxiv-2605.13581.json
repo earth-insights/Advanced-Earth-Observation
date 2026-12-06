@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2605.13581",
+  "basis": "abstract",
+  "en": {
+    "question": "How can hyperspectral restoration adapt to a new target domain when clean target images are unavailable?",
+    "method": "HIR-ALIGN first restores degraded target observations into semantic proxies. A prompt-conditioned unCLIP Diffusion model generates target-aligned RGB images, then warp-based spectral transfer constructs hyperspectral examples for supervised adaptation of source-pretrained restoration networks.",
+    "contribution": "Across simulated and real restoration datasets, the framework improves over proxy-only adaptation and often representative unsupervised methods. Theoretical analysis links the benefit to target-distribution coverage and controlled spectral bias under stated assumptions."
+  },
+  "zh": {
+    "question": "缺少目标域干净影像时，如何让高光谱恢复模型适应新领域？",
+    "method": "HIR-ALIGN 先将退化目标观测恢复为语义代理，再用 prompt 条件化 unCLIP Diffusion 生成目标分布 RGB，通过形变光谱迁移合成高光谱样本，用于适配源域预训练恢复网络。",
+    "contribution": "模拟与真实数据实验优于仅用代理的适配，并在多数情况超过代表性无监督方法；理论分析在给定假设下将收益联系到目标分布覆盖和光谱偏差控制。"
+  }
+}

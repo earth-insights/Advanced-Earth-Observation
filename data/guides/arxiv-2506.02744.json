@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2506.02744",
+  "basis": "abstract",
+  "en": {
+    "question": "Do specific place names add useful information beyond POI categories when learning urban location embeddings?",
+    "method": "CaLLiPer+ extends a multimodal contrastive spatial model by integrating POI names together with categorical labels. It evaluates land-use classification, socioeconomic distribution mapping, and location retrieval, with ablations examining text encoders and the contribution of names.",
+    "contribution": "The study reports consistent gains and more precise retrieval of complex urban concepts. Its contribution is to show that fine-grained place semantics complement structural proximity and broad categories when developing reusable representations for urban analysis."
+  },
+  "zh": {
+    "question": "学习城市位置 Embeddings 时，具体地点名称是否比 POI 类别提供额外价值？",
+    "method": "CaLLiPer+ 在多模态对比空间模型中同时引入 POI 名称与类别，评测土地利用分类、社会经济分布制图和位置检索，并分析名称信息及预训练文本编码器的作用。",
+    "contribution": "研究报告持续性能改善，也能更精确检索复杂城市概念。其价值在于证明细粒度地点语义可补充空间邻近关系与粗类别信息，为可复用城市表征提供更丰富的语义基础。"
+  }
+}

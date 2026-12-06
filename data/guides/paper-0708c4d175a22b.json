@@ -1,0 +1,15 @@
+{
+  "id": "paper-0708c4d175a22b",
+  "basis": "abstract",
+  "en": {
+    "question": "Which natural-image augmentation strategies remain useful when training on satellite classification and regression tasks?",
+    "method": "The study compares common transformations across several datasets and introduces Sat-SlideMix, Sat-CutMix, and Sat-Trivial as satellite-oriented alternatives. Experiments examine both geometric and color modifications.",
+    "contribution": "Findings generally favor geometric changes and question routine color augmentation, with the proposed methods performing strongly across tested settings, providing empirical guidance for choosing transformations rather than assuming natural-image recipes transfer unchanged."
+  },
+  "zh": {
+    "question": "自然图像增强策略中，哪些适用于卫星分类和回归任务？",
+    "method": "研究在多个数据集比较常用变换，分别检验几何与颜色修改，并提出面向卫星影像的 Sat-SlideMix、Sat-CutMix 和 Sat-Trivial。",
+    "contribution": "结果总体支持几何变换，对常规颜色增强则更谨慎；新方法在所测设置中表现较强，为选择训练增强提供实证依据，避免默认自然图像配置可以完整迁移。"
+  },
+  "editorialAbstract": "This experimental study compares augmentation strategies for satellite classification and regression. Geometric transformations generally prove useful, whereas color modifications are less reliable, and three satellite-specific methods provide strong results, offering practical evidence for selecting domain-appropriate training transformations across diverse tasks."
+}

@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2612.03025",
+  "basis": "abstract",
+  "en": {
+    "question": "When pretraining compute is limited, which satellite image chips deserve the available training tokens?",
+    "method": "This framework combines scaling studies, dataset mixing, and interest-guided sampling. Lightweight scene statistics generate offline interest maps and epoch plans that prioritize structurally informative chips while remaining compatible with standard masked-autoencoder training.",
+    "contribution": "In the reported campaign, informed sampling reaches a chosen validation-loss level with fewer tokens and improves selected downstream checkpoint results. The work treats content selection as a compute-allocation decision, offering practical guidance beyond merely enlarging the imagery archive or model."
+  },
+  "zh": {
+    "question": "预训练计算受限时，哪些卫星影像切片更值得分配训练 token？",
+    "method": "该框架结合规模研究、数据集混合与兴趣引导采样，用轻量影像统计预先生成兴趣图和 epoch 计划，优先训练结构信息丰富的切片，同时兼容现有 masked-autoencoder 流程。",
+    "contribution": "在所报告的训练比较中，选择性采样以更少 token 达到指定验证损失，并改善部分下游 checkpoint 表现。研究把内容选择视为计算资源分配问题，补充单纯扩大数据与模型的思路。"
+  }
+}

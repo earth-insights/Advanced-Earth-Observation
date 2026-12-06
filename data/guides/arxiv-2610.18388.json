@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2610.18388",
+  "basis": "abstract",
+  "en": {
+    "question": "How can remote sensing MLLMs improve reasoning without costly annotated trajectories or self-supervision that repeatedly rewards shared errors?",
+    "method": "ReDiS separates a Reasoner, which explores visual evidence and answers, from a Diagnoser that evaluates candidate groups and supplies credibility-aware feedback. The two co-evolve, while Failure-Triggered Recovery supplies minimal outcome correction when every sampled answer is wrong.",
+    "contribution": "Experiments on LHRS-Bench, MME-RS, and CHOICE report gains across several Qwen3.5 model sizes, supporting joint evolution of reasoning exploration and evaluation rather than reliance on answer consistency alone."
+  },
+  "zh": {
+    "question": "如何在避免昂贵推理轨迹标注及自监督反复强化共同错误的同时，改善遥感 MLLM 推理？",
+    "method": "ReDiS 设置探索视觉证据和答案的 Reasoner，以及联合评估候选并提供可信度反馈的 Diagnoser，使两者共同演化；全部候选出错时，Failure-Triggered Recovery 提供最小化结果纠正。",
+    "contribution": "LHRS-Bench、MME-RS 与 CHOICE 的实验报告了多个 Qwen3.5 规模上的提升，支持将推理探索与候选诊断联合优化。"
+  }
+}

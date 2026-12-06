@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2503.07890",
+  "basis": "abstract",
+  "en": {
+    "question": "Can a generative geospatial Diffusion model supply discriminative features competitive with contrastive and masked-pretrained foundation models?",
+    "method": "SatDiFuser analyzes representations across Diffusion stages and noise levels, then combines them through three feature-fusion strategies. This turns a pretrained satellite-image generator into a representation-learning resource for classification and semantic segmentation rather than using it solely to synthesize imagery.",
+    "contribution": "The reported benchmark gains demonstrate that generative pretraining can yield useful multi-granularity semantics and motivate broader consideration of Diffusion backbones in discriminative Earth observation workflows."
+  },
+  "zh": {
+    "question": "生成式地理空间 Diffusion 模型的特征，能否与对比学习或 Masked 预训练模型一样支持判别任务？",
+    "method": "SatDiFuser 分析不同 Diffusion 阶段和噪声水平的表示，再以三种融合策略利用这些特征，将卫星图像生成模型转化为分类及语义分割的预训练资源。",
+    "contribution": "所报告的 benchmark 提升表明，生成式学习可以形成有用的多粒度语义，为在判别型地球观测流程中使用 Diffusion backbone 提供了证据。"
+  }
+}

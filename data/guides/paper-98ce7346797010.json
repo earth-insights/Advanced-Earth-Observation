@@ -1,0 +1,15 @@
+{
+  "id": "paper-98ce7346797010",
+  "basis": "abstract",
+  "en": {
+    "question": "How can open-vocabulary remote sensing segmentation handle class names whose meanings overlap, vary across datasets, or occupy inconsistent semantic positions?",
+    "method": "KG-OVRSeg queries hierarchical and synonym relationships from a land-cover knowledge graph to enrich class Embeddings. Its knowledge-enhanced class encoder improves semantic consistency, while a class-attention gradual decoder uses the resulting representations to guide feature refinement and pixel prediction.",
+    "contribution": "Experiments across seven datasets report improved segmentation and more compact, separable class representations, supporting structured semantic knowledge as a way to reduce ambiguity for both familiar and novel land-cover categories."
+  },
+  "zh": {
+    "question": "open-vocabulary 遥感分割如何处理语义重叠、跨数据集命名不一，以及表示位置不一致的类别？",
+    "method": "KG-OVRSeg 从地物知识图谱查询上下位和同义关系，增强类别 Embedding；知识增强类别编码器改善语义一致性，类别注意力渐进解码器再引导特征细化与像素预测。",
+    "contribution": "七个数据集上的实验报告了更好的分割表现，以及更紧凑、可分的类别表示，展示了结构化知识对已见及新地物类别语义消歧的作用。"
+  },
+  "editorialAbstract": "KG-OVRSeg addresses ambiguous land-cover labels by enriching class representations with hierarchical and synonym relations from a knowledge graph. A class-guided decoder connects these representations to image features, with seven-dataset experiments evaluating segmentation accuracy and the consistency of semantic Embeddings."
+}

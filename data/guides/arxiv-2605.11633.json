@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2605.11633",
+  "basis": "abstract",
+  "en": {
+    "question": "Can LLM agents complete operational disaster-response workflows that combine perception, spatial analysis, evacuation planning and reporting?",
+    "method": "DORA pairs expert-authored tasks from real disasters with verified tool-call trajectories. Agents operate on heterogeneous imagery and geographic layers through a substantial tool library, enabling analysis of tool choice, argument grounding and error accumulation along longer workflows.",
+    "contribution": "The evaluation reveals domain-grounding and compositional weaknesses that isolated perception or generic tool-use tests miss."
+  },
+  "zh": {
+    "question": "LLM Agent 能否贯通灾害感知、空间分析、疏散规划和报告生成等应急流程？",
+    "method": "DORA 将真实灾害中的专家任务与核验后的工具调用轨迹配对，使 Agent 通过工具库处理异构影像和地理图层，并分析工具选择、参数 Grounding 与长流程误差累积。",
+    "contribution": "评测揭示领域理解和任务组合上的薄弱环节，补足孤立感知任务或通用工具测试难以覆盖的操作性挑战。"
+  }
+}

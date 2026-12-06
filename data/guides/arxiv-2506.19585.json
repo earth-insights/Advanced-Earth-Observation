@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2506.19585",
+  "basis": "abstract",
+  "en": {
+    "question": "How can one remote sensing encoder accept changing sensor combinations without redesigning and retraining a sensor-specific architecture?",
+    "method": "SMARTIES maps heterogeneous measurements into a shared spectrum-aware space and trains a unified Transformer to reconstruct masked multi-sensor inputs. Cross-sensor token mixup encourages sensor-agnostic representations and allows arbitrary band combinations during both learning and inference.",
+    "contribution": "The experiments report advantages over sensor-specific pretrained alternatives on single- and multi-modal tasks, supporting more flexible use of complementary optical and radar observations."
+  },
+  "zh": {
+    "question": "遥感系统面对不断变化的传感器与波段组合时，怎样避免每次都重新设计并训练专用架构？",
+    "method": "SMARTIES 把异构观测映射到共享的 spectrum-aware 空间，用统一 Transformer 重建 masked 多传感器输入，并通过 cross-sensor token mixup 学习更少依赖具体传感器的表示。",
+    "contribution": "单模态与多模态任务中的结果优于比较的传感器专用预训练模型，说明这种设计有利于灵活利用光学、雷达等互补观测资源。"
+  }
+}

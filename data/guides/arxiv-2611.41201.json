@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2611.41201",
+  "basis": "abstract",
+  "en": {
+    "question": "How should remote sensing VLMs retrieve many relevant images when each tile contains multiple entities and queries target localized details?",
+    "method": "The work formalizes continuous precision-ranked multi-retrieval evaluation and trains a large-scale contrastive VLM using dense generated captions, landmark metadata, and localization cues. Evaluations compare small image inputs with native-resolution tiles and include conventional retrieval and classification tasks.",
+    "contribution": "The authors report stronger multi-retrieval results while retaining standard benchmark performance, arguing that evaluation and supervision should reward fine-grained geographic configurations rather than only whole-scene matching."
+  },
+  "zh": {
+    "question": "一个影像块包含多种实体、局部查询又对应大量结果时，遥感 VLM 应怎样进行 multi-retrieval？",
+    "method": "研究建立连续精度排序的 multi-retrieval 评估，并结合密集生成 caption、地标元数据和定位线索，大规模训练 contrastive VLM；同时比较不同输入分辨率及传统检索、分类任务。",
+    "contribution": "作者报告模型在多结果检索中取得明显改善，并保持常规 benchmark 表现，强调训练和评估应奖励细粒度地理构型理解，而不只衡量整景相似性。"
+  }
+}

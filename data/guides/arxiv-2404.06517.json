@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2404.06517",
+  "basis": "abstract",
+  "en": {
+    "question": "Can a generative model trained on satellite precipitation observations reproduce meaningful global dynamics over long rollouts?",
+    "method": "DiffObs learns probabilistic next-day precipitation with an autoregressive Diffusion model, then repeatedly feeds generated states forward. Domain-specific diagnostics and cross-spectral analysis examine the behavior that emerges beyond the immediate forecasting objective.",
+    "contribution": "Multi-month simulations reproduce recognizable tropical wave structures and low-frequency variability, supporting observation-driven generative modeling for longer-range Earth-system applications while grounding evaluation in physical temporal patterns."
+  },
+  "zh": {
+    "question": "直接学习卫星降水观测的生成模型，能否在长期 rollout 中再现有意义的全球动态？",
+    "method": "DiffObs 用 autoregressive Diffusion 学习次日降水概率预测，再将生成状态逐步反馈；通过领域诊断和交叉谱分析，检查超出单步预测目标后的时空演化。",
+    "contribution": "多月模拟呈现可识别的热带波动及低频变化，支持基于观测的生成建模潜力，并强调应以物理时间模式检验长期行为，而不只比较单幅预测图像。"
+  }
+}

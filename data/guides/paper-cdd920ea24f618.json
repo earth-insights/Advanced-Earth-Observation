@@ -1,0 +1,15 @@
+{
+  "id": "paper-cdd920ea24f618",
+  "basis": "abstract",
+  "en": {
+    "question": "How can masked pretraining adapt Transformers to the joint spatial and spectral structure of hyperspectral observations?",
+    "method": "The model combines blockwise patch embeddings, spatial-spectral attention, and spectral position information, then learns by reconstructing masked EnMAP imagery. Controlled comparisons examine architecture and pretraining contributions.",
+    "contribution": "Classification and low-label experiments report improvements over conventional Transformers, showing that spectral-aware design and unlabeled pretraining work together when hyperspectral supervision is scarce and general RGB architectures are insufficient."
+  },
+  "zh": {
+    "question": "masked pretraining 如何让 Transformer 利用高光谱的空间与光谱结构？",
+    "method": "模型结合分块 Embedding、空间光谱 attention 与光谱位置信息，在 EnMAP 无标签影像上重建被遮蔽内容，并通过对照分析结构和预训练作用。",
+    "contribution": "分类及低标注实验报告优于常规 Transformer，说明光谱适配与自监督学习协作，可改善直接套用 RGB 架构的表示不足。"
+  },
+  "editorialAbstract": "The study develops masked self-supervised Transformers for hyperspectral classification using unlabeled EnMAP observations. Spatial-spectral architectural changes and reconstruction pretraining improve land-cover recognition, with label-efficiency tests showing particular benefits when only small amounts of annotated training data are available."
+}

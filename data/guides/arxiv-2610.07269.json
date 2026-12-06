@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2610.07269",
+  "basis": "abstract",
+  "en": {
+    "question": "How much cross-view geolocalization evidence survives when ground and satellite images are converted entirely into language?",
+    "method": "The study prompts an MLLM to create structured descriptions and compares them without training. It tests full-pool retrieval, judging ten nearby candidates, and reranking a visual retriever, while examining the description fields supporting or contradicting each match.",
+    "contribution": "Results show language preserves useful scene structure but loses discriminative appearance detail: local candidate judging helps, whereas description-only global retrieval and visual-retriever correction remain weak."
+  },
+  "zh": {
+    "question": "把地面与卫星图像都转成语言后，跨视角地理定位还能保留多少有效证据？",
+    "method": "研究无需训练，利用 MLLM 生成结构化描述，分别测试全库检索、十个邻近候选判断和视觉检索器重排序，并分析哪些描述字段支持或反对匹配。",
+    "contribution": "结果表明语言能保留部分场景结构，但会丢失区分相近地点的外观细节：局部候选判断有用，单靠描述进行全局检索或纠正视觉检索错误仍较弱，明确了可解释语言定位的能力边界。"
+  }
+}

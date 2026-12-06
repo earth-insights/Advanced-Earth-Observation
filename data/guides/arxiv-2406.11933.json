@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2406.11933",
+  "basis": "abstract",
+  "en": {
+    "question": "How can remote sensing masked pretraining scale its data coverage without wasting most computation on redundant background patches?",
+    "method": "The pipeline curates OpticalRS-13M by filtering, slicing, and deduplicating public optical datasets. SelectiveMAE then dynamically selects semantically informative tokens for encoding and reconstruction instead of treating every image patch as equally valuable.",
+    "contribution": "Experiments report better transfer across classification, detection, and segmentation alongside faster training, showing how dataset diversity and selective computation can jointly improve the scalability of remote sensing foundation models."
+  },
+  "zh": {
+    "question": "遥感 Masked 预训练怎样扩大数据覆盖，同时避免把大量计算耗费在冗余背景 patch 上？",
+    "method": "该流程通过筛选、切片和去重构建 OpticalRS-13M，再用 SelectiveMAE 动态选择语义信息更丰富的 token 进行编码与重建，而不是同等处理所有区域。",
+    "contribution": "分类、检测和分割实验报告了迁移效果与训练效率的共同改善，展示了数据多样性建设和选择性计算在扩展遥感 Foundation Models 时的互补作用。"
+  }
+}

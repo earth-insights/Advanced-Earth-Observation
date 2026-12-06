@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2601.21634",
+  "basis": "abstract",
+  "en": {
+    "question": "How can post-training make remote sensing grounding more sensitive to relative position and stable across reasoning attempts?",
+    "method": "RSGround-R1 begins with synthetic chain-of-thought supervision, then applies reinforcement fine-tuning with a distance-aware positional reward. A spatial-consistency optimization adjusts policy updates according to the coherence of localization across rollouts.",
+    "contribution": "Benchmark results report stronger grounding and generalization, emphasizing positional reasoning and stable spatial behavior as complementary objectives for locating language-described targets in large aerial scenes."
+  },
+  "zh": {
+    "question": "后训练如何提升遥感定位的位置推理，并保持多次推理结果的空间一致性？",
+    "method": "RSGround-R1 先通过合成 CoT 数据建立位置意识，再以距离敏感的位置奖励开展 reinforcement fine-tuning；空间一致性优化根据不同 rollout 的定位连贯程度调节 policy 更新。",
+    "contribution": "benchmark 结果报告定位与泛化改善，强调相对位置理解和稳定空间行为的协同作用，适合分析大幅航拍影像中高度依赖位置线索的描述。"
+  }
+}

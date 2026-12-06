@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2603.17528",
+  "basis": "abstract",
+  "en": {
+    "question": "How can open-vocabulary remote sensing segmentation remain useful when clouds or haze obscure optical imagery?",
+    "method": "MM-OVSeg fuses optical images with SAR, combining spectral semantics with cloud-penetrating structural information. Cross-modal unification aligns sensor representations, while a dual-encoder fusion module integrates hierarchical features from several vision foundation models to produce text-aligned multimodal segmentations.",
+    "contribution": "Experiments under different cloud conditions report improved robustness and generalization, extending open-vocabulary mapping beyond the clear-sky optical setting emphasized by many existing methods."
+  },
+  "zh": {
+    "question": "当云雾遮挡光学影像时，open-vocabulary 遥感分割如何保持可用？",
+    "method": "MM-OVSeg 将光学光谱语义与 SAR 的穿云结构信息融合，先通过跨模态统一过程对齐传感器表征，再以双编码器融合模块整合多个视觉 foundation model 的分层特征，生成文本对齐的分割结果。",
+    "contribution": "作者在不同云条件下报告了更强的稳健性与泛化能力，为通常依赖晴空光学数据的 open-vocabulary 制图提供了多传感器扩展。"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2507.22346",
+  "basis": "abstract",
+  "en": {
+    "question": "How can satellite change analysis support follow-up questions instead of returning a single static mask or caption?",
+    "method": "DeltaVLM uses a tuned bi-temporal encoder, a cross-semantic difference perception module, and an instruction-guided Q-former to extract query-relevant changes. ChangeChat-105k supplies varied interaction types, while training keeps the language model frozen.",
+    "contribution": "Single-turn and multi-turn evaluations report gains for captioning and interactive analysis, connecting change detection to classification, counting, localization, and dialogue through a shared instruction interface."
+  },
+  "zh": {
+    "question": "卫星变化分析如何支持追问和交互，而不只输出一次性的 mask 或描述？",
+    "method": "DeltaVLM 结合双时相 encoder、跨语义差异感知模块及指令引导 Q-former，提取与当前问题有关的变化；ChangeChat-105k 提供多类交互，训练中冻结语言模型。",
+    "contribution": "单轮与多轮实验报告描述及交互分析提升，使变化分类、量化、定位和对话通过统一指令接口衔接，支持更灵活地探索双时相影像。"
+  }
+}

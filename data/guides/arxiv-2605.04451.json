@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2605.04451",
+  "basis": "abstract",
+  "en": {
+    "question": "Can reinforcement-based geospatial reasoning learn from unlabeled imagery without human-provided target locations or reasoning traces?",
+    "method": "RemoteZero crops each predicted region and checks its semantic agreement with the query, using that agreement as an intrinsic GRPO reward. Previous-round models can act as verifiers, enabling iterative self-evolution as additional training imagery becomes available.",
+    "contribution": "Experiments report improvements over strong supervised baselines, transfer to other Earth observation tasks, and continued gains across self-evolution rounds, illustrating a path toward learning geospatial reasoning from large unlabeled image collections."
+  },
+  "zh": {
+    "question": "基于强化学习的地理空间推理能否利用无标注影像，而不依赖人工目标位置或推理轨迹？",
+    "method": "RemoteZero 将预测区域裁剪出来，检验其与查询的语义一致性，并将其作为 GRPO 内在奖励；前一轮模型还可充当验证器，随着训练数据增加迭代自演化。",
+    "contribution": "实验报告了相较强监督基线的提升、对其他地球观测任务的适用性，以及自演化过程中的持续收益，为大规模无标注影像上的推理学习提供路径。"
+  }
+}

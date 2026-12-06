@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2511.14901",
+  "basis": "abstract",
+  "en": {
+    "question": "How can CLIP gain fine-grained spatial awareness for remote sensing without damaging its image-language semantic alignment?",
+    "method": "FarSLIP introduces the multigranularity MGRS-200k dataset and combines patch-to-patch visual distillation with CLS-based region-category alignment. This design uses object-level text supervision while avoiding explicit patch-text alignment strategies that the study finds disrupt semantic coherence.",
+    "contribution": "Experiments report improvements in open-vocabulary semantic segmentation, zero-shot classification, and image-text retrieval, showing that local visual discrimination and global semantic consistency can be strengthened together."
+  },
+  "zh": {
+    "question": "如何增强 CLIP 对遥感细节的空间感知，同时保留图像与语言之间的语义对齐？",
+    "method": "FarSLIP 构建多粒度 MGRS-200k 数据集，结合 patch-to-patch 视觉蒸馏与基于 CLS 的区域类别对齐，利用目标级文本监督，并避开研究发现会破坏语义一致性的显式 patch 文本对齐。",
+    "contribution": "实验报告了 open-vocabulary 语义分割、zero-shot 分类及图文检索的改善，说明局部视觉区分能力与全局语义一致性可以协同增强。"
+  }
+}

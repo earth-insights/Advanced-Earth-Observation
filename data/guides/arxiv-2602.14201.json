@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2602.14201",
+  "basis": "abstract",
+  "en": {
+    "question": "How can an MLLM choose useful zoom operations instead of repeating the same tool behavior for every remote sensing question?",
+    "method": "GeoEyes combines cold-start training on diverse Chain-of-Zoom examples with AdaZoom-GRPO. The reinforcement learning rewards connect each zoom interaction to evidence acquisition and answer improvement, while encouraging appropriate stopping.",
+    "contribution": "Experiments on ultra-high-resolution VQA report better performance, focusing attention on the sparse, small visual clues that require task-dependent exploration rather than indiscriminate image magnification."
+  },
+  "zh": {
+    "question": "MLLM 如何针对遥感问题选择有效的 zoom 操作，而不是重复固定的工具调用模式？",
+    "method": "GeoEyes 先利用包含多种缩放策略的 UHR Chain-of-Zoom 数据进行冷启动训练，再通过 AdaZoom-GRPO 将证据增益与答案改善纳入奖励，同时学习何时停止探索。",
+    "contribution": "超高分辨率 VQA 实验报告性能提升，重点检验按需观察稀疏微小线索的能力，说明工具学习需要与问题所需证据建立联系。"
+  }
+}

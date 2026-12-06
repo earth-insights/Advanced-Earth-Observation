@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2406.12384",
+  "basis": "abstract",
+  "en": {
+    "question": "How can remote sensing vision-language models be trained and evaluated across several image-understanding tasks with consistent data?",
+    "method": "VRSBench provides human-verified detailed captions, object references, and visual question-answer pairs linked to a shared imagery collection. The authors use it to evaluate current models on captioning, visual grounding, and question answering.",
+    "contribution": "The benchmark addresses narrow task coverage, missing object detail, and uneven annotation quality in earlier resources. It gives researchers a common foundation for studying how scene descriptions, localized references, and interactive answers complement one another in general-purpose remote sensing VLMs."
+  },
+  "zh": {
+    "question": "如何用一致的数据支持遥感 VLM 的多任务训练与评测？",
+    "method": "VRSBench 在共享影像集合上提供经过人工核验的详细 caption、目标指代和视觉问答，并据此测试已有模型的描述生成、visual grounding 和问答能力。",
+    "contribution": "该 benchmark 针对早期资源任务单一、目标细节不足和质量控制不均的问题，为研究场景描述、局部指代与交互回答如何相互补充提供共同基础，服务更通用的遥感 vision-language 模型。"
+  }
+}

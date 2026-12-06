@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2504.11999",
+  "basis": "abstract",
+  "en": {
+    "question": "Can complex-valued SAR pretraining use scattering physics to improve both representation quality and interpretability?",
+    "method": "The model predicts meaningful scattering coefficients through learned scattering queries. Polarimetric decomposition supervision aligns coefficients with physical decomposition targets, while a power-reconstruction objective ties predictions back to observed signal energy.",
+    "contribution": "Results across several downstream tasks report stable, transferable features, including in scarce-data settings, illustrating how physically structured objectives can guide SAR foundation-model learning."
+  },
+  "zh": {
+    "question": "复数 SAR 预训练能否借助散射物理，同时提高表征质量与可解释性？",
+    "method": "模型以可学习散射 query 预测有物理意义的系数，用极化分解监督使其接近分解目标，再通过功率重建约束预测与观测信号能量的一致性。",
+    "contribution": "多个下游任务及少数据条件下的结果支持稳定可迁移特征，展示了物理结构化目标对 SAR Foundation Model 学习的作用。"
+  }
+}

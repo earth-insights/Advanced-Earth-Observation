@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2612.06315",
+  "basis": "abstract",
+  "en": {
+    "question": "How can Earth observation synthesis produce controllable 4K scenes without overwhelming attention memory or losing regional semantic alignment?",
+    "method": "ControlEarth conditions a pretrained multimodal flow-matching Transformer on semantic layouts and regional prompts. Its memory-efficient regional hybrid attention combines unrestricted global visual context with spatially limited text access; ControlEarth-4K supplies densely labeled high-resolution training pairs.",
+    "contribution": "The authors report strong generation metrics and improvements across downstream tasks and domain transfers when synthetic data is added, presenting controllable high-resolution synthesis as a supervision resource."
+  },
+  "zh": {
+    "question": "地球观测合成如何在控制 attention 显存的同时，生成符合局部语义布局的 4K 场景？",
+    "method": "ControlEarth 以语义布局和区域 prompt 控制预训练多模态 flow-matching Transformer；高效区域混合 attention 结合全局视觉上下文与受空间约束的文本访问，并构建 ControlEarth-4K 密集标注影像对。",
+    "contribution": "作者报告较强生成指标，加入合成数据还能改善多种下游任务及跨域迁移表现，展示可控高分辨率合成作为监督资源的潜力。"
+  }
+}

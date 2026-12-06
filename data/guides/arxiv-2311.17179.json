@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2311.17179",
+  "basis": "abstract",
+  "en": {
+    "question": "Can geographic coordinates be encoded with the visual environmental context normally available only from satellite imagery?",
+    "method": "SatCLIP contrastively matches geographic locations with visual features extracted from public satellite observations. The resulting location encoder summarizes environmental similarities so that downstream models can obtain useful embeddings from coordinates alone.",
+    "contribution": "Experiments improve several location-dependent tasks, including temperature, species, and population prediction, with better geographic generalization than tested location encoders. The method turns large imagery archives into a compact, reusable location representation without requiring every downstream application to process those archives directly."
+  },
+  "zh": {
+    "question": "能否让坐标编码器获得通常需要卫星影像才能提取的环境信息？",
+    "method": "SatCLIP 通过对比学习，将地理位置与公开卫星观测的视觉特征匹配，使位置编码器学习环境相似性；下游任务仅输入坐标即可得到蕴含视觉地理信息的 Embeddings。",
+    "contribution": "温度、物种和人口等位置相关任务的实验报告预测与地理泛化改善。该方法把大型影像档案中的信息压缩为可复用的位置表征，减少每个应用都自行处理海量卫星数据的需求。"
+  }
+}

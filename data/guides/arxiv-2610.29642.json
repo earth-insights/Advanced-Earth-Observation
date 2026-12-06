@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2610.29642",
+  "basis": "abstract",
+  "en": {
+    "question": "How can open-vocabulary segmentation be tested on fine-grained land-cover categories, multimodal inputs, and unfamiliar regions?",
+    "method": "OpenEarth-OVS44 provides expert-verified segments from submeter RGB images and registered RGB-SAR pairs across 40 cities. Its unified 44-class taxonomy supports RGB-only evaluation, synthetic-cloud multimodal robustness testing, and a held-out regional transfer track.",
+    "contribution": "Experiments report improved seen- and unseen-category segmentation after training on the dataset. The benchmark expands category detail and evaluation diversity for applications such as urban zoning, carbon accounting, and post-disaster analysis."
+  },
+  "zh": {
+    "question": "如何在细粒度地物、多模态输入和陌生区域上评估 open-vocabulary 分割？",
+    "method": "OpenEarth-OVS44 汇集 40 个城市的亚米级 RGB 影像、配准 RGB-SAR 对及专家核验分割，建立统一 44 类体系，并设置 RGB、模拟云条件多模态及留出区域迁移三个赛道。",
+    "contribution": "实验报告在该数据上训练后，已见和未见类别均有提升。基准扩充了类别细节与评估条件，面向城市分区、碳核算和灾后分析等应用。"
+  }
+}

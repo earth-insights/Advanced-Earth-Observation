@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2512.10596",
+  "basis": "abstract",
+  "en": {
+    "question": "Can rich textual descriptions support remote sensing image retrieval without training a domain-specific cross-modal model?",
+    "method": "TRSLLaVA reformulates retrieval as text-to-text matching between a user query and VLM-generated image captions in a shared textual Embedding space. The accompanying RSRT dataset provides multiple structured captions per image for evaluating this training-free setup.",
+    "contribution": "Experiments on RSITMD and RSICD report competitive performance against supervised systems and substantial improvement over zero-shot CLIP, highlighting structured semantic descriptions as a practical retrieval representation."
+  },
+  "zh": {
+    "question": "无需训练领域专用跨模态模型，丰富文本描述能否支持遥感影像检索？",
+    "method": "TRSLLaVA 将检索转化为文本间匹配，在共享文本 Embedding 空间比较用户查询与 VLM 生成的影像描述；配套 RSRT 数据集为每幅影像提供多条结构化描述，评估这一免训练设置。",
+    "contribution": "RSITMD 和 RSICD 的实验显示其接近或超过部分监督系统，并显著优于 zero-shot CLIP，展示了结构化语义描述作为检索表示的实用价值。"
+  }
+}

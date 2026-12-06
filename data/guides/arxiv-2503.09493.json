@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2503.09493",
+  "basis": "abstract",
+  "en": {
+    "question": "How can RGB-pretrained geospatial foundation models adapt to multispectral imagery with very few new parameters?",
+    "method": "DEFLECT preserves pretrained spatial knowledge while deflecting latent embeddings to incorporate spectral information. Its adaptation strategy exploits inductive structure in multispectral observations instead of relying only on low-rank parameter updates.",
+    "contribution": "Tests across several backbones and environmental datasets report comparable or better accuracy using fewer additional parameters than competing methods. The work offers an economical way to reuse established image foundation models for multispectral classification and segmentation without full-model retraining."
+  },
+  "zh": {
+    "question": "RGB 预训练地理空间模型如何以极少新增参数适配多光谱影像？",
+    "method": "DEFLECT 保留已有模型的空间知识，通过调整 latent Embeddings 融入光谱信息，利用多光谱观测的归纳结构开展适配，而非仅依赖低秩参数更新。",
+    "contribution": "多个 backbone 与环境数据集上的结果表明，该方法以更少额外参数获得相当或更好的分类、分割精度。研究提供了复用已有视觉 foundation models 的经济途径，减少针对多光谱输入完整重训的需求。"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2504.03169",
+  "basis": "abstract",
+  "en": {
+    "question": "Can self-supervised feature prediction make content-based remote sensing image retrieval more efficient than reconstructing pixels or contrasting negative pairs?",
+    "method": "REJEPA predicts abstract target-token representations from spatially distributed context tokens. VICReg regularization encourages feature diversity and reduces redundancy, helping avoid representation collapse while focusing learning on semantic content rather than unnecessary pixel detail.",
+    "contribution": "The authors report reduced computation and improved retrieval across optical, multispectral, and SAR benchmarks, proposing joint-embedding prediction as a scalable route to sensor-flexible archive search."
+  },
+  "zh": {
+    "question": "与重建像素或依赖负样本的对比学习相比，特征预测能否更高效地学习遥感检索表征？",
+    "method": "REJEPA 从空间分布的上下文 token 预测目标 token 的抽象表征，并通过 VICReg 促进特征多样性、抑制冗余与坍塌，使学习更关注高层语义而非不必要的像素细节。",
+    "contribution": "作者在光学、多光谱及 SAR 检索测试中报告计算量下降与性能提升，为大规模、多传感器遥感档案检索提供了 joint-embedding 学习路径。"
+  }
+}

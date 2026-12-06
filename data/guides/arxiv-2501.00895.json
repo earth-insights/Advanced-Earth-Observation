@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2501.00895",
+  "basis": "abstract",
+  "en": {
+    "question": "How can text-driven remote sensing generation extend beyond small datasets, fixed resolutions, and bounded scenes?",
+    "method": "Text2Earth trains a Diffusion foundation model on Git-10M, a globally distributed image-text corpus with resolution information. Resolution guidance and dynamic condition adaptation support user-controlled generation across diverse geographic scenes.",
+    "contribution": "The model reports zero-shot generation and generalization to image editing, cross-modal synthesis, and unbounded scene construction. The combination of dataset breadth and explicit resolution conditioning broadens the scope of remote sensing generation beyond a fixed-size, narrowly defined image domain."
+  },
+  "zh": {
+    "question": "文本驱动遥感生成如何突破小数据集、固定分辨率和有限场景范围？",
+    "method": "Text2Earth 在带分辨率信息的全球图文语料 Git-10M 上训练 Diffusion foundation model，以分辨率引导和动态条件适配支持多种地理场景的可控生成。",
+    "contribution": "模型报告 zero-shot 图像生成，并扩展至编辑、跨模态合成和无边界场景构建。数据覆盖与显式分辨率条件共同拓宽了遥感生成的范围，不再只面向固定尺寸和少量场景类别。"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2504.12795",
+  "basis": "abstract",
+  "en": {
+    "question": "Can remote sensing MLLMs accept precise visual references while interpreting multiple sensing modalities and spatial scales?",
+    "method": "EarthGPT-X pairs text instructions with point, box, or free-form visual prompts. A multisource, multilevel prompting dataset and one-stage cross-domain fusion training align scene understanding with object attributes and spatial relations.",
+    "contribution": "The reported results extend interaction beyond whole-image text questions, supporting both coarse scene interpretation and finer spatial analysis within a shared multimodal framework."
+  },
+  "zh": {
+    "question": "遥感 MLLM 能否接受精确的视觉指示，并统一理解多种传感数据与空间尺度？",
+    "method": "EarthGPT-X 将文本指令与点、框、自由形状等 visual prompt 结合，构建多来源、多层级的提示数据，并采用跨领域单阶段融合训练，连接场景理解、目标属性和关系分析。",
+    "contribution": "实验展示从整体场景到细粒度对象的多任务解释能力，使遥感交互能够围绕用户指定区域展开，为多模态空间分析提供更灵活的输入方式。"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2405.00709",
+  "basis": "abstract",
+  "en": {
+    "question": "Can remote sensing agents interpret instructions whose meaning depends on live interface state rather than explicit image-text templates?",
+    "method": "GeoLLM-QA captures extended interactions involving language, visual content and clicks on a real remote sensing platform. Tasks require agents to resolve context such as map position or a user-drawn region when selecting and applying tools.",
+    "contribution": "The evaluations expose the gap between standalone question answering and state-grounded workflows, providing a more realistic basis for studying geospatial assistant behavior."
+  },
+  "zh": {
+    "question": "当指令含义依赖地图界面状态时，遥感 Agent 能否正确理解并行动？",
+    "method": "GeoLLM-QA 在真实遥感平台记录语言、视觉和点击组成的长交互，要求 Agent 利用地图位置、用户绘制区域等上下文，解释指令并执行工具操作。",
+    "contribution": "评估揭示独立图文问答与真实状态驱动流程之间的差距，为研究地理空间助手在交互环境中的行为提供更贴近实际的测试。"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2411.11360",
+  "basis": "abstract",
+  "en": {
+    "question": "How can an MLLM learn remote sensing change captioning while preserving its pretrained information pathways?",
+    "method": "CCExpert adds a difference-aware integration module that captures multiscale bitemporal differences within the original image context. CC-Foundation supplies diverse image pairs and captions for continued pretraining, and progressive three-stage training integrates the new module with the pretrained model.",
+    "contribution": "The authors report strong LEVIR-CC performance, emphasizing that both difference-focused features and substantial domain data are needed to adapt MLLMs for describing changed objects and their dynamics."
+  },
+  "zh": {
+    "question": "如何让 MLLM 学习遥感变化描述，同时保留原有预训练信息传递路径？",
+    "method": "CCExpert 通过 difference-aware integration 在原图上下文中融合多尺度双时相差异；CC-Foundation 提供大量多样图像对与 caption，并采用三阶段渐进训练整合新模块与预训练模型。",
+    "contribution": "作者在 LEVIR-CC 上报告了较强表现，强调有效的差异特征与充分领域数据相互配合，才能支持模型准确描述变化目标的类别、位置与动态。"
+  }
+}

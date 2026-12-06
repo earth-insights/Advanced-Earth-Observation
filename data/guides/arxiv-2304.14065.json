@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2304.14065",
+  "basis": "abstract",
+  "en": {
+    "question": "Can satellite time-series pretraining remain computationally lightweight while exploiting temporal structure and complementary sensors?",
+    "method": "Presto is a Transformer designed around remote sensing pixel time series rather than conventional full-image processing. Self-supervised pretraining uses the structure of these inputs to produce compact features that can be transferred or fed into simple downstream models.",
+    "contribution": "The reported globally distributed evaluations show competitive performance against substantially larger models, motivating efficient deployment where labels and compute are constrained."
+  },
+  "zh": {
+    "question": "卫星时序预训练能否既利用时间与多传感器信息，又保持较低计算成本？",
+    "method": "Presto 围绕遥感像素时间序列设计 Transformer，通过自监督预训练学习紧凑表征，可用于迁移学习，也可作为简单下游模型的特征提取器。",
+    "contribution": "全球分布任务的报告结果显示其能够与更大模型竞争，为标注和计算资源受限条件下的大范围部署提供高效选择。"
+  }
+}

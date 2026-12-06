@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2406.07032",
+  "basis": "abstract",
+  "en": {
+    "question": "How can lightweight models on separate remote sensing platforms share observations for collaborative perception?",
+    "method": "RS-DFM maps platform features into a common space using geometric priors and relative-depth estimation. A dual-branch compression module separates high- and low-frequency information, enabling task-agnostic feature exchange across multiple observation platforms.",
+    "contribution": "The authors introduce the AirCo-MultiTasks simulation dataset and evaluate detection, segmentation, and trajectory prediction. The reported results support distributed feature interaction as a way to broaden scene understanding beyond what each individual platform observes locally."
+  },
+  "zh": {
+    "question": "分布在不同遥感平台上的轻量模型，如何共享观测并实现协同感知？",
+    "method": "RS-DFM 利用几何先验与相对深度估计，将平台特征映射到统一空间，再以双分支压缩分离高低频信息，实现跨平台、与具体任务无关的特征交互。",
+    "contribution": "研究构建 AirCo-MultiTasks 多无人机仿真数据，评测三维检测、实例分割和轨迹预测。结果支持通过分布式信息交互扩展场景理解范围，突破单个平台只能依赖本地观测的局限。"
+  }
+}

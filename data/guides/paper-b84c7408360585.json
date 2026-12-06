@@ -1,0 +1,15 @@
+{
+  "id": "paper-b84c7408360585",
+  "basis": "abstract",
+  "en": {
+    "question": "How can a detector localize and recognize categories excluded from its original supervised label set?",
+    "method": "LLaMA-Unidetector separates foreground localization from category recognition. A class-agnostic detector proposes objects, then TerraOV-LLM identifies them using multimodal reasoning, supported by the TerraVQA training resource.",
+    "contribution": "Base-to-novel benchmarks on several remote sensing datasets test zero-shot category recognition alongside detection, evaluating whether language-model generalization can extend an otherwise closed-set localization pipeline to open-vocabulary use."
+  },
+  "zh": {
+    "question": "检测器如何定位并识别原有监督类别之外的目标？",
+    "method": "LLaMA-Unidetector 将前景定位与类别识别分开，先由 class-agnostic 检测器提出目标，再交给 TerraOV-LLM 进行多模态识别，并构建 TerraVQA 支持训练。",
+    "contribution": "多个遥感数据集以基础到新类别的划分评估 zero-shot 检测，检验语言模型的泛化能否扩展闭集定位流程，实现更灵活的类别识别。"
+  },
+  "editorialAbstract": "LLaMA-Unidetector combines class-agnostic object proposals with a multimodal language model for remote sensing category recognition. The decoupled pipeline is supported by TerraVQA and evaluated on novel-category benchmarks, examining language-guided generalization beyond the detector’s original supervised vocabulary in overhead imagery."
+}

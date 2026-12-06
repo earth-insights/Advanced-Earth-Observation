@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2505.12108",
+  "basis": "abstract",
+  "en": {
+    "question": "How can synthetic Earth observation data improve several interpretation tasks and categories rather than serving one narrow generation objective?",
+    "method": "EarthSynth trains a Diffusion foundation model on EarthSynth-180K for multicategory, cross-satellite labeled generation. Counterfactual Composition diversifies batch selection and category control, while the rule-based R-Filter selects informative generated examples for downstream training.",
+    "contribution": "Evaluation covers scene classification, detection, and segmentation in open-world settings, with reported gains in open-vocabulary understanding. The framework couples controllable generation with explicit selection of useful synthetic supervision."
+  },
+  "zh": {
+    "question": "合成地球观测数据如何同时服务多种解译任务和类别，而非只面向单一生成目标？",
+    "method": "EarthSynth 在 EarthSynth-180K 上训练 Diffusion foundation model，支持多类别跨卫星标注生成；Counterfactual Composition 改善样本多样性与类别控制，规则式 R-Filter 选择有信息量的合成数据。",
+    "contribution": "评估覆盖 open-world 场景中的分类、检测和分割，并报告 open-vocabulary 理解提升，体现了可控生成与有效合成监督筛选的结合。"
+  }
+}

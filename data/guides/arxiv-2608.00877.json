@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2608.00877",
+  "basis": "abstract",
+  "en": {
+    "question": "When retrieved geographic records conflict with satellite imagery, which facts should a remote sensing MLLM receive?",
+    "method": "GeoArbiter applies a training-free content filter based on cross-modal verifiability. It supplies geographic facts that the image cannot establish, while excluding retrieved claims about attributes that imagery can directly verify, reducing opportunities for external records to override visual evidence.",
+    "contribution": "Across three models, the authors report preservation of most retrieval benefits alongside fewer hallucinated claims and greater resilience to conflicting geographic records."
+  },
+  "zh": {
+    "question": "当地理检索记录与卫星影像冲突时，应向遥感 MLLM 提供哪些外部事实？",
+    "method": "GeoArbiter 根据跨模态可核验性筛选内容，无需额外训练：只注入影像本身无法确认的地理信息，排除涉及可直接视觉核验属性的记录，减少外部文本覆盖清晰视觉证据的机会。",
+    "contribution": "作者在三个模型上报告，该策略保留了大部分检索收益，同时减少事实幻觉，并改善面对冲突记录时的稳健性，强调信息选择应与证据类型相匹配。"
+  }
+}

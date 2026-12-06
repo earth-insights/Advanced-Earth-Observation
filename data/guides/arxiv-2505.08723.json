@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2505.08723",
+  "basis": "abstract",
+  "en": {
+    "question": "How can satellite time-series pretraining represent changing land objects at multiple spatial and temporal scales?",
+    "method": "TiMo uses a hierarchical vision Transformer with spatiotemporal gyroscope attention, designed to track evolving multiscale patterns. It adapts masked image modeling to MillionST, a dataset with repeated observations of geographically diverse locations.",
+    "contribution": "Reported results across deforestation, land-cover, crop and flood tasks support explicitly hierarchical temporal modeling rather than encoding every observation through a plain sequence Transformer."
+  },
+  "zh": {
+    "question": "卫星时序预训练如何表示地物在不同空间与时间尺度上的变化？",
+    "method": "TiMo 采用分层视觉 Transformer 和时空 gyroscope attention，动态捕捉多尺度演变，并在包含多地点、多期观测的 MillionST 上开展 masked image modeling。",
+    "contribution": "森林损失、地表覆盖、作物和洪水任务的结果支持显式分层时空建模，而非仅把整段序列交给普通 Transformer 编码。"
+  }
+}

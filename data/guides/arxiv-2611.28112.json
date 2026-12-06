@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2611.28112",
+  "basis": "abstract",
+  "en": {
+    "question": "How can descriptive prompts improve open-vocabulary remote sensing segmentation without activating competing classes?",
+    "method": "ROSE-SAM3 screens descriptions using frozen SAM 3 responses on unlabeled images, protects reliable native prompts, and searches for compact class-specific PromptBanks. At inference, a Semantic-Instance Cooperative Head refines semantic responses using instance evidence.",
+    "contribution": "The method reports leading training-free results across eight clean benchmarks and a new corruption benchmark, RS-OVSS-C. The study links prompt selection to actual target-domain responses rather than description richness alone."
+  },
+  "zh": {
+    "question": "如何用描述性 prompt 改善 open-vocabulary 遥感分割，同时避免激活相互竞争的类别？",
+    "method": "ROSE-SAM3 在无标注影像上利用冻结 SAM 3 的响应筛选描述、保护可靠原生 prompt，并搜索紧凑的类别 PromptBank；推理时通过语义与实例协作模块细化预测。",
+    "contribution": "方法在八个干净基准及新建扰动基准 RS-OVSS-C 上报告了领先的免训练结果，体现了依据目标域真实响应选择 prompt 的价值。"
+  }
+}

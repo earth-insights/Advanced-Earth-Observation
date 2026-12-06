@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2505.15818",
+  "basis": "abstract",
+  "en": {
+    "question": "How can object recognition follow implicit or complex remote sensing instructions beyond explicitly named categories?",
+    "method": "The study introduces InstructCDS counting, detection, and segmentation tasks and the EarthInstruct benchmark. Its training-free InstructSAM framework uses a VLM to interpret instructions and estimate counts, SAM2 to propose masks, and binary integer programming to combine semantic similarity with count constraints.",
+    "contribution": "Experiments match or exceed specialized baselines while reducing generated tokens and runtime. Mask assignment avoids confidence thresholds and maintains nearly constant inference time as object counts increase."
+  },
+  "zh": {
+    "question": "目标识别如何遵循隐含或复杂的遥感指令，而不仅是识别明确给出的类别？",
+    "method": "研究提出 InstructCDS 计数、检测、分割任务及 EarthInstruct 基准。无需训练的 InstructSAM 用 VLM 解析指令和估计数量、SAM2 生成掩膜，再以二元整数规划结合语义相似度与数量约束。",
+    "contribution": "实验达到或超过专用基线，同时减少输出 token 和运行时间。掩膜分配无需置信度阈值，且推理耗时随目标数量增长基本保持稳定。"
+  }
+}

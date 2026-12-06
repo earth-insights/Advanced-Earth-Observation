@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2404.08351",
+  "basis": "abstract",
+  "en": {
+    "question": "How can unlabeled single-date images and time-series observations be combined into a reusable Earth observation representation?",
+    "method": "OmniSat exploits alignment between heterogeneous EO modalities to learn fused features without supervised labels. The authors augment existing datasets with additional modalities and evaluate forestry, land-cover classification, and crop-mapping tasks in both semi-supervised and fully supervised settings.",
+    "contribution": "The learned representations improve downstream performance even when only one sensor modality is supplied at inference, demonstrating that multimodal training can benefit more restricted deployment scenarios."
+  },
+  "zh": {
+    "question": "怎样把未标注的单期影像与时序观测共同用于可复用的地球观测表示学习？",
+    "method": "OmniSat 利用不同 EO 模态之间的对齐关系，在无监督条件下学习融合特征；作者为既有数据集补充模态，并在林业、土地覆盖分类与作物制图任务中开展评价。",
+    "contribution": "结果显示，多模态预训练不仅改善联合输入时的效果，也能在推理阶段仅有一种模态时带来收益，适合传感器可用性受限的部署情境。"
+  }
+}

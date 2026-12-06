@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2404.01260",
+  "basis": "abstract",
+  "en": {
+    "question": "How can a shared geospatial model learn from different optical and microwave sensors, including unpaired observations?",
+    "method": "msGFM pretrains across four sensor modalities, using cross-sensor masked image modeling for observations from the same locations. Its design accommodates both paired and unpaired data and learns representations usable in single-sensor or multisensor settings.",
+    "contribution": "The authors report benefits for classification, segmentation, cloud removal, and pan-sharpening. Their analysis also cautions that natural-image representations are not automatically compatible with remote sensors, motivating multisensor pretraining that respects the characteristics of geospatial measurements."
+  },
+  "zh": {
+    "question": "一个共享地理空间模型如何利用不同光学与微波传感器，兼容不成对观测？",
+    "method": "msGFM 面向四类传感器开展预训练，对同一位置的观测使用跨传感器 masked image modeling，同时兼容配对与非配对数据，学习可用于单传感器或多传感器输入的表征。",
+    "contribution": "作者报告分类、分割、去云和全色锐化等任务受益，并指出自然图像表征未必适合遥感传感器。研究支持围绕地理空间测量特性构建多传感器预训练方案。"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2304.05215",
+  "basis": "abstract",
+  "en": {
+    "question": "Does increasing backbone size improve remote sensing transfer when parameter scale is studied alongside pretraining strategy and data?",
+    "method": "The authors pretrain vision Transformers at several scales, extending into billions of parameters, and introduce a practical scaling and fine-tuning approach. Evaluation covers rotated detection and semantic segmentation on established remote sensing datasets.",
+    "contribution": "Within the tested setting, larger models improve downstream performance and data efficiency, establishing parameter scale as an important factor in remote sensing foundation-model development rather than considering objectives and datasets alone."
+  },
+  "zh": {
+    "question": "除了预训练方法和数据规模，增加 backbone 参数量能否持续改善遥感任务迁移与数据效率？",
+    "method": "作者训练了从较小规模到十亿参数级的 vision Transformer，并提出扩展和 fine-tuning 方法，在既有遥感数据集上评价旋转目标检测与语义分割。",
+    "contribution": "在所测试的条件下，更大模型带来了下游精度和数据效率提升；该研究因此把参数规模确立为遥感 Foundation Model 设计中需要单独考察的重要因素。"
+  }
+}

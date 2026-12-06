@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2501.19043",
+  "basis": "abstract",
+  "en": {
+    "question": "How can users retrieve remote sensing image time series using text when they do not possess a suitable example image sequence?",
+    "method": "The proposed self-supervised method aligns bi-temporal image and text encoders through modality-specific projection heads. It compares global feature fusion with Transformer-based fusion to capture temporal changes before mapping both modalities into a shared Embedding space.",
+    "contribution": "Experiments on two remote sensing archives demonstrate semantically relevant text-to-image-sequence and reverse retrieval, extending temporal archive search beyond the assumption that a query must already be available in the image modality."
+  },
+  "zh": {
+    "question": "用户没有合适示例影像序列时，如何通过文本检索遥感时间序列？",
+    "method": "该自监督方法使用模态专属编码器和投影头对齐双时相影像与文本，并比较全局特征融合和 Transformer 融合，以建模时间变化，再映射到共享 Embedding 空间。",
+    "contribution": "两个遥感档案上的实验展示了语义相关的文本到影像序列及反向检索，扩展了时间序列搜索方式，使查询不必事先以影像模态提供。"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2407.13596",
+  "basis": "abstract",
+  "en": {
+    "question": "How can users refer precisely to remote sensing content when plain language alone cannot specify complex regions or points?",
+    "method": "EarthMarker accepts boxes and points alongside language instructions. Shared visual encoding connects multiscale image features with these prompts, while cross-domain learning and the RSVP instruction dataset support adaptation from natural-image knowledge to remote sensing.",
+    "contribution": "The framework enables image-, region-, and point-level interaction, demonstrating how explicit visual references can make remote sensing MLLM conversations more spatially specific and expressive."
+  },
+  "zh": {
+    "question": "遥感场景复杂，纯语言难以精确指定区域和点时，用户怎样与 MLLM 进行更明确的交互？",
+    "method": "EarthMarker 联合接收框、点和语言指令，用共享视觉编码连接多尺度影像与视觉 prompt，再借助跨域学习和 RSVP 指令数据适配遥感知识。",
+    "contribution": "该框架支持图像、区域及点三个层级的理解，展示了显式视觉引用如何增强遥感对话的空间针对性与表达能力。"
+  }
+}

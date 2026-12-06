@@ -1,0 +1,15 @@
+{
+  "id": "paper-d6a00e1abe245c",
+  "basis": "abstract",
+  "en": {
+    "question": "How should contrastive learning distinguish genuine satellite scene changes from the many observations that remain stable?",
+    "method": "CACo uses temporal information to contrast short- and long-term differences while exploiting the relative infrequency of change. A geographic sampling strategy complements the change-aware objective.",
+    "contribution": "Downstream comparisons report gains in segmentation and change detection, illustrating that sampling geography and modeling temporal stability can improve representation learning beyond applying generic image contrastive losses to satellite data."
+  },
+  "zh": {
+    "question": "对比学习如何区分卫星场景的真实变化，以及大量保持稳定的观测？",
+    "method": "CACo 利用时间信息比较短期与长期差异，把遥感变化相对稀疏的特点纳入损失，同时设计地理区域采样策略。",
+    "contribution": "分割和变化检测实验报告改善，说明地理采样与时间稳定性建模可以共同增强表示；方法将卫星数据特征融入训练目标，而非直接照搬通用图像的对比关系。"
+  },
+  "editorialAbstract": "CACo adapts contrastive pretraining to satellite imagery through temporal change awareness and geographic sampling. The method uses differences across observation times and the prevalence of stable regions to learn features that improve downstream segmentation and change detection performance."
+}

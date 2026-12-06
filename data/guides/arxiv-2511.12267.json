@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2511.12267",
+  "basis": "abstract",
+  "en": {
+    "question": "How can a remote sensing model actively revisit informative regions instead of passively consuming increasingly detailed image tokens?",
+    "method": "ZoomEarth learns adaptive cropping and zooming using supervised tuning, GRPO, and a Region-Guided reward. Its LRS-GRO benchmark spans global, regional, and object-level questions, providing supervision and evaluation for active perception in ultra-high-resolution imagery.",
+    "contribution": "Results report leading LRS-GRO performance and zero-shot gains on three public benchmarks. Tool interfaces also connect the framework to cloud removal, denoising, segmentation, and image editing workflows."
+  },
+  "zh": {
+    "question": "如何让遥感模型主动重访信息丰富的区域，而非被动接收越来越多的高分辨率 token？",
+    "method": "ZoomEarth 通过监督微调、GRPO 与 Region-Guided 奖励学习自适应裁剪和缩放；LRS-GRO 基准包含整图、区域和目标层面的问题，为超高分辨率影像的主动感知提供数据。",
+    "contribution": "论文报告了 LRS-GRO 上的领先结果及三个公开基准的 zero-shot 优势，还通过工具接口连接去云、去噪、分割和影像编辑任务。"
+  }
+}

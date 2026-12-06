@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2507.10935",
+  "basis": "abstract",
+  "en": {
+    "question": "How can cross-view pose estimation learn useful local cues when precise position annotations are expensive?",
+    "method": "GeoDistill makes a panoramic teacher supervise a student receiving a field-of-view-masked image. Geometry-guided self-distillation emphasizes informative local features, while an orientation network estimates relative direction without exact planar position labels.",
+    "contribution": "Experiments report improved localization across frameworks and viewing extents, supporting weak supervision that transfers panoramic context to limited-view queries and reduces dependence on costly pose annotations."
+  },
+  "zh": {
+    "question": "精确位置标注昂贵时，跨视角姿态估计如何学习有效的局部线索？",
+    "method": "GeoDistill 由全景 teacher 指导接收 FoV 遮罩图像的 student，通过几何引导 self-distillation 强化有信息的局部特征；方向网络无需精确平面位置标签即可估计相对朝向。",
+    "contribution": "跨框架及不同视野实验报告定位改善，支持将全景上下文迁移到有限视野查询，并减少对高成本姿态标注的依赖。"
+  }
+}

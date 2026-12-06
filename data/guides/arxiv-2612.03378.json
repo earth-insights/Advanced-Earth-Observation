@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2612.03378",
+  "basis": "abstract",
+  "en": {
+    "question": "Is a correct answer from a SAR vision-language model accompanied by the localized visual evidence needed to verify it?",
+    "method": "SARFACT derives task answers and task-specific object evidence from shared localized facts. It evaluates multiple interfaces with leakage-aware splits, zero-shot models and supervised baselines, and tests whether detector candidates can identify the objects relevant to a query.",
+    "contribution": "The findings separate answer accuracy from evidential completeness and show that localization alone does not establish query-aware support."
+  },
+  "zh": {
+    "question": "SAR VLM 即使答对问题，是否也能指出足以核验答案的局部视觉证据？",
+    "method": "SARFACT 从统一的定位对象事实生成任务答案和对应证据，设置防泄漏划分，并比较 zero-shot、监督学习与基于检测候选的证据选择。",
+    "contribution": "结果区分了答案正确性与证据完整性，说明发现对象位置仍不等于理解查询并选出相关支撑对象。"
+  }
+}

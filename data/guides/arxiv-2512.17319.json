@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2512.17319",
+  "basis": "abstract",
+  "en": {
+    "question": "Do remote sensing benchmarks require genuine visual reasoning, or can language priors produce convincing answers without imagery?",
+    "method": "RSHR-Bench uses very large full-scene images and tasks covering question answering, captioning and image-level evaluation. Adversarial filtering with strong LLMs and human checks aims to remove language-only shortcuts, while evaluation compares general and remote-sensing-specific VLMs.",
+    "contribution": "The reported gaps motivate more image-dependent evaluation of perception and reasoning at ultra-high resolution."
+  },
+  "zh": {
+    "question": "遥感评测是否真正要求视觉推理，还是仅靠语言先验也能答对？",
+    "method": "RSHR-Bench 使用超大幅完整场景影像，覆盖问答、描述生成和单图评估，通过强 LLM 对抗筛选与人工核验降低纯文本捷径，并比较通用及遥感专用 VLM。",
+    "contribution": "结果揭示超高分辨率场景中的持续能力差距，推动评测更关注模型是否真正利用图像证据。"
+  }
+}

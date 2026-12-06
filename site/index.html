@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="An open, curated field guide to frontier Earth observation. Explore foundation models, Agents, VLMs, and geospatial intelligence with bilingual research guides.">
+  <meta name="theme-color" content="#f7f8f2">
+  <meta name="app-base" content="./">
+  <meta property="og:title" content="Advanced Earth Observation · Research Atlas">
+  <meta property="og:description" content="A curated, bilingual atlas of the research shaping Earth intelligence.">
+  <title>Research Atlas · Advanced Earth Observation</title>
+  <link rel="icon" type="image/svg+xml" href="assets/mark.svg">
+  <link rel="stylesheet" href="assets/style.css">
+  <script src="assets/app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#library" data-i18n="skipPapers">Skip to papers</a>
+  <header class="masthead">
+    <a class="brand" href="./" aria-label="Advanced Earth Observation home" data-i18n-aria="home"><img src="assets/mark.svg" alt="" width="34" height="34"><span>ADVANCED<br><strong>EARTH OBSERVATION</strong></span></a>
+    <nav class="top-nav" aria-label="Main navigation" data-i18n-aria="mainNav"><a href="#library" class="active" data-i18n="library">Research library</a><a href="#about" data-i18n="about">About the atlas</a></nav>
+    <div class="header-actions"><button class="language-button" id="language-toggle" type="button" aria-label="Switch language">中文 <span>↔ EN</span></button><a class="repo-link" href="https://github.com/earth-insights/Advanced-Earth-Observation" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a></div>
+  </header>
+  <main>
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-copy"><p class="eyebrow"><span class="status-dot"></span> AN OPEN RESEARCH ATLAS <span class="edition">OPEN LIBRARY</span></p><h1 id="hero-title" data-i18n-html="heroTitle">A field guide to<br><em>Earth intelligence.</em></h1><p class="hero-description" data-i18n="heroDescription">Find the ideas moving Earth observation forward. A carefully curated collection of frontier research, with clear guides in English and Chinese.</p><a class="explore-link" href="#library"><span data-i18n="explore">Explore the collection</span><span aria-hidden="true">↘</span></a><div class="hero-stats"><div><strong id="stat-papers">—</strong><span data-i18n="researchPapers">research papers</span></div><div><strong>20</strong><span data-i18n="researchThemes">research themes</span></div><div><strong>EN / 中</strong><span data-i18n="bilingualGuides">bilingual guides</span></div></div></div>
+      <div class="hero-art" aria-hidden="true"><div class="orbit-label orbit-top">OBSERVING EARTH. UNDERSTANDING CHANGE.</div><img src="assets/orbit.svg" alt="" width="540" height="460"><div class="orbit-foot"><span><i></i> RESEARCH WITHOUT BORDERS</span><span>EO / AI</span></div></div>
+    </section>
+    <section class="research-section" id="library" tabindex="-1" aria-label="Research library" data-i18n-aria="library">
+      <div class="section-top"><p class="eyebrow" data-i18n="collectionLabel">THE COLLECTION</p><span class="updated-note"><span class="status-dot"></span><span data-i18n="curatedNote">Human-curated. Open to everyone.</span></span></div>
+      <div class="library-layout">
+        <aside class="sidebar" aria-label="Topic navigation" data-i18n-aria="topicNav"><div class="sidebar-title"><h2 data-i18n="browseTopics">Browse by topic</h2><button id="mobile-topics-toggle" class="mobile-only" type="button" aria-expanded="false" aria-controls="topic-list" aria-label="Show topics">⌄</button></div><nav id="topic-list" class="topic-list" aria-label="Research topics" data-i18n-aria="researchTopics"></nav><button class="saved-filter" id="saved-filter" type="button" aria-pressed="false"><span aria-hidden="true">◇</span><span data-i18n="readingList">My reading list</span><b id="saved-count">0</b></button><div class="sidebar-note"><span class="tiny-orbit" aria-hidden="true">◎</span><p data-i18n="sidebarNote">Big ideas, grounded in a changing planet.</p></div></aside>
+        <div class="results-area">
+          <div class="search-shell"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.6"/><path d="m16 16 4.5 4.5"/></svg><label class="sr-only" for="search" data-i18n="searchLabel">Search the library</label><input id="search" type="search" autocomplete="off" placeholder="Search papers, methods, authors…" aria-controls="paper-grid"><kbd aria-hidden="true">/</kbd></div>
+          <div class="filter-bar"><div class="filter-group"><label class="sr-only" for="year-filter" data-i18n="year">Year</label><select id="year-filter"><option value="" data-i18n="allYears">All years</option></select><label class="sr-only" for="section-filter" data-i18n="subtopic">Subtopic</label><select id="section-filter"><option value="" data-i18n="allSubtopics">All subtopics</option></select><label class="code-filter"><input id="code-filter" type="checkbox"><span data-i18n="withCode">With code</span></label></div><div class="sort-control"><label for="sort" data-i18n="sort">Sort</label><select id="sort"><option value="oldest" data-i18n="oldest">Oldest first</option><option value="newest" data-i18n="newest">Newest first</option><option value="title" data-i18n="az">Title A–Z</option></select></div></div>
+          <div class="results-heading"><div><h2 id="results-title" tabindex="-1" data-i18n="allResearch">All research</h2><p id="results-count" role="status" aria-live="polite" aria-atomic="true">Loading the collection…</p></div><button id="clear-filters" class="text-button" type="button" hidden data-i18n="reset">Reset filters ↺</button></div>
+          <div id="paper-grid" class="paper-grid" aria-live="off"></div>
+          <div id="empty-state" class="empty-state" hidden><span aria-hidden="true">⌕</span><h3 data-i18n="noResults">No papers found</h3><p data-i18n="trySearch">Try a broader search or choose another topic.</p><button id="empty-reset" type="button" data-i18n="reset">Reset filters ↺</button></div>
+          <nav id="pagination" class="pagination" aria-label="Results pages" data-i18n-aria="resultsPages"></nav>
+          <noscript><p>Enable JavaScript for search and filters, or <a href="papers/">browse the complete paper index</a>.</p></noscript>
+        </div>
+      </div>
+    </section>
+    <section class="about-section" id="about"><div><p class="eyebrow" data-i18n="aboutLabel">A SHARED VIEW OF THE FRONTIER</p><h2 data-i18n-html="aboutTitle">Better discovery.<br><em>More meaningful connections.</em></h2></div><div class="about-copy"><p data-i18n="aboutCopy">This atlas follows research where Earth observation meets foundation models, Agents, language, and generative intelligence. It is built from an openly maintained repository, with all original topic memberships preserved.</p><p data-i18n="provenanceCopy">English and Chinese AI guides are independently generated from the cited paper abstract or author materials. Follow the source links to read the research and explore alphaXiv when available.</p><a href="https://github.com/earth-insights/Advanced-Earth-Observation/pulls" target="_blank" rel="noopener noreferrer" class="explore-link"><span data-i18n="contribute">Help grow the collection</span> ↗</a></div></section>
+  </main>
+  <footer><a class="footer-brand" href="./">EARTH INSIGHTS <span>↗</span></a><p data-i18n="footer">Open knowledge, for a planet we share.</p><span id="build-date"></span></footer>
+  <dialog id="paper-dialog" aria-labelledby="dialog-title"><div class="dialog-toolbar"><span class="eyebrow" data-i18n="fieldNotes">PAPER FIELD NOTES</span><button id="dialog-close" type="button" aria-label="Close paper details" data-i18n-aria="closeDetails">×</button></div><div id="dialog-content"></div></dialog>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+</body>
+</html>

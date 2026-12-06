@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2408.11000",
+  "basis": "abstract",
+  "en": {
+    "question": "How can a pretrained model distinguish sensor effects from the underlying signal when satellite specifications differ?",
+    "method": "SenPa-MAE encodes spectral and geometric sensor parameters directly into Transformer image embeddings. A parameter-encoding module and sensor-diversifying augmentation expose the model to different observation characteristics during masked pretraining.",
+    "contribution": "The approach offers a route to joint training and inference across satellites with incompatible specifications, aiming for representations informed by how the measurements were acquired."
+  },
+  "zh": {
+    "question": "不同卫星规格下，预训练模型如何区分传感器效应与地表信号？",
+    "method": "SenPa-MAE 将光谱和几何传感器参数直接编码进 Transformer 的影像 Embedding，通过专门的参数模块和增加传感器多样性的数据增强开展遮蔽预训练。",
+    "contribution": "这一思路使模型显式感知观测的获取方式，为规格不一致的卫星之间联合训练与跨传感器推理提供基础。"
+  }
+}

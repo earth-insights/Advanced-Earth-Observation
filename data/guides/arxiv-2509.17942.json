@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2509.17942",
+  "basis": "abstract",
+  "en": {
+    "question": "How can a compute-efficient model generalize dynamic land-surface predictions to new geographic locations?",
+    "method": "StefaLand uses attribute-based spatiotemporal representations rather than image-centered processing. A location-aware masked autoencoder combines static and temporal inputs, while residual fine-tuning adapters transfer knowledge across land-surface prediction tasks.",
+    "contribution": "The authors report strong spatial generalization for streamflow, moisture, soil, and landslide applications using academic-scale compute. The design highlights cross-domain interactions and structured attributes as useful alternatives to simply scaling satellite-image foundation models."
+  },
+  "zh": {
+    "question": "计算资源有限时，如何让动态陆表预测模型迁移到新的地理位置？",
+    "method": "StefaLand 采用属性中心的时空表征，而非以影像处理为中心；位置感知 masked autoencoder 融合静态与时序输入，残差 fine-tuning adapters 则支持跨陆表任务知识迁移。",
+    "contribution": "作者在径流、土壤水分、土壤组成和滑坡应用中报告较强空间泛化，并可利用常见学术计算资源训练。研究突出跨领域交互与结构化属性的价值，而非只依靠扩大影像模型规模。"
+  }
+}

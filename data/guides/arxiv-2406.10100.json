@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2406.10100",
+  "basis": "abstract",
+  "en": {
+    "question": "How can remote sensing multimodal models move beyond recognizing objects to explaining their relationships in complex scenes?",
+    "method": "The authors construct FIT-RS instruction data with tasks progressing from relation reasoning to image-level scene graph generation. They train SkySenseGPT on combined instruction data and introduce FIT-RSFG and FIT-RSRC to assess fine-grained understanding.",
+    "contribution": "Reported results outperform existing remote sensing multimodal models on public datasets and FIT-RSFG, making relational supervision and dedicated evaluation central resources for richer scene interpretation."
+  },
+  "zh": {
+    "question": "如何让遥感多模态模型超越物体识别，进一步理解复杂场景中物体之间的语义关系？",
+    "method": "研究构建 FIT-RS 指令数据，任务从关系推理逐步扩展到影像级场景图生成；结合多种指令数据训练 SkySenseGPT，并提出 FIT-RSFG 和 FIT-RSRC 评测细粒度理解。",
+    "contribution": "论文报告在公开数据集及 FIT-RSFG 上优于已有遥感多模态模型，为更丰富的场景解译提供关系监督数据与专门的评估资源。"
+  }
+}

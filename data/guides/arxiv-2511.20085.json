@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2511.20085",
+  "basis": "abstract",
+  "en": {
+    "question": "How can remote sensing Agents interleave visual tool use with explicit, interpretable multistep reasoning?",
+    "method": "VICoT dynamically incorporates vision tools into a stack-organized reasoning process through a modular MCP-compatible toolkit. Its Reasoning Stack distillation transfers more complex Agent behaviors into smaller models to reduce deployment complexity.",
+    "contribution": "The authors report improvements in reasoning transparency, execution efficiency, and output quality on remote sensing benchmarks. The framework emphasizes structured alternation between visual evidence gathering and language reasoning rather than treating tool calls as an unorganized collection of operations."
+  },
+  "zh": {
+    "question": "遥感 Agent 如何把视觉工具调用与显式、可解释的多步推理交织起来？",
+    "method": "VICoT 采用栈式推理结构，通过模块化、兼容 MCP 的工具集动态插入视觉操作，并以 Reasoning Stack distillation 将复杂 Agent 行为迁移到更小模型，降低部署复杂度。",
+    "contribution": "作者在遥感 benchmark 上报告推理透明度、执行效率和生成质量的改善。框架强调视觉证据获取与语言推理之间有组织的交替，而非把工具调用当作零散操作集合。"
+  }
+}

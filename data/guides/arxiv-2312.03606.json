@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2312.03606",
+  "basis": "abstract",
+  "en": {
+    "question": "How can generative models represent satellite imagery when captions are sparse and observations have distinct spatial-temporal properties?",
+    "method": "DiffusionSat trains a generative foundation model on high-resolution remote sensing datasets and conditions it on metadata such as geolocation. Its generation interface supports temporal synthesis, multispectral-conditioned superresolution, and inpainting.",
+    "contribution": "Reported image-generation results demonstrate the usefulness of EO-specific training and metadata conditioning, extending Diffusion modeling to sensor and temporal inputs that conventional web-image generators do not directly accommodate."
+  },
+  "zh": {
+    "question": "描述文本稀缺且观测具有时空特性时，生成模型如何适配卫星影像？",
+    "method": "DiffusionSat 在高分辨率遥感数据上训练生成式 foundation model，以地理位置等元数据作为条件，支持时间生成、多光谱输入条件下的超分辨率和 inpainting。",
+    "contribution": "影像生成实验展示 EO 专属训练与元数据条件的作用，将 Diffusion 扩展到常规网页图像生成模型难以直接处理的传感器输入及时间任务。"
+  }
+}

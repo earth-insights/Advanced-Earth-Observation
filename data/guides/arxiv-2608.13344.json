@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2608.13344",
+  "basis": "abstract",
+  "en": {
+    "question": "How can a VLM reason over long Earth observation sequences while identifying the frames and regions supporting its answers?",
+    "method": "LongEarth-Bench covers geographic evolution, spatial changes, anomalies, and prediction. Training combines explicit sequence identifiers and structured reasoning supervision, followed by GRPO rewards for output format and temporal-spatial grounding.",
+    "contribution": "LongEarth-R1 performs strongly across the benchmark’s long-sequence tasks while remaining competitive on standard remote sensing tests, supporting explicit supervision of evidence organization over extended temporal context."
+  },
+  "zh": {
+    "question": "VLM 如何在较长地球观测序列中组织演化过程，并定位支持结论的时刻和区域？",
+    "method": "LongEarth-Bench 覆盖演化概括、空间变化、异常识别与预测；模型先通过序列标识和结构化推理链进行监督训练，再以格式、时间及空间奖励开展 GRPO。",
+    "contribution": "LongEarth-R1 在长序列任务中报告较强结果，并保持常规遥感 benchmark 表现，说明明确组织时序证据有助于超越单图或短序列理解。"
+  }
+}

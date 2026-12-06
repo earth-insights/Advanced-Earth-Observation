@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2607.02387",
+  "basis": "abstract",
+  "en": {
+    "question": "Can agentic reasoning improve discovery of Earth observation datasets and tools beyond ordinary semantic search?",
+    "method": "The framework derives a retrieval benchmark from NASA's Earth observation knowledge graph and combines a trained neural scorer with lexical retrieval. Zero-shot reranking and autonomous web or arXiv tool use add reasoning stages on top of that supervised pipeline.",
+    "contribution": "The reported retrieval gains suggest that knowledge graphs, trained ranking and LLM reasoning provide complementary signals for matching research needs to geoscience resources."
+  },
+  "zh": {
+    "question": "Agent 推理能否在普通语义检索之外，进一步改善地球观测数据与工具发现？",
+    "method": "框架从 NASA 地球观测知识图谱构建检索基准，融合训练后的神经评分与词法检索，再叠加 zero-shot 重排序以及自主网络、arXiv 工具调用。",
+    "contribution": "结果支持知识图谱、监督排序与 LLM 推理的互补性，帮助将自然语言研究需求更准确地映射到地学资源。"
+  }
+}

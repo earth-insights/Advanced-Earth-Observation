@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2507.08683",
+  "basis": "abstract",
+  "en": {
+    "question": "How can contrastive learning exploit aligned optical and SAR observations while retaining precise semantics in multi-label scenes?",
+    "method": "MoSAiC combines within-modality and cross-modality contrastive objectives with a supervised multi-label contrastive loss. This joint training is designed to separate overlapping classes and organize representations of spatially complex satellite scenes.",
+    "contribution": "Experiments on BigEarthNet V2.0 and SEN12MS report gains over supervised and self-supervised baselines, particularly where labels are limited and class appearances overlap."
+  },
+  "zh": {
+    "question": "如何利用对齐的光学与 SAR 观测，同时保留多标签复杂场景中的细粒度语义？",
+    "method": "MoSAiC 联合优化模态内、跨模态对比学习以及多标签监督对比损失，使表征更好地区分外观相近、空间混杂的类别。",
+    "contribution": "在 BigEarthNet V2.0 和 SEN12MS 上的实验报告了相对监督及自监督基线的改进，尤其关注少标注与类别高度重叠条件下的表征质量。"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2611.16413",
+  "basis": "abstract",
+  "en": {
+    "question": "Can remote sensing VLMs localize individual instances and describe their visible attributes and relationships without target-specific prompts?",
+    "method": "RICapBench pairs oriented object boxes with fine-grained descriptions across general satellite, UAV, and dense-object settings. A spatial-relation parser and RelCap-F1 assess relationship captions, while RICScore combines localization, attribute description, and relational coverage.",
+    "contribution": "Evaluating advanced VLMs identifies instance localization as a major obstacle and shows that localization strength does not automatically translate into equally strong spatial-relation descriptions."
+  },
+  "zh": {
+    "question": "没有针对特定目标的文本提示时，遥感 VLM 能否定位实例，并准确描述可见属性及周边关系？",
+    "method": "RICapBench 将旋转目标框与细粒度描述配对，覆盖卫星、UAV 和密集小目标场景；通过空间关系解析器及 RelCap-F1 评价关系描述，再用 RICScore 联合考察定位、属性与关系覆盖。",
+    "contribution": "评测发现实例定位仍是主要瓶颈，而且定位表现较强并不意味着空间关系描述同样可靠，为细粒度遥感理解提供了诊断工具。"
+  }
+}

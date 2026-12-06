@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2609.32529",
+  "basis": "abstract",
+  "en": {
+    "question": "How should text and a few heterogeneous visual exemplars collaborate in open-prompt remote sensing detection?",
+    "method": "SetOPD keeps separate modality-specific detection states after shared query initialization. Base-plus-Residual prompting reads boxed exemplars with scene context, while Paired-Query Arbitration combines corresponding candidate states through learned gates before a permutation-equivariant module reasons over the fused candidate set.",
+    "contribution": "The contribution is a candidate-level collaboration formulation that preserves visual evidence as its own detection pathway, rather than compressing all exemplars into a text-like class representation."
+  },
+  "zh": {
+    "question": "在遥感 open-prompt 检测中，文本与少量外观不同的视觉示例应如何协作？",
+    "method": "SetOPD 在共享 query 初始化后保留各模态的检测状态。Base-plus-Residual prompt 结合完整场景读取带框示例，Paired-Query Arbitration 再对配对候选进行门控融合，并用置换等变模块建模候选集合。",
+    "contribution": "其贡献是将多模态协作推进到候选状态层面，使视觉示例保有独立检测路径，避免将全部示例简单压缩成类似类别名的单一表征。"
+  }
+}

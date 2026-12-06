@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2501.08490",
+  "basis": "abstract",
+  "en": {
+    "question": "Can a remote sensing pretraining method preserve zero-shot language alignment without weakening vision-only downstream representations?",
+    "method": "FLAVARS combines image-text contrastive learning with masked modeling and contrastive location encoding. These complementary objectives jointly promote language alignment, visual feature quality, and consistency with geographic information rather than relying on a purely image-text pretraining signal.",
+    "contribution": "The authors report stronger vision-only classification and segmentation than the compared SkyCLIP baseline while retaining zero-shot classification, connecting advantages usually associated with separate contrastive and reconstruction-based approaches."
+  },
+  "zh": {
+    "question": "遥感预训练能否保留 zero-shot 语言对齐能力，同时避免削弱纯视觉下游任务的表示质量？",
+    "method": "FLAVARS 联合图文对比学习、Masked Modeling 与位置对比编码，让语言对齐、视觉重建和地理一致性共同作用，而不只依赖图文匹配信号。",
+    "contribution": "作者报告了相对 SkyCLIP baseline 更强的视觉分类与分割表现，同时保留 zero-shot 分类能力，展示了对比式与重建式预训练优势可以结合的可能。"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2411.09301",
+  "basis": "abstract",
+  "en": {
+    "question": "What changes to visual representation and training data improve instruction-driven understanding of remote sensing imagery?",
+    "method": "LHRS-Bot-Nova combines an improved vision encoder with a bridge layer for visual compression and language alignment. Feature-guided recaptioning supplies image descriptions, while a separate instruction dataset emphasizes spatial recognition.",
+    "contribution": "The work evaluates multiple remote sensing understanding tasks and introduces demanding multiple-choice evaluation for complex perception and instruction following, providing evidence about both model design and domain-specific supervision."
+  },
+  "zh": {
+    "question": "面向遥感图像的指令理解，视觉表示和训练数据应如何共同改进？",
+    "method": "LHRS-Bot-Nova 更新视觉 encoder 与 bridge 层，提升视觉压缩及语言对齐；通过特征引导的重新描述构建图文数据，再以专门的空间指令数据强化位置与关系识别。",
+    "contribution": "研究在多类遥感理解任务上评估模型，并使用复杂多选题检验感知与指令遵循，为比较不同 MLLM 的遥感能力提供补充依据。"
+  }
+}

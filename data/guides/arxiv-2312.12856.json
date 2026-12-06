@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2312.12856",
+  "basis": "abstract",
+  "en": {
+    "question": "How can remote sensing acquire large-scale image-language supervision when satellite captions are not readily available on the web?",
+    "method": "SkyScript uses geographic coordinates to associate open satellite imagery with OpenStreetMap semantics, producing a large image-text corpus with diverse tags. Continued VLM pretraining on this data is evaluated through scene classification, object-attribute recognition, and cross-modal retrieval.",
+    "contribution": "The reported zero-shot improvements demonstrate how geographic alignment can turn existing map information into scalable language supervision for more general remote sensing vision-language models."
+  },
+  "zh": {
+    "question": "卫星影像难以像自然照片那样从互联网收集 caption，遥感如何获得大规模、多语义的视觉语言监督？",
+    "method": "SkyScript 利用地理坐标连接开放卫星影像与 OpenStreetMap 语义，构建多样化图文语料，并通过持续预训练评价场景分类、细粒度属性识别和跨模态检索。",
+    "contribution": "zero-shot 结果表明，地理对齐能够把已有地图信息转化为可扩展的语言监督，为更通用的遥感 VLM 提供数据基础。"
+  }
+}

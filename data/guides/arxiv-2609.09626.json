@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2609.09626",
+  "basis": "abstract",
+  "en": {
+    "question": "Can hyperbolic representations improve discovery of unknown remote sensing objects and their later incorporation as new categories?",
+    "method": "HyRS-OWOD separates foreground objectness from category semantics, then uses hyperbolic Embedding radius as an uncertainty cue for known-versus-unknown decisions. Hyperbolic metric learning improves class separation during incremental updates while mitigating forgetting.",
+    "contribution": "Experiments on three remote sensing benchmarks report consistent gains in unknown-object recall and incremental learning. The approach uses the hierarchical structure of object categories to extend detection beyond a fixed vocabulary."
+  },
+  "zh": {
+    "question": "双曲表示能否改善遥感未知目标发现，并支持后续增量学习新类别？",
+    "method": "HyRS-OWOD 将前景目标性与类别语义解耦，再以双曲 Embedding 半径作为区分已知和未知目标的不确定性线索；双曲度量学习增强增量更新时的类别分离并缓解遗忘。",
+    "contribution": "三个遥感基准报告了未知目标召回与增量学习的持续改善，说明类别潜在层次结构可用于将检测扩展到固定词表之外。"
+  }
+}

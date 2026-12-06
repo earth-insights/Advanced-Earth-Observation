@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2311.11319",
+  "basis": "abstract",
+  "en": {
+    "question": "How can SAM better segment narrow mobility infrastructure whose aerial appearance blends with the surrounding scene?",
+    "method": "GeoSAM fine-tunes SAM using automatically generated multimodal prompts. A pretrained task-specific model provides point-based spatial guidance, while an LLM supplies textual semantic guidance, combining local structure with contextual meaning for roads, sidewalks, and crosswalks.",
+    "contribution": "The authors report improvements in familiar and unseen regions, indicating that complementary visual and language prompts can help adapt a natural-image foundation model to geographical infrastructure segmentation."
+  },
+  "zh": {
+    "question": "道路、人行道和斑马线在航拍影像中细窄且易混入背景，如何提升 SAM 的分割能力？",
+    "method": "GeoSAM 使用自动生成的多模态 prompt 微调 SAM：由预训练专用模型提供点提示作为空间依据，LLM 生成文本提示补充语义，从而结合局部结构与场景上下文。",
+    "contribution": "作者报告其在已见和未见区域均获得改善，表明互补的视觉与语言提示能够帮助自然图像 foundation model 适配地理影像中的交通基础设施分割。"
+  }
+}

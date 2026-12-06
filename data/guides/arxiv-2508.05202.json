@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2508.05202",
+  "basis": "abstract",
+  "en": {
+    "question": "How can instruction-following models use spectral measurements to extract land-cover regions and explain their predictions?",
+    "method": "SPEX trains with SPIE, which expresses spectral-index priors as textual attributes. Multiscale aggregation, token context condensation, and multispectral visual pretraining connect these priors to a multimodal LLM for pixel-level extraction.",
+    "contribution": "Experiments across five multispectral datasets report improvements for typical land-cover classes, while generated explanations make the extraction process accessible through both masks and language."
+  },
+  "zh": {
+    "question": "指令模型如何利用光谱观测提取土地覆盖区域，并解释预测依据？",
+    "method": "SPEX 使用 SPIE 数据，将经典光谱指数得到的先验转化为 LLM 可识别的文本属性；通过多尺度特征聚合、token 上下文压缩与多光谱视觉预训练，将这些信息连接到像素级提取。",
+    "contribution": "五个多光谱数据集的实验报告典型地类提取改善，并生成文字说明，使植被、建筑和水体等结果能同时通过 mask 与语言呈现。"
+  }
+}

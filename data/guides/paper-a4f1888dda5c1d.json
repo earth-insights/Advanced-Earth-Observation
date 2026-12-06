@@ -1,0 +1,15 @@
+{
+  "id": "paper-a4f1888dda5c1d",
+  "basis": "abstract",
+  "en": {
+    "question": "How can masked reconstruction reflect the ordered bands and aligned spatial structure of spectral remote sensing data?",
+    "method": "S2MAE uses a 3D Transformer, compact cube tokens, and learnable spatial-spectral embeddings under heavy masking. Progressive pretraining across large spectral corpora develops representations adaptable to different input characteristics.",
+    "contribution": "Three downstream task evaluations and architecture ablations examine transfer effectiveness, illustrating how spectral sequencing and local consistency can guide pretraining beyond models built for three-channel natural images."
+  },
+  "zh": {
+    "question": "masked reconstruction 如何体现光谱遥感数据的波段顺序与空间对齐结构？",
+    "method": "S2MAE 使用三维 Transformer、紧凑立方 token 和可学习空间光谱 Embedding，在高遮蔽率下训练，并在较大光谱语料上持续预训练。",
+    "contribution": "三类下游任务及结构消融检验迁移效果，展示波段有序性和局部一致性如何引导表示学习，为三通道自然图像预训练之外的光谱适配提供方案。"
+  },
+  "editorialAbstract": "S2MAE tailors masked autoencoding to spectral remote sensing with three-dimensional attention and compact spatial-spectral tokens. Progressive pretraining on large imagery collections learns representations for varied inputs, and downstream experiments assess transfer across tasks alongside targeted architectural ablations."
+}

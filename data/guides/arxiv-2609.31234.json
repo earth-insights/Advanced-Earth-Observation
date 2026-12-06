@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2609.31234",
+  "basis": "abstract",
+  "en": {
+    "question": "How can a small agent reliably route vague ultra-high-resolution queries while controlling visual-token cost?",
+    "method": "WeaveAgent separates routing training from perception and executes different paths for image-internal questions and external tool requirements. Alignment training and GRPO refine call emission, while diagnostic interventions examine whether returned observations actually reach the answering context.",
+    "contribution": "The study reports useful routing gains but not an overall win over a larger zero-shot baseline, identifying observation loading and two-turn training as distinct bottlenecks."
+  },
+  "zh": {
+    "question": "小型 Agent 如何可靠路由模糊的超高分辨率查询，并控制视觉 token 成本？",
+    "method": "WeaveAgent 分离路由训练与视觉感知，为图像内在问题和外部工具需求设置不同执行路径，再用对齐训练、GRPO 和诊断干预分析调用及观测传递。",
+    "contribution": "研究报告路由收益，但整体未超过更大的 zero-shot 基线；其价值在于区分观测载入与双轮训练等具体瓶颈。"
+  }
+}

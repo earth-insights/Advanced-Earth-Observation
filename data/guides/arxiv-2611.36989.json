@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2611.36989",
+  "basis": "abstract",
+  "en": {
+    "question": "How can text prompts cover variable remote sensing appearances without creating conflicts between neighboring semantic classes?",
+    "method": "PhraseSAM uses an LLM to generate candidate foreground and background phrases for frozen SAM 3. It selects complementary foreground phrases, identifies competing classes, and calibrates fixed rules for pixel-label correction before inference.",
+    "contribution": "Experiments across eight datasets report improved segmentation, demonstrating that phrase coverage and class competition should be addressed together rather than expanding the prompt vocabulary indiscriminately."
+  },
+  "zh": {
+    "question": "遥感目标外观多变时，文本 phrase 如何扩大覆盖范围，同时控制类别之间的冲突？",
+    "method": "PhraseSAM 以 LLM 为冻结 SAM 3 生成前景候选与背景 phrase，依据类别支持、竞争分离和互补覆盖筛选前景表达，再用校准像素确定类别纠正规则，并在推理前固定。",
+    "contribution": "八个数据集的结果报告分割改善，说明 prompt 扩展应同时考虑外观覆盖与类别竞争；每个像素最多执行一次纠正，避免无约束反复改写标签。"
+  }
+}

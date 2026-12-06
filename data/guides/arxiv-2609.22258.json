@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2609.22258",
+  "basis": "abstract",
+  "en": {
+    "question": "How can compact remote sensing Agents learn more effectively from long interactive workflows and their failures?",
+    "method": "RS-Claw-Evolution proceeds through interaction, experience, and decision evolution. Executable code preserves state, failure-recovery trajectories teach useful corrections without imitating wrong actions, and reinforcement learning uses environment rewards with turn-level credit protection.",
+    "contribution": "The optimized lightweight Agent substantially improves over its untrained form and narrows gaps with larger models in the reported benchmark. The work attributes these gains to better use of environmental feedback rather than relying solely on increasing language-model size."
+  },
+  "zh": {
+    "question": "小型遥感 Agent 如何更有效地从长交互流程及失败中学习？",
+    "method": "RS-Claw-Evolution 分为交互、经验和决策演化：用可执行代码保存状态，从失败恢复轨迹中学习有效修正而屏蔽错误动作，再结合环境奖励和轮次级信用保护开展 reinforcement learning。",
+    "contribution": "优化后的轻量 Agent 在报告的 benchmark 中显著改善，并缩小与大型模型的差距。研究强调更好利用环境反馈的价值，而非仅通过增大语言模型规模提升长流程能力。"
+  }
+}

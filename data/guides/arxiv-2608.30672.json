@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2608.30672",
+  "basis": "abstract",
+  "en": {
+    "question": "How can remote sensing Agents avoid cascading errors during long, interdependent tool workflows?",
+    "method": "HiRS-Agent separates management from specialist execution. A manager controls routing, verification, replanning, and termination, while specialists reason about subtasks and invoke domain tools; supervised stages and verification-guided hierarchical reinforcement learning optimize their coordination.",
+    "contribution": "The authors report improved long-horizon tool use and final correctness on remote sensing Agent benchmarks. The contribution is a hierarchical control structure that reflects multistage analytical workflows rather than assigning every decision to one monolithic reasoning component."
+  },
+  "zh": {
+    "question": "遥感 Agent 如何避免长流程、相互依赖工具任务中的错误级联？",
+    "method": "HiRS-Agent 将管理层与专家执行层分离：前者负责路由、逐步验证、重规划和终止，后者处理子任务推理与领域工具；再结合监督训练和验证引导的分层 reinforcement learning 优化协同。",
+    "contribution": "作者在遥感 Agent benchmark 上报告长流程工具使用及最终正确性改善。其贡献是贴合多阶段分析流程的分层控制，而非由一个集中推理模块承担所有决策。"
+  }
+}

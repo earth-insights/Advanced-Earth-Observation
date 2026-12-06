@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2609.34602",
+  "basis": "abstract",
+  "en": {
+    "question": "Do strong within-region validation scores for frozen Earth Embeddings predict performance in geographically new wildfire settings?",
+    "method": "The study compares TESSERA and AlphaEarth with conventional descriptors across multiple fires using spatial controls and held-out regions. It also tests whether small amounts of local labels restore performance and distinguishes cross-region transfer from forecasting later fires within one region.",
+    "contribution": "The findings show that local gains can disappear under geographic transfer, motivating held-out-region evaluation and careful separation of representation usefulness from the regional portability of fitted classifiers."
+  },
+  "zh": {
+    "question": "冻结 Earth Embeddings 在一个地区内部验证表现较好，是否意味着可以直接迁移到新地区的火灾场景？",
+    "method": "研究在多个火场比较 TESSERA、AlphaEarth 与传统描述符，加入空间控制和留出地区测试，并考察少量本地标签及同地区后续火灾预测。",
+    "contribution": "结果显示局地优势可能在跨地区迁移中消失，提示应报告 held-out-region 评价，并区分 Embedding 本身有用与已拟合分类器能够跨地域复用这两个问题。"
+  }
+}

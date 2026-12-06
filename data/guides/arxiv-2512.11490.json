@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2512.11490",
+  "basis": "abstract",
+  "en": {
+    "question": "Can one embedding model handle ordinary cross-modal retrieval and interleaved queries involving regions and geographic coordinates?",
+    "method": "VLM2GeoVec packs images, text, boxes and coordinates into an instruction-conditioned sequence and learns a shared representation contrastively. RSMEB evaluates this formulation and competing approaches through one ranking protocol across conventional, regional and geography-aware tasks.",
+    "contribution": "The reported gains particularly concern region- and coordinate-sensitive retrieval, helping connect scalable embedding search with spatial grounding capabilities usually associated with generative assistants."
+  },
+  "zh": {
+    "question": "一个 Embedding 模型能否同时处理普通跨模态检索和包含区域、坐标的交错查询？",
+    "method": "VLM2GeoVec 将图像、文本、框和坐标组成指令条件化序列，以对比学习获得统一表征；RSMEB 再用共同排序协议评估常规、区域和地理感知检索。",
+    "contribution": "结果尤其支持区域与坐标敏感检索，将可扩展的 Embedding 搜索同通常依赖生成式助手的空间 Grounding 能力联系起来。"
+  }
+}

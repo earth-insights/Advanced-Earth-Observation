@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2304.10597",
+  "basis": "abstract",
+  "en": {
+    "question": "How can general visual foundation models perform semantic segmentation of remote sensing imagery without extensive pixel-level annotations?",
+    "method": "Text2Seg combines visual foundation models that capture semantics in complementary ways to generate prompts automatically. These prompts adapt generic segmentation capabilities, including SAM, to text-guided semantic labeling rather than relying on manually specified prompts or fully annotated domain datasets.",
+    "contribution": "Experiments across four remote sensing datasets report better zero-shot predictions than unmodified SAM, supporting automatic semantic prompting as a practical adaptation mechanism."
+  },
+  "zh": {
+    "question": "缺少大规模像素标注时，如何让通用视觉 foundation model 执行遥感语义分割？",
+    "method": "Text2Seg 组合具有不同语义理解能力的视觉 foundation model，自动生成 prompt，将 SAM 等通用分割能力转化为文本引导的语义标注流程，降低对完整标注与人工提示的依赖。",
+    "contribution": "作者在四个遥感数据集上报告，其 zero-shot 预测优于原始 SAM，说明自动语义提示可作为通用分割模型适配遥感场景的一种实用机制。"
+  }
+}

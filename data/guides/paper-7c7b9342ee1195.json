@@ -1,0 +1,15 @@
+{
+  "id": "paper-7c7b9342ee1195",
+  "basis": "abstract",
+  "en": {
+    "question": "How can open-world remote sensing interpretation retain visual discrimination while expanding its semantic vocabulary?",
+    "method": "SkySense-O combines visual self-supervision with image-text alignment, then uses a visual-relevance graph and vision-centric contrastive fine-tuning. Sky-SA supplies densely annotated local regions with fine-grained category descriptions.",
+    "contribution": "Evaluations span recognition, reasoning, classification, and localization, reporting zero-shot gains that connect richer region-level supervision with preservation of visual structure when language alone cannot distinguish complex overhead scenes."
+  },
+  "zh": {
+    "question": "open-world 遥感解译如何扩展语义词表，同时保留视觉区分能力？",
+    "method": "SkySense-O 将视觉自监督与图文对齐结合，再利用视觉相关知识图谱和视觉中心对比目标微调；Sky-SA 提供细粒度类别及局部像素标注。",
+    "contribution": "识别、推理、分类和定位评估报告 zero-shot 收益，检验丰富区域监督与视觉结构保持的联合作用，缓解仅靠语言区分密集复杂场景的困难。"
+  },
+  "editorialAbstract": "SkySense-O studies vision-centered language alignment for open-world remote sensing. A richly annotated regional dataset, visual self-supervision, and relevance-aware contrastive learning support expanded category understanding, with zero-shot evaluations covering recognition, reasoning, classification, and localization across varied benchmark datasets and tasks."
+}

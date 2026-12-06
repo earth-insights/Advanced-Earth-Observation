@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2503.16683",
+  "basis": "abstract",
+  "en": {
+    "question": "How can patch-based vision encoders provide geographically aligned features at arbitrary locations for multimodal spatial learning?",
+    "method": "GAIR adds neural implicit local interpolation to obtain continuous image representations. It combines overhead imagery, street views and geolocation through separate encoders, using contrastive objectives and localized alignment to connect their embeddings.",
+    "contribution": "Evaluations across imagery and location tasks report stronger transfer than alternatives without fine-grained alignment, highlighting the importance of where information corresponds within a scene."
+  },
+  "zh": {
+    "question": "基于 patch 的视觉编码器，如何在任意地理位置提供精细对齐的多模态特征？",
+    "method": "GAIR 用神经隐式局部插值生成连续影像表征，通过独立编码器整合俯视影像、街景和地理位置，再以对比目标实现局部空间对齐。",
+    "contribution": "影像与位置任务的评估支持细粒度对齐的迁移价值，强调跨模态学习不仅需要匹配内容，也需要准确对应场景中的位置。"
+  }
+}

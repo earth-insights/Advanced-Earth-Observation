@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2503.15816",
+  "basis": "abstract",
+  "en": {
+    "question": "Can CLIP-based multimodal language models distinguish remote sensing images that share semantics but differ in crucial visual details?",
+    "method": "RSMMVP constructs visually distinct image pairs that CLIP nevertheless embeds with high similarity. A visual-question-answering evaluation then probes how current MLLMs handle these CLIP-blind cases, emphasizing remote sensing grounding and spatial reasoning.",
+    "contribution": "The benchmark exposes weaknesses inherited from visual encoders and offers a targeted way to study remote-sensing-specific representation failures that broad language-oriented evaluations can overlook."
+  },
+  "zh": {
+    "question": "当两幅遥感影像语义相近、视觉细节却明显不同时，基于 CLIP 的 MLLM 能否真正分辨它们？",
+    "method": "RSMMVP 挑选被 CLIP 赋予较高相似度、但视觉模式不同的影像对，再通过 VQA 任务测试现有 MLLM 的辨别、Grounding 与空间推理能力。",
+    "contribution": "该基准揭示了视觉编码器可能带来的遥感专属盲区，为研究语言表现背后的视觉表示缺陷提供了更有针对性的评测途径。"
+  }
+}

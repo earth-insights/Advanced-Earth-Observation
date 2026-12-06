@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2411.17000",
+  "basis": "abstract",
+  "en": {
+    "question": "Can foundation models learn useful atmospheric information from coarse-resolution observations rather than discard cloudy imagery during pretraining?",
+    "method": "SatVision-TOA pretrains a large SwinV2 backbone with masked-image modeling on multispectral MODIS top-of-atmosphere radiances. The input includes varied atmospheric and aerosol conditions instead of restricting the training distribution to high-resolution, cloud-free surface scenes.",
+    "contribution": "Downstream cloud-retrieval results report improvements over the tested baseline, demonstrating the relevance of all-sky pretraining for applications involving atmospheric structure and surface monitoring."
+  },
+  "zh": {
+    "question": "Foundation Models 能否利用粗分辨率、含云观测中的大气信息，而不只依赖晴空地表影像？",
+    "method": "SatVision-TOA 基于多波段 MODIS 顶层大气辐射，使用 Masked Image Modeling 预训练大型 SwinV2 backbone，保留云、气溶胶等多样成像条件。",
+    "contribution": "在云结构反演任务中，作者报告了相对 baseline 的改善，说明 all-sky 预训练能够扩展遥感 Foundation Models 对大气过程及地表监测应用的适用范围。"
+  }
+}

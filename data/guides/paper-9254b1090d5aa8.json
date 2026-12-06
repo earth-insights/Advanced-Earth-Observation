@@ -1,0 +1,14 @@
+{
+  "id": "paper-9254b1090d5aa8",
+  "basis": "abstract",
+  "en": {
+    "question": "How can a unified model share information across many spatiotemporal modalities without erasing their distinct structures?",
+    "method": "AllSpark maps modality-specific encoder outputs through a common language reference space using a modal bridge and multimodal LLM. Dedicated prompts and task heads retain task-relevant specialization.",
+    "contribution": "Experiments emphasize few-shot RGB and point-cloud classification, investigating language as an organizing interface for heterogeneous features while balancing cross-modal cohesion with the independence required by each sensing format."
+  },
+  "zh": {
+    "question": "统一模型如何让多种时空模态共享信息，同时保留各自结构？",
+    "method": "AllSpark 通过模态专属 encoder、modal bridge 和多模态 LLM，将不同 token 映射到公共语言参照空间，再以专门 prompt 和 task head 保留任务适配。",
+    "contribution": "实验重点检验 RGB 与点云 few-shot 分类，探索语言组织异构特征的作用，在跨模态协同和各类数据所需独立性之间寻求平衡。"
+  }
+}

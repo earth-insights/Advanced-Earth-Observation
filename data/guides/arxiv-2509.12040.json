@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2509.12040",
+  "basis": "abstract",
+  "en": {
+    "question": "How can open-vocabulary segmentation be evaluated consistently and adapted efficiently to remote sensing imagery?",
+    "method": "The study establishes OVRSISBench and introduces RSKT-Seg. Its multidirectional cost aggregation handles orientation changes, a lightweight Transformer fuses spatial and semantic relationships, and a knowledge-transfer module adapts pretrained representations with enhanced upsampling.",
+    "contribution": "Benchmark experiments report better segmentation accuracy than strong open-vocabulary baselines alongside faster inference. The shared evaluation protocol also exposes the domain-transfer limitations of methods originally designed for natural images."
+  },
+  "zh": {
+    "question": "如何一致评估 open-vocabulary 遥感分割，并高效缩小自然影像与遥感影像之间的差异？",
+    "method": "研究建立 OVRSISBench，并提出 RSKT-Seg：多方向代价聚合处理旋转变化，轻量 Transformer 融合空间与语义关系，知识迁移模块结合增强上采样完成领域适配。",
+    "contribution": "基准实验报告了相较强 open-vocabulary 基线更好的分割精度和推理速度；统一评估协议也揭示了自然影像方法直接迁移到遥感领域的局限。"
+  }
+}

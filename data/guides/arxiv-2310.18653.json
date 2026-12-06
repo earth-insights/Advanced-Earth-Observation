@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2310.18653",
+  "basis": "abstract",
+  "en": {
+    "question": "Can masked autoencoding learn more useful remote sensing semantics by reconstructing features instead of pixels?",
+    "method": "FG-MAE examines spectral and spatial targets for reconstruction. It predicts a combination of oriented-gradient histograms and normalized difference indices for multispectral imagery, and oriented-gradient histograms for SAR, reducing the emphasis on raw pixel detail.",
+    "contribution": "Experiments show improved downstream learning, particularly for noisy SAR observations, while retaining scalability to larger Vision Transformers. The study demonstrates that choosing a domain-relevant reconstruction target can be as important as changing the encoder or increasing pretraining size."
+  },
+  "zh": {
+    "question": "掩膜自编码器重建特征而非原始像素，能否学到更有效的遥感语义？",
+    "method": "FG-MAE 比较光谱与空间重建目标，对多光谱影像预测方向梯度直方图与归一化差异指数，对 SAR 则预测梯度直方图，以减轻对像素细节的过度关注。",
+    "contribution": "下游实验显示这种设计尤其有利于噪声较强的 SAR，并保留向更大 Vision Transformer 扩展的能力。研究说明，领域相关的重建目标也是改进预训练的重要因素。"
+  }
+}

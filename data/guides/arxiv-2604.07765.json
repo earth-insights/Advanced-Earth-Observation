@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2604.07765",
+  "basis": "abstract",
+  "en": {
+    "question": "How can an Earth observation Agent interpret vague requests and invoke expensive tools only when necessary?",
+    "method": "RemoteAgent learns intent recognition from VagueEO through reinforcement fine-tuning. Its MLLM handles suitable image-level and sparse-region tasks internally, while specialized tools accessed through MCP are reserved for dense, precision-sensitive spatial predictions.",
+    "contribution": "The framework reports robust intent understanding and competitive performance across diverse Earth observation tasks. It distinguishes between native multimodal reasoning and tool-dependent spatial output, using capability-aware routing to avoid both indiscriminate tool calls and inappropriate text-only predictions."
+  },
+  "zh": {
+    "question": "地球观测 Agent 如何理解模糊需求，并只在必要时调用昂贵工具？",
+    "method": "RemoteAgent 利用 VagueEO 和 reinforcement fine-tuning 学习用户意图，让 MLLM 内部处理适合的影像级与稀疏区域任务，仅把精度敏感的密集空间预测交给通过 MCP 调用的专用工具。",
+    "contribution": "框架报告稳健意图识别及多任务竞争力。其关键是区分模型原生理解与工具依赖的空间输出，以能力边界感知路由减少无差别调用，也避免不适当的纯文本预测。"
+  }
+}

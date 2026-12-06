@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2509.22221",
+  "basis": "abstract",
+  "en": {
+    "question": "How can remote sensing VLMs expose analytical steps that are grounded in perception and open to verification?",
+    "method": "Geo-CoT structures analysis as a multistep geospatial reasoning process. Using Geo-CoT380k rationales, the training first applies supervised fine-tuning to establish the process, then GRPO to improve factual correctness. The resulting RSThinker produces a final answer together with its analytical trace.",
+    "contribution": "The reported task comparisons favor this alignment strategy, presenting structured reasoning traces as a route toward more inspectable Earth observation interpretation."
+  },
+  "zh": {
+    "question": "遥感 VLM 怎样给出具有感知依据、可供核验的分析过程，而不只是输出答案？",
+    "method": "Geo-CoT 将地理空间分析组织为多步骤推理，并用 Geo-CoT380k 轨迹开展两阶段对齐：先通过 SFT 学习分析结构，再以 GRPO 优化事实正确性。最终 RSThinker 同时输出答案及其分析轨迹。",
+    "contribution": "作者报告这一策略在多类任务中取得较强结果，说明结构化推理监督有望提高遥感解译过程的可检查性。"
+  }
+}

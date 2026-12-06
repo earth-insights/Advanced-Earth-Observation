@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2608.02039",
+  "basis": "abstract",
+  "en": {
+    "question": "Can current VLMs follow small targets, short-lived states, and spatial relationships in continuous remote sensing videos?",
+    "method": "RSVideo-10K combines UAV and satellite footage, with RSVideo-Bench separating perceptual and reasoning evaluation across 17 tasks. The proposed RSVideo reinforcement-learning framework selects question-relevant regions over time and suppresses redundant background tokens to strengthen small-target spatiotemporal focus.",
+    "contribution": "The authors diagnose persistent video-understanding weaknesses and report gains across tested VLM backbones, offering both a continuous-video benchmark and a targeted evidence-selection approach."
+  },
+  "zh": {
+    "question": "现有 VLM 能否在连续遥感视频中跟踪小目标、短暂状态及场景空间关系？",
+    "method": "RSVideo-10K 汇集 UAV 与卫星视频，RSVideo-Bench 以 17 项任务分别评估感知和推理；RSVideo 再通过 reinforcement learning 跨帧选择问题相关区域、抑制背景 token，强化小目标的空间时间关注。",
+    "contribution": "作者揭示现有模型的视频理解短板，并在多种 VLM backbone 上报告提升，同时提供连续视频评测资源和针对性的视觉证据选择方案。"
+  }
+}

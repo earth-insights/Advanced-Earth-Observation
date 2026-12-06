@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2506.00530",
+  "basis": "abstract",
+  "en": {
+    "question": "How well can large vision-language models infer urban socioeconomic indicators from satellite and street-view images?",
+    "method": "CityLens assembles imagery and indicators across globally distributed cities and several socioeconomic domains. It evaluates direct prediction, normalized estimation, and feature-based regression, comparing a range of LVLMs on the same task collection.",
+    "contribution": "The results show useful perceptual and reasoning potential but continuing limitations in indicator prediction. The benchmark creates a common diagnostic framework for studying visual socioeconomic sensing across geography, indicator types, and different ways of using LVLM representations."
+  },
+  "zh": {
+    "question": "LVLM 能否从卫星与街景图像中推断城市社会经济指标？",
+    "method": "CityLens 汇集全球多个城市的影像及经济、教育、交通、健康等领域指标，设置直接数值预测、归一化估计和基于特征的回归三种评测方式，比较多种 LVLM。",
+    "contribution": "结果显示模型具有一定视觉感知与推理潜力，但社会经济指标预测仍存在不足。统一 benchmark 便于跨地区、指标类型和模型使用方式诊断能力边界，为城市视觉感知研究提供可比较的基础。"
+  }
+}

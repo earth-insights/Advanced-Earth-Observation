@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2412.17339",
+  "basis": "abstract",
+  "en": {
+    "question": "How can multimodal language models reason over geological and hyperspectral evidence for mineral exploration?",
+    "method": "MineAgent separates exploration reasoning into hierarchical judging and decision-making modules. The modular design supports integration across multiple images and spatial-spectral signals, while MineBench provides domain-specific evaluation using geological and hyperspectral data.",
+    "contribution": "The authors report that the framework improves mineral-exploration reasoning in their experiments. The combined Agent and benchmark address both an application-specific reasoning challenge and the lack of evaluation resources tailored to the geological knowledge required by this task."
+  },
+  "zh": {
+    "question": "多模态语言模型如何联合地质与高光谱证据开展矿产勘查推理？",
+    "method": "MineAgent 把勘查过程组织为分层判断和决策模块，以模块化结构支持多图像及空间—光谱信息整合，并提出使用地质与高光谱数据的领域评测集 MineBench。",
+    "contribution": "作者报告该框架在实验中改善矿产勘查推理。Agent 与 benchmark 共同回应了专业知识要求高、多图像证据复杂及缺少针对性评测资源的问题，为地学专用多模态系统提供研究入口。"
+  }
+}

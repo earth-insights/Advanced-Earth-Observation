@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2608.26722",
+  "basis": "abstract",
+  "en": {
+    "question": "How can text-guided drone geo-localization distinguish nearly identical candidates when a query provides incomplete information?",
+    "method": "UniGeo jointly learns geo-semantic understanding, cross-view semantic generation, and candidate verification in a shared MLLM. A multistage training process connects local objects, spatial relationships, drone views, and satellite descriptions, with a plug-in verifier refining ambiguous retrieval candidates.",
+    "contribution": "Experiments report consistent gains across several retrieval backbones and improved GeoText-1652 recall and mean average precision, showing the benefit of explicit candidate-level reasoning beyond global text-image similarity."
+  },
+  "zh": {
+    "question": "当文本查询信息不完整时，无人机地理定位如何区分高度相似的候选区域？",
+    "method": "UniGeo 在共享 MLLM 中联合学习地理语义理解、跨视角语义生成和候选验证，通过多阶段训练连接局部目标、空间关系、无人机视图与卫星描述，再用可插拔验证器细分易混候选。",
+    "contribution": "多个检索骨干上的实验持续提升，GeoText-1652 的召回和平均精度均有改善，体现了候选级显式推理对全局图文相似度的补充价值。"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2310.18660",
+  "basis": "abstract",
+  "en": {
+    "question": "Can one multispectral Transformer representation support diverse Earth observation tasks with limited annotated training data?",
+    "method": "Prithvi uses self-supervised pretraining on Harmonized Landsat-Sentinel imagery and provides workflows for adapting the resulting representation. Experiments include multi-temporal cloud-gap filling, flood mapping, wildfire scars, and crop segmentation, comparing pretrained and randomly initialized models.",
+    "contribution": "The reported results show faster adaptation and useful performance with reduced labels, illustrating how openly released pretrained models can support reusable multispectral and temporal Earth science workflows."
+  },
+  "zh": {
+    "question": "一个多光谱 Transformer 表示能否在标注有限的情况下，支持多种地球观测应用？",
+    "method": "Prithvi 在 Harmonized Landsat-Sentinel 影像上开展 self-supervised 预训练，并提供相应适配流程；实验覆盖多时相云缺口填补、洪水制图、火烧迹地及作物分割，同时比较预训练与随机初始化。",
+    "contribution": "结果表明预训练能够加快适配，并在减少标注后保持实用表现；公开的模型和流程也为多光谱、时序 Earth science 应用提供了可复用基础。"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "id": "doi-d148988936f831",
+  "basis": "abstract",
+  "en": {
+    "question": "How can optical time-series reconstruction follow real surface dynamics despite clouds, irregular dates, and extended gaps?",
+    "method": "RESTORE-DiT conditions a sequential Diffusion Transformer on date-matched SAR observations and date embeddings. Sequence-level fusion guides missing-area denoising while representing temporal spacing and recurring patterns.",
+    "contribution": "Regional experiments and crop-growth analysis report improved reconstruction, exploring multimodal conditional generation for reliable optical sequences and long-term vegetation monitoring when individual cloud-free observations are unavailable."
+  },
+  "zh": {
+    "question": "面对云、非规则日期和长期缺测，光学时序重建如何跟随真实地表动态？",
+    "method": "RESTORE-DiT 用日期匹配的 SAR 序列及日期 Embedding 引导 sequential Diffusion Transformer，在序列层面融合信息，建模时间间隔与周期变化。",
+    "contribution": "多区域和作物生长分析报告重建改善，探索多模态条件生成对连续光学观测的支持，使缺少单次无云影像时仍可研究长期植被变化。"
+  },
+  "editorialAbstract": "RESTORE-DiT reconstructs cloudy optical sequences through multimodal sequential Diffusion. Matched SAR time series reveal surface dynamics beneath clouds, and date embeddings capture irregular observation timing, with regional tests and vegetation analysis assessing reconstruction quality and preservation of crop-growth patterns."
+}

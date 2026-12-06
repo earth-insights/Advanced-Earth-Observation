@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2611.32518",
+  "basis": "abstract",
+  "en": {
+    "question": "Can heterogeneous scene, object, and pixel annotations jointly support open-vocabulary remote sensing segmentation?",
+    "method": "HS-OVSeg conditions SAM3 on scene class names and object names with boxes to generate pixel pseudo-labels. It combines these labels with true semantic masks and uses LoRA-based fine-tuning across classification, detection, and segmentation datasets within a unified training framework.",
+    "contribution": "The authors report improvements on both source and held-out datasets, suggesting existing coarse annotations can expand semantic coverage without requiring every training image to receive dense manual labels."
+  },
+  "zh": {
+    "question": "如何联合利用场景、目标和像素级标注，训练 open-vocabulary 遥感分割模型？",
+    "method": "HS-OVSeg 以场景类别名或带框目标类别提示 SAM3，生成像素伪标签；再与真实语义 mask 结合，通过 LoRA 在分类、检测及分割数据集上统一微调。",
+    "contribution": "作者报告模型在训练来源与独立测试数据集上均有提升，说明已有粗粒度标注能够扩展训练语义覆盖，减少为全部影像重新进行密集人工标注的需要。"
+  }
+}

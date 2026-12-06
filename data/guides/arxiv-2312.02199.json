@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2312.02199",
+  "basis": "abstract",
+  "en": {
+    "question": "Can one self-supervised encoder learn from multispectral observations whose bands and spatial scales differ across sensors?",
+    "method": "USat modifies a vision Transformer's patch projections and positional encodings to represent multisensor bands at different resolutions. It places this flexible encoder inside a masked-autoencoder pretraining procedure.",
+    "contribution": "The authors report better benchmark transfer and stronger performance with limited training data than comparable remote sensing MAE models, highlighting architecture-level support for heterogeneous satellite inputs."
+  },
+  "zh": {
+    "question": "一个自监督编码器能否统一学习波段与空间尺度不同的多传感器观测？",
+    "method": "USat 改造视觉 Transformer 的 patch 投影和位置编码，以表示跨传感器、跨分辨率的光谱波段，并将该编码器接入 MAE 预训练流程。",
+    "contribution": "作者报告其在遥感基准和少数据设置下优于对照 MAE 模型，说明对异构输入的架构支持能够直接改善可迁移表征。"
+  }
+}

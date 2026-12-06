@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2510.00072",
+  "basis": "abstract",
+  "en": {
+    "question": "Can abundant geospatial metadata teach transferable visual reasoning when direct task annotations are scarce?",
+    "method": "Geo-R1 uses verifiable proxy rewards based on geolocation and cross-view alignment to train a VLM with reinforcement learning. These indirect signals replace the need to specify a separate direct reward for every downstream reasoning task.",
+    "contribution": "Evaluations report zero-shot transfer across varied geospatial tasks and out-of-distribution benchmarks, supporting metadata-derived rewards as a scalable source of domain reasoning supervision."
+  },
+  "zh": {
+    "question": "直接任务标注有限时，丰富的地理元数据能否支持可迁移的视觉推理？",
+    "method": "Geo-R1 将地理位置与跨视角对齐构造成可验证的间接奖励，用于 VLM 的 reinforcement learning；训练依靠元数据代理信号，而无需为每个下游推理任务分别提供直接监督。",
+    "contribution": "研究在多类地理空间任务和分布外 benchmark 中评估 zero-shot 迁移，展示元数据奖励对领域推理的潜力，为利用大规模未标注影像提供训练思路。"
+  }
+}

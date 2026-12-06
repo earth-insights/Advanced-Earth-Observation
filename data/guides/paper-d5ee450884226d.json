@@ -1,0 +1,15 @@
+{
+  "id": "paper-d5ee450884226d",
+  "basis": "abstract",
+  "en": {
+    "question": "Can richer scene descriptions improve open-vocabulary detection without adding inference-time computation?",
+    "method": "FASE generates remote sensing captions with a specialized VLM, then fuses their embeddings with general text features through gated dual branches and cross-attention. The resulting scene representation guides visual alignment during training.",
+    "contribution": "Benchmark improvements support learning contextual knowledge beyond averaged object-label embeddings, while removing the enhanced encoding at inference preserves the operational complexity of the underlying detector."
+  },
+  "zh": {
+    "question": "更丰富的场景描述能否改善 open-vocabulary 检测，同时不增加推理计算？",
+    "method": "FASE 用专门 VLM 生成遥感描述，通过门控双分支与 cross-attention 融合描述 Embedding 和通用文本特征，在训练期指导视觉对齐。",
+    "contribution": "benchmark 提升支持超越类别标签均值的场景建模；增强编码仅在训练使用，使检测器吸收上下文知识后，仍保持原有推理复杂度。"
+  },
+  "editorialAbstract": "FASE enriches open-vocabulary remote sensing detection with scene descriptions during training. Caption and general-text embeddings are fused to guide visual alignment, allowing contextual information to improve recognition while leaving the detector’s inference procedure free of the extra scene-encoding module at deployment."
+}

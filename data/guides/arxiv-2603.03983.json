@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2603.03983",
+  "basis": "abstract",
+  "en": {
+    "question": "Can remote sensing segmentation respond to reasoning-heavy instructions without collecting new supervision or training a domain-specific model?",
+    "method": "GeoSeg combines an MLLM's reasoning with localization in a zero-shot pipeline. Bias-aware coordinate refinement corrects systematic grounding shifts, and dual-route prompting brings semantic intent together with fine spatial cues. GeoSeg-Bench provides hierarchically difficult image-query pairs for diagnosis.",
+    "contribution": "The authors report consistent improvements over evaluated baselines, with ablations supporting the combined role of coordinate correction and complementary prompting in training-free geospatial segmentation."
+  },
+  "zh": {
+    "question": "无需新增推理标注或训练领域模型，能否依据复杂指令完成遥感分割？",
+    "method": "GeoSeg 将 MLLM 推理与定位结合，采用 bias-aware 坐标细化纠正 grounding 系统偏移，并通过双路径 prompt 融合语义意图和细粒度空间线索；同时构建按难度分层的 GeoSeg-Bench。",
+    "contribution": "作者报告该 zero-shot 流程优于所比较的基线，消融结果支持坐标纠偏和互补提示的共同作用，为无需训练的地理空间推理分割提供了方案。"
+  }
+}

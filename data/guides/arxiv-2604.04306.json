@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2604.04306",
+  "basis": "abstract",
+  "en": {
+    "question": "How can foundation models support fast-evolving hazards when high-spatial-resolution satellites revisit too slowly?",
+    "method": "HighFM adapts SatMAE pretraining to high-frequency multispectral SEVIRI observations from geostationary satellites. Fine-grained temporal encodings are introduced to represent short-term variability, and the pretrained backbones are evaluated on cloud masking and active-fire detection.",
+    "contribution": "Reported improvements over conventional baselines and recent geospatial models demonstrate the promise of temporally dense observations for time-sensitive monitoring, complementing foundation models centered on high spatial resolution."
+  },
+  "zh": {
+    "question": "高空间分辨率卫星重访较慢，Foundation Models 怎样应对快速发展的灾害与实时监测需求？",
+    "method": "HighFM 将 SatMAE 预训练扩展到地球静止轨道 SEVIRI 高频多光谱观测，加入细粒度时间编码表示短期变化，并在云掩膜和活动火点检测任务中适配。",
+    "contribution": "相对传统 baseline 与比较地理空间模型的改善表明，时间密集观测具有独特价值，可补充以高空间分辨率为中心的遥感 Foundation Model 路线。"
+  }
+}

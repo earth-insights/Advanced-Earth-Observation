@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2507.18743",
+  "basis": "abstract",
+  "en": {
+    "question": "How can SAR imagery acquire the image-text resources needed for retrieval, captioning, and visual question answering?",
+    "method": "SAR-Narrator generates descriptions through a multistage pipeline to construct SAR-TEXT. The authors use the corpus to develop SAR-adapted CLIP, CoCa, and GPT-style models, with progressive learning examined across representative vision-language tasks.",
+    "contribution": "Experiments report gains in retrieval, caption quality, and SAR question answering. Beyond these models, the caption-generation workflow supplies a reusable mechanism for expanding SAR language supervision, helping address a resource gap left by optical-image-centered remote sensing VLM development."
+  },
+  "zh": {
+    "question": "SAR 影像如何获得支撑检索、描述生成和视觉问答的高质量图文资源？",
+    "method": "SAR-Narrator 通过多阶段流程生成影像描述并构建 SAR-TEXT，研究进一步训练面向 SAR 的 CLIP、CoCa 和 GPT 类模型，检验渐进学习在代表性 vision-language 任务中的作用。",
+    "contribution": "实验报告图文检索、caption 质量和 SAR 问答均得到改善。除模型本身外，描述生成流程也可用于扩充 SAR 语言监督，补足偏重光学影像的遥感 VLM 数据体系。"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2408.04523",
+  "basis": "abstract",
+  "en": {
+    "question": "Can representations from monocular depth foundation models estimate forest canopy height efficiently from single-view remote sensing imagery?",
+    "method": "Depth Any Canopy fine-tunes Depth Anything v2 for canopy-height prediction, transferring its learned scene-depth representations to overhead imagery. The approach targets the limited availability and high acquisition cost of detailed LiDAR-based canopy measurements.",
+    "contribution": "The authors report competitive or improved height-estimation performance with fewer parameters and less computation than comparison methods, presenting depth-model transfer as a resource-efficient route to canopy mapping with openly released models and results."
+  },
+  "zh": {
+    "question": "单目深度 foundation model 的表征，能否高效迁移到单视角遥感树冠高度估计？",
+    "method": "Depth Any Canopy 微调 Depth Anything v2，将其深度理解用于俯视影像，回应高精度 LiDAR 树冠测量获取昂贵且全球覆盖有限的问题。",
+    "contribution": "作者报告该方法以更少参数和计算取得相当或更好的高度估计表现，并开放模型与实验结果，展示深度 foundation model 迁移为资源受限森林制图提供的实用路径。"
+  }
+}

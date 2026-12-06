@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2507.12857",
+  "basis": "abstract",
+  "en": {
+    "question": "Can scene context help open-vocabulary instance segmentation distinguish small or ambiguous objects in remote sensing images?",
+    "method": "SCORE incorporates regional context into class embeddings through Region-Aware Integration and adapts text embeddings using global remote sensing context. The two components enrich local object discrimination and the classifier’s language representation.",
+    "contribution": "New cross-dataset benchmarks evaluate recognition beyond a closed category list, with reported improvements supporting scene-aware visual and textual representations for varied landscapes and imaging conditions."
+  },
+  "zh": {
+    "question": "场景上下文能否帮助 open-vocabulary 实例分割区分遥感中的微小或模糊目标？",
+    "method": "SCORE 通过 Region-Aware Integration 将区域上下文融入类别 Embedding，增强目标区分能力；同时利用 Global Context Adaptation 将遥感全局场景信息加入文本 Embedding。",
+    "contribution": "研究建立跨数据集 benchmark，评估预定义类别之外的实例识别，实验支持联合利用局部与整体语境，以适应复杂地貌、季节差异及目标外观变化。"
+  }
+}

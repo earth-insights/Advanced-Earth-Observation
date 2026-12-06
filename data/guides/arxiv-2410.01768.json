@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2410.01768",
+  "basis": "abstract",
+  "en": {
+    "question": "How can training-free open-vocabulary segmentation preserve object shapes and boundaries in remote sensing imagery?",
+    "method": "SegEarth-OV introduces SimFeatUp to recover spatial information lost in deep features without training. It also subtracts a global-bias component from CLIP patch tokens, motivated by their abnormal response to the CLS token.",
+    "contribution": "Evaluation on 17 datasets covers semantic segmentation, building extraction, road detection, and flood detection. Reported improvements across all four task groups show the value of restoring spatial detail while retaining CLIP’s flexible language supervision."
+  },
+  "zh": {
+    "question": "无需训练的 open-vocabulary 分割如何在遥感影像中保留目标形状与边界？",
+    "method": "SegEarth-OV 提出 SimFeatUp，在无需训练的情况下恢复深层特征丢失的空间信息；同时根据 CLIP patch token 对 CLS token 的异常响应，以减法操作缓解全局偏置。",
+    "contribution": "17 个数据集的评估涵盖语义分割、建筑提取、道路检测及洪水检测，四类任务均报告提升，展示了空间细节恢复与灵活语言监督相结合的价值。"
+  }
+}

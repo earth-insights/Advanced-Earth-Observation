@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2603.12008",
+  "basis": "abstract",
+  "en": {
+    "question": "How can SAR semantic segmentation generalize across imaging systems and regions rather than fail under combined domain shifts?",
+    "method": "CrossEarth-SAR introduces a large physics-guided sparse Mixture-of-Experts architecture informed by physical descriptors. It pairs a unified weakly and fully supervised pretraining collection with a benchmark suite spanning several distinct SAR domain gaps.",
+    "contribution": "The reported cross-domain segmentation gains support integrating SAR imaging knowledge with large-scale expert-based modeling, while the benchmark creates a shared basis for testing robustness across multiple simultaneous shifts."
+  },
+  "zh": {
+    "question": "SAR 语义分割怎样跨越不同传感器和地区，避免在多种域偏移叠加时明显失效？",
+    "method": "CrossEarth-SAR 设计了物理描述符引导的大规模稀疏 Mixture-of-Experts 架构，整合弱监督与全监督数据进行预训练，并建立覆盖多种 SAR 域差异的统一 benchmark。",
+    "contribution": "所报告的跨域提升支持把 SAR 成像知识与 Expert 建模结合；配套评测也为分析多重域偏移下的泛化能力提供了共同基础。"
+  }
+}

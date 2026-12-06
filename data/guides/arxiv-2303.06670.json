@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2303.06670",
+  "basis": "abstract",
+  "en": {
+    "question": "How can global-local self-distillation better reflect the scale and temporal properties of remote sensing images?",
+    "method": "The authors study temporal positive pairs and differently sized local views within DINO-style self-supervision. Their DINO-MC variant replaces fixed-size local crops with crops of multiple sizes to provide richer object-scale variation during pretraining.",
+    "contribution": "Across several remote sensing tasks, the method remains competitive when pretrained with a small subset of the available data. The results highlight view construction as an important lever for improving representation learning without simply increasing data or computational expenditure."
+  },
+  "zh": {
+    "question": "global-local 自蒸馏如何更好利用遥感影像的尺度和时间特性？",
+    "method": "研究在 DINO 式自监督框架中分析时序正样本和多尺寸局部视图，提出 DINO-MC，以不同大小的局部裁剪替代固定尺寸裁剪，增加预训练中的目标尺度变化。",
+    "contribution": "多个遥感任务上的结果表明，使用较小数据子集也能取得有竞争力的表征。研究突出视图构造的重要性，说明提升预训练效果并不总要依赖更多数据或更高计算开销。"
+  }
+}

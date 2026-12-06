@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2412.17007",
+  "basis": "abstract",
+  "en": {
+    "question": "Can natural-language descriptions of a street scene retrieve the matching satellite view or map location?",
+    "method": "CVG-Text pairs multiview urban data with localization-rich scene descriptions generated through multimodal model annotation. CrossText2Loc performs text-based cross-view retrieval and provides reasons for retrieved results alongside similarity scores.",
+    "contribution": "Experiments report improved recall and strong handling of long descriptions, extending cross-view localization to settings where a user can describe surroundings but does not supply a matching street-view photograph."
+  },
+  "zh": {
+    "question": "街景的自然语言描述能否检索对应卫星视图或地图位置？",
+    "method": "CVG-Text 汇集多城市跨视角数据，借助多模态模型生成包含定位细节的场景描述；CrossText2Loc 执行文本跨视角检索，并在相似度之外提供检索理由。",
+    "contribution": "实验报告召回改善及较强的长文本处理能力，将跨视角定位拓展到用户描述周围环境的输入形式，为导航或应急等场景提供补充交互方式。"
+  }
+}

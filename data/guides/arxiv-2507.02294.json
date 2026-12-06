@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2507.02294",
+  "basis": "abstract",
+  "en": {
+    "question": "Can a few annotated reference images replace manual point or box prompts when segmenting unseen remote sensing classes?",
+    "method": "ViRefSAM generates object-aware prompts by matching class-specific reference context with the target image. A dynamic alignment adapter injects these class semantics into SAM's image features, directing attention toward relevant regions while retaining the underlying SAM framework.",
+    "contribution": "Across three few-shot benchmarks, the authors report automatic segmentation advantages for unseen classes, supporting visual references as both semantic guidance and a mechanism for remote sensing domain adaptation."
+  },
+  "zh": {
+    "question": "仅用少量已标注参考图像，能否替代逐图点选或画框，自动分割遥感未见类别？",
+    "method": "ViRefSAM 通过参考图像与目标图像的上下文交互提取类别语义，自动生成目标感知 prompt；动态对齐 adapter 将这些语义注入 SAM 图像特征，使其关注相关区域。",
+    "contribution": "作者在三个 few-shot benchmark 上报告了未见类别的自动分割优势，说明视觉参考既能提供任务语义，也能帮助缓解自然图像到遥感影像的领域差异。"
+  }
+}

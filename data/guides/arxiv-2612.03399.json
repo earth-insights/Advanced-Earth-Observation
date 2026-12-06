@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2612.03399",
+  "basis": "abstract",
+  "en": {
+    "question": "How can VLM-prompted segmentation exploit SAM’s multiple spatial hypotheses and revisit uncertain regions in remote sensing images?",
+    "method": "FFSeg adds question-conditioned ScaleFuse to combine SAM outputs at different scales. DualLook re-prompts a frozen geometry VLM using the whole image and a zoomed crop, then a gated fusion head merges the resulting branches and confidence map.",
+    "contribution": "When attached to prompt-prediction systems, FFSeg reports gains on EarthReason, improved VQA, and zero-shot transfer to three referring datasets, showing benefits from multiscale evidence and complementary global-local views."
+  },
+  "zh": {
+    "question": "VLM 引导的分割如何利用 SAM 的多尺度假设，并重新检查遥感影像中的不确定区域？",
+    "method": "FFSeg 用问题条件化的 ScaleFuse 融合 SAM 多尺度输出；DualLook 让冻结的几何 VLM 分别观察整图与放大裁剪，再通过门控融合整合各分支和置信度图。",
+    "contribution": "接入 prompt 预测方法后，FFSeg 在 EarthReason 上报告提升，同时改善 VQA，并迁移到三个 zero-shot 指代数据集，体现多尺度及全局局部互补证据的价值。"
+  }
+}

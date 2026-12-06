@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2610.15414",
+  "basis": "abstract",
+  "en": {
+    "question": "How can one generative model recover and translate heterogeneous remote sensing observations when inputs are incomplete?",
+    "method": "OmniRSI learns a remote sensing multimodal VAE, adapts Stable Diffusion 3.5 with ControlNet, and uses cyclic latent alignment to enrich partial conditions while retaining observations. RSI-MM supplies diverse, partly paired imagery and text.",
+    "contribution": "Experiments cover reconstruction, generation, and modality translation, presenting shared latent representation and iterative conditioning as a route beyond separately adapting a generator for each sensor."
+  },
+  "zh": {
+    "question": "输入不完整时，同一生成模型如何恢复并转换异构遥感观测？",
+    "method": "OmniRSI 学习遥感多模态 VAE，结合 Stable Diffusion 3.5 与 ControlNet，并通过 cyclic latent alignment 在保留已观测信息的同时迭代补充条件；RSI-MM 提供多样且部分配对的图文数据。",
+    "contribution": "重建、生成和模态转换实验检验共享潜空间与迭代条件增强，为逐传感器单独适配生成模型之外的统一处理提供方案。"
+  }
+}

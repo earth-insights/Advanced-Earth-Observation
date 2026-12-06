@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2512.15231",
+  "basis": "abstract",
+  "en": {
+    "question": "How can one remote sensing Agent handle diverse end-to-end workflows while recovering from execution failures?",
+    "method": "CangLing-KnowFlow combines an expert-validated procedural knowledge base with dynamic workflow adjustment and evolutionary memory. Planning draws on structured cases; failures trigger diagnosis and replanning, and resulting experience is retained to inform later tasks.",
+    "contribution": "Evaluation across LLM backbones and complex workflows reports higher success than the compared Reflexion baseline, connecting domain expertise with adaptive, verifiable execution instead of task-specific automation scripts."
+  },
+  "zh": {
+    "question": "一个遥感 Agent 怎样覆盖多样的端到端流程，并在执行失败后自主恢复，而不依赖每项任务单独编程？",
+    "method": "CangLing-KnowFlow 结合专家验证的程序知识库、动态工作流调整和进化记忆，以案例指导规划，在失败时诊断和重规划，再保留经验支持后续任务。",
+    "contribution": "跨 LLM backbone 和复杂流程的评测报告了相对 Reflexion baseline 的成功率提升，展示了领域知识与自适应、可验证执行相结合的价值。"
+  }
+}

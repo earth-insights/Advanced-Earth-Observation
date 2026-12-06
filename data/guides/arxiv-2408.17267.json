@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2408.17267",
+  "basis": "abstract",
+  "en": {
+    "question": "Can multimodal models understand urban environments consistently across aerial and ground-level views?",
+    "method": "UrBench combines existing imagery with newly collected city data and cross-view object matching. Its questions cover localization, scene reasoning, scene understanding, and object understanding at both regional and role-related levels.",
+    "contribution": "Evaluation reveals weaknesses in counting, orientation, localization, object attributes, and cross-view relationships, even for strong models. The benchmark expands urban assessment beyond simple single-view tasks and helps isolate capabilities required for reliable multi-view urban intelligence."
+  },
+  "zh": {
+    "question": "多模态模型能否在空中与地面等不同视角下稳定理解城市环境？",
+    "method": "UrBench 融合已有影像、新采集城市数据和跨视角目标匹配，构建覆盖地理定位、场景推理、场景理解及目标理解的问题，并兼顾区域层面与角色层面的任务。",
+    "contribution": "评测揭示模型在计数、朝向、定位、目标属性以及跨视角关系上的不足。该 benchmark 超越单一视角的简单任务，为分析城市多视角智能所需的关键能力提供了更完整的测试环境。"
+  }
+}

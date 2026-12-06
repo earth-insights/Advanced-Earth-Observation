@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2409.13366",
+  "basis": "abstract",
+  "en": {
+    "question": "How can an aerial foundation model address small targets and tilted viewpoints without requiring a separate model for every task?",
+    "method": "RingMo-Aerial introduces frequency-enhanced multi-head self-attention to strengthen small-object features and affine-transformation contrastive learning to model viewpoint variation. An ARS-Adapter provides parameter-efficient adaptation to different aerial vision tasks.",
+    "contribution": "The authors report strong downstream results, suggesting that aerial-specific pretraining biases and lightweight adaptation can jointly improve the reusability of foundation models in oblique-view remote sensing."
+  },
+  "zh": {
+    "question": "航空遥感同时存在小目标和倾斜视角，怎样构建可复用于不同任务的 Foundation Model？",
+    "method": "RingMo-Aerial 以频率增强多头 Self-Attention 强化小目标表示，用仿射变换对比学习处理视角变化，并通过 ARS-Adapter 实现参数高效的下游适配。",
+    "contribution": "作者报告了多任务中的较强表现，说明针对航空成像特征设计预训练偏置，再结合轻量适配，有助于提升 Foundation Model 在倾斜视角遥感中的通用性。"
+  }
+}

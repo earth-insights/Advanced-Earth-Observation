@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2312.10115",
+  "basis": "abstract",
+  "en": {
+    "question": "How can a remote sensing foundation model represent multiple sensors, temporal dynamics and geographic context together?",
+    "method": "SkySense uses a factorized multimodal spatiotemporal encoder with optical and SAR sequences. Multi-granularity contrastive learning aligns information across modalities and spatial levels, while region-aware prototypes introduce geographic context into the representations.",
+    "contribution": "The authors report broad transfer across datasets and tasks, with modules usable together or separately for different sensor combinations and temporal requirements."
+  },
+  "zh": {
+    "question": "遥感 Foundation Model 如何同时建模多传感器信息、时间变化与地理背景？",
+    "method": "SkySense 采用因子化多模态时空编码器处理光学和 SAR 序列，以多粒度对比学习关联不同模态与空间层级，并通过区域感知原型引入地理背景。",
+    "contribution": "作者报告了多数据集、多任务迁移能力；各模块可组合或独立使用，以适应不同传感器配置及静态、时序应用需求。"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2305.13456",
+  "basis": "abstract",
+  "en": {
+    "question": "Can preprocessing differences distort comparisons between remote sensing self-supervised representations and conventional ImageNet pretraining?",
+    "method": "The study evaluates resizing and normalization choices across seven satellite and aerial datasets. It aligns downstream feature extraction with the preprocessing used during pretraining and compares simple transfer-learning baselines under those conditions.",
+    "contribution": "The reported improvements show that input handling can materially change benchmark rankings, making preprocessing compatibility essential when interpreting apparent gains from specialized pretraining."
+  },
+  "zh": {
+    "question": "预处理差异是否会扭曲遥感自监督表征与 ImageNet 预训练之间的性能比较？",
+    "method": "研究在七个卫星与航空影像数据集上考察缩放和归一化，使下游特征提取遵循预训练时的输入处理方式，并据此重新比较简单的迁移学习基线。",
+    "contribution": "结果表明，输入处理本身就能显著改变评测结论。比较专用遥感预训练收益时，需要先排除预处理不一致造成的混杂因素。"
+  }
+}

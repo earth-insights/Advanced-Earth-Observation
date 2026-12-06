@@ -1,0 +1,15 @@
+{
+  "id": "paper-a90ef273f1d59f",
+  "basis": "abstract",
+  "en": {
+    "question": "Can unsupervised change detection learn from generated examples matched to its application domain?",
+    "method": "DreamCD trains a weakly conditioned semantic Diffusion model with pseudo masks, synthesizes paired scenes through content-semantic-style control, and trains a detector using those synthetic samples. LsSCD-Ex adds a semantic evaluation resource.",
+    "contribution": "Binary and semantic change benchmarks report gains, investigating synthetic supervision as a way to handle complex scenes and temporal appearance shifts without manually labeling change examples in the target application."
+  },
+  "zh": {
+    "question": "无监督变化检测能否利用贴近应用领域的生成样本进行学习？",
+    "method": "DreamCD 以伪语义 mask 训练弱条件 Diffusion，通过内容、语义与风格控制合成影像对，再仅用合成样本训练检测器，并提供 LsSCD-Ex 评估资源。",
+    "contribution": "二值及语义变化 benchmark 报告改善，检验合成监督对复杂场景和时相外观差异的作用，减少目标应用中人工变化标注的需求。"
+  },
+  "editorialAbstract": "DreamCD uses pseudo-semantic conditioning and Diffusion generation to create training pairs without manual change labels. Content, semantics, and style guide domain-relevant synthesis, while detector experiments and a new semantic dataset assess transfer to real binary and multiclass change analysis."
+}

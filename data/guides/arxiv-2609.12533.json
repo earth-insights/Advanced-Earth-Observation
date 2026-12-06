@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2609.12533",
+  "basis": "abstract",
+  "en": {
+    "question": "How can EO Agents execute a complete open-world analysis when observations must first be found, prepared, and checked?",
+    "method": "Earth-Agent-Pro combines skill-constrained Plan-and-Execute reasoning with workflow memory that tracks accepted evidence and dependencies. Separate planner and executor adapters learn workflow composition and tool-argument grounding, while runtime failures trigger repair of only the affected workflow suffix.",
+    "contribution": "Earth-Bench-Pro experiments report improved full-chain execution, highlighting evidence-aware planning and localized recovery as important complements to benchmarks with already prepared inputs."
+  },
+  "zh": {
+    "question": "EO Agent 面对开放世界问题时，怎样从查找、准备观测开始，完整执行并核实分析流程？",
+    "method": "Earth-Agent-Pro 将 skill 约束的 Plan-and-Execute 与工作流记忆结合，记录证据和依赖；独立 Adapter 学习规划及工具参数 Grounding，运行失效时只修复受影响的后续流程。",
+    "contribution": "Earth-Bench-Pro 结果报告了全链执行改善，强调证据驱动规划与局部恢复的重要性，补充了仅提供现成输入的常规评价。"
+  }
+}

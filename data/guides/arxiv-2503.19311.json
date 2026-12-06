@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2503.19311",
+  "basis": "abstract",
+  "en": {
+    "question": "How can remote sensing vision-language models retain both concise scene labels and richer long-caption semantics?",
+    "method": "The updated abstract introduces DGTRSD, pairing each image with short and long descriptions, and DGTRS-CLIP, a dual-granularity curriculum-learning framework. The model combines both forms of supervision to align visual features with complementary text detail.",
+    "contribution": "The authors report improvements in long- and short-text retrieval, classification, and semantic localization. This paper’s dataset and training design address limited text capacity and incomplete semantics in remote sensing CLIP models built mainly around short captions."
+  },
+  "zh": {
+    "question": "遥感 VLM 如何兼顾简短场景表达与长描述中的丰富语义？",
+    "method": "更新后的摘要介绍 DGTRSD，为同一影像提供短文本和长描述，并提出双粒度 curriculum learning 框架 DGTRS-CLIP，将两种监督共同用于视觉—语言语义对齐。",
+    "contribution": "作者在长短文本检索、分类和语义定位任务中报告改善。该工作以数据构建和训练设计共同应对短 caption 主导的遥感 CLIP 中语义不完整与长文本建模不足的问题。"
+  }
+}

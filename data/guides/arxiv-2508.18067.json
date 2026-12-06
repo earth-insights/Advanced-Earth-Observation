@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2508.18067",
+  "basis": "abstract",
+  "en": {
+    "question": "How can open-vocabulary segmentation use pretrained language-image semantics without expensive remote sensing annotations, including for SAR?",
+    "method": "SegEarth-OV restores spatial detail with SimFeatUp and reduces global-context bias in patch features. AlignEarth extends the approach by distilling semantic knowledge from an optical VLM encoder into a SAR encoder.",
+    "contribution": "The reported optical and SAR experiments support annotation-free segmentation across sensor types, separating reusable semantic transfer from the need to build a new language-aligned model for every modality."
+  },
+  "zh": {
+    "question": "如何不依赖昂贵遥感标注，利用 VLM 语义完成包括 SAR 在内的 open-vocabulary 分割？",
+    "method": "SegEarth-OV 以 SimFeatUp 恢复空间细节，并削弱 patch 特征中的全局背景偏置；AlignEarth 再将光学 VLM 语义蒸馏到 SAR 编码器。",
+    "contribution": "光学与 SAR 实验支持跨传感器的免标注分割，说明可复用语义迁移能够减少为每种模态重新构建语言对齐模型的需求。"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2607.00417",
+  "basis": "abstract",
+  "en": {
+    "question": "How can a perspective-trained 3D foundation model handle satellite pushbroom geometry and uneven multiview observations?",
+    "method": "EO-VGGT selects views by geometric diversity and radiometric consistency, encodes pixel-level orbital rays from the sensor model, and injects those tokens through lightweight gated adapters into a frozen Transformer backbone.",
+    "contribution": "The framework focuses on reconciling physical imaging geometry with pretrained representations, showing why explicit ray information and careful view selection matter for feed-forward satellite reconstruction and surface-model recovery."
+  },
+  "zh": {
+    "question": "透视相机训练的三维 foundation model 如何适配卫星推扫几何和不均衡多视观测？",
+    "method": "EO-VGGT 根据几何多样性与辐射一致性筛选视图，从传感器模型提取像素级轨道视线并编码，再经轻量门控 adapter 将几何 token 注入冻结 Transformer。",
+    "contribution": "该框架探索物理成像几何与预训练表示的协调，强调显式 ray 信息和视图选择对前馈卫星三维重建及表面模型恢复的重要作用。"
+  }
+}

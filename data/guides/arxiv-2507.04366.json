@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2507.04366",
+  "basis": "abstract",
+  "en": {
+    "question": "Can agricultural foundation-model pretraining better exploit seasonal dynamics than generic masking or contrastive objectives?",
+    "method": "Time2Agri introduces time-difference prediction, temporal-frequency prediction, and future-frame prediction as agriculture-specific self-supervised tasks. Evaluation covers crop mapping and yield prediction on SICKLE, with future-frame pretraining also scaled to field-boundary delineation across India.",
+    "contribution": "Results show task-dependent strengths: future prediction improves crop mapping and boundary extraction, while frequency prediction lowers yield error. The study highlights agricultural temporal cycles as valuable supervision for label-efficient remote sensing representations."
+  },
+  "zh": {
+    "question": "农业 foundation model 预训练能否比通用掩膜或对比目标更充分地利用季节变化？",
+    "method": "Time2Agri 提出时间差预测、时间频率预测和未来帧预测三类农业自监督任务，在 SICKLE 上评估作物制图与产量预测，并将未来帧预训练扩展到印度田块边界提取。",
+    "contribution": "不同目标表现出任务互补性：未来预测改善制图及边界，频率预测降低产量误差，说明农业自然周期可为高效利用标注的遥感表示提供监督。"
+  }
+}

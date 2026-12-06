@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2311.15138",
+  "basis": "abstract",
+  "en": {
+    "question": "Can a category-agnostic segmentation foundation model produce useful crop maps from satellite imagery without task-specific training?",
+    "method": "The study assesses zero-shot SAM using clustering-consensus metrics, accounting for its three-channel input constraint and lack of semantic crop labels. Experiments examine the relationship between predicted segments, agricultural fields, and desired crop-type maps.",
+    "contribution": "Direct zero-shot crop classification remains difficult, but SAM can outline fields quickly and accurately. These boundaries can support later crop labeling, identifying a practical role for general segmentation models within precision-agriculture mapping workflows."
+  },
+  "zh": {
+    "question": "类别无关的分割 foundation model 能否无需任务训练，就从卫星影像产生有用作物地图？",
+    "method": "研究考虑 SAM 三通道输入及缺少作物语义标签的约束，使用聚类一致性指标评估其 zero-shot 分割，并分析预测区域、农田边界与作物类型地图之间的关系。",
+    "contribution": "直接进行 zero-shot 作物分类仍然困难，但 SAM 能较快且准确地勾画田块，为后续作物标注提供基础，明确了通用分割模型在精准农业制图流程中的实用位置。"
+  }
+}

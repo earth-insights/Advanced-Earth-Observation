@@ -1,0 +1,15 @@
+{
+  "id": "paper-266917bca361e9",
+  "basis": "abstract",
+  "en": {
+    "question": "Can contrastive objectives jointly exploit radar-optical complementarity and relationships within each satellite modality?",
+    "method": "The study combines inter-modality and intra-modality similarity constraints for Sentinel-1/2 representation learning. Geocoded batch sampling supplies harder negative examples, making the learning problem sensitive to geographic relationships.",
+    "contribution": "Experiments across downstream applications report benefits from these domain-specific choices, offering a way to use large unlabeled multimodal archives while addressing the limited availability of annotated Earth observation data."
+  },
+  "zh": {
+    "question": "对比目标能否同时利用雷达与光学互补性，以及各模态内部的关系？",
+    "method": "研究为 Sentinel-1/2 联合设置跨模态和模态内相似性约束，并利用地理编码组织 batch，提供更难的负样本。",
+    "contribution": "多个下游应用报告这些领域设计的收益，为大规模无标注多模态档案提供学习方式；地理关系不仅用于数据组织，也参与塑造对比任务，以缓解高质量标签不足。"
+  },
+  "editorialAbstract": "This work investigates multimodal contrastive learning for Sentinel-1 and Sentinel-2 imagery. It combines similarity objectives within and across modalities with geography-aware negative sampling, showing that Earth observation-specific training choices improve representations for a range of downstream applications."
+}

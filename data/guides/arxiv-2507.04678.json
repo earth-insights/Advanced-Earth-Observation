@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2507.04678",
+  "basis": "abstract",
+  "en": {
+    "question": "How can remote sensing image generation model explicit events and ordinary temporal variation, such as seasonal shifts, together?",
+    "method": "ChangeBridge uses a drift-asynchronous Diffusion bridge conditioned on pre-event imagery and multimodal event controls. A composed initial state replaces pure noise, pixel-wise drift distinguishes event changes from temporal evolution, and drift-aware denoising reconstructs the post-event scene.",
+    "contribution": "The authors report improved spatial and temporal coherence and identify possible uses in land-use planning and synthetic data generation for change-detection tasks."
+  },
+  "zh": {
+    "question": "遥感影像生成如何同时表达明确事件变化与季节等日常时间变化？",
+    "method": "ChangeBridge 根据事件前影像和多模态控制建立 drift-asynchronous Diffusion bridge：以组合状态替代纯噪声初始化，用逐像素 drift 区分事件影响与时间演化，并将 drift 注入去噪网络引导重建。",
+    "contribution": "作者报告生成场景具有更好的空间和时间一致性，并展示其用于土地利用规划及变化检测数据生成的潜力，为可控未来场景模拟提供了方案。"
+  }
+}

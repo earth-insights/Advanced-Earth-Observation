@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2608.30277",
+  "basis": "abstract",
+  "en": {
+    "question": "Can a compact model learn sophisticated remote sensing workflow planning without depending on a large general-purpose LLM at deployment?",
+    "method": "SimCRAFT synthesizes planning trajectories with multiple Agents and validates schemas, dependencies, and sensor-tool compatibility through a mock execution engine. Contextual retrieval-augmented fine-tuning then teaches a small model to adapt retrieved operating procedures rather than mechanically copy them.",
+    "contribution": "Results across several compact backbones report competitive planning capabilities, supporting constrained trajectory synthesis and analogical retrieval as routes toward less resource-intensive remote sensing Agents."
+  },
+  "zh": {
+    "question": "紧凑模型能否掌握复杂遥感工作流规划，减少部署时对大型通用 LLM 的依赖？",
+    "method": "SimCRAFT 用多 Agent 合成轨迹，并由模拟执行引擎检查 schema、依赖和传感器—工具兼容性；Contextual Retrieval-Augmented Fine-Tuning 再训练小模型按问题改写操作规程，而非机械复制。",
+    "contribution": "多个紧凑 backbone 的结果显示了有竞争力的规划能力，为以约束轨迹和类比检索降低遥感 Agent 资源需求提供了方案。"
+  }
+}

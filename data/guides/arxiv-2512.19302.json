@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2512.19302",
+  "basis": "abstract",
+  "en": {
+    "question": "How can abstract language reasoning control accurate pixel-level segmentation in optical remote sensing?",
+    "method": "Think2Seg-RS separates an LVLM prompter from a frozen SAM. GRPO trains the prompter through final-mask IoU rewards, teaching structured geometric actions without supervising intermediate reasoning. Evaluation includes EarthReason and three zero-shot referring-segmentation benchmarks.",
+    "contribution": "The method reports strong EarthReason gains and distinguishes conceptual region aggregation from instance separation. Analyses also examine segmenter size and negative prompts, clarifying how segmentation feedback shapes the resulting task behavior."
+  },
+  "zh": {
+    "question": "如何让抽象语言推理控制光学遥感中的精确像素分割？",
+    "method": "Think2Seg-RS 将 LVLM prompt 生成器与冻结 SAM 解耦，仅用最终掩膜 IoU 奖励进行 GRPO 训练，使其学习结构化几何操作，并在 EarthReason 与三个 zero-shot 指代分割基准上评估。",
+    "contribution": "方法报告了 EarthReason 上的显著提升，并区分概念性区域聚合与独立实例分离；分析还讨论分割器规模和负向 prompt 如何影响任务行为。"
+  }
+}

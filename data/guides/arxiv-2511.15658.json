@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2511.15658",
+  "basis": "abstract",
+  "en": {
+    "question": "How can evaluation reveal which geospatial model suits a particular sensing capability rather than declare one overall winner?",
+    "method": "GEO-Bench-2 combines classification, segmentation, regression, detection, and instance-segmentation datasets under a common protocol. Capability groups organize comparisons around properties such as resolution, spectral bands, and temporal information while allowing adaptation strategies to be studied systematically.",
+    "contribution": "The experiments find task-dependent strengths across general vision and EO-specific models, supporting capability-aware selection instead of assuming that a single backbone dominates every deployment setting."
+  },
+  "zh": {
+    "question": "评测怎样说明某个地理空间模型适合什么观测条件，而不只是给出一个整体排行榜？",
+    "method": "GEO-Bench-2 在统一协议下整合分类、分割、回归、检测及实例分割任务，并按分辨率、波段、时序等属性建立 capability 分组，支持分析模型适配策略。",
+    "contribution": "实验发现通用视觉模型与 EO 专用模型各有优势，没有模型在所有任务上占优；因此，模型选择需要结合具体传感器、任务需求与应用约束。"
+  }
+}

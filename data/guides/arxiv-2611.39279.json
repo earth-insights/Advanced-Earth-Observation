@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2611.39279",
+  "basis": "abstract",
+  "en": {
+    "question": "How can available Earth observation sensors be fused while explicitly representing uncertainty about missing observations?",
+    "method": "EAGLE treats optical, SAR, and elevation features as noisy linear views of a shared latent and computes a Gaussian posterior from any sensor subset. A deterministic predictor estimates the full-observation latent, followed by a conditional flow that samples residual uncertainty.",
+    "contribution": "The authors report efficient fusion and reconstruction gains, with extensions to missing bands, hyperspectral adaptation, change detection, and question answering, linking evidence-aware generation with scene understanding."
+  },
+  "zh": {
+    "question": "传感器观测不完整时，如何融合已有证据，并明确表达缺失信息的不确定性？",
+    "method": "EAGLE 将光学、SAR 和高程特征视为共享 latent 的含噪线性观测，按任意传感器子集计算 Gaussian posterior；先由确定性预测器估计完整观测表征，再以 conditional flow 采样残差不确定性。",
+    "contribution": "作者报告融合效率及重建表现改善，并扩展到波段补全、高光谱适配、变化检测和问答，将证据感知生成与场景理解联系起来。"
+  }
+}

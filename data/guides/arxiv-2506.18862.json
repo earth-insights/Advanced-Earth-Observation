@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2506.18862",
+  "basis": "abstract",
+  "en": {
+    "question": "Can understanding past satellite-image changes directly improve the generation of plausible future scenes?",
+    "method": "TAMMs unifies temporal change description and future satellite-image forecasting in an MLLM-Diffusion architecture. Temporal Adaptation Modules improve a frozen MLLM's long-range temporal understanding, while Semantic-Fused Control Injection converts that understanding into fine-grained controls for image generation.",
+    "contribution": "The authors report advantages over specialist baselines on both tasks, suggesting that jointly modeling temporal explanation and prediction can improve the consistency of satellite time-series analysis."
+  },
+  "zh": {
+    "question": "对历史卫星影像变化的理解，能否直接帮助生成更一致的未来场景？",
+    "method": "TAMMs 在 MLLM-Diffusion 架构中统一时间变化描述与未来影像预测。Temporal Adaptation Modules 强化冻结 MLLM 的长程动态理解，Semantic-Fused Control Injection 则将这些语义转换为精细生成控制。",
+    "contribution": "作者报告模型在两类任务上均优于专用基线，说明变化解释与场景预测的联合建模，能够促进卫星时间序列分析中的理解与生成协同。"
+  }
+}

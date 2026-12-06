@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2606.24138",
+  "basis": "abstract",
+  "en": {
+    "question": "Can a single real satellite image generate an explicit textured 3D city asset rather than merely a view-rendering proxy?",
+    "method": "Sat2City v2 builds weakly aligned satellite-image and textured-mesh pairs, then adapts a pretrained structured-latent 3D asset prior. Learned attention lets satellite tokens guide geometry without calibrated surface correspondence; the generated geometry subsequently anchors satellite-conditioned material synthesis.",
+    "contribution": "The authors report leading results among evaluated baselines for geometry, mesh quality, and image-to-asset alignment, advancing asset-level generation for urban simulation and digital twins."
+  },
+  "zh": {
+    "question": "单张真实卫星影像能否直接生成带纹理的显式三维城市资产，而不只生成特定视角渲染代理？",
+    "method": "Sat2City v2 构建弱对齐卫星影像—纹理 mesh 配对，适配预训练 structured-latent 三维先验；通过 attention 引导几何生成，无需精确像素到表面对应，再以几何约束卫星引导的材质合成。",
+    "contribution": "作者报告其在所比较基线中具有较好的几何、mesh 质量及图像资产对齐，为城市模拟与 digital twin 提供资产级生成方案。"
+  }
+}

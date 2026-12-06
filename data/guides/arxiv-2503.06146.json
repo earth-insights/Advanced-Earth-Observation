@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2503.06146",
+  "basis": "abstract",
+  "en": {
+    "question": "How can remote sensing detection accept flexible multimodal prompts while balancing oriented-box accuracy and real-time operation?",
+    "method": "OpenRSD integrates multiple detection heads into a universal open-prompt framework. Its multistage training is designed to improve cross-dataset generalization and supports both oriented and horizontal bounding boxes rather than only closed-set category detection.",
+    "contribution": "Evaluation on seven public datasets reports improved detection performance with real-time inference, including an advantage over YOLO-World. The framework targets scalable remote sensing analysis where prompt flexibility and deployment speed matter together."
+  },
+  "zh": {
+    "question": "如何让遥感检测接收灵活的多模态 prompt，同时兼顾旋转框精度与实时处理？",
+    "method": "OpenRSD 在统一 open-prompt 框架中集成多任务检测头，通过多阶段训练提高跨数据集泛化，支持旋转和水平边界框，扩展传统封闭类别检测能力。",
+    "contribution": "七个公开数据集的评估报告了更好的检测表现及实时推理能力，并优于 YOLO-World 对照结果，面向同时需要 prompt 灵活性和部署速度的大规模遥感分析。"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2605.28174",
+  "basis": "abstract",
+  "en": {
+    "question": "Can a relatively small but heterogeneous pretraining corpus yield transferable representations for ecological monitoring across sensors and scales?",
+    "method": "FLORO applies masked autoencoding to satellite, elevation, and UAV data. Availability-aware inputs explicitly indicate which bands and auxiliary modalities are present, allowing a unified representation space despite varying sensor configurations.",
+    "contribution": "Frozen-encoder evaluations across classification, segmentation, and regression report stable transfer from medium-resolution satellites to fine-scale airborne imagery, suggesting that deliberate sensing diversity can compensate for simply enlarging a homogeneous pretraining corpus."
+  },
+  "zh": {
+    "question": "不依赖极大预训练集，较小但异构的数据能否支撑跨传感器、跨尺度的生态遥感表示？",
+    "method": "FLORO 对卫星、高程和 UAV 数据进行 Masked Autoencoding，并用 availability-aware 输入指明每个样本实际具备的波段与辅助模态，在统一空间中处理不同传感器配置。",
+    "contribution": "冻结 encoder 的分类、分割和回归评测显示了稳定迁移，提示精心组织观测多样性可以补充单纯扩大同质预训练数据的做法。"
+  }
+}

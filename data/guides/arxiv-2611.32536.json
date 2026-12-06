@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2611.32536",
+  "basis": "abstract",
+  "en": {
+    "question": "Do geospatial reasoning-segmentation benchmarks actually measure inference, or do their queries permit perceptual shortcuts?",
+    "method": "RSReasoner separates category expression from attribute type and audits existing queries for omissions and mixed cues. A noise-aware OpenStreetMap pipeline builds a large training dataset and a diagnostic benchmark with four query types and controlled variants.",
+    "contribution": "The authors show imbalanced existing evaluation coverage and shortcut behavior, while reporting improved reasoning and cross-type generalization after fine-tuning, motivating more carefully controlled language-grounding benchmarks."
+  },
+  "zh": {
+    "question": "现有地理推理分割 benchmark 真正在测推理，还是允许模型利用直接感知线索走捷径？",
+    "method": "RSReasoner 将类别表达和属性性质分开，审计已有查询中的遗漏与线索混合；再利用 OpenStreetMap 属性，通过抑制几何和语义噪声的流程构建训练集及包含四类查询、受控变体的诊断测试。",
+    "contribution": "作者揭示了现有评估覆盖失衡及模型捷径行为，并报告新数据微调可改善推理和跨类型泛化，强调更严格的查询设计。"
+  }
+}

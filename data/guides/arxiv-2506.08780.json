@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2506.08780",
+  "basis": "abstract",
+  "en": {
+    "question": "How should Landsat foundation models be evaluated when a long-running global image archive lacks standardized downstream benchmarks?",
+    "method": "Landsat-Bench adapts three existing remote sensing datasets into Landsat versions: EuroSAT-L, BigEarthNet-L, and LC100-L. It establishes common evaluation procedures and baselines spanning conventional architectures and geospatial models pretrained on SSL4EO-L.",
+    "contribution": "The reported comparisons favor Landsat-specific self-supervised pretraining over ImageNet initialization, making the suite useful for assessing representations learned from the Landsat archive under consistent conditions."
+  },
+  "zh": {
+    "question": "Landsat 拥有长期全球观测记录，但缺少统一 benchmark，如何可靠比较基于它训练的 foundation model？",
+    "method": "Landsat-Bench 将三个已有遥感数据集适配为 EuroSAT-L、BigEarthNet-L 和 LC100-L，并为常用架构及 SSL4EO-L 预训练模型建立统一评估流程与基线。",
+    "contribution": "作者报告 Landsat 专用自监督预训练优于 ImageNet 初始化，表明该评测集能够帮助检验长期卫星档案所学习的表征及其下游迁移价值。"
+  }
+}

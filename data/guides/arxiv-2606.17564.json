@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2606.17564",
+  "basis": "abstract",
+  "en": {
+    "question": "Do similar foundation-model features across satellite views actually provide reliable geometric correspondences?",
+    "method": "The protocol evaluates features within RPC-consistent, height-dependent search geometry rather than unrestricted flat-image matching. It combines projected 3D consistency with a geometry-constrained dense-matching proxy, testing whether similarity peaks remain localized and unique along physically plausible correspondences.",
+    "contribution": "The benchmark separates semantic agreement from practical matchability and finds strong 2D backbones remain competitive with specialized 3D-aware models, underscoring the importance of physically faithful satellite-feature evaluation."
+  },
+  "zh": {
+    "question": "不同卫星视角中的 foundation-model 特征相似，是否意味着它们能提供可靠几何匹配？",
+    "method": "该协议依据 RPC 的高度相关成像几何限制搜索，而非使用无约束二维匹配；联合三维投影一致性和几何约束密集匹配，检查相似度响应是否在物理合理位置保持集中且唯一。",
+    "contribution": "结果揭示语义一致与实际可匹配性存在区别，并发现强二维 backbone 仍可与专门三维模型竞争，强调卫星特征评估必须遵循成像几何。"
+  }
+}

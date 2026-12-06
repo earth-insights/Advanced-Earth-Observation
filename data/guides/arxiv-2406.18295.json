@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2406.18295",
+  "basis": "abstract",
+  "en": {
+    "question": "How should Earth observation foundation models be compared fairly across different tasks and limited-label settings?",
+    "method": "The paper proposes an evaluation benchmark spanning applications such as land-cover classification, crop mapping, flood segmentation, building-density estimation and roads. It studies transfer to these tasks and contrasts foundation models with problem-specific alternatives when labeled data are scarce.",
+    "contribution": "The results support the usefulness of shared pretrained representations and provide a common setting for examining downstream label efficiency."
+  },
+  "zh": {
+    "question": "如何在多种任务和少量标注条件下，公平比较地球观测 Foundation Models？",
+    "method": "论文提出统一评测框架，覆盖地表覆盖分类、作物制图、洪水分割、建筑密度估计和道路等应用，比较通用预训练表征与针对单个问题训练的模型。",
+    "contribution": "报告结果支持 Foundation Models 在有限标注场景中的作用，并为分析跨任务迁移与标注效率提供了共同的实验框架。"
+  }
+}

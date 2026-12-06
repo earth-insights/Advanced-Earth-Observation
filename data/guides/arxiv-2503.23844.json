@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2503.23844",
+  "basis": "abstract",
+  "en": {
+    "question": "How can pretrained remote sensing representations adapt to changing spatial resolutions and channel configurations without redesigning the backbone?",
+    "method": "FlexiMo recalibrates patch embeddings with a resolution-aware, parameter-free alignment mechanism. A lightweight channel adapter uses sensor spectral priors to accommodate varying band counts while preserving physical information.",
+    "contribution": "Evaluations across multimodal and multiscale tasks report improved generalization and robustness, motivating efficient adaptation to the heterogeneous measurements encountered in operational Earth observation."
+  },
+  "zh": {
+    "question": "不重设计骨干网络，遥感预训练表征如何适应空间分辨率与通道配置变化？",
+    "method": "FlexiMo 以分辨率感知、无参数的对齐机制重新校准 patch Embedding，并用轻量通道适配器结合光谱先验处理不同波段数量，尽量保留观测的物理属性。",
+    "contribution": "多模态、多尺度任务的结果报告了泛化和鲁棒性改进，为实际地球观测中的异构输入提供高效适配思路。"
+  }
+}

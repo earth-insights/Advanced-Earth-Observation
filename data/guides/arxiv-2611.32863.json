@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2611.32863",
+  "basis": "abstract",
+  "en": {
+    "question": "How can generative satellite reconstruction suppress artifacts that remain visible when Gaussian scenes are viewed from low elevations?",
+    "method": "CityRecast combines multi-angle warm-up, surface-guided Gaussian replacement, and calibrated supervision from multi-temporal observations. Joint refinement reduces conflicts between generated views while retaining existing scene appearance.",
+    "contribution": "Experiments on two reconstruction datasets report fewer low-elevation artifacts with preserved satellite-view fidelity, targeting ghosting, streaking, and blur through both scene repair and better supervision."
+  },
+  "zh": {
+    "question": "生成式卫星三维重建如何抑制低仰角观察时明显的 Gaussian 场景伪影？",
+    "method": "CityRecast 结合多角度预热、表面引导 Gaussian 替换及跨时相观测校准，并联合细化生成视图，减少监督冲突，同时尽量保留已有外观。",
+    "contribution": "两个重建数据集的实验显示低仰角重影、条纹和模糊减少，并保持卫星视角保真，强调应同时修复场景表示和改善监督可靠性。"
+  }
+}

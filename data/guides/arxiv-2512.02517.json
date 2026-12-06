@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2512.02517",
+  "basis": "abstract",
+  "en": {
+    "question": "How can a remote sensing VLM handle diverse tasks while balancing local detail with global scene interpretation?",
+    "method": "SkyMoE uses a Mixture-of-Experts architecture with a router conditioned on task and interpretation granularity. Context-disentangled augmentation contrasts local and global features to encourage specialist representations, while MGRS-Bench measures performance across tasks and granularity levels.",
+    "contribution": "Results on 21 public datasets support the authors' claim that specialized expert routing improves flexible, multigranularity interpretation compared with treating all remote sensing requests through one undifferentiated modeling strategy."
+  },
+  "zh": {
+    "question": "遥感 VLM 如何在多种任务之间切换，同时兼顾局部细节与全局语境？",
+    "method": "SkyMoE 以 Mixture-of-Experts 建模，根据任务类型和解译粒度生成路由指令；通过局部与全局特征的对比增强促进 expert 分工，并构建 MGRS-Bench 评估多任务、多粒度能力。",
+    "contribution": "作者在 21 个公开数据集上报告了较强结果，支持按任务及粒度分配 expert 有助于提升复杂遥感场景中的灵活解译与泛化能力。"
+  }
+}

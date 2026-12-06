@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2309.02455",
+  "basis": "abstract",
+  "en": {
+    "question": "How can textual descriptions generate satellite imagery with both coherent scene content and high spatial resolution?",
+    "method": "RSDiff uses a two-stage Diffusion pipeline. A low-resolution model aligns text and image embeddings in a shared latent space to establish the scene, and a super-resolution Diffusion model then refines spatial detail and visual clarity.",
+    "contribution": "Experiments on RSICD report advantages over evaluated generation models, supporting a separation between semantic scene synthesis and high-resolution refinement for text-conditioned remote sensing image generation."
+  },
+  "zh": {
+    "question": "如何根据文本生成既符合场景语义、又具备较高空间分辨率的卫星影像？",
+    "method": "RSDiff 采用两阶段 Diffusion：低分辨率模型在共享 latent space 中结合文本与图像 Embedding，确定场景内容和结构；超分辨率模型再增强空间细节与视觉清晰度。",
+    "contribution": "作者在 RSICD 上报告其优于所比较的生成模型，说明将语义场景构建与高分辨率细化分开，有助于实现文本条件化的遥感影像合成。"
+  }
+}

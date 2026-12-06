@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2608.15456",
+  "basis": "abstract",
+  "en": {
+    "question": "How can existing Earth observation encoders gain language alignment without retraining their large backbones?",
+    "method": "AlignJEPA combines pretrained AnySat visual features and a RemoteCLIP text encoder with a lightweight predictive aligner. It predicts text embeddings from masked visual tokens using fine, regional, and global aggregation, cross-scale attention, and retrieval-oriented contrastive training.",
+    "contribution": "The study evaluates natural-language Sentinel retrieval and cross-dataset adaptation, treating visual question answering only as a closed-set representation probe. It offers a parameter-efficient predictive alternative to relying exclusively on global image-text contrastive alignment."
+  },
+  "zh": {
+    "question": "已有地球观测编码器如何在不重训大型 backbone 的情况下获得语言对齐能力？",
+    "method": "AlignJEPA 结合 AnySat 视觉特征、RemoteCLIP 文本编码器和轻量预测对齐器，从被遮挡的视觉 token 预测文本 Embedding，并融合细粒度、区域及全局信息、跨尺度 attention 和检索对比目标。",
+    "contribution": "研究评测自然语言 Sentinel 检索及跨数据集适配，将 VQA 仅作为闭集表征探测。该方法提供参数高效的预测式对齐路线，而非只依靠全局图文对比学习。"
+  }
+}

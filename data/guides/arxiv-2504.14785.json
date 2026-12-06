@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2504.14785",
+  "basis": "abstract",
+  "en": {
+    "question": "How can cloud removal flexibly target thin or thick clouds without requiring a separate precomputed cloud mask?",
+    "method": "DC4CR introduces prompt-driven control in a multimodal Diffusion framework. Low-rank adaptation improves efficiency, subject-driven generation supports generalization, and grouped learning addresses small training sets. The design acts as a plug-in for existing cloud-removal models.",
+    "contribution": "Experiments on RICE and CUHK-CR report leading performance across varied cloud conditions, linking user-controllable restoration with reusable model adaptation for more scalable remote sensing preprocessing."
+  },
+  "zh": {
+    "question": "如何在无需预先生成云掩膜的情况下，灵活选择去除薄云或厚云？",
+    "method": "DC4CR 在多模态 Diffusion 框架中引入 prompt 控制，结合低秩适配提高效率、主体驱动生成改善泛化，以及分组学习适应小数据集，并可作为模块接入现有去云模型。",
+    "contribution": "RICE 和 CUHK-CR 实验报告了不同云条件下的领先表现，将可控恢复与可复用模型适配结合，为更具扩展性的遥感预处理提供方案。"
+  }
+}

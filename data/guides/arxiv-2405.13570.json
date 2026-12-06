@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2405.13570",
+  "basis": "abstract",
+  "en": {
+    "question": "Can remote sensing generation scale beyond bounded scenes to geographically diverse imagery at arbitrary sizes and resolutions?",
+    "method": "MetaEarth introduces a resolution-guided self-cascading generation framework and a Diffusion noise-sampling strategy for unbounded outputs. Training uses a large collection of optical remote sensing images with multiple resolutions and geographic information.",
+    "contribution": "The authors demonstrate global-scale generation and suggest downstream training-data synthesis as an application, positioning overhead Earth imagery as a setting for exploring large generative world models rather than only isolated image creation."
+  },
+  "zh": {
+    "question": "遥感影像生成能否突破固定场景范围，支持不同地域、任意尺寸及多种分辨率？",
+    "method": "MetaEarth 提出分辨率引导的 self-cascading 生成框架，并设计面向无界输出的 Diffusion 噪声采样策略，使用带地理信息的多分辨率光学影像大规模训练。",
+    "contribution": "作者展示了全球尺度影像生成能力，并提出其作为下游训练数据引擎的潜力，为从俯视地球视角探索 generative world model 提供了新的研究场景。"
+  }
+}

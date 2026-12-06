@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2608.10494",
+  "basis": "abstract",
+  "en": {
+    "question": "Can an Earth observation Agent improve from completed workflows without updating its language-model parameters?",
+    "method": "GeoForge converts grounded execution trajectories into three complementary memories: workflow graphs, local action experiences, and adapted procedural skills. Context-aware retrieval constrains new plans, and a gated distillation step adds reusable knowledge after each task.",
+    "contribution": "The authors report better task accuracy and tool trajectories across different LLM backbones. The system’s nonparametric learning loop emphasizes reusable execution knowledge while keeping current geospatial observations, rather than past memory alone, as the basis for final conclusions."
+  },
+  "zh": {
+    "question": "地球观测 Agent 能否不更新语言模型参数，就从已完成工作流中不断改进？",
+    "method": "GeoForge 将有证据支持的执行轨迹整理为工作流图、局部行动经验和程序技能三类记忆，按当前情境检索以约束新计划，并在任务结束后经过门控蒸馏补充可复用知识。",
+    "contribution": "作者报告不同 LLM backbone 的任务精度和工具轨迹均有改善。其非参数学习循环积累执行经验，同时仍以当前地理空间观测而非旧记忆本身作为最终结论的依据。"
+  }
+}

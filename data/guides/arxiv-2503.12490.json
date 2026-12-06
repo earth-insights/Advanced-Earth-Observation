@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2503.12490",
+  "basis": "abstract",
+  "en": {
+    "question": "How can a remote sensing VLM follow compound instructions while producing outputs ranging from object references to pixel-level changes?",
+    "method": "This white paper organizes tasks into the RSVLTS hierarchy, including open-vocabulary, referring-expression, described-object, and question-answering tasks. GeoRSMLLM combines a unified set-of-points representation with a condition parser and cyclic-referring self-augmentation.",
+    "contribution": "The proposed task taxonomy and model components outline a more general interface to geoscience vision-language problems, particularly complex conditions and fine-grained spatial outputs that simpler referring-expression systems struggle to address."
+  },
+  "zh": {
+    "question": "如何让遥感 VLM 理解包含多个条件的复杂指令，并输出从目标指代到像素级变化的多粒度结果？",
+    "method": "这篇白皮书建立 RSVLTS 任务层次，涵盖 open-vocabulary、指代表达、描述目标及问答任务。GeoRSMLLM 将统一点集表示、条件解析器与循环指代自增强策略结合。",
+    "contribution": "任务分类与模型设计为更通用的地学视觉语言接口提供框架，重点面向简单指代系统难以处理的复合条件和精细空间输出。"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2608.13980",
+  "basis": "abstract",
+  "en": {
+    "question": "How can an MLLM preserve multiple small structures inside a single merged visual token during reasoning segmentation?",
+    "method": "FIRM predicts a discrete sub-cell mask pattern for each token, reconstructs a structural field from mask-code probabilities, and refines it with a continuous renderer using pre-merge features and image details. The entire mask-code grid is produced in one pass.",
+    "contribution": "Satellite and UAV evaluations report sharper reasoning and referring segmentation, supporting explicit intra-token spatial representation for small targets, thin structures, and adjacent instances."
+  },
+  "zh": {
+    "question": "reasoning segmentation 如何保留同一个合并视觉 token 内的微小结构与相邻目标？",
+    "method": "FIRM 为每个 token 预测子网格 mask code，以离散模式及其概率构建结构场，再用轻量 continuous renderer 结合合并前视觉特征和图像细节细化边界；整个 code 网格一次生成。",
+    "contribution": "卫星与 UAV 数据上的推理和指代分割实验报告较强结果，检验显式表示 token 内空间结构对微小目标、细长结构及邻近实例的价值。"
+  }
+}

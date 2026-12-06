@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2507.00356",
+  "basis": "abstract",
+  "en": {
+    "question": "How can abundant sub-meter commercial satellite imagery support a high-resolution remote sensing vision foundation model?",
+    "method": "CGEarthEye builds on Jilin-1 imagery and introduces JLSSD, a globally sampled multi-temporal pretraining dataset. Multiple backbone scales combine seasonal contrast, augmentation contrast, and masked-patch token contrast to exploit both temporal coverage and fine visual detail.",
+    "contribution": "Evaluations across several remote sensing tasks report strong transfer, convergence, and parameter-efficiency behavior, illustrating the value of constellation-specific data design for high-resolution representation learning."
+  },
+  "zh": {
+    "question": "怎样利用商业卫星星座丰富的亚米级影像，建设面向高分辨率遥感的视觉 Foundation Model？",
+    "method": "CGEarthEye 基于吉林一号影像构建全球、多时相 JLSSD 预训练数据，通过季节对比、增强对比和 masked patch token 对比训练不同规模的 backbone。",
+    "contribution": "多项遥感任务评测显示了较强的迁移、收敛和参数效率表现；该研究说明，针对星座成像特征组织数据与目标，有助于释放高分辨率影像的表示学习价值。"
+  }
+}

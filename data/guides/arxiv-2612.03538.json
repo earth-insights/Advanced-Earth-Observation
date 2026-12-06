@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2612.03538",
+  "basis": "abstract",
+  "en": {
+    "question": "How reliable is open-vocabulary segmentation for scientific Earth observation tasks, including cases where queried targets are absent?",
+    "method": "SciOVS combines zero-shot evaluation, failure diagnosis, and few-shot adaptation across scientific application domains. Response tracing examines how target evidence becomes a spatial mask; SciAdapt uses a small set of annotated examples to guide target selection before spatial aggregation.",
+    "contribution": "The results connect region confusion and false positives to mask formation, demonstrating that lightweight, diagnosis-driven adaptation can materially improve scientific segmentation workflows."
+  },
+  "zh": {
+    "question": "面向科学应用时，open-vocabulary segmentation 是否既能找到目标，也能正确处理目标不存在的情况？",
+    "method": "SciOVS 联合 zero-shot 评测、失败诊断和 few-shot 适配，并追踪目标响应如何形成空间掩膜。SciAdapt 利用少量标注样本，在空间聚合之前指导目标选择。",
+    "contribution": "结果将区域混淆与误检联系到掩膜形成过程，表明基于诊断的轻量适配能够改善科学分割任务，也提醒评测同时检查目标缺失时的可靠性。"
+  }
+}

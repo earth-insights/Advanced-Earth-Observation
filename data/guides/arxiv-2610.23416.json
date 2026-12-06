@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2610.23416",
+  "basis": "abstract",
+  "en": {
+    "question": "How can reasoning segmentation retain accurate spatial grounding while an MLLM generates a long explanation about a remote sensing target?",
+    "method": "GeoReason places the segmentation token in the initial query as a persistent spatial anchor. Location-aware Chain-of-Thought introduces coarse-to-fine bounding boxes, and a patch-to-token alignment loss connects the latent segmentation token to physical image textures.",
+    "contribution": "Experiments on EarthReason and RRSIS-D report improvements over existing methods, targeting the loss of small-object evidence and geometric fidelity that can arise during extended autoregressive reasoning."
+  },
+  "zh": {
+    "question": "MLLM 生成较长遥感目标推理时，如何保持分割所需的精确空间依据？",
+    "method": "GeoReason 将分割 token 提前放入初始查询，作为持续空间锚点；位置感知 Chain-of-Thought 利用边界框由粗到细定位，并通过 patch 与 token 对齐损失连接潜在分割表示和真实影像纹理。",
+    "contribution": "EarthReason 与 RRSIS-D 实验报告了性能提升，重点缓解长自回归推理过程中小目标证据流失和空间保真度下降的问题。"
+  }
+}

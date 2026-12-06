@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2511.13655",
+  "basis": "abstract",
+  "en": {
+    "question": "How can one representation model handle Earth observation data that are simultaneously spatial, temporal and multimodal?",
+    "method": "OlmoEarth develops self-supervised training objectives, masking and losses specifically for these combined properties. The model is evaluated through embeddings and full fine-tuning, then incorporated into a platform covering data collection, annotation, training and inference.",
+    "contribution": "The reported research and partner-task results connect foundation-model development with practical deployment, supported by releases of code, training data and weights."
+  },
+  "zh": {
+    "question": "同一表征模型如何处理兼具空间、时间与多模态性质的地球观测数据？",
+    "method": "OlmoEarth 针对这些结构设计自监督目标、遮蔽策略和损失，并分别评估 Embedding 与全量微调效果；模型也被整合进数据收集、标注、训练和推理平台。",
+    "contribution": "研究基准与合作方任务结果将预训练能力和实际部署联系起来，代码、训练数据及权重开放也便于后续适配。"
+  }
+}

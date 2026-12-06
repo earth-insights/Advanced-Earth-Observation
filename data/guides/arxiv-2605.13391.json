@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2605.13391",
+  "basis": "abstract",
+  "en": {
+    "question": "How can remote sensing Agents find essential tools without filling their context with a large heterogeneous tool catalog?",
+    "method": "RS-Claw organizes tools into hierarchical skill trees. The Agent actively explores summaries, selects relevant branches, and loads detailed descriptions only when needed, replacing both complete flat registration and purely passive retrieval-based selection.",
+    "contribution": "Earth-Bench experiments report more compact inputs and stronger complex-task reasoning than compared Flat and RAG baselines, illustrating how on-demand tool exploration can preserve reasoning space without discarding important capabilities."
+  },
+  "zh": {
+    "question": "遥感工具数量庞大且来源异构时，Agent 怎样找到关键工具，同时避免上下文被完整目录占满？",
+    "method": "RS-Claw 将工具封装为分层 skill tree，让 Agent 先读摘要、选择相关分支，再按需加载详细说明，用主动探索替代全部注册或纯被动 RAG 检索。",
+    "contribution": "Earth-Bench 结果报告了更紧凑的输入及更强复杂任务推理，表明按需探索能够在保留重要能力的同时，为长流程分析释放上下文空间。"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2409.07683",
+  "basis": "abstract",
+  "en": {
+    "question": "How should open-vocabulary segmentation adapt to the rotations and scale variation common in overhead imagery?",
+    "method": "The framework aggregates similarities across rotations to build orientation-adaptive semantic maps, refines them spatially and across categories, and introduces multiscale features during upsampling. These stages address appearance changes that natural-image OVS methods handle poorly.",
+    "contribution": "An accompanying benchmark combines four public remote sensing datasets. Reported comparisons establish the value of remote sensing-specific orientation and scale handling for segmentation of open category sets."
+  },
+  "zh": {
+    "question": "open-vocabulary 分割应如何适应俯视影像中显著的方向与尺度变化？",
+    "method": "该框架聚合多种旋转下的图文相似度，生成适应方向变化的初始语义图，再进行空间和类别维度的细化，并在上采样阶段整合多尺度特征。",
+    "contribution": "研究基于四个公开遥感数据集建立 benchmark，实验检验针对方向与尺度的专门设计，展示自然图像 OVS 方法迁移到遥感时需要考虑的视觉特性。"
+  }
+}

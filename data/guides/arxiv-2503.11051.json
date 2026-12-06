@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2503.11051",
+  "basis": "abstract",
+  "en": {
+    "question": "How can institutions jointly pretrain remote sensing foundation models without centralizing their private imagery?",
+    "method": "FedSense uses federated mutual guidance to address heterogeneous client data and costly communication. Server-to-client guidance steers local updates toward globally flat solutions, while client-to-server guidance transfers local knowledge through low-bit messages.",
+    "contribution": "The framework improves downstream performance and communication efficiency in both full-precision and reduced-communication experiments. It frames collaborative pretraining as a two-way coordination problem, offering an alternative to isolated local training or pooling institution-specific remote sensing data."
+  },
+  "zh": {
+    "question": "不同机构如何在不集中共享私有影像的情况下联合预训练遥感 foundation models？",
+    "method": "FedSense 通过双向联邦引导应对客户端数据异构与通信开销：server-to-client 引导本地更新趋向全局平坦解，client-to-server 则以低比特通信把本地知识传回服务器。",
+    "contribution": "在完整精度与压缩通信实验中，该框架改善下游表现和通信效率。它将协同预训练视为双向协调问题，为各机构独立训练或集中汇聚遥感数据提供了替代方案。"
+  }
+}

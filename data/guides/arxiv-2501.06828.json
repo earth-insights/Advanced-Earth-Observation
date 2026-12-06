@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2501.06828",
+  "basis": "abstract",
+  "en": {
+    "question": "How can remote sensing MLLMs answer instructions with instance masks rather than only text or bounding boxes?",
+    "method": "GeoPix conditions a mask predictor on segmentation-token Embeddings from the LLM. Class-wise learnable memory stores instance-level geographic context, while GeoPixInstruct supplies descriptions, boxes, and masks and a two-stage strategy balances text generation with mask prediction.",
+    "contribution": "The reported experiments improve pixel-level segmentation while maintaining competitive image- and region-level performance, connecting conversational remote sensing understanding with more precise spatial outputs."
+  },
+  "zh": {
+    "question": "遥感 MLLM 怎样按照用户指令输出实例掩膜，而不局限于文本或目标框？",
+    "method": "GeoPix 使用 LLM segmentation token 的 Embeddings 驱动 mask predictor，并通过类别级可学习记忆保存实例地理上下文；GeoPixInstruct 与两阶段训练平衡文本生成和掩膜预测。",
+    "contribution": "实验报告了像素级分割改善，同时维持图像及区域级任务的竞争力，将对话式遥感理解与更精细的空间输出连接起来。"
+  }
+}

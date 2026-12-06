@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2610.05731",
+  "basis": "abstract",
+  "en": {
+    "question": "Can irregular time gaps themselves provide useful supervision for remote sensing representation learning?",
+    "method": "T-JEPA predicts a target latent field from a masked source representation and the actual elapsed time. Shared frame encoding, asymmetric metadata injection and direct predictions across temporal scales organize latent trajectories, while pixel reconstruction preserves spatial detail.",
+    "contribution": "Matched-resource evaluations report strong static and temporal transfer, suggesting that learning time-conditioned transitions can exploit more than simple positive pairs or aggregate reconstruction."
+  },
+  "zh": {
+    "question": "不规则时间间隔本身，能否成为遥感表征学习的监督信号？",
+    "method": "T-JEPA 根据遮蔽后的源表征与真实时间间隔预测目标潜在特征，通过共享帧编码、非对称元数据注入和多时间尺度直接预测组织潜在轨迹，并辅以像素重建保留空间细节。",
+    "contribution": "匹配资源条件下的结果支持时间条件化状态转移学习，展示了超越简单正样本配对的时序监督方式。"
+  }
+}

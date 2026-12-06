@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2505.24340",
+  "basis": "abstract",
+  "en": {
+    "question": "Can geospatial images be assigned user-defined labels without task-specific model adaptation?",
+    "method": "GeoVision Labeler first uses a vision LLM to describe an image, then a text LLM maps that description to classes. For complex category sets, recursive LLM-driven clustering builds a hierarchy that resolves coarse groups before finer distinctions.",
+    "contribution": "Tests on building presence and multiclass scene benchmarks show the viability of a modular zero-shot pipeline, with human-readable intermediate descriptions providing a direct view of the classification evidence."
+  },
+  "zh": {
+    "question": "无需面向任务适配模型，能否将地理影像归入用户定义的类别？",
+    "method": "GeoVision Labeler 先由视觉 LLM 生成图像描述，再由文本 LLM 将其映射到类别；对于复杂多分类，通过递归聚类建立类别层级，先判断粗类别再细分。",
+    "contribution": "建筑有无及场景分类 benchmark 检验该模块化 zero-shot 流程，中间的可读描述使分类依据能够直接检查，也便于按应用调整类别定义。"
+  }
+}

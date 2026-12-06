@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2502.00435",
+  "basis": "abstract",
+  "en": {
+    "question": "Can state-space models make masked remote sensing pretraining more efficient for long visual sequences?",
+    "method": "SatMamba combines masked autoencoding with a State Space Model backbone. This replaces the quadratic sequence-length scaling associated with Transformer attention with a linear-scaling alternative, targeting increasingly rich multispectral and multitemporal Earth observation inputs.",
+    "contribution": "Experiments on high-resolution imagery report promising downstream results. The contribution is an efficiency-oriented foundation-model pretraining framework, investigating whether state-space processing can retain useful visual representations while easing the scaling burden of conventional ViT-based masked autoencoders."
+  },
+  "zh": {
+    "question": "State Space Models 能否让长序列遥感掩膜预训练更加高效？",
+    "method": "SatMamba 将 masked autoencoder 与 State Space Model backbone 结合，用线性序列复杂度的处理方式替代 Transformer attention 的二次增长，面向波段与时相不断丰富的地球观测输入。",
+    "contribution": "高分辨率影像实验报告了有潜力的下游表现。该工作的重点是探索更高效的 foundation-model 预训练框架，在保留有效视觉表征的同时减轻传统 ViT-MAE 的扩展负担。"
+  }
+}

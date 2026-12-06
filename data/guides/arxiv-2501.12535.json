@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2501.12535",
+  "basis": "abstract",
+  "en": {
+    "question": "Does the geographic composition of pretraining imagery influence geospatial foundation models as much as model design?",
+    "method": "The study samples different regional compositions from a global image pool and evaluates two foundation models on downstream tasks. This setup isolates the role of pretraining-data geography rather than focusing only on architecture or self-supervised objectives.",
+    "contribution": "Balanced global sampling often improves results over region-specific alternatives, although the preferred sampling strategy depends on the model, motivating explicit treatment of geographic diversity during pretraining."
+  },
+  "zh": {
+    "question": "地理空间 Foundation Models 的表现是否不仅取决于架构，也取决于预训练影像来自哪些地区？",
+    "method": "研究从全球数据池中构建不同地域组成的预训练集，再对两个 Foundation Models 开展下游评测，从而直接考察数据空间分布对迁移能力的影响。",
+    "contribution": "结果显示，均衡且具有全球代表性的采样通常优于局部区域采样，但最佳策略与模型结构有关；因此，地域多样性应成为预训练设计中的显式考虑因素。"
+  }
+}

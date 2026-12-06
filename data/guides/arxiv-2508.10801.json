@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2508.10801",
+  "basis": "abstract",
+  "en": {
+    "question": "How can controllable remote sensing generation better preserve small objects and diverse target shapes?",
+    "method": "OF-Diff extracts object-shape priors from layouts, then uses a dual-branch Diffusion model with a consistency loss to improve morphological fidelity. DDPO fine-tuning further encourages image diversity and semantic agreement, while sampling does not require real reference images.",
+    "contribution": "The authors report better generation-quality metrics and detection-related gains for aircraft, ships, and vehicles, emphasizing object fidelity as a key property of useful synthetic remote sensing data."
+  },
+  "zh": {
+    "question": "可控遥感生成如何更好地保留小目标和多样目标形态？",
+    "method": "OF-Diff 根据布局提取目标形状先验，通过双分支 Diffusion 及一致性损失提高形态保真度，再以 DDPO 微调增强多样性与语义一致性；采样阶段无需输入真实参考图像。",
+    "contribution": "作者报告生成质量指标及飞机、船舶、车辆等类别的检测相关表现改善，强调对目标形状和细节的忠实表达，是合成遥感数据具有下游价值的重要条件。"
+  }
+}

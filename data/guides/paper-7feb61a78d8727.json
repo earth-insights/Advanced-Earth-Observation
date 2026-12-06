@@ -1,0 +1,15 @@
+{
+  "id": "paper-7feb61a78d8727",
+  "basis": "abstract",
+  "en": {
+    "question": "Can controllable simulation reduce the expense of collecting and annotating multitemporal change data?",
+    "method": "Changen models change as probabilistic semantic state transitions, separating event simulation from semantic image synthesis. Its GAN-based generator allows object properties and change events to be customized.",
+    "contribution": "Generation and transfer experiments show that synthetic pretraining can benefit real-world detectors, illustrating a scalable route from explicit change processes to labeled temporal image pairs rather than independently collecting each observation sequence."
+  },
+  "zh": {
+    "question": "可控模拟能否降低多时相变化数据的收集与标注成本？",
+    "method": "Changen 将变化表示为概率语义状态转移，拆分事件模拟与语义影像合成两个问题，利用 GAN 生成器定制目标属性和变化事件。",
+    "contribution": "生成及迁移实验显示合成预训练有助于真实变化检测，为从明确的变化过程构造带标签时间序列提供可扩展路径，减少逐组采集和处理观测的负担。"
+  },
+  "editorialAbstract": "Changen synthesizes labeled temporal imagery by modeling changes as probabilistic semantic transitions. The framework separates change-event simulation from image synthesis, enabling control over object properties and events, while transfer experiments test the resulting data as pretraining for real-world change detection."
+}

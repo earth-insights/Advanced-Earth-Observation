@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2511.20460",
+  "basis": "abstract",
+  "en": {
+    "question": "How can VLMs answer questions about ultra-high-resolution remote sensing images without losing small details or exceeding token budgets?",
+    "method": "ZoomSearch is a training-free pipeline that separates region selection from answering. Adaptive multibranch zooming searches hierarchical patches, then layout-aware reassembly places relevant patches into a compact canvas that preserves their spatial arrangement for the answering model.",
+    "contribution": "Experiments on two demanding remote sensing VQA benchmarks report accuracy and inference-speed improvements, demonstrating the value of question-guided visual selection before model inference."
+  },
+  "zh": {
+    "question": "超高分辨率遥感 VQA 如何在控制 token 和显存开销的同时，保留决定答案的细节？",
+    "method": "ZoomSearch 是无需训练的可插拔流程：先通过自适应多分支 zoom search 分层寻找相关图块，再将其按空间布局重组为紧凑画布，交给 VLM 回答。",
+    "contribution": "作者在两个超高分辨率 VQA benchmark 上报告了准确率与推理速度提升，表明根据问题先筛选视觉区域，能够更有效地利用有限输入预算。"
+  }
+}

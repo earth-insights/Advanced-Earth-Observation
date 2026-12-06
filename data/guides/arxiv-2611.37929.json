@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2611.37929",
+  "basis": "abstract",
+  "en": {
+    "question": "How can satellite-conditioned 3D city generation be evaluated for fidelity to the actual environment rather than visual plausibility alone?",
+    "method": "Sat3D-Bench pairs 550 satellite images with textured 3D urban references across 29 cities. Eleven metrics assess fixed-view renderings, complete surfaces, and relative elevation after independent normalization, and the study compares 22 generation methods.",
+    "contribution": "The benchmark separates appearance quality from geometric fidelity and diagnoses layout alignment, completeness, surface distance, and vertical structure, providing a shared reference for large-scale single-image urban reconstruction and generation research."
+  },
+  "zh": {
+    "question": "卫星条件三维城市生成如何评估对真实环境的忠实程度，而不仅看视觉是否合理？",
+    "method": "Sat3D-Bench 提供 29 个城市的 550 组卫星影像和纹理三维参考，独立归一化后以十一项指标评估固定视角渲染、完整表面和相对高度，并比较 22 种生成方法。",
+    "contribution": "基准区分外观质量与几何保真度，诊断布局对齐、完整性、表面距离和垂直结构，为大规模单影像城市重建与生成研究提供共同参照。"
+  }
+}

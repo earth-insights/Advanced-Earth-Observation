@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2402.15865",
+  "basis": "abstract",
+  "en": {
+    "question": "How can pretrained Diffusion priors restore hyperspectral images without a dedicated supervised restoration model?",
+    "method": "HIR-Diff represents an image as low-rank components, estimates spectral coefficients with matrix factorization, and samples the reduced image using Diffusion guided by a total-variation prior. An exponential noise schedule reduces sampling cost.",
+    "contribution": "Experiments cover denoising, noisy superresolution, and inpainting, reporting strong quality and speed. The framework couples a learned image prior with explicit low-rank spectral structure for unsupervised restoration."
+  },
+  "zh": {
+    "question": "无需专门监督训练的恢复模型，如何利用预训练 Diffusion 先验修复高光谱影像？",
+    "method": "HIR-Diff 将影像分解为低秩分量，用矩阵分解预估光谱系数，再以 total variation 先验引导 Diffusion 采样低维图像，并通过指数噪声 schedule 降低采样成本。",
+    "contribution": "去噪、带噪超分辨率和 inpainting 实验同时检验质量与速度，展示学习式图像先验和显式低秩光谱结构的结合。"
+  }
+}

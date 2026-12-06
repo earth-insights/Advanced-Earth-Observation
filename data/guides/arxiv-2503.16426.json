@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2503.16426",
+  "basis": "abstract",
+  "en": {
+    "question": "How can remote sensing backbones avoid spending uniform computation on vast backgrounds while retaining sparse small targets?",
+    "method": "DynamicVis uses a dynamic region-aware state-space model to route salient tokens and integrate background context without uniform dense processing. Its region-level meta-Embedding multi-instance pretraining separates foreground instances from dense background in the learned semantic space.",
+    "contribution": "Experiments across diverse tasks report particular benefits for sparse-target and instance-level perception, supporting computation and pretraining objectives designed around the structural sparsity of remote sensing imagery."
+  },
+  "zh": {
+    "question": "遥感影像背景巨大、关键目标稀疏，backbone 怎样避免均匀计算，同时保留小目标信息？",
+    "method": "DynamicVis 通过动态区域感知 State-Space Model 路由高显著 token，并以轻量方式整合背景；区域级 meta-Embedding 多实例预训练则在语义空间中区分前景实例与密集背景。",
+    "contribution": "多任务评测尤其显示了稀疏目标和实例感知方面的收益，支持依据遥感影像结构稀疏性共同设计计算分配与预训练目标。"
+  }
+}

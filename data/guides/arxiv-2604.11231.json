@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2604.11231",
+  "basis": "abstract",
+  "en": {
+    "question": "How can existing open-vocabulary remote sensing segmentation models be reused to detect changes across arbitrary categories?",
+    "method": "Seg2Change introduces the category-agnostic CA-CDD dataset and a change head that detects transitions independently of category identity, then associates them with specific classes. These components form an adapter between open-vocabulary semantic segmentation and change detection.",
+    "contribution": "Experiments report leading open-vocabulary change-detection results, including gains on WHU-CD and SECOND. The framework separates transition modeling from a fixed label inventory, expanding the reuse of pretrained segmentation capabilities."
+  },
+  "zh": {
+    "question": "如何将现有 open-vocabulary 遥感语义分割模型用于任意类别的变化检测？",
+    "method": "Seg2Change 提出类别无关数据集 CA-CDD，以及先检测类别转变、再关联具体语义的变化检测头，将其组合为连接 open-vocabulary 语义分割与变化检测的 adapter。",
+    "contribution": "实验报告了领先的开放词表变化检测表现，包括 WHU-CD 和 SECOND 上的提升。该框架将变化建模与固定标签清单分开，扩展了预训练分割能力的复用范围。"
+  }
+}

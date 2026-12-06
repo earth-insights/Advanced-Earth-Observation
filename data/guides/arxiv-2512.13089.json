@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2512.13089",
+  "basis": "abstract",
+  "en": {
+    "question": "Can change detection generalize to flexible textual categories without labeled change examples or paired training images?",
+    "method": "UniVCD builds on frozen SAM2 and CLIP, aligning detailed spatial features with semantic priors through a lightweight module. It estimates category-agnostic changes and applies streamlined post-processing to reduce noise and pseudo-changes, especially around clearly bounded objects.",
+    "contribution": "Reported results on binary and semantic benchmarks support an unsupervised open-vocabulary approach that limits trainable parameters while combining complementary foundation-model representations for semantically informed change maps."
+  },
+  "zh": {
+    "question": "无需变化标签或成对变化训练影像，能否检测由灵活文本类别指定的地表变化？",
+    "method": "UniVCD 采用冻结的 SAM2 与 CLIP，通过轻量特征对齐结合精细空间表征和语义先验，估计类别无关变化，再以简化后处理抑制噪声及伪变化，尤其改善边界清晰目标的结果。",
+    "contribution": "作者在二元与语义变化 benchmark 上报告了较强表现，说明少量可训练参数与互补 foundation-model 特征能够支持无监督 open-vocabulary 变化制图。"
+  }
+}

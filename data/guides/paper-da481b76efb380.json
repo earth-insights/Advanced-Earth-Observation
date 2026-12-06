@@ -1,0 +1,15 @@
+{
+  "id": "paper-da481b76efb380",
+  "basis": "abstract",
+  "en": {
+    "question": "Can combining real scenes with generated modifications provide more transferable change data than fully synthetic imagery?",
+    "method": "HySCDG uses spatial and semantic guidance to inpaint high-resolution observations, producing paired images, semantic maps, and change labels. The resulting FSC-180k dataset mixes real visual content with controlled modifications.",
+    "contribution": "Binary and semantic detection experiments test zero-shot transfer and several training regimes, reporting benefits over a fully synthetic alternative and examining hybrid generation as a source of adaptable change supervision."
+  },
+  "zh": {
+    "question": "真实场景与生成修改相结合，能否比全合成影像提供更好的变化数据迁移？",
+    "method": "HySCDG 利用空间和语义指导对高分辨率观测进行 inpainting，生成影像对、语义图和变化标签，构成混合真实内容与可控修改的 FSC-180k。",
+    "contribution": "二值和语义检测覆盖 zero-shot 及多种训练设置，报告优于所比全合成方案的结果，检验混合生成作为适应性变化监督资源的价值。"
+  },
+  "editorialAbstract": "HySCDG builds a hybrid change-detection dataset by retaining real image content and synthesizing guided modifications. FSC-180k includes paired semantics and change maps, with evaluations across training regimes testing whether this hybrid supervision transfers more effectively than fully synthetic data."
+}

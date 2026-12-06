@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2508.21402",
+  "basis": "abstract",
+  "en": {
+    "question": "Can DINO-style self-supervision offer a stronger alternative to the masked-autoencoding methods commonly used for satellite imagery?",
+    "method": "SatDINO adapts DINO pretraining to remote sensing and studies its components across datasets and evaluation settings. The work additionally investigates ground-sample-distance encoding and adaptive view sampling, with enhancements that can be used separately from the complete model.",
+    "contribution": "The experiments report competitive benchmark results and advantages over compared MAE methods, providing evidence for diversifying remote sensing self-supervised pretraining beyond reconstruction objectives."
+  },
+  "zh": {
+    "question": "遥感预训练常采用 MAE，DINO 式 self-supervised 学习能否成为更有竞争力的替代方案？",
+    "method": "SatDINO 将 DINO 适配到卫星影像，在多个数据集和测试设置中分析各组件，并进一步研究 GSD 编码与自适应视图采样，这些增强也可独立使用。",
+    "contribution": "实验报告了有竞争力的 benchmark 表现及相对比较 MAE 方法的优势，为遥感表示学习探索重建目标之外的预训练路线提供了系统证据。"
+  }
+}

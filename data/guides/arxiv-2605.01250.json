@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2605.01250",
+  "basis": "abstract",
+  "en": {
+    "question": "How should an EO Agent gather additional observations when a single fixed image cannot resolve an analysis task?",
+    "method": "EO-Gym supplies an executable geospatial workspace with location-, time-, and sensor-indexed data and specialized tools. Its trajectory dataset supports training and evaluating Agents that expand regions, retrieve earlier observations, or switch sensing modalities rather than answer isolated questions.",
+    "contribution": "The reported experiments expose difficulties in temporal and cross-modal workflows while showing improvements from task-specific fine-tuning, establishing interactive evidence gathering as a distinct evaluation target."
+  },
+  "zh": {
+    "question": "单幅固定影像不足以解决问题时，EO Agent 应怎样主动获取新的空间、时间和传感器证据？",
+    "method": "EO-Gym 构建可执行的地理空间工作区，按位置、时间和传感器索引数据并提供专门工具；配套轨迹数据支持训练和评价扩展区域、检索历史观测与切换模态的 Agent。",
+    "contribution": "实验发现时序及跨模态工作流仍然困难，而专门 fine-tuning 可以改善表现；该环境把交互式证据搜集确立为独立的遥感评测对象。"
+  }
+}

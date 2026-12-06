@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2611.27158",
+  "basis": "abstract",
+  "en": {
+    "question": "How can SAR foundation models be compared fairly when their interfaces, data, and release practices differ?",
+    "method": "FM4SAR-Bench defines a taxonomy and hierarchical assessment with separate visual and vision-language protocols. It combines a fixed auxiliary MLLM with human review to assess task performance alongside transparency, reproducibility, interpretability, and deployment considerations.",
+    "contribution": "The resulting capability profiles support selection according to user priorities rather than a single universal ranking. The analysis also connects the limited advantage of SAR-native VLMs to shortages of large, public annotated SAR datasets."
+  },
+  "zh": {
+    "question": "输入输出、训练数据和开放程度不同的 SAR foundation models，如何进行公平比较？",
+    "method": "FM4SAR-Bench 建立模型分类与分层评估框架，分别面向视觉模型和 VLM，结合固定辅助 MLLM 与人工复核，考察任务能力、数据透明性、可复现性、可解释性和部署准备度。",
+    "contribution": "多维能力画像支持按实际需求选择模型，而非只看单一榜单。研究还将 SAR 原生 VLM 的优势不明显与大规模公开标注数据不足联系起来。"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2610.12517",
+  "basis": "abstract",
+  "en": {
+    "question": "How can long-context remote sensing VQA verify that answers depend on the cited image evidence?",
+    "method": "The abstract describes AVA, a training-free wrapper around a frozen MLLM. It retrieves geographically matched demonstrations, decomposes questions into tool-routed evidence subgraphs and counterfactually audits cited evidence through removal or substitution.",
+    "contribution": "The reported gains combine improved answer accuracy with stronger visual dependence and fewer hallucinations, at additional inference cost rather than model fine-tuning."
+  },
+  "zh": {
+    "question": "长上下文遥感 VQA 如何确认答案真正依赖所引用的图像证据？",
+    "method": "摘要介绍免训练框架 AVA：先检索匹配地面分辨率和场景的示例，再把问题分解为工具路由的证据子图，最后通过移除或替换证据开展反事实审核。",
+    "contribution": "报告结果兼顾准确率、视觉依赖与幻觉减少，代价主要是额外推理开销，而非对底层 MLLM 进行微调。"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2411.07688",
+  "basis": "abstract",
+  "en": {
+    "question": "How can a remote sensing MLLM answer questions about imagery far larger than its visual token budget?",
+    "method": "ImageRAG reformulates ultra-high-resolution interpretation as query-dependent visual context selection. A training-free retrieval mechanism selects relevant image regions, with fast and slow paths balancing the cost and depth of context retrieval.",
+    "contribution": "The framework aims to preserve useful spatial detail without processing the entire image at once, extending existing remote sensing MLLMs to imagery that would lose information under aggressive resizing."
+  },
+  "zh": {
+    "question": "当遥感影像远超视觉 token 上限时，MLLM 如何保留关键细节并回答问题？",
+    "method": "ImageRAG 将超高分辨率影像分析转化为与问题相关的视觉上下文选择，使用 training-free 检索机制寻找最相关的图像区域，并设置 fast path 和 slow path 调节处理成本与检索深度。",
+    "contribution": "该框架通过选择性提供局部上下文，使现有遥感 MLLM 处理大幅影像，减少整体缩放造成的信息损失，探索图像层面的 RAG 应用。"
+  }
+}

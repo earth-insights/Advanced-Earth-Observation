@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2312.16202",
+  "basis": "abstract",
+  "en": {
+    "question": "How can SAM's general visual knowledge be transferred to detecting changes between remote sensing images?",
+    "method": "Time Travelling Pixels integrates SAM-derived latent knowledge with bitemporal feature modeling. The approach targets both the natural-to-remote-sensing domain gap and the need to represent shared versus changing characteristics across observations taken at different times.",
+    "contribution": "The authors report strong results on LEVIR-CD, presenting temporal feature integration as a means of adapting a general segmentation foundation model to surface-change analysis in spatially and temporally complex imagery."
+  },
+  "zh": {
+    "question": "怎样把 SAM 的通用视觉知识迁移到双时相遥感变化检测？",
+    "method": "Time Travelling Pixels 将 SAM 的潜在知识融入双时相特征建模，同时关注自然图像到遥感影像的领域差异，以及跨时间观测中相同和变化信息的表达问题。",
+    "contribution": "作者在 LEVIR-CD 上报告了较强结果，表明将 foundation model 与时间特征整合，可以为复杂空间和时间条件下的地表变化分析提供有效的知识迁移方式。"
+  }
+}

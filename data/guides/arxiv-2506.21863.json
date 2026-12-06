@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2506.21863",
+  "basis": "abstract",
+  "en": {
+    "question": "How can remote sensing LVLMs align language with visual information ranging from individual objects to entire scenes?",
+    "method": "The framework retrieves relevant semantic cues from a remote sensing knowledge database, fuses them with the query and multilevel visual features, and routes different semantic levels through dedicated experts. Retrieval and expert modeling jointly support hierarchical interpretation.",
+    "contribution": "Evaluations including scene classification and VQA report improvements across semantic scales, suggesting that explicit domain semantics can complement visual-language adaptation."
+  },
+  "zh": {
+    "question": "遥感 LVLM 如何同时对齐目标细节与整体场景等不同层次的语义？",
+    "method": "该框架从遥感语义知识库检索相关线索，将其与用户问题及多层视觉特征聚合；随后由不同 semantic expert 分别处理各层语义，形成从粗到细的层次化理解。",
+    "contribution": "场景分类、VQA 等任务的实验报告多层语义性能改善，说明检索获得的领域知识与分层专家建模可以共同缓解通用 LVLM 适配遥感场景时的语义差异。"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2405.09365",
+  "basis": "abstract",
+  "en": {
+    "question": "Can SAR target recognition move beyond closed-world, category-specific supervision toward reusable and label-efficient representations?",
+    "method": "SARATR-X curates unlabeled SAR target samples from existing benchmarks and combines a SAR-oriented backbone with two-stage self-supervised learning. Multi-scale gradient features provide domain-relevant signals, and evaluation covers few-shot recognition, robustness, and detection across categories and scenes.",
+    "contribution": "The authors report competitive or stronger results than compared supervised and self-supervised systems, supporting foundation-model-style reuse for SAR interpretation with fewer expert annotations."
+  },
+  "zh": {
+    "question": "SAR 目标识别怎样超越类别封闭、任务专用的监督范式，形成可复用且标注高效的表示？",
+    "method": "SARATR-X 汇集既有 benchmark 的无标注目标样本，结合面向 SAR 的 backbone 与两阶段 self-supervised 学习，利用多尺度梯度特征，并评价 few-shot、稳健性及跨类别检测。",
+    "contribution": "作者报告了相对监督和自监督比较系统的竞争力，说明 Foundation Model 式预训练有助于降低专家标注依赖，扩展 SAR 解译的通用性。"
+  }
+}

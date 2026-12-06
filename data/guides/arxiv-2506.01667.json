@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2506.01667",
+  "basis": "abstract",
+  "en": {
+    "question": "How can an Earth observation MLLM use complementary optical and SAR observations under the same language interface?",
+    "method": "EarthMind employs hierarchical cross-modal attention to capture sensor relationships and align their features with the question. FusionEO provides paired cross-sensor training data, while EarthMind-Bench includes expert annotations for perception and reasoning.",
+    "contribution": "The model supports both individual sensors and their combination, with reported gains on the new benchmark and existing EO tasks demonstrating the utility of adaptive sensor fusion."
+  },
+  "zh": {
+    "question": "地球观测 MLLM 如何在统一语言接口下利用光学与 SAR 观测的互补信息？",
+    "method": "EarthMind 采用 hierarchical cross-modal attention，分层建模传感器之间的视觉关系，并根据语言问题自适应融合特征；FusionEO 提供配对训练数据，EarthMind-Bench 提供专家标注的感知与推理评估。",
+    "contribution": "模型同时支持单传感器及跨传感器输入，实验报告新旧 EO benchmark 上的提升，检验按问题融合异构观测的价值。"
+  }
+}

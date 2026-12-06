@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2403.15356",
+  "basis": "abstract",
+  "en": {
+    "question": "How can an Earth observation foundation model adapt to sensors with different band counts, wavelengths and ground resolutions?",
+    "method": "DOFA uses a wavelength-conditioned dynamic hypernetwork to process heterogeneous observations within one model. Continued pretraining across multiple modalities builds shared capabilities, while DOFA+ adds a hybrid continual-training strategy intended to reduce computational cost.",
+    "contribution": "The reported downstream results and transfer to unseen modalities support dynamic sensor conditioning as an alternative to building a separate encoder for each instrument."
+  },
+  "zh": {
+    "question": "地球观测 Foundation Model 如何适应波段数、波长和地面分辨率各异的传感器？",
+    "method": "DOFA 用波长条件化的动态超网络处理异构观测，通过多模态持续预训练学习共享能力；DOFA+ 进一步采用混合持续训练策略以降低计算开销。",
+    "contribution": "下游任务及未见模态迁移结果支持动态传感器条件化，为逐个仪器设计独立编码器提供了可替代的统一建模路径。"
+  }
+}

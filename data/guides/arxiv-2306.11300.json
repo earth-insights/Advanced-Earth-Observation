@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2306.11300",
+  "basis": "abstract",
+  "en": {
+    "question": "How can general vision-language pretraining be adapted to the specialized content of remote sensing imagery?",
+    "method": "The authors build RS5M by filtering public image-text data and captioning remote sensing datasets that originally contain only labels. They adapt CLIP on this corpus, including parameter-efficient approaches, to create the domain model GeoRSCLIP.",
+    "contribution": "The resulting model improves reported zero-shot classification, text-image retrieval, and semantic localization. The study demonstrates how domain-oriented image-text curation can bridge general VLMs and remote sensing applications, with released datasets and models supporting further adaptation work."
+  },
+  "zh": {
+    "question": "通用 vision-language 预训练如何迁移到遥感影像的专门语义？",
+    "method": "研究通过筛选公开图文数据，并为只有类别标注的遥感数据生成描述，构建 RS5M；随后在该语料上适配 CLIP，比较参数高效方案并得到 GeoRSCLIP。",
+    "contribution": "模型在所报告的 zero-shot 分类、图文检索和语义定位中取得改善。研究展示领域图文数据整理如何连接通用 VLM 与遥感下游任务，并发布数据和模型支持进一步适配研究。"
+  }
+}

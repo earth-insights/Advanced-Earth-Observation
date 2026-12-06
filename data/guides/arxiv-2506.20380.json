@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2506.20380",
+  "basis": "abstract",
+  "en": {
+    "question": "How can pixel-level satellite embeddings retain temporal information despite clouds and irregular observation schedules?",
+    "method": "TESSERA learns from Sentinel-1/2 time series using Barlow Twins and sparse random temporal sampling. Global shuffling reduces spatial neighborhood correlation, while mix-based regularization stabilizes learning when valid observations are especially sparse.",
+    "contribution": "The embeddings support classification, segmentation, and regression with compact task heads and limited labels. Released annual global embeddings make these representations directly usable as data products, reducing the need for each application to run a large temporal encoder."
+  },
+  "zh": {
+    "question": "面对云遮挡与不规则观测，像素级卫星 Embeddings 如何保留有用的时间信息？",
+    "method": "TESSERA 用 Barlow Twins 和稀疏随机时序采样学习 Sentinel-1/2 序列，并以全局打乱减少空间邻域相关性，以混合正则化增强极端稀疏观测下的稳定性。",
+    "contribution": "这些 Embeddings 可用轻量任务头和较少标注完成分类、分割与回归。公开的全球年度产品让研究者直接把表征作为数据使用，降低每项应用都运行大型时序编码器的负担。"
+  }
+}

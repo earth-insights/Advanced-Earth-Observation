@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2604.08171",
+  "basis": "abstract",
+  "en": {
+    "question": "How can self-supervised pretraining better match ocean remote sensing than land-dominated foundation models?",
+    "method": "OceanMAE augments multispectral Sentinel-2 masked reconstruction with physically meaningful ocean descriptors. The learned representations feed a modified UNet framework for marine segmentation and bathymetry estimation, evaluated on several ocean-focused datasets.",
+    "contribution": "The largest reported benefits occur in marine segmentation, while bathymetry improvements depend on the task. The results support physically informed, domain-aligned pretraining and show why strong land-based representations should not be assumed to transfer equally well to marine environments."
+  },
+  "zh": {
+    "question": "自监督预训练如何更贴合海洋遥感，而非沿用以陆地为主的模型？",
+    "method": "OceanMAE 在 Sentinel-2 多光谱 masked reconstruction 中加入具有物理意义的海洋描述变量，再把所学表征用于改进的 UNet，评测海洋污染物与漂浮物分割及水深估计。",
+    "contribution": "最明显的收益出现在海洋分割，水深估计则更依赖具体任务。结果支持物理知识与领域对齐的预训练，也说明陆地场景中的强表征不能直接等同于海洋环境中的良好迁移。"
+  }
+}

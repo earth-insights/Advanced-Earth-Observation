@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2602.10799",
+  "basis": "abstract",
+  "en": {
+    "question": "How can hallucinations in remote sensing MLLMs be detected and reduced without losing useful task performance?",
+    "method": "RSHallu defines a domain-oriented error taxonomy, including image-level inconsistencies, and builds datasets for evaluation, local checking, and mitigation. It combines cloud and compact local checking with training-based data, logit correction, and remote-sensing-aware prompting.",
+    "contribution": "The reported experiments reduce hallucinations while retaining competitive question-answering and grounding performance. The work treats sensor modality, resolution, and scene semantics as important reliability dimensions beyond ordinary object-level hallucination."
+  },
+  "zh": {
+    "question": "如何识别并缓解遥感 MLLM 的幻觉，同时保持实际任务能力？",
+    "method": "RSHallu 建立领域幻觉分类，将模态、分辨率和场景语义等影像级错误纳入分析，并提供评测、本地检查和训练缓解数据，结合云端审计、紧凑检查器、logit 修正及遥感提示策略。",
+    "contribution": "实验报告幻觉减少且问答与 grounding 能力保持竞争力。研究把可靠性评估从常见的目标识别错误扩展到遥感影像特有的不一致问题。"
+  }
+}

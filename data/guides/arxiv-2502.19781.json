@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2502.19781",
+  "basis": "abstract",
+  "en": {
+    "question": "What useful visual information is lost when location Embeddings are learned only through direct contrastive alignment?",
+    "method": "RANGE develops an information-theoretic explanation of this information loss and introduces retrieval-augmented geographic representation learning. The method estimates a location's visual features by combining evidence from other locations with similar appearances, enriching the signal used to learn geographic representations.",
+    "contribution": "Across classification and regression applications, the authors report improvements over earlier location encoders, suggesting that retrieval can preserve task-relevant visual detail beyond conventional image-location matching."
+  },
+  "zh": {
+    "question": "仅通过图像与位置的直接对比对齐学习 Embedding，会丢失哪些对下游任务有用的视觉信息？",
+    "method": "RANGE 从信息论角度分析这一损失，并提出 retrieval-augmented 地理表示学习：通过组合外观相似地点的视觉证据，丰富目标位置的特征估计。",
+    "contribution": "分类和回归应用中的结果优于比较的位置编码模型，说明 retrieval 能为地理表示补充直接图像—位置匹配未能充分保留的任务相关细节。"
+  }
+}

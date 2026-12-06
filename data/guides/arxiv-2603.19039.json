@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2603.19039",
+  "basis": "abstract",
+  "en": {
+    "question": "Can geospatial reasoning remain grounded in precise pixels across different sensors and observation times?",
+    "method": "TerraScope handles optical or SAR imagery, adaptively fuses both when available, and incorporates temporal sequences. Terra-CoT embeds pixel masks within reasoning chains, while TerraScope-Bench evaluates answer correctness together with mask quality.",
+    "contribution": "The work reports stronger pixel-grounded reasoning and interpretable visual evidence, making localization quality part of the assessment rather than judging textual answers alone."
+  },
+  "zh": {
+    "question": "地理空间推理能否跨传感器、跨时相地落实到精确像素证据？",
+    "method": "TerraScope 支持光学或 SAR 输入，并在两者可用时自适应融合，同时整合时序观测；Terra-CoT 将像素 mask 嵌入推理链，TerraScope-Bench 联合衡量答案正确性与 mask 质量。",
+    "contribution": "实验报告更强的像素级地理推理与可解释视觉证据，推动评估从只看文本答案扩展为同时检查模型实际定位到的区域。"
+  }
+}

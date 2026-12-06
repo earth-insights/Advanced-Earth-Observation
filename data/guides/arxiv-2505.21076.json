@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2505.21076",
+  "basis": "abstract",
+  "en": {
+    "question": "How well can multimodal models understand years of urban evolution rather than only one image or a two-date comparison?",
+    "method": "DVL-Suite organizes high-resolution imagery from 42 US cities into six tasks spanning pixel changes, regional quantities, and city narratives. DVL-Bench evaluates 18 MLLMs, while DVL-Instruct trains DVLChat for both image-level dialogue and pixel-level segmentation.",
+    "contribution": "The benchmark reveals weaknesses in long-term temporal understanding and quantitative analysis. The accompanying data and baseline support language-based investigation of urban growth, disasters, and environmental changes across extended image sequences."
+  },
+  "zh": {
+    "question": "多模态模型能否理解多年城市演变，而不局限于单幅影像或双时相比较？",
+    "method": "DVL-Suite 汇集美国 42 个城市的高分辨率影像，设置像素变化、区域定量分析及城市叙述等六类任务。DVL-Bench 评测 18 个 MLLM，DVL-Instruct 用于训练支持对话和分割的 DVLChat。",
+    "contribution": "基准揭示了长期时序理解与定量分析的不足；配套数据和基线支持以语言交互分析长序列中的城市扩张、灾害及环境变化。"
+  }
+}

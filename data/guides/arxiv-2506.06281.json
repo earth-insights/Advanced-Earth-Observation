@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2506.06281",
+  "basis": "abstract",
+  "en": {
+    "question": "How can multisensor pretraining improve geographic coverage while addressing uneven land-cover frequencies?",
+    "method": "TerraFM samples globally distributed Sentinel-1 and Sentinel-2 observations with land-cover awareness. It treats sensor modalities as augmentations, combines modality-specific patch embeddings with adaptive cross-attention, and uses local-global contrastive learning with frequency-aware dual centering.",
+    "contribution": "The authors report strong classification and segmentation transfer on GEO-Bench and Copernicus-Bench. The design links radar-optical fusion with spatial coverage and long-tail regularization, emphasizing that data distribution is as important as multimodal architectural capacity for global representations."
+  },
+  "zh": {
+    "question": "多传感器预训练如何兼顾全球覆盖与土地覆盖类别分布不均的问题？",
+    "method": "TerraFM 使用土地覆盖感知采样获取全球 Sentinel-1/2 观测，将模态视作增强，以专用 patch Embeddings 和自适应 cross-attention 融合，并结合 local-global 对比学习及频率感知双中心化。",
+    "contribution": "作者在 GEO-Bench 和 Copernicus-Bench 上报告较强分类与分割迁移。该设计将雷达—光学融合、空间覆盖和长尾正则化结合，强调数据分布对全球表征的重要性。"
+  }
+}

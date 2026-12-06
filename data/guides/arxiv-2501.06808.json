@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2501.06808",
+  "basis": "abstract",
+  "en": {
+    "question": "How can semantic change detection generalize beyond fixed land-cover categories while distinguishing actual changes from semantic recognition errors?",
+    "method": "Semantic-CD uses a bi-temporal CLIP encoder and an open semantic prompter to construct language-guided semantic cost volumes. Fully decoupled binary-change and semantic-change decoders learn complementary tasks while exploiting CLIP’s vocabulary knowledge.",
+    "contribution": "Experiments on SECOND report more accurate change masks and fewer classification errors. The study illustrates how vision-language semantic priors can improve both the spatial and categorical interpretation of land-cover transitions."
+  },
+  "zh": {
+    "question": "语义变化检测如何超越固定地物类别，并区分真实变化与语义识别错误？",
+    "method": "Semantic-CD 使用双时相 CLIP 编码器和开放语义 prompter 构建语言引导的语义代价体；完全解耦的二值变化与语义变化解码器分别学习互补任务，并利用 CLIP 词汇知识。",
+    "contribution": "SECOND 实验报告了更准确的变化掩膜及更少的类别错误，展示了视觉语言语义先验对地表转变空间定位和类别解释的共同作用。"
+  }
+}

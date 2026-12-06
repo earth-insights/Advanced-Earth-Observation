@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2610.04836",
+  "basis": "abstract",
+  "en": {
+    "question": "How can an Agent detect incorrect tool observations even when the tool execution itself succeeds?",
+    "method": "RSure-Agent requires tools to return process evidence and uses an offline task-tool reliability prior. The Agent then decides whether to accept an observation, request more evidence, or reject it before relying on the result in later reasoning.",
+    "contribution": "Trajectory analysis reveals that successful execution does not ensure correct measurements or judgments. Experiments report lower error propagation and improved task accuracy, highlighting verification of observation content as a separate requirement from checking whether a tool call completed."
+  },
+  "zh": {
+    "question": "即使工具成功运行，Agent 如何发现其中错误的观测结论？",
+    "method": "RSure-Agent 要求工具返回过程证据，并使用离线任务—工具可靠性先验，在后续推理前决定接受观测、补充证据或拒绝结果。",
+    "contribution": "轨迹分析表明，调用成功并不代表测量或判断正确。实验报告错误传播下降与任务精度改善，说明可靠 Agent 不仅要检查工具是否运行完成，还要单独验证其观测内容能否支持后续结论。"
+  }
+}

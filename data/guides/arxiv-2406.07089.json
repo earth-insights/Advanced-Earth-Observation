@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2406.07089",
+  "basis": "abstract",
+  "en": {
+    "question": "How can language-model reasoning be connected to executable workflows for diverse professional remote sensing tasks?",
+    "method": "RS-Agent coordinates a controller, dynamic tools, expert solution templates, and domain knowledge. Task-aware retrieval helps select relevant workflows, while DualRAG combines complementary retrieval paths to support planning and execution across optical and SAR imagery.",
+    "contribution": "The reported experiments show strong planning and downstream task results relative to standalone MLLMs. The framework’s contribution is the structured combination of language reasoning, remote sensing expertise, and specialized tools rather than expecting a single conversational model to perform every processing step."
+  },
+  "zh": {
+    "question": "如何把语言模型推理连接到可执行的专业遥感工作流？",
+    "method": "RS-Agent 由中央控制器、动态工具、专家方案空间和领域知识空间组成，利用任务感知检索选择适当流程，并通过 DualRAG 的互补检索路径辅助光学和 SAR 任务规划与执行。",
+    "contribution": "实验报告相较独立 MLLM 更强的规划与任务表现。其贡献是结构化整合语言推理、遥感专业知识和专用工具，而非要求单个对话模型独自完成全部处理步骤。"
+  }
+}

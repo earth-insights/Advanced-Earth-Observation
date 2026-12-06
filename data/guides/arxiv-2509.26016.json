@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2509.26016",
+  "basis": "abstract",
+  "en": {
+    "question": "How can OpenStreetMap's structured geographic context improve image-based remote sensing foundation models despite large modality differences?",
+    "method": "GeoLink injects multi-granularity OSM supervision into self-supervised image pretraining through spatially guided cross-modal interactions. Mask reconstruction supports sparse and efficient training, while downstream encodings can use imagery alone or combine imagery with OSM.",
+    "contribution": "The reported experiments show benefits for both conventional interpretation and richer geographic tasks, identifying spatial correspondence as an important mechanism for connecting semantic map structures with satellite representations."
+  },
+  "zh": {
+    "question": "OpenStreetMap 的结构化地理信息与影像差异很大，怎样让它有效增强遥感 Foundation Models？",
+    "method": "GeoLink 利用跨模态空间对应，把多粒度 OSM 学习信号加入影像 self-supervised 预训练，并通过 mask 重建支持稀疏输入；下游可使用单影像或影像与 OSM 联合编码。",
+    "contribution": "实验同时覆盖常规解译与城市功能等地理任务，显示空间关联是连接语义地图结构和卫星表示的重要机制，也提升了模型对复杂地理情境的适应性。"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2410.06234",
+  "basis": "abstract",
+  "en": {
+    "question": "How can a vision-language assistant reason over changes across EO image sequences instead of treating every observation independently?",
+    "method": "TEOChat trains on instructions spanning single-image and temporal tasks, including building damage, semantic change, and temporal scene classification. The shared conversational model learns to combine spatial evidence with relationships between observation times.",
+    "contribution": "The authors report broad temporal-task improvements and useful zero-shot transfer while retaining strong single-image capabilities, showing that temporal instruction learning can extend EO assistants beyond static-image understanding."
+  },
+  "zh": {
+    "question": "视觉语言助手怎样理解 EO 影像序列中的变化，而不是独立处理每一次观测？",
+    "method": "TEOChat 联合使用单影像和时序指令训练，覆盖建筑损毁、语义变化及时间场景分类，让同一对话模型结合空间证据与不同时刻的对应关系。",
+    "contribution": "作者报告了广泛的时序任务提升和 zero-shot 迁移，同时保留较强单影像能力，说明时序 instruction learning 能够把 EO 助手扩展到静态理解之外。"
+  }
+}

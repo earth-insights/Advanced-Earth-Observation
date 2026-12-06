@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2403.17886",
+  "basis": "abstract",
+  "en": {
+    "question": "Can compressed neural embeddings replace raw Earth observation imagery for multiple downstream tasks while reducing data-transfer costs?",
+    "method": "Neural Embedding Compression adapts a small portion of a pretrained foundation model and learns a compression mechanism balancing bit rate against task utility. Evaluation covers scene classification and semantic segmentation.",
+    "contribution": "The reported results retain useful predictive accuracy at substantially lower data volumes than conventional raw-image compression, making embedding delivery an alternative for storage- and bandwidth-constrained Earth observation workflows."
+  },
+  "zh": {
+    "question": "压缩后的神经 Embedding 能否代替原始影像，支持多任务并降低传输成本？",
+    "method": "Neural Embedding Compression 仅适配 Foundation Model 的少量参数，学习兼顾码率与任务效用的压缩机制，并在场景分类和语义分割中评估。",
+    "contribution": "结果表明，相较传统原图压缩，较低数据量仍能保留实用预测精度，为存储或带宽受限的地球观测流程提供替代的数据交付形式。"
+  }
+}

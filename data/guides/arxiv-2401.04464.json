@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2401.04464",
+  "basis": "abstract",
+  "en": {
+    "question": "How can Earth observation foundation models be compared fairly when labeled examples are scarce?",
+    "method": "PhilEO Bench introduces a common testbed together with a Sentinel-2 dataset supporting building-density estimation, road segmentation, and land-cover classification. The experiments compare foundation models such as Prithvi and SatMAE under different labeled-sample budgets and examine their convergence behavior.",
+    "contribution": "The framework shifts attention from isolated model results to a consistent evaluation setting for studying transfer effectiveness and annotation efficiency across several Earth observation tasks."
+  },
+  "zh": {
+    "question": "在标注稀缺的地球观测场景中，怎样公平比较不同 Foundation Models 的迁移能力和样本效率？",
+    "method": "PhilEO Bench 建立统一测试框架及 Sentinel-2 数据集，覆盖建筑密度估计、道路分割和土地覆盖分类，并在不同标注样本预算下比较 Prithvi、SatMAE 等模型及其收敛表现。",
+    "contribution": "该工作把分散的模型结果放到一致的评价环境中，为分析遥感 Foundation Models 的下游适配效果与标注需求提供了可复用基础。"
+  }
+}

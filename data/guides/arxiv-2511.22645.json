@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2511.22645",
+  "basis": "abstract",
+  "en": {
+    "question": "Can geospatial reasoning emerge without manually curated chain-of-thought demonstrations?",
+    "method": "GeoZero first acquires geospatial knowledge through supervised fine-tuning on GeoZero-Instruct, then trains on GeoZero-Hard with reinforcement learning. Answer-Anchored GRPO regularizes reasoning using the model’s own answers, seeking accurate yet diverse reasoning paths.",
+    "contribution": "Results across remote sensing vision-language benchmarks support learning reasoning without predefined CoT supervision, separating initial domain knowledge acquisition from the later incentive to explore deeper reasoning."
+  },
+  "zh": {
+    "question": "地理空间推理能否在没有人工整理 chain-of-thought 示范的条件下形成？",
+    "method": "GeoZero 先以 GeoZero-Instruct 进行监督微调获取领域知识，再在 GeoZero-Hard 上进行 reinforcement learning；Answer-Anchored GRPO 以模型自身答案约束推理，鼓励准确且多样的思考路径。",
+    "contribution": "多个遥感视觉语言 benchmark 的结果支持无需预设 CoT 监督的训练方式，并展示先学习领域知识、再激励深层推理的阶段分工。"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2603.27645",
+  "basis": "abstract",
+  "en": {
+    "question": "What limits open-vocabulary change detection: finding changed regions or assigning their fine-grained land-cover categories?",
+    "method": "OpenDPR separates class-agnostic proposal generation from category identification. It uses Diffusion-generated category prototypes for visual-space retrieval instead of relying only on image-text matching. An optional weakly supervised S2C module adapts spatial foundation-model features to change localization.",
+    "contribution": "Across four benchmarks, the authors report gains for training-free and weakly supervised variants, highlighting semantic identification as a major bottleneck and prototype retrieval as a remedy."
+  },
+  "zh": {
+    "question": "open-vocabulary 变化检测的主要困难，是找到变化区域，还是识别其细粒度地物类别？",
+    "method": "OpenDPR 将类别无关变化 proposal 与类别识别分离，离线利用 Diffusion 生成类别原型，推理时在视觉空间检索；可选的弱监督 S2C 模块进一步将空间 foundation-model 特征适配为变化定位能力。",
+    "contribution": "作者在四个 benchmark 上报告两种监督设置均有改善，指出类别识别是重要瓶颈，并以视觉原型检索补充图文匹配的不足。"
+  }
+}

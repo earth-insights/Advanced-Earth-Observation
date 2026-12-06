@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2303.06682",
+  "basis": "abstract",
+  "en": {
+    "question": "Can Diffusion restore hyperspectral images without external training data and remain robust across different image distributions?",
+    "method": "DDS2M learns a variational spatial-spectral module during reverse Diffusion using only the degraded target image. A variational-inference objective fits untrained spatial and spectral networks to a posterior distribution that guides transitions in the sampling chain.",
+    "contribution": "Experiments on denoising, completion, and super-resolution report strong restoration and noise robustness, presenting image-specific self-supervision as a way to avoid dependence on large, distribution-matched training sets."
+  },
+  "zh": {
+    "question": "仅依赖待修复的退化影像，Diffusion 能否完成高光谱恢复并适应不同数据分布？",
+    "method": "DDS2M 在 reverse Diffusion 过程中学习 variational spatial-spectral module，以退化影像为唯一数据，通过变分推断目标让未训练的空间和光谱网络估计 posterior，并引导采样链转移。",
+    "contribution": "作者在去噪、补全及超分辨率上报告了较强恢复与抗噪表现，说明逐图自监督可以减少对大规模、分布匹配训练数据的依赖。"
+  }
+}

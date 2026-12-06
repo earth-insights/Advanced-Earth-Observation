@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2412.02732",
+  "basis": "abstract",
+  "en": {
+    "question": "How can a temporal geospatial foundation model become more useful across regions, resolutions and practical Earth observation tasks?",
+    "method": "Prithvi-EO-2.0 trains on global Harmonized Landsat–Sentinel time series and incorporates time and location embeddings. Development includes feedback from application experts, alongside benchmarking on GEO-Bench and tasks outside the pretraining resolution.",
+    "contribution": "The reported improvements over its predecessor and other models support broader transfer, while the open release enables adaptation to disaster response, land mapping and ecosystem monitoring."
+  },
+  "zh": {
+    "question": "时序地理空间 Foundation Model 如何扩展到更多地区、分辨率和实际应用？",
+    "method": "Prithvi-EO-2.0 利用全球 Landsat–Sentinel 协调时序数据，引入时间与位置 Embedding，并结合领域专家反馈进行模型和数据设计，同时开展跨任务、跨分辨率评测。",
+    "contribution": "作者报告其相较前代及其他模型的改进，开放发布也方便灾害响应、地表制图与生态监测等场景进一步适配。"
+  }
+}

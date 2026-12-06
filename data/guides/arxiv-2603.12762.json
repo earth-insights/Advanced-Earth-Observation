@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2603.12762",
+  "basis": "abstract",
+  "en": {
+    "question": "How can Earth observation models learn temporal dynamics from multimodal sequences with variable lengths?",
+    "method": "TerraFlow uses temporal training objectives that preserve sequence information across space, time, and sensor modalities. The approach is designed to accommodate variable-length observations and is evaluated on temporal GEO-Bench-2 tasks and natural-disaster risk prediction.",
+    "contribution": "The authors report stronger temporal-task performance than their compared foundation models and initial progress on risk-map prediction. The work emphasizes sequence-aware pretraining as a necessary capability for dynamic applications that static-image representations may not reliably support."
+  },
+  "zh": {
+    "question": "地球观测模型如何从长度不一的多模态序列中学习时间动态？",
+    "method": "TerraFlow 通过时序训练目标联合建模空间、时间和传感器模态，适应实际观测中常见的变长输入，并在 GEO-Bench-2 时序任务及自然灾害风险预测中进行测试。",
+    "contribution": "作者报告时序任务表现优于所比较的 foundation models，并在风险图预测上取得初步进展。研究强调序列感知预训练对动态应用的价值，而不是直接假设静态影像表征可以可靠完成时序预测。"
+  }
+}

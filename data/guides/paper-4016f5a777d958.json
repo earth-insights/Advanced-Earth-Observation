@@ -1,0 +1,15 @@
+{
+  "id": "paper-4016f5a777d958",
+  "basis": "abstract",
+  "en": {
+    "question": "Can generative self-supervision produce a remote sensing backbone that transfers across several dense and recognition tasks?",
+    "method": "RingMo pairs a large global satellite-and-aerial image corpus with masked image modeling designed for small, dense targets. Reconstruction-based pretraining avoids depending solely on contrastive pair selection and augmentation choices.",
+    "contribution": "Evaluations across multiple datasets and task types report strong transfer, positioning in-domain generative learning as a practical route to shared remote sensing features instead of separate task-specific initialization."
+  },
+  "zh": {
+    "question": "生成式自监督能否训练出跨密集预测与识别任务迁移的遥感 backbone？",
+    "method": "RingMo 将全球卫星及航空影像语料与面向密集微小目标的 masked image modeling 结合，探索通过重建学习通用遥感特征。",
+    "contribution": "多个数据集和任务报告较强迁移表现，为共享领域初始化提供路径；研究也将生成式学习作为对比预训练之外的选择，减少对正负样本和增强配置的依赖。"
+  },
+  "editorialAbstract": "RingMo explores masked image modeling as a remote sensing foundation-model strategy. A large satellite and aerial corpus supports generative pretraining tailored to dense small objects, with downstream evaluations demonstrating transferable representations across several recognition and dense prediction tasks."
+}

@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2611.34240",
+  "basis": "abstract",
+  "en": {
+    "question": "Do temporal foundation-model benchmarks measure learned representations or mainly differences in the temporal information supplied to models?",
+    "method": "Analemma assembles six Sentinel-2 time-series datasets with fuller bands and seasonal coverage, and applies one frozen-encoder protocol across label ratios and random seeds. It includes non-pretrained temporal baselines and tests evaluation decisions left unspecified in earlier work.",
+    "contribution": "The results highlight strong temporal-input effects and sizeable protocol sensitivity, urging caution when small leaderboard gaps are interpreted as representation-learning progress."
+  },
+  "zh": {
+    "question": "时序 Foundation Model 的评测优势，究竟来自预训练表征，还是输入时序信息的差异？",
+    "method": "Analemma 整合六个 Sentinel-2 时序数据集，补齐波段、季节序列和相关元信息，以统一冻结编码器协议比较不同标注比例，并加入未预训练的时序基线。",
+    "contribution": "结果显示时序输入与未明确说明的评测选择都能显著改变成绩，提醒读者谨慎解读较小的排行榜差距。"
+  }
+}

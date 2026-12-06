@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2411.19325",
+  "basis": "abstract",
+  "en": {
+    "question": "Do general-purpose VLMs understand the small objects, spatial relationships, and temporal changes that make geospatial imagery distinctive?",
+    "method": "GEOBench-VLM assembles more than ten thousand manually verified instructions covering scene understanding, counting, localization, fine-grained categorization, segmentation, and temporal analysis. It tests leading VLMs under varied scales, object types, and visual conditions.",
+    "contribution": "Results reveal substantial remaining difficulty: the strongest evaluated model reaches 41.7% multiple-choice accuracy. The benchmark provides a domain-specific reference for measuring progress beyond generic visual-language evaluations."
+  },
+  "zh": {
+    "question": "通用 VLM 能否理解地理空间影像中特有的小目标、空间关系与时序变化？",
+    "method": "GEOBench-VLM 汇集一万余条人工核验指令，涵盖场景理解、计数、定位、细粒度分类、分割和时序分析，在不同尺度、物体类型及视觉条件下测试主流 VLM。",
+    "contribution": "结果显示这些任务仍具挑战，表现最好的受测模型选择题准确率为 41.7%。该基准为衡量领域能力提供了超出通用视觉语言评估的参照。"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2604.08704",
+  "basis": "abstract",
+  "en": {
+    "question": "How can remote sensing systems count object categories that were absent from training without repeated annotation and retraining?",
+    "method": "RS-OVC introduces open-vocabulary counting for remote sensing and aerial imagery. Its model accepts textual conditioning, visual conditioning, or both to specify the object category, replacing the fixed category inventory used by conventional counting systems.",
+    "contribution": "The paper reports accurate counting of unseen classes under these prompts, establishing a task setting for dynamic monitoring applications where the objects of interest can change after deployment and costly category-specific adaptation is undesirable."
+  },
+  "zh": {
+    "question": "遥感系统如何在无需反复标注和重训的情况下，对训练中未出现的目标类别计数？",
+    "method": "RS-OVC 将 open-vocabulary 计数引入遥感及航空影像，允许用户通过文本、视觉示例或二者结合指定目标，替代传统计数系统固定的类别清单。",
+    "contribution": "论文报告了基于这些条件对未见类别进行准确计数的能力，为部署后监测目标不断变化、难以承担逐类别适配成本的实际应用建立了新的任务设置。"
+  }
+}

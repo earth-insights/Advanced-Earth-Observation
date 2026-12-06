@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2412.20742",
+  "basis": "abstract",
+  "en": {
+    "question": "Can one vision-language system interpret single remote sensing images, temporal pairs, and videos without separate task pipelines?",
+    "method": "UniRS represents these inputs through a shared visual interface, adds a change extraction module for paired observations, and augments prompts with clues supplied by a general VLM. Mixed-task fine-tuning encourages knowledge sharing.",
+    "contribution": "Experiments connect the same framework to visual question answering, change captioning, and video scene classification, demonstrating the usefulness of unified temporal and semantic modeling."
+  },
+  "zh": {
+    "question": "同一个 VLM 能否同时理解单幅遥感图像、双时相影像和视频，并共享不同任务的知识？",
+    "method": "UniRS 采用统一视觉表示接收多种输入，为双时相任务加入变化提取模块，并利用通用 VLM 提供的线索增强 prompt；随后在混合任务数据上联合微调。",
+    "contribution": "实验覆盖视觉问答、变化描述与视频场景分类，展示统一时序分析框架的适用性，也说明专门的变化特征与任务共享可以相互配合。"
+  }
+}

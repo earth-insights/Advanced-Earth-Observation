@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2406.08079",
+  "basis": "abstract",
+  "en": {
+    "question": "How can one remote sensing model jointly learn spatial, temporal, and spectral information from heterogeneous observations?",
+    "method": "A²-MAE builds a structured dataset of geographically matched but heterogeneous observations. Anchor-aware masking adapts to a selected image’s metadata, while geographic encoding supplies location-related spatial patterns during masked reconstruction.",
+    "contribution": "The method improves reported classification, segmentation, and change detection transfer. Its central contribution is a unified pretraining design that uses complementary observations and geographic context, rather than training separate models for each dimension or sensor configuration."
+  },
+  "zh": {
+    "question": "单个遥感模型如何联合学习异构观测中的空间、时间与光谱信息？",
+    "method": "A²-MAE 构建地理位置对应、影像来源多样的结构化数据集，以 anchor-aware masking 根据锚点影像元信息动态调整遮挡，并通过地理编码在重建中引入位置相关空间模式。",
+    "contribution": "分类、分割和变化检测实验报告了迁移改善。核心贡献是用统一预训练机制整合互补观测与地理上下文，而非分别为每种维度或传感器配置训练独立模型。"
+  }
+}

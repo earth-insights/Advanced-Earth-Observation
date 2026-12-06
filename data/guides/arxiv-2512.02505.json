@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2512.02505",
+  "basis": "abstract",
+  "en": {
+    "question": "Could geospatial vision-language generation benefit from producing scene elements together rather than forcing them into a sequential narrative?",
+    "method": "GeoDiT replaces the usual autoregressive generation paradigm with a Diffusion-based vision-language model. It treats output construction as parallel, coarse-to-fine refinement so that multiple semantic elements can be resolved jointly within a coherent representation.",
+    "contribution": "The authors report advantages on captioning, visual grounding, and multi-object detection, arguing that parallel refinement better matches tasks requiring structured, object-centered geospatial outputs."
+  },
+  "zh": {
+    "question": "遥感场景中的语义要素彼此关联，能否通过并行生成提升结构化视觉语言输出的一致性？",
+    "method": "GeoDiT 采用 Diffusion-based VLM，将生成过程改为由粗到细的并行细化，同时处理多个语义要素，而不是逐 token 组织顺序叙述。",
+    "contribution": "作者在 captioning、visual grounding 和多目标检测上报告了性能优势，认为这一生成范式更适合需要结构化、以目标为中心输出的地理空间理解任务。"
+  }
+}

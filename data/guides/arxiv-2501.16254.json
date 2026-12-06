@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2501.16254",
+  "basis": "abstract",
+  "en": {
+    "question": "Can specialized agents scale remote sensing workflows more effectively than one monolithic language-model agent?",
+    "method": "GeoLLM-Squad separates orchestration from domain task solving and delegates operations to specialized sub-agents. Built with AutoGen and GeoLLM-Engine, its modular structure supports applications ranging from urban monitoring to forestry, climate and agriculture.",
+    "contribution": "The reported improvement in agentic correctness as tasks become more complex supports modular delegation as a useful organizational choice for geospatial copilot systems."
+  },
+  "zh": {
+    "question": "面对复杂遥感流程，专门化多 Agent 是否比单一大模型更易扩展？",
+    "method": "GeoLLM-Squad 将流程编排与领域任务求解分开，把具体操作交给专门子 Agent；其基于 AutoGen 和 GeoLLM-Engine 的模块化结构覆盖城市、森林、气候与农业应用。",
+    "contribution": "复杂任务中的正确性改进支持模块化委派的价值，为设计地理空间 Copilot 提供不同于单体 Agent 的组织方式。"
+  }
+}

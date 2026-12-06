@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2612.03257",
+  "basis": "abstract",
+  "en": {
+    "question": "How can a shared Earth observation encoder preserve sensor-specific behavior across heterogeneous spatial and temporal resolutions?",
+    "method": "HeteroMix uses physical observation metadata to condition tokenization and mixture-of-experts routing. It learns by multimodal masked reconstruction on HeteroST-100M, which aligns data from several sources and resolution levels.",
+    "contribution": "PANGAEA evaluations report effective transfer, including unseen sensor configurations, with reduced resource requirements relative to larger alternatives, supporting metadata-aware rather than purely appearance-based adaptation."
+  },
+  "zh": {
+    "question": "共享地球观测编码器如何适应异构时空分辨率，同时保留传感器特性？",
+    "method": "HeteroMix 用物理观测元数据调节 token 化与 MoE 路由，在多源、多分辨率对齐的 HeteroST-100M 上进行多模态遮蔽重建。",
+    "contribution": "PANGAEA 评测报告了对未见传感器配置的迁移能力及较低资源需求，支持让适配显式依赖观测描述，而不只依赖图像外观。"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2212.14532",
+  "basis": "abstract",
+  "en": {
+    "question": "How can masked pretraining preserve the physical scale information that ordinary image augmentation tends to overlook?",
+    "method": "Scale-MAE sets ViT positional encoding according to the ground area represented by an image rather than pixel resolution alone. A bandpass reconstruction decoder then predicts low- and high-frequency image content at different scales.",
+    "contribution": "The reported gains in nearest-neighbor classification and building-segmentation transfer support explicitly scale-aware representations. The design is useful for remote sensing applications where similar pixel patterns can represent different physical structures depending on ground sampling scale."
+  },
+  "zh": {
+    "question": "掩膜预训练如何保留常规图像增强容易忽略的实际地面尺度信息？",
+    "method": "Scale-MAE 根据影像所覆盖的地表范围设置 ViT 位置编码，而不只依赖像素分辨率，再通过带通重建解码器预测不同尺度下的低频与高频图像内容。",
+    "contribution": "近邻分类和建筑分割迁移实验支持显式尺度感知表征的价值。对于相似像素纹理可能代表不同实际地物的遥感场景，这种设计有助于将模型特征与物理尺度联系起来。"
+  }
+}

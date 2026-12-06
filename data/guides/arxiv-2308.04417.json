@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2308.04417",
+  "basis": "abstract",
+  "en": {
+    "question": "How can Diffusion models remove clouds from optical satellite images while preserving observed colors and keeping computation manageable?",
+    "method": "DiffCR uses conditional guided Diffusion with a decoupled encoder for extracting appearance features. An efficient time-and-condition fusion block models the relationship between the cloudy input and the desired clear image within a convolutional restoration architecture.",
+    "contribution": "Experiments on two benchmarks report leading reconstruction metrics with much lower parameter and computational costs than the compared best methods, demonstrating efficient conditional generation for a practical remote sensing preprocessing problem."
+  },
+  "zh": {
+    "question": "Diffusion 模型如何在保留观测颜色、控制计算成本的同时，去除光学卫星影像中的云？",
+    "method": "DiffCR 采用条件引导 Diffusion，通过解耦编码器提取外观特征，并用高效时间与条件融合模块建模含云输入和清晰目标之间的对应关系，构成卷积式恢复架构。",
+    "contribution": "两个基准上的实验报告了领先重建指标，参数与计算量明显低于对照最优方法，展示了条件生成解决实际遥感预处理问题的效率。"
+  }
+}

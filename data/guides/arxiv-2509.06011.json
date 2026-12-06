@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2509.06011",
+  "basis": "abstract",
+  "en": {
+    "question": "How can open-vocabulary object detection adapt from ground-level images to challenging UAV viewpoints?",
+    "method": "The work builds UAVDE-2M and UAVCAP-15K with a refined labeling engine that addresses redundant, inconsistent, and ambiguous annotations. Its lightweight CAGE module combines cross-attention, adaptive gating, and global FiLM modulation inside YOLO-World-v2 to improve text-vision alignment.",
+    "contribution": "The authors report better zero-shot detection and computational efficiency, together with cross-domain evaluation and UAV deployment results, pairing improved training resources with a practical fusion design."
+  },
+  "zh": {
+    "question": "如何缓解地面图像与 UAV 视角的差异，让 open-vocabulary 目标检测更可靠？",
+    "method": "研究以改进标注引擎处理冗余、不一致和歧义，构建 UAVDE-2M 与 UAVCAP-15K；同时在 YOLO-World-v2 中加入轻量 CAGE，用 cross-attention、自适应门控及全局 FiLM 调制强化文本视觉对齐。",
+    "contribution": "作者报告 zero-shot 检测与计算效率提升，并进行跨域测试和 UAV 部署，体现了数据资源与轻量融合设计的互补价值。"
+  }
+}

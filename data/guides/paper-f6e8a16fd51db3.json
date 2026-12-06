@@ -1,0 +1,14 @@
+{
+  "id": "paper-f6e8a16fd51db3",
+  "basis": "abstract",
+  "en": {
+    "question": "How do the scale and domain of self-supervised pretraining affect remote sensing scene classification?",
+    "method": "The study analyzes contrastive multiview learning across different pretraining datasets and image quantities, then extends the approach from ordinary imagery to multispectral observations. Classification provides the downstream comparison.",
+    "contribution": "Results favor remote sensing-specific unlabeled pretraining over supervised natural-image initialization in the tested settings, with further gains from spectral information, connecting data selection to transferable scene representations."
+  },
+  "zh": {
+    "question": "自监督预训练的数据规模与领域，会如何影响遥感场景分类？",
+    "method": "研究比较不同数量和来源影像上的 contrastive multiview 学习，再把流程从常规图像扩展到多光谱观测，并通过下游分类检验表示质量。",
+    "contribution": "所测条件下，遥感无标注预训练优于自然图像监督初始化，额外光谱信息进一步带来收益，说明选择领域匹配的数据与输入通道，是建立可迁移场景表示的重要因素。"
+  }
+}

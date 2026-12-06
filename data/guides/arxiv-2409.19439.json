@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2409.19439",
+  "basis": "abstract",
+  "en": {
+    "question": "Can paired ground-level and aerial views improve recognition of species even when one view is unavailable downstream?",
+    "method": "CRISP uses contrastive pretraining to align ground photographs with remote sensing observations of the natural world. The accompanying Nature Multi-View dataset links millions of such pairs across thousands of plant taxa in California.",
+    "contribution": "The study reports improved fine-grained species classification from this multi-view training. It demonstrates that aerial environmental context can strengthen representations of organisms observed at ground level, without requiring every view to be present at the point of prediction."
+  },
+  "zh": {
+    "question": "地面照片与航拍观测的配对学习，能否在下游缺少某一视角时仍改善物种识别？",
+    "method": "CRISP 用对比预训练关联自然环境中的地面图像与遥感观测，并构建 Nature Multi-View，覆盖加利福尼亚大量植物类群的数百万组跨视角配对。",
+    "contribution": "研究报告细粒度物种分类得到改善，说明航拍提供的环境上下文可以增强地面生物图像表征。多视角信息主要用于训练，而不要求每次预测都同时具备全部视角。"
+  }
+}

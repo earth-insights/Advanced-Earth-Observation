@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2501.16222",
+  "basis": "abstract",
+  "en": {
+    "question": "Can CLIP support hyperspectral land-cover classification without manually labeled training pixels?",
+    "method": "SPECIAL first interpolates hyperspectral observations into RGB bands and uses CLIP to produce confidence-scored pseudo-labels. Multiscale prediction fusion improves those labels, after which spectral information and noisy-label refinement are used to train a more accurate hyperspectral classifier.",
+    "contribution": "The authors report advantages on three zero-shot hyperspectral benchmarks, demonstrating a two-stage route from generic image-language semantics to domain-specific spectral classification without manual annotations."
+  },
+  "zh": {
+    "question": "没有人工像素标签时，CLIP 能否支持高光谱地物分类？",
+    "method": "SPECIAL 首先将高光谱观测插值为 RGB 波段，用 CLIP 生成带置信度的伪标签，再融合多尺度预测改善标签质量；随后引入光谱信息及噪声标签细化，训练高光谱分类器。",
+    "contribution": "作者在三个 zero-shot 高光谱 benchmark 上报告了优势，展示了从通用图文语义出发、结合光谱特征进行两阶段学习的无人工标注分类路径。"
+  }
+}

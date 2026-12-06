@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2510.03858",
+  "basis": "abstract",
+  "en": {
+    "question": "How can open-vocabulary knowledge learned from ground-level images transfer to aerial object detection?",
+    "method": "The framework aligns aerial and ground-view embeddings through contrastive image-to-image learning and connects aerial instances with text through multi-instance vocabulary associations. Structured alignment addresses viewpoint, domain, and scale differences.",
+    "contribution": "Experiments on several aerial benchmarks report gains in zero-shot detection, supporting the reuse of abundant ground-view image-text pretraining for category-flexible recognition from overhead imagery."
+  },
+  "zh": {
+    "question": "从地面图像学到的 open-vocabulary 知识，如何迁移到航拍目标检测？",
+    "method": "该框架通过对比式 image-to-image 学习对齐航拍与地面视角 Embedding，并以 multi-instance vocabulary association 建立航拍实例与文本的联系，针对视角、领域和尺度差异进行结构化适配。",
+    "contribution": "多个航拍检测数据集的 zero-shot 实验报告提升，检验利用丰富地面图文预训练实现俯视图像灵活类别识别的可行性。"
+  }
+}

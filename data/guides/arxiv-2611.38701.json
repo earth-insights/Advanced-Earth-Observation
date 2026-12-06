@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2611.38701",
+  "basis": "abstract",
+  "en": {
+    "question": "Can multimodal feedback correct target masks before appearance differences are interpreted as real land-cover changes?",
+    "method": "LookBackOVCD asks an MLLM to review initial predictions using whole images and local regions. Feedback adjusts semantic responses and segmentation prompts, while a shared evidence pool reuses observations before the revised predictions are compared across dates.",
+    "contribution": "Building and multiclass evaluations report gains in training-free change detection, showing the value of checking object identity, context, and mask coverage before temporal comparison."
+  },
+  "zh": {
+    "question": "在判断土地覆盖变化之前，多模态反馈能否先纠正错误目标与 mask 覆盖？",
+    "method": "LookBackOVCD 让 MLLM 结合整图和局部区域复核初始预测，根据反馈修正语义响应及分割 prompt，并以共享证据池复用观察结果，最后比较更新后的双时相预测。",
+    "contribution": "建筑和多类别实验报告 training-free 变化检测改善，说明时间比较前检查属性、上下文与覆盖范围，有助于减少基础预测错误向变化图传播。"
+  }
+}

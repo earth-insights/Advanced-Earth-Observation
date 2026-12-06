@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2611.38211",
+  "basis": "abstract",
+  "en": {
+    "question": "How can layout-conditioned generation preserve the shapes and orientations of small remote sensing objects that occupy very few latent tokens?",
+    "method": "GeoGrain encodes local geometry from oriented bounding boxes and expands image-token cells overlapping objects while leaving background cells coarse. Geometry-aware layout tokens are aligned with this mixed-resolution image grid.",
+    "contribution": "Experiments on SODA-A and AI-TOD-R report strong layout fidelity and image quality, with object-detection assessments approaching real-image results. Generated-data augmentation also improves downstream detection beyond augmentation from compared generators."
+  },
+  "zh": {
+    "question": "布局条件生成如何保留遥感小目标的形状与方向，避免其仅由少量潜在 token 表达？",
+    "method": "GeoGrain 从旋转边界框编码局部几何，并细分与目标重叠的图像 token 单元，背景仍保持粗粒度，再使几何布局 token 与混合分辨率图像网格对应。",
+    "contribution": "SODA-A 和 AI-TOD-R 上报告了较高布局保真度及生成质量，检测评估接近真实影像；合成数据增强也比对照生成器更有效地改善下游检测。"
+  }
+}

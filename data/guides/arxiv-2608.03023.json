@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2608.03023",
+  "basis": "abstract",
+  "en": {
+    "question": "Can a standalone DINOv3 backbone support training-free open-vocabulary segmentation of large and densely populated remote sensing images?",
+    "method": "DinoSplat-OV uses DINO.txt image-text alignment, text-aware Laplacian propagation to denoise patch predictions, and Gaussian Splatting Upsampling for RGB-guided pixel reconstruction with test-time optimization. A global-anchor sliding-window strategy extends processing to large imagery.",
+    "contribution": "Experiments on UDD5, DOTA, and LoveDA report competitive or superior performance against existing training-free methods, demonstrating an alternative backbone route that requires neither fine-tuning nor additional pretraining."
+  },
+  "zh": {
+    "question": "独立 DINOv3 骨干能否在无需训练的情况下，对大幅密集遥感影像进行 open-vocabulary 分割？",
+    "method": "DinoSplat-OV 利用 DINO.txt 图文对齐，通过文本感知 Laplacian 传播去除 patch 预测噪声，再以 RGB 引导的 Gaussian Splatting 上采样和测试时优化重建像素特征，并采用全局锚点滑窗处理大图。",
+    "contribution": "UDD5、DOTA 和 LoveDA 上的实验达到有竞争力或更优的表现，为无需微调或额外预训练的分割提供另一条骨干选择路径。"
+  }
+}

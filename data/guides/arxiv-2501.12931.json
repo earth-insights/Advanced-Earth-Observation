@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2501.12931",
+  "basis": "abstract",
+  "en": {
+    "question": "How can users request change detection for categories outside a predefined training vocabulary?",
+    "method": "DynamicEarth introduces two training-free foundation-model compositions: discover changes before classifying them, or identify requested targets before comparing their temporal states. Different combinations of segmentation, representation, and grounding models instantiate these alternatives.",
+    "contribution": "Evaluations across five benchmarks report generalization across change categories, while the released codebase establishes a practical starting point for open-vocabulary change detection and for comparing the order of semantic and temporal reasoning."
+  },
+  "zh": {
+    "question": "用户如何对预定义训练类别之外的目标提出变化检测请求？",
+    "method": "DynamicEarth 提出两种 training-free foundation model 组合：先发现潜在变化再分类，或先识别感兴趣目标再比较其状态，并以不同分割、表示和定位模型实现这些流程。",
+    "contribution": "五个 benchmark 的实验评估跨类别泛化，配套代码库为 open-vocabulary change detection 提供起点，也便于研究语义识别与时间比较的先后顺序。"
+  }
+}

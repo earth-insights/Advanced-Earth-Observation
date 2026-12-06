@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2503.08722",
+  "basis": "abstract",
+  "en": {
+    "question": "How can more diverse remote sensing image-language data improve zero-shot transfer and support finer localization?",
+    "method": "The study builds one caption dataset from map landmarks and Gemini descriptions, and another from filtered web image-alt-text pairs. These support MaMMUT pretraining; a further localization direction iteratively derives region pseudo-labels from attention maps using a smoothing-oriented pooling operation.",
+    "contribution": "Reported retrieval results support the value of complementary data sources, while the region-labeling work explores transferring image-level alignment into spatially grounded representations."
+  },
+  "zh": {
+    "question": "更丰富的遥感图文数据怎样提升 zero-shot 泛化，并把图像级语言知识转向局部定位？",
+    "method": "研究结合地图地标与 Gemini 生成 caption，以及筛选后的网页图像 alt-text，构建两类数据用于 MaMMUT 预训练；另探索利用平滑 Attention pooling 迭代产生区域伪标签。",
+    "contribution": "检索结果支持互补数据来源的价值，而区域标注方向尝试把图像级对齐知识转化为空间 Grounding，为精细定位提供进一步的研究路径。"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2311.00566",
+  "basis": "abstract",
+  "en": {
+    "question": "Can one pretraining framework learn strong optical, SAR, and fused representations while retaining spatial detail?",
+    "method": "CROMA separately encodes masked optical and SAR observations, aligns them through cross-modal contrastive learning, and fuses them for masked reconstruction. Spatially biased self- and cross-attention use 2D-ALiBi and X-ALiBi to accommodate larger images.",
+    "contribution": "The complementary objectives improve reported classification, clustering, and segmentation results. Its optionally multimodal outputs make the model useful when downstream applications have one sensor or several, while the spatial encoding supports extrapolation beyond training image sizes."
+  },
+  "zh": {
+    "question": "同一预训练框架能否兼顾光学、SAR 与融合表征，并保留空间细节？",
+    "method": "CROMA 分别编码被遮挡的光学和 SAR 观测，通过跨模态对比学习对齐，再融合特征执行掩膜重建；2D-ALiBi 和 X-ALiBi 为 self-attention 与 cross-attention 加入空间偏置。",
+    "contribution": "互补训练目标改善了所报告的分类、聚类与分割表现。模型可输出单模态或多模态表征，适应下游传感器可用性变化，空间编码也支持处理大于训练尺寸的影像。"
+  }
+}

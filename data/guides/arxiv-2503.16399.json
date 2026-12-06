@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2503.16399",
+  "basis": "abstract",
+  "en": {
+    "question": "Can historical satellite imagery improve real-time 3D occupancy prediction where street-view cameras face occlusion or distant regions?",
+    "method": "SA-Occ integrates satellite and vehicle observations using GPS and IMU. Dynamic-decoupling fusion handles asynchronous moving content, 3D-projection guidance extracts useful depth-related satellite features, and uniform sampling alignment reconciles sampling densities across views.",
+    "contribution": "The authors report occupancy gains on Occ3D-nuScenes with modest added latency, demonstrating how readily available overhead context can complement vehicle-centered perception despite temporal and geometric differences."
+  },
+  "zh": {
+    "question": "历史卫星影像能否帮助实时三维 occupancy 预测，补充街景相机的遮挡与远距离盲区？",
+    "method": "SA-Occ 利用 GPS 和 IMU 连接卫星与车辆观测，以动态解耦融合处理异步动态内容，通过三维投影引导增强卫星特征，并统一两类视角的采样密度。",
+    "contribution": "作者在 Occ3D-nuScenes 上报告预测改善且额外时延较小，说明即便存在时间和几何差异，易获取的俯视背景仍能补充以车辆为中心的环境感知。"
+  }
+}

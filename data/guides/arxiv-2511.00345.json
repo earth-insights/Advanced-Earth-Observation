@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2511.00345",
+  "basis": "abstract",
+  "en": {
+    "question": "How can structured map edits produce realistic satellite scenes and controlled before-after imagery?",
+    "method": "OSMGen generates images directly from OpenStreetMap JSON, using vector geometry, semantic tags, location, and time rather than only raster maps. Edits to these structured inputs alter targeted scene elements while preserving the surrounding visual context.",
+    "contribution": "The framework produces paired structured data and images for static and changed states, supporting synthetic supervision for scarce or imbalanced urban features and visual previews of planning interventions, while motivating future image-to-map update loops."
+  },
+  "zh": {
+    "question": "如何通过结构化地图编辑，生成真实卫星场景及受控的变化前后影像？",
+    "method": "OSMGen 直接读取 OpenStreetMap JSON，利用矢量几何、语义标签、位置和时间，而非仅依赖栅格地图；对结构输入的编辑改变指定场景元素，同时保留周围视觉内容。",
+    "contribution": "框架输出静态和变化状态的结构数据与影像配对，可用于缓解城市特征样本稀缺和不平衡，并预览规划干预，为后续影像驱动地图更新奠定基础。"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "id": "paper-70c3df04497c5e",
+  "basis": "abstract",
+  "en": {
+    "question": "How can uncurated observations across seasons support remote sensing representations better suited than ImageNet initialization?",
+    "method": "SeCo combines a procedure for gathering multitemporal imagery at many locations with contrastive learning that exploits temporal and positional invariance. The pipeline turns routinely collected observations into in-domain pretraining data.",
+    "contribution": "Multiple downstream evaluations report gains over ImageNet transfer and self-supervised baselines, establishing a reusable approach to learning from unlabeled satellite archives."
+  },
+  "zh": {
+    "question": "跨季节、未经精细筛选的观测，能否学到比 ImageNet 初始化更适合遥感的表示？",
+    "method": "SeCo 将多地点、多时相影像收集流程与对比学习结合，利用时间和位置不变性，把常规观测转化为领域内预训练资源。",
+    "contribution": "多个下游任务报告优于 ImageNet 迁移及自监督 baseline 的结果，为利用大量无标注卫星档案建立可复用流程，缓解自然图像与遥感之间的领域差异。"
+  },
+  "editorialAbstract": "Seasonal Contrast couples multitemporal satellite data collection with self-supervised representation learning. By using observations from different dates and locations, the approach learns remote sensing features that transfer effectively across downstream tasks, reducing dependence on labeled natural-image pretraining."
+}

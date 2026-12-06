@@ -1,0 +1,15 @@
+{
+  "id": "paper-15b1a88c2f59c7",
+  "basis": "abstract",
+  "en": {
+    "question": "Can more informative image captions improve remote sensing CLIP training without continually increasing the number of training pairs?",
+    "method": "The study uses grounding MLLMs with an Annotation-to-Instruction module that converts detection, segmentation, and classification annotations into suitable inputs. Refined caption-generation rules and additional datasets produce RSM-ITD, containing approximately 480,000 image-text pairs.",
+    "contribution": "Reported experiments show stronger zero-shot classification, retrieval, and semantic localization than compared methods despite the smaller corpus, highlighting caption quality and dataset diversity as useful levers for efficient vision-language pretraining."
+  },
+  "zh": {
+    "question": "能否通过更丰富的影像描述改善遥感 CLIP 训练，而不必持续增加图文对数量？",
+    "method": "研究用 Annotation-to-Instruction 模块，将检测、分割和分类标注转换为 grounding MLLM 输入，结合改进的描述规则及额外数据集，构建约 48 万组图文对的 RSM-ITD。",
+    "contribution": "实验报告在较小语料规模下，zero-shot 分类、检索及语义定位均优于对照方法，展示了描述质量与数据多样性对高效视觉语言预训练的价值。"
+  },
+  "editorialAbstract": "RSM-ITD improves remote sensing image-text supervision by converting existing annotations into instructions for grounding MLLMs and refining generated captions. Experiments examine whether higher-quality, diverse captions allow a smaller training corpus to strengthen CLIP classification, retrieval, and semantic localization."
+}

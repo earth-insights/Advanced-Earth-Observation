@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2512.20013",
+  "basis": "abstract",
+  "en": {
+    "question": "How can language-guided remote sensing segmentation handle multiple targets, hierarchical detail, implicit intent, and varied wording together?",
+    "method": "LaSeRS organizes training and evaluation around these four dimensions. SegEarth-R2 adds spatial-attention supervision to improve small-object and component localization, alongside a flexible segmentation-query mechanism for both single-target and multitarget instructions.",
+    "contribution": "The authors report strong performance on LaSeRS and other benchmarks, offering a more demanding evaluation setting and a baseline designed for complex language-to-pixel requests rather than simple object commands."
+  },
+  "zh": {
+    "question": "语言引导遥感分割如何同时处理多目标、分层粒度、隐含意图和不同表达方式？",
+    "method": "LaSeRS 围绕这四个维度组织训练与评估。SegEarth-R2 通过空间 attention 监督改善小目标及其组成部分的定位，并设计灵活的分割 query 机制，支持单目标和多目标指令。",
+    "contribution": "作者报告其在 LaSeRS 及其他 benchmark 上表现较强，为复杂地理语言请求提供了更全面的评估场景，也展示了相应的语言到像素建模方案。"
+  }
+}

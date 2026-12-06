@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2304.09670",
+  "basis": "abstract",
+  "en": {
+    "question": "How can remote sensing pretraining retain global semantic discrimination and local spatial detail within one representation?",
+    "method": "CMID combines contrastive learning with masked image modeling through self-distillation. Its architecture-agnostic design supports both convolutional networks and vision Transformers, allowing the same learning framework to serve classification and spatially dense tasks.",
+    "contribution": "Evaluations across scene classification, segmentation, detection and change detection report stronger transfer than competing self-supervised methods, supporting joint global-local representation learning."
+  },
+  "zh": {
+    "question": "如何让遥感预训练表征同时保留全局语义区分能力与局部空间细节？",
+    "method": "CMID 通过自蒸馏结合对比学习和 masked image modeling，兼容 CNN 与视觉 Transformer，使同一学习框架既服务场景分类，也服务需要精确空间信息的密集任务。",
+    "contribution": "在分类、分割、检测和变化检测上的评估支持联合学习全局与局部信息，相较只侧重单一层面的方法获得更好的迁移表现。"
+  }
+}

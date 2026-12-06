@@ -1,0 +1,14 @@
+{
+  "id": "paper-3cc4566416858b",
+  "basis": "abstract",
+  "en": {
+    "question": "Can diverse synthetic overhead imagery provide useful supervision for land-cover mapping and building-change detection?",
+    "method": "SyntheWorld supplies high-resolution rendered images with land-cover labels and bi-temporal pairs annotated for building changes. Its construction addresses the scene scale and diversity required by remote sensing.",
+    "contribution": "Experiments on real benchmarks investigate when synthetic examples improve downstream learning, establishing a reusable dataset for studying generated-data transfer where real observations and detailed annotations are costly to obtain."
+  },
+  "zh": {
+    "question": "多样化合成俯视影像能否为土地覆盖与建筑变化检测提供有效监督？",
+    "method": "SyntheWorld 提供具有精细地类标签的高分辨率影像，以及建筑变化标注的双时相配对数据，强调遥感所需的场景规模和多样性。",
+    "contribution": "真实 benchmark 的实验分析合成数据何时有利于下游学习，为观测和人工标注成本较高的任务提供可复用资源，也支持研究生成数据向真实场景迁移的条件。"
+  }
+}

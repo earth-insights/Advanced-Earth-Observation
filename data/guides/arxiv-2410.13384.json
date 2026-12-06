@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2410.13384",
+  "basis": "abstract",
+  "en": {
+    "question": "How can a disaster interpretation system answer requests that require several linked perception and analysis operations?",
+    "method": "RescueADI introduces adaptive disaster interpretation with annotations for planning, perception, and recognition. Its LLM-driven Agents organize sequential tasks and invoke suitable perception tools to handle requests such as counting, area measurement, and route finding.",
+    "contribution": "The reported benchmark comparison favors this coordinated approach over conventional VQA methods, showing why complex disaster questions require executable workflows rather than isolated segmentation or question-answering outputs."
+  },
+  "zh": {
+    "question": "灾害解译请求需要连续调用多种感知和分析操作时，系统怎样完成整体任务而不局限于单项输出？",
+    "method": "RescueADI 提出自适应灾害解译任务，联合标注规划、感知与识别；LLM Agent 组织相关步骤，调用工具完成计数、面积计算和路径寻找等需求。",
+    "contribution": "所报告的 benchmark 结果优于比较的常规 VQA 方法，说明复杂灾害问题更需要可执行的协同工作流，而不仅是独立分割或问答能力。"
+  }
+}

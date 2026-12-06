@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2511.02607",
+  "basis": "abstract",
+  "en": {
+    "question": "How can change detection jointly learn from binary and semantic datasets whose category definitions may conflict?",
+    "method": "UniChange uses an MLLM to unify both tasks with special tokens representing the two times and their change. Text prompts specify change categories, replacing fixed classification heads and allowing knowledge to be shared across heterogeneous sources.",
+    "contribution": "The authors report strong results on four public benchmarks, presenting language-conditioned task unification as a way to improve versatility beyond single-type change annotations."
+  },
+  "zh": {
+    "question": "二元变化检测与语义变化检测的类别定义可能冲突，如何联合利用这些异构数据？",
+    "method": "UniChange 使用 MLLM 和表示两个时相及其变化的特殊 token 统一两类任务，以文本 prompt 指定变化类别，替代固定分类头，使不同来源的变化知识能够共享。",
+    "contribution": "作者在四个公开 benchmark 上报告了较强表现，说明语言条件化的任务统一方式能够扩大数据利用范围，并提升仅依赖单类变化标注模型的灵活性与适用性。"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2610.32566",
+  "basis": "abstract",
+  "en": {
+    "question": "Can existing geospatial foundation models be reused across model sizes and modalities without repeating expensive pretraining?",
+    "method": "The study distills patch features from frozen teachers into smaller Transformers. Its TEDI extension combines multispectral and high-resolution RGB experts using separate patch embeddings and a shared trunk, without requiring paired, coregistered inputs.",
+    "contribution": "PANGAEA results report favorable accuracy–compute trade-offs and complementary modality strengths, supporting feature distillation as both a compression tool and a way to consolidate specialized knowledge."
+  },
+  "zh": {
+    "question": "能否避免重复昂贵预训练，跨模型规模和模态复用已有地理空间能力？",
+    "method": "研究将冻结教师的 patch 特征蒸馏到较小 Transformer；TEDI 进一步用独立 patch Embedding 与共享骨干整合多光谱和高分辨率 RGB 专家，无需成对共注册输入。",
+    "contribution": "PANGAEA 结果支持更优的精度—计算权衡，说明特征蒸馏既可压缩模型，也能整合互补的模态专长。"
+  }
+}

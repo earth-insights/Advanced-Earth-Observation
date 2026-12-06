@@ -1,0 +1,15 @@
+{
+  "id": "paper-443f93d2543b8f",
+  "basis": "abstract",
+  "en": {
+    "question": "How can a remote sensing MLLM unify image interpretation with object localization and temporal change descriptions?",
+    "method": "RingMoGPT combines parameter-efficient domain adaptation with a location-aware querying Transformer and a change module. Curated image-text and instruction datasets cover detection, classification, VQA, captioning, grounding, and temporal description.",
+    "contribution": "Experiments assess these six tasks and zero-shot transfer, highlighting dense-object recognition and multitemporal interpretation as capabilities that broaden a language interface beyond whole-image text generation."
+  },
+  "zh": {
+    "question": "遥感 MLLM 如何统一图像解译、对象定位与时间变化描述？",
+    "method": "RingMoGPT 结合参数高效领域适配、位置感知 querying Transformer 和变化模块，通过图文及指令数据联合训练检测、分类、问答、描述、grounding 与变化描述。",
+    "contribution": "六类任务及 zero-shot 迁移实验检验扩展能力，尤其关注密集目标和多时相解释，使语言接口能够支持整体图像描述之外的定位分析。"
+  },
+  "editorialAbstract": "RingMoGPT combines vision-language adaptation with localization and temporal modules for unified remote sensing interpretation. Training data span six task types, and evaluations examine dense-object recognition, change description, and zero-shot transfer alongside conventional image-level question answering and captioning."
+}

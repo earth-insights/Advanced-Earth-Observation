@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2601.10477",
+  "basis": "abstract",
+  "en": {
+    "question": "How can satellite-image segmentation recognize socially defined places whose identity goes beyond physical appearance?",
+    "method": "SocioSeg supplies imagery, digital maps, and hierarchical pixel labels for social entities. SocioReasoner combines cross-modal recognition with multi-stage vision-language reasoning and uses reinforcement learning to optimize the resulting non-differentiable annotation process.",
+    "contribution": "The work reports gains and zero-shot generalization for socio-semantic categories such as schools and parks, expanding urban segmentation beyond entities defined primarily by physical shape or material."
+  },
+  "zh": {
+    "question": "卫星影像分割如何识别学校、公园等由社会功能定义的区域？",
+    "method": "SocioSeg 提供影像、数字地图与分层像素标签；SocioReasoner 模拟识别和标注过程，将跨模态识别与多阶段视觉语言推理结合，并用 reinforcement learning 优化这一不可微流程。",
+    "contribution": "实验报告社会语义分割提升及 zero-shot 泛化，拓展城市分析的目标范围，使模型不仅依据建筑、水体等物理外观，也考虑场所的功能语义。"
+  }
+}

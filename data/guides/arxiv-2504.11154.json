@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2504.11154",
+  "basis": "abstract",
+  "en": {
+    "question": "When optical imagery is missing, how useful are SAR-conditioned Diffusion outputs for actual Earth observation tasks?",
+    "method": "The study compares standard Diffusion with and without class conditioning against Cold Diffusion, which transforms a blend of optical and SAR signals. Generated RGB images are evaluated through land-cover classification and cloud removal.",
+    "contribution": "Results distinguish perceptual realism from downstream value: class conditioning helps classification, and less visually convincing outputs can still carry useful information. The comparison encourages task-based assessment of synthetic optical imagery."
+  },
+  "zh": {
+    "question": "光学影像缺失时，SAR 条件 Diffusion 生成结果对实际 EO 任务有多大帮助？",
+    "method": "研究比较无类别条件及有类别条件的 Standard Diffusion，以及从光学和 SAR 混合信号恢复的 Cold Diffusion，并以土地覆盖分类和去云检验生成 RGB 的用途。",
+    "contribution": "结果显示感知质量与下游价值并不完全一致：类别条件有助分类，视觉上较弱的生成结果也可能包含有用信息，提示应加入任务导向评价。"
+  }
+}

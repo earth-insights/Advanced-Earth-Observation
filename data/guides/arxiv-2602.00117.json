@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2602.00117",
+  "basis": "abstract",
+  "en": {
+    "question": "How can non-specialists perform Earth observation analysis while retaining auditable and reproducible processing steps?",
+    "method": "IC-EO converts conversational requests into executable Python workflows over a unified API for perception, spectral indices, and geospatial operations. Evaluation separates underlying tool quality, Agent code validity, and performance on concrete land-composition and wildfire use cases.",
+    "contribution": "The system reports improved task results over general LLM/VLM baselines while exposing verifiable code. Its central value is to make the analytical process inspectable, enabling users to examine how an output was produced rather than receiving only a black-box prediction."
+  },
+  "zh": {
+    "question": "非专业用户如何开展地球观测分析，同时保留可审计、可复现的处理过程？",
+    "method": "IC-EO 把对话请求转成可执行 Python 工作流，统一调用感知模型、光谱指数与地理空间操作，并分别评测工具能力、Agent 代码有效性以及土地组成和火灾分析用例。",
+    "contribution": "系统报告相较通用 LLM/VLM 基线更好的任务结果，同时输出可核验代码。其核心价值是让分析步骤可检查，使用户不仅获得预测，还能了解结果是如何产生的。"
+  }
+}

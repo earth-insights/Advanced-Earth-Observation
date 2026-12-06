@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2509.21976",
+  "basis": "abstract",
+  "en": {
+    "question": "How can a geospatial referring model use a small number of annotations to reason about object-context relationships?",
+    "method": "This Geo-R1 framework applies reinforcement fine-tuning and requires explicit reasoning chains before localization. Decomposing the referring expression provides an interpretable intermediate rationale for selecting the target rather than predicting its location immediately.",
+    "contribution": "Few-shot benchmark and cross-dataset results improve over supervised fine-tuning baselines, supporting reasoning-centered training for geospatial referring when labeled examples are limited."
+  },
+  "zh": {
+    "question": "地理指代表达任务中，模型如何利用少量标注理解目标与上下文的复杂关系？",
+    "method": "该 Geo-R1 采用 reasoning-centric reinforcement fine-tuning，要求先生成明确的推理链，分解指代表达后再定位目标，使可解释的中间依据参与目标选择。",
+    "contribution": "few-shot benchmark 与跨数据集实验报告相对监督微调 baseline 的提升，支持以先推理、后定位的训练方式改善低标注条件下的泛化。"
+  }
+}

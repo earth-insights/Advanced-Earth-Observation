@@ -1,0 +1,14 @@
+{
+  "id": "paper-3b9b14fc0655b5",
+  "basis": "abstract",
+  "en": {
+    "question": "Can one hyperspectral foundation model handle variable channel configurations without tuning separately for each image?",
+    "method": "HyperFree dynamically constructs its embedding layer from a learned spectral weight dictionary. Visual prompts generate multiple semantic-aware masks using feature-space distances, supporting flexible interpretation after hyperspectral pretraining.",
+    "contribution": "Tests across several tasks and datasets compare single-prompt use with specialized few-shot models, highlighting channel adaptability and prompt-based deployment as alternatives to repeated image-specific parameter updates."
+  },
+  "zh": {
+    "question": "同一个高光谱 foundation model 能否适应可变波段，而不必逐图调参？",
+    "method": "HyperFree 从学习式光谱权重字典动态构建 Embedding 层，再依据特征距离生成与单个视觉 prompt 对应的多个语义 mask。",
+    "contribution": "多个任务和数据集比较单提示使用与专门 few-shot 模型，检验高光谱预训练后的波段适应性，为减少反复调参带来的时间与硬件成本提供路径。"
+  }
+}

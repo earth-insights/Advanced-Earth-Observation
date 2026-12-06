@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2406.11519",
+  "basis": "abstract",
+  "en": {
+    "question": "How can hyperspectral interpretation move beyond models specialized for one scene or one task?",
+    "method": "HyperSIGMA uses a scalable Vision Transformer with sparse sampling attention to reduce spatial-spectral redundancy. A spectral enhancement module fuses the two feature types, and large-scale pretraining uses the HyperGlobal-450K hyperspectral collection.",
+    "contribution": "Experiments span high-level interpretation and low-level processing, supporting the model’s cross-task versatility. The study positions scalable spatial-spectral representation learning as a route toward reusable hyperspectral models rather than separate solutions for each application."
+  },
+  "zh": {
+    "question": "高光谱影像理解如何摆脱单场景、单任务专用模型的限制？",
+    "method": "HyperSIGMA 采用可扩展 Vision Transformer，以 sparse sampling attention 减少空间与光谱冗余，再由光谱增强模块融合两类特征，并在 HyperGlobal-450K 高光谱数据上开展预训练。",
+    "contribution": "实验覆盖高层语义理解与底层图像处理，展示跨任务复用潜力。研究将可扩展的空间—光谱表征作为高光谱通用模型的关键，而非为每种应用分别设计一套网络。"
+  }
+}

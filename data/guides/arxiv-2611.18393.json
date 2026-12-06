@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2611.18393",
+  "basis": "abstract",
+  "en": {
+    "question": "Can a world model learn weather assimilation and forecasting directly from observations without relying on reanalysis?",
+    "method": "WeatherDreamer learns latent-state inference, hourly dynamics, and observation updates from 18 global observing systems. It predicts sensor measurements at arbitrary locations and separates atmospheric state from viewing geometry, integrating recursive filtering and forecasting in one model.",
+    "contribution": "Held-out evaluations report strong short-range surface forecasts and calibration, though performance varies by sensor channel. The system also infers unobserved weather variables and produces rapid hourly analyses, demonstrating observation-driven learned assimilation."
+  },
+  "zh": {
+    "question": "world model 能否直接从观测学习天气同化与预报，而不依赖再分析资料？",
+    "method": "WeatherDreamer 使用 18 个全球观测系统学习潜在状态推断、逐小时动力学和观测更新，可预测任意位置的传感器测量，并将大气状态与观测几何分开。",
+    "contribution": "留出评估报告了较强的短期地面预报与校准表现，不同传感器通道效果存在差异；模型还能推断未作为输入的天气变量，快速生成逐小时分析，展示观测驱动同化的可行性。"
+  }
+}

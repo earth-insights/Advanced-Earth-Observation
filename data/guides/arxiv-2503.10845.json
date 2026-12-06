@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2503.10845",
+  "basis": "abstract",
+  "en": {
+    "question": "How can one Earth observation encoder handle arbitrary combinations of spectral channels and sensing modalities?",
+    "method": "Panopticon adapts DINOv2 by pairing colocated multisensor images as augmentations, varying the channels seen during training and applying channel-wise cross-attention for flexible patch embeddings. Wavelength and modality encodings describe optical and SAR inputs.",
+    "contribution": "The reported evaluations support transfer across familiar and unusual sensor configurations, advancing reusable representations that are less tied to a fixed satellite input format."
+  },
+  "zh": {
+    "question": "同一个地球观测编码器，如何处理不同传感器及任意波段组合？",
+    "method": "Panopticon 在 DINOv2 上引入同地点跨传感器增强、通道子采样与跨通道注意力，构建灵活的 patch Embedding，并以波长和模态编码描述光学及 SAR 输入。",
+    "contribution": "报告结果支持其在常见与特殊传感器配置间的迁移，为摆脱固定输入格式约束、构建更可复用的遥感表征提供方法。"
+  }
+}

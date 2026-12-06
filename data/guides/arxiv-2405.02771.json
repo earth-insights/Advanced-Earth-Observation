@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2405.02771",
+  "basis": "abstract",
+  "en": {
+    "question": "Can automatically aligned Earth observation modalities improve optical representations without collecting new human labels?",
+    "method": "MMEarth builds a global multimodal corpus using geographic and temporal alignment. Its multi-pretext masked autoencoder, based on ConvNeXt V2, learns optical-image features through reconstruction objectives involving additional data modalities.",
+    "contribution": "The authors report gains in classification, segmentation and linear probing, with improved label and parameter efficiency compared with optical-only or ImageNet-based pretraining."
+  },
+  "zh": {
+    "question": "自动时空对齐的地球观测模态，能否在不增加人工标注的情况下改善光学表征？",
+    "method": "MMEarth 利用地理位置与时间构建全球多模态语料，并以 ConvNeXt V2 为基础，通过多种跨模态预任务训练 masked autoencoder。",
+    "contribution": "作者在分类、分割和线性探测中报告收益；相较仅使用光学数据或 ImageNet 预训练，该方法也改善了标注和参数使用效率。"
+  }
+}

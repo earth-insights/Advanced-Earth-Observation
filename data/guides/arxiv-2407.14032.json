@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2407.14032",
+  "basis": "abstract",
+  "en": {
+    "question": "Can pixel-level change detection make natural-language descriptions of remote sensing changes more precise and robust?",
+    "method": "Semantic-CC combines a bitemporal SAM encoder, multitask semantic aggregation, a multiscale change-detection decoder, and an LLM caption decoder. A three-stage training schedule stabilizes joint learning so that detected pixel semantics guide the resulting change descriptions.",
+    "contribution": "Results on LEVIR-CC and LEVIR-CD support complementary benefits between detection and captioning, connecting foundation-model visual knowledge with explicit change localization and language generation."
+  },
+  "zh": {
+    "question": "像素级变化检测能否让遥感变化的自然语言描述更准确、细致和稳健？",
+    "method": "Semantic-CC 联合双时相 SAM 编码器、多任务语义聚合、多尺度变化 decoder 和 LLM 描述 decoder；再用三阶段训练稳定协同学习，使变化检测提供的像素语义指导文本生成。",
+    "contribution": "作者在 LEVIR-CC 与 LEVIR-CD 上的结果支持两类任务具有互补作用，将 foundation-model 知识、明确变化定位与语言生成联系起来。"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2503.00168",
+  "basis": "abstract",
+  "en": {
+    "question": "How can a widely used Earth observation pretraining dataset become more accurately aligned, easier to load, and richer in modalities?",
+    "method": "SSL4EO-S12 v1.1 corrects geospatial alignment and restructures time series as Zarr data within WebDataset shards. It preserves broad urban and surrounding geographic coverage, includes metadata such as cloud masks, and adds elevation, land-cover, and vegetation modalities.",
+    "contribution": "The updated release provides analysis-ready multimodal time series for open self-supervised research, focusing on data reliability and efficient access rather than introducing a new learning algorithm."
+  },
+  "zh": {
+    "question": "如何让已有地球观测预训练数据在对齐精度、加载效率和模态丰富度上进一步改善？",
+    "method": "SSL4EO-S12 v1.1 修正地理对齐误差，将时间序列组织为 WebDataset 分片中的 Zarr 数据，保留广泛城市及周边地域覆盖，支持云 mask 等元数据，并增加高程、土地覆盖与植被模态。",
+    "contribution": "此次更新以数据可靠性和便捷访问为核心，为开放自监督研究提供 analysis-ready 多模态时间序列，也降低大规模 foundation-model 预训练的数据使用门槛。"
+  }
+}

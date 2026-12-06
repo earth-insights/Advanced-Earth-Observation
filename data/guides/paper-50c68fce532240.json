@@ -1,0 +1,14 @@
+{
+  "id": "paper-50c68fce532240",
+  "basis": "abstract",
+  "en": {
+    "question": "How can models locate rare abnormal events within long aerial videos dominated by ordinary activity?",
+    "method": "DroneAnomaly provides realistic UAV sequences for benchmarking. ANDT represents frames as tubelet sequences, learns temporal features with a Transformer encoder, and predicts the next frame with a decoder trained on normal behavior.",
+    "contribution": "Testing identifies anomalies through unpredictable dynamics, with comparisons on multiple datasets examining the combination of an aerial-video resource and prediction-based temporal modeling for automated event screening."
+  },
+  "zh": {
+    "question": "长航拍视频大多是普通活动时，模型如何定位少见的异常事件？",
+    "method": "DroneAnomaly 提供真实 UAV 场景序列；ANDT 将连续帧组织为 tubelet，经 Transformer encoder 学习时间特征，再用 decoder 预测下一帧，在正常行为上建模。",
+    "contribution": "测试通过难以预测的动态识别异常，多个数据集比较检验预测式时序建模与航拍资源的配合，为自动筛选潜在重要事件提供基础。"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2411.06074",
+  "basis": "abstract",
+  "en": {
+    "question": "How can a remote sensing VLM retain small spatial structures while aligning complex scenes with language?",
+    "method": "Aquila uses a learnable Hierarchical Spatial Feature Integration module to combine high-resolution, multiscale image features. Reintroducing this module throughout the LLM layers creates deeper visual-language alignment rather than relying on a single projection.",
+    "contribution": "The study evaluates richer image representations and repeated alignment on remote sensing understanding tasks, reporting improvements while retaining natural-language processing ability."
+  },
+  "zh": {
+    "question": "遥感 VLM 如何在与语言对齐时保留微小目标和复杂场景的空间细节？",
+    "method": "Aquila 通过可学习的 Hierarchical Spatial Feature Integration 模块整合高分辨率、多尺度视觉特征，并将其重复接入 LLM 的不同层，使视觉信息在深层语言处理中持续参与对齐。",
+    "contribution": "研究以定量实验和可视化分析检验细节表示与深层对齐的作用，报告遥感图像理解能力提升，同时保持自然语言处理能力。"
+  }
+}

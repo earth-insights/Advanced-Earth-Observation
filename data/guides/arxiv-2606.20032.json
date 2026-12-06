@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2606.20032",
+  "basis": "abstract",
+  "en": {
+    "question": "How can pixel-level open-vocabulary change detection retain small alterations while rejecting ambiguous semantics and boundary artifacts?",
+    "method": "ReA-OVCD first creates candidates from pixel-wise semantic differences, then checks their reliability in two stages. Semantic assessment examines distributional and response changes; spatial assessment looks for stable evidence inside candidate regions rather than accepting boundary-only activations.",
+    "contribution": "The authors report improved accuracy and computational efficiency across four datasets, showing that validating dense change evidence can preserve flexible localization without trusting every label discrepancy."
+  },
+  "zh": {
+    "question": "像素级 open-vocabulary 变化检测如何保留细微变化，同时排除语义歧义和边界伪影？",
+    "method": "ReA-OVCD 先从逐像素语义差异生成候选，再进行两阶段可靠性评估：语义阶段检查分布与响应变化，空间阶段确认区域内部存在稳定证据，而非只有边缘激活。",
+    "contribution": "作者在四个数据集上报告准确率及计算效率改善，说明对密集变化证据进行核验，能够在保持灵活定位的同时，减少直接信任标签差异带来的误报。"
+  }
+}

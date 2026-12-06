@@ -1,0 +1,346 @@
+"""Offline tests for catalog integrity, rendering safety, and static navigation.
+
+Run from the repository root with ``python -m unittest discover -s tests -v``.
+The real-source tests derive counts from maintained Markdown rather than freezing
+the collection at a particular number of papers or research themes.
+"""
+from __future__ import annotations
+
+import contextlib
+from datetime import date, datetime, timezone
+from html.parser import HTMLParser
+import io
+import json
+from pathlib import Path
+import re
+import sys
+import tempfile
+import unittest
+from unittest.mock import patch
+from urllib.parse import unquote, urlparse
+import xml.etree.ElementTree as ET
+
+
+ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / "scripts"))
+import build_site  # noqa: E402
+import sync_catalog  # noqa: E402
+
+
+class ParsedHTML(HTMLParser):
+    """Collect actual DOM attributes/text rather than matching escaped strings."""
+
+    def __init__(self, source):
+        super().__init__(convert_charrefs=True)
+        self.references = []
+        self.ids = set()
+        self.elements = []
+        self.jsonld = []
+        self._jsonld = None
+        self.feed(source)
+        self.close()
+
+    def handle_starttag(self, tag, attrs):
+        attrs = dict(attrs)
+        self.elements.append((tag, attrs))
+        if attrs.get("id"):
+            self.ids.add(attrs["id"])
+        for attribute in ("href", "src"):
+            if attribute in attrs:
+                self.references.append((tag, attribute, attrs[attribute]))
+        if tag == "script" and attrs.get("type") == "application/ld+json":
+            self._jsonld = []
+
+    def handle_data(self, data):
+        if self._jsonld is not None:
+            self._jsonld.append(data)
+
+    def handle_endtag(self, tag):
+        if tag == "script" and self._jsonld is not None:
+            self.jsonld.append(json.loads("".join(self._jsonld)))
+            self._jsonld = None
+
+
+def sample_paper(pid="arxiv-2401.00001"):
+    return {
+        "id": pid,
+        "title": "A small remote sensing study",
+        "year": 2024,
+        "venue": "arXiv",
+        "arxiv": "2401.00001",
+        "authors": ["First Author", "Second Author"],
+        "published": "2024-01-02T12:00:00Z",
+        "doi": "10.1234/example",
+        "abstract": "An independently sourced test abstract.",
+        "abstractSource": "arXiv metadata (CC0)",
+        "metadataSource": "https://arxiv.org/abs/2401.00001",
+        "alphaXivUrl": "https://www.alphaxiv.org/abs/2401.00001",
+        "links": [{"label": "Paper", "url": "https://www.alphaxiv.org/abs/2401.00001"}],
+        "topics": ["sample"],
+        "sourceOrder": 1,
+        "guide": {
+            "id": pid,
+            "basis": "abstract",
+            "en": {"question": "The research question?", "method": "The method.", "contribution": "The contribution."},
+            "zh": {"question": "研究问题？", "method": "研究方法。", "contribution": "研究贡献。"},
+        },
+    }
+
+
+class SafetyAndOrderingTests(unittest.TestCase):
+    def test_public_urls_reject_active_local_and_credential_schemes(self):
+        rejected = [None, "", "javascript:alert(1)", "data:text/html,<script>x</script>",
+                    "file:///etc/passwd", "//example.org/paper", "https:///paper",
+                    "https://name:secret@example.org/", "https://name@example.org/"]
+        for value in rejected:
+            with self.subTest(value=value):
+                self.assertFalse(sync_catalog.public_url(value))
+                with self.assertRaises(ValueError):
+                    build_site.link(value, "Paper")
+        for value in ("https://arxiv.org/abs/2401.00001", "http://example.org/path?q=a&v=2#part"):
+            self.assertTrue(sync_catalog.public_url(value))
+
+    def test_links_escape_attribute_values_and_labels(self):
+        value = 'https://example.org/?q="quoted"&next=<tag>'
+        label = '<img src=x onerror="alert(1)">'
+        parsed = ParsedHTML(build_site.link(value, label))
+        self.assertEqual([tag for tag, _ in parsed.elements], ["a"])
+        attrs = parsed.elements[0][1]
+        self.assertEqual(attrs["href"], value)
+        self.assertEqual(attrs["rel"], "noopener noreferrer")
+        self.assertNotIn("onerror", attrs)
+
+    def test_repository_year_then_arxiv_id_then_source_order(self):
+        rows = [
+            {"year": 2025, "arxiv": None, "sourceOrder": 1, "id": "year-only"},
+            {"year": 2024, "arxiv": "2501.10000", "sourceOrder": 9, "id": "venue-year-wins"},
+            {"year": 2025, "arxiv": "2301.10000", "sourceOrder": 8, "id": "first-id-later-row"},
+            {"year": 2025, "arxiv": "2301.10000", "sourceOrder": 2, "id": "first-id-first-row"},
+            {"year": 2025, "arxiv": "2401.10000", "sourceOrder": 3, "id": "second-id"},
+        ]
+        self.assertEqual([p["id"] for p in sorted(rows, key=sync_catalog.chrono)],
+                         ["venue-year-wins", "first-id-first-row", "first-id-later-row", "second-id", "year-only"])
+
+    def test_paper_rendering_escapes_all_untrusted_text_and_jsonld(self):
+        paper = sample_paper()
+        attack = '</script><script id="injected">alert("x")</script><img src=x onerror="x"> & text'
+        for field in ("title", "venue", "abstract", "abstractSource"):
+            paper[field] = attack
+        paper["authors"] = [attack]
+        for language in ("en", "zh"):
+            for field in ("question", "method", "contribution"):
+                paper["guide"][language][field] = attack
+        rendered = build_site.paper_page(paper, {"sample": {"name": attack}})
+        parsed = ParsedHTML(rendered)
+        self.assertNotIn("injected", parsed.ids)
+        self.assertFalse(any("onerror" in attrs for _, attrs in parsed.elements))
+        self.assertEqual(sum(tag == "script" for tag, _ in parsed.elements), 2)
+        self.assertIn("&lt;img", rendered)
+        self.assertEqual(len(parsed.jsonld), 1)
+        self.assertEqual(parsed.jsonld[0]["headline"], attack)
+        self.assertEqual(parsed.jsonld[0]["abstract"], attack)
+        self.assertEqual(parsed.jsonld[0]["author"][0]["name"], attack)
+
+    def test_bibtex_contains_citable_arxiv_and_publisher_fields(self):
+        paper = sample_paper()
+        paper["title"] = "A {Foundation} Model & Earth"
+        citation = build_site.bibtex(paper)
+        self.assertTrue(citation.startswith("@misc{arxiv240100001,"))
+        self.assertIn("title = {A Foundation Model & Earth}", citation)
+        self.assertIn("author = {First Author and Second Author}", citation)
+        self.assertIn("eprint = {2401.00001}", citation)
+        self.assertIn("archivePrefix = {arXiv}", citation)
+        self.assertIn("doi = {10.1234/example}", citation)
+        self.assertIn("url = {https://www.alphaxiv.org/abs/2401.00001}", citation)
+        self.assertEqual(citation.count("{"), citation.count("}"))
+        paper["arxiv"] = None
+        paper["links"] = []
+        publisher_citation = build_site.bibtex(paper)
+        self.assertTrue(publisher_citation.startswith("@article{"))
+        self.assertNotIn("eprint =", publisher_citation)
+        self.assertIn("url = {https://arxiv.org/abs/2401.00001}", publisher_citation)
+
+
+class StrictCatalogFixtureTests(unittest.TestCase):
+    def setUp(self):
+        self.temp = tempfile.TemporaryDirectory()
+        self.addCleanup(self.temp.cleanup)
+        self.root = Path(self.temp.name)
+        (self.root / "data/guides").mkdir(parents=True)
+        self.paper = sample_paper()
+        self.pid = self.paper["id"]
+        self.write_fixture()
+
+    def write_fixture(self):
+        metadata = {k: v for k, v in self.paper.items() if k not in ("id", "guide", "topics", "links", "sourceOrder")}
+        metadata["identityUrls"] = [self.paper["metadataSource"]]
+        (self.root / "data/paper-metadata.json").write_text(json.dumps({"updatedAt": "2026-12-06", "papers": {self.pid: metadata}}), encoding="utf-8")
+        (self.root / "data/topics.json").write_text(json.dumps([{"id": "sample", "name": "Sample", "nameZh": "示例"}]), encoding="utf-8")
+        (self.root / "sample.md").write_text("## A section\n- A small remote sensing study. arXiv'24. [[Paper](https://arxiv.org/abs/2401.00001)]\n", encoding="utf-8")
+        (self.root / f"data/guides/{self.pid}.json").write_text(json.dumps(self.paper["guide"]), encoding="utf-8")
+
+    def catalog(self, **kwargs):
+        with patch.object(sync_catalog, "ROOT", self.root):
+            return sync_catalog.make_catalog(**kwargs)
+
+    def test_missing_guide_fails_closed(self):
+        (self.root / f"data/guides/{self.pid}.json").unlink()
+        with self.assertRaisesRegex(ValueError, "Missing bilingual guide"):
+            self.catalog()
+
+    def test_blank_translation_fails_closed(self):
+        self.paper["guide"]["zh"]["method"] = "  "
+        self.write_fixture()
+        with self.assertRaisesRegex(ValueError, r"Missing zh\.method"):
+            self.catalog()
+
+    def test_untrusted_metadata_url_fails_closed(self):
+        self.paper["metadataSource"] = "javascript:alert(1)"
+        self.write_fixture()
+        with self.assertRaisesRegex(ValueError, "Unsafe or missing URL"):
+            self.catalog()
+
+    def test_future_publication_fails_closed(self):
+        self.paper["published"] = "2999-01-01T00:00:00Z"
+        self.write_fixture()
+        with self.assertRaisesRegex(ValueError, "Future first-publication date"):
+            self.catalog()
+
+    def test_partial_publication_date_is_not_fabricated(self):
+        self.paper["published"] = None
+        self.paper["publicationDate"] = "2024-01"
+        self.write_fixture()
+        catalog, errors = self.catalog()
+        self.assertEqual(errors, [])
+        self.assertIsNone(catalog["papers"][0]["published"])
+        self.assertEqual(catalog["papers"][0]["publicationDate"], "2024-01")
+
+
+class RepositoryAndStaticSiteTests(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        cls.catalog, cls.errors = sync_catalog.make_catalog()
+        cls.metadata = json.loads((ROOT / "data/paper-metadata.json").read_text(encoding="utf-8"))["papers"]
+        cls.temp = tempfile.TemporaryDirectory()
+        cls.output = Path(cls.temp.name)
+        with contextlib.redirect_stdout(io.StringIO()):
+            build_site.build(cls.output)
+        cls.documents = {path.relative_to(cls.output).as_posix(): ParsedHTML(path.read_text(encoding="utf-8"))
+                         for path in cls.output.rglob("*.html")}
+
+    @classmethod
+    def tearDownClass(cls):
+        cls.temp.cleanup()
+
+    def test_source_memberships_and_unique_papers_are_preserved(self):
+        self.assertEqual(self.errors, [])
+        papers = self.catalog["papers"]
+        self.assertEqual(len(papers), len({p["id"] for p in papers}))
+        self.assertEqual({p["id"] for p in papers}, set(self.metadata))
+        topics = self.catalog["topics"]
+        declared = {topic["id"] for topic in topics}
+        self.assertEqual(len(topics), len(declared))
+        maintained = {path.stem for path in ROOT.glob("*.md") if path.name != "README.md"}
+        self.assertEqual(declared, maintained)
+        source_rows = []
+        for topic in topics:
+            for line_number, text in enumerate((ROOT / (topic["id"] + ".md")).read_text(encoding="utf-8").splitlines(), 1):
+                if text.startswith("- ") and re.search(r"\[[^\[\]]+\]\(https?://[^\s)]+\)", text):
+                    source_rows.append((topic["id"] + ".md", line_number))
+        memberships = [m for p in papers for m in p["memberships"]]
+        self.assertEqual(self.catalog["entryCount"], len(source_rows))
+        self.assertCountEqual([(m["file"], m["line"]) for m in memberships], source_rows)
+        self.assertGreaterEqual(len(memberships), len(papers))
+        for paper in papers:
+            self.assertEqual(set(paper["topics"]), {m["topic"] for m in paper["memberships"]})
+            self.assertTrue(set(paper["topics"]) <= declared)
+
+    def test_every_paper_has_sourced_metadata_and_six_guide_fields(self):
+        today = datetime.now(timezone.utc).date()
+        for paper in self.catalog["papers"]:
+            with self.subTest(paper=paper["id"]):
+                self.assertTrue(paper["title"].strip())
+                self.assertIsInstance(paper["year"], int)
+                self.assertTrue(paper["authors"])
+                self.assertTrue(all(isinstance(a, str) and a.strip() for a in paper["authors"]))
+                self.assertTrue(paper["abstract"].strip())
+                self.assertTrue(paper["abstractSource"].strip())
+                for link in paper["links"] + [{"url": paper["metadataSource"]}]:
+                    self.assertTrue(sync_catalog.public_url(link["url"]))
+                if paper.get("alphaXivUrl"):
+                    self.assertTrue(sync_catalog.public_url(paper["alphaXivUrl"]))
+                    self.assertEqual(urlparse(paper["alphaXivUrl"]).hostname, "www.alphaxiv.org")
+                guide = paper["guide"]
+                self.assertEqual(guide["id"], paper["id"])
+                self.assertIn(guide["basis"], ("abstract", "paper", "project-description"))
+                for language in ("en", "zh"):
+                    for field in ("question", "method", "contribution"):
+                        self.assertIsInstance(guide[language][field], str)
+                        self.assertTrue(guide[language][field].strip())
+                if paper.get("published"):
+                    self.assertRegex(paper["published"], r"^\d{4}-\d{2}-\d{2}")
+                    self.assertLessEqual(date.fromisoformat(paper["published"][:10]), today)
+                elif paper.get("publicationDate"):
+                    self.assertRegex(paper["publicationDate"], r"^\d{4}(?:-\d{2})?$")
+                    self.assertLessEqual(paper["publicationDate"], today.isoformat()[:len(paper["publicationDate"])])
+
+    def test_catalog_and_topic_lists_are_oldest_first(self):
+        papers = self.catalog["papers"]
+        expected = lambda p: (p["year"], p.get("arxiv") or "9999.99999", p["sourceOrder"])
+        self.assertEqual(papers, sorted(papers, key=expected))
+        for topic in self.catalog["topics"]:
+            subset = [p for p in papers if topic["id"] in p["topics"]]
+            self.assertEqual(subset, sorted(subset, key=expected))
+
+    def test_build_has_one_detail_page_per_paper_and_complete_index(self):
+        expected = {p["id"] for p in self.catalog["papers"]}
+        actual = {path.parent.name for path in (self.output / "papers").glob("*/index.html")}
+        self.assertEqual(actual, expected)
+        index = self.documents["papers/index.html"]
+        index_links = [url[:-1] for tag, attr, url in index.references
+                       if tag == "a" and attr == "href" and url.endswith("/") and url[:-1] in expected]
+        self.assertCountEqual(index_links, [p["id"] for p in self.catalog["papers"] for _ in p["topics"]])
+        published_catalog = json.loads((self.output / "data/catalog.json").read_text(encoding="utf-8"))
+        self.assertEqual(published_catalog["entryCount"], self.catalog["entryCount"])
+        self.assertEqual({p["id"] for p in published_catalog["papers"]}, expected)
+        self.assertTrue((self.output / ".nojekyll").is_file())
+
+    def test_all_static_navigation_and_asset_links_resolve(self):
+        base_path = urlparse(build_site.BASE_URL).path
+        for relative, document in self.documents.items():
+            for tag, attribute, value in document.references:
+                with self.subTest(page=relative, reference=value):
+                    parsed = urlparse(value)
+                    if parsed.scheme:
+                        self.assertTrue(sync_catalog.public_url(value))
+                        if not value.startswith(build_site.BASE_URL):
+                            continue
+                        target_path = self.output / unquote(parsed.path[len(base_path):])
+                    elif parsed.path.startswith(base_path):
+                        target_path = self.output / unquote(parsed.path[len(base_path):])
+                    elif parsed.path.startswith("/"):
+                        self.fail(f"Link escapes the GitHub project prefix: {relative}: {value}")
+                    else:
+                        target_path = (self.output / relative).parent / unquote(parsed.path)
+                    if not parsed.path:
+                        target_path = self.output / relative
+                    target_path = target_path.resolve()
+                    self.assertTrue(target_path.is_relative_to(self.output.resolve()))
+                    if target_path.is_dir():
+                        target_path /= "index.html"
+                    self.assertTrue(target_path.is_file(), f"Broken {tag} {attribute}: {value}")
+                    if parsed.fragment and target_path.suffix == ".html":
+                        target_relative = target_path.relative_to(self.output).as_posix()
+                        self.assertIn(unquote(parsed.fragment), self.documents[target_relative].ids)
+
+    def test_sitemap_contains_all_public_pages_once(self):
+        tree = ET.parse(self.output / "sitemap.xml")
+        urls = [node.text for node in tree.findall("{http://www.sitemaps.org/schemas/sitemap/0.9}url/{http://www.sitemaps.org/schemas/sitemap/0.9}loc")]
+        expected = [build_site.BASE_URL, build_site.BASE_URL + "papers/"]
+        expected += [build_site.BASE_URL + "papers/" + p["id"] + "/" for p in self.catalog["papers"]]
+        self.assertCountEqual(urls, expected)
+        self.assertEqual(len(urls), len(set(urls)))
+
+
+if __name__ == "__main__":
+    unittest.main()

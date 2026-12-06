@@ -1,0 +1,14 @@
+{
+  "id": "paper-4ad341cc06cad9",
+  "basis": "abstract",
+  "en": {
+    "question": "How can reference-guided superresolution reuse old textures without copying content that has changed over time?",
+    "method": "Ref-Diff injects land-cover change priors into conditional Diffusion, distinguishing stable reference regions from changed areas. It separates semantic guidance and reference-texture guidance within denoising to regulate reconstruction.",
+    "contribution": "Quantitative and visual comparisons report improved robustness and fidelity at large scale factors, showing how explicit change knowledge can help bridge temporal references and current high-resolution image estimation."
+  },
+  "zh": {
+    "question": "参考超分辨率如何复用旧纹理，又避免复制已经变化的内容？",
+    "method": "Ref-Diff 将土地覆盖变化先验注入条件 Diffusion，区分稳定参考区域与变化区域，并拆分语义指导和参考纹理指导的去噪过程。",
+    "contribution": "定量与视觉比较报告大倍率下的保真度和稳健性改善，检验变化知识如何约束信息迁移，使旧时相参考有助于当前高分辨率估计，同时减少不相关内容的干扰。"
+  }
+}

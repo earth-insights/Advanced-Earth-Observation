@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2504.03166",
+  "basis": "abstract",
+  "en": {
+    "question": "How can large-scale multimodal pretraining share knowledge without erasing differences in sensing physics?",
+    "method": "RingMoE combines modality-specialized, collaborative and shared experts in a hierarchical MoE. Sensor-aware physical properties inform self-supervised objectives, and dynamic expert pruning reduces deployment size after broad multisensor pretraining.",
+    "contribution": "The authors report adaptable performance across several remote sensing tasks and input combinations, connecting modality-sensitive representation learning with practical model compression for operational Earth observation."
+  },
+  "zh": {
+    "question": "大规模多模态预训练如何共享知识，同时保留不同传感器的物理差异？",
+    "method": "RingMoE 以分层 MoE 结合模态专门、协同和共享专家，把传感器物理特性纳入自监督目标，并通过动态专家剪枝降低部署规模。",
+    "contribution": "多类遥感任务和输入组合的结果支持其适应性，将尊重模态差异的表征学习与实际运行所需的模型压缩联系起来。"
+  }
+}

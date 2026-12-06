@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2611.13776",
+  "basis": "abstract",
+  "en": {
+    "question": "How can disaster reports provide a verifiable link between generated claims and observed damage evidence?",
+    "method": "DisasterAgent follows a perception-augmentation-generation workflow. Specialized tools convert bi-temporal imagery into a spatiotemporal perception graph, and evidence-based augmentation retrieves graph evidence and attaches inline citations to the generated report.",
+    "contribution": "The reported gains on disaster reporting and change-captioning benchmarks indicate that structured visual memory and explicit evidence links can improve both report quality and traceability beyond free-form VLM descriptions."
+  },
+  "zh": {
+    "question": "灾害报告中的每项结论怎样与可核查的视觉证据对应，而不只生成损毁描述？",
+    "method": "DisasterAgent 采用感知—增强—生成流程，由专用工具把双时相影像组织为时空感知图，再检索图中证据，并为报告陈述附加对应引用。",
+    "contribution": "灾害报告与变化描述 benchmark 的提升表明，结构化视觉记忆和显式证据链能够改善内容质量与可追溯性，超越仅依赖 VLM 自由描述的方式。"
+  }
+}

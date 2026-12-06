@@ -1,0 +1,15 @@
+{
+  "id": "paper-ac6aeb36272985",
+  "basis": "abstract",
+  "en": {
+    "question": "How can text prompts control the category composition and temporal progression of synthetic semantic change data?",
+    "method": "ChangeDiff first generates layouts from class-distribution prompts, then synthesizes images from those layouts. A distribution-refinement loss trains the layout model to respect requested categories and proportions.",
+    "contribution": "Generation and downstream experiments assess temporal continuity, spatial diversity, and detector transfer, offering flexible control over training data rather than restricting synthesis to one fixed change category or annotation pattern."
+  },
+  "zh": {
+    "question": "文本 prompt 如何控制合成语义变化数据的类别组成与时间演化？",
+    "method": "ChangeDiff 先依据类别分布提示生成连续布局，再将布局转换为影像，并用分布细化损失约束所需类别及比例。",
+    "contribution": "生成与下游实验检验时间连续性、空间多样性和检测迁移，为定制训练数据提供灵活控制；研究将事件布局和视觉合成拆开，减少只能生成特定变化类型的限制。"
+  },
+  "editorialAbstract": "ChangeDiff generates semantic change imagery through text-conditioned layouts followed by image synthesis. Category-distribution prompts control the scene composition, and a dedicated refinement objective improves adherence, producing temporally connected training data evaluated through generation quality and downstream change-detector transfer."
+}

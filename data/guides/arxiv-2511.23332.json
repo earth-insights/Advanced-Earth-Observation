@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2511.23332",
+  "basis": "abstract",
+  "en": {
+    "question": "How can remote sensing instruction-driven segmentation unify referring, interactive, and reasoning-based requests?",
+    "method": "The work constructs GeoSeg-1M through automatic mask filtering and instruction generation, then curates GeoSeg-Bench for contextual and reasoning evaluation. UniGeoSeg combines task-aware text enhancement, latent knowledge memory, and progressive training to learn across these instruction types within one framework.",
+    "contribution": "Reported benchmark and zero-shot results suggest that larger, varied instruction supervision and explicit multitask design improve segmentation generalization across complex geospatial scenes."
+  },
+  "zh": {
+    "question": "遥感指令分割如何在统一框架中处理指代、交互和需要推理的请求？",
+    "method": "研究通过自动 mask 筛选与指令生成构建 GeoSeg-1M，并以 GeoSeg-Bench 检验上下文理解与推理。UniGeoSeg 结合任务感知文本增强、latent knowledge memory 和渐进训练，联合学习多种指令形式。",
+    "contribution": "作者报告模型在新 benchmark、公开数据及 zero-shot 测试中均表现较强，说明多样指令监督与明确的多任务设计有助于复杂地理场景下的分割泛化。"
+  }
+}

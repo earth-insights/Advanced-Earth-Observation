@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2601.13401",
+  "basis": "abstract",
+  "en": {
+    "question": "Can satellite VLMs perform measurements and multi-condition spatial reasoning rather than merely describe image content?",
+    "method": "SQuID supplies quantitative questions with answers derived primarily from segmentation masks and evaluates numeric responses with tolerances. Its QASR baseline lets an LLM generate programs that segment imagery and apply geometric measurements; reference-mask experiments separate perception errors from program reasoning.",
+    "contribution": "The benchmark reveals substantial weaknesses in end-to-end reasoning and identifies segmentation as an important bottleneck for modular Agent-based measurement systems."
+  },
+  "zh": {
+    "question": "卫星 VLM 能否完成计数、面积与距离测量，以及多条件空间推理，而不只是流畅地描述影像？",
+    "method": "SQuID 主要从分割掩膜构建定量问答，并用容差评价数字答案。QASR baseline 让 LLM 编写程序，调用分割与几何测量操作，再通过参考掩膜实验区分感知和程序推理误差。",
+    "contribution": "评测显示端到端模型仍有明显不足，也指出分割质量是模块化 Agent 测量系统的重要瓶颈，为训练和诊断定量遥感推理提供了依据。"
+  }
+}

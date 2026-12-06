@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2611.33990",
+  "basis": "abstract",
+  "en": {
+    "question": "How much of a foundation model's apparent advantage comes from the evaluation setup rather than the learned representation?",
+    "method": "geo-eval-harness standardizes preprocessing, probing, and adaptation for controlled comparisons of geospatial and general vision backbones. It evaluates classification and segmentation settings while reporting confidence intervals and relating inference cost to large-area mapping workloads.",
+    "contribution": "The findings show capability-specific strengths and substantial cost differences behind small accuracy gaps, making explicit protocols, uncertainty, and deployment compute central to reproducible model comparison."
+  },
+  "zh": {
+    "question": "Foundation Model 的表面优势有多少来自表示能力，又有多少来自预处理、probe 和适配设置的差异？",
+    "method": "geo-eval-harness 为地理空间和通用视觉模型提供受控比较，统一处理流程与 probe 设置，并在分类、分割任务中结合置信区间和大范围制图计算成本展开分析。",
+    "contribution": "结果显示模型优势具有任务依赖性，微小精度差距也可能伴随显著成本差异；论文据此强调固定协议、不确定性与部署算力的联合报告。"
+  }
+}

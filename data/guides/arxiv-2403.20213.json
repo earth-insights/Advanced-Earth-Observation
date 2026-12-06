@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2403.20213",
+  "basis": "abstract",
+  "en": {
+    "question": "How can remote sensing VLMs describe scenes comprehensively while refusing questions about objects that are absent?",
+    "method": "VHM trains on VersaD, whose captions include scene properties and object details, alongside HnstD, which mixes factual questions with deceptive questions about nonexistent objects. The two datasets jointly target versatility and answer honesty.",
+    "contribution": "Evaluation covers classification, question answering, and grounding, with additional demonstrations on building vectorization and honest QA, linking richer descriptions to more dependable instruction following."
+  },
+  "zh": {
+    "question": "遥感 VLM 如何兼顾全面场景理解，以及对不存在目标的诚实回答？",
+    "method": "VHM 结合两类数据训练：VersaD 提供图像属性、目标细节和整体场景的丰富描述，HnstD 则同时包含事实问题与针对不存在目标的误导性问题，减少模型无依据地肯定回答。",
+    "contribution": "实验覆盖分类、视觉问答和定位，并探索建筑矢量化、多标签分类与诚实问答，检验丰富描述和针对性指令数据对通用性与可靠性的作用。"
+  }
+}

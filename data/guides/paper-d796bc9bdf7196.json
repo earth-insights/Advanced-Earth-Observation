@@ -1,0 +1,15 @@
+{
+  "id": "paper-d796bc9bdf7196",
+  "basis": "abstract",
+  "en": {
+    "question": "Can unlabeled satellite data make Vision Transformers practical when large annotated remote sensing corpora are unavailable?",
+    "method": "The work self-supervises Transformers on in-domain imagery, evaluates the resulting task-agnostic features, and fine-tunes them for land-cover classification and segmentation. Label-efficiency ablations vary the amount of downstream supervision.",
+    "contribution": "Results show strong reusable representations and competitive task-specific performance, with substantially reduced label requirements, supporting self-supervision as a bridge between Transformer capacity and limited EO annotation resources."
+  },
+  "zh": {
+    "question": "缺少大规模标注时，无标签卫星数据能否让 Vision Transformer 有效用于遥感？",
+    "method": "研究先在领域影像上自监督预训练，评估通用表示，再微调用于土地覆盖分类与分割，并改变标注量检验数据效率。",
+    "contribution": "结果展示较强的可复用特征与有竞争力的任务性能，同时降低标签需求，支持利用预训练连接 Transformer 表达能力与有限的 EO 标注资源。"
+  },
+  "editorialAbstract": "This study examines self-supervised Transformer pretraining for Earth observation. Learned features support land-cover classification and segmentation, while fine-tuning and label-efficiency experiments show how unlabeled remote sensing imagery can reduce reliance on expensive annotations for competitive downstream performance."
+}

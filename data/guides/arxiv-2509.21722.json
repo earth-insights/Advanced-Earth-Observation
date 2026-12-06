@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2509.21722",
+  "basis": "abstract",
+  "en": {
+    "question": "Do strong natural-image foundation models provide useful representations for SAR target recognition without domain adaptation?",
+    "method": "The authors test DINOv2, DINOv3, and PE-Core directly on SAR recognition, then adapt public self-supervised models using SAR data. They study backbone choices and downstream adaptation under limited labels and changing operating conditions.",
+    "contribution": "Their AFRL-DINOv2 models improve on the tested SAR foundation-model baseline. The analysis supports SAR-specific self-supervised adaptation while showing that strong natural-image representations alone do not resolve the domain’s recognition challenges."
+  },
+  "zh": {
+    "question": "自然图像 foundation models 能否直接为 SAR 目标识别提供有效表征？",
+    "method": "研究先测试 DINOv2、DINOv3 和 PE-Core 的直接迁移，再使用 SAR 数据进行 self-supervised 适配，并比较不同 backbone 和下游适配方式在少标注、变化工作条件下的表现。",
+    "contribution": "作者报告 AFRL-DINOv2 优于所比较的 SAR foundation-model 基线，支持领域内自监督适配的价值，也说明自然图像模型的能力不能直接等同于 SAR 识别能力。"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2411.15497",
+  "basis": "abstract",
+  "en": {
+    "question": "Can controllable synthetic imagery alleviate scarce labels and underrepresented categories in remote sensing object detection?",
+    "method": "AeroGen conditions a Diffusion generator on object categories and layouts expressed as horizontal or rotated boxes. Its augmentation framework combines diversity-conditioned generation with filtering to improve the range and quality of synthetic training images.",
+    "contribution": "The authors report detection gains on DIOR, DIOR-R, and HRSC when adding generated data, linking layout-consistent image synthesis to practical improvements in downstream remote sensing detectors."
+  },
+  "zh": {
+    "question": "可控合成影像能否缓解遥感检测标签不足及稀有类别样本缺乏的问题？",
+    "method": "AeroGen 以目标类别及水平框或旋转框布局控制 Diffusion 生成，并将 diversity-conditioned generator 与过滤机制结合，提高合成数据的多样性及质量。",
+    "contribution": "作者报告加入合成数据后，DIOR、DIOR-R 和 HRSC 上的检测表现得到改善，将符合目标布局的影像合成与实际遥感 detector 训练联系起来，为数据扩充提供了方案。"
+  }
+}

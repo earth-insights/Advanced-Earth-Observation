@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2505.12099",
+  "basis": "abstract",
+  "en": {
+    "question": "Can a compact multimodal model deliver remote sensing reasoning on hardware unable to host larger seven-billion-parameter models?",
+    "method": "TinyRS builds on Qwen2-VL-2B through image pretraining, instruction tuning, Chain-of-Thought supervision, and GRPO alignment. TinyRS-R1 adds explicit reasoning to the compact model and evaluates classification, question answering, grounding, and open-ended responses.",
+    "contribution": "Reported performance matches or exceeds recent larger remote sensing models with lower memory and latency. Reasoning especially helps grounding and scene understanding, while the base model favors concise, latency-sensitive questions."
+  },
+  "zh": {
+    "question": "紧凑多模态模型能否在无法部署大型模型的硬件上提供遥感推理能力？",
+    "method": "TinyRS 基于 Qwen2-VL-2B，依次进行影像预训练、指令微调、Chain-of-Thought 监督及 GRPO 对齐；推理增强版 TinyRS-R1 覆盖分类、问答、定位和开放式回答。",
+    "contribution": "论文报告其以更低内存和延迟达到或超过近期更大的遥感模型。推理主要改善空间定位与场景理解，基础版则适合要求简短回答和低延迟的问答。"
+  }
+}

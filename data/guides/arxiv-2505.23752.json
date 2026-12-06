@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2505.23752",
+  "basis": "abstract",
+  "en": {
+    "question": "How consistently do tool-augmented LLMs plan and execute realistic remote sensing analyses?",
+    "method": "ThinkGeo provides human-curated tasks grounded in optical or SAR imagery, with expert-verified reasoning steps. A ReAct interaction loop evaluates open and closed models on both intermediate execution and final answers across diverse applications.",
+    "contribution": "The analysis exposes differences between accurate individual tool calls and consistent multistep planning, offering a domain-specific testbed for spatial reasoning through external tools."
+  },
+  "zh": {
+    "question": "工具增强 LLM 在真实遥感分析中，能否稳定完成规划与执行？",
+    "method": "ThinkGeo 以光学或 SAR 影像为依据构建人工整理任务，并提供专家核验的推理步骤；ReAct 循环同时评估开放和闭源模型的中间执行与最终答案。",
+    "contribution": "结果区分工具调用准确性和多步规划一致性，为通过外部工具开展空间推理提供领域专用测试环境。"
+  }
+}

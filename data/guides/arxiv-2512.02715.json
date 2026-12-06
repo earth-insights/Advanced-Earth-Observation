@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2512.02715",
+  "basis": "abstract",
+  "en": {
+    "question": "How can a model ground complex geospatial descriptions when the target occupies only a tiny fraction of a large remote sensing scene?",
+    "method": "GeoViS treats grounding as progressive visual search and reasoning. A tree-structured sequence of visual cues guides exploration, combining multimodal perception, spatial reasoning, and rewards to refine location hypotheses while retaining global scene context.",
+    "contribution": "Experiments on five grounding benchmarks report consistent improvements in localization metrics, cross-domain generalization, and interpretability, supporting iterative search for small targets described through complex spatial relationships."
+  },
+  "zh": {
+    "question": "当目标仅占大幅遥感影像的极小区域时，模型如何根据复杂地理空间描述完成定位？",
+    "method": "GeoViS 将定位建模为渐进式视觉搜索和推理，通过树状视觉线索组织探索，结合多模态感知、空间推理及奖励，逐步修正位置假设并保留全局场景信息。",
+    "contribution": "五个定位基准上的实验报告了定位指标、跨领域泛化及可解释性的持续改善，展示了迭代搜索对复杂空间关系描述和微小目标定位的价值。"
+  }
+}

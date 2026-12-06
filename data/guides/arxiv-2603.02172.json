@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2603.02172",
+  "basis": "abstract",
+  "en": {
+    "question": "Can sparse points with local text descriptions provide flexible control over satellite image synthesis?",
+    "method": "TerraDiT conditions a Diffusion Transformer on point locations and associated descriptions instead of requiring dense pixel maps. Adaptive local attention regulates interactions according to those point queries, and experiments examine domain-specific image-alignment and geolocation representations.",
+    "contribution": "The authors report strong generation performance, proposing an annotation-friendly control interface that combines spatial placement with richer semantics while simplifying inference requirements for controllable remote sensing generation."
+  },
+  "zh": {
+    "question": "稀疏位置点及其局部文本描述，能否为卫星影像生成提供灵活控制？",
+    "method": "TerraDiT 将点坐标与对应描述作为 Diffusion Transformer 的条件，替代获取成本较高的密集像素图；自适应 local attention 根据点 query 调节关注范围，并比较领域图像对齐及地理定位表征的设计。",
+    "contribution": "作者报告了较强生成表现，提出一种便于标注、兼顾空间放置与丰富语义的控制接口，简化可控遥感合成的输入需求。"
+  }
+}

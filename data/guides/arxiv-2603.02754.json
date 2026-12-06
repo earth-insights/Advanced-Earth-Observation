@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2603.02754",
+  "basis": "abstract",
+  "en": {
+    "question": "How can factual and logical hallucinations in remote sensing visual question answering be diagnosed and reduced without retraining?",
+    "method": "RSHBench introduces a protocol for fine-grained hallucination evaluation. RADAR uses a model’s internal attention during inference to direct progressive localization and detailed reasoning about local regions, addressing failures to ground answers in visual evidence.",
+    "contribution": "Experiments across diverse MLLMs report improved question-answering performance and reductions in both hallucination types. The approach offers a training-free mechanism for inspecting large scenes and small targets more carefully."
+  },
+  "zh": {
+    "question": "如何在无需重新训练的情况下，诊断并减少遥感视觉问答中的事实和逻辑幻觉？",
+    "method": "RSHBench 提供细粒度幻觉诊断协议；RADAR 在推理时利用 MLLM 内部注意力，引导逐步定位及局部细节推理，缓解回答未能对应真实视觉证据的问题。",
+    "contribution": "多种 MLLM 上的实验报告了问答性能提升，以及两类幻觉的减少。该方法为大场景和小目标分析提供了无需训练的视觉证据核查机制。"
+  }
+}

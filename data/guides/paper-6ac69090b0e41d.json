@@ -1,0 +1,14 @@
+{
+  "id": "paper-6ac69090b0e41d",
+  "basis": "abstract",
+  "en": {
+    "question": "What training data help text-to-image models generate remote sensing scenes across sensors, resolutions, and weather conditions?",
+    "method": "MMM-RS standardizes existing datasets, generates captions with a VLM, and applies manual correction and screening. Additional processing varies ground sample distance and environment within a unified multimodal resource.",
+    "contribution": "Generation experiments show that off-the-shelf Diffusion models can learn diverse remote sensing outputs, establishing a benchmark for conditioning image synthesis on properties that generic natural-image collections underrepresent."
+  },
+  "zh": {
+    "question": "怎样的训练数据能支持跨传感器、分辨率和天气的遥感 text-to-image 生成？",
+    "method": "MMM-RS 统一已有数据集，使用 VLM 生成描述并人工修订筛选，再引入不同地面采样距离与环境条件，构成多模态图文资源。",
+    "contribution": "生成实验展示现成 Diffusion 模型学习多样遥感输出的能力，为通用自然图像语料覆盖不足的尺度、视角和观测条件建立专门 benchmark。"
+  }
+}

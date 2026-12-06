@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2507.05390",
+  "basis": "abstract",
+  "en": {
+    "question": "Are general foundation models sufficient for agricultural monitoring, or does the domain need a more specialized model?",
+    "method": "The work proposes CropFM as a requirements framework, surveys existing foundation models against agricultural needs, and empirically tests two representative models on crop-type mapping, phenology estimation, and yield estimation.",
+    "contribution": "Its contribution is an agriculture-centered assessment linking model capabilities to distinct monitoring tasks; the authors argue that observed gaps motivate a dedicated agricultural foundation model rather than assuming general remote sensing transfer will suffice."
+  },
+  "zh": {
+    "question": "通用 foundation model 是否足以支持农业监测，还是需要专门面向农业的模型？",
+    "method": "研究以 CropFM 提出理想农业模型的需求框架，据此梳理已有通用模型，并选择两个代表模型，实测作物类型制图、物候估计和产量估计三类任务。",
+    "contribution": "其贡献是从农业问题出发，将模型能力与具体监测需求对应。作者认为现有适配不足提示了农业专用 foundation model 的必要性，也为后续模型设计提供任务导向的评估依据。"
+  }
+}

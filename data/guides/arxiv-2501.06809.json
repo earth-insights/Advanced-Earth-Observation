@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2501.06809",
+  "basis": "abstract",
+  "en": {
+    "question": "How can free-form text reliably identify the right pixels in a remote sensing image?",
+    "method": "RSRefSeg uses CLIP for image and text encoding, applying global and local textual semantics to activate relevant visual features. These activations become prompts for SAM, which handles detailed mask refinement through its pretrained segmentation capability.",
+    "contribution": "Evaluation on RRSIS-D reports improved referring segmentation, illustrating how pre-aligned semantic representations and general mask generation can cooperate to address fine-grained cross-modal alignment."
+  },
+  "zh": {
+    "question": "自由文本如何可靠地对应到遥感影像中的目标像素？",
+    "method": "RSRefSeg 使用 CLIP 编码图像与文本，以全局和局部文本语义筛选并激活相关视觉特征；随后将这些特征转为 SAM 的 prompt，利用其预训练分割能力细化 mask。",
+    "contribution": "RRSIS-D 实验报告指代分割提升，展示预对齐语义空间与通用 mask 生成能力的协作，为缓解细粒度跨模态对应不稳定提供方案。"
+  }
+}

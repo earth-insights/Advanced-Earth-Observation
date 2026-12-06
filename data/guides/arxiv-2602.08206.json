@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2602.08206",
+  "basis": "abstract",
+  "en": {
+    "question": "How can open-vocabulary segmentation distinguish remote sensing classes with similar spectral appearances or spatial structures?",
+    "method": "GR-CoT combines offline knowledge distillation with online instance reasoning. The offline stream develops interpretation criteria for confusing categories; the online stream anchors the scene, separates visual factors, and synthesizes knowledge into an image-adaptive vocabulary for downstream segmentation.",
+    "contribution": "Experiments on LoveDA and GID5 report improved overall performance and semantically more coherent predictions, positioning explicit geospatial reasoning as a complement to passive image-text similarity matching."
+  },
+  "zh": {
+    "question": "面对光谱外观或空间结构相近的类别，open-vocabulary 遥感分割如何缓解语义歧义？",
+    "method": "GR-CoT 结合离线知识蒸馏与在线实例推理：离线构建易混淆类别的解释标准，在线执行宏观场景锚定、视觉特征解耦及知识决策综合，生成供下游分割使用的影像自适应词表。",
+    "contribution": "LoveDA 与 GID5 实验报告了整体性能提升和更连贯的语义预测，展示了显式地理空间推理对图文相似度匹配的补充作用。"
+  }
+}

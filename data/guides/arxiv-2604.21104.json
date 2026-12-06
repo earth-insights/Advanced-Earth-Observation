@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2604.21104",
+  "basis": "abstract",
+  "en": {
+    "question": "Which properties of a pretraining dataset actually predict geospatial foundation-model transfer performance?",
+    "method": "The study constructs global and continent-specific pretraining sets and evaluates them on corresponding global and regional tasks. It then analyzes dataset diversity using continental coverage, biomes, land cover, and spectral values.",
+    "contribution": "European pretraining data performs strongly in the reported comparisons, while spectral diversity correlates more closely with performance than the other tested diversity measures. The released datasets and framework enable controlled investigation of data composition independently of architectural changes."
+  },
+  "zh": {
+    "question": "预训练数据的哪些多样性特征能更好地预测地理空间模型的迁移表现？",
+    "method": "研究构造全球及各洲预训练集，分别进行全球和区域下游评测，再分析大陆覆盖、生物群系、土地覆盖与光谱数值等不同维度的数据多样性。",
+    "contribution": "在所报告的比较中，欧洲预训练数据表现突出，而光谱多样性与性能的关联强于其他受测指标。公开数据集和实验框架有助于将数据组成的影响从架构变化中单独分离出来研究。"
+  }
+}

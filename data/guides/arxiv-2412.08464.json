@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2412.08464",
+  "basis": "abstract",
+  "en": {
+    "question": "How can synthetic remote sensing scenes preserve plausible relationships between foreground objects and their surroundings?",
+    "method": "CC-Diff introduces a Dual Re-sampler with a Context Bridge to model foreground-background dependence. Foreground-aware attention further conditions background feature generation on the objects that should inhabit the scene.",
+    "contribution": "Image-quality comparisons and downstream detection experiments support more coherent synthesis, showing that contextual relationships matter both for visual realism and for the usefulness of generated images as training data."
+  },
+  "zh": {
+    "question": "合成遥感场景如何保持前景目标与周围环境之间的合理关系？",
+    "method": "CC-Diff 使用含 Context Bridge 的 Dual Re-sampler 显式建模前景与背景依赖，再以前景感知 attention 约束背景特征生成，使环境与目标相互协调。",
+    "contribution": "图像质量比较和下游检测实验支持更连贯的合成效果，说明上下文关系既影响视觉真实性，也影响生成数据用作训练样本时的实际价值。"
+  }
+}

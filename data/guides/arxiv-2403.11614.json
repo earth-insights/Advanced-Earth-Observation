@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2403.11614",
+  "basis": "abstract",
+  "en": {
+    "question": "How can remote sensing image generation obey multiple control sources instead of relying on text descriptions alone?",
+    "method": "CRS-Diff combines Diffusion generation with simultaneous text, metadata, and image conditions. A conditional control mechanism performs multiscale feature fusion to strengthen and coordinate guidance from these complementary inputs.",
+    "contribution": "Quantitative and qualitative experiments under single- and multiple-condition settings report improved image generation. The study also demonstrates use as a synthetic-data engine for downstream tasks such as road extraction, linking controllable generation with practical remote sensing training needs."
+  },
+  "zh": {
+    "question": "遥感影像生成如何同时遵循多种控制信息，而非仅依赖文本描述？",
+    "method": "CRS-Diff 将 Diffusion 与文本、元数据和影像条件结合，通过专门的控制机制执行多尺度特征融合，增强并协调不同来源的生成引导。",
+    "contribution": "单条件及多条件实验在定量和定性上均报告了生成质量提升，还展示了为道路提取等下游任务提供合成训练数据的能力，将可控生成与实际遥感数据需求连接起来。"
+  }
+}

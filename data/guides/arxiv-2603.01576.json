@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2603.01576",
+  "basis": "abstract",
+  "en": {
+    "question": "Do geospatial foundation models offer consistent advantages for cryosphere segmentation, especially in poorly represented regions and with few labels?",
+    "method": "Cryo-Bench brings together six datasets covering several cryospheric components and optical or radar observations. A common protocol compares thirteen pretrained models with U-Net and Transformer baselines under frozen-encoder, fine-tuning and few-shot conditions.",
+    "contribution": "The results show that rankings depend strongly on adaptation and optimization: frozen features do not guarantee superiority, while appropriate fine-tuning and sparse-label transfer can favor foundation models."
+  },
+  "zh": {
+    "question": "地理空间 Foundation Models 在冰冻圈分割中，能否稳定优于从头训练的模型？",
+    "method": "Cryo-Bench 整合六个数据集与多种光学、雷达观测，统一比较十三个预训练模型及 U-Net、Transformer 基线，覆盖冻结编码器、微调和少样本设置。",
+    "contribution": "结论强调适配方式的重要性：冻结特征未必占优，合理优化和微调则能释放部分模型的优势，少标注迁移也呈现不同于全量训练的结果。"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2312.16410",
+  "basis": "abstract",
+  "en": {
+    "question": "How can pretrained vision models detect building changes without change annotations while suppressing misleading appearance differences?",
+    "method": "SCM combines SAM and CLIP, recalibrates multiscale features, and integrates them from coarse to fine to sharpen change boundaries. Piecewise Semantic Attention supplies semantic information without additional training to reduce pseudo changes.",
+    "contribution": "Experiments on two building-change datasets report higher intersection-over-union, supporting semantic foundation-model features as a resource for unsupervised very-high-resolution change detection."
+  },
+  "zh": {
+    "question": "无需变化标注时，预训练视觉模型如何检测建筑变化并抑制伪变化？",
+    "method": "SCM 结合 SAM 与 CLIP，对多尺度特征重新校准并自顶向下融合，以增强变化边界；Piecewise Semantic Attention 在无需训练的条件下提供语义表示，降低外观差异造成的误判。",
+    "contribution": "两个建筑变化数据集的实验报告 IoU 改善，检验 foundation model 的分割和语义特征在超高分辨率无监督变化检测中的可用性。"
+  }
+}

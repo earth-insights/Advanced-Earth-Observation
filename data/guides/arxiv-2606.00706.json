@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2606.00706",
+  "basis": "abstract",
+  "en": {
+    "question": "How can retrieval preserve within-sensor neighborhoods while aligning images produced by different sensing physics?",
+    "method": "CR-JEPA combines modality-specific stems, a shared Transformer, and masked latent prediction within and across modalities. Gaussian regularization stabilizes retrieval projections, while separate unified and cross-modal heads divide the two retrieval objectives.",
+    "contribution": "Evaluations on multimodal retrieval datasets report improved cross-sensor search with competitive same-modal performance, suggesting that predictive representation learning and decoupled projections can balance different forms of similarity."
+  },
+  "zh": {
+    "question": "跨传感检索如何对齐不同成像机制，同时保留同模态内部的相似关系？",
+    "method": "CR-JEPA 结合模态专属 stem、共享 Transformer 及模态内和跨模态 masked latent prediction，通过 Gaussian regularization 稳定投影，再用分离的检索 head 分担统一检索与跨模态目标。",
+    "contribution": "多模态数据集实验报告跨传感检索提升并保持同模态竞争力，说明预测式表示学习与解耦投影可以平衡不同层面的相似性。"
+  }
+}

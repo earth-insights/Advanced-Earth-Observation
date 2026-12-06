@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2307.15266",
+  "basis": "abstract",
+  "en": {
+    "question": "What kind of language supervision is needed to develop and evaluate remote sensing vision-language models?",
+    "method": "RSGPT introduces RSICap, a curated set of human-written remote sensing captions containing detailed scene and object information. It also provides RSIEval with image descriptions and visual question-answer pairs for evaluating domain-oriented multimodal understanding.",
+    "contribution": "The work emphasizes annotation quality and descriptive richness rather than scale alone. Its datasets support research into adapting large VLMs using concise, high-quality supervision and provide a common resource for assessing remote sensing captioning and visual question answering."
+  },
+  "zh": {
+    "question": "发展与评估遥感 VLM，需要怎样的语言监督数据？",
+    "method": "RSGPT 提出人工编写的 RSICap，提供包含场景、目标属性、数量和位置等细节的遥感描述，并构建包含图像描述及视觉问答的 RSIEval，用于评估领域多模态理解。",
+    "contribution": "这项工作突出标注质量和描述丰富度，而非只追求样本规模。相关数据支持研究如何以高质量监督适配大型 VLM，也为遥感 captioning 与视觉问答提供共同测试资源。"
+  }
+}

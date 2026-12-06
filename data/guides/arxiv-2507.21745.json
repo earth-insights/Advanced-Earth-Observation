@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2507.21745",
+  "basis": "abstract",
+  "en": {
+    "question": "Can satellite vision-language reasoning improve with only a handful of examples and without expensive caption supervision?",
+    "method": "The framework applies reinforcement learning with verifiable rewards to satellite VLMs. Policy-gradient training uses binary correctness or overlap-based rewards, with as little as one curated example; experiments also vary the number of examples, prompt construction, and loss weighting.",
+    "contribution": "The authors report gains across classification, question answering, and grounding, while noting mild task-specific overfitting in the one-shot setting and sensitivity to training choices."
+  },
+  "zh": {
+    "question": "无需昂贵 caption 标注，仅用极少样本能否提升卫星 VLM 的推理能力？",
+    "method": "该方法将 RLVR 引入卫星影像，通过可核验的二元正确性或 IoU 奖励进行 policy-gradient 优化，最少仅需一个精选样本，并研究样本数量、prompt 与损失权重的影响。",
+    "contribution": "作者报告分类、问答与 grounding 均获改善，更多少量样本可接近大量标注训练的模型；同时指出 one-shot 设置存在轻微任务过拟合，训练设计会影响稳定性。"
+  }
+}

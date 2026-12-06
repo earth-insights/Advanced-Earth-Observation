@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2611.11398",
+  "basis": "abstract",
+  "en": {
+    "question": "Can sparse autoencoders make dense Earth embeddings easier to inspect without confusing sparsity-induced patterns with learned meaning?",
+    "method": "The study decomposes AlphaEarth and TESSERA embeddings and evaluates reconstruction, concept alignment and spatial scale against matched baselines, including a fixed random dictionary. It also explores land-cover sub-concepts and out-of-distribution detection.",
+    "contribution": "The findings separate the benefits of learned reconstruction from properties produced by sparsity alone, while treating the application demonstrations as exploratory rather than deployment-ready."
+  },
+  "zh": {
+    "question": "稀疏 autoencoder 能否解释 Earth Embeddings，而不把稀疏性产生的现象误当成已学语义？",
+    "method": "研究分解 AlphaEarth 和 TESSERA 表征，以匹配基线比较重建、概念对齐和空间尺度，并加入固定随机字典对照及两项探索应用。",
+    "contribution": "结果区分学习字典的重建收益与稀疏性自身的效应；地表子概念发现和分布外检测目前仍属探索，尚不能视为可靠部署方案。"
+  }
+}

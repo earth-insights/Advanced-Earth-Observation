@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2308.12509",
+  "basis": "abstract",
+  "en": {
+    "question": "How can pretrained vision-language knowledge transfer efficiently to remote sensing image-text retrieval as data continually grows?",
+    "method": "The framework combines CLIP with a multimodal remote sensing adapter and a hybrid multimodal contrastive objective. The objective addresses high similarity among samples within the same modality, while a small trainable parameter set avoids updating the full pretrained model.",
+    "contribution": "Extensive comparisons report retrieval performance comparable to or better than full fine-tuning at substantially lower training cost, supporting parameter-efficient adaptation for remote sensing vision-language tasks."
+  },
+  "zh": {
+    "question": "随着遥感数据持续增长，如何低成本迁移预训练图文知识来完成跨模态检索？",
+    "method": "该框架将 CLIP 与多模态遥感 adapter 结合，并设计 hybrid multimodal contrastive 目标，处理遥感数据模态内部相似度较高的问题；训练时仅更新少量参数，避免完整微调。",
+    "contribution": "作者报告其检索表现可匹敌或超过 full fine-tuning，同时显著减少训练成本，说明 parameter-efficient adaptation 可为遥感视觉语言任务提供实用迁移方式。"
+  }
+}

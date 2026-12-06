@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2412.15190",
+  "basis": "abstract",
+  "en": {
+    "question": "How can a conversational assistant work across Earth observation sensors, resolutions, and time sequences rather than a fixed image format?",
+    "method": "EarthDial uses an instruction-tuning collection exceeding 11 million pairs, covering RGB, SAR, near-infrared, and other spectral inputs. Training spans classification, detection, captions, grounding, visual reasoning, and temporal change analysis.",
+    "contribution": "Evaluation on 44 downstream datasets reports improvements over generic and specialized models, supporting interactive exploration of heterogeneous imagery for environmental monitoring, disaster response, and resource management."
+  },
+  "zh": {
+    "question": "如何让对话助手处理不同传感器、分辨率及时间序列的地球观测数据，而不局限于固定影像格式？",
+    "method": "EarthDial 使用超过一千一百万组指令数据，覆盖 RGB、SAR、近红外等输入，并训练分类、检测、描述、定位、视觉推理与时序变化分析能力。",
+    "contribution": "在 44 个下游数据集上的评估报告了相较通用和领域模型的提升，为环境监测、灾害响应及资源管理中的异构影像交互分析提供支持。"
+  }
+}

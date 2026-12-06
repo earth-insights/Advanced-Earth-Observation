@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2503.01181",
+  "basis": "abstract",
+  "en": {
+    "question": "Can SAR pretraining reduce the influence of speckle and extreme intensities through physically motivated reconstruction weighting?",
+    "method": "SAR-W-MixMAE adapts MixMAE to Sentinel-1 imagery and weights its reconstruction error according to backscatter intensity. The objective is to limit the influence of noisy or very large values rather than treat all pixels identically.",
+    "contribution": "The authors report promising pretraining and downstream results, particularly for flood detection. The study highlights SAR measurement statistics as a useful source of inductive bias when transferring masked-autoencoder methods originally validated mainly on optical imagery."
+  },
+  "zh": {
+    "question": "能否利用 SAR 物理统计设计重建权重，减弱 speckle 与极端强度的影响？",
+    "method": "SAR-W-MixMAE 将 MixMAE 用于 Sentinel-1 影像，并按后向散射强度调整重建误差权重，避免噪声和特别大的像素值在训练中占据过强作用。",
+    "contribution": "作者报告预训练和下游应用，尤其洪水检测中的积极结果。该研究说明，将主要面向光学影像验证的 masked-autoencoder 方法迁入 SAR 时，传感器测量统计可以提供有用的归纳偏置。"
+  }
+}

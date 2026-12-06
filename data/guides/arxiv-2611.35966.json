@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2611.35966",
+  "basis": "abstract",
+  "en": {
+    "question": "How broadly can a frozen Earth observation encoder transfer across sensor bands, resolutions, and downstream tasks?",
+    "method": "Clay v1.5 conditions a masked-autoencoder ViT on band wavelengths and ground sampling distance. This technical report documents the released model’s two-stage training and evaluates it across varied optical, SAR, classification, and segmentation settings.",
+    "contribution": "The results show broad utility but also task-dependent weaknesses, particularly for seasonal applications where temporal models lead. The report provides practical lessons about decoders, feature readout, cross-sensor alignment, dimensionality reduction, and the choice of evaluation probe."
+  },
+  "zh": {
+    "question": "冻结的地球观测编码器能在不同波段、分辨率和下游任务间泛化到什么程度？",
+    "method": "Clay v1.5 以波段波长和地面采样距离作为条件，使用 masked-autoencoder ViT；技术报告补充已发布模型的两阶段训练细节，并跨光学、SAR、分类及分割设置评估。",
+    "contribution": "结果展示较广适用性，也揭示时序季节性任务中的短板。文章进一步总结解码器、特征读取、跨传感器对齐、降维和 probing 选择等经验，便于实际使用时理解性能差异。"
+  }
+}

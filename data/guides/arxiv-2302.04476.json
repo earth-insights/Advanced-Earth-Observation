@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2302.04476",
+  "basis": "abstract",
+  "en": {
+    "question": "Can useful geospatial foundation models be developed without paying the cost of training large backbones entirely from scratch?",
+    "method": "The study constructs GeoPile, a compact and diverse multi-source image collection, and continually pretrains ImageNet-22k models with multiple objectives. This preserves useful general visual representations while allowing the backbone to acquire remote-sensing-specific features.",
+    "contribution": "Evaluations spanning classification, segmentation, change detection, and super-resolution report improvements over earlier geospatial pretraining approaches, motivating continual adaptation as a more resource-conscious route to foundation models."
+  },
+  "zh": {
+    "question": "怎样在不完全从零训练大型 backbone 的情况下，兼顾成本与遥感领域的表示学习效果？",
+    "method": "研究先构建紧凑且多样的多源 GeoPile 数据集，再对 ImageNet-22k 模型进行多目标 continual pretraining，在保留通用视觉特征的同时学习地理空间领域信息。",
+    "contribution": "分类、分割、变化检测和超分辨率等任务的实验显示，该方法优于比较的地理空间预训练方案，为较低资源成本的 Foundation Model 建设提供了思路。"
+  }
+}
