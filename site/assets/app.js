@@ -24,7 +24,6 @@
     globeLabel:'Interactive Earth. Drag or use left and right arrow keys to rotate.',
     alphaXivAttribution:'Reproduced from', guideLoading:'Loading the overview…',
     guideLoadError:'The overview could not be loaded. Read it on alphaXiv.',
-    visitorTitle:'Visitors', visitorStats:'View statistics',
     visitorMap:'Visitor locations and page views', visitorLoading:'Loading visitor map…',
     visitorUnavailable:'Open the visitor map on MapMyVisitors.'
   });
@@ -34,7 +33,6 @@
     globeLabel:'交互地球。拖动鼠标或使用左右方向键旋转。',
     alphaXivAttribution:'转载自', guideLoading:'正在加载导读…',
     guideLoadError:'导读暂时加载失败，可前往 alphaXiv 阅读。',
-    visitorTitle:'访客足迹', visitorStats:'查看统计',
     visitorMap:'访客地域分布与访问量', visitorLoading:'正在加载访客地图…',
     visitorUnavailable:'前往 MapMyVisitors 查看访客地图。'
   });
@@ -235,9 +233,13 @@
     const footer=document.querySelector('body > footer');if(!footer)return;
     const section=document.createElement('section');
     section.id='visitor-map-section';section.className='visitor-section';
-    section.setAttribute('aria-labelledby','visitor-title');
-    section.innerHTML=`<div class="visitor-heading"><h2 id="visitor-title" data-i18n="visitorTitle">${esc(t('visitorTitle'))}</h2><a class="visitor-stats-link" href="${widget.dashboard}" target="_blank" rel="noopener noreferrer"><span data-i18n="visitorStats">${esc(t('visitorStats'))}</span><span aria-hidden="true">↗</span></a></div><div class="visitor-map-panel"><div id="visitor-map-widget" class="visitor-map-widget" role="group" data-i18n-aria="visitorMap" aria-label="${esc(t('visitorMap'))}"></div><a class="visitor-map-status" href="${widget.dashboard}" target="_blank" rel="noopener noreferrer"><span data-i18n="visitorLoading">${esc(t('visitorLoading'))}</span><span aria-hidden="true">↗</span></a><a class="visitor-provider" href="${widget.dashboard}" target="_blank" rel="noopener noreferrer">MapMyVisitors</a></div>`;
-    footer.before(section);
+    section.setAttribute('data-i18n-aria','visitorMap');
+    section.setAttribute('aria-label',t('visitorMap'));
+    section.innerHTML=`<div class="visitor-map-panel"><div id="visitor-map-widget" class="visitor-map-widget" role="group" data-i18n-aria="visitorMap" aria-label="${esc(t('visitorMap'))}"></div><a class="visitor-map-status" href="${widget.dashboard}" target="_blank" rel="noopener noreferrer"><span data-i18n="visitorLoading">${esc(t('visitorLoading'))}</span><span aria-hidden="true">↗</span></a><a class="visitor-provider" href="${widget.dashboard}" target="_blank" rel="noopener noreferrer">MapMyVisitors</a></div>`;
+    const about=document.querySelector('#about');
+    const aboutCopy=about?.querySelector('.about-copy');
+    if(aboutCopy){about.classList.add('has-visitor-map');aboutCopy.before(section);}
+    else footer.before(section);
     const status=section.querySelector('.visitor-map-status');
     const unavailable=()=>{status.hidden=false;status.querySelector('span').dataset.i18n='visitorUnavailable';status.querySelector('span').textContent=t('visitorUnavailable');};
     // Local previews must not add visits to the public site's statistics.

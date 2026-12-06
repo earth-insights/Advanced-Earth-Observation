@@ -7,7 +7,9 @@ separately by the site's MapMyVisitors widget.
 
 ## Visitor statistics
 
-The footer visitor map uses the official MapMyVisitors script configured in
+The visitor map sits between the title and copy in the homepage About section,
+with no separate visitor heading or statistics link. On paper pages it is
+centered above the footer. It uses the official MapMyVisitors script configured in
 `prepareVisitorMap()` in `site/assets/app.js`. Its background, land, markers, and
 text colors match the atlas palette. The linked statistics dashboard is
 https://mapmyvisitors.com/web/1c9vz. The same widget runs on the homepage and
