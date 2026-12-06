@@ -15,6 +15,7 @@ Reusable satellite embeddings, aligned multimodal representations, and studies o
 
 - DUNIA: Pixel-Sized Embeddings via Cross-Modal Alignment for Earth Observation Applications. ICML'2025. [[Paper](https://www.alphaxiv.org/abs/2502.17066) | [Code](https://github.com/AI4Forest/DUNIA)]
 - VLM2GeoVec: Toward Universal Multimodal Embeddings for Remote Sensing. arXiv'2025. [[Paper](https://www.alphaxiv.org/abs/2512.11490)]
+- MoRA: Mobility as the Backbone for Geospatial Representation Learning at Scale. ICLR'2026. [[Paper](https://www.alphaxiv.org/abs/2506.01297) | [Code](https://github.com/ylzhouchris/MoRA)]
 - Geo-Embed: Towards Unified Multimodal Embeddings for Urban Understanding. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2608.03826)]
 - Towards Consistent Geospatial Representations: Aligning One Encoder to Many Foundation Models. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2610.28313)]
 
@@ -34,6 +35,7 @@ Reusable satellite embeddings, aligned multimodal representations, and studies o
 - Geographic Location Encoding with Spherical Harmonics and Sinusoidal Representation Networks. ICLR'2024. [[Paper](https://www.alphaxiv.org/abs/2310.06743)]
 - Geolocation Representation from Large Language Models Are Generic Enhancers for Spatio-Temporal Learning. AAAI'2025. [[Paper](https://www.alphaxiv.org/abs/2408.12116)]
 - Poly2Vec: Polymorphic Fourier-Based Encoding of Geospatial Objects for GeoAI Applications. ICML'2025. [[Paper](https://www.alphaxiv.org/abs/2408.14806) | [Code](https://github.com/USC-InfoLab/poly2vec)]
+- Geo2Vec: Shape- and Distance-Aware Neural Representation of Geospatial Entities. AAAI'2026. [[Paper](https://www.alphaxiv.org/abs/2508.19305) | [Code](https://github.com/chuchen2017/GeoNeuralRepresentation)]
 
 ## Geo-Textual Urban Representations
 
@@ -46,3 +48,7 @@ Reusable satellite embeddings, aligned multimodal representations, and studies o
 ## Geographic and Temporal Conditioning
 
 - Dynamic MLP for Fine-Grained Image Classification by Leveraging Geographical and Temporal Information. CVPR'2022. [[Paper](https://www.alphaxiv.org/abs/2203.03253)]
+
+## Satellite-Informed Urban Mobility Generation
+
+- Sat2Flow: A Structure-Aware Diffusion Framework for Human Flow Generation from Satellite Imagery. AAAI'2026. [[Paper](https://www.alphaxiv.org/abs/2508.19499)]

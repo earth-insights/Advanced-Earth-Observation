@@ -18,6 +18,7 @@
 ## Multimodal Crop Yield Forecasting
 
 - MMST-ViT: Climate Change-aware Crop Yield Prediction via Multi-Modal Spatial-Temporal Vision Transformer. ICCV'2023. [[Paper](https://www.alphaxiv.org/abs/2309.09067)]
+- VITA: Variational Pretraining of Transformers for Climate-Robust Crop Yield Forecasting. AAAI AI for Social Impact'2026. [[Paper](https://www.alphaxiv.org/abs/2508.03589)]
 
 ## Weakly Supervised Crop Mapping
 

@@ -1,64 +1,65 @@
 {
   "updatedAt": "2026-12-06",
-  "batch": "conference-backfill-geographic-structure-and-observation-forecasting",
+  "batch": "conference-backfill-multimodal-geography-and-weather-quality",
   "addedPaperIds": [
-    "arxiv-2405.14702",
-    "arxiv-2505.10281",
-    "arxiv-2510.15978",
-    "arxiv-2412.08287",
-    "arxiv-2506.03371",
-    "arxiv-2203.03253",
-    "arxiv-2309.15372",
-    "arxiv-2512.02697",
-    "arxiv-2506.14786"
+    "arxiv-2508.19499",
+    "arxiv-2511.13259",
+    "arxiv-2508.03589",
+    "arxiv-2508.19305",
+    "arxiv-2506.01297",
+    "arxiv-2410.04546",
+    "arxiv-2406.01029",
+    "arxiv-2508.09560",
+    "arxiv-2508.12291",
+    "arxiv-2510.26795"
   ],
   "papers": [
     {
-      "id": "arxiv-2510.15978",
-      "label": "Forecasting in satellite observation space",
+      "id": "arxiv-2508.12291",
+      "label": "Interpreting radar forecast quality",
       "reason": {
-        "en": "Masked multimodal assimilation initializes observation-space weather dynamics.",
-        "zh": "用 masked multimodal assimilation 初始化观测空间中的天气动力学预报。"
+        "en": "Multimodal analysis links radar forecast attributes with detailed quality reports.",
+        "zh": "通过 multimodal analysis，将雷达预报物理属性与详细质量报告联系起来。"
       }
     },
     {
-      "id": "arxiv-2506.14786",
-      "label": "Physical context in visual time series",
+      "id": "arxiv-2508.03589",
+      "label": "Climate-robust crop yield forecasting",
       "reason": {
-        "en": "Physics-informed positional encoding aligns satellite imagery and numerical sequences.",
-        "zh": "以 physics-informed positional encoding 对齐卫星图像与数值序列。"
+        "en": "Seasonal variational pretraining transfers satellite weather context to sparse crop observations.",
+        "zh": "用 seasonality-aware variational pretraining，将卫星气象信息迁移到有限观测下的作物产量预测。"
       }
     },
     {
-      "id": "arxiv-2505.10281",
-      "label": "Cross-satellite marine-fog evaluation",
+      "id": "arxiv-2508.19499",
+      "label": "Satellite-informed human flow generation",
       "reason": {
-        "en": "Multiple coastal regions and satellites test detection and forecasting transfer.",
-        "zh": "通过多沿海区域、多卫星数据评估海雾检测与预报迁移。"
+        "en": "Region-order-aware diffusion learns urban origin-destination flows from satellite context.",
+        "zh": "以具备 region-order 感知能力的 diffusion，从卫星上下文学习城市 OD 流量。"
       }
     },
     {
-      "id": "arxiv-2309.15372",
-      "label": "Adaptive remote-sensing context",
+      "id": "arxiv-2510.26795",
+      "label": "Continent-scale visual localization",
       "reason": {
-        "en": "Learned scale actions gather useful segmentation context beyond fixed patches.",
-        "zh": "学习 scale-selection actions，获取固定 patch 之外的有效分割上下文。"
+        "en": "Learned place prototypes and aerial embeddings scale fine-grained geographic retrieval.",
+        "zh": "结合 learned place prototypes 与 aerial embeddings，扩展大范围精细地理检索。"
       }
     },
     {
-      "id": "arxiv-2412.08287",
-      "label": "Decision-aware geographic structure",
+      "id": "arxiv-2508.19305",
+      "label": "Unified geographic geometry embeddings",
       "reason": {
-        "en": "Graph learning incorporates a combinatorial optimization layer for districting.",
-        "zh": "在 graph learning 中融入组合优化层，学习地理区域划分。"
+        "en": "Adaptive signed distance fields encode point, polyline and polygon geometry.",
+        "zh": "用自适应 signed distance fields 表示 point、polyline 与 polygon 的几何形状。"
       }
     },
     {
-      "id": "arxiv-2512.02697",
-      "label": "Semantic anchors across geographic views",
+      "id": "arxiv-2406.01029",
+      "label": "Aerial relationships through time",
       "reason": {
-        "en": "Text bridges drone, satellite and street-view representations in GeoBridge.",
-        "zh": "通过 text semantic anchors 对齐 drone、satellite 与 street-view 表示。"
+        "en": "Cyclic graph attention tracks object relations and recurring temporal patterns in aerial video.",
+        "zh": "以 cyclic graph attention 建模航拍视频中的对象关系与重复时序模式。"
       }
     }
   ]

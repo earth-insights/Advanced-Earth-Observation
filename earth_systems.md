@@ -73,3 +73,7 @@
 ## Hydrologic and Flood Modeling
 
 - Pluvial Flood Emulation with Hydraulics-informed Message Passing. ICML'2024. [[Paper](https://proceedings.mlr.press/v235/kazadi24a.html)]
+
+## Weather Forecast Quality and Interpretation
+
+- RadarQA: Multi-modal Quality Analysis of Weather Radar Forecasts. NeurIPS'2025. [[Paper](https://www.alphaxiv.org/abs/2508.12291)]

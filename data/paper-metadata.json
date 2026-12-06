@@ -21342,6 +21342,509 @@
         "arxivSource": "http://arxiv.org/abs/2506.14786v1",
         "note": "Official bibliography retained; source-version and orthographic differences remain explicit."
       }
+    },
+    "arxiv-2508.19499": {
+      "title": "Sat2Flow: A Structure-Aware Diffusion Framework for Human Flow Generation from Satellite Imagery",
+      "arxiv": "2508.19499",
+      "arxivVersion": 2,
+      "year": 2026,
+      "venue": "AAAI",
+      "conferenceName": "AAAI",
+      "authors": [
+        "Xiangxu Wang",
+        "Tianhong Zhao",
+        "Wei Tu",
+        "Bowen Zhang",
+        "Guanzhou Chen",
+        "Jinzhou Cao"
+      ],
+      "published": "2025-08-27T01:05:37Z",
+      "publicationDate": "2026-03",
+      "doi": "10.1609/aaai.v40i19.38621",
+      "abstract": "Origin-Destination (OD) flow matrices are critical for urban mobility analysis, supporting traffic forecasting, infrastructure planning, and policy design. Existing methods face two key limitations: (1) reliance on costly auxiliary features (e.g., Points of Interest, socioeconomic statistics) with limited spatial coverage, and (2) fragility to spatial topology changes, where reordering urban regions disrupts the structural coherence of generated flows. We propose Sat2Flow, a structure-aware diffusion framework that generates structurally coherent OD flows using only satellite imagery. Our approach employs a multi-kernel encoder to capture diverse regional interactions and a permutation-aware diffusion process that maintains consistency across regional orderings. Through joint contrastive training linking satellite features with OD patterns and equivariant diffusion training enforcing structural invariance, Sat2Flow ensures topological robustness under arbitrary regional reindexing. Experiments on real-world datasets show that Sat2Flow outperforms physics-based and data-driven baselines in accuracy while preserving flow distributions and spatial structures under index permutations. Sat2Flow offers a globally scalable solution for OD flow generation in data-scarce environments, eliminating region-specific auxiliary data dependencies while maintaining structural robustness for reliable mobility modeling.",
+      "abstractSource": "arXiv metadata (CC0)",
+      "metadataSource": "https://arxiv.org/abs/2508.19499",
+      "venueSource": "https://ojs.aaai.org/index.php/AAAI/article/view/38621",
+      "authorSource": "https://ojs.aaai.org/index.php/AAAI/article/view/38621",
+      "identityUrls": [
+        "https://ojs.aaai.org/index.php/AAAI/article/view/38621",
+        "https://arxiv.org/abs/2508.19499",
+        "https://www.alphaxiv.org/abs/2508.19499"
+      ],
+      "verifiedAt": "2026-12-06",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2508.19499",
+      "alphaXivVerifiedAt": "2026-12-06",
+      "conferenceTrack": "Technical Track",
+      "officialPublicationDate": "2026-03-14",
+      "pages": "15886-15894"
+    },
+    "arxiv-2511.13259": {
+      "title": "GeoX-Bench: Benchmarking Cross-View Geo-Localization and Pose Estimation Capabilities of Large Multimodal Models",
+      "arxiv": "2511.13259",
+      "arxivVersion": 1,
+      "year": 2026,
+      "venue": "AAAI",
+      "conferenceName": "AAAI",
+      "authors": [
+        "Yushuo Zheng",
+        "Jiangyong Ying",
+        "Huiyu Duan",
+        "Chunyi Li",
+        "Zicheng Zhang",
+        "Jing Liu",
+        "Xiaohong Liu",
+        "Guangtao Zhai"
+      ],
+      "published": "2025-11-17T11:19:07Z",
+      "publicationDate": "2026-03",
+      "doi": "10.1609/aaai.v40i16.38353",
+      "abstract": "Large multimodal models (LMMs) have demonstrated remarkable capabilities across a wide range of tasks, however their knowledge and abilities in the cross-view geo-localization and pose estimation domains remain unexplored, despite potential benefits for navigation, autonomous driving, outdoor robotics, \\textit{etc}. To bridge this gap, we introduce \\textbf{GeoX-Bench}, a comprehensive \\underline{Bench}mark designed to explore and evaluate the capabilities of LMMs in \\underline{cross}-view \\underline{Geo}-localization and pose estimation. Specifically, GeoX-Bench contains 10,859 panoramic-satellite image pairs spanning 128 cities in 49 countries, along with corresponding 755,976 question-answering (QA) pairs. Among these, 42,900 QA pairs are designated for benchmarking, while the remaining are intended to enhance the capabilities of LMMs. Based on GeoX-Bench, we evaluate the capabilities of 25 state-of-the-art LMMs on cross-view geo-localization and pose estimation tasks, and further explore the empowered capabilities of instruction-tuning. Our benchmark demonstrate that while current LMMs achieve impressive performance in geo-localization tasks, their effectiveness declines significantly on the more complex pose estimation tasks, highlighting a critical area for future improvement, and instruction-tuning LMMs on the training data of GeoX-Bench can significantly improve the cross-view geo-sense abilities. The GeoX-Bench is available at \\textcolor{magenta}{https://github.com/IntMeGroup/GeoX-Bench}.",
+      "abstractSource": "arXiv metadata (CC0)",
+      "metadataSource": "https://arxiv.org/abs/2511.13259",
+      "venueSource": "https://ojs.aaai.org/index.php/AAAI/article/view/38353",
+      "authorSource": "https://ojs.aaai.org/index.php/AAAI/article/view/38353",
+      "identityUrls": [
+        "https://ojs.aaai.org/index.php/AAAI/article/view/38353",
+        "https://arxiv.org/abs/2511.13259",
+        "https://www.alphaxiv.org/abs/2511.13259"
+      ],
+      "verifiedAt": "2026-12-06",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2511.13259",
+      "alphaXivVerifiedAt": "2026-12-06",
+      "conferenceTrack": "Technical Track",
+      "officialPublicationDate": "2026-03-14",
+      "pages": "13485-13493",
+      "projectLinkProvenance": [
+        {
+          "url": "https://github.com/IntMeGroup/GeoX-Bench",
+          "resolvedUrl": "https://github.com/IntMeGroup/GeoX-Bench",
+          "status": 200,
+          "checkedAt": "2026-12-06T22:20:12+00:00",
+          "source": "https://arxiv.org/abs/2511.13259",
+          "basis": "Explicit author-provided abstract/landing link; public landing response checked, not a code reproducibility claim."
+        }
+      ]
+    },
+    "arxiv-2508.03589": {
+      "title": "VITA: Variational Pretraining of Transformers for Climate-Robust Crop Yield Forecasting",
+      "arxiv": "2508.03589",
+      "arxivVersion": 3,
+      "year": 2026,
+      "venue": "AAAI AI for Social Impact",
+      "conferenceName": "AAAI",
+      "authors": [
+        "Adib Hasan",
+        "Mardavij Roozbehani",
+        "Munther A. Dahleh"
+      ],
+      "published": "2025-08-05T15:56:36Z",
+      "publicationDate": "2026-03",
+      "doi": "10.1609/aaai.v40i45.41197",
+      "abstract": "Accurate crop yield forecasting is essential for global food security. However, current AI models systematically underperform when yields deviate from historical trends. We attribute this to the lack of rich, physically grounded datasets directly linking atmospheric states to yields. To address this, we introduce VITA (Variational Inference Transformer for Asymmetric Data), a variational pretraining framework that learns representations from large satellite-based weather datasets and transfers to the ground-based limited measurements available for yield prediction. VITA is trained using detailed meteorological variables as proxy targets during pretraining and learns to predict latent atmospheric states under a seasonality-aware sinusoidal prior. This allows the model to be fine-tuned using limited weather statistics during deployment. Applied to 763 counties in the US Corn Belt, VITA achieves state-of-the-art performance in predicting corn and soybean yields across all evaluation scenarios, particularly during extreme years, with statistically significant improvements (paired t-test, p < 0.0001). Importantly, VITA outperforms prior frameworks like GNN-RNN without soil data, and larger foundational models (e.g., Chronos-Bolt) with less compute, making it practical for real-world use, especially in data-scarce regions. This work highlights how domain-aware AI design can overcome data limitations and support resilient agricultural forecasting in a changing climate.",
+      "abstractSource": "arXiv metadata (CC0)",
+      "metadataSource": "https://arxiv.org/abs/2508.03589",
+      "venueSource": "https://ojs.aaai.org/index.php/AAAI/article/view/41197",
+      "authorSource": "https://ojs.aaai.org/index.php/AAAI/article/view/41197",
+      "identityUrls": [
+        "https://ojs.aaai.org/index.php/AAAI/article/view/41197",
+        "https://arxiv.org/abs/2508.03589",
+        "https://www.alphaxiv.org/abs/2508.03589"
+      ],
+      "verifiedAt": "2026-12-06",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2508.03589",
+      "alphaXivVerifiedAt": "2026-12-06",
+      "conferenceTrack": "AI for Social Impact",
+      "officialPublicationDate": "2026-03-14",
+      "pages": "38551-38559",
+      "authorVersionProvenance": {
+        "conferenceAuthors": [
+          "Adib Hasan",
+          "Mardavij Roozbehani",
+          "Munther A. Dahleh"
+        ],
+        "conferenceSource": "https://ojs.aaai.org/index.php/AAAI/article/view/41197",
+        "arxivAuthors": [
+          "Adib Hasan",
+          "Mardavij Roozbehani",
+          "Munther Dahleh"
+        ],
+        "arxivSource": "http://arxiv.org/abs/2508.03589v3",
+        "note": "Official bibliography retained; source-version and orthographic differences remain explicit."
+      }
+    },
+    "arxiv-2508.19305": {
+      "title": "Geo2Vec: Shape- and Distance-Aware Neural Representation of Geospatial Entities",
+      "arxiv": "2508.19305",
+      "arxivVersion": 1,
+      "year": 2026,
+      "venue": "AAAI",
+      "conferenceName": "AAAI",
+      "authors": [
+        "Chen Chu",
+        "Cyrus Shahabi"
+      ],
+      "published": "2025-08-26T07:12:28Z",
+      "publicationDate": "2026-03",
+      "doi": "10.1609/aaai.v40i23.38970",
+      "abstract": "Spatial representation learning is essential for GeoAI applications such as urban analytics, enabling the encoding of shapes, locations, and spatial relationships (topological and distance-based) of geo-entities like points, polylines, and polygons. Existing methods either target a single geo-entity type or, like Poly2Vec, decompose entities into simpler components to enable Fourier transformation, introducing high computational cost. Moreover, since the transformed space lacks geometric alignment, these methods rely on uniform, non-adaptive sampling, which blurs fine-grained features like edges and boundaries. To address these limitations, we introduce Geo2Vec, a novel method inspired by signed distance fields (SDF) that operates directly in the original space. Geo2Vec adaptively samples points and encodes their signed distances (positive outside, negative inside), capturing geometry without decomposition. A neural network trained to approximate the SDF produces compact, geometry-aware, and unified representations for all geo-entity types. Additionally, we propose a rotation-invariant positional encoding to model high-frequency spatial variations and construct a structured and robust embedding space for downstream GeoAI models. Empirical results show that Geo2Vec consistently outperforms existing methods in representing shape and location, capturing topological and distance relationships, and achieving greater efficiency in real-world GeoAI applications. Code and Data can be found at: https://github.com/chuchen2017/GeoNeuralRepresentation.",
+      "abstractSource": "arXiv metadata (CC0)",
+      "metadataSource": "https://arxiv.org/abs/2508.19305",
+      "venueSource": "https://ojs.aaai.org/index.php/AAAI/article/view/38970",
+      "authorSource": "https://ojs.aaai.org/index.php/AAAI/article/view/38970",
+      "identityUrls": [
+        "https://ojs.aaai.org/index.php/AAAI/article/view/38970",
+        "https://arxiv.org/abs/2508.19305",
+        "https://www.alphaxiv.org/abs/2508.19305"
+      ],
+      "verifiedAt": "2026-12-06",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2508.19305",
+      "alphaXivVerifiedAt": "2026-12-06",
+      "conferenceTrack": "Technical Track",
+      "officialPublicationDate": "2026-03-14",
+      "pages": "18985-18993",
+      "projectLinkProvenance": [
+        {
+          "url": "https://github.com/chuchen2017/GeoNeuralRepresentation",
+          "resolvedUrl": "https://github.com/chuchen2017/GeoNeuralRepresentation",
+          "status": 200,
+          "checkedAt": "2026-12-06T22:20:16+00:00",
+          "source": "https://arxiv.org/abs/2508.19305",
+          "basis": "Explicit author-provided abstract/landing link; public landing response checked, not a code reproducibility claim."
+        }
+      ]
+    },
+    "arxiv-2506.01297": {
+      "title": "MoRA: Mobility as the Backbone for Geospatial Representation Learning at Scale",
+      "arxiv": "2506.01297",
+      "arxivVersion": 5,
+      "year": 2026,
+      "venue": "ICLR",
+      "conferenceName": "ICLR",
+      "authors": [
+        "Ya Wen",
+        "Jixuan Cai",
+        "Qiyao Ma",
+        "Linyan Li",
+        "Xinhuan Chen",
+        "Chris Webster",
+        "Yulun Zhou"
+      ],
+      "published": "2025-06-02T04:14:03Z",
+      "publicationDate": "2026",
+      "doi": "",
+      "abstract": "Representation learning of geospatial locations remains a core challenge in achieving general geospatial intelligence, with increasingly diverging philosophies and techniques. While Earth observation paradigms excel at depicting locations in their physical states, we claim that a location's comprehensive \"meaning\" is better grounded in its internal human activity patterns and, crucially, its functional relationships with other locations, as revealed by human movement. We present MoRA, a human-centric geospatial framework that leverages a mobility graph as its core backbone to fuse various data modalities, aiming to learn embeddings that represent the socio-economic context and functional role of a location. MoRA achieves this through the integration of spatial tokenization, GNNs, and asymmetric contrastive learning to align 100M+ POIs, massive remote sensing imagery, and structured demographic statistics with a billion-edge mobility graph, ensuring the three auxiliary modalities are interpreted through the lens of fundamental human dynamics. To rigorously evaluate the effectiveness of MoRA, we construct a benchmark dataset composed of 9 downstream prediction tasks across social and economic domains. Experiments show that MoRA, with four input modalities and a compact 128-dimensional representation space, achieves superior predictive performances than state-of-the-art models by an average of 12.9%. Echoing LLM scaling laws, we further demonstrate the scaling behavior in geospatial representation learning. We open-source code and pretrained models at: https://github.com/ylzhouchris/MoRA.",
+      "abstractSource": "arXiv metadata (CC0)",
+      "metadataSource": "https://arxiv.org/abs/2506.01297",
+      "venueSource": "https://iclr.cc/virtual/2026/poster/10010270",
+      "authorSource": "https://iclr.cc/virtual/2026/poster/10010270",
+      "identityUrls": [
+        "https://iclr.cc/virtual/2026/poster/10010270",
+        "https://arxiv.org/abs/2506.01297",
+        "https://www.alphaxiv.org/abs/2506.01297"
+      ],
+      "verifiedAt": "2026-12-06",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2506.01297",
+      "alphaXivVerifiedAt": "2026-12-06",
+      "conferenceTrack": "Main conference",
+      "officialStatus": "2026 Poster",
+      "presentationType": "Poster",
+      "authorVersionProvenance": {
+        "conferenceAuthors": [
+          "Ya Wen",
+          "Jixuan Cai",
+          "Qiyao Ma",
+          "Linyan Li",
+          "Xinhuan Chen",
+          "Chris Webster",
+          "Yulun Zhou"
+        ],
+        "conferenceSource": "https://iclr.cc/virtual/2026/poster/10010270",
+        "arxivAuthors": [
+          "Ya Wen",
+          "Jixuan Cai",
+          "Qiyao Ma",
+          "Linyan Li",
+          "Xinhua Chen",
+          "Chris Webster",
+          "Yulun Zhou"
+        ],
+        "arxivSource": "http://arxiv.org/abs/2506.01297v5",
+        "note": "Official bibliography retained; source-version and orthographic differences remain explicit."
+      },
+      "projectLinkProvenance": [
+        {
+          "url": "https://github.com/ylzhouchris/MoRA",
+          "resolvedUrl": "https://github.com/ylzhouchris/MoRA",
+          "status": 200,
+          "checkedAt": "2026-12-06T22:20:18+00:00",
+          "source": "https://arxiv.org/abs/2506.01297",
+          "basis": "Explicit author-provided abstract/landing link; public landing response checked, not a code reproducibility claim."
+        }
+      ]
+    },
+    "arxiv-2410.04546": {
+      "title": "Learning De-Biased Representations for Remote-Sensing Imagery",
+      "arxiv": "2410.04546",
+      "arxivVersion": 1,
+      "year": 2024,
+      "venue": "NeurIPS",
+      "conferenceName": "NeurIPS",
+      "authors": [
+        "Zichen Tian",
+        "Zhaozheng Chen",
+        "Qianru Sun"
+      ],
+      "published": "2024-10-06T16:47:30Z",
+      "publicationDate": "2024-12",
+      "doi": "10.52202/079017-1848",
+      "abstract": "Remote sensing (RS) imagery, requiring specialized satellites to collect and being difficult to annotate, suffers from data scarcity and class imbalance in certain spectrums. Due to data scarcity, training any large-scale RS models from scratch is unrealistic, and the alternative is to transfer pre-trained models by fine-tuning or a more data-efficient method LoRA. Due to class imbalance, transferred models exhibit strong bias, where features of the major class dominate over those of the minor class. In this paper, we propose debLoRA, a generic training approach that works with any LoRA variants to yield debiased features. It is an unsupervised learning approach that can diversify minor class features based on the shared attributes with major classes, where the attributes are obtained by a simple step of clustering. To evaluate it, we conduct extensive experiments in two transfer learning scenarios in the RS domain: from natural to optical RS images, and from optical RS to multi-spectrum RS images. We perform object classification and oriented object detection tasks on the optical RS dataset DOTA and the SAR dataset FUSRS. Results show that our debLoRA consistently surpasses prior arts across these RS adaptation settings, yielding up to 3.3 and 4.7 percentage points gains on the tail classes for natural to optical RS and optical RS to multi-spectrum RS adaptations, respectively, while preserving the performance on head classes, substantiating its efficacy and adaptability.",
+      "abstractSource": "arXiv metadata (CC0)",
+      "metadataSource": "https://arxiv.org/abs/2410.04546",
+      "venueSource": "https://proceedings.neurips.cc/paper_files/paper/2024/hash/6a8e10164a90d5c3660c3949289f969a-Abstract-Conference.html",
+      "authorSource": "https://proceedings.neurips.cc/paper_files/paper/2024/hash/6a8e10164a90d5c3660c3949289f969a-Abstract-Conference.html",
+      "identityUrls": [
+        "https://proceedings.neurips.cc/paper_files/paper/2024/hash/6a8e10164a90d5c3660c3949289f969a-Abstract-Conference.html",
+        "https://arxiv.org/abs/2410.04546",
+        "https://www.alphaxiv.org/abs/2410.04546"
+      ],
+      "verifiedAt": "2026-12-06",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2410.04546",
+      "alphaXivVerifiedAt": "2026-12-06",
+      "conferenceTrack": "Main conference",
+      "officialPublicationDate": "2024-12-16",
+      "pages": "57970-57992",
+      "officialAuthorStrings": [
+        "Tian, Zichen",
+        "Chen, Zhaozheng",
+        "Sun, Qianru"
+      ]
+    },
+    "arxiv-2406.01029": {
+      "title": "CYCLO: Cyclic Graph Transformer Approach to Multi-Object Relationship Modeling in Aerial Videos",
+      "arxiv": "2406.01029",
+      "arxivVersion": 4,
+      "year": 2024,
+      "venue": "NeurIPS",
+      "conferenceName": "NeurIPS",
+      "authors": [
+        "Trong-Thuan Nguyen",
+        "Pha Nguyen",
+        "Xin Li",
+        "Jackson Cothren",
+        "Alper Yilmaz",
+        "Khoa Luu"
+      ],
+      "published": "2024-06-03T06:24:55Z",
+      "publicationDate": "2024-12",
+      "doi": "10.52202/079017-2868",
+      "abstract": "Video scene graph generation (VidSGG) has emerged as a transformative approach to capturing and interpreting the intricate relationships among objects and their temporal dynamics in video sequences. In this paper, we introduce the new AeroEye dataset that focuses on multi-object relationship modeling in aerial videos. Our AeroEye dataset features various drone scenes and includes a visually comprehensive and precise collection of predicates that capture the intricate relationships and spatial arrangements among objects. To this end, we propose the novel Cyclic Graph Transformer (CYCLO) approach that allows the model to capture both direct and long-range temporal dependencies by continuously updating the history of interactions in a circular manner. The proposed approach also allows one to handle sequences with inherent cyclical patterns and process object relationships in the correct sequential order. Therefore, it can effectively capture periodic and overlapping relationships while minimizing information loss. The extensive experiments on the AeroEye dataset demonstrate the effectiveness of the proposed CYCLO model, demonstrating its potential to perform scene understanding on drone videos. Finally, the CYCLO method consistently achieves State-of-the-Art (SOTA) results on two in-the-wild scene graph generation benchmarks, i.e., PVSG and ASPIRe.",
+      "abstractSource": "arXiv metadata (CC0)",
+      "metadataSource": "https://arxiv.org/abs/2406.01029",
+      "venueSource": "https://proceedings.neurips.cc/paper_files/paper/2024/hash/a467e68e57e9645f83a682fb33645f45-Abstract-Conference.html",
+      "authorSource": "https://proceedings.neurips.cc/paper_files/paper/2024/hash/a467e68e57e9645f83a682fb33645f45-Abstract-Conference.html",
+      "identityUrls": [
+        "https://proceedings.neurips.cc/paper_files/paper/2024/hash/a467e68e57e9645f83a682fb33645f45-Abstract-Conference.html",
+        "https://arxiv.org/abs/2406.01029",
+        "https://www.alphaxiv.org/abs/2406.01029"
+      ],
+      "verifiedAt": "2026-12-06",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2406.01029",
+      "alphaXivVerifiedAt": "2026-12-06",
+      "conferenceTrack": "Main conference",
+      "officialPublicationDate": "2024-12-16",
+      "pages": "90355-90383",
+      "officialAuthorStrings": [
+        "Nguyen, Trong-Thuan",
+        "Nguyen, Pha",
+        "Li, Xin",
+        "Cothren, Jackson",
+        "Yilmaz, Alper",
+        "Luu, Khoa"
+      ]
+    },
+    "arxiv-2508.09560": {
+      "title": "WeatherPrompt: Multi-modality Representation Learning for All-Weather Drone Visual Geo-Localization",
+      "arxiv": "2508.09560",
+      "arxivVersion": 3,
+      "year": 2025,
+      "venue": "NeurIPS",
+      "conferenceName": "NeurIPS",
+      "authors": [
+        "Jiahao Wen",
+        "Hang Yu",
+        "Zhedong Zheng"
+      ],
+      "published": "2025-08-13T07:28:41Z",
+      "publicationDate": "2026-04",
+      "doi": "10.52202/085713-1105",
+      "abstract": "Visual geo-localization for drones faces critical degradation under weather perturbations, \\eg, rain and fog, where existing methods struggle with two inherent limitations: 1) Heavy reliance on limited weather categories that constrain generalization, and 2) Suboptimal disentanglement of entangled scene-weather features through pseudo weather categories. We present WeatherPrompt, a multi-modality learning paradigm that establishes weather-invariant representations through fusing the image embedding with the text context. Our framework introduces two key contributions: First, a Training-free Weather Reasoning mechanism that employs off-the-shelf large multi-modality models to synthesize multi-weather textual descriptions through human-like reasoning. It improves the scalability to unseen or complex weather, and could reflect different weather strength. Second, to better disentangle the scene and weather feature, we propose a multi-modality framework with the dynamic gating mechanism driven by the text embedding to adaptively reweight and fuse visual features across modalities. The framework is further optimized by the cross-modal objectives, including image-text contrastive learning and image-text matching, which maps the same scene with different weather conditions closer in the respresentation space. Extensive experiments validate that, under diverse weather conditions, our method achieves competitive recall rates compared to state-of-the-art drone geo-localization methods. Notably, it improves Recall@1 by +13.37\\% under night conditions and by 18.69\\% under fog and snow conditions.",
+      "abstractSource": "arXiv metadata (CC0)",
+      "metadataSource": "https://arxiv.org/abs/2508.09560",
+      "venueSource": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/2f6a6317bada76b26a4f61bb70a7db59-Abstract-Conference.html",
+      "authorSource": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/2f6a6317bada76b26a4f61bb70a7db59-Abstract-Conference.html",
+      "identityUrls": [
+        "https://proceedings.neurips.cc/paper_files/paper/2025/hash/2f6a6317bada76b26a4f61bb70a7db59-Abstract-Conference.html",
+        "https://arxiv.org/abs/2508.09560",
+        "https://www.alphaxiv.org/abs/2508.09560"
+      ],
+      "verifiedAt": "2026-12-06",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2508.09560",
+      "alphaXivVerifiedAt": "2026-12-06",
+      "conferenceTrack": "Main conference",
+      "officialPublicationDate": "2026-04-23",
+      "pages": "32974-32994",
+      "officialAuthorStrings": [
+        "Wen, Jiahao",
+        "Yu, Hang",
+        "Zheng, Zhedong"
+      ]
+    },
+    "arxiv-2508.12291": {
+      "title": "RadarQA: Multi-modal Quality Analysis of Weather Radar Forecasts",
+      "arxiv": "2508.12291",
+      "arxivVersion": 1,
+      "year": 2025,
+      "venue": "NeurIPS",
+      "conferenceName": "NeurIPS",
+      "authors": [
+        "Xuming He",
+        "Zhiyuan You",
+        "Junchao Gong",
+        "Couhua Liu",
+        "Xiaoyu Yue",
+        "Peiqin Zhuang",
+        "Wenlong Zhang",
+        "LEI BAI"
+      ],
+      "published": "2025-08-17T08:50:07Z",
+      "publicationDate": "2026-04",
+      "doi": "10.52202/085713-4385",
+      "abstract": "Quality analysis of weather forecasts is an essential topic in meteorology. Although traditional score-based evaluation metrics can quantify certain forecast errors, they are still far from meteorological experts in terms of descriptive capability, interpretability, and understanding of dynamic evolution. With the rapid development of Multi-modal Large Language Models (MLLMs), these models become potential tools to overcome the above challenges. In this work, we introduce an MLLM-based weather forecast analysis method, RadarQA, integrating key physical attributes with detailed assessment reports. We introduce a novel and comprehensive task paradigm for multi-modal quality analysis, encompassing both single frame and sequence, under both rating and assessment scenarios. To support training and benchmarking, we design a hybrid annotation pipeline that combines human expert labeling with automated heuristics. With such an annotation method, we construct RQA-70K, a large-scale dataset with varying difficulty levels for radar forecast quality evaluation. We further design a multi-stage training strategy that iteratively improves model performance at each stage. Extensive experiments show that RadarQA outperforms existing general MLLMs across all evaluation settings, highlighting its potential for advancing quality analysis in weather prediction.",
+      "abstractSource": "arXiv metadata (CC0)",
+      "metadataSource": "https://arxiv.org/abs/2508.12291",
+      "venueSource": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/beb667eee2fecb594dc3154950ef7aa4-Abstract-Conference.html",
+      "authorSource": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/beb667eee2fecb594dc3154950ef7aa4-Abstract-Conference.html",
+      "identityUrls": [
+        "https://proceedings.neurips.cc/paper_files/paper/2025/hash/beb667eee2fecb594dc3154950ef7aa4-Abstract-Conference.html",
+        "https://arxiv.org/abs/2508.12291",
+        "https://www.alphaxiv.org/abs/2508.12291"
+      ],
+      "verifiedAt": "2026-12-06",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2508.12291",
+      "alphaXivVerifiedAt": "2026-12-06",
+      "conferenceTrack": "Main conference",
+      "officialPublicationDate": "2026-04-23",
+      "pages": "131737-131767",
+      "officialAuthorStrings": [
+        "He, Xuming",
+        "You, Zhiyuan",
+        "Gong, Junchao",
+        "Liu, Couhua",
+        "Yue, Xiaoyu",
+        "Zhuang, Peiqin",
+        "Zhang, Wenlong",
+        "BAI, LEI"
+      ],
+      "authorVersionProvenance": {
+        "conferenceAuthors": [
+          "Xuming He",
+          "Zhiyuan You",
+          "Junchao Gong",
+          "Couhua Liu",
+          "Xiaoyu Yue",
+          "Peiqin Zhuang",
+          "Wenlong Zhang",
+          "LEI BAI"
+        ],
+        "conferenceSource": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/beb667eee2fecb594dc3154950ef7aa4-Abstract-Conference.html",
+        "arxivAuthors": [
+          "Xuming He",
+          "Zhiyuan You",
+          "Junchao Gong",
+          "Couhua Liu",
+          "Xiaoyu Yue",
+          "Peiqin Zhuang",
+          "Wenlong Zhang",
+          "Lei Bai"
+        ],
+        "arxivSource": "http://arxiv.org/abs/2508.12291v1",
+        "note": "Official bibliography retained; source-version and orthographic differences remain explicit."
+      }
+    },
+    "arxiv-2510.26795": {
+      "title": "Scaling Image Geo-Localization to Continent Level",
+      "arxiv": "2510.26795",
+      "arxivVersion": 1,
+      "year": 2025,
+      "venue": "NeurIPS",
+      "conferenceName": "NeurIPS",
+      "authors": [
+        "Philipp Lindenberger",
+        "Paul-Edouard Sarlin",
+        "Jan Hosang",
+        "Marc Pollefeys",
+        "Simon Lynen",
+        "Eduard Trulls"
+      ],
+      "published": "2025-10-30T17:59:35Z",
+      "publicationDate": "2026-04",
+      "doi": "10.52202/085713-4469",
+      "abstract": "Determining the precise geographic location of an image at a global scale remains an unsolved challenge. Standard image retrieval techniques are inefficient due to the sheer volume of images (>100M) and fail when coverage is insufficient. Scalable solutions, however, involve a trade-off: global classification typically yields coarse results (10+ kilometers), while cross-view retrieval between ground and aerial imagery suffers from a domain gap and has been primarily studied on smaller regions. This paper introduces a hybrid approach that achieves fine-grained geo-localization across a large geographic expanse the size of a continent. We leverage a proxy classification task during training to learn rich feature representations that implicitly encode precise location information. We combine these learned prototypes with embeddings of aerial imagery to increase robustness to the sparsity of ground-level data. This enables direct, fine-grained retrieval over areas spanning multiple countries. Our extensive evaluation demonstrates that our approach can localize within 200m more than 68\\% of queries of a dataset covering a large part of Europe. The code is publicly available at https://scaling-geoloc.github.io.",
+      "abstractSource": "arXiv metadata (CC0)",
+      "metadataSource": "https://arxiv.org/abs/2510.26795",
+      "venueSource": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/c2891461cb314d016da16efa06f7f1d5-Abstract-Conference.html",
+      "authorSource": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/c2891461cb314d016da16efa06f7f1d5-Abstract-Conference.html",
+      "identityUrls": [
+        "https://proceedings.neurips.cc/paper_files/paper/2025/hash/c2891461cb314d016da16efa06f7f1d5-Abstract-Conference.html",
+        "https://arxiv.org/abs/2510.26795",
+        "https://www.alphaxiv.org/abs/2510.26795"
+      ],
+      "verifiedAt": "2026-12-06",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2510.26795",
+      "alphaXivVerifiedAt": "2026-12-06",
+      "conferenceTrack": "Main conference",
+      "officialPublicationDate": "2026-04-23",
+      "pages": "134057-134092",
+      "officialAuthorStrings": [
+        "Lindenberger, Philipp",
+        "Sarlin, Paul-Edouard",
+        "Hosang, Jan",
+        "Pollefeys, Marc",
+        "Lynen, Simon",
+        "Trulls, Eduard"
+      ],
+      "authorVersionProvenance": {
+        "conferenceAuthors": [
+          "Philipp Lindenberger",
+          "Paul-Edouard Sarlin",
+          "Jan Hosang",
+          "Marc Pollefeys",
+          "Simon Lynen",
+          "Eduard Trulls"
+        ],
+        "conferenceSource": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/c2891461cb314d016da16efa06f7f1d5-Abstract-Conference.html",
+        "arxivAuthors": [
+          "Philipp Lindenberger",
+          "Paul-Edouard Sarlin",
+          "Jan Hosang",
+          "Matteo Balice",
+          "Marc Pollefeys",
+          "Simon Lynen",
+          "Eduard Trulls"
+        ],
+        "arxivSource": "http://arxiv.org/abs/2510.26795v1",
+        "note": "Official bibliography retained; source-version and orthographic differences remain explicit."
+      },
+      "projectLinkProvenance": [
+        {
+          "url": "https://scaling-geoloc.github.io",
+          "resolvedUrl": "https://scaling-geoloc.github.io/",
+          "status": 200,
+          "checkedAt": "2026-12-06T22:20:26+00:00",
+          "source": "https://arxiv.org/abs/2510.26795",
+          "basis": "Explicit author-provided abstract/landing link; public landing response checked, not a code reproducibility claim."
+        }
+      ]
     }
   }
 }

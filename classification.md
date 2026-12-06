@@ -20,3 +20,7 @@
 ## Multisource Generative Representation Learning
 
 - Fusion from a Distributional Perspective: A Unified Symbiotic Diffusion Framework for Any Multisource Remote Sensing Data Classification. IJCAI'2024. [[Paper](https://ijcai.org/proceedings/2024/174)]
+
+## Long-Tailed and Parameter-Efficient Adaptation
+
+- Learning De-Biased Representations for Remote-Sensing Imagery. NeurIPS'2024. [[Paper](https://www.alphaxiv.org/abs/2410.04546)]

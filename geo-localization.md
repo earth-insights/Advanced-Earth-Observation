@@ -17,8 +17,10 @@
 ## Vision-Language Cross-View Localization
 
 - GOMAA-Geo: GOal Modality Agnostic Active Geo-localization. NeurIPS'2024. [[Paper](https://www.alphaxiv.org/abs/2406.01917)]
+- WeatherPrompt: Multi-modality Representation Learning for All-Weather Drone Visual Geo-Localization. NeurIPS'2025. [[Paper](https://www.alphaxiv.org/abs/2508.09560)]
 - GLEAM: Learning to Match and Explain in Cross-View Geo-Localization. arXiv'2025. [[Paper](https://www.alphaxiv.org/abs/2509.07450) | [Project](https://github.com/Lucky-Lance/GLEAM)]
 - MMGeo: Multimodal Compositional Geo-Localization for UAVs. ICCV'2025. [[Paper](https://openaccess.thecvf.com/content/ICCV2025/html/Ji_MMGeo_Multimodal_Compositional_Geo-Localization_for_UAVs_ICCV_2025_paper.html)]
+- GeoX-Bench: Benchmarking Cross-View Geo-Localization and Pose Estimation Capabilities of Large Multimodal Models. AAAI'2026. [[Paper](https://www.alphaxiv.org/abs/2511.13259) | [Code](https://github.com/IntMeGroup/GeoX-Bench)]
 - GeoBridge: A Semantic-Anchored Multi-View Foundation Model Bridging Images and Text for Geo-Localization. CVPR'2026. [[Paper](https://www.alphaxiv.org/abs/2512.02697v1)]
 - SkyLink: A Large Vision-Language Model Driven Re-ranking Framework for Cross-View UAV geolocalization. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2603.08063)]
 - Turning Generators into Retrievers: Unlocking MLLMs for Natural Language-Guided Geo-Localization. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2604.10721) | [Project](https://yuqichen888.github.io/NGCG-MLLMs-web/)]
@@ -36,4 +38,5 @@
 - GeoRanker: Distance-Aware Ranking for Worldwide Image Geolocalization. NeurIPS'2025. [[Paper](https://www.alphaxiv.org/abs/2505.13731)]
 - GRE Suite: Geo-localization Inference via Fine-Tuned Vision-Language Models and Enhanced Reasoning Chains. NeurIPS'2025. [[Paper](https://www.alphaxiv.org/abs/2505.18700)]
 - Recognition through Reasoning: Reinforcing Image Geo-localization with Large Vision-Language Models. NeurIPS'2025. [[Paper](https://www.alphaxiv.org/abs/2506.14674)]
+- Scaling Image Geo-Localization to Continent Level. NeurIPS'2025. [[Paper](https://www.alphaxiv.org/abs/2510.26795) | [Project](https://scaling-geoloc.github.io)]
 - GeoAgent: Learning to Geolocate Everywhere with Reinforced Geographic Characteristics. CVPR'2026. [[Paper](https://www.alphaxiv.org/abs/2602.12617)]

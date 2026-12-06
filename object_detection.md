@@ -62,3 +62,7 @@
 ## Foundation-Model-Assisted Annotation
 
 - Active Learning Meets Foundation Models: Fast Remote Sensing Data Annotation for Object Detection. ICCV'2025. [[Paper](https://openaccess.thecvf.com/content/ICCV2025/html/Burges_Active_Learning_Meets_Foundation_Models_Fast_Remote_Sensing_Data_Annotation_ICCV_2025_paper.html)]
+
+## Long-Tailed and Parameter-Efficient Adaptation
+
+- Learning De-Biased Representations for Remote-Sensing Imagery. NeurIPS'2024. [[Paper](https://www.alphaxiv.org/abs/2410.04546)]

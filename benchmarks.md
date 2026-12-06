@@ -91,3 +91,7 @@ Related model-specific evaluations are also listed under [vision-language models
 ## Efficient Architecture Search
 
 - HyTAS: A Hyperspectral Image Transformer Architecture Search Benchmark and Analysis. ECCV'2024. [[Paper](https://www.alphaxiv.org/abs/2407.16269)]
+
+## Cross-View Geolocation and Pose Evaluation
+
+- GeoX-Bench: Benchmarking Cross-View Geo-Localization and Pose Estimation Capabilities of Large Multimodal Models. AAAI'2026. [[Paper](https://www.alphaxiv.org/abs/2511.13259) | [Code](https://github.com/IntMeGroup/GeoX-Bench)]
