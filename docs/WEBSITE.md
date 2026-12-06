@@ -103,6 +103,7 @@ user may select newest-first or title order in the browser.
 Python 3.10 or later is sufficient; the build and tests use the standard library.
 
 ```sh
+python -m pip install "beautifulsoup4>=4.12,<5"  # HTML-parser regression tests only
 python -m unittest discover -s tests -v
 python scripts/build_site.py
 python -m http.server 8000 --directory _site
