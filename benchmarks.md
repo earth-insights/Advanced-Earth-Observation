@@ -31,6 +31,7 @@ Related model-specific evaluations are also listed under [vision-language models
 - MAPWise: Evaluating Vision-Language Models for Advanced Map Queries. NAACL'2025. [[Paper](https://www.alphaxiv.org/abs/2409.00255)]
 - A Vision Centric Remote Sensing Benchmark. arXiv'2025. [[Paper](https://www.alphaxiv.org/abs/2503.15816)]
 - A Benchmark for Ultra-High-Resolution Remote Sensing MLLMs. arXiv'2025. [[Paper](https://www.alphaxiv.org/abs/2512.17319) | [Project](https://github.com/Yunkaidang/RSHR)]
+- Answering Complex Geographic Questions by Adaptive Reasoning with Visual Context and External Commonsense Knowledge. ACL'2025. [[Paper](https://aclanthology.org/2025.acl-long.1239/)]
 - CityLens: Evaluating Large Vision-Language Models for Urban Socioeconomic Sensing. ICLR'2026. [[Paper](https://www.alphaxiv.org/abs/2506.00530) | [Project](https://github.com/tsinghua-fib-lab/CityLens)]
 - SQuID: A Benchmark for Quantitative Spatial Reasoning on Satellite Imagery. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2601.13401)]
 - VLRS-Bench: A Vision-Language Reasoning Benchmark for Remote Sensing. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2602.07045)]
@@ -60,6 +61,7 @@ Related model-specific evaluations are also listed under [vision-language models
 
 ## Geographic Knowledge and Bias Evaluation
 
+- Inspecting the Geographical Representativeness of Images from Text-to-Image Models. ICCV'2023. [[Paper](https://www.alphaxiv.org/abs/2305.11080)]
 - Geographical Erasure in Language Generation. Findings of EMNLP'2023. [[Paper](https://www.alphaxiv.org/abs/2310.14777)]
 - Large Language Models are Geographically Biased. ICML'2024. [[Paper](https://www.alphaxiv.org/abs/2402.02680)]
 - MapEval: A Map-Based Evaluation of Geo-Spatial Reasoning in Foundation Models. ICML'2025. [[Paper](https://www.alphaxiv.org/abs/2501.00316)]
@@ -69,3 +71,15 @@ Related model-specific evaluations are also listed under [vision-language models
 ## Geolocation Privacy and Responsible Use
 
 - Granular Privacy Control for Geolocation with Vision Language Models. EMNLP'2024. [[Paper](https://www.alphaxiv.org/abs/2407.04952)]
+- GeoShield: Safeguarding Geolocation Privacy from Vision-Language Models via Adversarial Perturbations. AAAI Philosophy and Ethics of AI'2026. [[Paper](https://www.alphaxiv.org/abs/2508.03209)]
+
+## Geographic Reasoning and Reliability
+
+- GeoChain: Multimodal Chain-of-Thought for Geographic Reasoning. Findings of EMNLP'2025. [[Paper](https://www.alphaxiv.org/abs/2506.00785)]
+- Mitigating Geospatial Knowledge Hallucination in Large Language Models: Benchmarking and Dynamic Factuality Aligning. Findings of EMNLP'2025. [[Paper](https://www.alphaxiv.org/abs/2507.19586)]
+- TurnBack: A Geospatial Route Cognition Benchmark for Large Language Models through Reverse Route. EMNLP'2025. [[Paper](https://www.alphaxiv.org/abs/2509.18173)]
+
+## Robustness and Uncertainty
+
+- On the Generalization of Representation Uncertainty in Earth Observation. ICCV'2025. [[Paper](https://www.alphaxiv.org/abs/2503.07082)]
+- Benchmarking Object Detectors under Real-World Distribution Shifts in Satellite Imagery. CVPR'2025. [[Paper](https://www.alphaxiv.org/abs/2503.19202)]

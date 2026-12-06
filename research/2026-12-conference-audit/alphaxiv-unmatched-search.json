@@ -134,5 +134,72 @@
       ],
       "arxivLookup": "Exact title and focused UrbanSparse keyword both returned no verified record; saved in primary identity audit."
     }
-  }
+  },
+  "tenthBatchSearches": [
+    {
+      "candidate": "candidate-8a83881dfe63d40a",
+      "title": "GeoAgent: To Empower LLMs using Geospatial Tools for Address Standardization",
+      "query": "https://www.alphaxiv.org/?query=GeoAgent%3A%20To%20Empower%20LLMs%20using%20Geospatial%20Tools%20for%20Address%20Standardization",
+      "checkedAt": "2026-12-06T19:11:18.826383+00:00",
+      "result": "No matching paper among actual search-result titles; assistant-generated search answer not used.",
+      "arxivQueryUrl": "https://export.arxiv.org/api/query?search_query=ti%3A%22GeoAgent%3A+To+Empower+LLMs+using+Geospatial+Tools+for+Address+Standardization%22&max_results=5",
+      "focusedQuery": {
+        "url": "https://export.arxiv.org/api/query?search_query=all%3A%22GeoAgent%22+AND+all%3A%22address%22&max_results=8",
+        "checkedAt": "2026-12-06T19:09:53+00:00",
+        "httpStatus": 200,
+        "candidates": [
+          {
+            "id": "http://arxiv.org/abs/2602.12617v1",
+            "title": "GeoAgent: Learning to Geolocate Everywhere with Reinforced Geographic Characteristics",
+            "authors": [
+              "Modi Jin",
+              "Yiming Zhang",
+              "Boyuan Sun",
+              "Dingwen Zhang",
+              "MingMing Cheng",
+              "Qibin Hou"
+            ]
+          },
+          {
+            "id": "http://arxiv.org/abs/2309.15372v1",
+            "title": "Seeing Beyond the Patch: Scale-Adaptive Semantic Segmentation of High-resolution Remote Sensing Imagery based on Reinforcement Learning",
+            "authors": [
+              "Yinhe Liu",
+              "Sunan Shi",
+              "Junjue Wang",
+              "Yanfei Zhong"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "candidate": "candidate-acd6e2eb8e0106a7",
+      "title": "Answering Complex Geographic Questions by Adaptive Reasoning with Visual Context and External Commonsense Knowledge",
+      "query": "https://www.alphaxiv.org/?query=Answering%20Complex%20Geographic%20Questions%20by%20Adaptive%20Reasoning%20with%20Visual%20Context%20and%20External%20Commonsense%20Knowledge",
+      "checkedAt": "2026-12-06T19:11:19.621506+00:00",
+      "result": "No matching paper among actual search-result titles; assistant-generated search answer not used.",
+      "arxivQueryUrl": "https://export.arxiv.org/api/query?search_query=ti%3A%22Answering+Complex+Geographic+Questions+by+Adaptive+Reasoning+with+Visual+Context+and+External+Commonsense+Knowledge%22&max_results=5",
+      "focusedQuery": {
+        "url": "https://export.arxiv.org/api/query?search_query=ti%3A%22Complex+Geographic+Questions%22&max_results=8",
+        "checkedAt": "2026-12-06T19:09:57+00:00",
+        "httpStatus": 200,
+        "candidates": []
+      }
+    },
+    {
+      "candidate": "candidate-c362930e8a76fe75",
+      "title": "CoAlign: Uncertainty Calibration of LLM for Geospatial Repartition",
+      "query": "https://www.alphaxiv.org/?query=CoAlign%3A%20Uncertainty%20Calibration%20of%20LLM%20for%20Geospatial%20Repartition",
+      "checkedAt": "2026-12-06T19:11:20.058978+00:00",
+      "result": "No matching paper among actual search-result titles; assistant-generated search answer not used.",
+      "arxivQueryUrl": "https://export.arxiv.org/api/query?search_query=ti%3A%22CoAlign%3A+Uncertainty+Calibration+of+LLM+for+Geospatial+Repartition%22&max_results=5",
+      "focusedQuery": {
+        "url": "https://export.arxiv.org/api/query?search_query=all%3A%22CoAlign%22+AND+all%3A%22geospatial%22&max_results=8",
+        "checkedAt": "2026-12-06T19:10:05+00:00",
+        "httpStatus": 200,
+        "candidates": []
+      }
+    }
+  ]
 }

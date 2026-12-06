@@ -39,3 +39,11 @@
 ## Task-Specific Detection Pretraining
 
 - MutDet: Mutually Optimizing Pre-training for Remote Sensing Object Detection. ECCV'2024. [[Paper](https://www.alphaxiv.org/abs/2407.09920)]
+
+## Budget-Aware Counting and Statistical Estimation
+
+- IS-Count: Large-Scale Object Counting from Satellite Images with Covariate-Based Importance Sampling. AAAI AI for Social Impact'2022. [[Paper](https://www.alphaxiv.org/abs/2112.09126)]
+
+## Hyperspectral Environmental Detection
+
+- MethaneMapper: Spectral Absorption Aware Hyperspectral Transformer for Methane Detection. CVPR'2023. [[Paper](https://www.alphaxiv.org/abs/2304.02767)]

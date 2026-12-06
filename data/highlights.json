@@ -1,74 +1,76 @@
 {
   "updatedAt": "2026-12-06",
-  "batch": "conference-backfill-spatial-representations-mapping-and-generative-models",
+  "batch": "conference-backfill-geographic-reasoning-uncertainty-and-environmental-observation",
   "addedPaperIds": [
-    "arxiv-2601.22841",
-    "arxiv-2606.07172",
-    "arxiv-2605.14984",
-    "arxiv-2603.02522",
-    "arxiv-2605.14341",
-    "arxiv-2409.00255",
-    "arxiv-2503.06157",
-    "arxiv-2505.05622",
-    "arxiv-2403.16831",
-    "arxiv-2412.12798",
-    "arxiv-2402.18233",
-    "arxiv-2308.06735",
-    "arxiv-2502.03498",
-    "arxiv-2405.20348",
-    "arxiv-2301.09152",
-    "arxiv-2204.01807",
-    "paper-04d32024d9279c",
-    "paper-07a1655bac222b",
-    "paper-c8306ad0fabf94"
+    "arxiv-2307.05845",
+    "arxiv-2404.18873",
+    "arxiv-2305.11080",
+    "arxiv-2506.13188",
+    "arxiv-2509.18173",
+    "arxiv-2506.00785",
+    "arxiv-2507.19586",
+    "arxiv-2408.12116",
+    "arxiv-2501.07447",
+    "arxiv-2508.03209",
+    "arxiv-2511.09722",
+    "arxiv-2112.09126",
+    "arxiv-2304.02767",
+    "arxiv-2203.12560",
+    "arxiv-2503.19202",
+    "arxiv-2503.07082",
+    "arxiv-2404.02638",
+    "paper-8a83881dfe63d4",
+    "paper-acd6e2eb8e0106",
+    "paper-c362930e8a76fe",
+    "paper-2ed8a2ec36f8cc"
   ],
   "papers": [
     {
-      "id": "arxiv-2603.02522",
-      "label": "Spatially connected pretraining",
+      "id": "arxiv-2503.07082",
+      "label": "Transferable EO uncertainty",
       "reason": {
-        "en": "Neighbor-aware masked reconstruction uses geographic context across real EO images.",
-        "zh": "利用真实相邻遥感影像间的地理联系，学习 masked reconstruction 表征。"
+        "en": "EO-pretrained uncertainty transfers across data, geographic regions and downstream tasks.",
+        "zh": "研究 EO 预训练不确定性在数据、地域和下游任务之间的迁移。"
       }
     },
     {
-      "id": "arxiv-2403.16831",
-      "label": "Multiview urban representation",
+      "id": "arxiv-2501.07447",
+      "label": "Satellite precipitation diffusion",
       "reason": {
-        "en": "Satellite, street-view and language supervision connect urban imagery with socioeconomic indicators.",
-        "zh": "结合卫星影像、街景与语言监督，学习城市社会经济指标表征。"
+        "en": "Residual learning and diffusion connect precipitation bias correction with finer spatial detail.",
+        "zh": "结合 residual learning 与 diffusion，校正卫星降水偏差并恢复空间细节。"
       }
     },
     {
-      "id": "arxiv-2502.03498",
-      "label": "Controllable cross-view synthesis",
+      "id": "arxiv-2511.09722",
+      "label": "Geospatial mineral infilling",
       "reason": {
-        "en": "Satellite-to-street diffusion combines precise pose alignment with environmental control.",
-        "zh": "在卫星到街景的 diffusion 生成中结合精确姿态对齐与环境控制。"
+        "en": "Masked spatial reconstruction combines sparse mineral observations and auxiliary geophysical layers.",
+        "zh": "通过 masked spatial reconstruction 融合稀疏矿产观测与辅助地球物理数据。"
       }
     },
     {
-      "id": "arxiv-2409.00255",
-      "label": "Map reasoning evaluation",
+      "id": "arxiv-2507.19586",
+      "label": "Geospatial factuality",
       "reason": {
-        "en": "Map questions connect legends, spatial relationships and numerical comparison.",
-        "zh": "通过地图图例、空间关系与数值比较评估 VLM 推理。"
+        "en": "A spatial knowledge graph separates and evaluates entity, relation and attribute hallucinations.",
+        "zh": "以空间知识图区分并评估实体、关系与属性层面的地理幻觉。"
       }
     },
     {
-      "id": "paper-04d32024d9279c",
-      "label": "Topological vector mapping",
+      "id": "arxiv-2404.18873",
+      "label": "Global visual geolocation",
       "reason": {
-        "en": "Directed graph extraction connects building polygons and road centerlines.",
-        "zh": "以有向图表示提取建筑多边形与道路中心线。"
+        "en": "A large street-view dataset connects geographic coverage with localization granularity.",
+        "zh": "借助大规模街景数据，研究地理覆盖与定位粒度之间的联系。"
       }
     },
     {
-      "id": "arxiv-2601.22841",
-      "label": "Foundation model efficiency",
+      "id": "paper-2ed8a2ec36f8cc",
+      "label": "Sparse urban representations",
       "reason": {
-        "en": "Post-hoc width reduction probes how much remote-sensing model capacity is actually needed.",
-        "zh": "通过预训练后宽度缩减，研究遥感模型的表征冗余与部署效率。"
+        "en": "Shared sparse–dense representations connect geo-textual retrieval with regional prediction.",
+        "zh": "通过共享 sparse–dense 表征，连接 geo-textual 检索与区域预测。"
       }
     }
   ]

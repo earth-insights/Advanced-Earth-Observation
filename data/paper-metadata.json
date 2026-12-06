@@ -17591,6 +17591,761 @@
         "https://openaccess.thecvf.com/content/CVPR2024/html/Scheibenreif_Parameter_Efficient_Self-Supervised_Geospatial_Domain_Adaptation_CVPR_2024_paper.html"
       ],
       "verifiedAt": "2026-12-06"
+    },
+    "arxiv-2307.05845": {
+      "title": "PIGEON: Predicting Image Geolocations",
+      "arxiv": "2307.05845",
+      "arxivVersion": 6,
+      "year": 2024,
+      "venue": "CVPR",
+      "conferenceName": "CVPR",
+      "authors": [
+        "Lukas Haas",
+        "Michal Skreta",
+        "Silas Alberti",
+        "Chelsea Finn"
+      ],
+      "published": "2023-07-11T23:36:49Z",
+      "publicationDate": "2024",
+      "doi": "",
+      "abstract": "Planet-scale image geolocalization remains a challenging problem due to the diversity of images originating from anywhere in the world. Although approaches based on vision transformers have made significant progress in geolocalization accuracy, success in prior literature is constrained to narrow distributions of images of landmarks, and performance has not generalized to unseen places. We present a new geolocalization system that combines semantic geocell creation, multi-task contrastive pretraining, and a novel loss function. Additionally, our work is the first to perform retrieval over location clusters for guess refinements. We train two models for evaluations on street-level data and general-purpose image geolocalization; the first model, PIGEON, is trained on data from the game of Geoguessr and is capable of placing over 40% of its guesses within 25 kilometers of the target location globally. We also develop a bot and deploy PIGEON in a blind experiment against humans, ranking in the top 0.01% of players. We further challenge one of the world's foremost professional Geoguessr players to a series of six matches with millions of viewers, winning all six games. Our second model, PIGEOTTO, differs in that it is trained on a dataset of images from Flickr and Wikipedia, achieving state-of-the-art results on a wide range of image geolocalization benchmarks, outperforming the previous SOTA by up to 7.7 percentage points on the city accuracy level and up to 38.8 percentage points on the country level. Our findings suggest that PIGEOTTO is the first image geolocalization model that effectively generalizes to unseen places and that our approach can pave the way for highly accurate, planet-scale image geolocalization systems. Our code is available on GitHub.",
+      "abstractSource": "arXiv metadata (CC0)",
+      "metadataSource": "https://arxiv.org/abs/2307.05845",
+      "venueSource": "https://openaccess.thecvf.com/content/CVPR2024/html/Haas_PIGEON_Predicting_Image_Geolocations_CVPR_2024_paper.html",
+      "authorSource": "https://openaccess.thecvf.com/content/CVPR2024/html/Haas_PIGEON_Predicting_Image_Geolocations_CVPR_2024_paper.html",
+      "identityUrls": [
+        "https://openaccess.thecvf.com/content/CVPR2024/html/Haas_PIGEON_Predicting_Image_Geolocations_CVPR_2024_paper.html",
+        "https://arxiv.org/abs/2307.05845",
+        "https://www.alphaxiv.org/abs/2307.05845"
+      ],
+      "verifiedAt": "2026-12-06",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2307.05845",
+      "alphaXivVerifiedAt": "2026-12-06"
+    },
+    "arxiv-2404.18873": {
+      "title": "OpenStreetView-5M: The Many Roads to Global Visual Geolocation",
+      "arxiv": "2404.18873",
+      "arxivVersion": 1,
+      "year": 2024,
+      "venue": "CVPR",
+      "conferenceName": "CVPR",
+      "authors": [
+        "Guillaume Astruc",
+        "Nicolas Dufour",
+        "Ioannis Siglidis",
+        "Constantin Aronssohn",
+        "Nacim Bouia",
+        "Stephanie Fu",
+        "Romain Loiseau",
+        "Van Nguyen Nguyen",
+        "Charles Raude",
+        "Elliot Vincent",
+        "Lintao Xu",
+        "Hongyu Zhou",
+        "Loic Landrieu"
+      ],
+      "published": "2024-04-29T17:06:44Z",
+      "publicationDate": "2024",
+      "doi": "",
+      "abstract": "Determining the location of an image anywhere on Earth is a complex visual task, which makes it particularly relevant for evaluating computer vision algorithms. Yet, the absence of standard, large-scale, open-access datasets with reliably localizable images has limited its potential. To address this issue, we introduce OpenStreetView-5M, a large-scale, open-access dataset comprising over 5.1 million geo-referenced street view images, covering 225 countries and territories. In contrast to existing benchmarks, we enforce a strict train/test separation, allowing us to evaluate the relevance of learned geographical features beyond mere memorization. To demonstrate the utility of our dataset, we conduct an extensive benchmark of various state-of-the-art image encoders, spatial representations, and training strategies. All associated codes and models can be found at https://github.com/gastruc/osv5m.",
+      "abstractSource": "arXiv metadata (CC0)",
+      "metadataSource": "https://arxiv.org/abs/2404.18873",
+      "venueSource": "https://openaccess.thecvf.com/content/CVPR2024/html/Astruc_OpenStreetView-5M_The_Many_Roads_to_Global_Visual_Geolocation_CVPR_2024_paper.html",
+      "authorSource": "https://openaccess.thecvf.com/content/CVPR2024/html/Astruc_OpenStreetView-5M_The_Many_Roads_to_Global_Visual_Geolocation_CVPR_2024_paper.html",
+      "identityUrls": [
+        "https://openaccess.thecvf.com/content/CVPR2024/html/Astruc_OpenStreetView-5M_The_Many_Roads_to_Global_Visual_Geolocation_CVPR_2024_paper.html",
+        "https://arxiv.org/abs/2404.18873",
+        "https://www.alphaxiv.org/abs/2404.18873"
+      ],
+      "verifiedAt": "2026-12-06",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2404.18873",
+      "alphaXivVerifiedAt": "2026-12-06",
+      "authorVersionProvenance": {
+        "conferenceAuthors": [
+          "Guillaume Astruc",
+          "Nicolas Dufour",
+          "Ioannis Siglidis",
+          "Constantin Aronssohn",
+          "Nacim Bouia",
+          "Stephanie Fu",
+          "Romain Loiseau",
+          "Van Nguyen Nguyen",
+          "Charles Raude",
+          "Elliot Vincent",
+          "Lintao Xu",
+          "Hongyu Zhou",
+          "Loic Landrieu"
+        ],
+        "conferenceSource": "https://openaccess.thecvf.com/content/CVPR2024/html/Astruc_OpenStreetView-5M_The_Many_Roads_to_Global_Visual_Geolocation_CVPR_2024_paper.html",
+        "arxivAuthors": [
+          "Guillaume Astruc",
+          "Nicolas Dufour",
+          "Ioannis Siglidis",
+          "Constantin Aronssohn",
+          "Nacim Bouia",
+          "Stephanie Fu",
+          "Romain Loiseau",
+          "Van Nguyen Nguyen",
+          "Charles Raude",
+          "Elliot Vincent",
+          "Lintao XU",
+          "Hongyu Zhou",
+          "Loic Landrieu"
+        ],
+        "arxivSource": "http://arxiv.org/abs/2404.18873v1",
+        "note": "Formal conference bibliography retained; arXiv version differences remain explicit."
+      }
+    },
+    "arxiv-2305.11080": {
+      "title": "Inspecting the Geographical Representativeness of Images from Text-to-Image Models",
+      "arxiv": "2305.11080",
+      "arxivVersion": 1,
+      "year": 2023,
+      "venue": "ICCV",
+      "conferenceName": "ICCV",
+      "authors": [
+        "Abhipsa Basu",
+        "R. Venkatesh Babu",
+        "Danish Pruthi"
+      ],
+      "published": "2023-05-18T16:08:11Z",
+      "publicationDate": "2023",
+      "doi": "",
+      "abstract": "Recent progress in generative models has resulted in models that produce both realistic as well as relevant images for most textual inputs. These models are being used to generate millions of images everyday, and hold the potential to drastically impact areas such as generative art, digital marketing and data augmentation. Given their outsized impact, it is important to ensure that the generated content reflects the artifacts and surroundings across the globe, rather than over-representing certain parts of the world. In this paper, we measure the geographical representativeness of common nouns (e.g., a house) generated through DALL.E 2 and Stable Diffusion models using a crowdsourced study comprising 540 participants across 27 countries. For deliberately underspecified inputs without country names, the generated images most reflect the surroundings of the United States followed by India, and the top generations rarely reflect surroundings from all other countries (average score less than 3 out of 5). Specifying the country names in the input increases the representativeness by 1.44 points on average for DALL.E 2 and 0.75 for Stable Diffusion, however, the overall scores for many countries still remain low, highlighting the need for future models to be more geographically inclusive. Lastly, we examine the feasibility of quantifying the geographical representativeness of generated images without conducting user studies.",
+      "abstractSource": "arXiv metadata (CC0)",
+      "metadataSource": "https://arxiv.org/abs/2305.11080",
+      "venueSource": "https://openaccess.thecvf.com/content/ICCV2023/html/Basu_Inspecting_the_Geographical_Representativeness_of_Images_from_Text-to-Image_Models_ICCV_2023_paper.html",
+      "authorSource": "https://openaccess.thecvf.com/content/ICCV2023/html/Basu_Inspecting_the_Geographical_Representativeness_of_Images_from_Text-to-Image_Models_ICCV_2023_paper.html",
+      "identityUrls": [
+        "https://openaccess.thecvf.com/content/ICCV2023/html/Basu_Inspecting_the_Geographical_Representativeness_of_Images_from_Text-to-Image_Models_ICCV_2023_paper.html",
+        "https://arxiv.org/abs/2305.11080",
+        "https://www.alphaxiv.org/abs/2305.11080"
+      ],
+      "verifiedAt": "2026-12-06",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2305.11080",
+      "alphaXivVerifiedAt": "2026-12-06"
+    },
+    "arxiv-2506.13188": {
+      "title": "SPOT: Bridging Natural Language and Geospatial Search for Investigative Journalism",
+      "arxiv": "2506.13188",
+      "arxivVersion": 1,
+      "year": 2025,
+      "venue": "ACL System Demonstrations",
+      "conferenceName": "ACL",
+      "authors": [
+        "Lynn Khellaf",
+        "Ipek Baris Schlicht",
+        "Tilman Mirass",
+        "Julia Bayer",
+        "Tilman Wagner",
+        "Ruben Bouwmeester"
+      ],
+      "published": "2025-06-16T07:55:44Z",
+      "publicationDate": "2025-07",
+      "doi": "10.18653/v1/2025.acl-demo.8",
+      "abstract": "OpenStreetMap (OSM) is a vital resource for investigative journalists doing geolocation verification. However, existing tools to query OSM data such as Overpass Turbo require familiarity with complex query languages, creating barriers for non-technical users. We present SPOT, an open source natural language interface that makes OSM's rich, tag-based geographic data more accessible through intuitive scene descriptions. SPOT interprets user inputs as structured representations of geospatial object configurations using fine-tuned Large Language Models (LLMs), with results being displayed in an interactive map interface. While more general geospatial search tasks are conceivable, SPOT is specifically designed for use in investigative journalism, addressing real-world challenges such as hallucinations in model output, inconsistencies in OSM tagging, and the noisy nature of user input. It combines a novel synthetic data pipeline with a semantic bundling system to enable robust, accurate query generation. To our knowledge, SPOT is the first system to achieve reliable natural language access to OSM data at this level of accuracy. By lowering the technical barrier to geolocation verification, SPOT contributes a practical tool to the broader efforts to support fact-checking and combat disinformation.",
+      "abstractSource": "arXiv metadata (CC0)",
+      "metadataSource": "https://arxiv.org/abs/2506.13188",
+      "venueSource": "https://aclanthology.org/2025.acl-demo.8/",
+      "authorSource": "https://aclanthology.org/2025.acl-demo.8/",
+      "identityUrls": [
+        "https://aclanthology.org/2025.acl-demo.8/",
+        "https://arxiv.org/abs/2506.13188",
+        "https://www.alphaxiv.org/abs/2506.13188"
+      ],
+      "verifiedAt": "2026-12-06",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2506.13188",
+      "alphaXivVerifiedAt": "2026-12-06",
+      "conferenceTrack": "System Demonstrations",
+      "officialPublicationDate": "2025-07",
+      "aliases": [
+        "SPOT: Bridging Natural Language and Geospatial Search for Investigative Journalists"
+      ],
+      "identityAliasReview": {
+        "checkedAt": "2026-12-06T19:12:50.306741+00:00",
+        "decision": "verified-title-alias",
+        "basis": "Exact same six authors in same order and same SPOT system; official title ends Investigative Journalism, arXiv title ends Investigative Journalists. Actual alphaXiv search results and focused arXiv query expose the preprint; older Spot arXiv2311.08093 is a different version/work and is not substituted.",
+        "sources": [
+          "https://aclanthology.org/2025.acl-demo.8/",
+          "https://arxiv.org/abs/2506.13188"
+        ],
+        "abstractSimilarity": 0.9958
+      }
+    },
+    "arxiv-2509.18173": {
+      "title": "TurnBack: A Geospatial Route Cognition Benchmark for Large Language Models through Reverse Route",
+      "arxiv": "2509.18173",
+      "arxivVersion": 1,
+      "year": 2025,
+      "venue": "EMNLP",
+      "conferenceName": "EMNLP",
+      "authors": [
+        "Hongyi Luo",
+        "Qing Cheng",
+        "Daniel Matos",
+        "Hari Krishna Gadi",
+        "Yanfeng Zhang",
+        "Lu Liu",
+        "Yongliang Wang",
+        "Niclas Zeller",
+        "Daniel Cremers",
+        "Liqiu Meng"
+      ],
+      "published": "2025-09-17T15:00:03Z",
+      "publicationDate": "2025-11",
+      "doi": "10.18653/v1/2025.emnlp-main.440",
+      "abstract": "Humans can interpret geospatial information through natural language, while the geospatial cognition capabilities of Large Language Models (LLMs) remain underexplored. Prior research in this domain has been constrained by non-quantifiable metrics, limited evaluation datasets and unclear research hierarchies. Therefore, we propose a large-scale benchmark and conduct a comprehensive evaluation of the geospatial route cognition of LLMs. We create a large-scale evaluation dataset comprised of 36000 routes from 12 metropolises worldwide. Then, we introduce PathBuilder, a novel tool for converting natural language instructions into navigation routes, and vice versa, bridging the gap between geospatial information and natural language. Finally, we propose a new evaluation framework and metrics to rigorously assess 11 state-of-the-art (SOTA) LLMs on the task of route reversal. The benchmark reveals that LLMs exhibit limitation to reverse routes: most reverse routes neither return to the starting point nor are similar to the optimal route. Additionally, LLMs face challenges such as low robustness in route generation and high confidence for their incorrect answers. Code\\ \\&\\ Data available here: \\href{https://github.com/bghjmn32/EMNLP2025_Turnback}{TurnBack.}",
+      "abstractSource": "arXiv metadata (CC0)",
+      "metadataSource": "https://arxiv.org/abs/2509.18173",
+      "venueSource": "https://aclanthology.org/2025.emnlp-main.440/",
+      "authorSource": "https://aclanthology.org/2025.emnlp-main.440/",
+      "identityUrls": [
+        "https://aclanthology.org/2025.emnlp-main.440/",
+        "https://arxiv.org/abs/2509.18173",
+        "https://www.alphaxiv.org/abs/2509.18173"
+      ],
+      "verifiedAt": "2026-12-06",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2509.18173",
+      "alphaXivVerifiedAt": "2026-12-06",
+      "conferenceTrack": "Main conference",
+      "officialPublicationDate": "2025-11"
+    },
+    "arxiv-2506.00785": {
+      "title": "GeoChain: Multimodal Chain-of-Thought for Geographic Reasoning",
+      "arxiv": "2506.00785",
+      "arxivVersion": 3,
+      "year": 2025,
+      "venue": "Findings of EMNLP",
+      "conferenceName": "EMNLP",
+      "authors": [
+        "Sahiti Yerramilli",
+        "Nilay Pande",
+        "Rynaa Grover",
+        "Jayant Sravan Tamarapalli"
+      ],
+      "published": "2025-06-01T02:24:46Z",
+      "publicationDate": "2025-11",
+      "doi": "10.18653/v1/2025.findings-emnlp.1284",
+      "abstract": "This paper introduces GeoChain, a large-scale benchmark for evaluating step-by-step geographic reasoning in multimodal large language models (MLLMs). Leveraging 1.46 million Mapillary street-level images, GeoChain pairs each image with a 21-step chain-of-thought (CoT) question sequence (over 30 million Q&A pairs). These sequences guide models from coarse attributes to fine-grained localization across four reasoning categories - visual, spatial, cultural, and precise geolocation - annotated by difficulty. Images are also enriched with semantic segmentation (150 classes) and a visual locatability score. Our benchmarking of contemporary MLLMs (GPT-4.1 variants, Claude 3.7, Gemini 2.5 variants) on a diverse 2,088-image subset reveals consistent challenges: models frequently exhibit weaknesses in visual grounding, display erratic reasoning, and struggle to achieve accurate localization, especially as the reasoning complexity escalates. GeoChain offers a robust diagnostic methodology, critical for fostering significant advancements in complex geographic reasoning within MLLMs.",
+      "abstractSource": "arXiv metadata (CC0)",
+      "metadataSource": "https://arxiv.org/abs/2506.00785",
+      "venueSource": "https://aclanthology.org/2025.findings-emnlp.1284/",
+      "authorSource": "https://aclanthology.org/2025.findings-emnlp.1284/",
+      "identityUrls": [
+        "https://aclanthology.org/2025.findings-emnlp.1284/",
+        "https://arxiv.org/abs/2506.00785",
+        "https://www.alphaxiv.org/abs/2506.00785"
+      ],
+      "verifiedAt": "2026-12-06",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2506.00785",
+      "alphaXivVerifiedAt": "2026-12-06",
+      "conferenceTrack": "Findings",
+      "officialPublicationDate": "2025-11"
+    },
+    "arxiv-2507.19586": {
+      "title": "Mitigating Geospatial Knowledge Hallucination in Large Language Models: Benchmarking and Dynamic Factuality Aligning",
+      "arxiv": "2507.19586",
+      "arxivVersion": 1,
+      "year": 2025,
+      "venue": "Findings of EMNLP",
+      "conferenceName": "EMNLP",
+      "authors": [
+        "Shengyuan Wang",
+        "Jie Feng",
+        "Tianhui Liu",
+        "Dan Pei",
+        "Yong Li"
+      ],
+      "published": "2025-07-25T18:00:21Z",
+      "publicationDate": "2025-11",
+      "doi": "10.18653/v1/2025.findings-emnlp.45",
+      "abstract": "Large language models (LLMs) possess extensive world knowledge, including geospatial knowledge, which has been successfully applied to various geospatial tasks such as mobility prediction and social indicator prediction. However, LLMs often generate inaccurate geospatial knowledge, leading to geospatial hallucinations (incorrect or inconsistent representations of geospatial information) that compromise their reliability. While the phenomenon of general knowledge hallucination in LLMs has been widely studied, the systematic evaluation and mitigation of geospatial hallucinations remain largely unexplored. To address this gap, we propose a comprehensive evaluation framework for geospatial hallucinations, leveraging structured geospatial knowledge graphs for controlled assessment. Through extensive evaluation across 20 advanced LLMs, we uncover the hallucinations in their geospatial knowledge. Building on these insights, we introduce a dynamic factuality aligning method based on Kahneman-Tversky Optimization (KTO) to mitigate geospatial hallucinations in LLMs, leading to a performance improvement of over 29.6% on the proposed benchmark. Extensive experimental results demonstrate the effectiveness of our benchmark and learning algorithm in enhancing the trustworthiness of LLMs in geospatial knowledge and reasoning tasks.",
+      "abstractSource": "arXiv metadata (CC0)",
+      "metadataSource": "https://arxiv.org/abs/2507.19586",
+      "venueSource": "https://aclanthology.org/2025.findings-emnlp.45/",
+      "authorSource": "https://aclanthology.org/2025.findings-emnlp.45/",
+      "identityUrls": [
+        "https://aclanthology.org/2025.findings-emnlp.45/",
+        "https://arxiv.org/abs/2507.19586",
+        "https://www.alphaxiv.org/abs/2507.19586"
+      ],
+      "verifiedAt": "2026-12-06",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2507.19586",
+      "alphaXivVerifiedAt": "2026-12-06",
+      "conferenceTrack": "Findings",
+      "officialPublicationDate": "2025-11"
+    },
+    "arxiv-2408.12116": {
+      "title": "Geolocation Representation from Large Language Models Are Generic Enhancers for Spatio-Temporal Learning",
+      "arxiv": "2408.12116",
+      "arxivVersion": 2,
+      "year": 2025,
+      "venue": "AAAI",
+      "conferenceName": "AAAI",
+      "authors": [
+        "Junlin He",
+        "Tong Nie",
+        "Wei Ma"
+      ],
+      "published": "2024-08-22T04:05:02Z",
+      "publicationDate": "2025-04",
+      "doi": "10.1609/aaai.v39i16.33879",
+      "abstract": "In the geospatial domain, universal representation models are significantly less prevalent than their extensive use in natural language processing and computer vision. This discrepancy arises primarily from the high costs associated with the input of existing representation models, which often require street views and mobility data. To address this, we develop a novel, training-free method that leverages large language models (LLMs) and auxiliary map data from OpenStreetMap to derive geolocation representations (LLMGeovec). LLMGeovec can represent the geographic semantics of city, country, and global scales, which acts as a generic enhancer for spatio-temporal learning. Specifically, by direct feature concatenation, we introduce a simple yet effective paradigm for enhancing multiple spatio-temporal tasks including geographic prediction (GP), long-term time series forecasting (LTSF), and graph-based spatio-temporal forecasting (GSTF). LLMGeovec can seamlessly integrate into a wide spectrum of spatio-temporal learning models, providing immediate enhancements. Experimental results demonstrate that LLMGeovec achieves global coverage and significantly boosts the performance of leading GP, LTSF, and GSTF models. Our codes are available at \\url{https://github.com/Umaruchain/LLMGeovec}.",
+      "abstractSource": "arXiv metadata (CC0)",
+      "metadataSource": "https://arxiv.org/abs/2408.12116",
+      "venueSource": "https://ojs.aaai.org/index.php/AAAI/article/view/33879",
+      "authorSource": "https://ojs.aaai.org/index.php/AAAI/article/view/33879",
+      "identityUrls": [
+        "https://ojs.aaai.org/index.php/AAAI/article/view/33879",
+        "https://arxiv.org/abs/2408.12116",
+        "https://www.alphaxiv.org/abs/2408.12116"
+      ],
+      "verifiedAt": "2026-12-06",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2408.12116",
+      "alphaXivVerifiedAt": "2026-12-06",
+      "conferenceTrack": "AAAI Technical Track on Machine Learning II",
+      "officialPublicationDate": "2025-04-11"
+    },
+    "arxiv-2501.07447": {
+      "title": "PrecipDiff: Leveraging Image Diffusion Models to Enhance Satellite-Based Precipitation Observations",
+      "arxiv": "2501.07447",
+      "arxivVersion": 1,
+      "year": 2025,
+      "venue": "AAAI AI for Social Impact",
+      "conferenceName": "AAAI",
+      "authors": [
+        "Ting-Yu Dai",
+        "Hayato Ushijima-Mwesigwa"
+      ],
+      "published": "2025-01-13T16:18:31Z",
+      "publicationDate": "2025-04",
+      "doi": "10.1609/aaai.v39i27.35010",
+      "abstract": "A recent report from the World Meteorological Organization (WMO) highlights that water-related disasters have caused the highest human losses among natural disasters over the past 50 years, with over 91\\% of deaths occurring in low-income countries. This disparity is largely due to the lack of adequate ground monitoring stations, such as weather surveillance radars (WSR), which are expensive to install. For example, while the US and Europe combined possess over 600 WSRs, Africa, despite having almost one and half times their landmass, has fewer than 40. To address this issue, satellite-based observations offer a global, near-real-time monitoring solution. However, they face several challenges like accuracy, bias, and low spatial resolution. This study leverages the power of diffusion models and residual learning to address these limitations in a unified framework. We introduce the first diffusion model for correcting the inconsistency between different precipitation products. Our method demonstrates the effectiveness in downscaling satellite precipitation estimates from 10 km to 1 km resolution. Extensive experiments conducted in the Seattle region demonstrate significant improvements in accuracy, bias reduction, and spatial detail. Importantly, our approach achieves these results using only precipitation data, showcasing the potential of a purely computer vision-based approach for enhancing satellite precipitation products and paving the way for further advancements in this domain.",
+      "abstractSource": "arXiv metadata (CC0)",
+      "metadataSource": "https://arxiv.org/abs/2501.07447",
+      "venueSource": "https://ojs.aaai.org/index.php/AAAI/article/view/35010",
+      "authorSource": "https://ojs.aaai.org/index.php/AAAI/article/view/35010",
+      "identityUrls": [
+        "https://ojs.aaai.org/index.php/AAAI/article/view/35010",
+        "https://arxiv.org/abs/2501.07447",
+        "https://www.alphaxiv.org/abs/2501.07447"
+      ],
+      "verifiedAt": "2026-12-06",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2501.07447",
+      "alphaXivVerifiedAt": "2026-12-06",
+      "conferenceTrack": "AAAI Technical Track on AI for Social Impact Track",
+      "officialPublicationDate": "2025-04-11"
+    },
+    "arxiv-2508.03209": {
+      "title": "GeoShield: Safeguarding Geolocation Privacy from Vision-Language Models via Adversarial Perturbations",
+      "arxiv": "2508.03209",
+      "arxivVersion": 2,
+      "year": 2026,
+      "venue": "AAAI Philosophy and Ethics of AI",
+      "conferenceName": "AAAI",
+      "authors": [
+        "Xinwei Liu",
+        "Xiaojun Jia",
+        "Yuan Xun",
+        "Simeng Qin",
+        "Xiaochun Cao"
+      ],
+      "published": "2025-08-05T08:37:06Z",
+      "publicationDate": "2026-03",
+      "doi": "10.1609/aaai.v40i42.40877",
+      "abstract": "Vision-Language Models (VLMs) such as GPT-4o now demonstrate a remarkable ability to infer users' locations from public shared images, posing a substantial risk to geoprivacy. Although adversarial perturbations offer a potential defense, current methods are ill-suited for this scenario: they often perform poorly on high-resolution images and low perturbation budgets, and may introduce irrelevant semantic content. To address these limitations, we propose GeoShield, a novel adversarial framework designed for robust geoprivacy protection in real-world scenarios. GeoShield comprises three key modules: a feature disentanglement module that separates geographical and non-geographical information, an exposure element identification module that pinpoints geo-revealing regions within an image, and a scale-adaptive enhancement module that jointly optimizes perturbations at both global and local levels to ensure effectiveness across resolutions. Extensive experiments on challenging benchmarks show that GeoShield consistently surpasses prior methods in black-box settings, achieving strong privacy protection with minimal impact on visual or semantic quality. To our knowledge, this work is the first to explore adversarial perturbations for defending against geolocation inference by advanced VLMs, providing a practical and effective solution to escalating privacy concerns.",
+      "abstractSource": "arXiv metadata (CC0)",
+      "metadataSource": "https://arxiv.org/abs/2508.03209",
+      "venueSource": "https://ojs.aaai.org/index.php/AAAI/article/view/40877",
+      "authorSource": "https://ojs.aaai.org/index.php/AAAI/article/view/40877",
+      "identityUrls": [
+        "https://ojs.aaai.org/index.php/AAAI/article/view/40877",
+        "https://arxiv.org/abs/2508.03209",
+        "https://www.alphaxiv.org/abs/2508.03209"
+      ],
+      "verifiedAt": "2026-12-06",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2508.03209",
+      "alphaXivVerifiedAt": "2026-12-06",
+      "conferenceTrack": "AAAI Technical Track on Philosophy and Ethics of AI",
+      "officialPublicationDate": "2026-03-14"
+    },
+    "arxiv-2511.09722": {
+      "title": "Masked Mineral Modeling: Continent-Scale Mineral Prospecting via Geospatial Infilling",
+      "arxiv": "2511.09722",
+      "arxivVersion": 1,
+      "year": 2026,
+      "venue": "AAAI AI for Social Impact",
+      "conferenceName": "AAAI",
+      "authors": [
+        "Sujay Nair",
+        "Evan Austen Coleman",
+        "Sherrie Wang",
+        "Elsa Olivetti"
+      ],
+      "published": "2025-11-12T20:28:40Z",
+      "publicationDate": "2026-03",
+      "doi": "10.1609/aaai.v40i46.41252",
+      "abstract": "Minerals play a critical role in the advanced energy technologies necessary for decarbonization, but characterizing mineral deposits hidden underground remains costly and challenging. Inspired by recent progress in generative modeling, we develop a learning method which infers the locations of minerals by masking and infilling geospatial maps of resource availability. We demonstrate this technique using mineral data for the conterminous United States, and train performant models, with the best achieving Dice coefficients of $0.31 \\pm 0.01$ and recalls of $0.22 \\pm 0.02$ on test data at 1$\\times$1 mi$^2$ spatial resolution. One major advantage of our approach is that it can easily incorporate auxiliary data sources for prediction which may be more abundant than mineral data. We highlight the capabilities of our model by adding input layers derived from geophysical sources, along with a nation-wide ground survey of soils originally intended for agronomic purposes. We find that employing such auxiliary features can improve inference performance, while also enabling model evaluation in regions with no recorded minerals.",
+      "abstractSource": "arXiv metadata (CC0)",
+      "metadataSource": "https://arxiv.org/abs/2511.09722",
+      "venueSource": "https://ojs.aaai.org/index.php/AAAI/article/view/41252",
+      "authorSource": "https://ojs.aaai.org/index.php/AAAI/article/view/41252",
+      "identityUrls": [
+        "https://ojs.aaai.org/index.php/AAAI/article/view/41252",
+        "https://arxiv.org/abs/2511.09722",
+        "https://www.alphaxiv.org/abs/2511.09722"
+      ],
+      "verifiedAt": "2026-12-06",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2511.09722",
+      "alphaXivVerifiedAt": "2026-12-06",
+      "conferenceTrack": "AAAI Special Track on AI for Social Impact II",
+      "officialPublicationDate": "2026-03-14",
+      "authorVersionProvenance": {
+        "conferenceAuthors": [
+          "Sujay Nair",
+          "Evan Austen Coleman",
+          "Sherrie Wang",
+          "Elsa Olivetti"
+        ],
+        "conferenceSource": "https://ojs.aaai.org/index.php/AAAI/article/view/41252",
+        "arxivAuthors": [
+          "Sujay Nair",
+          "Evan Coleman",
+          "Sherrie Wang",
+          "Elsa Olivetti"
+        ],
+        "arxivSource": "http://arxiv.org/abs/2511.09722v1",
+        "note": "Formal conference bibliography retained; arXiv version differences remain explicit."
+      }
+    },
+    "arxiv-2112.09126": {
+      "title": "IS-Count: Large-Scale Object Counting from Satellite Images with Covariate-Based Importance Sampling",
+      "arxiv": "2112.09126",
+      "arxivVersion": 1,
+      "year": 2022,
+      "venue": "AAAI AI for Social Impact",
+      "conferenceName": "AAAI",
+      "authors": [
+        "Chenlin Meng",
+        "Enci Liu",
+        "Willie Neiswanger",
+        "Jiaming Song",
+        "Marshall Burke",
+        "David Lobell",
+        "Stefano Ermon"
+      ],
+      "published": "2021-12-16T18:59:29Z",
+      "publicationDate": "2022-06",
+      "doi": "10.1609/aaai.v36i11.21462",
+      "abstract": "Object detection in high-resolution satellite imagery is emerging as a scalable alternative to on-the-ground survey data collection in many environmental and socioeconomic monitoring applications. However, performing object detection over large geographies can still be prohibitively expensive due to the high cost of purchasing imagery and compute. Inspired by traditional survey data collection strategies, we propose an approach to estimate object count statistics over large geographies through sampling. Given a cost budget, our method selects a small number of representative areas by sampling from a learnable proposal distribution. Using importance sampling, we are able to accurately estimate object counts after processing only a small fraction of the images compared to an exhaustive approach. We show empirically that the proposed framework achieves strong performance on estimating the number of buildings in the United States and Africa, cars in Kenya, brick kilns in Bangladesh, and swimming pools in the U.S., while requiring as few as 0.01% of satellite images compared to an exhaustive approach.",
+      "abstractSource": "arXiv metadata (CC0)",
+      "metadataSource": "https://arxiv.org/abs/2112.09126",
+      "venueSource": "https://ojs.aaai.org/index.php/AAAI/article/view/21462",
+      "authorSource": "https://ojs.aaai.org/index.php/AAAI/article/view/21462",
+      "identityUrls": [
+        "https://ojs.aaai.org/index.php/AAAI/article/view/21462",
+        "https://arxiv.org/abs/2112.09126",
+        "https://www.alphaxiv.org/abs/2112.09126"
+      ],
+      "verifiedAt": "2026-12-06",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2112.09126",
+      "alphaXivVerifiedAt": "2026-12-06",
+      "conferenceTrack": "AAAI Special Track on AI for Social Impact",
+      "officialPublicationDate": "2022-06-28"
+    },
+    "arxiv-2304.02767": {
+      "title": "MethaneMapper: Spectral Absorption Aware Hyperspectral Transformer for Methane Detection",
+      "arxiv": "2304.02767",
+      "arxivVersion": 1,
+      "year": 2023,
+      "venue": "CVPR",
+      "conferenceName": "CVPR",
+      "authors": [
+        "Satish Kumar",
+        "Ivan Arevalo",
+        "ASM Iftekhar",
+        "B S Manjunath"
+      ],
+      "published": "2023-04-05T22:15:18Z",
+      "publicationDate": "2023",
+      "doi": "",
+      "abstract": "Methane (CH$_4$) is the chief contributor to global climate change. Recent Airborne Visible-Infrared Imaging Spectrometer-Next Generation (AVIRIS-NG) has been very useful in quantitative mapping of methane emissions. Existing methods for analyzing this data are sensitive to local terrain conditions, often require manual inspection from domain experts, prone to significant error and hence are not scalable. To address these challenges, we propose a novel end-to-end spectral absorption wavelength aware transformer network, MethaneMapper, to detect and quantify the emissions. MethaneMapper introduces two novel modules that help to locate the most relevant methane plume regions in the spectral domain and uses them to localize these accurately. Thorough evaluation shows that MethaneMapper achieves 0.63 mAP in detection and reduces the model size (by 5x) compared to the current state of the art. In addition, we also introduce a large-scale dataset of methane plume segmentation mask for over 1200 AVIRIS-NG flight lines from 2015-2022. It contains over 4000 methane plume sites. Our dataset will provide researchers the opportunity to develop and advance new methods for tackling this challenging green-house gas detection problem with significant broader social impact. Dataset and source code are public",
+      "abstractSource": "arXiv metadata (CC0)",
+      "metadataSource": "https://arxiv.org/abs/2304.02767",
+      "venueSource": "https://openaccess.thecvf.com/content/CVPR2023/html/Kumar_MethaneMapper_Spectral_Absorption_Aware_Hyperspectral_Transformer_for_Methane_Detection_CVPR_2023_paper.html",
+      "authorSource": "https://openaccess.thecvf.com/content/CVPR2023/html/Kumar_MethaneMapper_Spectral_Absorption_Aware_Hyperspectral_Transformer_for_Methane_Detection_CVPR_2023_paper.html",
+      "identityUrls": [
+        "https://openaccess.thecvf.com/content/CVPR2023/html/Kumar_MethaneMapper_Spectral_Absorption_Aware_Hyperspectral_Transformer_for_Methane_Detection_CVPR_2023_paper.html",
+        "https://arxiv.org/abs/2304.02767",
+        "https://www.alphaxiv.org/abs/2304.02767"
+      ],
+      "verifiedAt": "2026-12-06",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2304.02767",
+      "alphaXivVerifiedAt": "2026-12-06"
+    },
+    "arxiv-2203.12560": {
+      "title": "DynamicEarthNet: Daily Multi-Spectral Satellite Dataset for Semantic Change Segmentation",
+      "arxiv": "2203.12560",
+      "arxivVersion": 1,
+      "year": 2022,
+      "venue": "CVPR",
+      "conferenceName": "CVPR",
+      "authors": [
+        "Aysim Toker",
+        "Lukas Kondmann",
+        "Mark Weber",
+        "Marvin Eisenberger",
+        "Andrés Camero",
+        "Jingliang Hu",
+        "Ariadna Pregel Hoderlein",
+        "Çağlar Şenaras",
+        "Timothy Davis",
+        "Daniel Cremers",
+        "Giovanni Marchisio",
+        "Xiao Xiang Zhu",
+        "Laura Leal-Taixé"
+      ],
+      "published": "2022-03-23T17:22:22Z",
+      "publicationDate": "2022",
+      "doi": "",
+      "abstract": "Earth observation is a fundamental tool for monitoring the evolution of land use in specific areas of interest. Observing and precisely defining change, in this context, requires both time-series data and pixel-wise segmentations. To that end, we propose the DynamicEarthNet dataset that consists of daily, multi-spectral satellite observations of 75 selected areas of interest distributed over the globe with imagery from Planet Labs. These observations are paired with pixel-wise monthly semantic segmentation labels of 7 land use and land cover (LULC) classes. DynamicEarthNet is the first dataset that provides this unique combination of daily measurements and high-quality labels. In our experiments, we compare several established baselines that either utilize the daily observations as additional training data (semi-supervised learning) or multiple observations at once (spatio-temporal learning) as a point of reference for future research. Finally, we propose a new evaluation metric SCS that addresses the specific challenges associated with time-series semantic change segmentation. The data is available at: https://mediatum.ub.tum.de/1650201.",
+      "abstractSource": "arXiv metadata (CC0)",
+      "metadataSource": "https://arxiv.org/abs/2203.12560",
+      "venueSource": "https://openaccess.thecvf.com/content/CVPR2022/html/Toker_DynamicEarthNet_Daily_Multi-Spectral_Satellite_Dataset_for_Semantic_Change_Segmentation_CVPR_2022_paper.html",
+      "authorSource": "https://openaccess.thecvf.com/content/CVPR2022/html/Toker_DynamicEarthNet_Daily_Multi-Spectral_Satellite_Dataset_for_Semantic_Change_Segmentation_CVPR_2022_paper.html",
+      "identityUrls": [
+        "https://openaccess.thecvf.com/content/CVPR2022/html/Toker_DynamicEarthNet_Daily_Multi-Spectral_Satellite_Dataset_for_Semantic_Change_Segmentation_CVPR_2022_paper.html",
+        "https://arxiv.org/abs/2203.12560",
+        "https://www.alphaxiv.org/abs/2203.12560"
+      ],
+      "verifiedAt": "2026-12-06",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2203.12560",
+      "alphaXivVerifiedAt": "2026-12-06"
+    },
+    "arxiv-2503.19202": {
+      "title": "Benchmarking Object Detectors under Real-World Distribution Shifts in Satellite Imagery",
+      "arxiv": "2503.19202",
+      "arxivVersion": 1,
+      "year": 2025,
+      "venue": "CVPR",
+      "conferenceName": "CVPR",
+      "authors": [
+        "Sara A. Al-Emadi",
+        "Yin Yang",
+        "Ferda Ofli"
+      ],
+      "published": "2025-03-24T23:04:06Z",
+      "publicationDate": "2025",
+      "doi": "",
+      "abstract": "Object detectors have achieved remarkable performance in many applications; however, these deep learning models are typically designed under the i.i.d. assumption, meaning they are trained and evaluated on data sampled from the same (source) distribution. In real-world deployment, however, target distributions often differ from source data, leading to substantial performance degradation. Domain Generalisation (DG) seeks to bridge this gap by enabling models to generalise to Out-Of-Distribution (OOD) data without access to target distributions during training, enhancing robustness to unseen conditions. In this work, we examine the generalisability and robustness of state-of-the-art object detectors under real-world distribution shifts, focusing particularly on spatial domain shifts. Despite the need, a standardised benchmark dataset specifically designed for assessing object detection under realistic DG scenarios is currently lacking. To address this, we introduce Real-World Distribution Shifts (RWDS), a suite of three novel DG benchmarking datasets that focus on humanitarian and climate change applications. These datasets enable the investigation of domain shifts across (i) climate zones and (ii) various disasters and geographic regions. To our knowledge, these are the first DG benchmarking datasets tailored for object detection in real-world, high-impact contexts. We aim for these datasets to serve as valuable resources for evaluating the robustness and generalisation of future object detection models. Our datasets and code are available at https://github.com/RWGAI/RWDS.",
+      "abstractSource": "arXiv metadata (CC0)",
+      "metadataSource": "https://arxiv.org/abs/2503.19202",
+      "venueSource": "https://openaccess.thecvf.com/content/CVPR2025/html/Al-Emadi_Benchmarking_Object_Detectors_under_Real-World_Distribution_Shifts_in_Satellite_Imagery_CVPR_2025_paper.html",
+      "authorSource": "https://openaccess.thecvf.com/content/CVPR2025/html/Al-Emadi_Benchmarking_Object_Detectors_under_Real-World_Distribution_Shifts_in_Satellite_Imagery_CVPR_2025_paper.html",
+      "identityUrls": [
+        "https://openaccess.thecvf.com/content/CVPR2025/html/Al-Emadi_Benchmarking_Object_Detectors_under_Real-World_Distribution_Shifts_in_Satellite_Imagery_CVPR_2025_paper.html",
+        "https://arxiv.org/abs/2503.19202",
+        "https://www.alphaxiv.org/abs/2503.19202"
+      ],
+      "verifiedAt": "2026-12-06",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2503.19202",
+      "alphaXivVerifiedAt": "2026-12-06",
+      "authorVersionProvenance": {
+        "conferenceAuthors": [
+          "Sara A. Al-Emadi",
+          "Yin Yang",
+          "Ferda Ofli"
+        ],
+        "conferenceSource": "https://openaccess.thecvf.com/content/CVPR2025/html/Al-Emadi_Benchmarking_Object_Detectors_under_Real-World_Distribution_Shifts_in_Satellite_Imagery_CVPR_2025_paper.html",
+        "arxivAuthors": [
+          "Sara Al-Emadi",
+          "Yin Yang",
+          "Ferda Ofli"
+        ],
+        "arxivSource": "http://arxiv.org/abs/2503.19202v1",
+        "note": "Formal conference bibliography retained; arXiv version differences remain explicit."
+      }
+    },
+    "arxiv-2503.07082": {
+      "title": "On the Generalization of Representation Uncertainty in Earth Observation",
+      "arxiv": "2503.07082",
+      "arxivVersion": 2,
+      "year": 2025,
+      "venue": "ICCV",
+      "conferenceName": "ICCV",
+      "authors": [
+        "Spyros Kondylatos",
+        "Nikolaos Ioannis Bountos",
+        "Dimitrios Michail",
+        "Xiao Xiang Zhu",
+        "Gustau Camps-Valls",
+        "Ioannis Papoutsis"
+      ],
+      "published": "2025-03-10T09:04:50Z",
+      "publicationDate": "2025",
+      "doi": "",
+      "abstract": "Recent advances in Computer Vision have introduced the concept of pretrained representation uncertainty, enabling zero-shot uncertainty estimation. This holds significant potential for Earth Observation (EO), where trustworthiness is critical, yet the complexity of EO data poses challenges to uncertainty-aware methods. In this work, we investigate the generalization of representation uncertainty in EO, considering the domain's unique semantic characteristics. We pretrain uncertainties on large EO datasets and propose an evaluation framework to assess their zero-shot performance in multi-label classification and segmentation EO tasks. Our findings reveal that, unlike uncertainties pretrained on natural images, EO-pretraining exhibits strong generalization across unseen EO domains, geographic locations, and target granularities, while maintaining sensitivity to variations in ground sampling distance. We demonstrate the practical utility of pretrained uncertainties showcasing their alignment with task-specific uncertainties in downstream tasks, their sensitivity to real-world EO image noise, and their ability to generate spatial uncertainty estimates out-of-the-box. Initiating the discussion on representation uncertainty in EO, our study provides insights into its strengths and limitations, paving the way for future research in the field. Code and weights are available at: https://github.com/Orion-AI-Lab/EOUncertaintyGeneralization.",
+      "abstractSource": "arXiv metadata (CC0)",
+      "metadataSource": "https://arxiv.org/abs/2503.07082",
+      "venueSource": "https://openaccess.thecvf.com/content/ICCV2025/html/Kondylatos_On_the_Generalization_of_Representation_Uncertainty_in_Earth_Observation_ICCV_2025_paper.html",
+      "authorSource": "https://openaccess.thecvf.com/content/ICCV2025/html/Kondylatos_On_the_Generalization_of_Representation_Uncertainty_in_Earth_Observation_ICCV_2025_paper.html",
+      "identityUrls": [
+        "https://openaccess.thecvf.com/content/ICCV2025/html/Kondylatos_On_the_Generalization_of_Representation_Uncertainty_in_Earth_Observation_ICCV_2025_paper.html",
+        "https://arxiv.org/abs/2503.07082",
+        "https://www.alphaxiv.org/abs/2503.07082"
+      ],
+      "verifiedAt": "2026-12-06",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2503.07082",
+      "alphaXivVerifiedAt": "2026-12-06"
+    },
+    "arxiv-2404.02638": {
+      "title": "SG-BEV: Satellite-Guided BEV Fusion for Cross-View Semantic Segmentation",
+      "arxiv": "2404.02638",
+      "arxivVersion": 1,
+      "year": 2024,
+      "venue": "CVPR",
+      "conferenceName": "CVPR",
+      "authors": [
+        "Junyan Ye",
+        "Qiyan Luo",
+        "Jinhua Yu",
+        "Huaping Zhong",
+        "Zhimeng Zheng",
+        "Conghui He",
+        "Weijia Li"
+      ],
+      "published": "2024-04-03T10:57:47Z",
+      "publicationDate": "2024",
+      "doi": "",
+      "abstract": "This paper aims at achieving fine-grained building attribute segmentation in a cross-view scenario, i.e., using satellite and street-view image pairs. The main challenge lies in overcoming the significant perspective differences between street views and satellite views. In this work, we introduce SG-BEV, a novel approach for satellite-guided BEV fusion for cross-view semantic segmentation. To overcome the limitations of existing cross-view projection methods in capturing the complete building facade features, we innovatively incorporate Bird's Eye View (BEV) method to establish a spatially explicit mapping of street-view features. Moreover, we fully leverage the advantages of multiple perspectives by introducing a novel satellite-guided reprojection module, optimizing the uneven feature distribution issues associated with traditional BEV methods. Our method demonstrates significant improvements on four cross-view datasets collected from multiple cities, including New York, San Francisco, and Boston. On average across these datasets, our method achieves an increase in mIOU by 10.13% and 5.21% compared with the state-of-the-art satellite-based and cross-view methods. The code and datasets of this work will be released at https://github.com/yejy53/SG-BEV.",
+      "abstractSource": "arXiv metadata (CC0)",
+      "metadataSource": "https://arxiv.org/abs/2404.02638",
+      "venueSource": "https://openaccess.thecvf.com/content/CVPR2024/html/Ye_SG-BEV_Satellite-Guided_BEV_Fusion_for_Cross-View_Semantic_Segmentation_CVPR_2024_paper.html",
+      "authorSource": "https://openaccess.thecvf.com/content/CVPR2024/html/Ye_SG-BEV_Satellite-Guided_BEV_Fusion_for_Cross-View_Semantic_Segmentation_CVPR_2024_paper.html",
+      "identityUrls": [
+        "https://openaccess.thecvf.com/content/CVPR2024/html/Ye_SG-BEV_Satellite-Guided_BEV_Fusion_for_Cross-View_Semantic_Segmentation_CVPR_2024_paper.html",
+        "https://arxiv.org/abs/2404.02638",
+        "https://www.alphaxiv.org/abs/2404.02638"
+      ],
+      "verifiedAt": "2026-12-06",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2404.02638",
+      "alphaXivVerifiedAt": "2026-12-06"
+    },
+    "paper-8a83881dfe63d4": {
+      "title": "GeoAgent: To Empower LLMs using Geospatial Tools for Address Standardization",
+      "year": 2024,
+      "venue": "Findings of ACL",
+      "conferenceName": "ACL",
+      "authors": [
+        "Chenghua Huang",
+        "Shisong Chen",
+        "Zhixu Li",
+        "Jianfeng Qu",
+        "Yanghua Xiao",
+        "Jiaxin Liu",
+        "Zhigang Chen"
+      ],
+      "published": "",
+      "publicationDate": "2024-08",
+      "doi": "10.18653/v1/2024.findings-acl.362",
+      "abstract": "Abstract This paper presents a novel solution to tackle the challenges that posed by the abundance of non-standard addresses, which input by users in modern applications such as navigation maps, ride-hailing apps, food delivery platforms, and logistics services. These manually entered addresses often contain irregularities, such as missing information, spelling errors, colloquial descriptions, and directional offsets, which hinder address-related tasks like address matching and linking. To tackle these challenges, we propose GeoAgent, a new framework comprising two main components: a large language model (LLM) and a suite of geographical tools. By harnessing the semantic understanding capabilities of the LLM and integrating specific geospatial tools, GeoAgent incorporates spatial knowledge into address texts and achieves efficient address standardization. Further, to verify the effectiveness and practicality of our approach, we construct a comprehensive dataset of complex non-standard addresses, which fills the gaps in existing datasets and proves invaluable for training and evaluating the performance of address standardization models in this community. Experimental results demonstrate the efficacy of GeoAgent, showcasing substantial improvements in the performance of address-related models across various downstream tasks.",
+      "abstractSource": "ACL official proceedings abstract",
+      "metadataSource": "https://aclanthology.org/2024.findings-acl.362/",
+      "venueSource": "https://aclanthology.org/2024.findings-acl.362/",
+      "authorSource": "https://aclanthology.org/2024.findings-acl.362/",
+      "guideSource": "https://aclanthology.org/2024.findings-acl.362/",
+      "identityUrls": [
+        "https://aclanthology.org/2024.findings-acl.362/"
+      ],
+      "verifiedAt": "2026-12-06",
+      "conferenceTrack": "Findings",
+      "officialPublicationDate": "2024-08"
+    },
+    "paper-acd6e2eb8e0106": {
+      "title": "Answering Complex Geographic Questions by Adaptive Reasoning with Visual Context and External Commonsense Knowledge",
+      "year": 2025,
+      "venue": "ACL",
+      "conferenceName": "ACL",
+      "authors": [
+        "Fan Li",
+        "Jianxing Yu",
+        "Jielong Tang",
+        "Wenqing Chen",
+        "Hanjiang Lai",
+        "Yanghui Rao",
+        "Jian Yin"
+      ],
+      "published": "",
+      "publicationDate": "2025-07",
+      "doi": "10.18653/v1/2025.acl-long.1239",
+      "abstract": "Abstract This paper focuses on a new task of answering geographic reasoning questions based on the given image (called GeoVQA). Unlike traditional VQA tasks, GeoVQA asks for details about the image-related culture, landscape, etc. This requires not only the identification of the objects in the image, their properties and relations, but also the understanding of the geographic knowledge of the objects, such as location, transportation, landmark, cuisine, etc. This background knowledge does not explicitly appear in the image, nor is there an extra-textual description. Without this missing but necessary knowledge, it is difficult for existing matching-based methods to infer the correct answer. To tackle these challenges, we propose a new geographic reasoning framework for our task. We first analyze the image and describe its fine-grained content by text and keywords using a multi-modal retrieval augmented technique, so as to deduce an answer in a unified textual modality. Next, we retrieve the crucial geographic commonsense knowledge. To reduce the retrieval complexity, we design a dynamic method that can adaptively collect the relevant clues for each reasoning step. The step in the incorrect direction will be pruned according to some judgment criteria. The remaining steps can help us form a reasoning chain to derive a correct answer. Moreover, we create a large-scale dataset GVQA with 41,329 samples to conduct the evaluation. The results demonstrate the effectiveness of our approach.",
+      "abstractSource": "ACL official proceedings abstract",
+      "metadataSource": "https://aclanthology.org/2025.acl-long.1239/",
+      "venueSource": "https://aclanthology.org/2025.acl-long.1239/",
+      "authorSource": "https://aclanthology.org/2025.acl-long.1239/",
+      "guideSource": "https://aclanthology.org/2025.acl-long.1239/",
+      "identityUrls": [
+        "https://aclanthology.org/2025.acl-long.1239/"
+      ],
+      "verifiedAt": "2026-12-06",
+      "conferenceTrack": "Main conference",
+      "officialPublicationDate": "2025-07"
+    },
+    "paper-c362930e8a76fe": {
+      "title": "CoAlign: Uncertainty Calibration of LLM for Geospatial Repartition",
+      "year": 2025,
+      "venue": "ACL Industry Track",
+      "conferenceName": "ACL",
+      "authors": [
+        "Zejun Xie",
+        "Zhiqing Hong",
+        "Wenjun Lyu",
+        "Haotian Wang",
+        "Guang Wang",
+        "Desheng Zhang"
+      ],
+      "published": "",
+      "publicationDate": "2025-07",
+      "doi": "10.18653/v1/2025.acl-industry.19",
+      "abstract": "Abstract With the rapid expansion of e-commerce and continuous urban evolution, Geospatial Repartition, dividing geographical regions into delivery zones, is essential to optimize various objectives, e.g., on-time delivery rate, for last-mile delivery. Recently, large language models (LLMs) have offered promising capabilities for integrating diverse contextual information that is beneficial for geospatial repartition. However, given the inherent uncertainty in LLMs, adapting them to practical usage in real-world repartition is nontrivial. Thus, we introduce CoAlign, a novel three-stage framework that calibrates LLM uncertainty to enable robust geospatial repartition by transforming the task into a ranking problem, integrating historical data with LLM-generated candidates. It first generates explainable candidate partitions with a multi-criteria strategy and then designs a novel conformal method to rank these candidates relative to historical partitions with coverage guarantees. Finally, CoAlign delivers candidates through an interactive decision support system. Extensive evaluation with real-world data shows that CoAlign effectively calibrates LLM uncertainty and generates partitions that better align with human feedback. Moreover, we have deployed CoAlign in one of the world’s largest logistics companies, significantly enhancing their delivery operations by increasing candidate acceptance rates by 300% and improving on-time delivery rates by 3%. Our work provides a novel angle to address industrial geospatial decision-making tasks by calibrating LLM uncertainty.",
+      "abstractSource": "ACL official proceedings abstract",
+      "metadataSource": "https://aclanthology.org/2025.acl-industry.19/",
+      "venueSource": "https://aclanthology.org/2025.acl-industry.19/",
+      "authorSource": "https://aclanthology.org/2025.acl-industry.19/",
+      "guideSource": "https://aclanthology.org/2025.acl-industry.19/",
+      "identityUrls": [
+        "https://aclanthology.org/2025.acl-industry.19/"
+      ],
+      "verifiedAt": "2026-12-06",
+      "conferenceTrack": "Industry Track",
+      "officialPublicationDate": "2025-07"
+    },
+    "paper-2ed8a2ec36f8cc": {
+      "title": "Reconciling Geospatial Prediction and Retrieval via Sparse Representations",
+      "year": 2025,
+      "venue": "NeurIPS",
+      "conferenceName": "NeurIPS",
+      "authors": [
+        "Yi Li",
+        "Yuanlong Chen",
+        "Weiming Huang",
+        "Xiaoli Li",
+        "Gao Cong"
+      ],
+      "published": "",
+      "publicationDate": "2025",
+      "doi": "10.52202/085713-4256",
+      "abstract": "Urban computing harnesses big data to decode complex urban dynamics and revolutionize location-based services. Traditional approaches have treated geospatial prediction tasks (e.g., estimating socio-economic indicators) and retrieval tasks (e.g., querying geographic objects) as isolated challenges, necessitating separate models with distinct training objectives. This fragmentation imposes significant computational burdens and limits cross-task synergy, despite advances in representation learning and multi-task foundation models.  We present UrbanSparse, a pioneering framework that unifies geospatial prediction and retrieval through a novel sparse-dense representation architecture. By synergistically combining these tasks, UrbanSparse eliminates redundant systems while amplifying their mutual strengths. Our approach introduces two innovations: (1) Bloom filter-based sparse encodings that compress high-sparsity geographic queries and fine-grained text terms for retrieval effectiveness, and (2) a dense semantic codebook that captures granular urban features to boost prediction accuracy. A two-view contrastive learning mechanism further bridges urban objects, regions, and contexts. Experiments on real-world datasets demonstrate 25.16% gains in prediction accuracy and 20.76% improvements in retrieval precision over state-of-the-art baselines, alongside 65.97% faster training. These advantages position UrbanSparse as a scalable solution for large urban datasets. To our knowledge, this is the first unified framework bridging geospatial prediction and retrieval, opening new frontiers in data-driven urban intelligence.",
+      "abstractSource": "NeurIPS official proceedings abstract",
+      "metadataSource": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/b97bc7daac28c69ab28e9ab92f822645-Abstract-Conference.html",
+      "venueSource": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/b97bc7daac28c69ab28e9ab92f822645-Abstract-Conference.html",
+      "authorSource": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/b97bc7daac28c69ab28e9ab92f822645-Abstract-Conference.html",
+      "guideSource": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/b97bc7daac28c69ab28e9ab92f822645-Abstract-Conference.html",
+      "identityUrls": [
+        "https://proceedings.neurips.cc/paper_files/paper/2025/hash/b97bc7daac28c69ab28e9ab92f822645-Abstract-Conference.html"
+      ],
+      "verifiedAt": "2026-12-06",
+      "conferenceTrack": "Main Conference Track"
     }
   }
 }

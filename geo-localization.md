@@ -21,6 +21,8 @@
 ## Global Visual Geo-Localization
 
 - Where in the World Is This Image? Transformer-Based Geo-Localization in the Wild. ECCV'2022. [[Paper](https://www.alphaxiv.org/abs/2204.13861)]
+- PIGEON: Predicting Image Geolocations. CVPR'2024. [[Paper](https://www.alphaxiv.org/abs/2307.05845)]
+- OpenStreetView-5M: The Many Roads to Global Visual Geolocation. CVPR'2024. [[Paper](https://www.alphaxiv.org/abs/2404.18873)]
 - GeoReasoner: Geo-localization with Reasoning in Street Views using a Large Vision-Language Model. ICML'2024. [[Paper](https://www.alphaxiv.org/abs/2406.18572)]
 - Around the World in 80 Timesteps: A Generative Approach to Global Visual Geolocation. CVPR'2025. [[Paper](https://www.alphaxiv.org/abs/2412.06781)]
 - GeoRanker: Distance-Aware Ranking for Worldwide Image Geolocalization. NeurIPS'2025. [[Paper](https://www.alphaxiv.org/abs/2505.13731)]

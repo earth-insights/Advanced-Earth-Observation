@@ -1,0 +1,114 @@
+{
+  "checkedAt": "2026-12-06T19:35:28+00:00",
+  "papers": {
+    "candidate-8a83881dfe63d40a": {
+      "paperId": "paper-8a83881dfe63d4",
+      "title": "GeoAgent: To Empower LLMs using Geospatial Tools for Address Standardization",
+      "officialUrl": "https://aclanthology.org/2024.findings-acl.362/",
+      "checkedAt": "2026-12-06T19:13:45+00:00",
+      "paperSha256": "7c5f1d711748fdb604e83259427c653a36d227d45b34192e65841c93645e2007",
+      "sectionsRead": [
+        "Abstract",
+        "§1–5",
+        "Tables 1–12",
+        "Figures 1–3",
+        "References",
+        "Appendix A–E"
+      ],
+      "findings": [
+        "Chinese and mainly Shanghai setting; constructed non-standard address data, not millions of independent user requests.",
+        "Full GeoAgent average geocoding distance is Table5 53.05m; prose rounds to53.06m.",
+        "MGeo matching F1 gain is0.001, and GC2 within100m decreases despite average distance improvement.",
+        "ChatGLM6B is LoRA tuned; stronger-model training-free alternative not established."
+      ],
+      "temporaryFilesToDeleteAfterValidation": [
+        "C:\\Users\\liky1\\Documents\\Codex\\2026-12-06\\new-chat\\work\\conference-expansion-staging\\unmatched-fulltext\\candidate-8a83881dfe63d40a\\main.pdf",
+        "C:\\Users\\liky1\\Documents\\Codex\\2026-12-06\\new-chat\\work\\conference-expansion-staging\\unmatched-fulltext\\candidate-8a83881dfe63d40a\\main-text.txt",
+        "C:\\Users\\liky1\\Documents\\Codex\\2026-12-06\\new-chat\\work\\conference-expansion-staging\\unmatched-fulltext\\candidate-8a83881dfe63d40a\\method.webp"
+      ]
+    },
+    "candidate-acd6e2eb8e0106a7": {
+      "paperId": "paper-acd6e2eb8e0106",
+      "title": "Answering Complex Geographic Questions by Adaptive Reasoning with Visual Context and External Commonsense Knowledge",
+      "officialUrl": "https://aclanthology.org/2025.acl-long.1239/",
+      "checkedAt": "2026-12-06T19:20:02+00:00",
+      "paperSha256": "e732c74842b62c3dc8318113f497ccc508b9004ec9f6675bf8976dc0dae2e87a",
+      "sectionsRead": [
+        "Abstract",
+        "§1–5",
+        "Tables 1–6",
+        "Figures 1–11",
+        "References",
+        "Appendix A–C"
+      ],
+      "findings": [
+        "Task GeoVQA and dataset GVQA are distinct names; input is ground photographs rather than satellite imagery.",
+        "GPT-4o judged correctness is not independent factual verification.",
+        "F1 and human ratings are not geographic factual-accuracy percentages.",
+        "Table1 statistics contain inconsistencies; do not infer image-disjoint or geographic holdout.",
+        "External services and mixed model pipeline remain explicit."
+      ],
+      "temporaryFilesToDeleteAfterValidation": [
+        "C:\\Users\\liky1\\Documents\\Codex\\2026-12-06\\new-chat\\work\\conference-expansion-staging\\unmatched-fulltext\\candidate-acd6e2eb8e0106a7\\main.pdf",
+        "C:\\Users\\liky1\\Documents\\Codex\\2026-12-06\\new-chat\\work\\conference-expansion-staging\\unmatched-fulltext\\candidate-acd6e2eb8e0106a7\\main-text.txt",
+        "C:\\Users\\liky1\\Documents\\Codex\\2026-12-06\\new-chat\\work\\conference-expansion-staging\\unmatched-fulltext\\candidate-acd6e2eb8e0106a7\\method.webp"
+      ]
+    },
+    "candidate-c362930e8a76fe75": {
+      "paperId": "paper-c362930e8a76fe",
+      "title": "CoAlign: Uncertainty Calibration of LLM for Geospatial Repartition",
+      "officialUrl": "https://aclanthology.org/2025.acl-industry.19/",
+      "checkedAt": "2026-12-06T19:21:42+00:00",
+      "paperSha256": "a89cec8038f47f4d4fe94539fd1ee20b8d43bbfb9f1ca8b5aa83a1040a77f5c2",
+      "sectionsRead": [
+        "Abstract",
+        "§1–5",
+        "Tables 1–5",
+        "Figures 1–3",
+        "References",
+        "Appendix A (metric definitions)"
+      ],
+      "findings": [
+        "Logistics repartition, not a remote-sensing image model; AOI graph connectivity is explicitly checked.",
+        "Marginal conformal coverage depends on exchangeability and candidate pool; not arbitrary-shift or global-optimum guarantee.",
+        "No additional LLM pre/post-training; task-specific historical calibration still required.",
+        "RAR0.06→0.19 is13percentage points, approximately217% relative growth.",
+        "Abstract on-time+3% and Table5 experimental post/pre1.04 are preserved separately.",
+        "Month-count and cutoff/alpha prose ambiguities retained in audit without inventing an implementation correction."
+      ],
+      "temporaryFilesToDeleteAfterValidation": [
+        "C:\\Users\\liky1\\Documents\\Codex\\2026-12-06\\new-chat\\work\\conference-expansion-staging\\unmatched-fulltext\\candidate-c362930e8a76fe75\\main.pdf",
+        "C:\\Users\\liky1\\Documents\\Codex\\2026-12-06\\new-chat\\work\\conference-expansion-staging\\unmatched-fulltext\\candidate-c362930e8a76fe75\\main-text.txt",
+        "C:\\Users\\liky1\\Documents\\Codex\\2026-12-06\\new-chat\\work\\conference-expansion-staging\\unmatched-fulltext\\candidate-c362930e8a76fe75\\method.webp"
+      ]
+    },
+    "candidate-2ed8a2ec36f8ccc4": {
+      "paperId": "paper-2ed8a2ec36f8cc",
+      "title": "Reconciling Geospatial Prediction and Retrieval via Sparse Representations",
+      "officialUrl": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/b97bc7daac28c69ab28e9ab92f822645-Abstract-Conference.html",
+      "checkedAt": "2026-12-06T18:59:19+00:00",
+      "sectionsRead": [
+        "Abstract",
+        "§1–6",
+        "Figures 1–2",
+        "Tables 1–8",
+        "References 1–73",
+        "Appendix A–G; Tables 9–15"
+      ],
+      "paperSha256": "a4f84dba1d2884f714a7ac41e2285af37623d6afa8395bb331241f1294e2fa9b",
+      "findings": [
+        "Inputs are geo-textual POIs, not satellite images.",
+        "25.16% is Beijing population MAE reduction against CityFM; 20.76% is Beijing NDCG@1 relative increase against DPR-D.",
+        "65.97% training reduction compares DrW; 86.49% inference memory reduction compares DPR-D.",
+        "Five-fold regional prediction is known-city evaluation, not new-city zero-shot transfer.",
+        "GeoGLUE top-1 NDCG slightly below DPR-D; no claim of uniform superiority."
+      ],
+      "temporaryFilesToDeleteAfterValidation": [
+        "C:\\Users\\liky1\\Documents\\Codex\\2026-12-06\\new-chat\\work\\conference-expansion-staging\\unmatched-fulltext\\candidate-2ed8a2ec36f8ccc4\\UrbanSparse-main.pdf",
+        "C:\\Users\\liky1\\Documents\\Codex\\2026-12-06\\new-chat\\work\\conference-expansion-staging\\unmatched-fulltext\\candidate-2ed8a2ec36f8ccc4\\main-text.txt",
+        "C:\\Users\\liky1\\Documents\\Codex\\2026-12-06\\new-chat\\work\\conference-expansion-staging\\unmatched-fulltext\\candidate-2ed8a2ec36f8ccc4\\method.webp",
+        "C:\\Users\\liky1\\Documents\\Codex\\2026-12-06\\new-chat\\work\\conference-expansion-staging\\unmatched-fulltext\\urban-preview.png"
+      ]
+    }
+  }
+}

@@ -20,6 +20,7 @@
 ## Data Assimilation and Inverse Modeling
 
 - DiffDA: a Diffusion model for weather-scale Data Assimilation. ICML'2024. [[Paper](https://www.alphaxiv.org/abs/2401.05932)]
+- PrecipDiff: Leveraging Image Diffusion Models to Enhance Satellite-Based Precipitation Observations. AAAI AI for Social Impact'2025. [[Paper](https://www.alphaxiv.org/abs/2501.07447)]
 
 ## Probabilistic Weather and Climate Modeling
 
@@ -36,3 +37,8 @@
 ## Probabilistic Earth Observation Forecasting
 
 - EO-WM: Toward Physically Informed World Modeling for Probabilistic Earth Observation Forecasting. NeurIPS'2026. [[Paper](https://www.alphaxiv.org/abs/2606.27277)]
+
+## Geoscientific Mapping and Environmental Monitoring
+
+- MethaneMapper: Spectral Absorption Aware Hyperspectral Transformer for Methane Detection. CVPR'2023. [[Paper](https://www.alphaxiv.org/abs/2304.02767)]
+- Masked Mineral Modeling: Continent-Scale Mineral Prospecting via Geospatial Infilling. AAAI AI for Social Impact'2026. [[Paper](https://www.alphaxiv.org/abs/2511.09722)]

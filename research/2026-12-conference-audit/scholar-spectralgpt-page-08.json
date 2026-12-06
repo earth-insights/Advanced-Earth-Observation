@@ -1,0 +1,80 @@
+{
+  "checkedAt": "2026-12-06T19:27:54+00:00",
+  "sourceUrl": "https://scholar.google.com/scholar?start=70&hl=en&scisbd=1&as_sdt=2005&sciodt=0,5&cites=11844459546479019649&scipsc=",
+  "source": "Normal Google Scholar cited-by list sorted by date; explicit list membership, not recommendations.",
+  "seed": "SpectralGPT",
+  "direction": "cited-by",
+  "nextPageStart": 80,
+  "papers": [
+    {
+      "title": "A Color Ceiling in Unsupervised Clustering of Texture Images: Validation Against Expert Annotations on Held-Out Domains",
+      "url": "https://www.mdpi.com/2313-433X/12/11/539",
+      "decision": "hold",
+      "reason": "Need primary evidence of EO-specific frontier contribution; texture clustering alone is not sufficient.",
+      "primaryIdentityVerified": false
+    },
+    {
+      "title": "Foundation Models for Remote Sensing Change Detection: Paradigm transformation and future opportunities",
+      "url": "https://ieeexplore.ieee.org/abstract/document/11758680/",
+      "decision": "candidate",
+      "reason": "Potential foundation-model change-detection survey; verify primary bibliographic record, scope and date.",
+      "primaryIdentityVerified": false
+    },
+    {
+      "title": "From Partial Disclosures to Scaling Evidence for Earth Observation Foundation Models",
+      "url": "https://ieeexplore.ieee.org/abstract/document/11760732/",
+      "decision": "candidate",
+      "reason": "Potential EO foundation-model scaling/benchmark methodology; primary review pending.",
+      "primaryIdentityVerified": false
+    },
+    {
+      "title": "Anchored beam-convolutional prediction for delayed beam selection",
+      "url": "https://www.sciencedirect.com/science/article/pii/S240595952600192X",
+      "decision": "exclude",
+      "reason": "Communication beam-selection problem; no observed Earth-observation contribution.",
+      "primaryIdentityVerified": false
+    },
+    {
+      "title": "SpectralTF-MAE: A Pre-trained Spectral Foundation Model for Tokamak Fusion Plasma Diagnostics",
+      "url": "https://arxiv.org/abs/2610.38593",
+      "decision": "exclude",
+      "reason": "Tokamak plasma diagnostics, not Earth observation or geographic modeling.",
+      "primaryIdentityVerified": false
+    },
+    {
+      "title": "Hyperspectral video object tracking: A review and benchmark",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0924271626005113",
+      "decision": "hold",
+      "reason": "Scholar displays2027; verify actual online-first date and EO relevance before inclusion.",
+      "primaryIdentityVerified": false
+    },
+    {
+      "title": "Two-Level Spectral Adaptation and Multilevel Spectral Evidence Diagnostics for Hyperspectral Remote Sensing Salient Object Detection with a Wavelength …",
+      "url": "https://www.mdpi.com/2072-4292/18/21/3694",
+      "decision": "hold",
+      "reason": "Scholar truncates title; resolve complete primary title and frontier contribution.",
+      "primaryIdentityVerified": false
+    },
+    {
+      "title": "Classification of Broadleaf, Conifer and Bamboo Forests Across Taiwan by Multi-Source Remote Sensing and Interpretable Machine Learning",
+      "url": "https://ieeexplore.ieee.org/abstract/document/11755116/",
+      "decision": "hold",
+      "reason": "Do not include a conventional application merely because it cites a foundation-model paper.",
+      "primaryIdentityVerified": false
+    },
+    {
+      "title": "Beyond reweighting: Compact local interaction and difference-conditioned radiometric adaptation for multispectral change detection",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0262885626003586",
+      "decision": "hold",
+      "reason": "Primary assessment needed to distinguish frontier transfer/adaptation from a task-specific architecture variant.",
+      "primaryIdentityVerified": false
+    },
+    {
+      "title": "CIDER: Collaborative Inference with Distilled Early-Exit Routing for Multi-UAV Edge Networks",
+      "url": "https://ieeexplore.ieee.org/abstract/document/11753908/",
+      "decision": "hold",
+      "reason": "Verify actual visual/geospatial payload and methodological contribution before including an edge-network paper.",
+      "primaryIdentityVerified": false
+    }
+  ]
+}

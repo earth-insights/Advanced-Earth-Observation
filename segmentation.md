@@ -97,3 +97,4 @@
 ## Geometry-Aware Cross-View Fusion
 
 - Revisiting Near/Remote Sensing With Geospatial Attention. CVPR'2022. [[Paper](https://www.alphaxiv.org/abs/2204.01807)]
+- SG-BEV: Satellite-Guided BEV Fusion for Cross-View Semantic Segmentation. CVPR'2024. [[Paper](https://www.alphaxiv.org/abs/2404.02638)]

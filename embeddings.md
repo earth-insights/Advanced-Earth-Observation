@@ -20,6 +20,7 @@ Reusable satellite embeddings, aligned multimodal representations, and studies o
 
 ## Interpretability and Transfer
 
+- On the Generalization of Representation Uncertainty in Earth Observation. ICCV'2025. [[Paper](https://www.alphaxiv.org/abs/2503.07082)]
 - From Pixels to Patches: Pooling Strategies for Earth Embeddings. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2603.02080)]
 - Earth Embeddings Reveal Diverse Urban Signals from Space. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2604.03456)]
 - Textual Supervision Enhances Geospatial Representations in Vision-Language Models. ICML'2026. [[Paper](https://www.alphaxiv.org/abs/2606.07172)]
@@ -31,4 +32,9 @@ Reusable satellite embeddings, aligned multimodal representations, and studies o
 
 - SpaBERT: A Pretrained Language Model from Geographic Data for Geo-Entity Representation. Findings of EMNLP'2022. [[Paper](https://www.alphaxiv.org/abs/2210.12213)]
 - Geographic Location Encoding with Spherical Harmonics and Sinusoidal Representation Networks. ICLR'2024. [[Paper](https://www.alphaxiv.org/abs/2310.06743)]
+- Geolocation Representation from Large Language Models Are Generic Enhancers for Spatio-Temporal Learning. AAAI'2025. [[Paper](https://www.alphaxiv.org/abs/2408.12116)]
 - Poly2Vec: Polymorphic Fourier-Based Encoding of Geospatial Objects for GeoAI Applications. ICML'2025. [[Paper](https://www.alphaxiv.org/abs/2408.14806) | [Code](https://github.com/USC-InfoLab/poly2vec)]
+
+## Geo-Textual Urban Representations
+
+- Reconciling Geospatial Prediction and Retrieval via Sparse Representations. NeurIPS'2025. [[Paper](https://proceedings.neurips.cc/paper_files/paper/2025/hash/b97bc7daac28c69ab28e9ab92f822645-Abstract-Conference.html)]
