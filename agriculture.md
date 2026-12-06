@@ -18,3 +18,7 @@
 ## Multimodal Crop Yield Forecasting
 
 - MMST-ViT: Climate Change-aware Crop Yield Prediction via Multi-Modal Spatial-Temporal Vision Transformer. ICCV'2023. [[Paper](https://www.alphaxiv.org/abs/2309.09067)]
+
+## Weakly Supervised Crop Mapping
+
+- Exact: Exploring Space-Time Perceptive Clues for Weakly Supervised Satellite Image Time Series Semantic Segmentation. CVPR'2025. [[Paper](https://www.alphaxiv.org/abs/2412.03968)]

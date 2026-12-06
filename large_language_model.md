@@ -106,3 +106,4 @@
 ## Earth System and Ocean Language Models
 
 - OceanGPT: A Large Language Model for Ocean Science Tasks. ACL'2024. [[Paper](https://www.alphaxiv.org/abs/2310.02031)]
+- CLLMate: A Multimodal Benchmark for Weather and Climate Events Forecasting. EMNLP'2025. [[Paper](https://www.alphaxiv.org/abs/2409.19058)]

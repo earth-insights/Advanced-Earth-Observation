@@ -181,7 +181,43 @@
     "bytes": 0
   },
   "independentMainPapers": 6,
-  "temporaryFulltextCleanup": "pending public validation",
+  "temporaryFulltextCleanup": {
+    "checkedAt": "2026-12-06T21:13:57+00:00",
+    "files": 28,
+    "bytes": 42411028,
+    "mainPdfs": 6,
+    "scope": "Only exact task temporary main PDFs, extracted text, review previews and duplicate staged method crops; all published guides and method images retained.",
+    "removed": [
+      "thirteenth-unmatched-fulltext\\candidate-595016b78443a070\\PDFs\\MFTN_A_Multi-scale_Feature_Transfer_Network_Based_on_IMatchFormer_for_Hyperspectral_Image_Super-Resolution.pdf",
+      "thirteenth-unmatched-fulltext\\candidate-595016b78443a070\\main.txt",
+      "thirteenth-unmatched-fulltext\\candidate-595016b78443a070\\method.webp",
+      "thirteenth-unmatched-fulltext\\candidate-09c425f739865125\\main.pdf",
+      "thirteenth-unmatched-fulltext\\candidate-09c425f739865125\\main.txt",
+      "thirteenth-unmatched-fulltext\\candidate-09c425f739865125\\method.webp",
+      "thirteenth-unmatched-fulltext\\candidate-335cc96ba3f7cdfe\\PDFs\\Pluvial_Flood_Emulation_with_Hydraulics-informed_Message_Passing.pdf",
+      "thirteenth-unmatched-fulltext\\candidate-335cc96ba3f7cdfe\\main.txt",
+      "thirteenth-unmatched-fulltext\\candidate-335cc96ba3f7cdfe\\method.webp",
+      "thirteenth-unmatched-fulltext\\candidate-3b6572475b101bac\\PDFs\\Pretraining_and_Finetuning_Language_Models_on_Geospatial_Networks_for_Accurate_Address_Matching.pdf",
+      "thirteenth-unmatched-fulltext\\candidate-3b6572475b101bac\\main.txt",
+      "thirteenth-unmatched-fulltext\\candidate-3b6572475b101bac\\method.webp",
+      "thirteenth-unmatched-fulltext\\candidate-d34f5f230477f6e0\\main.pdf",
+      "thirteenth-unmatched-fulltext\\candidate-d34f5f230477f6e0\\main.txt",
+      "thirteenth-unmatched-fulltext\\candidate-d34f5f230477f6e0\\method.webp",
+      "thirteenth-unmatched-fulltext\\candidate-0f3275e792444997\\PDFs\\Region-Aware_Sequence-to-Sequence_Learning_for_Hyperspectral_Denoising.pdf",
+      "thirteenth-unmatched-fulltext\\candidate-0f3275e792444997\\main.txt",
+      "thirteenth-unmatched-fulltext\\candidate-0f3275e792444997\\method.webp",
+      "595016b78443a070-review.jpg",
+      "09c425f739865125-review.jpg",
+      "335cc96ba3f7cdfe-review.jpg",
+      "3b6572475b101bac-review.jpg",
+      "335cc96ba3f7cdfe-method-page.png",
+      "d34f5f230477f6e0-method-page.png",
+      "0f3275e792444997-method-page.png",
+      "d34f5f230477f6e0-page6.png",
+      "0f3275e792444997-page5.png",
+      "ras2s-architecture-tables.jpg"
+    ]
+  },
   "explicitBibliographyEdges": 40,
   "validation": {
     "testsPassed": 50,
@@ -193,5 +229,50 @@
     },
     "diffCheck": "passed",
     "localBrowserQa": "GeoPLACE complete EN/ZH bodies and language toggle inspected, no horizontal overflow; official abstract sentence-boundary whitespace repaired. All method crops inspected during full-text review; absolute-URL images require public deployment."
+  },
+  "publicationVerification": {
+    "checkedAt": "2026-12-06T21:12:54.155174+00:00",
+    "sha": "c13b2b9615d5a62cb7d3d75bbd44bcd7c26dff26",
+    "papers": 682,
+    "alphaXivGuides": 644,
+    "newGuidesVerified": 6,
+    "publicCatalogMatchesLocal": true,
+    "responseCacheFiles": 0,
+    "pagesRun": 47702324999,
+    "pagesConclusion": "success",
+    "exactShaVerified": true,
+    "methodFigures": [
+      {
+        "paperId": "paper-595016b78443a0",
+        "assetSha256": "9da5a75a4bc851151cf843bb070442d17cbe633499e650e1374b0fd211bd8b6b",
+        "publicAssetMatchesLocal": true
+      },
+      {
+        "paperId": "paper-335cc96ba3f7cd",
+        "assetSha256": "6f26bf4669e7bc6578208a23aadcf688cbebf3cdda2244bedead67dfb12ecb29",
+        "publicAssetMatchesLocal": true
+      },
+      {
+        "paperId": "paper-d34f5f230477f6",
+        "assetSha256": "0b4d74300a84b6261dcd661ad1df69506190059f0b501b18f1788bfd6bb4c437",
+        "publicAssetMatchesLocal": true
+      },
+      {
+        "paperId": "paper-0f3275e7924449",
+        "assetSha256": "d8738a555578b424c9ecd9e60a2b0caccfe18620e9f16e5681ea720bdf776c4f",
+        "publicAssetMatchesLocal": true
+      },
+      {
+        "paperId": "paper-3b6572475b101b",
+        "assetSha256": "da9e2ebecf42c49242f9f4d3c0ef9bd70c9632f69a97f6909e436c8b255ccc5e",
+        "publicAssetMatchesLocal": true
+      },
+      {
+        "paperId": "paper-09c425f7398651",
+        "assetSha256": "928165b15275b21f94b8614774f8ac59b9b6188dbaea5b48fb1c0213e92b8d29",
+        "publicAssetMatchesLocal": true
+      }
+    ],
+    "publicBrowserQa": "GeoPLACE full Chinese and English bodies, language toggle, loaded method figure and no horizontal overflow verified on public site."
   }
 }

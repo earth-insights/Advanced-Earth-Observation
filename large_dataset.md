@@ -39,3 +39,7 @@
 ## Synthetic-to-Real Aerial Understanding
 
 - SkyScenes: A Synthetic Dataset for Aerial Scene Understanding. ECCV'2024. [[Paper](https://www.alphaxiv.org/abs/2312.06719)]
+
+## Embodied Aerial Navigation
+
+- CityNav: A Large-Scale Dataset for Real-World Aerial Navigation. ICCV'2025. [[Paper](https://www.alphaxiv.org/abs/2406.14240)]

@@ -222,3 +222,7 @@ See [Earth observation embeddings](embeddings.md) for TESSERA, VLM2GeoVec, Geo-E
 ## Metadata-Guided Representation Learning
 
 - Learning Representations of Satellite Images From Metadata Supervision. ECCV'2024. [[Paper](https://www.ecva.net/papers/eccv_2024/papers_ECCV/html/3849_ECCV_2024_paper.php)]
+
+## Generative Map Foundation Models
+
+- MARS - A Foundational Map Auto-Regressor. ICLR'2026. [[Paper](https://www.alphaxiv.org/abs/2610.20843)]

@@ -32,6 +32,8 @@
 - Probabilistic Weather Forecasting with Hierarchical Graph Neural Networks. NeurIPS'2024. [[Paper](https://www.alphaxiv.org/abs/2406.04759)]
 - Probabilistic Emulation of a Global Climate Model with Spherical DYffusion. NeurIPS'2024. [[Paper](https://www.alphaxiv.org/abs/2406.14798)]
 - CoDiCast: Conditional Diffusion Model for Global Weather Forecasting with Uncertainty Quantification. IJCAI AI and Social Good'2025. [[Paper](https://www.alphaxiv.org/abs/2409.05975)]
+- Continuous Ensemble Weather Forecasting with Diffusion models. ICLR'2025. [[Paper](https://www.alphaxiv.org/abs/2410.05431)]
+- OmniCast: A Masked Latent Diffusion Model for Weather Forecasting Across Time Scales. NeurIPS'2025. [[Paper](https://www.alphaxiv.org/abs/2510.18707)]
 
 
 
@@ -56,12 +58,14 @@
 
 - Assessing Large Language Models on Climate Information. ICML'2024. [[Paper](https://www.alphaxiv.org/abs/2310.02932)]
 - Validating Climate Models with Spherical Convolutional Wasserstein Distance. NeurIPS'2024. [[Paper](https://www.alphaxiv.org/abs/2401.14657)]
+- CLLMate: A Multimodal Benchmark for Weather and Climate Events Forecasting. EMNLP'2025. [[Paper](https://www.alphaxiv.org/abs/2409.19058)]
 - MMClima: A Framework for Multimodal Climate Science Data and Evaluation. ICML Poster'2026. [[Paper](https://www.alphaxiv.org/abs/2606.10194)]
 
 ## Climate Downscaling
 
 - Hard-Constrained Deep Learning for Climate Downscaling. ICLR'2024. [[Paper](https://www.alphaxiv.org/abs/2208.05424)]
 - Self-Supervised Vision for Climate Downscaling. IJCAI AI for Good'2024. [[Paper](https://www.alphaxiv.org/abs/2401.09466)]
+- Satellite Observations Guided Diffusion Model for Accurate Meteorological States at Arbitrary Resolution. CVPR'2025. [[Paper](https://www.alphaxiv.org/abs/2502.07814)]
 
 ## Hydrologic and Flood Modeling
 

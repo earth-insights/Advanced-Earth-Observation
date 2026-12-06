@@ -66,6 +66,7 @@ See also [agent evaluation](benchmarks.md#open-vocabulary-and-agent-evaluation).
 - AerialVLN: Vision-and-Language Navigation for UAVs. ICCV'2023. [[Paper](https://www.alphaxiv.org/abs/2308.06735)]
 - VELMA: Verbalization Embodiment of LLM Agents for Vision and Language Navigation in Street View. AAAI'2024. [[Paper](https://www.alphaxiv.org/abs/2307.06082)]
 - GOMAA-Geo: GOal Modality Agnostic Active Geo-localization. NeurIPS'2024. [[Paper](https://www.alphaxiv.org/abs/2406.01917)]
+- CityNav: A Large-Scale Dataset for Real-World Aerial Navigation. ICCV'2025. [[Paper](https://www.alphaxiv.org/abs/2406.14240)]
 - CityNavAgent: Aerial Vision-and-Language Navigation with Hierarchical Semantic Planning and Global Memory. ACL'2025. [[Paper](https://www.alphaxiv.org/abs/2505.05622)]
 - NeSy-Route: A Neural-Symbolic Benchmark for Constrained Route Planning in Remote Sensing. ECCV'2026. [[Paper](https://www.alphaxiv.org/abs/2603.16307)]
 - SatNav: A Scalable Benchmark for Long-Horizon UAV Vision-Language Navigation from Satellite Imagery. NeurIPS'2026. [[Paper](https://www.alphaxiv.org/abs/2609.31507)]

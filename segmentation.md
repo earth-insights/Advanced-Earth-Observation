@@ -89,6 +89,7 @@
 ## Temporal Transformer Architectures
 
 - ViTs for SITS: Vision Transformers for Satellite Image Time Series. CVPR'2023. [[Paper](https://www.alphaxiv.org/abs/2301.04944)]
+- Exact: Exploring Space-Time Perceptive Clues for Weakly Supervised Satellite Image Time Series Semantic Segmentation. CVPR'2025. [[Paper](https://www.alphaxiv.org/abs/2412.03968)]
 
 ## Foundation Models for Urban Mapping
 

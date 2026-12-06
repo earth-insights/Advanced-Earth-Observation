@@ -1,61 +1,67 @@
 {
   "updatedAt": "2026-12-06",
-  "batch": "conference-backfill-geographic-language-and-physical-representations",
+  "batch": "conference-backfill-navigation-vector-maps-and-weather",
   "addedPaperIds": [
-    "paper-595016b78443a0",
-    "paper-335cc96ba3f7cd",
-    "paper-d34f5f230477f6",
-    "paper-0f3275e7924449",
-    "paper-3b6572475b101b",
-    "paper-09c425f7398651"
+    "arxiv-2505.18700",
+    "arxiv-2502.07814",
+    "arxiv-2406.14240",
+    "arxiv-2412.03968",
+    "arxiv-2411.16733",
+    "arxiv-2503.16825",
+    "arxiv-2510.18707",
+    "arxiv-2409.19058",
+    "arxiv-2410.05431",
+    "arxiv-2602.12617",
+    "arxiv-2509.04334",
+    "arxiv-2610.20843"
   ],
   "papers": [
     {
-      "id": "paper-335cc96ba3f7cd",
-      "label": "Hydraulics-informed flood learning",
+      "id": "arxiv-2406.14240",
+      "label": "Real-city aerial navigation",
       "reason": {
-        "en": "Terrain and radar rainfall drive graph message passing for rapid pluvial-flood emulation.",
-        "zh": "以地形和雷达降雨驱动 hydraulics-informed graph message passing，快速模拟城市内涝。"
+        "en": "CityNav pairs human aerial trajectories and language with geographic semantic maps.",
+        "zh": "CityNav 将真实城市中的空中轨迹、语言指令与地理语义地图结合。"
       }
     },
     {
-      "id": "paper-09c425f7398651",
-      "label": "Constrained geographic grounding",
+      "id": "arxiv-2502.07814",
+      "label": "Satellite-guided weather downscaling",
       "reason": {
-        "en": "Predicted geographic attributes narrow ontology search for contextual toponym resolution.",
-        "zh": "预测地理属性并约束 ontology 候选，消歧文本中的地名。"
+        "en": "Conditional diffusion combines satellite imagery, reanalysis and observation guidance.",
+        "zh": "以 conditional diffusion 融合卫星观测、再分析场与观测引导，进行气象降尺度。"
       }
     },
     {
-      "id": "paper-d34f5f230477f6",
-      "label": "Multisource symbiotic diffusion",
+      "id": "arxiv-2411.16733",
+      "label": "Global road-graph mapping",
       "reason": {
-        "en": "Joint diffusion learns complementary multisource remote-sensing representations.",
-        "zh": "以 joint diffusion 学习多源遥感的互补表示。"
+        "en": "SAM-Road++ couples large geographic coverage with node-guided graph extraction.",
+        "zh": "SAM-Road++ 将全球范围数据与 node-guided road graph extraction 结合。"
       }
     },
     {
-      "id": "paper-595016b78443a0",
-      "label": "Cross-modal spectral transfer",
+      "id": "arxiv-2503.16825",
+      "label": "Satellite-ground 3D completion",
       "reason": {
-        "en": "Multiscale transformer matching transfers high-resolution spatial detail into hyperspectral observations.",
-        "zh": "通过多尺度 transformer matching，将高分辨率空间细节传入高光谱观测。"
+        "en": "Orthogonal satellite and ground views contribute complementary scene geometry.",
+        "zh": "通过卫星与地面正交视角互补，增强 3D semantic scene completion。"
       }
     },
     {
-      "id": "paper-3b6572475b101b",
-      "label": "Geographic language pretraining",
+      "id": "arxiv-2509.04334",
+      "label": "Evaluating geographic reasoning",
       "reason": {
-        "en": "Geographic neighborhood pretraining and graph-derived supervision strengthen address matching.",
-        "zh": "通过地理邻域预训练与 graph-derived supervision，增强地址匹配。"
+        "en": "GeoArena compares geographic evidence and reasoning through human preferences.",
+        "zh": "GeoArena 通过 human preferences 比较地理证据运用与推理质量。"
       }
     },
     {
-      "id": "paper-0f3275e7924449",
-      "label": "Region-aware spectral sequences",
+      "id": "arxiv-2610.20843",
+      "label": "Autoregressive vector maps",
       "reason": {
-        "en": "A compact bidirectional recurrent model denoises hyperspectral sequences with variable bands.",
-        "zh": "以紧凑的双向 recurrent model 对可变波段高光谱序列去噪。"
+        "en": "MARS generates roads and buildings within one interactive map model.",
+        "zh": "MARS 在统一的可交互地图模型中生成道路与建筑矢量。"
       }
     }
   ]

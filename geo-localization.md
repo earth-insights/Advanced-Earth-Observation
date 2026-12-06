@@ -31,4 +31,6 @@
 - GeoReasoner: Geo-localization with Reasoning in Street Views using a Large Vision-Language Model. ICML'2024. [[Paper](https://www.alphaxiv.org/abs/2406.18572)]
 - Around the World in 80 Timesteps: A Generative Approach to Global Visual Geolocation. CVPR'2025. [[Paper](https://www.alphaxiv.org/abs/2412.06781)]
 - GeoRanker: Distance-Aware Ranking for Worldwide Image Geolocalization. NeurIPS'2025. [[Paper](https://www.alphaxiv.org/abs/2505.13731)]
+- GRE Suite: Geo-localization Inference via Fine-Tuned Vision-Language Models and Enhanced Reasoning Chains. NeurIPS'2025. [[Paper](https://www.alphaxiv.org/abs/2505.18700)]
 - Recognition through Reasoning: Reinforcing Image Geo-localization with Large Vision-Language Models. NeurIPS'2025. [[Paper](https://www.alphaxiv.org/abs/2506.14674)]
+- GeoAgent: Learning to Geolocate Everywhere with Reinforced Geographic Characteristics. CVPR'2026. [[Paper](https://www.alphaxiv.org/abs/2602.12617)]
