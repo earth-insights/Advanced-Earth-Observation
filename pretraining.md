@@ -166,6 +166,8 @@ See [Earth observation embeddings](embeddings.md) for TESSERA, VLM2GeoVec, Geo-E
 - HighFM: Towards a Foundation Model for Learning Representations from High-Frequency Earth Observation Data. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2604.04306)]
 - UniverSat: Resolution- and Modality-Agnostic Transformers for Earth Observation. NeurIPS'2026. [[Paper](https://www.alphaxiv.org/abs/2606.23503)]
 - HeteroMix: A Metadata-Conditioned Mixture-of-Experts Foundation Model for Heterogeneous Earth Observation. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2612.03257) | [Project](https://github.com/jinsun1999/HeteroMix)]
+- SkySense-VITA: Towards Universal In-context Segmentation of Multi-modal Remote Sensing Imagery. CVPR'2026. [[Paper](https://openaccess.thecvf.com/content/CVPR2026/html/Wu_SkySense-VITA_Towards_Universal_In-context_Segmentation_of_Multi-modal_Remote_Sensing_Imagery_CVPR_2026_paper.html)]
+- MaRS: A Multi-modality Very-high-resolution Remote Sensing Foundation Model with Cross-Granularity Meta-Modality Learning. AAAI'2026. [[Paper](https://ojs.aaai.org/index.php/AAAI/article/view/38153)]
 
 ## Ocean and Ecological Foundation Models
 

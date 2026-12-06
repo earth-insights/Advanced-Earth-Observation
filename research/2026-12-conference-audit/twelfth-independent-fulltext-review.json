@@ -1,0 +1,533 @@
+{
+  "checkedAt": "2026-12-06T20:26:05+00:00",
+  "papers": {
+    "candidate-0f2bed39fd4c580d": {
+      "paperId": "paper-0f2bed39fd4c58",
+      "title": "Hyperspectral Pansharpening via Diffusion Models with Iteratively Zero-Shot Guidance",
+      "officialUrl": "https://openaccess.thecvf.com/content/CVPR2025/html/Xiao_Hyperspectral_Pansharpening_via_Diffusion_Models_with_Iteratively_Zero-Shot_Guidance_CVPR_2025_paper.html",
+      "officialPdf": "https://openaccess.thecvf.com/content/CVPR2025/papers/Xiao_Hyperspectral_Pansharpening_via_Diffusion_Models_with_Iteratively_Zero-Shot_Guidance_CVPR_2025_paper.pdf",
+      "focusedIdentityLookup": {
+        "queryUrl": "https://export.arxiv.org/api/query?search_query=all%3A%22hyperspectral+pansharpening%22+AND+au%3AXiao&max_results=10",
+        "httpStatus": 200,
+        "checkedAt": "2026-12-06T20:08:39+00:00",
+        "candidates": [],
+        "exactTitleMatches": []
+      },
+      "alphaXivGuiSearch": {
+        "title": "Hyperspectral Pansharpening via Diffusion Models with Iteratively Zero-Shot Guidance",
+        "persistedAt": "2026-12-06T20:02:01+00:00",
+        "observedIn": "Previous turn normal browser search, retained in task checkpoint; no repeat query",
+        "search": "Normal signed-in alphaXiv exact full-title search",
+        "url": "https://www.alphaxiv.org/?query=Hyperspectral+Pansharpening+via+Diffusion+Models+with+Iteratively+Zero-Shot+Guidance",
+        "matchingRecordVisible": false,
+        "visibleResultCount": 10,
+        "arxivLookup": "Focused exact-title arXiv API lookup returned no exact-title record.",
+        "interpretation": "No matching record in the visible completed search. Related methods were not substituted. This is not proof of universal absence."
+      },
+      "checkedAt": "2026-12-06T20:20:12+00:00",
+      "paperSha256": "9faf3bf4b9d14cb299dd24daece3b913e166c29c51b845c72a30d8472cdb0fd1",
+      "mainTextPagesRead": "1–8",
+      "referencePagesRead": "9–10",
+      "sectionsReviewed": [
+        "Introduction and related work",
+        "§3 guided diffusion and NSSD",
+        "§4 experiments and ablations",
+        "References"
+      ],
+      "figuresVisuallyReviewed": [
+        2
+      ],
+      "tablesReviewed": [
+        1,
+        2,
+        3,
+        4,
+        7
+      ],
+      "figureSource": {
+        "pdfPage": 4,
+        "figure": 2,
+        "cropPoints": [
+          53,
+          70,
+          558,
+          243
+        ]
+      },
+      "sourceCaveats": [
+        "Table2 ERGAS is not best despite broad prose claim.",
+        "Table3 SAM is worse than HIR-Diff.",
+        "Main-table and ablation PSNR differ.",
+        "FR1 QNR is no-reference, not spectral ground truth."
+      ],
+      "independentGuide": true,
+      "temporaryFilesToDeleteAfterValidation": [
+        "C:\\Users\\liky1\\Documents\\Codex\\2026-12-06\\new-chat\\work\\conference-expansion-staging\\unmatched-fulltext\\candidate-0f2bed39fd4c580d\\main.pdf",
+        "C:\\Users\\liky1\\Documents\\Codex\\2026-12-06\\new-chat\\work\\conference-expansion-staging\\unmatched-fulltext\\candidate-0f2bed39fd4c580d\\main-text.txt",
+        "C:\\Users\\liky1\\Documents\\Codex\\2026-12-06\\new-chat\\work\\conference-expansion-staging\\unmatched-fulltext\\candidate-0f2bed39fd4c580d\\preview-page-4.png",
+        "C:\\Users\\liky1\\Documents\\Codex\\2026-12-06\\new-chat\\work\\conference-expansion-staging\\unmatched-fulltext\\candidate-0f2bed39fd4c580d\\method.webp"
+      ]
+    },
+    "candidate-348195845b1b678b": {
+      "paperId": "paper-348195845b1b67",
+      "title": "Unmixing Diffusion for Self-Supervised Hyperspectral Image Denoising",
+      "officialUrl": "https://openaccess.thecvf.com/content/CVPR2024/html/Zeng_Unmixing_Diffusion_for_Self-Supervised_Hyperspectral_Image_Denoising_CVPR_2024_paper.html",
+      "officialPdf": "https://openaccess.thecvf.com/content/CVPR2024/papers/Zeng_Unmixing_Diffusion_for_Self-Supervised_Hyperspectral_Image_Denoising_CVPR_2024_paper.pdf",
+      "focusedIdentityLookup": {
+        "queryUrl": "https://export.arxiv.org/api/query?search_query=all%3A%22Unmixing+Diffusion%22+AND+au%3AZeng&max_results=10",
+        "httpStatus": 200,
+        "checkedAt": "2026-12-06T20:08:47+00:00",
+        "candidates": [],
+        "exactTitleMatches": []
+      },
+      "alphaXivGuiSearch": {
+        "title": "Unmixing Diffusion for Self-Supervised Hyperspectral Image Denoising",
+        "checkedAt": "2026-12-06T17:34:42.566Z",
+        "search": "Normal signed-in alphaXiv homepage search with exact complete title",
+        "url": "https://www.alphaxiv.org/?query=Unmixing+Diffusion+for+Self-Supervised+Hyperspectral+Image+Denoising",
+        "matchingRecordVisible": false,
+        "finding": "No exact title; related DDS2M and other hyperspectral works are separate.",
+        "interpretation": "No matching record observed, not proof of universal absence; retain official primary identity."
+      },
+      "checkedAt": "2026-12-06T20:20:13+00:00",
+      "paperSha256": "36d23c418a57a298f7dcc8eac4058de3560047f8d6ecdf1bda81de8d41dd4693",
+      "mainTextPagesRead": "1–8",
+      "referencePagesRead": "9–11",
+      "sectionsReviewed": [
+        "Introduction and related work",
+        "§3 STU and conditional abundance diffusion",
+        "§4 experiments and ablations",
+        "Limitations",
+        "References"
+      ],
+      "figuresVisuallyReviewed": [
+        2
+      ],
+      "tablesReviewed": [
+        1,
+        2
+      ],
+      "figureSource": {
+        "pdfPage": 3,
+        "figure": 2,
+        "cropPoints": [
+          48,
+          70,
+          548,
+          272
+        ]
+      },
+      "sourceCaveats": [
+        "Self-supervised adaptation is still trained on noisy CAVE.",
+        "Most synthetic benchmark imagery is not satellite data.",
+        "Toy and CAVE show cross-metric trade-offs.",
+        "Runtime examples are protocol-specific."
+      ],
+      "independentGuide": true,
+      "temporaryFilesToDeleteAfterValidation": [
+        "C:\\Users\\liky1\\Documents\\Codex\\2026-12-06\\new-chat\\work\\conference-expansion-staging\\unmatched-fulltext\\candidate-348195845b1b678b\\main.pdf",
+        "C:\\Users\\liky1\\Documents\\Codex\\2026-12-06\\new-chat\\work\\conference-expansion-staging\\unmatched-fulltext\\candidate-348195845b1b678b\\main-text.txt",
+        "C:\\Users\\liky1\\Documents\\Codex\\2026-12-06\\new-chat\\work\\conference-expansion-staging\\unmatched-fulltext\\candidate-348195845b1b678b\\preview-page-3.png",
+        "C:\\Users\\liky1\\Documents\\Codex\\2026-12-06\\new-chat\\work\\conference-expansion-staging\\unmatched-fulltext\\candidate-348195845b1b678b\\method.webp"
+      ]
+    },
+    "candidate-fc48f6ab066b359b": {
+      "paperId": "paper-fc48f6ab066b35",
+      "title": "SkySense-VITA: Towards Universal In-context Segmentation of Multi-modal Remote Sensing Imagery",
+      "officialUrl": "https://openaccess.thecvf.com/content/CVPR2026/html/Wu_SkySense-VITA_Towards_Universal_In-context_Segmentation_of_Multi-modal_Remote_Sensing_Imagery_CVPR_2026_paper.html",
+      "officialPdf": "https://openaccess.thecvf.com/content/CVPR2026/papers/Wu_SkySense-VITA_Towards_Universal_In-context_Segmentation_of_Multi-modal_Remote_Sensing_Imagery_CVPR_2026_paper.pdf",
+      "focusedIdentityLookup": {
+        "queryUrl": "https://export.arxiv.org/api/query?search_query=all%3A%22SkySense-VITA%22&max_results=10",
+        "httpStatus": 200,
+        "checkedAt": "2026-12-06T20:08:53+00:00",
+        "candidates": [],
+        "exactTitleMatches": []
+      },
+      "alphaXivGuiSearch": {
+        "title": "SkySense-VITA: Towards Universal In-context Segmentation of Multi-modal Remote Sensing Imagery",
+        "persistedAt": "2026-12-06T20:02:01+00:00",
+        "observedIn": "Previous turn normal browser search, retained in task checkpoint; no repeat query",
+        "search": "Normal signed-in alphaXiv exact full-title search",
+        "url": "https://www.alphaxiv.org/?query=SkySense-VITA%3A+Towards+Universal+In-context+Segmentation+of+Multi-modal+Remote+Sensing+Imagery",
+        "matchingRecordVisible": false,
+        "visibleResultCount": 10,
+        "arxivLookup": "Focused exact-title arXiv API lookup returned no exact-title record.",
+        "interpretation": "No matching record in the visible completed search. Related methods were not substituted. This is not proof of universal absence."
+      },
+      "checkedAt": "2026-12-06T20:24:44+00:00",
+      "paperSha256": "fd7cae17105dee0103134a9c34d01c36ebc2a68796f3738b3d00aa24ae08a17a",
+      "mainTextPagesRead": "1–9 before References",
+      "referencePagesRead": "9–11",
+      "sectionsReviewed": [
+        "Introduction and related work",
+        "§3 dataset, architecture and two-stage pretraining",
+        "§4 ID/OOD evaluation and ablations",
+        "References"
+      ],
+      "figuresVisuallyReviewed": [
+        2
+      ],
+      "tablesReviewed": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "figureSource": {
+        "pdfPage": 3,
+        "figure": 2,
+        "cropPoints": [
+          52,
+          68,
+          560,
+          285.8
+        ]
+      },
+      "sourceCaveats": [
+        "Inference without task fine-tuning is not training-free pretraining.",
+        "Eleven ID plus seven OOD datasets, not eighteen unseen-class datasets.",
+        "Fusion is not best on every dataset.",
+        "SAM intra-image protocol differs from cross-image evaluation."
+      ],
+      "independentGuide": true,
+      "temporaryFilesToDeleteAfterValidation": [
+        "C:\\Users\\liky1\\Documents\\Codex\\2026-12-06\\new-chat\\work\\conference-expansion-staging\\unmatched-fulltext\\candidate-fc48f6ab066b359b\\main.pdf",
+        "C:\\Users\\liky1\\Documents\\Codex\\2026-12-06\\new-chat\\work\\conference-expansion-staging\\unmatched-fulltext\\candidate-fc48f6ab066b359b\\main-text.txt",
+        "C:\\Users\\liky1\\Documents\\Codex\\2026-12-06\\new-chat\\work\\conference-expansion-staging\\unmatched-fulltext\\candidate-fc48f6ab066b359b\\preview-page-3.png",
+        "C:\\Users\\liky1\\Documents\\Codex\\2026-12-06\\new-chat\\work\\conference-expansion-staging\\unmatched-fulltext\\candidate-fc48f6ab066b359b\\method.webp"
+      ]
+    },
+    "candidate-248010cb27a7e20c": {
+      "paperId": "paper-248010cb27a7e2",
+      "title": "MaRS: A Multi-modality Very-high-resolution Remote Sensing Foundation Model with Cross-Granularity Meta-Modality Learning",
+      "officialUrl": "https://ojs.aaai.org/index.php/AAAI/article/view/38153",
+      "officialPdf": "https://ojs.aaai.org/index.php/AAAI/article/download/38153/42115",
+      "focusedIdentityLookup": {
+        "queryUrl": "https://export.arxiv.org/api/query?search_query=ti%3AMaRS+AND+au%3AZhong&max_results=10",
+        "httpStatus": 200,
+        "checkedAt": "2026-12-06T20:09:00+00:00",
+        "candidates": [
+          {
+            "title": "MARS: Systematic Multi-Level Acceleration for World Action Models",
+            "id": "http://arxiv.org/abs/2610.17141v2",
+            "authors": [
+              "Zengyuan Zuo",
+              "Yongchang Zhang",
+              "Guangyu Zhao",
+              "Tianze Zhang",
+              "Biao Wu",
+              "Meng Fang",
+              "Yiwu Zhong"
+            ]
+          },
+          {
+            "title": "Detection of magnetospheric ion drift patterns at Mars",
+            "id": "http://arxiv.org/abs/2311.06151v1",
+            "authors": [
+              "Chi Zhang",
+              "Hans Nilsson",
+              "Yusuke Ebihara",
+              "Masatoshi Yamauchi",
+              "Moa Persson",
+              "Zhaojin Rong",
+              "Jun Zhong",
+              "Chuanfei Dong",
+              "Yuxi Chen",
+              "Xuzhi Zhou",
+              "Yixin Sun",
+              "Yuki Harada",
+              "Jasper Halekas",
+              "Shaosui Xu",
+              "Yoshifumi Futaana",
+              "Zhen Shi",
+              "Chongjing Yuan",
+              "Xiaotong Yun",
+              "Song Fu",
+              "Jiawei Gao",
+              "Mats Holmström",
+              "Yong Wei",
+              "Stas Barabash"
+            ]
+          },
+          {
+            "title": "MARS: An Instance-aware, Modular and Realistic Simulator for Autonomous Driving",
+            "id": "http://arxiv.org/abs/2307.15058v1",
+            "authors": [
+              "Zirui Wu",
+              "Tianyu Liu",
+              "Liyi Luo",
+              "Zhide Zhong",
+              "Jianteng Chen",
+              "Hongmin Xiao",
+              "Chao Hou",
+              "Haozhe Lou",
+              "Yuantao Chen",
+              "Runyi Yang",
+              "Yuxin Huang",
+              "Xiaoyu Ye",
+              "Zike Yan",
+              "Yongliang Shi",
+              "Yiyi Liao",
+              "Hao Zhao"
+            ]
+          },
+          {
+            "title": "PDS-MAR: a fine-grained Projection-Domain Segmentation-based Metal Artifact Reduction method for intraoperative CBCT images with guidewires",
+            "id": "http://arxiv.org/abs/2306.11958v1",
+            "authors": [
+              "Tianling Lyu",
+              "Zhan Wu",
+              "Gege Ma",
+              "Chen Jiang",
+              "Xinyun Zhong",
+              "Yan Xi",
+              "Yang Chen",
+              "Wentao Zhu"
+            ]
+          },
+          {
+            "title": "Interplanetary Coronal Mass Ejections and Stream Interaction Regions observed by Tianwen-1 and Maven at Mars",
+            "id": "http://arxiv.org/abs/2303.07078v1",
+            "authors": [
+              "Yutian Chi",
+              "Chenglong Shen",
+              "Long Cheng",
+              "Bingkun Yu",
+              "Bin Miao",
+              "Yuming Wang",
+              "Tielong Zhang",
+              "Zhuxuan Zou",
+              "Mengjiao Xu",
+              "Zonghao Pan",
+              "Zhenpeng Su",
+              "Jingnan Guo",
+              "Dongwei Mao",
+              "Zhihui Zhong",
+              "Zhiyong Zhang",
+              "Junyan Liu",
+              "Can Wang",
+              "Zhiyong Wu",
+              "Guoqiang Wang",
+              "Sudong Xiao",
+              "Kai Liu",
+              "Xinjun Hao",
+              "Yiren Li",
+              "Manming Chen",
+              "Yang Du"
+            ]
+          },
+          {
+            "title": "Advances and Innovations in the Multi-Agent Robotic System (MARS) Challenge",
+            "id": "http://arxiv.org/abs/2601.18733v1",
+            "authors": [
+              "Li Kang",
+              "Heng Zhou",
+              "Xiufeng Song",
+              "Rui Li",
+              "Bruno N. Y. Chen",
+              "Ziye Wang",
+              "Ximeng Meng",
+              "Stone Tao",
+              "Yiran Qin",
+              "Xiaohong Liu",
+              "Ruimao Zhang",
+              "Lei Bai",
+              "Yilun Du",
+              "Hao Su",
+              "Philip Torr",
+              "Zhenfei Yin",
+              "Ruihao Gong",
+              "Yejun Zeng",
+              "Fengjun Zhong",
+              "Shenghao Jin",
+              "Jinyang Guo",
+              "Xianglong Liu",
+              "Xiaojun Jia",
+              "Tianqi Shan",
+              "Wenqi Ren",
+              "Simeng Qin",
+              "Jialing Yang",
+              "Xiaoyu Ma",
+              "Tianxing Chen",
+              "Zixuan Li",
+              "Zijian Cai",
+              "Yan Qin",
+              "Yusen Qin",
+              "Qiangyu Chen",
+              "Kaixuan Wang",
+              "Zhaoming Han",
+              "Yao Mu",
+              "Ping Luo",
+              "Yuanqi Yao",
+              "Haoming Song",
+              "Jan-Nico Zaech",
+              "Fabien Despinoy",
+              "Danda Pani Paudel",
+              "Luc Van Gool"
+            ]
+          },
+          {
+            "title": "VLBI data processing on coronal radio-sounding experiments of Mars express",
+            "id": "http://arxiv.org/abs/2108.01231v1",
+            "authors": [
+              "Maoli Ma",
+              "Guifré Molera Calvés",
+              "Giuseppe Cimò",
+              "Peijin Zhang",
+              "Xiong Ming",
+              "Peijia Li",
+              "Pradyumna Kummamuru",
+              "zhanghu Chu",
+              "Tianyu Jiang",
+              "Bo Xia",
+              "Kondo Tetsuro",
+              "Fengxian Tong",
+              "Pablo de Vicente",
+              "Jonathan Quick",
+              "Hua Zhang",
+              "Zhong Chen"
+            ]
+          }
+        ],
+        "exactTitleMatches": [],
+        "manualReview": {
+          "decision": "all-returned-records-are-different-papers",
+          "basis": "Seven results concern world-action acceleration, Mars plasma/CMEs/VLBI, driving simulation, CBCT metal artifacts and a robotics challenge. Titles and full author identities differ from the official MaRS SAR-optical paper. None is substituted.",
+          "exactTitleMatches": 0
+        }
+      },
+      "alphaXivGuiSearch": {
+        "title": "MaRS: A Multi-modality Very-high-resolution Remote Sensing Foundation Model with Cross-Granularity Meta-Modality Learning",
+        "checkedAt": "2026-12-06T19:45:42+00:00",
+        "search": "Normal signed-in alphaXiv exact-title search",
+        "url": "https://www.alphaxiv.org/?query=MaRS%3A%20A%20Multi-modality%20Very-high-resolution%20Remote%20Sensing%20Foundation%20Model%20with%20Cross-Granularity%20Meta-Modality%20Learning",
+        "matchingRecordVisible": false,
+        "visibleNonmatches": [
+          "SkySense V2",
+          "RingMoE",
+          "MSSDF",
+          "Babel",
+          "Any2Any",
+          "Mind the Modality Gap",
+          "MAPEX"
+        ],
+        "arxivLookup": "Initial exact-title arXiv query returned no exact match.",
+        "interpretation": "No verified matching record observed in completed visible results; not proof of universal absence."
+      },
+      "checkedAt": "2026-12-06T20:24:44+00:00",
+      "paperSha256": "03ea20d4b2e59381382d455eb959287b6c4fc661ff2e250bcb9748dd9bd8ce98",
+      "mainTextPagesRead": "1–8 before References",
+      "referencePagesRead": "8–9",
+      "sectionsReviewed": [
+        "Introduction and related work",
+        "Dataset construction",
+        "Method: CGCL, MMA and training losses",
+        "Experimental settings and downstream tasks",
+        "Ablations and qualitative case",
+        "References"
+      ],
+      "figuresVisuallyReviewed": [
+        3
+      ],
+      "tablesReviewed": [
+        2,
+        3,
+        4
+      ],
+      "figureSource": {
+        "pdfPage": 4,
+        "figure": 3,
+        "cropPoints": [
+          52,
+          50,
+          560,
+          272
+        ]
+      },
+      "sourceCaveats": [
+        "Patch count differs from independent scene count.",
+        "Table3 MaRS scores differ from adjacent prose, which repeats baseline scores.",
+        "Qualitative Los Angeles case has an internal year discrepancy.",
+        "Table4 SAR header is inconsistent with task context; no metric reinterpretation.",
+        "Combined model is not best on every registration ablation metric."
+      ],
+      "independentGuide": true,
+      "temporaryFilesToDeleteAfterValidation": [
+        "C:\\Users\\liky1\\Documents\\Codex\\2026-12-06\\new-chat\\work\\conference-expansion-staging\\unmatched-fulltext\\candidate-248010cb27a7e20c\\main.pdf",
+        "C:\\Users\\liky1\\Documents\\Codex\\2026-12-06\\new-chat\\work\\conference-expansion-staging\\unmatched-fulltext\\candidate-248010cb27a7e20c\\main-text.txt",
+        "C:\\Users\\liky1\\Documents\\Codex\\2026-12-06\\new-chat\\work\\conference-expansion-staging\\unmatched-fulltext\\candidate-248010cb27a7e20c\\preview-page-4.png",
+        "C:\\Users\\liky1\\Documents\\Codex\\2026-12-06\\new-chat\\work\\conference-expansion-staging\\unmatched-fulltext\\candidate-248010cb27a7e20c\\method.webp"
+      ]
+    },
+    "candidate-2b6bd2281a3af143": {
+      "paperId": "paper-2b6bd2281a3af1",
+      "title": "Sparse and Complete Latent Organization for Geospatial Semantic Segmentation",
+      "officialUrl": "https://openaccess.thecvf.com/content/CVPR2022/html/Yang_Sparse_and_Complete_Latent_Organization_for_Geospatial_Semantic_Segmentation_CVPR_2022_paper.html",
+      "officialPdf": "https://openaccess.thecvf.com/content/CVPR2022/papers/Yang_Sparse_and_Complete_Latent_Organization_for_Geospatial_Semantic_Segmentation_CVPR_2022_paper.pdf",
+      "focusedIdentityLookup": {
+        "queryUrl": "https://export.arxiv.org/api/query?search_query=ti%3A%22Latent+Organization%22+AND+au%3AYang&max_results=10",
+        "httpStatus": 200,
+        "checkedAt": "2026-12-06T20:09:03+00:00",
+        "candidates": [],
+        "exactTitleMatches": []
+      },
+      "alphaXivGuiSearch": {
+        "title": "Sparse and Complete Latent Organization for Geospatial Semantic Segmentation",
+        "persistedAt": "2026-12-06T20:02:01+00:00",
+        "observedIn": "Previous turn normal browser search, retained in task checkpoint; no repeat query",
+        "search": "Normal signed-in alphaXiv exact full-title search",
+        "url": "https://www.alphaxiv.org/?query=Sparse+and+Complete+Latent+Organization+for+Geospatial+Semantic+Segmentation",
+        "matchingRecordVisible": false,
+        "visibleResultCount": 10,
+        "arxivLookup": "Focused exact-title arXiv API lookup returned no exact-title record.",
+        "interpretation": "No matching record in the visible completed search. Related methods were not substituted. This is not proof of universal absence."
+      },
+      "checkedAt": "2026-12-06T20:24:45+00:00",
+      "paperSha256": "130e9a8365a9d04866c6a104d54ccf96a4954ddda496579d07d19e32067a4816",
+      "mainTextPagesRead": "1–8",
+      "referencePagesRead": "9–10",
+      "sectionsReviewed": [
+        "Introduction and related work",
+        "§3 local/global/background prototypes and patch shuffle",
+        "§4 iSAID setup, results and ablations",
+        "References"
+      ],
+      "figuresVisuallyReviewed": [
+        3
+      ],
+      "tablesReviewed": [
+        1,
+        2,
+        3
+      ],
+      "figureSource": {
+        "pdfPage": 4,
+        "figure": 3,
+        "cropPoints": [
+          48,
+          78,
+          532,
+          385
+        ]
+      },
+      "sourceCaveats": [
+        "Supervised class masks are required.",
+        "Sparse/complete describe latent class organization, not pruning/open-world recognition.",
+        "Main results are on validation, not test.",
+        "mIoU includes background."
+      ],
+      "independentGuide": true,
+      "temporaryFilesToDeleteAfterValidation": [
+        "C:\\Users\\liky1\\Documents\\Codex\\2026-12-06\\new-chat\\work\\conference-expansion-staging\\unmatched-fulltext\\candidate-2b6bd2281a3af143\\main.pdf",
+        "C:\\Users\\liky1\\Documents\\Codex\\2026-12-06\\new-chat\\work\\conference-expansion-staging\\unmatched-fulltext\\candidate-2b6bd2281a3af143\\main-text.txt",
+        "C:\\Users\\liky1\\Documents\\Codex\\2026-12-06\\new-chat\\work\\conference-expansion-staging\\unmatched-fulltext\\candidate-2b6bd2281a3af143\\preview-page-4.png",
+        "C:\\Users\\liky1\\Documents\\Codex\\2026-12-06\\new-chat\\work\\conference-expansion-staging\\unmatched-fulltext\\candidate-2b6bd2281a3af143\\method.webp"
+      ]
+    }
+  }
+}

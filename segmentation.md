@@ -98,3 +98,11 @@
 
 - Revisiting Near/Remote Sensing With Geospatial Attention. CVPR'2022. [[Paper](https://www.alphaxiv.org/abs/2204.01807)]
 - SG-BEV: Satellite-Guided BEV Fusion for Cross-View Semantic Segmentation. CVPR'2024. [[Paper](https://www.alphaxiv.org/abs/2404.02638)]
+
+## Multimodal In-Context Segmentation
+
+- SkySense-VITA: Towards Universal In-context Segmentation of Multi-modal Remote Sensing Imagery. CVPR'2026. [[Paper](https://openaccess.thecvf.com/content/CVPR2026/html/Wu_SkySense-VITA_Towards_Universal_In-context_Segmentation_of_Multi-modal_Remote_Sensing_Imagery_CVPR_2026_paper.html)]
+
+## Contrastive and Prototype-Based Segmentation
+
+- Sparse and Complete Latent Organization for Geospatial Semantic Segmentation. CVPR'2022. [[Paper](https://openaccess.thecvf.com/content/CVPR2022/html/Yang_Sparse_and_Complete_Latent_Organization_for_Geospatial_Semantic_Segmentation_CVPR_2022_paper.html)]

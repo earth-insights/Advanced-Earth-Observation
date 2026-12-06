@@ -5,6 +5,7 @@
 - DDS2M: Self-Supervised Denoising Diffusion Spatio-Spectral Model for Hyperspectral Image Restoration. arXiv'2023. [[Paper](https://www.alphaxiv.org/abs/2303.06682)]
 - HIR-Diff: Unsupervised Hyperspectral Image Restoration Via Improved Diffusion Models. CVPR'2024. [[Paper](https://www.alphaxiv.org/abs/2402.15865) | [Code](https://github.com/LiPang/HIRDiff)]
 - PromptHSI: Universal Hyperspectral Image Restoration with Vision-Language Modulated Frequency Adaptation. arXiv'2024. [[Paper](https://www.alphaxiv.org/abs/2411.15922) | [Project](https://github.com/chingheng0808/PromptHSI)]
+- Unmixing Diffusion for Self-Supervised Hyperspectral Image Denoising. CVPR'2024. [[Paper](https://openaccess.thecvf.com/content/CVPR2024/html/Zeng_Unmixing_Diffusion_for_Self-Supervised_Hyperspectral_Image_Denoising_CVPR_2024_paper.html)]
 - HSI-VAR: Rethinking Hyperspectral Restoration through Spatial-Spectral Visual Autoregression. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2602.00749)]
 - A Unified Foundation Model for All-in-One Multi-Modal Remote Sensing Image Restoration and Fusion with Language Prompting. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2604.05629) | [Project](https://github.com/yc-cui/LLaRS)]
 - HIR-ALIGN: Enhancing Hyperspectral Image Restoration via Diffusion-Based Data Generation. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2605.13581)]
@@ -33,3 +34,4 @@
 
 - HSR-Diff: Hyperspectral Image Super-Resolution via Conditional Diffusion Models. ICCV'2023. [[Paper](https://www.alphaxiv.org/abs/2306.12085)]
 - SSDiff: Spatial-spectral Integrated Diffusion Model for Remote Sensing Pansharpening. NeurIPS'2024. [[Paper](https://www.alphaxiv.org/abs/2404.11537)]
+- Hyperspectral Pansharpening via Diffusion Models with Iteratively Zero-Shot Guidance. CVPR'2025. [[Paper](https://openaccess.thecvf.com/content/CVPR2025/html/Xiao_Hyperspectral_Pansharpening_via_Diffusion_Models_with_Iteratively_Zero-Shot_Guidance_CVPR_2025_paper.html)]

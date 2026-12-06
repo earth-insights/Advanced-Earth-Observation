@@ -1,0 +1,173 @@
+{
+  "checkedAt": "2026-12-06T20:26:05+00:00",
+  "papers": [
+    {
+      "candidate": "candidate-0f2bed39fd4c580d",
+      "paperId": "paper-0f2bed39fd4c58",
+      "checkedAt": "2026-12-06T20:26:05+00:00",
+      "decision": "include",
+      "reason": "Frozen RGB diffusion is connected to hyperspectral observations through test-pair-specific zero-shot guidance and neural spatial–spectral decomposition; inference optimization and metric trade-offs remain explicit.",
+      "sources": [
+        "https://openaccess.thecvf.com/content/CVPR2025/html/Xiao_Hyperspectral_Pansharpening_via_Diffusion_Models_with_Iteratively_Zero-Shot_Guidance_CVPR_2025_paper.html",
+        "https://openaccess.thecvf.com/content/CVPR2025/papers/Xiao_Hyperspectral_Pansharpening_via_Diffusion_Models_with_Iteratively_Zero-Shot_Guidance_CVPR_2025_paper.pdf"
+      ],
+      "basis": "Official full main-paper text, method figure, experimental tables and selected explicit bibliography references reviewed; independently attributed bilingual long-form guide.",
+      "memberships": [
+        {
+          "file": "low_level.md",
+          "section": "Spatial-Spectral Fusion"
+        }
+      ],
+      "paperSha256": "9faf3bf4b9d14cb299dd24daece3b913e166c29c51b845c72a30d8472cdb0fd1"
+    },
+    {
+      "candidate": "candidate-348195845b1b678b",
+      "paperId": "paper-348195845b1b67",
+      "checkedAt": "2026-12-06T20:26:05+00:00",
+      "decision": "include",
+      "reason": "Spectral unmixing and conditioned abundance diffusion transfer an RGB generative prior to hyperspectral denoising; noisy-data training and general-HSI versus EO benchmark scope remain explicit.",
+      "sources": [
+        "https://openaccess.thecvf.com/content/CVPR2024/html/Zeng_Unmixing_Diffusion_for_Self-Supervised_Hyperspectral_Image_Denoising_CVPR_2024_paper.html",
+        "https://openaccess.thecvf.com/content/CVPR2024/papers/Zeng_Unmixing_Diffusion_for_Self-Supervised_Hyperspectral_Image_Denoising_CVPR_2024_paper.pdf"
+      ],
+      "basis": "Official full main-paper text, method figure, experimental tables and selected explicit bibliography references reviewed; independently attributed bilingual long-form guide.",
+      "memberships": [
+        {
+          "file": "low_level.md",
+          "section": "Image Restoration"
+        }
+      ],
+      "paperSha256": "36d23c418a57a298f7dcc8eac4058de3560047f8d6ecdf1bda81de8d41dd4693"
+    },
+    {
+      "candidate": "candidate-fc48f6ab066b359b",
+      "paperId": "paper-fc48f6ab066b35",
+      "checkedAt": "2026-12-06T20:26:05+00:00",
+      "decision": "include",
+      "reason": "Optical/SAR in-context segmentation supports visual, textual and fused prompts through decoupled prediction and semantic-granularity pretraining.",
+      "sources": [
+        "https://openaccess.thecvf.com/content/CVPR2026/html/Wu_SkySense-VITA_Towards_Universal_In-context_Segmentation_of_Multi-modal_Remote_Sensing_Imagery_CVPR_2026_paper.html",
+        "https://openaccess.thecvf.com/content/CVPR2026/papers/Wu_SkySense-VITA_Towards_Universal_In-context_Segmentation_of_Multi-modal_Remote_Sensing_Imagery_CVPR_2026_paper.pdf"
+      ],
+      "basis": "Official full main-paper text, method figure, experimental tables and selected explicit bibliography references reviewed; independently attributed bilingual long-form guide.",
+      "memberships": [
+        {
+          "file": "segmentation.md",
+          "section": "Multimodal In-Context Segmentation"
+        },
+        {
+          "file": "pretraining.md",
+          "section": "Multisensor and Domain-General Foundation Models"
+        }
+      ],
+      "paperSha256": "fd7cae17105dee0103134a9c34d01c36ebc2a68796f3738b3d00aa24ae08a17a"
+    },
+    {
+      "candidate": "candidate-248010cb27a7e20c",
+      "paperId": "paper-248010cb27a7e2",
+      "checkedAt": "2026-12-06T20:26:05+00:00",
+      "decision": "include",
+      "reason": "Very-high-resolution SAR–optical pretraining uses cross-granularity contrast and meta-modality attention; supervised downstream fine-tuning and internal source inconsistencies retained.",
+      "sources": [
+        "https://ojs.aaai.org/index.php/AAAI/article/view/38153",
+        "https://ojs.aaai.org/index.php/AAAI/article/download/38153/42115"
+      ],
+      "basis": "Official full main-paper text, method figure, experimental tables and selected explicit bibliography references reviewed; independently attributed bilingual long-form guide.",
+      "memberships": [
+        {
+          "file": "pretraining.md",
+          "section": "Multisensor and Domain-General Foundation Models"
+        }
+      ],
+      "paperSha256": "03ea20d4b2e59381382d455eb959287b6c4fc661ff2e250bcb9748dd9bd8ce98"
+    },
+    {
+      "candidate": "candidate-2b6bd2281a3af143",
+      "paperId": "paper-2b6bd2281a3af1",
+      "checkedAt": "2026-12-06T20:26:05+00:00",
+      "decision": "include",
+      "reason": "Foreground/background prototype memories and local/global contrastive organization improve supervised dense geospatial prediction; no self-supervised or open-world claim.",
+      "sources": [
+        "https://openaccess.thecvf.com/content/CVPR2022/html/Yang_Sparse_and_Complete_Latent_Organization_for_Geospatial_Semantic_Segmentation_CVPR_2022_paper.html",
+        "https://openaccess.thecvf.com/content/CVPR2022/papers/Yang_Sparse_and_Complete_Latent_Organization_for_Geospatial_Semantic_Segmentation_CVPR_2022_paper.pdf"
+      ],
+      "basis": "Official full main-paper text, method figure, experimental tables and selected explicit bibliography references reviewed; independently attributed bilingual long-form guide.",
+      "memberships": [
+        {
+          "file": "segmentation.md",
+          "section": "Contrastive and Prototype-Based Segmentation"
+        }
+      ],
+      "paperSha256": "130e9a8365a9d04866c6a104d54ccf96a4954ddda496579d07d19e32067a4816"
+    }
+  ],
+  "addedPaperIds": [
+    "paper-0f2bed39fd4c58",
+    "paper-348195845b1b67",
+    "paper-fc48f6ab066b35",
+    "paper-248010cb27a7e2",
+    "paper-2b6bd2281a3af1"
+  ],
+  "metadataUpgradedIds": [],
+  "deduplication": {
+    "candidate-0f2bed39fd4c580d": {
+      "paperId": "paper-0f2bed39fd4c58",
+      "normalizedTitles": [
+        "hyperspectralpansharpeningviadiffusionmodelswithiterativelyzeroshotguidance"
+      ],
+      "doi": "",
+      "existingMatches": []
+    },
+    "candidate-348195845b1b678b": {
+      "paperId": "paper-348195845b1b67",
+      "normalizedTitles": [
+        "unmixingdiffusionforselfsupervisedhyperspectralimagedenoising"
+      ],
+      "doi": "",
+      "existingMatches": []
+    },
+    "candidate-fc48f6ab066b359b": {
+      "paperId": "paper-fc48f6ab066b35",
+      "normalizedTitles": [
+        "skysensevitatowardsuniversalincontextsegmentationofmultimodalremotesensingimagery"
+      ],
+      "doi": "",
+      "existingMatches": []
+    },
+    "candidate-248010cb27a7e20c": {
+      "paperId": "paper-248010cb27a7e2",
+      "normalizedTitles": [
+        "marsamultimodalityveryhighresolutionremotesensingfoundationmodelwithcrossgranularitymetamodalitylearning"
+      ],
+      "doi": "10.1609/aaai.v40i14.38153",
+      "existingMatches": []
+    },
+    "candidate-2b6bd2281a3af143": {
+      "paperId": "paper-2b6bd2281a3af1",
+      "normalizedTitles": [
+        "sparseandcompletelatentorganizationforgeospatialsemanticsegmentation"
+      ],
+      "doi": "",
+      "existingMatches": []
+    }
+  },
+  "preservedExistingGuides": 651,
+  "cacheCleanup": {
+    "files": 0,
+    "bytes": 0
+  },
+  "independentMainPapers": 5,
+  "temporaryFulltextCleanup": "pending public validation",
+  "explicitBibliographyEdges": 50,
+  "validation": {
+    "testsPassed": 50,
+    "strictBuild": {
+      "papers": 656,
+      "memberships": 733,
+      "topics": 21,
+      "warnings": 0
+    },
+    "diffCheck": "passed",
+    "localBrowserQa": "SkySense-VITA EN and ZH complete bodies and toggle inspected; no horizontal overflow. New absolute-URL method images await deployment; all five extracted method crops inspected separately."
+  }
+}

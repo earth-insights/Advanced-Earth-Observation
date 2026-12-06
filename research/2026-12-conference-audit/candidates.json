@@ -1284,7 +1284,7 @@
       "url": "https://openaccess.thecvf.com/content/CVPR2022/html/Yang_Sparse_and_Complete_Latent_Organization_for_Geospatial_Semantic_Segmentation_CVPR_2022_paper.html",
       "venue": "CVPR",
       "year": 2022,
-      "status": "needs-abstract-review",
+      "status": "published",
       "existingPaperId": null,
       "discoveredAt": "2026-12-06T15:34:21+00:00",
       "discoveries": [
@@ -1300,7 +1300,25 @@
       "keywordGroups": [
         "geographic-reasoning"
       ],
-      "possibleExistingMatches": []
+      "possibleExistingMatches": [],
+      "paperId": "paper-2b6bd2281a3af1",
+      "review": {
+        "checkedAt": "2026-12-06T20:26:05+00:00",
+        "decision": "include",
+        "reason": "Foreground/background prototype memories and local/global contrastive organization improve supervised dense geospatial prediction; no self-supervised or open-world claim.",
+        "sources": [
+          "https://openaccess.thecvf.com/content/CVPR2022/html/Yang_Sparse_and_Complete_Latent_Organization_for_Geospatial_Semantic_Segmentation_CVPR_2022_paper.html",
+          "https://openaccess.thecvf.com/content/CVPR2022/papers/Yang_Sparse_and_Complete_Latent_Organization_for_Geospatial_Semantic_Segmentation_CVPR_2022_paper.pdf"
+        ],
+        "basis": "Official full main-paper text, method figure, experimental tables and selected explicit bibliography references reviewed; independently attributed bilingual long-form guide.",
+        "memberships": [
+          {
+            "file": "segmentation.md",
+            "section": "Contrastive and Prototype-Based Segmentation"
+          }
+        ],
+        "paperSha256": "130e9a8365a9d04866c6a104d54ccf96a4954ddda496579d07d19e32067a4816"
+      }
     },
     "candidate-b51be813baf4fc80": {
       "title": "ST-MFNet: A Spatio-Temporal Multi-Flow Network for Frame Interpolation",
@@ -2323,6 +2341,17 @@
           "paper": "https://openaccess.thecvf.com/content/CVPR2023/html/Li_Spectral_Enhanced_Rectangle_Transformer_for_Hyperspectral_Image_Denoising_CVPR_2023_paper.html",
           "checkedAt": "2026-12-06T15:34:33+00:00",
           "basis": "title-screen"
+        },
+        {
+          "source": "Official main-paper PDF bibliography",
+          "seed": "candidate-348195845b1b678b",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://openaccess.thecvf.com/content/CVPR2024/papers/Zeng_Unmixing_Diffusion_for_Self-Supervised_Hyperspectral_Image_Denoising_CVPR_2024_paper.pdf#page=9",
+          "checkedAt": "2026-12-06T20:25:05+00:00",
+          "edge": "pair-60e902d0347334bbc56ac877",
+          "referenceLabel": "31",
+          "basis": "Explicit reference entry, not a related recommendation; target identity and scope require independent review."
         }
       ],
       "keywordGroups": [
@@ -2651,6 +2680,17 @@
           "checkedAt": "2026-12-06T18:44:53+00:00",
           "edge": "2603.02522->W4386071525",
           "basis": "Explicit bibliography title; not a related-paper recommendation."
+        },
+        {
+          "source": "Official main-paper PDF bibliography",
+          "seed": "candidate-fc48f6ab066b359b",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://openaccess.thecvf.com/content/CVPR2026/papers/Wu_SkySense-VITA_Towards_Universal_In-context_Segmentation_of_Multi-modal_Remote_Sensing_Imagery_CVPR_2026_paper.pdf#page=10",
+          "checkedAt": "2026-12-06T20:25:05+00:00",
+          "edge": "pair-79ab22f6d8cad83aa18f430a",
+          "referenceLabel": "24",
+          "basis": "Explicit reference entry, not a related recommendation; target identity and scope require independent review."
         }
       ],
       "keywordGroups": [
@@ -3604,7 +3644,7 @@
       "url": "https://openaccess.thecvf.com/content/CVPR2024/html/Zeng_Unmixing_Diffusion_for_Self-Supervised_Hyperspectral_Image_Denoising_CVPR_2024_paper.html",
       "venue": "CVPR",
       "year": 2024,
-      "status": "needs-abstract-review",
+      "status": "published",
       "existingPaperId": null,
       "discoveredAt": "2026-12-06T15:34:48+00:00",
       "discoveries": [
@@ -3620,7 +3660,25 @@
       "keywordGroups": [
         "earth-observation"
       ],
-      "possibleExistingMatches": []
+      "possibleExistingMatches": [],
+      "paperId": "paper-348195845b1b67",
+      "review": {
+        "checkedAt": "2026-12-06T20:26:05+00:00",
+        "decision": "include",
+        "reason": "Spectral unmixing and conditioned abundance diffusion transfer an RGB generative prior to hyperspectral denoising; noisy-data training and general-HSI versus EO benchmark scope remain explicit.",
+        "sources": [
+          "https://openaccess.thecvf.com/content/CVPR2024/html/Zeng_Unmixing_Diffusion_for_Self-Supervised_Hyperspectral_Image_Denoising_CVPR_2024_paper.html",
+          "https://openaccess.thecvf.com/content/CVPR2024/papers/Zeng_Unmixing_Diffusion_for_Self-Supervised_Hyperspectral_Image_Denoising_CVPR_2024_paper.pdf"
+        ],
+        "basis": "Official full main-paper text, method figure, experimental tables and selected explicit bibliography references reviewed; independently attributed bilingual long-form guide.",
+        "memberships": [
+          {
+            "file": "low_level.md",
+            "section": "Image Restoration"
+          }
+        ],
+        "paperSha256": "36d23c418a57a298f7dcc8eac4058de3560047f8d6ecdf1bda81de8d41dd4693"
+      }
     },
     "candidate-b7393c17abd9ca55": {
       "title": "MFP: Making Full Use of Probability Maps for Interactive Image Segmentation",
@@ -3776,6 +3834,17 @@
           "checkedAt": "2026-12-06T18:44:53+00:00",
           "edge": "2603.02522->W4402727177",
           "basis": "Explicit bibliography title; not a related-paper recommendation."
+        },
+        {
+          "source": "Official main-paper PDF bibliography",
+          "seed": "candidate-fc48f6ab066b359b",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://openaccess.thecvf.com/content/CVPR2026/papers/Wu_SkySense-VITA_Towards_Universal_In-context_Segmentation_of_Multi-modal_Remote_Sensing_Imagery_CVPR_2026_paper.pdf#page=10",
+          "checkedAt": "2026-12-06T20:25:05+00:00",
+          "edge": "pair-6012e802da64183e290a3768",
+          "referenceLabel": "31",
+          "basis": "Explicit reference entry, not a related recommendation; target identity and scope require independent review."
         }
       ],
       "keywordGroups": [
@@ -3960,6 +4029,17 @@
           "paper": "https://openaccess.thecvf.com/content/CVPR2024/html/Pang_HIR-Diff_Unsupervised_Hyperspectral_Image_Restoration_Via_Improved_Diffusion_Models_CVPR_2024_paper.html",
           "checkedAt": "2026-12-06T15:34:48+00:00",
           "basis": "title-screen"
+        },
+        {
+          "source": "Official main-paper PDF bibliography",
+          "seed": "candidate-0f2bed39fd4c580d",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://openaccess.thecvf.com/content/CVPR2025/papers/Xiao_Hyperspectral_Pansharpening_via_Diffusion_Models_with_Iteratively_Zero-Shot_Guidance_CVPR_2025_paper.pdf#page=9",
+          "checkedAt": "2026-12-06T20:25:05+00:00",
+          "edge": "pair-ff1cdcb7b87c92952b929b5b",
+          "referenceLabel": "29",
+          "basis": "Explicit reference entry, not a related recommendation; target identity and scope require independent review."
         }
       ],
       "keywordGroups": [
@@ -5020,6 +5100,17 @@
           "paper": "https://openaccess.thecvf.com/content/CVPR2024/html/Yu_Unmixing_Before_Fusion_A_Generalized_Paradigm_for_Multi-Source-based_Hyperspectral_Image_CVPR_2024_paper.html",
           "checkedAt": "2026-12-06T15:34:48+00:00",
           "basis": "title-screen"
+        },
+        {
+          "source": "Official main-paper PDF bibliography",
+          "seed": "candidate-0f2bed39fd4c580d",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://openaccess.thecvf.com/content/CVPR2025/papers/Xiao_Hyperspectral_Pansharpening_via_Diffusion_Models_with_Iteratively_Zero-Shot_Guidance_CVPR_2025_paper.pdf#page=10",
+          "checkedAt": "2026-12-06T20:25:05+00:00",
+          "edge": "pair-decb49e516fc0f02599770a7",
+          "referenceLabel": "48",
+          "basis": "Explicit reference entry, not a related recommendation; target identity and scope require independent review."
         }
       ],
       "keywordGroups": [
@@ -5973,6 +6064,17 @@
           "paper": "https://openaccess.thecvf.com/content/CVPR2024/html/Duan_Content-Adaptive_Non-Local_Convolution_for_Remote_Sensing_Pansharpening_CVPR_2024_paper.html",
           "checkedAt": "2026-12-06T15:34:48+00:00",
           "basis": "title-screen"
+        },
+        {
+          "source": "Official main-paper PDF bibliography",
+          "seed": "candidate-0f2bed39fd4c580d",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://openaccess.thecvf.com/content/CVPR2025/papers/Xiao_Hyperspectral_Pansharpening_via_Diffusion_Models_with_Iteratively_Zero-Shot_Guidance_CVPR_2025_paper.pdf#page=9",
+          "checkedAt": "2026-12-06T20:25:05+00:00",
+          "edge": "pair-6f5848aef513cc8bda8f2fc0",
+          "referenceLabel": "13",
+          "basis": "Explicit reference entry, not a related recommendation; target identity and scope require independent review."
         }
       ],
       "keywordGroups": [
@@ -6125,6 +6227,28 @@
           "checkedAt": "2026-12-06T19:48:53+00:00",
           "edge": "2603.01758->W4402667899",
           "basis": "Explicit bibliography title; not a related-paper recommendation."
+        },
+        {
+          "source": "Official main-paper PDF bibliography",
+          "seed": "candidate-fc48f6ab066b359b",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://openaccess.thecvf.com/content/CVPR2026/papers/Wu_SkySense-VITA_Towards_Universal_In-context_Segmentation_of_Multi-modal_Remote_Sensing_Imagery_CVPR_2026_paper.pdf#page=9",
+          "checkedAt": "2026-12-06T20:25:05+00:00",
+          "edge": "pair-002c6675b1517f4032c57e1b",
+          "referenceLabel": "9",
+          "basis": "Explicit reference entry, not a related recommendation; target identity and scope require independent review."
+        },
+        {
+          "source": "Official main-paper PDF bibliography",
+          "seed": "candidate-248010cb27a7e20c",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://ojs.aaai.org/index.php/AAAI/article/download/38153/42115#page=8",
+          "checkedAt": "2026-12-06T20:25:05+00:00",
+          "edge": "pair-89bee9eadf98544aa3a7f0cf",
+          "referenceLabel": "Guo et al. 2024",
+          "basis": "Explicit reference entry, not a related recommendation; target identity and scope require independent review."
         }
       ],
       "keywordGroups": [
@@ -6305,6 +6429,17 @@
           "paper": "https://openaccess.thecvf.com/content/CVPR2024/html/Li_S2MAE_A_Spatial-Spectral_Pretraining_Foundation_Model_for_Spectral_Remote_Sensing_CVPR_2024_paper.html",
           "checkedAt": "2026-12-06T15:34:48+00:00",
           "basis": "title-screen"
+        },
+        {
+          "source": "Official main-paper PDF bibliography",
+          "seed": "candidate-fc48f6ab066b359b",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://openaccess.thecvf.com/content/CVPR2026/papers/Wu_SkySense-VITA_Towards_Universal_In-context_Segmentation_of_Multi-modal_Remote_Sensing_Imagery_CVPR_2026_paper.pdf#page=9",
+          "checkedAt": "2026-12-06T20:25:05+00:00",
+          "edge": "pair-99711253f93f7bf7a79b51ac",
+          "referenceLabel": "18",
+          "basis": "Explicit reference entry, not a related recommendation; target identity and scope require independent review."
         }
       ],
       "keywordGroups": [
@@ -8162,6 +8297,17 @@
           "paper": "https://openaccess.thecvf.com/content/CVPR2025/html/Li_SegEarth-OV_Towards_Training-Free_Open-Vocabulary_Segmentation_for_Remote_Sensing_Images_CVPR_2025_paper.html",
           "checkedAt": "2026-12-06T15:35:06+00:00",
           "basis": "title-screen"
+        },
+        {
+          "source": "Official main-paper PDF bibliography",
+          "seed": "candidate-fc48f6ab066b359b",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://openaccess.thecvf.com/content/CVPR2026/papers/Wu_SkySense-VITA_Towards_Universal_In-context_Segmentation_of_Multi-modal_Remote_Sensing_Imagery_CVPR_2026_paper.pdf#page=9",
+          "checkedAt": "2026-12-06T20:25:05+00:00",
+          "edge": "pair-8b9afa658d8d9b7a3cfa7614",
+          "referenceLabel": "17",
+          "basis": "Explicit reference entry, not a related recommendation; target identity and scope require independent review."
         }
       ],
       "keywordGroups": [
@@ -8756,7 +8902,7 @@
       "url": "https://openaccess.thecvf.com/content/CVPR2025/html/Xiao_Hyperspectral_Pansharpening_via_Diffusion_Models_with_Iteratively_Zero-Shot_Guidance_CVPR_2025_paper.html",
       "venue": "CVPR",
       "year": 2025,
-      "status": "needs-abstract-review",
+      "status": "published",
       "existingPaperId": null,
       "discoveredAt": "2026-12-06T15:35:06+00:00",
       "discoveries": [
@@ -8772,7 +8918,25 @@
       "keywordGroups": [
         "earth-observation"
       ],
-      "possibleExistingMatches": []
+      "possibleExistingMatches": [],
+      "paperId": "paper-0f2bed39fd4c58",
+      "review": {
+        "checkedAt": "2026-12-06T20:26:05+00:00",
+        "decision": "include",
+        "reason": "Frozen RGB diffusion is connected to hyperspectral observations through test-pair-specific zero-shot guidance and neural spatial–spectral decomposition; inference optimization and metric trade-offs remain explicit.",
+        "sources": [
+          "https://openaccess.thecvf.com/content/CVPR2025/html/Xiao_Hyperspectral_Pansharpening_via_Diffusion_Models_with_Iteratively_Zero-Shot_Guidance_CVPR_2025_paper.html",
+          "https://openaccess.thecvf.com/content/CVPR2025/papers/Xiao_Hyperspectral_Pansharpening_via_Diffusion_Models_with_Iteratively_Zero-Shot_Guidance_CVPR_2025_paper.pdf"
+        ],
+        "basis": "Official full main-paper text, method figure, experimental tables and selected explicit bibliography references reviewed; independently attributed bilingual long-form guide.",
+        "memberships": [
+          {
+            "file": "low_level.md",
+            "section": "Spatial-Spectral Fusion"
+          }
+        ],
+        "paperSha256": "9faf3bf4b9d14cb299dd24daece3b913e166c29c51b845c72a30d8472cdb0fd1"
+      }
     },
     "candidate-8dbb68a5a1a54528": {
       "title": "Self-Supervised Cross-View Correspondence with Predictive Cycle Consistency",
@@ -8859,6 +9023,17 @@
           "paper": "https://openaccess.thecvf.com/content/CVPR2025/html/Zhu_SkySense-O_Towards_Open-World_Remote_Sensing_Interpretation_with_Vision-Centric_Visual-Language_Modeling_CVPR_2025_paper.html",
           "checkedAt": "2026-12-06T15:35:06+00:00",
           "basis": "title-screen"
+        },
+        {
+          "source": "Official main-paper PDF bibliography",
+          "seed": "candidate-fc48f6ab066b359b",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://openaccess.thecvf.com/content/CVPR2026/papers/Wu_SkySense-VITA_Towards_Universal_In-context_Segmentation_of_Multi-modal_Remote_Sensing_Imagery_CVPR_2026_paper.pdf#page=11",
+          "checkedAt": "2026-12-06T20:25:05+00:00",
+          "edge": "pair-2d912a264b8214288b5256ce",
+          "referenceLabel": "60",
+          "basis": "Explicit reference entry, not a related recommendation; target identity and scope require independent review."
         }
       ],
       "keywordGroups": [
@@ -9148,6 +9323,17 @@
           "checkedAt": "2026-12-06T19:48:39+00:00",
           "edge": "2501.09054->bibliography-864c3be52be191ec",
           "basis": "Explicit bibliography title; not a related-paper recommendation."
+        },
+        {
+          "source": "Official main-paper PDF bibliography",
+          "seed": "candidate-0f2bed39fd4c580d",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://openaccess.thecvf.com/content/CVPR2025/papers/Xiao_Hyperspectral_Pansharpening_via_Diffusion_Models_with_Iteratively_Zero-Shot_Guidance_CVPR_2025_paper.pdf#page=10",
+          "checkedAt": "2026-12-06T20:25:05+00:00",
+          "edge": "pair-156ad3dbe020d655fcf120ae",
+          "referenceLabel": "39",
+          "basis": "Explicit reference entry, not a related recommendation; target identity and scope require independent review."
         }
       ],
       "keywordGroups": [
@@ -9466,6 +9652,28 @@
           "paper": "https://openaccess.thecvf.com/content/ICCV2023/html/Miao_DDS2M_Self-Supervised_Denoising_Diffusion_Spatio-Spectral_Model_for_Hyperspectral_Image_Restoration_ICCV_2023_paper.html",
           "checkedAt": "2026-12-06T15:35:29+00:00",
           "basis": "title-screen"
+        },
+        {
+          "source": "Official main-paper PDF bibliography",
+          "seed": "candidate-0f2bed39fd4c580d",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://openaccess.thecvf.com/content/CVPR2025/papers/Xiao_Hyperspectral_Pansharpening_via_Diffusion_Models_with_Iteratively_Zero-Shot_Guidance_CVPR_2025_paper.pdf#page=9",
+          "checkedAt": "2026-12-06T20:25:05+00:00",
+          "edge": "pair-1facb3977bd3b00aa67d2649",
+          "referenceLabel": "27",
+          "basis": "Explicit reference entry, not a related recommendation; target identity and scope require independent review."
+        },
+        {
+          "source": "Official main-paper PDF bibliography",
+          "seed": "candidate-348195845b1b678b",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://openaccess.thecvf.com/content/CVPR2024/papers/Zeng_Unmixing_Diffusion_for_Self-Supervised_Hyperspectral_Image_Denoising_CVPR_2024_paper.pdf#page=10",
+          "checkedAt": "2026-12-06T20:25:05+00:00",
+          "edge": "pair-50282533bb172d6d4db08417",
+          "referenceLabel": "36",
+          "basis": "Explicit reference entry, not a related recommendation; target identity and scope require independent review."
         }
       ],
       "keywordGroups": [
@@ -10234,6 +10442,17 @@
           "checkedAt": "2026-12-06T19:48:53+00:00",
           "edge": "2603.01758->W4390874379",
           "basis": "Explicit bibliography title; not a related-paper recommendation."
+        },
+        {
+          "source": "Official main-paper PDF bibliography",
+          "seed": "candidate-248010cb27a7e20c",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://ojs.aaai.org/index.php/AAAI/article/download/38153/42115#page=9",
+          "checkedAt": "2026-12-06T20:25:05+00:00",
+          "edge": "pair-4b70483394491d3ce434b651",
+          "referenceLabel": "Reed et al. 2023",
+          "basis": "Explicit reference entry, not a related recommendation; target identity and scope require independent review."
         }
       ],
       "keywordGroups": [
@@ -10638,6 +10857,17 @@
           "checkedAt": "2026-12-06T19:48:53+00:00",
           "edge": "2603.01758->bibliography-73859ed930f74224",
           "basis": "Explicit bibliography title; not a related-paper recommendation."
+        },
+        {
+          "source": "Official main-paper PDF bibliography",
+          "seed": "candidate-fc48f6ab066b359b",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://openaccess.thecvf.com/content/CVPR2026/papers/Wu_SkySense-VITA_Towards_Universal_In-context_Segmentation_of_Multi-modal_Remote_Sensing_Imagery_CVPR_2026_paper.pdf#page=10",
+          "checkedAt": "2026-12-06T20:25:05+00:00",
+          "edge": "pair-099679d070a589dcb5fa0ddc",
+          "referenceLabel": "27",
+          "basis": "Explicit reference entry, not a related recommendation; target identity and scope require independent review."
         }
       ],
       "keywordGroups": [
@@ -12374,6 +12604,17 @@
           "checkedAt": "2026-12-06T19:48:53+00:00",
           "edge": "2603.01758->bibliography-dc23e9a0d625ba4a",
           "basis": "Explicit bibliography title; not a related-paper recommendation."
+        },
+        {
+          "source": "Official main-paper PDF bibliography",
+          "seed": "candidate-248010cb27a7e20c",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://ojs.aaai.org/index.php/AAAI/article/download/38153/42115#page=9",
+          "checkedAt": "2026-12-06T20:25:05+00:00",
+          "edge": "pair-a05b1acb68f030f6888240fa",
+          "referenceLabel": "Zhang et al. 2025",
+          "basis": "Explicit reference entry, not a related recommendation; target identity and scope require independent review."
         }
       ],
       "keywordGroups": [
@@ -14767,6 +15008,17 @@
           "paper": "https://proceedings.mlr.press/v235/huang24s.html",
           "checkedAt": "2026-12-06T15:36:25+00:00",
           "basis": "title-screen"
+        },
+        {
+          "source": "Official main-paper PDF bibliography",
+          "seed": "candidate-0f2bed39fd4c580d",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://openaccess.thecvf.com/content/CVPR2025/papers/Xiao_Hyperspectral_Pansharpening_via_Diffusion_Models_with_Iteratively_Zero-Shot_Guidance_CVPR_2025_paper.pdf#page=9",
+          "checkedAt": "2026-12-06T20:25:05+00:00",
+          "edge": "pair-39a3fc9a1c7aca350f1bd818",
+          "referenceLabel": "22",
+          "basis": "Explicit reference entry, not a related recommendation; target identity and scope require independent review."
         }
       ],
       "keywordGroups": [
@@ -18089,6 +18341,17 @@
           "checkedAt": "2026-12-06T19:48:53+00:00",
           "edge": "2603.01758->W7133201458",
           "basis": "Explicit bibliography title; not a related-paper recommendation."
+        },
+        {
+          "source": "Official main-paper PDF bibliography",
+          "seed": "candidate-fc48f6ab066b359b",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://openaccess.thecvf.com/content/CVPR2026/papers/Wu_SkySense-VITA_Towards_Universal_In-context_Segmentation_of_Multi-modal_Remote_Sensing_Imagery_CVPR_2026_paper.pdf#page=9",
+          "checkedAt": "2026-12-06T20:25:05+00:00",
+          "edge": "pair-b78e9484f90af393cfaf01ee",
+          "referenceLabel": "6",
+          "basis": "Explicit reference entry, not a related recommendation; target identity and scope require independent review."
         }
       ],
       "keywordGroups": [
@@ -18941,6 +19204,17 @@
           "checkedAt": "2026-12-06T19:23:03+00:00",
           "edge": "2503.07082->W7133192139",
           "basis": "Explicit bibliography title; not a related-paper recommendation."
+        },
+        {
+          "source": "Official main-paper PDF bibliography",
+          "seed": "candidate-248010cb27a7e20c",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://ojs.aaai.org/index.php/AAAI/article/download/38153/42115#page=8",
+          "checkedAt": "2026-12-06T20:25:05+00:00",
+          "edge": "pair-531d989dcf2abc422ee1bc39",
+          "referenceLabel": "Fuller et al. 2023",
+          "basis": "Explicit reference entry, not a related recommendation; target identity and scope require independent review."
         }
       ],
       "keywordGroups": [
@@ -20635,6 +20909,17 @@
           "checkedAt": "2026-12-06T18:45:13+00:00",
           "edge": "2605.14341->bibliography-f0df5ce38c60275d",
           "basis": "Explicit bibliography title; not a related-paper recommendation."
+        },
+        {
+          "source": "Official main-paper PDF bibliography",
+          "seed": "candidate-0f2bed39fd4c580d",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://openaccess.thecvf.com/content/CVPR2025/papers/Xiao_Hyperspectral_Pansharpening_via_Diffusion_Models_with_Iteratively_Zero-Shot_Guidance_CVPR_2025_paper.pdf#page=10",
+          "checkedAt": "2026-12-06T20:25:05+00:00",
+          "edge": "pair-a28e6ed6fd8fd16c23edd349",
+          "referenceLabel": "50",
+          "basis": "Explicit reference entry, not a related recommendation; target identity and scope require independent review."
         }
       ],
       "keywordGroups": [
@@ -31151,6 +31436,17 @@
           "checkedAt": "2026-12-06T18:45:06+00:00",
           "edge": "2511.17442->bibliography-03eeb0ee16d4359d",
           "basis": "Explicit bibliography title; not a related-paper recommendation."
+        },
+        {
+          "source": "Official main-paper PDF bibliography",
+          "seed": "candidate-fc48f6ab066b359b",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://openaccess.thecvf.com/content/CVPR2026/papers/Wu_SkySense-VITA_Towards_Universal_In-context_Segmentation_of_Multi-modal_Remote_Sensing_Imagery_CVPR_2026_paper.pdf#page=10",
+          "checkedAt": "2026-12-06T20:25:05+00:00",
+          "edge": "pair-2d5a8b18684eaa88446aa59b",
+          "referenceLabel": "21",
+          "basis": "Explicit reference entry, not a related recommendation; target identity and scope require independent review."
         }
       ],
       "keywordGroups": [
@@ -32916,6 +33212,17 @@
           "edge": "W4405627510->W4389714054",
           "checkedAt": "2026-12-06T16:53:11+00:00",
           "api": "https://api.openalex.org/works/W4405627510"
+        },
+        {
+          "source": "Official main-paper PDF bibliography",
+          "seed": "candidate-fc48f6ab066b359b",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://openaccess.thecvf.com/content/CVPR2026/papers/Wu_SkySense-VITA_Towards_Universal_In-context_Segmentation_of_Multi-modal_Remote_Sensing_Imagery_CVPR_2026_paper.pdf#page=10",
+          "checkedAt": "2026-12-06T20:25:05+00:00",
+          "edge": "pair-101bd4eceda42aff92d20b28",
+          "referenceLabel": "25",
+          "basis": "Explicit reference entry, not a related recommendation; target identity and scope require independent review."
         }
       ],
       "keywordGroups": [
@@ -42670,7 +42977,7 @@
       "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Wu_SkySense-VITA_Towards_Universal_In-context_Segmentation_of_Multi-modal_Remote_Sensing_Imagery_CVPR_2026_paper.html",
       "venue": "CVPR",
       "year": 2026,
-      "status": "needs-abstract-review",
+      "status": "published",
       "existingPaperId": null,
       "discoveredAt": "2026-12-06T16:01:43+00:00",
       "discoveries": [
@@ -42686,7 +42993,29 @@
       "keywordGroups": [
         "earth-observation"
       ],
-      "possibleExistingMatches": []
+      "possibleExistingMatches": [],
+      "paperId": "paper-fc48f6ab066b35",
+      "review": {
+        "checkedAt": "2026-12-06T20:26:05+00:00",
+        "decision": "include",
+        "reason": "Optical/SAR in-context segmentation supports visual, textual and fused prompts through decoupled prediction and semantic-granularity pretraining.",
+        "sources": [
+          "https://openaccess.thecvf.com/content/CVPR2026/html/Wu_SkySense-VITA_Towards_Universal_In-context_Segmentation_of_Multi-modal_Remote_Sensing_Imagery_CVPR_2026_paper.html",
+          "https://openaccess.thecvf.com/content/CVPR2026/papers/Wu_SkySense-VITA_Towards_Universal_In-context_Segmentation_of_Multi-modal_Remote_Sensing_Imagery_CVPR_2026_paper.pdf"
+        ],
+        "basis": "Official full main-paper text, method figure, experimental tables and selected explicit bibliography references reviewed; independently attributed bilingual long-form guide.",
+        "memberships": [
+          {
+            "file": "segmentation.md",
+            "section": "Multimodal In-Context Segmentation"
+          },
+          {
+            "file": "pretraining.md",
+            "section": "Multisensor and Domain-General Foundation Models"
+          }
+        ],
+        "paperSha256": "fd7cae17105dee0103134a9c34d01c36ebc2a68796f3738b3d00aa24ae08a17a"
+      }
     },
     "candidate-5116a702d8a05654": {
       "title": "MMLandmarks: a Cross-View Instance-Level Benchmark for Geo-Spatial Understanding",
@@ -44957,6 +45286,17 @@
           "checkedAt": "2026-12-06T18:45:06+00:00",
           "edge": "2511.17442->W4394838889",
           "basis": "Explicit bibliography title; not a related-paper recommendation."
+        },
+        {
+          "source": "Official main-paper PDF bibliography",
+          "seed": "candidate-248010cb27a7e20c",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://ojs.aaai.org/index.php/AAAI/article/download/38153/42115#page=8",
+          "checkedAt": "2026-12-06T20:25:05+00:00",
+          "edge": "pair-6a3da271f20211a320c5ef25",
+          "referenceLabel": "Astruc et al. 2025",
+          "basis": "Explicit reference entry, not a related recommendation; target identity and scope require independent review."
         }
       ],
       "keywordGroups": [
@@ -50859,6 +51199,17 @@
           "landingPage": "https://www.nature.com/articles/s42256-025-01078-8",
           "checkedAt": "2026-12-06T15:53:09.882Z",
           "basis": "first displayed results page; primary-source review pending"
+        },
+        {
+          "source": "Official main-paper PDF bibliography",
+          "seed": "candidate-fc48f6ab066b359b",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://openaccess.thecvf.com/content/CVPR2026/papers/Wu_SkySense-VITA_Towards_Universal_In-context_Segmentation_of_Multi-modal_Remote_Sensing_Imagery_CVPR_2026_paper.pdf#page=11",
+          "checkedAt": "2026-12-06T20:25:05+00:00",
+          "edge": "pair-984d07ade628704b172b3bca",
+          "referenceLabel": "52",
+          "basis": "Explicit reference entry, not a related recommendation; target identity and scope require independent review."
         }
       ],
       "keywordGroups": [
@@ -62046,7 +62397,7 @@
       "url": "https://ojs.aaai.org/index.php/AAAI/article/view/38153",
       "venue": "AAAI",
       "year": 2026,
-      "status": "needs-abstract-review",
+      "status": "published",
       "existingPaperId": null,
       "discoveredAt": "2026-12-06T16:26:23.643Z",
       "discoveries": [
@@ -62061,7 +62412,25 @@
       "keywordGroups": [
         "earth-observation"
       ],
-      "track": "AAAI Technical Track on Computer Vision XI"
+      "track": "AAAI Technical Track on Computer Vision XI",
+      "paperId": "paper-248010cb27a7e2",
+      "review": {
+        "checkedAt": "2026-12-06T20:26:05+00:00",
+        "decision": "include",
+        "reason": "Very-high-resolution SAR–optical pretraining uses cross-granularity contrast and meta-modality attention; supervised downstream fine-tuning and internal source inconsistencies retained.",
+        "sources": [
+          "https://ojs.aaai.org/index.php/AAAI/article/view/38153",
+          "https://ojs.aaai.org/index.php/AAAI/article/download/38153/42115"
+        ],
+        "basis": "Official full main-paper text, method figure, experimental tables and selected explicit bibliography references reviewed; independently attributed bilingual long-form guide.",
+        "memberships": [
+          {
+            "file": "pretraining.md",
+            "section": "Multisensor and Domain-General Foundation Models"
+          }
+        ],
+        "paperSha256": "03ea20d4b2e59381382d455eb959287b6c4fc661ff2e250bcb9748dd9bd8ce98"
+      }
     },
     "candidate-86a8a9cf6b33ff8d": {
       "title": "VK-Det: Visual Knowledge Guided Prototype Learning for Open-Vocabulary Aerial Object Detection",
@@ -89529,6 +89898,17 @@
           "paper": "https://ojs.aaai.org/index.php/AAAI/article/view/25221",
           "checkedAt": "2026-12-06T17:53:58.069Z",
           "basis": "Rendered title only. Scope, paper identity and individual track separately reviewed."
+        },
+        {
+          "source": "Official main-paper PDF bibliography",
+          "seed": "candidate-348195845b1b678b",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://openaccess.thecvf.com/content/CVPR2024/papers/Zeng_Unmixing_Diffusion_for_Self-Supervised_Hyperspectral_Image_Denoising_CVPR_2024_paper.pdf#page=9",
+          "checkedAt": "2026-12-06T20:25:05+00:00",
+          "edge": "pair-6ce94572b8f2a2705e9346d2",
+          "referenceLabel": "30",
+          "basis": "Explicit reference entry, not a related recommendation; target identity and scope require independent review."
         }
       ],
       "keywordGroups": [
@@ -97302,7 +97682,307 @@
       "keywordGroups": [
         "geographic-reasoning"
       ]
+    },
+    "candidate-cc43997c4f389f2f": {
+      "title": "Diffusion model with disentangled modulations for sharpening multispectral and hyperspectral images",
+      "url": "https://openaccess.thecvf.com/content/CVPR2025/papers/Xiao_Hyperspectral_Pansharpening_via_Diffusion_Models_with_Iteratively_Zero-Shot_Guidance_CVPR_2025_paper.pdf#page=9",
+      "venue": "Reference citation; venue unverified",
+      "year": 2024,
+      "status": "needs-abstract-review",
+      "existingPaperId": null,
+      "discoveredAt": "2026-12-06T20:25:05+00:00",
+      "discoveries": [
+        {
+          "source": "Official main-paper PDF bibliography",
+          "seed": "candidate-0f2bed39fd4c580d",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://openaccess.thecvf.com/content/CVPR2025/papers/Xiao_Hyperspectral_Pansharpening_via_Diffusion_Models_with_Iteratively_Zero-Shot_Guidance_CVPR_2025_paper.pdf#page=9",
+          "checkedAt": "2026-12-06T20:25:05+00:00",
+          "edge": "pair-895749982ea80b6cab4255fa",
+          "referenceLabel": "5",
+          "basis": "Explicit reference entry, not a related recommendation; target identity and scope require independent review."
+        }
+      ],
+      "keywordGroups": [
+        "earth-observation"
+      ]
+    },
+    "candidate-333ce26caf0d64d5": {
+      "title": "Two spectral-spatial implicit neural representations for arbitrary-resolution hyperspectral pansharpening",
+      "url": "https://openaccess.thecvf.com/content/CVPR2025/papers/Xiao_Hyperspectral_Pansharpening_via_Diffusion_Models_with_Iteratively_Zero-Shot_Guidance_CVPR_2025_paper.pdf#page=9",
+      "venue": "Reference citation; venue unverified",
+      "year": 2024,
+      "status": "needs-abstract-review",
+      "existingPaperId": null,
+      "discoveredAt": "2026-12-06T20:25:05+00:00",
+      "discoveries": [
+        {
+          "source": "Official main-paper PDF bibliography",
+          "seed": "candidate-0f2bed39fd4c580d",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://openaccess.thecvf.com/content/CVPR2025/papers/Xiao_Hyperspectral_Pansharpening_via_Diffusion_Models_with_Iteratively_Zero-Shot_Guidance_CVPR_2025_paper.pdf#page=9",
+          "checkedAt": "2026-12-06T20:25:05+00:00",
+          "edge": "pair-df928b41fe4a2a4936d08d4f",
+          "referenceLabel": "18",
+          "basis": "Explicit reference entry, not a related recommendation; target identity and scope require independent review."
+        }
+      ],
+      "keywordGroups": [
+        "earth-observation"
+      ]
+    },
+    "candidate-2157d1cb68f3801b": {
+      "title": "Unsupervised hyperspectral pansharpening via low-rank diffusion model",
+      "url": "https://openaccess.thecvf.com/content/CVPR2025/papers/Xiao_Hyperspectral_Pansharpening_via_Diffusion_Models_with_Iteratively_Zero-Shot_Guidance_CVPR_2025_paper.pdf#page=9",
+      "venue": "Reference citation; venue unverified",
+      "year": 2024,
+      "status": "needs-abstract-review",
+      "existingPaperId": null,
+      "discoveredAt": "2026-12-06T20:25:05+00:00",
+      "discoveries": [
+        {
+          "source": "Official main-paper PDF bibliography",
+          "seed": "candidate-0f2bed39fd4c580d",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://openaccess.thecvf.com/content/CVPR2025/papers/Xiao_Hyperspectral_Pansharpening_via_Diffusion_Models_with_Iteratively_Zero-Shot_Guidance_CVPR_2025_paper.pdf#page=9",
+          "checkedAt": "2026-12-06T20:25:05+00:00",
+          "edge": "pair-fb6398a5edb29845db9aefb4",
+          "referenceLabel": "30",
+          "basis": "Explicit reference entry, not a related recommendation; target identity and scope require independent review."
+        }
+      ],
+      "keywordGroups": [
+        "earth-observation"
+      ]
+    },
+    "candidate-ceb3bcf980362686": {
+      "title": "DDPM-CD: Remote sensing change detection using denoising diffusion probabilistic models",
+      "url": "https://openaccess.thecvf.com/content/CVPR2024/papers/Zeng_Unmixing_Diffusion_for_Self-Supervised_Hyperspectral_Image_Denoising_CVPR_2024_paper.pdf#page=9",
+      "venue": "Reference citation; venue unverified",
+      "year": 2022,
+      "status": "needs-abstract-review",
+      "existingPaperId": null,
+      "discoveredAt": "2026-12-06T20:25:05+00:00",
+      "discoveries": [
+        {
+          "source": "Official main-paper PDF bibliography",
+          "seed": "candidate-348195845b1b678b",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://openaccess.thecvf.com/content/CVPR2024/papers/Zeng_Unmixing_Diffusion_for_Self-Supervised_Hyperspectral_Image_Denoising_CVPR_2024_paper.pdf#page=9",
+          "checkedAt": "2026-12-06T20:25:05+00:00",
+          "edge": "pair-7c79ef4a67145ed34bebd38e",
+          "referenceLabel": "1",
+          "basis": "Explicit reference entry, not a related recommendation; target identity and scope require independent review."
+        }
+      ],
+      "keywordGroups": [
+        "earth-observation"
+      ]
+    },
+    "candidate-e7d0c56bf50614d1": {
+      "title": "Transformer-based regression network for pansharpening remote sensing images",
+      "url": "https://openaccess.thecvf.com/content/CVPR2024/papers/Zeng_Unmixing_Diffusion_for_Self-Supervised_Hyperspectral_Image_Denoising_CVPR_2024_paper.pdf#page=10",
+      "venue": "Reference citation; venue unverified",
+      "year": 2022,
+      "status": "needs-abstract-review",
+      "existingPaperId": null,
+      "discoveredAt": "2026-12-06T20:25:05+00:00",
+      "discoveries": [
+        {
+          "source": "Official main-paper PDF bibliography",
+          "seed": "candidate-348195845b1b678b",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://openaccess.thecvf.com/content/CVPR2024/papers/Zeng_Unmixing_Diffusion_for_Self-Supervised_Hyperspectral_Image_Denoising_CVPR_2024_paper.pdf#page=10",
+          "checkedAt": "2026-12-06T20:25:05+00:00",
+          "edge": "pair-ca3b3b8ba9919d08fdc7cab3",
+          "referenceLabel": "47",
+          "basis": "Explicit reference entry, not a related recommendation; target identity and scope require independent review."
+        }
+      ],
+      "keywordGroups": [
+        "earth-observation"
+      ]
+    },
+    "candidate-635b3da8c16649be": {
+      "title": "Degradation-noise-aware deep unfolding transformer for hyperspectral image denoising",
+      "url": "https://openaccess.thecvf.com/content/CVPR2024/papers/Zeng_Unmixing_Diffusion_for_Self-Supervised_Hyperspectral_Image_Denoising_CVPR_2024_paper.pdf#page=10",
+      "venue": "Reference citation; venue unverified",
+      "year": 2023,
+      "status": "needs-abstract-review",
+      "existingPaperId": null,
+      "discoveredAt": "2026-12-06T20:25:05+00:00",
+      "discoveries": [
+        {
+          "source": "Official main-paper PDF bibliography",
+          "seed": "candidate-348195845b1b678b",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://openaccess.thecvf.com/content/CVPR2024/papers/Zeng_Unmixing_Diffusion_for_Self-Supervised_Hyperspectral_Image_Denoising_CVPR_2024_paper.pdf#page=10",
+          "checkedAt": "2026-12-06T20:25:05+00:00",
+          "edge": "pair-6130d0aedd1ef3f1304f4ca1",
+          "referenceLabel": "62",
+          "basis": "Explicit reference entry, not a related recommendation; target identity and scope require independent review."
+        }
+      ],
+      "keywordGroups": [
+        "earth-observation"
+      ]
+    },
+    "candidate-acbd1ef1a0a60b1d": {
+      "title": "Disasterm3: A remote sensing vision-language dataset for disaster damage assessment and response",
+      "url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Wu_SkySense-VITA_Towards_Universal_In-context_Segmentation_of_Multi-modal_Remote_Sensing_Imagery_CVPR_2026_paper.pdf#page=11",
+      "venue": "Reference citation; venue unverified",
+      "year": 2025,
+      "status": "already-in-library",
+      "existingPaperId": "arxiv-2505.21089",
+      "discoveredAt": "2026-12-06T20:25:05+00:00",
+      "discoveries": [
+        {
+          "source": "Official main-paper PDF bibliography",
+          "seed": "candidate-fc48f6ab066b359b",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://openaccess.thecvf.com/content/CVPR2026/papers/Wu_SkySense-VITA_Towards_Universal_In-context_Segmentation_of_Multi-modal_Remote_Sensing_Imagery_CVPR_2026_paper.pdf#page=11",
+          "checkedAt": "2026-12-06T20:25:05+00:00",
+          "edge": "pair-3a3daf5868c90e067fc7c7dd",
+          "referenceLabel": "47",
+          "basis": "Explicit reference entry, not a related recommendation; target identity and scope require independent review."
+        }
+      ],
+      "keywordGroups": [
+        "earth-observation"
+      ]
+    },
+    "candidate-fd68576b12dab91d": {
+      "title": "Remotesam: Towards segment anything for earth observation",
+      "url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Wu_SkySense-VITA_Towards_Universal_In-context_Segmentation_of_Multi-modal_Remote_Sensing_Imagery_CVPR_2026_paper.pdf#page=11",
+      "venue": "Reference citation; venue unverified",
+      "year": 2025,
+      "status": "already-in-library",
+      "existingPaperId": "arxiv-2505.18022",
+      "discoveredAt": "2026-12-06T20:25:05+00:00",
+      "discoveries": [
+        {
+          "source": "Official main-paper PDF bibliography",
+          "seed": "candidate-fc48f6ab066b359b",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://openaccess.thecvf.com/content/CVPR2026/papers/Wu_SkySense-VITA_Towards_Universal_In-context_Segmentation_of_Multi-modal_Remote_Sensing_Imagery_CVPR_2026_paper.pdf#page=11",
+          "checkedAt": "2026-12-06T20:25:05+00:00",
+          "edge": "pair-68cec9fc1532f2eb54f1d41f",
+          "referenceLabel": "56",
+          "basis": "Explicit reference entry, not a related recommendation; target identity and scope require independent review."
+        }
+      ],
+      "keywordGroups": [
+        "earth-observation"
+      ]
+    },
+    "candidate-04edb43db4ee5d0b": {
+      "title": "AnySat: an Earth observation model for any resolutions, scales, and modalities",
+      "url": "https://ojs.aaai.org/index.php/AAAI/article/download/38153/42115#page=8",
+      "venue": "Reference citation; venue unverified",
+      "year": 2024,
+      "status": "already-in-library",
+      "existingPaperId": "arxiv-2412.14123",
+      "discoveredAt": "2026-12-06T20:25:05+00:00",
+      "discoveries": [
+        {
+          "source": "Official main-paper PDF bibliography",
+          "seed": "candidate-248010cb27a7e20c",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://ojs.aaai.org/index.php/AAAI/article/download/38153/42115#page=8",
+          "checkedAt": "2026-12-06T20:25:05+00:00",
+          "edge": "pair-c3ff0363b650aa3cdb2ca746",
+          "referenceLabel": "Astruc et al. 2024",
+          "basis": "Explicit reference entry, not a related recommendation; target identity and scope require independent review."
+        }
+      ],
+      "keywordGroups": [
+        "earth-observation"
+      ]
+    },
+    "candidate-caf61616120ae209": {
+      "title": "Seamo: A multi-seasonal and multimodal remote sensing foundation model",
+      "url": "https://ojs.aaai.org/index.php/AAAI/article/download/38153/42115#page=8",
+      "venue": "Reference citation; venue unverified",
+      "year": 2024,
+      "status": "needs-abstract-review",
+      "existingPaperId": null,
+      "discoveredAt": "2026-12-06T20:25:05+00:00",
+      "discoveries": [
+        {
+          "source": "Official main-paper PDF bibliography",
+          "seed": "candidate-248010cb27a7e20c",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://ojs.aaai.org/index.php/AAAI/article/download/38153/42115#page=8",
+          "checkedAt": "2026-12-06T20:25:05+00:00",
+          "edge": "pair-362efe66bd9bd91586fc2b90",
+          "referenceLabel": "Li et al. 2024a",
+          "basis": "Explicit reference entry, not a related recommendation; target identity and scope require independent review."
+        }
+      ],
+      "keywordGroups": [
+        "earth-observation"
+      ]
+    },
+    "candidate-f08828cf0dc6f2a6": {
+      "title": "Fleximo: A flexible remote sensing foundation model",
+      "url": "https://ojs.aaai.org/index.php/AAAI/article/download/38153/42115#page=8",
+      "venue": "Reference citation; venue unverified",
+      "year": 2025,
+      "status": "already-in-library",
+      "existingPaperId": "arxiv-2503.23844",
+      "discoveredAt": "2026-12-06T20:25:05+00:00",
+      "discoveries": [
+        {
+          "source": "Official main-paper PDF bibliography",
+          "seed": "candidate-248010cb27a7e20c",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://ojs.aaai.org/index.php/AAAI/article/download/38153/42115#page=8",
+          "checkedAt": "2026-12-06T20:25:05+00:00",
+          "edge": "pair-0ecac2a296fedfa9c080ad8c",
+          "referenceLabel": "Li et al. 2025",
+          "basis": "Explicit reference entry, not a related recommendation; target identity and scope require independent review."
+        }
+      ],
+      "keywordGroups": [
+        "earth-observation"
+      ]
+    },
+    "candidate-85fa8f388e7d74fa": {
+      "title": "Prithvi-eo-2.0: A versatile multi-temporal foundation model for earth observation applications",
+      "url": "https://ojs.aaai.org/index.php/AAAI/article/download/38153/42115#page=9",
+      "venue": "Reference citation; venue unverified",
+      "year": 2024,
+      "status": "already-in-library",
+      "existingPaperId": "arxiv-2412.02732",
+      "discoveredAt": "2026-12-06T20:25:05+00:00",
+      "discoveries": [
+        {
+          "source": "Official main-paper PDF bibliography",
+          "seed": "candidate-248010cb27a7e20c",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://ojs.aaai.org/index.php/AAAI/article/download/38153/42115#page=9",
+          "checkedAt": "2026-12-06T20:25:05+00:00",
+          "edge": "pair-68b79d9e35d09b34f5bf784e",
+          "referenceLabel": "Szwarcman et al. 2024",
+          "basis": "Explicit reference entry, not a related recommendation; target identity and scope require independent review."
+        }
+      ],
+      "keywordGroups": [
+        "earth-observation"
+      ]
     }
   },
-  "updatedAt": "2026-12-06T20:01:45+00:00"
+  "updatedAt": "2026-12-06T20:26:05+00:00"
 }

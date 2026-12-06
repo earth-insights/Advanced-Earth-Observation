@@ -1,70 +1,52 @@
 {
   "updatedAt": "2026-12-06",
-  "batch": "conference-backfill-aerial-3d-multimodal-detection-and-earth-systems",
+  "batch": "conference-backfill-multimodal-in-context-and-spectral-generation",
   "addedPaperIds": [
-    "arxiv-2304.09704",
-    "arxiv-2403.11812",
-    "arxiv-2404.04823",
-    "arxiv-2501.09054",
-    "arxiv-2409.05975",
-    "arxiv-2210.12538",
-    "arxiv-2302.10364",
-    "arxiv-2603.01758",
-    "arxiv-2606.10194",
-    "arxiv-2607.01370",
-    "arxiv-2609.19911",
-    "arxiv-2205.02031",
-    "arxiv-2205.12219",
-    "arxiv-2211.14651",
-    "arxiv-2303.11851"
+    "paper-0f2bed39fd4c58",
+    "paper-348195845b1b67",
+    "paper-fc48f6ab066b35",
+    "paper-248010cb27a7e2",
+    "paper-2b6bd2281a3af1"
   ],
   "papers": [
     {
-      "id": "arxiv-2609.19911",
-      "label": "Urban 3D grounding",
+      "id": "paper-fc48f6ab066b35",
+      "label": "Multimodal in-context segmentation",
       "reason": {
-        "en": "Structured tools and topology guide open-vocabulary grounding in city-scale point clouds.",
-        "zh": "通过结构化工具与拓扑关系，在城市尺度点云中进行 open-vocabulary grounding。"
+        "en": "Optical/SAR segmentation connects visual, text and fused prompts through decoupled prediction.",
+        "zh": "通过解耦预测，支持 optical/SAR 的 visual、text 与 fused prompt 分割。"
       }
     },
     {
-      "id": "arxiv-2607.01370",
-      "label": "Lane-level map generation",
+      "id": "paper-248010cb27a7e2",
+      "label": "Very-high-resolution pretraining",
       "reason": {
-        "en": "Aerial-conditioned diffusion generates lane geometry and graph connectivity.",
-        "zh": "以航拍图像为条件，通过 diffusion 生成车道几何与图连接关系。"
+        "en": "Cross-granularity contrast and meta-modality attention connect VHR optical and SAR representations.",
+        "zh": "以 cross-granularity contrast 与 meta-modality attention 学习 VHR optical–SAR 表示。"
       }
     },
     {
-      "id": "arxiv-2603.01758",
-      "label": "Language-pivoted detection",
+      "id": "paper-0f2bed39fd4c58",
+      "label": "Spectrally constrained diffusion",
       "reason": {
-        "en": "Language-pivoted pretraining connects heterogeneous remote-sensing modalities for detection.",
-        "zh": "通过 language-pivoted pretraining，连接异构遥感模态并支持目标检测。"
+        "en": "Test-pair guidance and a neural spectral bridge adapt RGB diffusion to hyperspectral pansharpening.",
+        "zh": "以测试样本引导与神经光谱映射，将 RGB diffusion 接入高光谱 pansharpening。"
       }
     },
     {
-      "id": "arxiv-2501.09054",
-      "label": "Continuous super-resolution",
+      "id": "paper-348195845b1b67",
+      "label": "Diffusion through unmixing",
       "reason": {
-        "en": "Neural operators guide diffusion across continuously varying super-resolution scales.",
-        "zh": "通过 neural operator 引导 diffusion，支持连续变化的超分辨率尺度。"
+        "en": "Abundance-space generation connects a pretrained image prior with self-supervised hyperspectral restoration.",
+        "zh": "通过 abundance-space 生成，将预训练图像先验与 self-supervised 高光谱恢复连接。"
       }
     },
     {
-      "id": "arxiv-2409.05975",
-      "label": "Probabilistic global weather",
+      "id": "paper-2b6bd2281a3af1",
+      "label": "Prototype geometry for dense prediction",
       "reason": {
-        "en": "Conditional diffusion connects global forecasts with sampled uncertainty estimates.",
-        "zh": "通过 conditional diffusion 生成全球天气预报，并以采样估计不确定性。"
-      }
-    },
-    {
-      "id": "arxiv-2606.10194",
-      "label": "Multimodal climate evaluation",
-      "reason": {
-        "en": "Climate-science data connect multimodal evidence with grounded scientific evaluation.",
-        "zh": "以气候科学数据连接多模态证据与有依据的科学问答评估。"
+        "en": "Foreground/background prototype memories organize contrastive learning for overhead-image segmentation.",
+        "zh": "以 foreground/background prototype memories 组织遥感 dense segmentation 的 contrastive learning。"
       }
     }
   ]
