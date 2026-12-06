@@ -22915,6 +22915,298 @@
           "checkedAt": "2026-12-06T23:25:35+00:00"
         }
       ]
+    },
+    "arxiv-2301.13422": {
+      "title": "Anomaly Segmentation for High-Resolution Remote Sensing Images Based on Pixel Descriptors",
+      "arxiv": "2301.13422",
+      "arxivVersion": 2,
+      "year": 2023,
+      "venue": "AAAI",
+      "conferenceName": "AAAI",
+      "authors": [
+        "Jingtao Li",
+        "Xinyu Wang",
+        "Hengwei Zhao",
+        "Shaoyu Wang",
+        "Yanfei Zhong"
+      ],
+      "published": "2023-01-31T05:32:34Z",
+      "publicationDate": "2023-06",
+      "doi": "10.1609/aaai.v37i4.25563",
+      "abstract": "Anomaly segmentation in high spatial resolution (HSR) remote sensing imagery is aimed at segmenting anomaly patterns of the earth deviating from normal patterns, which plays an important role in various Earth vision applications. However, it is a challenging task due to the complex distribution and the irregular shapes of objects, and the lack of abnormal samples. To tackle these problems, an anomaly segmentation model based on pixel descriptors (ASD) is proposed for anomaly segmentation in HSR imagery. Specifically, deep one-class classification is introduced for anomaly segmentation in the feature space with discriminative pixel descriptors. The ASD model incorporates the data argument for generating virtual ab-normal samples, which can force the pixel descriptors to be compact for normal data and meanwhile to be diverse to avoid the model collapse problems when only positive samples participated in the training. In addition, the ASD introduced a multi-level and multi-scale feature extraction strategy for learning the low-level and semantic information to make the pixel descriptors feature-rich. The proposed ASD model was validated using four HSR datasets and compared with the recent state-of-the-art models, showing its potential value in Earth vision applications.",
+      "abstractSource": "arXiv metadata (CC0)",
+      "metadataSource": "https://arxiv.org/abs/2301.13422",
+      "venueSource": "https://ojs.aaai.org/index.php/AAAI/article/view/25563",
+      "authorSource": "https://ojs.aaai.org/index.php/AAAI/article/view/25563",
+      "identityUrls": [
+        "https://ojs.aaai.org/index.php/AAAI/article/view/25563",
+        "https://arxiv.org/abs/2301.13422",
+        "https://www.alphaxiv.org/abs/2301.13422"
+      ],
+      "verifiedAt": "2026-12-06",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2301.13422",
+      "alphaXivVerifiedAt": "2026-12-06",
+      "conferenceTrack": "Technical Track on Data Mining and Knowledge Management",
+      "officialPublicationDate": "2023-06-26",
+      "pages": "4426-4434",
+      "projectLinkProvenance": [
+        {
+          "url": "https://github.com/Jingtao-Li-CVer/ASD",
+          "resolvedUrl": "https://github.com/Jingtao-Li-CVer/ASD",
+          "status": 200,
+          "checkedAt": "2026-12-06T23:48:11+00:00",
+          "sha256": "2d02c94a22d2913dcff68d502b432bc0e47c0cb0d30395351751e8e96a183b85",
+          "titleOrPaperMention": true,
+          "source": "Author-linked repository from paper/alphaXiv rendered page; URL existence checked separately."
+        }
+      ]
+    },
+    "arxiv-2111.08900": {
+      "title": "A GNN-RNN Approach for Harnessing Geospatial and Temporal Information: Application to Crop Yield Prediction",
+      "arxiv": "2111.08900",
+      "arxivVersion": 2,
+      "year": 2022,
+      "venue": "AAAI AI for Social Impact",
+      "conferenceName": "AAAI",
+      "authors": [
+        "Joshua Fan",
+        "Junwen Bai",
+        "Zhiyun Li",
+        "Ariel Ortiz-Bobea",
+        "Carla P. Gomes"
+      ],
+      "published": "2021-11-17T04:43:25Z",
+      "publicationDate": "2022-06",
+      "doi": "10.1609/aaai.v36i11.21444",
+      "abstract": "Climate change is posing new challenges to crop-related concerns including food insecurity, supply stability and economic planning. As one of the central challenges, crop yield prediction has become a pressing task in the machine learning field. Despite its importance, the prediction task is exceptionally complicated since crop yields depend on various factors such as weather, land surface, soil quality as well as their interactions. In recent years, machine learning models have been successfully applied in this domain. However, these models either restrict their tasks to a relatively small region, or only study over a single or few years, which makes them hard to generalize spatially and temporally. In this paper, we introduce a novel graph-based recurrent neural network for crop yield prediction, to incorporate both geographical and temporal knowledge in the model, and further boost predictive power. Our method is trained, validated, and tested on over 2000 counties from 41 states in the US mainland, covering years from 1981 to 2019. As far as we know, this is the first machine learning method that embeds geographical knowledge in crop yield prediction and predicts the crop yields at county level nationwide. We also laid a solid foundation for the comparison with other machine learning baselines by applying well-known linear models, tree-based models, deep learning methods and comparing their performance. Experiments show that our proposed method consistently outperforms the existing state-of-the-art methods on various metrics, validating the effectiveness of geospatial and temporal information.",
+      "abstractSource": "arXiv metadata (CC0)",
+      "metadataSource": "https://arxiv.org/abs/2111.08900",
+      "venueSource": "https://ojs.aaai.org/index.php/AAAI/article/view/21444",
+      "authorSource": "https://ojs.aaai.org/index.php/AAAI/article/view/21444",
+      "identityUrls": [
+        "https://ojs.aaai.org/index.php/AAAI/article/view/21444",
+        "https://arxiv.org/abs/2111.08900",
+        "https://www.alphaxiv.org/abs/2111.08900"
+      ],
+      "verifiedAt": "2026-12-06",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2111.08900",
+      "alphaXivVerifiedAt": "2026-12-06",
+      "conferenceTrack": "AI for Social Impact",
+      "officialPublicationDate": "2022-06-28",
+      "pages": "11873-11881",
+      "projectLinkProvenance": [
+        {
+          "url": "https://github.com/JunwenBai/GNN-RNN",
+          "resolvedUrl": "https://github.com/JunwenBai/GNN-RNN",
+          "status": 200,
+          "checkedAt": "2026-12-06T23:48:11+00:00",
+          "sha256": "22a9efbc0262a52503f1d84b0f2be927b9d34374c40fd35ffde2cb24d0ef6cce",
+          "titleOrPaperMention": true,
+          "source": "Author-linked repository from paper/alphaXiv rendered page; URL existence checked separately."
+        }
+      ]
+    },
+    "arxiv-2305.01783": {
+      "title": "Fairness and Representation in Satellite-Based Poverty Maps: Evidence of Urban-Rural Disparities and Their Impacts on Downstream Policy",
+      "arxiv": "2305.01783",
+      "arxivVersion": 1,
+      "year": 2023,
+      "venue": "IJCAI AI for Good",
+      "conferenceName": "IJCAI",
+      "authors": [
+        "Emily Aiken",
+        "Esther Rolf",
+        "Joshua Blumenstock"
+      ],
+      "published": "2023-05-02T21:07:35Z",
+      "publicationDate": "2023",
+      "doi": "10.24963/ijcai.2023/653",
+      "abstract": "Poverty maps derived from satellite imagery are increasingly used to inform high-stakes policy decisions, such as the allocation of humanitarian aid and the distribution of government resources. Such poverty maps are typically constructed by training machine learning algorithms on a relatively modest amount of ``ground truth\" data from surveys, and then predicting poverty levels in areas where imagery exists but surveys do not. Using survey and satellite data from ten countries, this paper investigates disparities in representation, systematic biases in prediction errors, and fairness concerns in satellite-based poverty mapping across urban and rural lines, and shows how these phenomena affect the validity of policies based on predicted maps. Our findings highlight the importance of careful error and bias analysis before using satellite-based poverty maps in real-world policy decisions.",
+      "abstractSource": "arXiv metadata (CC0)",
+      "metadataSource": "https://arxiv.org/abs/2305.01783",
+      "venueSource": "https://ijcai.org/proceedings/2023/653",
+      "authorSource": "https://ijcai.org/proceedings/2023/653",
+      "identityUrls": [
+        "https://ijcai.org/proceedings/2023/653",
+        "https://arxiv.org/abs/2305.01783",
+        "https://www.alphaxiv.org/abs/2305.01783"
+      ],
+      "verifiedAt": "2026-12-06",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2305.01783",
+      "alphaXivVerifiedAt": "2026-12-06",
+      "conferenceTrack": "AI for Good",
+      "officialPublicationDate": "2023",
+      "officialAuthorStrings": [
+        "Aiken, Emily",
+        "Rolf, Esther",
+        "Blumenstock, Joshua"
+      ]
+    },
+    "arxiv-2402.15659": {
+      "title": "DeepLight: Reconstructing High-Resolution Observations of Nighttime Light With Multi-Modal Remote Sensing Data",
+      "arxiv": "2402.15659",
+      "arxivVersion": 3,
+      "year": 2024,
+      "venue": "IJCAI AI for Good",
+      "conferenceName": "IJCAI",
+      "authors": [
+        "Lixian Zhang",
+        "Runmin Dong",
+        "Shuai Yuan",
+        "Jinxiao Zhang",
+        "Mengxuan Chen",
+        "Juepeng Zheng",
+        "Haohuan Fu"
+      ],
+      "published": "2024-02-24T00:25:22Z",
+      "publicationDate": "2024",
+      "doi": "10.24963/ijcai.2024/837",
+      "abstract": "Nighttime light (NTL) remote sensing observation serves as a unique proxy for quantitatively assessing progress toward meeting a series of Sustainable Development Goals (SDGs), such as poverty estimation, urban sustainable development, and carbon emission. However, existing NTL observations often suffer from pervasive degradation and inconsistency, limiting their utility for computing the indicators defined by the SDGs. In this study, we propose a novel approach to reconstruct high-resolution NTL images using multi-modal remote sensing data. To support this research endeavor, we introduce DeepLightMD, a comprehensive dataset comprising data from five heterogeneous sensors, offering fine spatial resolution and rich spectral information at a national scale. Additionally, we present DeepLightSR, a calibration-aware method for building bridges between spatially heterogeneous modality data in the multi-modality super-resolution. DeepLightSR integrates calibration-aware alignment, an auxiliary-to-main multi-modality fusion, and an auxiliary-embedded refinement to effectively address spatial heterogeneity, fuse diversely representative features, and enhance performance in $8\\times$ super-resolution (SR) tasks. Extensive experiments demonstrate the superiority of DeepLightSR over 8 competing methods, as evidenced by improvements in PSNR (2.01 dB $ \\sim $ 13.25 dB) and PIQE (0.49 $ \\sim $ 9.32). Our findings underscore the practical significance of our proposed dataset and model in reconstructing high-resolution NTL data, supporting efficiently and quantitatively assessing the SDG progress.",
+      "abstractSource": "arXiv metadata (CC0)",
+      "metadataSource": "https://arxiv.org/abs/2402.15659",
+      "venueSource": "https://ijcai.org/proceedings/2024/837",
+      "authorSource": "https://ijcai.org/proceedings/2024/837",
+      "identityUrls": [
+        "https://ijcai.org/proceedings/2024/837",
+        "https://arxiv.org/abs/2402.15659",
+        "https://www.alphaxiv.org/abs/2402.15659"
+      ],
+      "verifiedAt": "2026-12-06",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2402.15659",
+      "alphaXivVerifiedAt": "2026-12-06",
+      "conferenceTrack": "AI for Good",
+      "officialPublicationDate": "2024",
+      "officialAuthorStrings": [
+        "Zhang, Lixian",
+        "Dong, Runmin",
+        "Yuan, Shuai",
+        "Zhang, Jinxiao",
+        "Chen, Mengxuan",
+        "Zheng, Juepeng",
+        "Fu, Haohuan"
+      ]
+    },
+    "arxiv-2403.05521": {
+      "title": "Probabilistic Image-Driven Traffic Modeling via Remote Sensing",
+      "arxiv": "2403.05521",
+      "arxivVersion": 2,
+      "year": 2024,
+      "venue": "ECCV",
+      "conferenceName": "ECCV",
+      "authors": [
+        "Scott Workman",
+        "Armin Hadzic"
+      ],
+      "published": "2024-03-08T18:43:28Z",
+      "publicationDate": "2024",
+      "doi": "10.1007/978-3-031-73027-6_25",
+      "abstract": "This work addresses the task of modeling spatiotemporal traffic patterns directly from overhead imagery, which we refer to as image-driven traffic modeling. We extend this line of work and introduce a multi-modal, multi-task transformer-based segmentation architecture that can be used to create dense city-scale traffic models. Our approach includes a geo-temporal positional encoding module for integrating geo-temporal context and a probabilistic objective function for estimating traffic speeds that naturally models temporal variations. We evaluate our method extensively using the Dynamic Traffic Speeds (DTS) benchmark dataset and significantly improve the state-of-the-art. Finally, we introduce the DTS++ dataset to support mobility-related location adaptation experiments.",
+      "abstractSource": "arXiv metadata (CC0)",
+      "metadataSource": "https://arxiv.org/abs/2403.05521",
+      "venueSource": "https://www.ecva.net/papers/eccv_2024/papers_ECCV/html/7781_ECCV_2024_paper.php",
+      "authorSource": "https://www.ecva.net/papers/eccv_2024/papers_ECCV/html/7781_ECCV_2024_paper.php",
+      "identityUrls": [
+        "https://www.ecva.net/papers/eccv_2024/papers_ECCV/html/7781_ECCV_2024_paper.php",
+        "https://arxiv.org/abs/2403.05521",
+        "https://www.alphaxiv.org/abs/2403.05521"
+      ],
+      "verifiedAt": "2026-12-06",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2403.05521",
+      "alphaXivVerifiedAt": "2026-12-06",
+      "conferenceTrack": "Main conference",
+      "officialPublicationDate": "2024"
+    },
+    "arxiv-2308.15081": {
+      "title": "Class Prior-Free Positive-Unlabeled Learning with Taylor Variational Loss for Hyperspectral Remote Sensing Imagery",
+      "arxiv": "2308.15081",
+      "arxivVersion": 1,
+      "year": 2023,
+      "venue": "ICCV",
+      "conferenceName": "ICCV",
+      "authors": [
+        "Hengwei Zhao",
+        "Xinyu Wang",
+        "Jingtao Li",
+        "Yanfei Zhong"
+      ],
+      "published": "2023-08-29T07:29:30Z",
+      "publicationDate": "2023",
+      "doi": "10.1109/ICCV51070.2023.01543",
+      "abstract": "Positive-unlabeled learning (PU learning) in hyperspectral remote sensing imagery (HSI) is aimed at learning a binary classifier from positive and unlabeled data, which has broad prospects in various earth vision applications. However, when PU learning meets limited labeled HSI, the unlabeled data may dominate the optimization process, which makes the neural networks overfit the unlabeled data. In this paper, a Taylor variational loss is proposed for HSI PU learning, which reduces the weight of the gradient of the unlabeled data by Taylor series expansion to enable the network to find a balance between overfitting and underfitting. In addition, the self-calibrated optimization strategy is designed to stabilize the training process. Experiments on 7 benchmark datasets (21 tasks in total) validate the effectiveness of the proposed method. Code is at: https://github.com/Hengwei-Zhao96/T-HOneCls.",
+      "abstractSource": "arXiv metadata (CC0)",
+      "metadataSource": "https://arxiv.org/abs/2308.15081",
+      "venueSource": "https://openaccess.thecvf.com/content/ICCV2023/html/Zhao_Class_Prior-Free_Positive-Unlabeled_Learning_with_Taylor_Variational_Loss_for_Hyperspectral_ICCV_2023_paper.html",
+      "authorSource": "https://openaccess.thecvf.com/content/ICCV2023/html/Zhao_Class_Prior-Free_Positive-Unlabeled_Learning_with_Taylor_Variational_Loss_for_Hyperspectral_ICCV_2023_paper.html",
+      "identityUrls": [
+        "https://openaccess.thecvf.com/content/ICCV2023/html/Zhao_Class_Prior-Free_Positive-Unlabeled_Learning_with_Taylor_Variational_Loss_for_Hyperspectral_ICCV_2023_paper.html",
+        "https://arxiv.org/abs/2308.15081",
+        "https://www.alphaxiv.org/abs/2308.15081"
+      ],
+      "verifiedAt": "2026-12-06",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2308.15081",
+      "alphaXivVerifiedAt": "2026-12-06",
+      "officialPublicationDate": "2023",
+      "officialAuthorStrings": [
+        "Zhao, Hengwei",
+        "Wang, Xinyu",
+        "Li, Jingtao",
+        "Zhong, Yanfei"
+      ],
+      "projectLinkProvenance": [
+        {
+          "url": "https://github.com/Hengwei-Zhao96/T-HOneCls",
+          "resolvedUrl": "https://github.com/Hengwei-Zhao96/T-HOneCls",
+          "status": 200,
+          "checkedAt": "2026-12-06T23:48:11+00:00",
+          "sha256": "878322ebdc0a14964c350d4561e36a9148cafda1a9fffac0152423a4d5c67eb7",
+          "titleOrPaperMention": true,
+          "source": "Author-linked repository from paper/alphaXiv rendered page; URL existence checked separately."
+        }
+      ]
+    },
+    "arxiv-2204.04752": {
+      "title": "Beyond Cross-View Image Retrieval: Highly Accurate Vehicle Localization Using Satellite Image",
+      "arxiv": "2204.04752",
+      "arxivVersion": 2,
+      "year": 2022,
+      "venue": "CVPR",
+      "conferenceName": "CVPR",
+      "authors": [
+        "Yujiao Shi",
+        "Hongdong Li"
+      ],
+      "published": "2022-04-10T19:16:58Z",
+      "publicationDate": "2022",
+      "doi": "",
+      "abstract": "This paper addresses the problem of vehicle-mounted camera localization by matching a ground-level image with an overhead-view satellite map. Existing methods often treat this problem as cross-view image retrieval, and use learned deep features to match the ground-level query image to a partition (eg, a small patch) of the satellite map. By these methods, the localization accuracy is limited by the partitioning density of the satellite map (often in the order of tens meters). Departing from the conventional wisdom of image retrieval, this paper presents a novel solution that can achieve highly-accurate localization. The key idea is to formulate the task as pose estimation and solve it by neural-net based optimization. Specifically, we design a two-branch {CNN} to extract robust features from the ground and satellite images, respectively. To bridge the vast cross-view domain gap, we resort to a Geometry Projection module that projects features from the satellite map to the ground-view, based on a relative camera pose. Aiming to minimize the differences between the projected features and the observed features, we employ a differentiable Levenberg-Marquardt ({LM}) module to search for the optimal camera pose iteratively. The entire pipeline is differentiable and runs end-to-end. Extensive experiments on standard autonomous vehicle localization datasets have confirmed the superiority of the proposed method. Notably, e.g., starting from a coarse estimate of camera location within a wide region of 40m x 40m, with an 80% likelihood our method quickly reduces the lateral location error to be within 5m on a new KITTI cross-view dataset.",
+      "abstractSource": "arXiv metadata (CC0)",
+      "metadataSource": "https://arxiv.org/abs/2204.04752",
+      "venueSource": "https://openaccess.thecvf.com/content/CVPR2022/html/Shi_Beyond_Cross-View_Image_Retrieval_Highly_Accurate_Vehicle_Localization_Using_Satellite_CVPR_2022_paper.html",
+      "authorSource": "https://openaccess.thecvf.com/content/CVPR2022/html/Shi_Beyond_Cross-View_Image_Retrieval_Highly_Accurate_Vehicle_Localization_Using_Satellite_CVPR_2022_paper.html",
+      "identityUrls": [
+        "https://openaccess.thecvf.com/content/CVPR2022/html/Shi_Beyond_Cross-View_Image_Retrieval_Highly_Accurate_Vehicle_Localization_Using_Satellite_CVPR_2022_paper.html",
+        "https://arxiv.org/abs/2204.04752",
+        "https://www.alphaxiv.org/abs/2204.04752"
+      ],
+      "verifiedAt": "2026-12-06",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2204.04752",
+      "alphaXivVerifiedAt": "2026-12-06",
+      "officialPublicationDate": "2022",
+      "officialAuthorStrings": [
+        "Shi, Yujiao",
+        "Li, Hongdong"
+      ],
+      "projectLinkProvenance": [
+        {
+          "url": "https://github.com/shiyujiao/HighlyAccurate",
+          "resolvedUrl": "https://github.com/YujiaoShi/HighlyAccurate",
+          "status": 200,
+          "checkedAt": "2026-12-06T23:48:11+00:00",
+          "sha256": "bcddb7aee3246d472ccbe089c1671f7fe50ff0cc95001fa2feaca3a969a19477",
+          "titleOrPaperMention": true,
+          "source": "Author-linked repository from paper/alphaXiv rendered page; URL existence checked separately."
+        }
+      ]
     }
   }
 }

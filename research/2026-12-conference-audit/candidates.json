@@ -577,6 +577,16 @@
           "paper": "https://openaccess.thecvf.com/content/CVPR2022/html/Workman_Revisiting_NearRemote_Sensing_With_Geospatial_Attention_CVPR_2022_paper.html",
           "checkedAt": "2026-12-06T15:34:21+00:00",
           "basis": "title-screen"
+        },
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-2fb73b6ec95df559",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2403.05521v2#bib.bib48",
+          "checkedAt": "2026-12-06T23:44:02+00:00",
+          "edge": "pair-7bb781752b7a77abd1f2c4ca",
+          "basis": "Explicit bibliography title; not a related-paper recommendation."
         }
       ],
       "keywordGroups": [
@@ -1866,7 +1876,7 @@
       "url": "https://openaccess.thecvf.com/content/CVPR2022/html/Shi_Beyond_Cross-View_Image_Retrieval_Highly_Accurate_Vehicle_Localization_Using_Satellite_CVPR_2022_paper.html",
       "venue": "CVPR",
       "year": 2022,
-      "status": "needs-abstract-review",
+      "status": "published",
       "existingPaperId": null,
       "discoveredAt": "2026-12-06T15:34:21+00:00",
       "discoveries": [
@@ -1923,7 +1933,25 @@
         "earth-observation",
         "geographic-reasoning"
       ],
-      "possibleExistingMatches": []
+      "possibleExistingMatches": [],
+      "paperId": "arxiv-2204.04752",
+      "arxiv": "2204.04752",
+      "review": {
+        "checkedAt": "2026-12-06T23:56:22+00:00",
+        "decision": "include",
+        "reason": "Geometry-aware cross-view pose refinement goes beyond retrieval, estimating fine 3-DoF pose inside a coarse candidate region; not global prior-free localization.",
+        "sources": [
+          "https://openaccess.thecvf.com/content/CVPR2022/html/Shi_Beyond_Cross-View_Image_Retrieval_Highly_Accurate_Vehicle_Localization_Using_Satellite_CVPR_2022_paper.html",
+          "https://arxiv.org/abs/2204.04752"
+        ],
+        "basis": "Official proceedings identity, ordered authors, date and track; verified arXiv identity and non-withdrawal; substantive method or evaluation contribution; full alphaXiv EN/ZH bodies. Bibliography parsing is separately audited.",
+        "memberships": [
+          {
+            "file": "geo-localization.md",
+            "section": "Geometry-Guided and Weakly Supervised Localization"
+          }
+        ]
+      }
     },
     "candidate-fbbcae968a058458": {
       "title": "RGB-Multispectral Matching: Dataset, Learning Methodology, Evaluation",
@@ -11960,7 +11988,7 @@
       "url": "https://openaccess.thecvf.com/content/ICCV2023/html/Zhao_Class_Prior-Free_Positive-Unlabeled_Learning_with_Taylor_Variational_Loss_for_Hyperspectral_ICCV_2023_paper.html",
       "venue": "ICCV",
       "year": 2023,
-      "status": "needs-abstract-review",
+      "status": "published",
       "existingPaperId": null,
       "discoveredAt": "2026-12-06T15:35:29+00:00",
       "discoveries": [
@@ -11976,7 +12004,25 @@
       "keywordGroups": [
         "earth-observation"
       ],
-      "possibleExistingMatches": []
+      "possibleExistingMatches": [],
+      "paperId": "arxiv-2308.15081",
+      "arxiv": "2308.15081",
+      "review": {
+        "checkedAt": "2026-12-06T23:56:22+00:00",
+        "decision": "include",
+        "reason": "Taylor variational loss and self-calibrated optimization balance positive and unlabeled gradients without a class-prior estimate across hyperspectral binary-learning tasks.",
+        "sources": [
+          "https://openaccess.thecvf.com/content/ICCV2023/html/Zhao_Class_Prior-Free_Positive-Unlabeled_Learning_with_Taylor_Variational_Loss_for_Hyperspectral_ICCV_2023_paper.html",
+          "https://arxiv.org/abs/2308.15081"
+        ],
+        "basis": "Official proceedings identity, ordered authors, date and track; verified arXiv identity and non-withdrawal; substantive method or evaluation contribution; full alphaXiv EN/ZH bodies. Bibliography parsing is separately audited.",
+        "memberships": [
+          {
+            "file": "classification.md",
+            "section": "Positive-Unlabeled and One-Class Learning"
+          }
+        ]
+      }
     },
     "candidate-73859ed930f74224": {
       "title": "Towards Geospatial Foundation Models via Continual Pretraining",
@@ -39610,6 +39656,16 @@
           "checkedAt": "2026-12-06T20:41:45+00:00",
           "edge": "pair-caa24f6a0493904129d7092b",
           "basis": "Explicit bibliography title; not a related-paper recommendation."
+        },
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-490e6ef0f17d847e",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2402.15659v3#bib.bib5",
+          "checkedAt": "2026-12-06T23:42:24+00:00",
+          "edge": "pair-24665b6e5ce922d965e42492",
+          "basis": "Explicit bibliography title; not a related-paper recommendation."
         }
       ],
       "keywordGroups": [
@@ -39671,7 +39727,7 @@
       "track": "Proceedings; individual track requires review",
       "venue": "IJCAI",
       "year": 2023,
-      "status": "needs-abstract-review",
+      "status": "published",
       "existingPaperId": null,
       "discoveredAt": "2026-12-06T15:59:16+00:00",
       "discoveries": [
@@ -39688,7 +39744,29 @@
         "earth-observation",
         "maps-and-cities"
       ],
-      "possibleExistingMatches": []
+      "possibleExistingMatches": [],
+      "paperId": "arxiv-2305.01783",
+      "arxiv": "2305.01783",
+      "review": {
+        "checkedAt": "2026-12-06T23:56:22+00:00",
+        "decision": "include",
+        "reason": "Ten-country satellite poverty-map evaluation exposes subgroup ranking disparities and downstream allocation effects; calibration is evaluated with explicit group-label assumptions.",
+        "sources": [
+          "https://ijcai.org/proceedings/2023/653",
+          "https://arxiv.org/abs/2305.01783"
+        ],
+        "basis": "Official proceedings identity, ordered authors, date and track; verified arXiv identity and non-withdrawal; substantive method or evaluation contribution; full alphaXiv EN/ZH bodies. Bibliography parsing is separately audited.",
+        "memberships": [
+          {
+            "file": "benchmarks.md",
+            "section": "Geographic Knowledge and Bias Evaluation"
+          },
+          {
+            "file": "earth_systems.md",
+            "section": "Spatiotemporal Socioeconomic Inference"
+          }
+        ]
+      }
     },
     "candidate-af29143cdc21fa35": {
       "title": "Confidence-based Self-Corrective Learning: An Application in Height Estimation Using Satellite LiDAR and Imagery",
@@ -40587,7 +40665,7 @@
       "track": "Proceedings; individual track requires review",
       "venue": "IJCAI",
       "year": 2024,
-      "status": "needs-abstract-review",
+      "status": "excluded-editorial-method-threshold",
       "existingPaperId": null,
       "discoveredAt": "2026-12-06T15:59:21+00:00",
       "discoveries": [
@@ -40604,7 +40682,13 @@
         "earth-observation",
         "maps-and-cities"
       ],
-      "possibleExistingMatches": []
+      "possibleExistingMatches": [],
+      "review": {
+        "checkedAt": "2026-12-06T23:48:11+00:00",
+        "decision": "exclude",
+        "source": "https://ijcai.org/proceedings/2024/831",
+        "reason": "Official main text read: pretrained CoANet/DeepGlobe plus image-quality screening, morphology and road-centerline extraction support a valuable poverty-county application, but the paper does not meet this library’s frontier-method threshold. Official IJCAI AI for Good status and actual bibliography remain recorded; exclusion does not remove citation evidence."
+      }
     },
     "candidate-8f8949ffe41537e8": {
       "title": "CGAP: Urban Region Representation Learning with Coarsened Graph Attention Pooling",
@@ -40680,7 +40764,7 @@
       "track": "Proceedings; individual track requires review",
       "venue": "IJCAI",
       "year": 2024,
-      "status": "needs-abstract-review",
+      "status": "published",
       "existingPaperId": null,
       "discoveredAt": "2026-12-06T15:59:21+00:00",
       "discoveries": [
@@ -40696,7 +40780,25 @@
       "keywordGroups": [
         "earth-observation"
       ],
-      "possibleExistingMatches": []
+      "possibleExistingMatches": [],
+      "paperId": "arxiv-2402.15659",
+      "arxiv": "2402.15659",
+      "review": {
+        "checkedAt": "2026-12-06T23:56:22+00:00",
+        "decision": "include",
+        "reason": "Calibration-aware multimodal alignment and fusion reconstruct high-resolution nightlights from heterogeneous sensors; dedicated dataset connects super-resolution with socioeconomic monitoring.",
+        "sources": [
+          "https://ijcai.org/proceedings/2024/837",
+          "https://arxiv.org/abs/2402.15659"
+        ],
+        "basis": "Official proceedings identity, ordered authors, date and track; verified arXiv identity and non-withdrawal; substantive method or evaluation contribution; full alphaXiv EN/ZH bodies. Bibliography parsing is separately audited.",
+        "memberships": [
+          {
+            "file": "low_level.md",
+            "section": "Image Super-Resolution"
+          }
+        ]
+      }
     },
     "candidate-5f30059c0e15ec8c": {
       "title": "A Framework for Centralized Traffic Routing in Urban Areas",
@@ -49719,7 +49821,7 @@
       "track": "Main conference",
       "venue": "ECCV",
       "year": 2024,
-      "status": "needs-abstract-review",
+      "status": "published",
       "existingPaperId": null,
       "discoveredAt": "2026-12-06T16:02:21+00:00",
       "discoveries": [
@@ -49735,7 +49837,25 @@
       "keywordGroups": [
         "earth-observation"
       ],
-      "possibleExistingMatches": []
+      "possibleExistingMatches": [],
+      "paperId": "arxiv-2403.05521",
+      "arxiv": "2403.05521",
+      "review": {
+        "checkedAt": "2026-12-06T23:56:22+00:00",
+        "decision": "include",
+        "reason": "Geotemporal positional conditioning, multi-task transformer segmentation and probabilistic objectives learn traffic-speed distributions from overhead imagery; DTS++ evaluates location adaptation.",
+        "sources": [
+          "https://www.ecva.net/papers/eccv_2024/papers_ECCV/html/7781_ECCV_2024_paper.php",
+          "https://arxiv.org/abs/2403.05521"
+        ],
+        "basis": "Official proceedings identity, ordered authors, date and track; verified arXiv identity and non-withdrawal; substantive method or evaluation contribution; full alphaXiv EN/ZH bodies. Bibliography parsing is separately audited.",
+        "memberships": [
+          {
+            "file": "earth_systems.md",
+            "section": "Image-Driven Urban Traffic Modeling"
+          }
+        ]
+      }
     },
     "candidate-0126152daa3f6b6a": {
       "title": "GAReT: Cross-view Video Geolocalization with Adapters and Auto-Regressive Transformers",
@@ -87993,7 +88113,7 @@
       "url": "https://ojs.aaai.org/index.php/AAAI/article/view/21444",
       "year": 2022,
       "venue": "AAAI",
-      "status": "needs-abstract-review",
+      "status": "published",
       "existingPaperId": null,
       "discoveredAt": "2026-12-06T16:53:11+00:00",
       "discoveries": [
@@ -88022,13 +88142,41 @@
           "checkedAt": "2026-12-06T20:41:32+00:00",
           "edge": "pair-9f3190b6636025d787c558c0",
           "basis": "Explicit bibliography title; not a related-paper recommendation."
+        },
+        {
+          "source": "Official main PDF bibliography",
+          "seed": "candidate-82e00814e55e73c8",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://ojs.aaai.org/index.php/AAAI/article/download/28686/29330#page=8",
+          "checkedAt": "2026-12-06T23:50:34+00:00",
+          "edge": "pair-301bc35be54881e5bc167ff8",
+          "basis": "Actual selected bibliography entry; separate identity/relevance review required."
         }
       ],
       "keywordGroups": [
         "geographic-reasoning"
       ],
       "openalexId": "https://openalex.org/W3213239025",
-      "trackReview": "Multiple sections in official issue; individual article section must be verified before inclusion."
+      "trackReview": "Multiple sections in official issue; individual article section must be verified before inclusion.",
+      "paperId": "arxiv-2111.08900",
+      "arxiv": "2111.08900",
+      "review": {
+        "checkedAt": "2026-12-06T23:56:22+00:00",
+        "decision": "include",
+        "reason": "County-adjacency graph aggregation and recurrent temporal modeling integrate geospatial environmental features for crop-yield prediction under time-based evaluation.",
+        "sources": [
+          "https://ojs.aaai.org/index.php/AAAI/article/view/21444",
+          "https://arxiv.org/abs/2111.08900"
+        ],
+        "basis": "Official proceedings identity, ordered authors, date and track; verified arXiv identity and non-withdrawal; substantive method or evaluation contribution; full alphaXiv EN/ZH bodies. Bibliography parsing is separately audited.",
+        "memberships": [
+          {
+            "file": "agriculture.md",
+            "section": "Multimodal Crop Yield Forecasting"
+          }
+        ]
+      }
     },
     "candidate-aad6ea62e3c62b81": {
       "title": "xView3-SAR: Detecting Dark Fishing Activity Using Synthetic Aperture Radar Imagery",
@@ -93572,6 +93720,16 @@
           "paper": "https://ojs.aaai.org/index.php/AAAI/article/view/30260",
           "checkedAt": "2026-12-06T17:41:17.104Z",
           "basis": "Rendered title only. Scope, paper identity and individual track separately reviewed."
+        },
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-f3b28860c4eb94b1",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2406.11282v1#bib.bib47",
+          "checkedAt": "2026-12-06T23:42:20+00:00",
+          "edge": "pair-2bf9ad39c92eb0be2b4cb0f8",
+          "basis": "Explicit bibliography title; not a related-paper recommendation."
         }
       ],
       "keywordGroups": [
@@ -93678,7 +93836,7 @@
       "url": "https://ojs.aaai.org/index.php/AAAI/article/view/30548",
       "venue": "AAAI",
       "year": 2024,
-      "status": "needs-abstract-review",
+      "status": "excluded-undergraduate-consortium",
       "existingPaperId": null,
       "discoveredAt": "2026-12-06T17:41:22.756Z",
       "discoveries": [
@@ -93694,7 +93852,17 @@
         "earth-observation",
         "maps-and-cities"
       ],
-      "trackReview": "Multiple sections in official issue; individual article section must be verified before inclusion."
+      "trackReview": "Multiple sections in official issue; individual article section must be verified before inclusion.",
+      "review": {
+        "checkedAt": "2026-12-06T23:40:12+00:00",
+        "decision": "exclude-from-main-research-library",
+        "reason": "Official individual section is AAAI Undergraduate Consortium, a two-page 23740–23741 abstract. Not mislabeled as an AAAI main technical research paper.",
+        "source": "https://ojs.aaai.org/index.php/AAAI/article/view/30548",
+        "officialAuthor": "Isaiah Gallardo",
+        "officialDoi": "10.1609/aaai.v38i21.30548",
+        "officialPublished": "2024-03-24",
+        "method": "Rendered official proceedings browser 2."
+      }
     },
     "candidate-cd05e130f888dff1": {
       "title": "LoRA fine-tuning of a spectral foundation model for UAV-based mistletoe detection in urban forests",
@@ -94017,7 +94185,7 @@
       "url": "https://ojs.aaai.org/index.php/AAAI/article/view/25563",
       "venue": "AAAI",
       "year": 2023,
-      "status": "needs-abstract-review",
+      "status": "published",
       "existingPaperId": null,
       "discoveredAt": "2026-12-06T17:54:18.739Z",
       "discoveries": [
@@ -94032,7 +94200,25 @@
       "keywordGroups": [
         "earth-observation"
       ],
-      "trackReview": "Multiple sections in official issue; individual article section must be verified before inclusion."
+      "trackReview": "Multiple sections in official issue; individual article section must be verified before inclusion.",
+      "paperId": "arxiv-2301.13422",
+      "arxiv": "2301.13422",
+      "review": {
+        "checkedAt": "2026-12-06T23:56:22+00:00",
+        "decision": "include",
+        "reason": "Pixel-level one-class descriptors combine normal compactness, virtual-negative diversity and multiscale reconstruction for remote-sensing anomaly segmentation.",
+        "sources": [
+          "https://ojs.aaai.org/index.php/AAAI/article/view/25563",
+          "https://arxiv.org/abs/2301.13422"
+        ],
+        "basis": "Official proceedings identity, ordered authors, date and track; verified arXiv identity and non-withdrawal; substantive method or evaluation contribution; full alphaXiv EN/ZH bodies. Bibliography parsing is separately audited.",
+        "memberships": [
+          {
+            "file": "segmentation.md",
+            "section": "One-Class and Anomaly Segmentation"
+          }
+        ]
+      }
     },
     "candidate-51c8ea2d139b7619": {
       "title": "Human-Instructed Deep Hierarchical Generative Learning for Automated Urban Planning",
@@ -102507,6 +102693,16 @@
           "checkedAt": "2026-12-06T21:21:16+00:00",
           "edge": "pair-bd5364c25f686646788d0ad8",
           "basis": "Explicit bibliography title; not a related-paper recommendation."
+        },
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-1909369b4592eeab",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2204.04752v2#bib.bib45",
+          "checkedAt": "2026-12-06T23:42:34+00:00",
+          "edge": "pair-acf0c0dd00435a6b4f028ffa",
+          "basis": "Explicit bibliography title; not a related-paper recommendation."
         }
       ],
       "keywordGroups": [
@@ -102531,6 +102727,16 @@
           "paper": "https://arxiv.org/html/2211.14651v3#bib.bib36",
           "checkedAt": "2026-12-06T19:49:11+00:00",
           "edge": "2211.14651->bibliography-d83208c3054ceb98",
+          "basis": "Explicit bibliography title; not a related-paper recommendation."
+        },
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-1909369b4592eeab",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2204.04752v2#bib.bib48",
+          "checkedAt": "2026-12-06T23:42:34+00:00",
+          "edge": "pair-2d71c0481e57dba75d37a02c",
           "basis": "Explicit bibliography title; not a related-paper recommendation."
         }
       ],
@@ -104758,6 +104964,16 @@
           "edge": "pair-f4b6de777b031e982fb0d967",
           "referenceLabel": "Roy et al. 2023",
           "basis": "Explicit reference entry; target identity and relevance need independent review."
+        },
+        {
+          "source": "Official main PDF bibliography",
+          "seed": "candidate-bee1a0ce7ff4193d",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://ojs.aaai.org/index.php/AAAI/article/download/29391/30627#page=9",
+          "checkedAt": "2026-12-06T23:50:34+00:00",
+          "edge": "pair-7edf505b9c07e45511931360",
+          "basis": "Actual selected bibliography entry; separate identity/relevance review required."
         }
       ],
       "keywordGroups": [
@@ -110816,7 +111032,667 @@
       "keywordGroups": [
         "earth-systems"
       ]
+    },
+    "candidate-e03671176d081203": {
+      "title": "MAMENet: Modal Alignment and Multi-Scale Feature Enhancement Network for RGB-IR Small Object Detection",
+      "url": "https://ieeexplore.ieee.org/abstract/document/11693063/",
+      "venue": "Scholar result; primary venue unverified",
+      "year": 2026,
+      "status": "needs-abstract-review",
+      "existingPaperId": null,
+      "discoveries": [
+        {
+          "source": "Google Scholar cited-by GUI",
+          "sourceUrl": "https://scholar.google.com/scholar?start=140&hl=en&scisbd=1&as_sdt=2005&sciodt=0,5&cites=11844459546479019649&scipsc=",
+          "seed": "SpectralGPT",
+          "direction": "cited-by",
+          "depth": 1,
+          "paper": "https://ieeexplore.ieee.org/abstract/document/11693063/",
+          "edge": "scholar-edge-2949b3c22caf8b986e814cce",
+          "checkedAt": "2026-12-06T23:40:12+00:00"
+        }
+      ],
+      "discoveredAt": "2026-12-06T23:40:12+00:00"
+    },
+    "candidate-6f7a08cc45790e44": {
+      "title": "SPEAR NeXT Causal Latent Forecasting Across Multiple Horizons for Spectral Temporal Earth Representation Learning",
+      "url": "https://arxiv.org/abs/2609.16871",
+      "venue": "Scholar result; primary venue unverified",
+      "year": 2026,
+      "status": "needs-abstract-review",
+      "existingPaperId": null,
+      "discoveries": [
+        {
+          "source": "Google Scholar cited-by GUI",
+          "sourceUrl": "https://scholar.google.com/scholar?start=140&hl=en&scisbd=1&as_sdt=2005&sciodt=0,5&cites=11844459546479019649&scipsc=",
+          "seed": "SpectralGPT",
+          "direction": "cited-by",
+          "depth": 1,
+          "paper": "https://arxiv.org/abs/2609.16871",
+          "edge": "scholar-edge-1ff45f49f9b318222c59d15d",
+          "checkedAt": "2026-12-06T23:40:12+00:00"
+        }
+      ],
+      "discoveredAt": "2026-12-06T23:40:12+00:00"
+    },
+    "candidate-e975586f38081006": {
+      "title": "MambaMPD: a mamba-driven segmentation framework for marine pollution detection from remote sensing imagery",
+      "url": "https://www.tandfonline.com/doi/abs/10.1080/15481603.2026.2730893",
+      "venue": "Scholar result; primary venue unverified",
+      "year": 2026,
+      "status": "needs-abstract-review",
+      "existingPaperId": null,
+      "discoveries": [
+        {
+          "source": "Google Scholar cited-by GUI",
+          "sourceUrl": "https://scholar.google.com/scholar?start=140&hl=en&scisbd=1&as_sdt=2005&sciodt=0,5&cites=11844459546479019649&scipsc=",
+          "seed": "SpectralGPT",
+          "direction": "cited-by",
+          "depth": 1,
+          "paper": "https://www.tandfonline.com/doi/abs/10.1080/15481603.2026.2730893",
+          "edge": "scholar-edge-37d1f824c1fb2f308be5e4e0",
+          "checkedAt": "2026-12-06T23:40:12+00:00"
+        }
+      ],
+      "discoveredAt": "2026-12-06T23:40:12+00:00"
+    },
+    "candidate-a90c48d2e6aecced": {
+      "title": "LMCAN: A Lightweight Multiscale Contextual Attention Network for Hyperspectral and Multispectral Image Fusion",
+      "url": "https://www.mdpi.com/2072-4292/18/18/3154",
+      "venue": "Scholar result; primary venue unverified",
+      "year": 2026,
+      "status": "needs-abstract-review",
+      "existingPaperId": null,
+      "discoveries": [
+        {
+          "source": "Google Scholar cited-by GUI",
+          "sourceUrl": "https://scholar.google.com/scholar?start=140&hl=en&scisbd=1&as_sdt=2005&sciodt=0,5&cites=11844459546479019649&scipsc=",
+          "seed": "SpectralGPT",
+          "direction": "cited-by",
+          "depth": 1,
+          "paper": "https://www.mdpi.com/2072-4292/18/18/3154",
+          "edge": "scholar-edge-8a6c15ec8bfec9294e5667ab",
+          "checkedAt": "2026-12-06T23:40:12+00:00"
+        }
+      ],
+      "discoveredAt": "2026-12-06T23:40:12+00:00"
+    },
+    "candidate-fc74162d2f3dcf4c": {
+      "title": "PMFNet: Physics-Multidomain Fusion Network with Prototype Decoupling for Moving Infrared Small Target Detection",
+      "url": "https://ieeexplore.ieee.org/abstract/document/11690673/",
+      "venue": "Scholar result; primary venue unverified",
+      "year": 2026,
+      "status": "needs-abstract-review",
+      "existingPaperId": null,
+      "discoveries": [
+        {
+          "source": "Google Scholar cited-by GUI",
+          "sourceUrl": "https://scholar.google.com/scholar?start=140&hl=en&scisbd=1&as_sdt=2005&sciodt=0,5&cites=11844459546479019649&scipsc=",
+          "seed": "SpectralGPT",
+          "direction": "cited-by",
+          "depth": 1,
+          "paper": "https://ieeexplore.ieee.org/abstract/document/11690673/",
+          "edge": "scholar-edge-162435d5ad4f032e07dcf3fb",
+          "checkedAt": "2026-12-06T23:40:12+00:00"
+        }
+      ],
+      "discoveredAt": "2026-12-06T23:40:12+00:00"
+    },
+    "candidate-f4ae2a42af788bed": {
+      "title": "Native Sparse Attention for Optical Remote Sensing Spectral Images",
+      "url": "https://ieeexplore.ieee.org/abstract/document/11690991/",
+      "venue": "Scholar result; primary venue unverified",
+      "year": 2026,
+      "status": "needs-abstract-review",
+      "existingPaperId": null,
+      "discoveries": [
+        {
+          "source": "Google Scholar cited-by GUI",
+          "sourceUrl": "https://scholar.google.com/scholar?start=140&hl=en&scisbd=1&as_sdt=2005&sciodt=0,5&cites=11844459546479019649&scipsc=",
+          "seed": "SpectralGPT",
+          "direction": "cited-by",
+          "depth": 1,
+          "paper": "https://ieeexplore.ieee.org/abstract/document/11690991/",
+          "edge": "scholar-edge-36adc926c1d39173a62506e5",
+          "checkedAt": "2026-12-06T23:40:12+00:00"
+        }
+      ],
+      "discoveredAt": "2026-12-06T23:40:12+00:00"
+    },
+    "candidate-b1e23a031d19d3dd": {
+      "title": "Strengths and Limits of Foundation Models for Land Use Land Cover Classification",
+      "url": "https://link.springer.com/chapter/10.1007/978-3-032-38404-1_54",
+      "venue": "Scholar result; primary venue unverified",
+      "year": 2026,
+      "status": "needs-abstract-review",
+      "existingPaperId": null,
+      "discoveries": [
+        {
+          "source": "Google Scholar cited-by GUI",
+          "sourceUrl": "https://scholar.google.com/scholar?start=140&hl=en&scisbd=1&as_sdt=2005&sciodt=0,5&cites=11844459546479019649&scipsc=",
+          "seed": "SpectralGPT",
+          "direction": "cited-by",
+          "depth": 1,
+          "paper": "https://link.springer.com/chapter/10.1007/978-3-032-38404-1_54",
+          "edge": "scholar-edge-1d7474ecbba8e537fdf494f5",
+          "checkedAt": "2026-12-06T23:40:12+00:00"
+        }
+      ],
+      "discoveredAt": "2026-12-06T23:40:12+00:00"
+    },
+    "candidate-72b09f8e9f37429d": {
+      "title": "Operationalizing a Geospatial Foundation Model: Principles, Framework, Readiness Profile, Failure Modes, and Future Directions",
+      "url": "https://ntrs.nasa.gov/citations/20260008872",
+      "venue": "Scholar result; primary venue unverified",
+      "year": 2026,
+      "status": "needs-abstract-review",
+      "existingPaperId": null,
+      "discoveries": [
+        {
+          "source": "Google Scholar cited-by GUI",
+          "sourceUrl": "https://scholar.google.com/scholar?start=140&hl=en&scisbd=1&as_sdt=2005&sciodt=0,5&cites=11844459546479019649&scipsc=",
+          "seed": "SpectralGPT",
+          "direction": "cited-by",
+          "depth": 1,
+          "paper": "https://ntrs.nasa.gov/citations/20260008872",
+          "edge": "scholar-edge-e666bc6de855cfab3ef45872",
+          "checkedAt": "2026-12-06T23:40:12+00:00"
+        }
+      ],
+      "discoveredAt": "2026-12-06T23:40:12+00:00"
+    },
+    "candidate-b4f9bf577094b1b2": {
+      "title": "Multi-Task Observation Using Satellite Imagery and Kitchen Sinks\n(MOSAIKS) API",
+      "url": "https://arxiv.org/html/2305.01783v1#bib.bib12",
+      "venue": "Reference citation; venue unverified",
+      "year": 2022,
+      "status": "needs-abstract-review",
+      "existingPaperId": null,
+      "discoveredAt": "2026-12-06T23:42:16+00:00",
+      "discoveries": [
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-0d8f50fb41abeff4",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2305.01783v1#bib.bib12",
+          "checkedAt": "2026-12-06T23:42:16+00:00",
+          "edge": "pair-e5a787e2155058a242c37f7e",
+          "basis": "Explicit bibliography title; not a related-paper recommendation."
+        }
+      ],
+      "keywordGroups": [
+        "earth-observation"
+      ]
+    },
+    "candidate-28a82ca435d1e3cb": {
+      "title": "Poverty from space: Using high resolution satellite imagery for\nestimating economic well-being",
+      "url": "https://arxiv.org/html/2305.01783v1#bib.bib15",
+      "venue": "Reference citation; venue unverified",
+      "year": 2022,
+      "status": "needs-abstract-review",
+      "existingPaperId": null,
+      "discoveredAt": "2026-12-06T23:42:16+00:00",
+      "discoveries": [
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-0d8f50fb41abeff4",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2305.01783v1#bib.bib15",
+          "checkedAt": "2026-12-06T23:42:16+00:00",
+          "edge": "pair-51047d32454ede87ab2ebe1a",
+          "basis": "Explicit bibliography title; not a related-paper recommendation."
+        }
+      ],
+      "keywordGroups": [
+        "earth-observation"
+      ]
+    },
+    "candidate-b6337b74b1e3202a": {
+      "title": "Evaluation challenges for geospatial ml",
+      "url": "https://arxiv.org/abs/2303.18087",
+      "venue": "Reference citation; venue unverified",
+      "year": 2023,
+      "status": "needs-abstract-review",
+      "existingPaperId": null,
+      "discoveredAt": "2026-12-06T23:42:16+00:00",
+      "discoveries": [
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-0d8f50fb41abeff4",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2305.01783v1#bib.bib35",
+          "checkedAt": "2026-12-06T23:42:16+00:00",
+          "edge": "pair-4f8a9aabce6ead777f0a59f5",
+          "basis": "Explicit bibliography title; not a related-paper recommendation."
+        }
+      ],
+      "keywordGroups": [
+        "geographic-reasoning"
+      ]
+    },
+    "candidate-8ebbde3c86133577": {
+      "title": "Global high-resolution estimates of the United Nations Human\nDevelopment Index using satellite imagery and machine-learning",
+      "url": "https://arxiv.org/html/2305.01783v1#bib.bib36",
+      "venue": "Reference citation; venue unverified",
+      "year": 2023,
+      "status": "needs-abstract-review",
+      "existingPaperId": null,
+      "discoveredAt": "2026-12-06T23:42:16+00:00",
+      "discoveries": [
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-0d8f50fb41abeff4",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2305.01783v1#bib.bib36",
+          "checkedAt": "2026-12-06T23:42:16+00:00",
+          "edge": "pair-5fc67388b951e10340affd6e",
+          "basis": "Explicit bibliography title; not a related-paper recommendation."
+        }
+      ],
+      "keywordGroups": [
+        "earth-observation"
+      ]
+    },
+    "candidate-17e9411555ea4fab": {
+      "title": "Geographic microtargeting of social assistance with high-resolution\npoverty maps",
+      "url": "https://arxiv.org/html/2305.01783v1#bib.bib37",
+      "venue": "Reference citation; venue unverified",
+      "year": 2022,
+      "status": "needs-abstract-review",
+      "existingPaperId": null,
+      "discoveredAt": "2026-12-06T23:42:16+00:00",
+      "discoveries": [
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-0d8f50fb41abeff4",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2305.01783v1#bib.bib37",
+          "checkedAt": "2026-12-06T23:42:16+00:00",
+          "edge": "pair-c78de23e7fec4a798186bfd1",
+          "basis": "Explicit bibliography title; not a related-paper recommendation."
+        }
+      ],
+      "keywordGroups": [
+        "geographic-reasoning",
+        "maps-and-cities"
+      ]
+    },
+    "candidate-768bc59c5d5b0057": {
+      "title": "Segmenting across places: The need for fair transfer learning with\nsatellite imagery",
+      "url": "https://arxiv.org/html/2305.01783v1#bib.bib42",
+      "venue": "Reference citation; venue unverified",
+      "year": 2022,
+      "status": "needs-abstract-review",
+      "existingPaperId": null,
+      "discoveredAt": "2026-12-06T23:42:16+00:00",
+      "discoveries": [
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-0d8f50fb41abeff4",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2305.01783v1#bib.bib42",
+          "checkedAt": "2026-12-06T23:42:16+00:00",
+          "edge": "pair-462fac483bb419e323326eb4",
+          "basis": "Explicit bibliography title; not a related-paper recommendation."
+        }
+      ],
+      "keywordGroups": [
+        "earth-observation"
+      ]
+    },
+    "candidate-3441a67128059a90": {
+      "title": "Generating community road network from gps trajectories via style transfer",
+      "url": "https://arxiv.org/html/2406.11282v1#bib.bib18",
+      "venue": "Reference citation; venue unverified",
+      "year": 2022,
+      "status": "needs-abstract-review",
+      "existingPaperId": null,
+      "discoveredAt": "2026-12-06T23:42:20+00:00",
+      "discoveries": [
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-f3b28860c4eb94b1",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2406.11282v1#bib.bib18",
+          "checkedAt": "2026-12-06T23:42:20+00:00",
+          "edge": "pair-5412e04794d559edc6cd5aa6",
+          "basis": "Explicit bibliography title; not a related-paper recommendation."
+        }
+      ],
+      "keywordGroups": [
+        "maps-and-cities"
+      ]
+    },
+    "candidate-6d10aa8141b281b0": {
+      "title": "A satellite imagery dataset for long-term sustainable development in united states cities",
+      "url": "https://arxiv.org/html/2406.11282v1#bib.bib41",
+      "venue": "Reference citation; venue unverified",
+      "year": 2023,
+      "status": "needs-abstract-review",
+      "existingPaperId": null,
+      "discoveredAt": "2026-12-06T23:42:20+00:00",
+      "discoveries": [
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-f3b28860c4eb94b1",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2406.11282v1#bib.bib41",
+          "checkedAt": "2026-12-06T23:42:20+00:00",
+          "edge": "pair-de97e1f454efdb326e0f5479",
+          "basis": "Explicit bibliography title; not a related-paper recommendation."
+        },
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-490e6ef0f17d847e",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2402.15659v3#bib.bib36",
+          "checkedAt": "2026-12-06T23:42:24+00:00",
+          "edge": "pair-1bdbebe6df6e074c1ba56684",
+          "basis": "Explicit bibliography title; not a related-paper recommendation."
+        }
+      ],
+      "keywordGroups": [
+        "earth-observation"
+      ]
+    },
+    "candidate-9f075c1ddf563294": {
+      "title": "Road extraction from satellite imagery by road context and full-stage feature",
+      "url": "https://arxiv.org/html/2406.11282v1#bib.bib42",
+      "venue": "Reference citation; venue unverified",
+      "year": 2022,
+      "status": "needs-abstract-review",
+      "existingPaperId": null,
+      "discoveredAt": "2026-12-06T23:42:20+00:00",
+      "discoveries": [
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-f3b28860c4eb94b1",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2406.11282v1#bib.bib42",
+          "checkedAt": "2026-12-06T23:42:20+00:00",
+          "edge": "pair-94240be5cb591f0733cb6364",
+          "basis": "Explicit bibliography title; not a related-paper recommendation."
+        }
+      ],
+      "keywordGroups": [
+        "earth-observation"
+      ]
+    },
+    "candidate-24563865f2a3f270": {
+      "title": "Sdgsat-1: the world’s first scientific satellite for sustainable\ndevelopment goals",
+      "url": "https://arxiv.org/html/2402.15659v3#bib.bib14",
+      "venue": "Reference citation; venue unverified",
+      "year": 2023,
+      "status": "needs-abstract-review",
+      "existingPaperId": null,
+      "discoveredAt": "2026-12-06T23:42:24+00:00",
+      "discoveries": [
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-490e6ef0f17d847e",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2402.15659v3#bib.bib14",
+          "checkedAt": "2026-12-06T23:42:24+00:00",
+          "edge": "pair-d45fb06edbddc2ff544ccfa5",
+          "basis": "Explicit bibliography title; not a related-paper recommendation."
+        }
+      ],
+      "keywordGroups": [
+        "earth-observation"
+      ]
+    },
+    "candidate-1c77398ab2184e95": {
+      "title": "Earth observations for sustainable development goals",
+      "url": "https://arxiv.org/html/2402.15659v3#bib.bib26",
+      "venue": "Reference citation; venue unverified",
+      "year": 2023,
+      "status": "needs-abstract-review",
+      "existingPaperId": null,
+      "discoveredAt": "2026-12-06T23:42:24+00:00",
+      "discoveries": [
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-490e6ef0f17d847e",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2402.15659v3#bib.bib26",
+          "checkedAt": "2026-12-06T23:42:24+00:00",
+          "edge": "pair-43d630d71caafa8cfd9277cf",
+          "basis": "Explicit bibliography title; not a related-paper recommendation."
+        }
+      ],
+      "keywordGroups": [
+        "earth-observation"
+      ]
+    },
+    "candidate-d2e1229750fed938": {
+      "title": "Swcare: Switchable learning and connectivity-aware refinement method\nfor multi-city and diverse-scenario road mapping using remote sensing images",
+      "url": "https://arxiv.org/html/2402.15659v3#bib.bib43",
+      "venue": "Reference citation; venue unverified",
+      "year": 2024,
+      "status": "needs-abstract-review",
+      "existingPaperId": null,
+      "discoveredAt": "2026-12-06T23:42:24+00:00",
+      "discoveries": [
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-490e6ef0f17d847e",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2402.15659v3#bib.bib43",
+          "checkedAt": "2026-12-06T23:42:24+00:00",
+          "edge": "pair-2835d6a0960058670e402d9c",
+          "basis": "Explicit bibliography title; not a related-paper recommendation."
+        }
+      ],
+      "keywordGroups": [
+        "earth-observation",
+        "maps-and-cities"
+      ]
+    },
+    "candidate-3edf16f44f29300e": {
+      "title": "Mapping the distribution of invasive tree species using deep one-class classification in the tropical montane landscape of kenya",
+      "url": "https://arxiv.org/html/2308.15081v1#bib.bib43",
+      "venue": "Reference citation; venue unverified",
+      "year": 2022,
+      "status": "needs-abstract-review",
+      "existingPaperId": null,
+      "discoveredAt": "2026-12-06T23:42:30+00:00",
+      "discoveries": [
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-a5833330bff707b3",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2308.15081v1#bib.bib43",
+          "checkedAt": "2026-12-06T23:42:30+00:00",
+          "edge": "pair-0b4fa11c758b89be15667b6f",
+          "basis": "Explicit bibliography title; not a related-paper recommendation."
+        }
+      ],
+      "keywordGroups": [
+        "maps-and-cities"
+      ]
+    },
+    "candidate-80450f60d3c1ee96": {
+      "title": "One-class risk estimation for one-class hyperspectral image classification",
+      "url": "https://arxiv.org/html/2308.15081v1#bib.bib44",
+      "venue": "Reference citation; venue unverified",
+      "year": 2023,
+      "status": "needs-abstract-review",
+      "existingPaperId": null,
+      "discoveredAt": "2026-12-06T23:42:30+00:00",
+      "discoveries": [
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-a5833330bff707b3",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2308.15081v1#bib.bib44",
+          "checkedAt": "2026-12-06T23:42:30+00:00",
+          "edge": "pair-f41a18a32436c6c1dbd0d1d4",
+          "basis": "Explicit bibliography title; not a related-paper recommendation."
+        }
+      ],
+      "keywordGroups": [
+        "earth-observation"
+      ]
+    },
+    "candidate-f73af3c7b5d36b5d": {
+      "title": "Does transportation network centrality determine housing price? Journal of Transport Geography 103, 103397 (2022)",
+      "url": "https://arxiv.org/html/2403.05521v2#bib.bib5",
+      "venue": "Reference citation; venue unverified",
+      "year": 2022,
+      "status": "needs-abstract-review",
+      "existingPaperId": null,
+      "discoveredAt": "2026-12-06T23:44:02+00:00",
+      "discoveries": [
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-2fb73b6ec95df559",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2403.05521v2#bib.bib5",
+          "checkedAt": "2026-12-06T23:44:02+00:00",
+          "edge": "pair-142d042f50169e9619cf5a42",
+          "basis": "Explicit bibliography title; not a related-paper recommendation."
+        }
+      ],
+      "keywordGroups": [
+        "geographic-reasoning"
+      ]
+    },
+    "candidate-ecf9fcbc2522e081": {
+      "title": "Traffic noise estimation from satellite imagery with deep learning",
+      "url": "https://arxiv.org/html/2403.05521v2#bib.bib13",
+      "venue": "Reference citation; venue unverified",
+      "year": 2022,
+      "status": "needs-abstract-review",
+      "existingPaperId": null,
+      "discoveredAt": "2026-12-06T23:44:02+00:00",
+      "discoveries": [
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-2fb73b6ec95df559",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2403.05521v2#bib.bib13",
+          "checkedAt": "2026-12-06T23:44:02+00:00",
+          "edge": "pair-58385f84ca2b063b562b9cfd",
+          "basis": "Explicit bibliography title; not a related-paper recommendation."
+        }
+      ],
+      "keywordGroups": [
+        "earth-observation"
+      ]
+    },
+    "candidate-8875bb3f4f1dde78": {
+      "title": "LSFuseNet: Dual-Fusion of Landsat-8 and Sentinel-2 Multispectral Time Series for Permutation Invariant Applications",
+      "url": "https://ojs.aaai.org/index.php/AAAI/article/download/28686/29330#page=8",
+      "venue": "Reference citation; venue unverified",
+      "year": 2023,
+      "status": "needs-abstract-review",
+      "existingPaperId": null,
+      "discoveredAt": "2026-12-06T23:50:34+00:00",
+      "discoveries": [
+        {
+          "source": "Official main PDF bibliography",
+          "seed": "candidate-82e00814e55e73c8",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://ojs.aaai.org/index.php/AAAI/article/download/28686/29330#page=8",
+          "checkedAt": "2026-12-06T23:50:34+00:00",
+          "edge": "pair-60e6eaee4be3eb3832c2369d",
+          "basis": "Actual selected bibliography entry; separate identity/relevance review required."
+        }
+      ],
+      "keywordGroups": [
+        "earth-observation"
+      ]
+    },
+    "candidate-9923f54f06a79517": {
+      "title": "Dynamic-Hierarchical Attention Distillation With Synergetic Instance Selection for Land Cover Classification Using Missing Heterogeneity Images",
+      "url": "https://ojs.aaai.org/index.php/AAAI/article/download/29391/30627#page=8",
+      "venue": "Reference citation; venue unverified",
+      "year": 2022,
+      "status": "needs-abstract-review",
+      "existingPaperId": null,
+      "discoveredAt": "2026-12-06T23:50:34+00:00",
+      "discoveries": [
+        {
+          "source": "Official main PDF bibliography",
+          "seed": "candidate-bee1a0ce7ff4193d",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://ojs.aaai.org/index.php/AAAI/article/download/29391/30627#page=8",
+          "checkedAt": "2026-12-06T23:50:34+00:00",
+          "edge": "pair-0555dac9118685d2c7e86766",
+          "basis": "Actual selected bibliography entry; separate identity/relevance review required."
+        }
+      ],
+      "keywordGroups": [
+        "earth-observation"
+      ]
+    },
+    "candidate-cc59f4278d749c0c": {
+      "title": "MSH-Net: Modality-Shared Hallucination With Joint Adaptation Distillation for Remote Sensing Image Classification Using Missing Modalities",
+      "url": "https://ojs.aaai.org/index.php/AAAI/article/download/29391/30627#page=9",
+      "venue": "Reference citation; venue unverified",
+      "year": 2023,
+      "status": "needs-abstract-review",
+      "existingPaperId": null,
+      "discoveredAt": "2026-12-06T23:50:34+00:00",
+      "discoveries": [
+        {
+          "source": "Official main PDF bibliography",
+          "seed": "candidate-bee1a0ce7ff4193d",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://ojs.aaai.org/index.php/AAAI/article/download/29391/30627#page=9",
+          "checkedAt": "2026-12-06T23:50:34+00:00",
+          "edge": "pair-bd422a1d0ce3c9d6f401f10b",
+          "basis": "Actual selected bibliography entry; separate identity/relevance review required."
+        }
+      ],
+      "keywordGroups": [
+        "earth-observation"
+      ]
+    },
+    "candidate-be9481517076fd32": {
+      "title": "When Hyperspectral Image Classification Meets Diffusion Models: An Unsupervised Feature Learning Framework",
+      "url": "https://arxiv.org/abs/2306.08964",
+      "venue": "Reference citation; venue unverified",
+      "year": 2023,
+      "status": "needs-abstract-review",
+      "existingPaperId": null,
+      "discoveredAt": "2026-12-06T23:50:34+00:00",
+      "discoveries": [
+        {
+          "source": "Official main PDF bibliography",
+          "seed": "candidate-bee1a0ce7ff4193d",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://ojs.aaai.org/index.php/AAAI/article/download/29391/30627#page=9",
+          "checkedAt": "2026-12-06T23:50:34+00:00",
+          "edge": "pair-020f7b3c793e4dd4cadfdf24",
+          "basis": "Actual selected bibliography entry; separate identity/relevance review required."
+        }
+      ],
+      "keywordGroups": [
+        "earth-observation"
+      ]
     }
   },
-  "updatedAt": "2026-12-06T23:29:29+00:00"
+  "updatedAt": "2026-12-06T23:56:22+00:00"
 }

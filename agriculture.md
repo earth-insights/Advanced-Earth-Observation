@@ -17,6 +17,7 @@
 
 ## Multimodal Crop Yield Forecasting
 
+- A GNN-RNN Approach for Harnessing Geospatial and Temporal Information: Application to Crop Yield Prediction. AAAI AI for Social Impact'2022. [[Paper](https://www.alphaxiv.org/abs/2111.08900) | [Code](https://github.com/JunwenBai/GNN-RNN)]
 - MMST-ViT: Climate Change-aware Crop Yield Prediction via Multi-Modal Spatial-Temporal Vision Transformer. ICCV'2023. [[Paper](https://www.alphaxiv.org/abs/2309.09067)]
 - VITA: Variational Pretraining of Transformers for Climate-Robust Crop Yield Forecasting. AAAI AI for Social Impact'2026. [[Paper](https://www.alphaxiv.org/abs/2508.03589)]
 

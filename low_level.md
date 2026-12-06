@@ -15,6 +15,7 @@
 ## Image Super-Resolution
 
 - Self-Supervised Super-Resolution for Multi-Exposure Push-Frame Satellites. CVPR'2022. [[Paper](https://www.alphaxiv.org/abs/2205.02031)]
+- DeepLight: Reconstructing High-Resolution Observations of Nighttime Light With Multi-Modal Remote Sensing Data. IJCAI AI for Good'2024. [[Paper](https://www.alphaxiv.org/abs/2402.15659)]
 - Building Bridges across Spatial and Temporal Resolutions: Reference-Based Super-Resolution via Change Priors and Conditional Diffusion Model. CVPR'2024. [[Paper](https://openaccess.thecvf.com/content/CVPR2024/html/Dong_Building_Bridges_across_Spatial_and_Temporal_Resolutions_Reference-Based_Super-Resolution_via_CVPR_2024_paper.html) | [Code](https://github.com/dongrunmin/RefDiff)]
 - PrecipDiff: Leveraging Image Diffusion Models to Enhance Satellite-Based Precipitation Observations. AAAI AI for Social Impact'2025. [[Paper](https://www.alphaxiv.org/abs/2501.07447)]
 - NeurOp-Diff: Continuous Remote Sensing Image Super-Resolution via Neural Operator Diffusion. ICCV'2025. [[Paper](https://www.alphaxiv.org/abs/2501.09054)]

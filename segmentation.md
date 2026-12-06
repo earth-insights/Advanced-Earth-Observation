@@ -115,3 +115,7 @@
 ## Adaptive Context and Scale Selection
 
 - Seeing Beyond the Patch: Scale-Adaptive Semantic Segmentation of High-resolution Remote Sensing Imagery based on Reinforcement Learning. ICCV'2023. [[Paper](https://www.alphaxiv.org/abs/2309.15372)]
+
+## One-Class and Anomaly Segmentation
+
+- Anomaly Segmentation for High-Resolution Remote Sensing Images Based on Pixel Descriptors. AAAI'2023. [[Paper](https://www.alphaxiv.org/abs/2301.13422) | [Code](https://github.com/Jingtao-Li-CVer/ASD)]

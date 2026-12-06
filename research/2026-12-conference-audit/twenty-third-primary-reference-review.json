@@ -1,0 +1,2874 @@
+{
+  "schemaVersion": 1,
+  "papers": {
+    "2111.08900": {
+      "arxiv": "2111.08900",
+      "candidate": "candidate-e342badd75ebe792",
+      "title": "A GNN-RNN Approach for Harnessing Geospatial and Temporal Information: Application to Crop Yield Prediction",
+      "source": "https://arxiv.org/html/2111.08900v2",
+      "checkedAt": "2026-12-06T23:42:11+00:00",
+      "downloadedPdf": false,
+      "status": "primary-bibliography-parsed",
+      "resolvedUrl": "https://arxiv.org/html/2111.08900v2",
+      "sourceSha256": "11552e419e46dabf821142b59a4073dd94d66d1564bbe296284da1c9b5b162f0",
+      "sectionHeadings": [
+        "Introduction",
+        "Methods",
+        "Problem Formulation",
+        "Per-Year Embedding Extraction",
+        "Temporal Dependency",
+        "Incorporating Geographical Knowledge",
+        "Graph Neural Network",
+        "GraphSAGE",
+        "GNN-RNN",
+        "Loss Function",
+        "Related Work",
+        "Experiments",
+        "Dataset Details",
+        "Compared Methods",
+        "Evaluation Metrics",
+        "Model Details",
+        "Crop Yield Prediction Results",
+        "Early Prediction",
+        "Conclusion",
+        "Acknowledgements",
+        "References",
+        "Appendix A Supplemental Material",
+        "List of Features",
+        "Hyperparameter Details",
+        "Evaluation Metrics",
+        "Data and Code Availability",
+        "Computing Setup",
+        "Additional plots",
+        "Instructions for reporting errors"
+      ],
+      "bibliographyCount": 52,
+      "parsedBibliographyTitles": 49,
+      "tableCount": 15,
+      "figureCount": 9,
+      "references": [
+        {
+          "title": "Performance prediction of crosses in plant breeding through genotype\nby environment interactions",
+          "year": 2020,
+          "source": "https://arxiv.org/html/2111.08900v2#bib.bib1",
+          "referenceTextSha256": "826e6c1391ca4e7f974079bdd1ffca82b9c6b6cd37490cb39f645f5464007bd0"
+        },
+        {
+          "title": "Yield prediction of wheat in south-east region of Turkey by using\nartificial neural networks",
+          "year": 2014,
+          "source": "https://arxiv.org/html/2111.08900v2#bib.bib2",
+          "referenceTextSha256": "a2d1a7dabe6cabd98a471809dc23ca452770877b79f2cc9f729265d5d5186ccc"
+        },
+        {
+          "title": "Empirical evaluation of gated recurrent neural networks on sequence\nmodeling",
+          "year": 2014,
+          "source": "https://arxiv.org/html/2111.08900v2#bib.bib3",
+          "referenceTextSha256": "1eac47de0a641c93b33c332de05b5fd7692cb825eab2ee9cad6338b6f3aa2c66",
+          "arxiv": "1412.3555"
+        },
+        {
+          "title": "Traffic graph convolutional recurrent neural network: A deep learning\nframework for network-scale traffic learning and forecasting",
+          "year": 2019,
+          "source": "https://arxiv.org/html/2111.08900v2#bib.bib4",
+          "referenceTextSha256": "3c90485f017b7612ce3fb66291ee8b151c2d68b118112302013b55c0c1cfcb58"
+        },
+        {
+          "title": "Agricultural crop yield prediction using artificial neural network\napproach",
+          "year": 2014,
+          "source": "https://arxiv.org/html/2111.08900v2#bib.bib5",
+          "referenceTextSha256": "1ea60c5c9424a30b912b3b9a10028c13bb925592f8a73637f8e9d65166ceb518"
+        },
+        {
+          "title": "The PRISM climate and weather system: an introduction",
+          "year": 2013,
+          "source": "https://arxiv.org/html/2111.08900v2#bib.bib6",
+          "referenceTextSha256": "6f25e4d788bd5a80f9ea461c7127aa42bbc5d23db5c84e024ad766190af20951"
+        },
+        {
+          "title": "Statistical and neural methods for site–specific yield prediction",
+          "year": 2003,
+          "source": "https://arxiv.org/html/2111.08900v2#bib.bib7",
+          "referenceTextSha256": "cc2a11a1c519f4d0a4389d0de6d858fadfe91a6d05aadee8a0ac3eae962cc96a"
+        },
+        {
+          "title": "Protein Interface Prediction using Graph Convolutional Networks",
+          "year": 2017,
+          "source": "https://arxiv.org/html/2111.08900v2#bib.bib8",
+          "referenceTextSha256": "2343adf7079efeceafa3b3049c45518636305c8e79a2609c23703e20ee04fe91"
+        },
+        {
+          "title": "The elements of statistical learning , volume 1",
+          "year": 2001,
+          "source": "https://arxiv.org/html/2111.08900v2#bib.bib9",
+          "referenceTextSha256": "184b25427ec05344d15aa303057d4319d18aed37e1f548721852ac3f31c38850"
+        },
+        {
+          "title": "Rice crop yield prediction using artificial neural networks",
+          "year": 2016,
+          "source": "https://arxiv.org/html/2111.08900v2#bib.bib10",
+          "referenceTextSha256": "74689228bbd5c0b1236175d1ce01c1bcb89d3ad74410578d84d4ba3c988a2d39"
+        },
+        {
+          "title": "Land institutions and supply chain configurations as determinants of\nsoybean planted area and yields in Brazil",
+          "year": 2013,
+          "source": "https://arxiv.org/html/2111.08900v2#bib.bib11",
+          "referenceTextSha256": "392ef9385bff27884dae610034956ee881c6bc426bdd021e935f0f7009a00f8d"
+        },
+        {
+          "title": "Neural message passing for quantum chemistry",
+          "year": 2017,
+          "source": "https://arxiv.org/html/2111.08900v2#bib.bib12",
+          "referenceTextSha256": "d75f7804e305292abd17287eeb8465dac4b6c70dd949a0f266052a941e3f2baf"
+        },
+        {
+          "title": "Predictive ability of machine learning methods for massive crop yield\nprediction",
+          "year": 2014,
+          "source": "https://arxiv.org/html/2111.08900v2#bib.bib13",
+          "referenceTextSha256": "5facda75ed67c4c2a19fe29654ec0b0d7cefbffd5b7cfb363c89b9f432b68211"
+        },
+        {
+          "title": "Inductive representation learning on large graphs",
+          "year": 2017,
+          "source": "https://arxiv.org/html/2111.08900v2#bib.bib14",
+          "referenceTextSha256": "fa41232b819ef68128aebe473f9547fb04df8e970c4ec8ae9bffac2e92a78f51"
+        },
+        {
+          "title": "The National Land Cover Database",
+          "year": 2012,
+          "source": "https://arxiv.org/html/2111.08900v2#bib.bib16",
+          "referenceTextSha256": "d3785d228f1d5cdac0b875ca3afed654ff563c9b474906fb87cdd2cff29b8890"
+        },
+        {
+          "title": "Residual correlation in graph neural network regression",
+          "year": 2020,
+          "source": "https://arxiv.org/html/2111.08900v2#bib.bib19",
+          "referenceTextSha256": "cb6a7e16858240d2dfb3ef619487142490d93570e930e816537bc575400c5c43"
+        },
+        {
+          "title": "A convolutional neural network for modelling sentences",
+          "year": 2014,
+          "source": "https://arxiv.org/html/2111.08900v2#bib.bib20",
+          "referenceTextSha256": "d1e41dcf6032f3ac7ab42460ee6a52fe1d537d551acb3f40d446754e4700ebbf",
+          "arxiv": "1404.2188"
+        },
+        {
+          "title": "Examining covid-19 forecasting using spatio-temporal graph neural\nnetworks",
+          "year": 2020,
+          "source": "https://arxiv.org/html/2111.08900v2#bib.bib21",
+          "referenceTextSha256": "b3021ea47580001e732799ce77c84712a83ed7f6b2517088ce2be9918b86c928",
+          "arxiv": "2007.03113"
+        },
+        {
+          "title": "Predicting yield performance of parents in plant breeding: A neural\ncollaborative filtering approach",
+          "year": 2020,
+          "source": "https://arxiv.org/html/2111.08900v2#bib.bib22",
+          "referenceTextSha256": "0b1aad17b3e8b23a3d0c1e3d19f871cff1a48e32f0e820bc496a776417feb60d"
+        },
+        {
+          "title": "Crop yield prediction using deep neural networks",
+          "year": 2019,
+          "source": "https://arxiv.org/html/2111.08900v2#bib.bib23",
+          "referenceTextSha256": "f0f767453b45cbdfa5df9c3ac49caf2b82e6ca0a8ef3eb80700049c28efef1c9"
+        },
+        {
+          "title": "A cnn-rnn framework for crop yield prediction",
+          "year": 2020,
+          "source": "https://arxiv.org/html/2111.08900v2#bib.bib24",
+          "referenceTextSha256": "a37528df8badd95ddc4af26ff627c9b940996abb31329d4aede2323f52329805"
+        },
+        {
+          "title": "A comparison between major artificial intelligence models for crop\nyield prediction: Case study of the midwestern united states, 2006–2015",
+          "year": 2019,
+          "source": "https://arxiv.org/html/2111.08900v2#bib.bib25",
+          "referenceTextSha256": "310f994684b8da65bb6fc20d09f0466be6df2d5a50c85ac45eed228f6491f5b1"
+        },
+        {
+          "title": "Adam: A method for stochastic optimization",
+          "year": 2014,
+          "source": "https://arxiv.org/html/2111.08900v2#bib.bib26",
+          "referenceTextSha256": "75cdc46e26fdee42e4b611cdaee6828fd6d283b1f3905b3d3d44fa7c802407fa",
+          "arxiv": "1412.6980"
+        },
+        {
+          "title": "Semi-supervised classification with graph convolutional networks",
+          "year": 2016,
+          "source": "https://arxiv.org/html/2111.08900v2#bib.bib27",
+          "referenceTextSha256": "256ba4827c58388ac28cb7abc80db0fa9ba3ea5c1e1c7b3fda48541e34d31039",
+          "arxiv": "1609.02907"
+        },
+        {
+          "title": "Predicting spatial and temporal variability in crop yields: an\ninter-comparison of machine learning, regression and process-based models",
+          "year": 2020,
+          "source": "https://arxiv.org/html/2111.08900v2#bib.bib28",
+          "referenceTextSha256": "a8a3923497c8531c767a4f291d6cd13639374347bf2f529c2d7a30ab12ee76b5"
+        },
+        {
+          "title": "A neural network for setting target corn yields",
+          "year": 2001,
+          "source": "https://arxiv.org/html/2111.08900v2#bib.bib29",
+          "referenceTextSha256": "d445728a1b3f143936ef8bd00a1d1826fdac1caad4590b2fcdc497bd53139d83"
+        },
+        {
+          "title": "Soybean varieties portfolio optimisation based on yield prediction",
+          "year": 2016,
+          "source": "https://arxiv.org/html/2111.08900v2#bib.bib30",
+          "referenceTextSha256": "869175845635640bfb2bdb7edb12c200e53c2f3a52bd9cf2a46cbe77e60cae62"
+        },
+        {
+          "title": "Crop yield prediction with deep convolutional neural networks",
+          "year": 2019,
+          "source": "https://arxiv.org/html/2111.08900v2#bib.bib31",
+          "referenceTextSha256": "f7ea003f4e6d8623553888f87a515595ab30ce93d016b15d025188b73a834f23"
+        },
+        {
+          "title": "Growing climatic sensitivity of US agriculture linked to\ntechnological change and regional specialization",
+          "year": 2018,
+          "source": "https://arxiv.org/html/2111.08900v2#bib.bib32",
+          "referenceTextSha256": "d0001ef61edb47c26c424a6cda2e24090bf7bbaf8f670499b07190aa0502caf5"
+        },
+        {
+          "title": "Is another genetic revolution needed to offset climate change impacts\nfor US maize yields?",
+          "year": 2018,
+          "source": "https://arxiv.org/html/2111.08900v2#bib.bib33",
+          "referenceTextSha256": "2a844a3c6b5f6d0c673be6f86db8d3083555535da7da00edcbcd3131f7318625"
+        },
+        {
+          "title": "Impact of climate change on crops adaptation and strategies to tackle\nits outcome: A review",
+          "year": 2019,
+          "source": "https://arxiv.org/html/2111.08900v2#bib.bib34",
+          "referenceTextSha256": "1367bd19b1ec66c423cb28268da33dc13e85c328cdbe2fb8344f621931e9fa6a"
+        },
+        {
+          "title": "Adapting crops to climate change: a summary",
+          "year": 2010,
+          "source": "https://arxiv.org/html/2111.08900v2#bib.bib35",
+          "referenceTextSha256": "de53fe9c87016356c3079df177133915a9173a2175db9ba57ea71e1d220c3d20"
+        },
+        {
+          "title": "Using classification algorithms for predicting durum wheat yield in\nthe province of Buenos Aires",
+          "year": 2013,
+          "source": "https://arxiv.org/html/2111.08900v2#bib.bib36",
+          "referenceTextSha256": "4d3597bd30c8cea94b3fc3ae38b79e3d204eafed90d5f906a465b35568d5cbb3"
+        },
+        {
+          "title": "Few-Shot Learning with Graph Neural Networks",
+          "year": 2018,
+          "source": "https://arxiv.org/html/2111.08900v2#bib.bib37",
+          "referenceTextSha256": "b0c42c0558637ad62bf9bfc31e632d93faf285f75677f6751fabf68bb02aff0a"
+        },
+        {
+          "title": "Coupling machine learning and crop modeling improves crop yield\nprediction in the US Corn Belt",
+          "year": 2021,
+          "source": "https://arxiv.org/html/2111.08900v2#bib.bib38",
+          "referenceTextSha256": "2ea0c3dbf1e5890042b529d32d8c0a60ed200f9f6d611e9cc5cb429c366db990"
+        },
+        {
+          "title": "Climate Change and Land: an IPCC special report on climate change,\ndesertification, land degradation, sustainable land management, food\nsecurity, and greenhouse gas fluxes in terrestrial ecosystems",
+          "year": 2019,
+          "source": "https://arxiv.org/html/2111.08900v2#bib.bib39",
+          "referenceTextSha256": "01670673fe3260f108f698d0f3b796373dbf9f3019911634c0a10632092bc935"
+        },
+        {
+          "title": "Soil Texture Calculator",
+          "year": 2021,
+          "source": "https://arxiv.org/html/2111.08900v2#bib.bib40",
+          "referenceTextSha256": "5908ce5e6b0d9e21ff3bd29bee28176157bacbf51d97bd3bbce17e6dcb6c5e75"
+        },
+        {
+          "title": "Gridded Soil Survey Geographic (gSSURGO) Database for the\nConterminous United States",
+          "year": 2020,
+          "source": "https://arxiv.org/html/2111.08900v2#bib.bib41",
+          "referenceTextSha256": "d9073021017653e13e33cb53c773dab7072f5acdb714ac57b9292b122d77ad89"
+        },
+        {
+          "title": "Regression shrinkage and selection via the lasso",
+          "year": 1996,
+          "source": "https://arxiv.org/html/2111.08900v2#bib.bib42",
+          "referenceTextSha256": "bf6714c9293f79d0d18d901bd09b0460a5141c3f8540913df5d8b01b20b43bcf"
+        },
+        {
+          "title": "Attribution of climate extreme events",
+          "year": 2015,
+          "source": "https://arxiv.org/html/2111.08900v2#bib.bib43",
+          "referenceTextSha256": "31b271475f6fdc6563cccb4f4c51925390be2e903c53e232acdb3a28bd707ff1"
+        },
+        {
+          "title": "National Agricultural Statistics Service",
+          "year": 2013,
+          "source": "https://arxiv.org/html/2111.08900v2#bib.bib44",
+          "referenceTextSha256": "9ee8cb758c2454ca904ce3f3d61f37f1b15205fbe536e44684937ff15ccc0ae4"
+        },
+        {
+          "title": "Crop yield prediction using machine learning: A systematic literature\nreview",
+          "year": 2020,
+          "source": "https://arxiv.org/html/2111.08900v2#bib.bib45",
+          "referenceTextSha256": "20d3dccbecc0d8b9301426f3982782040037f9cfada74964cfffc0f3dc2ad487"
+        },
+        {
+          "title": "Graph attention networks",
+          "year": 2017,
+          "source": "https://arxiv.org/html/2111.08900v2#bib.bib46",
+          "referenceTextSha256": "de5347a6c58105bd8fccbeb593a3dfab67c7addfe2e665deefc9c9867ece9f08",
+          "arxiv": "1710.10903"
+        },
+        {
+          "title": "Deep transfer learning for crop yield prediction with remote sensing\ndata",
+          "year": 2018,
+          "source": "https://arxiv.org/html/2111.08900v2#bib.bib47",
+          "referenceTextSha256": "7c2db03b325c5bfe49c8a69570f26a7e341ea757a11c41135bdf92c4c5f687df"
+        },
+        {
+          "title": "A comprehensive survey on graph neural networks",
+          "year": 2020,
+          "source": "https://arxiv.org/html/2111.08900v2#bib.bib48",
+          "referenceTextSha256": "b0f8606325d7e8b4de5e8486f22696aa6db3a550e99e7cf87177f6570539ec32"
+        },
+        {
+          "title": "Continental-scale water and energy flux analysis and validation for\nthe North American Land Data Assimilation System project phase 2 (NLDAS-2):\n1. Intercomparison and application of model products",
+          "year": 2012,
+          "source": "https://arxiv.org/html/2111.08900v2#bib.bib49",
+          "referenceTextSha256": "2d6bab026e0f24e0cd5e290406bbe785011725ac390aaece70c1d8b05c8f7c74"
+        },
+        {
+          "title": "Deep gaussian process for crop yield prediction based on remote\nsensing data",
+          "year": 2017,
+          "source": "https://arxiv.org/html/2111.08900v2#bib.bib50",
+          "referenceTextSha256": "eef95e8eda6c93036043839a1f55d18f2a090259150c7df4a38ce42b869f5c23"
+        },
+        {
+          "title": "Temperature increase reduces global yields of major crops in four\nindependent estimates",
+          "year": 2017,
+          "source": "https://arxiv.org/html/2111.08900v2#bib.bib51",
+          "referenceTextSha256": "84b0b75c7423a4c15a2ea9737759568d1bb9d2b8b2cc2f05048f44c8b4ca1962"
+        },
+        {
+          "title": "Graph neural networks: A review of methods and applications",
+          "year": 2020,
+          "source": "https://arxiv.org/html/2111.08900v2#bib.bib52",
+          "referenceTextSha256": "87d5c196ddc0c5352fd2078be6bb8c996e4226a03fd9ac749c1a71bbe14053ac"
+        }
+      ],
+      "frontierReferenceCandidates": [],
+      "reviewedSectionEvidence": [
+        {
+          "heading": "Related Work",
+          "sha256": "57d9d5b3094677ecae91989f65cc0a313b81f3d98188e10ca8fbadf4816c1340",
+          "excerptCharacters": 1500
+        },
+        {
+          "heading": "Experiments",
+          "sha256": "b23b4e935ced48c095cd305f8db87120800d82c1ac754d87171dc261d1dd366c",
+          "excerptCharacters": 1500
+        }
+      ]
+    },
+    "2305.01783": {
+      "arxiv": "2305.01783",
+      "candidate": "candidate-0d8f50fb41abeff4",
+      "title": "Fairness and representation in satellite-based poverty maps: Evidence of urban-rural disparities and their impacts on downstream policy",
+      "source": "https://arxiv.org/html/2305.01783v1",
+      "checkedAt": "2026-12-06T23:42:16+00:00",
+      "downloadedPdf": false,
+      "status": "primary-bibliography-parsed",
+      "resolvedUrl": "https://arxiv.org/html/2305.01783v1",
+      "sourceSha256": "712de87615c731d033f4a33fa986d6f187b834ec846f8b938b4617102253e2e0",
+      "sectionHeadings": [
+        "1 Introduction",
+        "1.1 Related work",
+        "2 Data and Methods",
+        "2.1 Survey datasets",
+        "2.2 Satellite image features",
+        "2.3 Problem formulation and simulation setup",
+        "2.4 Fairness analysis procedures",
+        "2.5 Recalibration approaches",
+        "3 Results",
+        "3.1 Performance disparities and representation",
+        "3.2 Systematic biases in prediction errors",
+        "3.3 Implications for downstream policies",
+        "4 Investigating drivers of allocative unfairness",
+        "5 Addressing allocative unfairness",
+        "5.0.1 Mean calibration",
+        "5.0.2 Selection threshold calibration",
+        "6 Discussion",
+        "References",
+        "Ethical Statement",
+        "Acknowledgments",
+        "Appendix A Appendix: Data details",
+        "A.1 Categorization of rural vs. urban, calculation of wealth index",
+        "A.2 Combining rural SHRUG regions to larger geographical extents",
+        "A.3 MOSAIKS features",
+        "Appendix B Appendix: Supplementary analysis, figures, and tables",
+        "B.1 Quantifying summary statistics for drivers of allocative unfairness",
+        "B.2 Additional tables and figures",
+        "Instructions for reporting errors"
+      ],
+      "bibliographyCount": 42,
+      "parsedBibliographyTitles": 40,
+      "tableCount": 3,
+      "figureCount": 10,
+      "references": [
+        {
+          "title": "Fairness in representation: Quantifying stereotyping as a\nrepresentational harm",
+          "year": 2019,
+          "source": "https://arxiv.org/html/2305.01783v1#bib.bib1",
+          "referenceTextSha256": "4d1a368d17505a7ed2e15fbe5559927c69eb664d9be6f9a250fcad5c93e63897"
+        },
+        {
+          "title": "Machine learning and phone data can improve targeting of humanitarian\naid",
+          "year": 2022,
+          "source": "https://arxiv.org/html/2305.01783v1#bib.bib2",
+          "referenceTextSha256": "61cd61ab17c47ee8a1989201b0dd99098505d032ac28ed52260dfa785530f2ca"
+        },
+        {
+          "title": "Development research at high geographic resolution: An analysis of\nnight lights, firms, and poverty in India using the SHRUG open data\nplatform",
+          "year": 2021,
+          "source": "https://arxiv.org/html/2305.01783v1#bib.bib3",
+          "referenceTextSha256": "a13286b4e3df6238479192967dcb1b947d0c9ef8581e4078f8f40704787954c4"
+        },
+        {
+          "title": "Persistent rurality in Mexico and ‘the right to stay home’",
+          "year": 2022,
+          "source": "https://arxiv.org/html/2305.01783v1#bib.bib4",
+          "referenceTextSha256": "7165c5495a3b0fc732476211afcd35deb5f829de18b0c76d3bcd328004e2f92c"
+        },
+        {
+          "title": "Predicting poverty and wealth from mobile phone metadata",
+          "year": 2015,
+          "source": "https://arxiv.org/html/2305.01783v1#bib.bib5",
+          "referenceTextSha256": "ececb5709221ab6ce1182b2fd2a8eab92b6a53c9d6e0ddec316785e1d0d6bf08"
+        },
+        {
+          "title": "Don’t forget people in the use of big data for development",
+          "year": 2018,
+          "source": "https://arxiv.org/html/2305.01783v1#bib.bib6",
+          "referenceTextSha256": "4ee9d93626fe654cb704af24757374516695c4797b43f64adb91d79cbcfe18a8"
+        },
+        {
+          "title": "Ground control to Major Tom: The importance of field surveys in\nremotely sensed data analysis",
+          "year": 2017,
+          "source": "https://arxiv.org/html/2305.01783v1#bib.bib7",
+          "referenceTextSha256": "3b02f6d59f3ae722c8f4979b28a4d62dedbb667e1fd28cef057e60a93459b75d",
+          "arxiv": "1710.09342"
+        },
+        {
+          "title": "Overcoming failures of imagination in AI infused system development\nand deployment",
+          "year": 2020,
+          "source": "https://arxiv.org/html/2305.01783v1#bib.bib8",
+          "referenceTextSha256": "8cc89146e06453b554cbab994bed17d82f03ed10fc4dbe028f0525ed743918f0",
+          "arxiv": "2011.13416"
+        },
+        {
+          "title": "A poor means test? Econometric targeting in Africa",
+          "year": 2018,
+          "source": "https://arxiv.org/html/2305.01783v1#bib.bib9",
+          "referenceTextSha256": "ec83fd7d0971a97efeb58af88a75e1849cf13db4dd0cd88d311962abcb8f9d10"
+        },
+        {
+          "title": "Gender shades: Intersectional accuracy disparities in commercial\ngender classification",
+          "year": 2018,
+          "source": "https://arxiv.org/html/2305.01783v1#bib.bib10",
+          "referenceTextSha256": "e70a200682c74c10d9b630f3a444d39ae46226ce00d9fb1d8e850283c14d7d05"
+        },
+        {
+          "title": "Using satellite imagery to understand and promote sustainable\ndevelopment",
+          "year": 2021,
+          "source": "https://arxiv.org/html/2305.01783v1#bib.bib11",
+          "referenceTextSha256": "d15216ab0752a2b23446cf3fe41034c3b38c9dc43d977e0ef7de9e2aed4afc94"
+        },
+        {
+          "title": "Multi-Task Observation Using Satellite Imagery and Kitchen Sinks\n(MOSAIKS) API",
+          "year": 2022,
+          "source": "https://arxiv.org/html/2305.01783v1#bib.bib12",
+          "referenceTextSha256": "357d1f1d28841866723828ca4b387a05f51c2e1574a2a24c244a8caf64895c6c"
+        },
+        {
+          "title": "Microestimates of wealth for all low-and middle-income countries",
+          "year": 2022,
+          "source": "https://arxiv.org/html/2305.01783v1#bib.bib13",
+          "referenceTextSha256": "d922e3fea80017c028fd73575e966374e5c3eef258cbd09e2eb6fddc455f735a"
+        },
+        {
+          "title": "Fairer and more accurate, but for whom?",
+          "year": 2017,
+          "source": "https://arxiv.org/html/2305.01783v1#bib.bib14",
+          "referenceTextSha256": "90f185570ab435a0e3d57fb7cfd1ed266b8282f09819e7f43a685c10ad76e5cb",
+          "arxiv": "1707.00046"
+        },
+        {
+          "title": "Poverty from space: Using high resolution satellite imagery for\nestimating economic well-being",
+          "year": 2022,
+          "source": "https://arxiv.org/html/2305.01783v1#bib.bib15",
+          "referenceTextSha256": "eaca42ea3249ca8b51f6c5e1949908882248a017f92c4797c275899fff73e167"
+        },
+        {
+          "title": "Mapping socioeconomic indicators using social media advertising data",
+          "year": 2020,
+          "source": "https://arxiv.org/html/2305.01783v1#bib.bib16",
+          "referenceTextSha256": "aa7d7714adc9ca9c1b32724c894dda38d4f3ba0efbfbfd1747c682d81f2e6a8d"
+        },
+        {
+          "title": "Social protection and jobs responses to COVID-19",
+          "year": 2022,
+          "source": "https://arxiv.org/html/2305.01783v1#bib.bib17",
+          "referenceTextSha256": "21bc5fe39ba874892c03a246b7b922bca1bc2fbf75304270f141252640a9b7f2"
+        },
+        {
+          "title": "The changing status of women in India: Impact of urbanization and\ndevelopment",
+          "year": 1997,
+          "source": "https://arxiv.org/html/2305.01783v1#bib.bib18",
+          "referenceTextSha256": "2ba9bd62b961343463b68b948fdbca6dc845a1273675e0a598ef34e738750cc9"
+        },
+        {
+          "title": "Applying artificial intelligence on satellite imagery to compile\ngranular poverty statistics",
+          "year": 2020,
+          "source": "https://arxiv.org/html/2305.01783v1#bib.bib19",
+          "referenceTextSha256": "73fa27c81d4716613b1cc98af25ac745ca809378179182c56f8eb7353851c101"
+        },
+        {
+          "title": "Using satellite imagery and deep learning to evaluate the impact of\nanti-poverty programs",
+          "year": 2021,
+          "source": "https://arxiv.org/html/2305.01783v1#bib.bib20",
+          "referenceTextSha256": "b78bf883364504bd89aba4a30501cf49fc9d8cdd394725d0642e0bfb00e78745"
+        },
+        {
+          "title": "Combining satellite imagery and machine learning to predict poverty",
+          "year": 2016,
+          "source": "https://arxiv.org/html/2305.01783v1#bib.bib21",
+          "referenceTextSha256": "7f95628f1f800ec97af60c33a86f6c618c102482a4626f6fe2b8280e05e64d4e"
+        },
+        {
+          "title": "Under the radar – auditing fairness in ML for humanitarian\nmapping",
+          "year": 2021,
+          "source": "https://arxiv.org/html/2305.01783v1#bib.bib23",
+          "referenceTextSha256": "779e99e1dd75255886f7e935a8ee2eb88125b6c802fa167ef257f051ccdd4b1a",
+          "arxiv": "2108.02137"
+        },
+        {
+          "title": "Religion and urbanization in Africa",
+          "year": 2013,
+          "source": "https://arxiv.org/html/2305.01783v1#bib.bib24",
+          "referenceTextSha256": "37accfa91795def477c2a4b3a134a5b289f95d9417a6ab9a3255f68c7e9971ef"
+        },
+        {
+          "title": "Sourcebook on the foundations of social protection delivery\nsystems ",
+          "year": 2020,
+          "source": "https://arxiv.org/html/2305.01783v1#bib.bib25",
+          "referenceTextSha256": "894754b820b900d75a5e9edf370e5b4d5ad516faca675bcca24a3a63abd3651f"
+        },
+        {
+          "title": "Delayed impact of fair machine learning",
+          "year": 2018,
+          "source": "https://arxiv.org/html/2305.01783v1#bib.bib26",
+          "referenceTextSha256": "ea9dbf9e6971db24ad68fcf75aef4fbc264907a1a85d98589ed4fc9044f1d99b"
+        },
+        {
+          "title": "Why we need to focus on developing ethical, responsible, and\ntrustworthy artificial intelligence approaches for environmental science",
+          "year": 2022,
+          "source": "https://arxiv.org/html/2305.01783v1#bib.bib27",
+          "referenceTextSha256": "e5381655d5927ba7a9cfdc0c96e6b7977338fdfc8a0e88a5d03c4e94692d52d3"
+        },
+        {
+          "title": "Data tools 1: Deciphering the location of respondents in the\nAmerican Community Survey",
+          "year": 2022,
+          "source": "https://arxiv.org/html/2305.01783v1#bib.bib28",
+          "referenceTextSha256": "6270794f82fa1c743a2b75ffc7c589618d7364ecde9ccfb56a7136c877f7947b"
+        },
+        {
+          "title": "Dissecting racial bias in an algorithm used to manage the health of\npopulations",
+          "year": 2019,
+          "source": "https://arxiv.org/html/2305.01783v1#bib.bib29",
+          "referenceTextSha256": "7725733eeeba9a3cde392e7bd18a00a7eb11d96cbeaa3e9846704373b36e02ab"
+        },
+        {
+          "title": "Malawi COVID-19 urban cash intervention process evaluation report",
+          "year": 2021,
+          "source": "https://arxiv.org/html/2305.01783v1#bib.bib30",
+          "referenceTextSha256": "0bcb59c4e426cf2b1a621a5a86ae51a4d3de12e56feac1c398e30c1f70a661e9"
+        },
+        {
+          "title": "Parameter recovery using remotely sensed variables",
+          "year": 2023,
+          "source": "https://arxiv.org/html/2305.01783v1#bib.bib31",
+          "referenceTextSha256": "dea7a11227d870ed5b6d2d4588252a818f69e3fc4d890009c354092fba79295a"
+        },
+        {
+          "title": "Using machine learning to assess the livelihood impact of electricity\naccess",
+          "year": 2022,
+          "source": "https://arxiv.org/html/2305.01783v1#bib.bib33",
+          "referenceTextSha256": "c3f63683b2626f552d5de307aa6babfcdb7ea27be6bd40090af5926a6229ed82"
+        },
+        {
+          "title": "A generalizable and accessible approach to machine learning with\nglobal satellite imagery",
+          "year": 2021,
+          "source": "https://arxiv.org/html/2305.01783v1#bib.bib34",
+          "referenceTextSha256": "1382e2918e683eb7ccd1af6bd8d7820f7694bae494411d18daa700d1d4fe3f87"
+        },
+        {
+          "title": "Evaluation challenges for geospatial ml",
+          "year": 2023,
+          "source": "https://arxiv.org/html/2305.01783v1#bib.bib35",
+          "referenceTextSha256": "9ffd1fcfcce489b9daf03ecd0aa7153cb5eca074a21954730584e4b7fa9a9cdd",
+          "arxiv": "2303.18087"
+        },
+        {
+          "title": "Global high-resolution estimates of the United Nations Human\nDevelopment Index using satellite imagery and machine-learning",
+          "year": 2023,
+          "source": "https://arxiv.org/html/2305.01783v1#bib.bib36",
+          "referenceTextSha256": "fa8cb07f0f570de3f843edd67956bd8ca1cfc4cc1d86036097fffe14c7d65191"
+        },
+        {
+          "title": "Geographic microtargeting of social assistance with high-resolution\npoverty maps",
+          "year": 2022,
+          "source": "https://arxiv.org/html/2305.01783v1#bib.bib37",
+          "referenceTextSha256": "7e722514b5ad922d3c4e8bb25223e5025b811bca033321b518f7e6618409f8a7"
+        },
+        {
+          "title": "Mapping poverty using mobile phone and satellite data",
+          "year": 2017,
+          "source": "https://arxiv.org/html/2305.01783v1#bib.bib38",
+          "referenceTextSha256": "bba2c4c395090fe2b16f52a2ea489a7e3cd1d18d3e0bda36813bed0fb94494fb"
+        },
+        {
+          "title": "Mapping poverty in the Philippines using machine learning,\nsatellite imagery, and crowd-sourced geospatial information",
+          "year": 2019,
+          "source": "https://arxiv.org/html/2305.01783v1#bib.bib39",
+          "referenceTextSha256": "4663591753283dfccd11e3ba122730323a6a93a66590e898f36a8d6f2aaa3977"
+        },
+        {
+          "title": "Spatial cross-validation is not the right way to evaluate map\naccuracy",
+          "year": 2021,
+          "source": "https://arxiv.org/html/2305.01783v1#bib.bib40",
+          "referenceTextSha256": "4c089ee686e6e8cefe12346e1c52927704903fa9f1372172d9e9f3e0872574a8"
+        },
+        {
+          "title": "Using publicly available satellite imagery and deep learning to\nunderstand economic well-being in Africa",
+          "year": 2020,
+          "source": "https://arxiv.org/html/2305.01783v1#bib.bib41",
+          "referenceTextSha256": "c3a9b2dd9febcf33ebda9f2f89c9b65a1bc64fd78d45f2d64f329473f2b59de1"
+        },
+        {
+          "title": "Segmenting across places: The need for fair transfer learning with\nsatellite imagery",
+          "year": 2022,
+          "source": "https://arxiv.org/html/2305.01783v1#bib.bib42",
+          "referenceTextSha256": "3579bc1dd93cd5762280f8d82e40b8c1b1b50fb96dac1264b2c005474d2ef6f4"
+        }
+      ],
+      "frontierReferenceCandidates": [
+        {
+          "candidate": "candidate-b4f9bf577094b1b2",
+          "title": "Multi-Task Observation Using Satellite Imagery and Kitchen Sinks\n(MOSAIKS) API",
+          "year": 2022,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2305.01783v1#bib.bib12",
+          "existingPaperId": null
+        },
+        {
+          "candidate": "candidate-28a82ca435d1e3cb",
+          "title": "Poverty from space: Using high resolution satellite imagery for\nestimating economic well-being",
+          "year": 2022,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2305.01783v1#bib.bib15",
+          "existingPaperId": null
+        },
+        {
+          "candidate": "candidate-b6337b74b1e3202a",
+          "title": "Evaluation challenges for geospatial ml",
+          "year": 2023,
+          "arxiv": "2303.18087",
+          "source": "https://arxiv.org/html/2305.01783v1#bib.bib35",
+          "existingPaperId": null
+        },
+        {
+          "candidate": "candidate-8ebbde3c86133577",
+          "title": "Global high-resolution estimates of the United Nations Human\nDevelopment Index using satellite imagery and machine-learning",
+          "year": 2023,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2305.01783v1#bib.bib36",
+          "existingPaperId": null
+        },
+        {
+          "candidate": "candidate-17e9411555ea4fab",
+          "title": "Geographic microtargeting of social assistance with high-resolution\npoverty maps",
+          "year": 2022,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2305.01783v1#bib.bib37",
+          "existingPaperId": null
+        },
+        {
+          "candidate": "candidate-768bc59c5d5b0057",
+          "title": "Segmenting across places: The need for fair transfer learning with\nsatellite imagery",
+          "year": 2022,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2305.01783v1#bib.bib42",
+          "existingPaperId": null
+        }
+      ],
+      "reviewedSectionEvidence": [
+        {
+          "heading": "1.1 Related work",
+          "sha256": "daf09f8ef23cefa3a82f152cf98916faaa9595fe3f003158da835000fde3e1ed",
+          "excerptCharacters": 1500
+        },
+        {
+          "heading": "2 Data and Methods",
+          "sha256": "654a8200342e49c0f5a02964a0794c45a370676109b2edf640afaf55834eee15",
+          "excerptCharacters": 1500
+        },
+        {
+          "heading": "3.2 Systematic biases in prediction errors",
+          "sha256": "e157079e81abc9ccf711f46f5292182deb1d098b6854f5169fc1fd5f88aaf711",
+          "excerptCharacters": 1500
+        }
+      ]
+    },
+    "2406.11282": {
+      "arxiv": "2406.11282",
+      "candidate": "candidate-f3b28860c4eb94b1",
+      "title": "From Pixels to Progress: Generating Road Network from Satellite Imagery for Socioeconomic Insights in Impoverished Areas",
+      "source": "https://arxiv.org/html/2406.11282v1",
+      "checkedAt": "2026-12-06T23:42:20+00:00",
+      "downloadedPdf": false,
+      "status": "primary-bibliography-parsed",
+      "resolvedUrl": "https://arxiv.org/html/2406.11282v1",
+      "sourceSha256": "9ee00880a77e387f94e4098e7f6f60af8b84e735f3989013449a1bc66a99eb18",
+      "sectionHeadings": [
+        "1 Introduction",
+        "2 Related Work",
+        "2.1 Satellite Imagery-based Road Extraction",
+        "2.2 Transportation Infrastructure-based Socioeconomic Study",
+        "3 Method",
+        "3.1 Data Pre-processing",
+        "3.2 Road Segmentation",
+        "3.3 Morphological Operations",
+        "3.4 Graph Extraction",
+        "4 Experiments",
+        "4.1 Experimental Setup",
+        "4.1.1 Satellite Imagery",
+        "4.1.2 Road Network Ground Truth",
+        "4.1.3 Implementation Details",
+        "4.1.4 Evaluation Metrics",
+        "4.1.5 Baselines",
+        "4.2 Performance Comparison",
+        "4.3 Case Study",
+        "4.4 Generated Road Network Dataset",
+        "5 Socioeconomic Analysis",
+        "5.1 Scaling Law of Road Network",
+        "5.2 Correlation Analysis of Road Network",
+        "5.3 Estimated Impacts of Road Network",
+        "6 Conclusion",
+        "Acknowledgements",
+        "References",
+        "Appendix A Additional Information on Experiments",
+        "A.1 Validation Dataset Statistics",
+        "A.2 Evaluation Metrics",
+        "A.3 Road Classification",
+        "Appendix B Dataset Description and Additional Socioeconomic Analysis",
+        "B.1 Dataset Characteristics",
+        "B.2 Road Network Features with County Size",
+        "B.3 Inequality of Road Network Expansion",
+        "B.4 Scaling Law of Road Network in Year 2017",
+        "B.5 Correlation Analysis in Year 2017",
+        "B.6 Division of Control and Treatment Groups in Causal Analysis of Road Network",
+        "Instructions for reporting errors"
+      ],
+      "bibliographyCount": 49,
+      "parsedBibliographyTitles": 48,
+      "tableCount": 3,
+      "figureCount": 38,
+      "references": [
+        {
+          "title": "Semiparametric difference-in-differences estimators",
+          "year": 2005,
+          "source": "https://arxiv.org/html/2406.11282v1#bib.bib1",
+          "referenceTextSha256": "d518009ceab197121c0e688dcf67d037c0d669351eac687f897ba6e78c98e8b4"
+        },
+        {
+          "title": "Graph sampling for map comparison",
+          "year": 2021,
+          "source": "https://arxiv.org/html/2406.11282v1#bib.bib2",
+          "referenceTextSha256": "04f40f8b2e45b5f618f7bd7882bf0bb1b95bef678ecec6b9503561705583a201"
+        },
+        {
+          "title": "An analysis of the causal relationship between transportation and gdp: A time-series approach for the united states",
+          "year": 2017,
+          "source": "https://arxiv.org/html/2406.11282v1#bib.bib3",
+          "referenceTextSha256": "8c6ed9070cef4e394d59319dadb90986fea575ea721c50d33aa70878c1674bde"
+        },
+        {
+          "title": "A comparative analysis on the factors promoting china’s economic growth based on demand",
+          "year": 2011,
+          "source": "https://arxiv.org/html/2406.11282v1#bib.bib4",
+          "referenceTextSha256": "27b3742d8659661e6e7e4e7bb593d98d8741bef8c9c1b300b644a26878e2819b"
+        },
+        {
+          "title": "On the road: Access to transportation infrastructure and economic growth in china",
+          "year": 2020,
+          "source": "https://arxiv.org/html/2406.11282v1#bib.bib5",
+          "referenceTextSha256": "02a4551c9fd2180ebe69a8acd5ac78f6da16642f5b1332154a88d1b927d87e80"
+        },
+        {
+          "title": "Blur image detection using laplacian operator and open-cv",
+          "year": 2016,
+          "source": "https://arxiv.org/html/2406.11282v1#bib.bib6",
+          "referenceTextSha256": "acdcda87dabdfee88ee72f2cc52aa38dbdf420d8860e10d55ede7864efb4ea3e"
+        },
+        {
+          "title": "The origins of scaling in cities",
+          "year": 2013,
+          "source": "https://arxiv.org/html/2406.11282v1#bib.bib7",
+          "referenceTextSha256": "26e3ac78e6d42c56d0d1ede468cead067475f8982b3cbb7aeb984ca2963917ac"
+        },
+        {
+          "title": "Inferring road maps from global positioning system traces: Survey and comparative evaluation",
+          "year": 2012,
+          "source": "https://arxiv.org/html/2406.11282v1#bib.bib8",
+          "referenceTextSha256": "13c45e9a1b67ddf2511945bc188401950bf081b1a528250f04c9710526e0c84f"
+        },
+        {
+          "title": "Vision Transformer Adapter for Dense Predictions",
+          "year": 2023,
+          "source": "https://arxiv.org/html/2406.11282v1#bib.bib9",
+          "referenceTextSha256": "edf8c055032d6635b03b04fa197d8d6c558f619dfcf14477ac2b31f54d13fe27"
+        },
+        {
+          "title": "China administrative division shp",
+          "year": 2023,
+          "source": "https://arxiv.org/html/2406.11282v1#bib.bib10",
+          "referenceTextSha256": "f33453e3422cdf7e8af97df7e02f2e94939a044196c0e782f0080d9ec342ec1c"
+        },
+        {
+          "title": "Digital image processing ",
+          "year": 1987,
+          "source": "https://arxiv.org/html/2406.11282v1#bib.bib12",
+          "referenceTextSha256": "2729c17bef85ba75c3f158211c48a72e29e595ddba91bac572e211e6e7dbf228"
+        },
+        {
+          "title": "Openstreetmap: User-generated street maps",
+          "year": 2008,
+          "source": "https://arxiv.org/html/2406.11282v1#bib.bib13",
+          "referenceTextSha256": "30e90829d6ddf344dbb22443ebcfcb767620309d6df9c3d66a81b81338b8e40a"
+        },
+        {
+          "title": "Single image haze removal using dark channel prior",
+          "year": 2010,
+          "source": "https://arxiv.org/html/2406.11282v1#bib.bib14",
+          "referenceTextSha256": "dd0f4934b45a1e1f2a7cab4442bce66b1a5bf7ebbfaa8b4e7dac9bc501e9db2e"
+        },
+        {
+          "title": "Transport infrastructure and economic growth in nigeria",
+          "year": 2009,
+          "source": "https://arxiv.org/html/2406.11282v1#bib.bib15",
+          "referenceTextSha256": "2f0b8b721be6793df496a7620a4ce42f58b3e8678175cdc0378c5a1551a3a6a0"
+        },
+        {
+          "title": "Network structure and city size",
+          "year": 2012,
+          "source": "https://arxiv.org/html/2406.11282v1#bib.bib16",
+          "referenceTextSha256": "6d96499f7ad21af243672d0fcf341cb4404837cced04f9c0d42cbf9e7d8c34cf"
+        },
+        {
+          "title": "Applied regression: An introduction , volume 22",
+          "year": 2015,
+          "source": "https://arxiv.org/html/2406.11282v1#bib.bib17",
+          "referenceTextSha256": "0671aff16486546173f1abc79147663d71c310aca00e5218239c359a2aac117d"
+        },
+        {
+          "title": "Generating community road network from gps trajectories via style transfer",
+          "year": 2022,
+          "source": "https://arxiv.org/html/2406.11282v1#bib.bib18",
+          "referenceTextSha256": "e1121ad0bf8c88b8cc0830ca93c11a45a066cce4686137e43cd9dcd63620a726"
+        },
+        {
+          "title": "Roadnet: Learning to comprehensively analyze road networks in complex urban scenes from high-resolution remotely sensed images",
+          "year": 2018,
+          "source": "https://arxiv.org/html/2406.11282v1#bib.bib19",
+          "referenceTextSha256": "3c5ef1dfe4655bc7e83bc3830064d3c7a7348bff87baf96bf1f4b4051cb59a3a"
+        },
+        {
+          "title": "CoANet: Connectivity attention network for road extraction from satellite imagery",
+          "year": 2021,
+          "source": "https://arxiv.org/html/2406.11282v1#bib.bib20",
+          "referenceTextSha256": "7596e34afb3100e0e99f85b1794f2355d2b2a86a00a075616362d1e4961fe134"
+        },
+        {
+          "title": "CoANet: Connectivity attention network for road extraction from satellite imagery github page",
+          "year": 2021,
+          "source": "https://arxiv.org/html/2406.11282v1#bib.bib21",
+          "referenceTextSha256": "a37cfdf38bf653094ba71df30512ad7f603f75476ec6e4dcb07705db9c7512e5"
+        },
+        {
+          "title": "Learning to detect roads in high-resolution aerial images",
+          "year": 2010,
+          "source": "https://arxiv.org/html/2406.11282v1#bib.bib22",
+          "referenceTextSha256": "2b7ac6087c5bb0c52634c2d0873393660c52bc74292c573731a28f0dd9f8f74c"
+        },
+        {
+          "title": "Machine learning for aerial image labeling ",
+          "year": 2013,
+          "source": "https://arxiv.org/html/2406.11282v1#bib.bib23",
+          "referenceTextSha256": "ec37632b8b8705207aaa4d1ab6cb45d4df55f032b054b5a961d4483c9c44948d"
+        },
+        {
+          "title": "Detecting roads from satellite imagery in the developing world",
+          "year": 2019,
+          "source": "https://arxiv.org/html/2406.11282v1#bib.bib24",
+          "referenceTextSha256": "f7cef2e8914b2f5afcd77abc06af42600e4afc50ee2f2ad128b7dca68c771dc2"
+        },
+        {
+          "title": "Making cities and human settlements inclusive, safe, resilient and sustainable, sl: Sustainable urbanization summit",
+          "year": 2016,
+          "source": "https://arxiv.org/html/2406.11282v1#bib.bib25",
+          "referenceTextSha256": "b9f4799f440491ea99354478b632b828c6bde4b9d584299d08b7b7186b7ce25a"
+        },
+        {
+          "title": "Street centrality and densities of retail and services in bologna, italy",
+          "year": 2009,
+          "source": "https://arxiv.org/html/2406.11282v1#bib.bib26",
+          "referenceTextSha256": "7c89118b99b7a4c89ae0c0171408e697df8019ffdd33464b16c0ff90832b714b"
+        },
+        {
+          "title": "Effect of transportation infrastructure on economic growth in india: The vecm approach",
+          "year": 2013,
+          "source": "https://arxiv.org/html/2406.11282v1#bib.bib27",
+          "referenceTextSha256": "32ff801b6623db7b456aec49dd730f7697fea8e487d37c11b998abb4fd451e4a"
+        },
+        {
+          "title": "Using machine learning to assess the livelihood impact of electricity access",
+          "year": 2022,
+          "source": "https://arxiv.org/html/2406.11282v1#bib.bib28",
+          "referenceTextSha256": "f7f3551f3cd6df22603e9deeb9ae9733a68c8b8362f13d4234af8e78a27cf088"
+        },
+        {
+          "title": "Learning to generate maps from trajectories",
+          "year": 2020,
+          "source": "https://arxiv.org/html/2406.11282v1#bib.bib29",
+          "referenceTextSha256": "5b0ff21eb3c5ff370ede7fc7812b2e11887542678e1b5bf42d05f228630f8ce1"
+        },
+        {
+          "title": "Infrastructure investment and its impact to regional development",
+          "year": 2020,
+          "source": "https://arxiv.org/html/2406.11282v1#bib.bib30",
+          "referenceTextSha256": "0d8f411a1e9dbb2c76642d93dbca5088190a0f0d7b2fb7ca86b13a78d5d1b2b2"
+        },
+        {
+          "title": "Automatic generation of road network map from massive gps, vehicle trajectories",
+          "year": 2009,
+          "source": "https://arxiv.org/html/2406.11282v1#bib.bib31",
+          "referenceTextSha256": "43a75d4032d3c77b472bfe2867b19e82ce0736b8ddd7fb9b975d57e4aae0c881"
+        },
+        {
+          "title": "Topological street-network characterization through feature-vector and cluster analysis",
+          "year": 2018,
+          "source": "https://arxiv.org/html/2406.11282v1#bib.bib32",
+          "referenceTextSha256": "5bfa29cc29b2419fc85df4fb8d40cd3e6734c3bd60c62635f824d9385f55791e"
+        },
+        {
+          "title": "List of 832 impoverished counties nationwide",
+          "year": 2014,
+          "source": "https://arxiv.org/html/2406.11282v1#bib.bib33",
+          "referenceTextSha256": "d34736d689ffb78081bfaf92c9fc2ac15a1427608be48bd9a78b708ee69a8773"
+        },
+        {
+          "title": "Transforming our world: the 2030 agenda for sustainable development",
+          "year": 2015,
+          "source": "https://arxiv.org/html/2406.11282v1#bib.bib34",
+          "referenceTextSha256": "211f6481dcd4404640ff6198692307a2fe1a61f0d306f3b8693f5edbc8189b62"
+        },
+        {
+          "title": "Leaving no one behind: Equality and non-discrimination at the heart of sustainable development",
+          "year": 2017,
+          "source": "https://arxiv.org/html/2406.11282v1#bib.bib35",
+          "referenceTextSha256": "0a9bb97f331bfb1f9305d2379fd8349639fa7f69a51229f809e67af235d24348"
+        },
+        {
+          "title": "Spacenet: A remote sensing dataset and challenge series",
+          "year": 2018,
+          "source": "https://arxiv.org/html/2406.11282v1#bib.bib36",
+          "referenceTextSha256": "f5dfb09e3f550fa7f552c47f08ea73d321a00ad37df641fee141be2ff5087579",
+          "arxiv": "1807.01232"
+        },
+        {
+          "title": "Openstreetmap: Challenges and opportunities in machine learning and remote sensing",
+          "year": 2020,
+          "source": "https://arxiv.org/html/2406.11282v1#bib.bib37",
+          "referenceTextSha256": "0f55d3fdb621ce9a078a001af8d81233a2c9ede2f93304a5ea3e2affccda54a3"
+        },
+        {
+          "title": "Loveda: A remote sensing land-cover dataset for domain adaptive semantic segmentation",
+          "year": 2021,
+          "source": "https://arxiv.org/html/2406.11282v1#bib.bib38",
+          "referenceTextSha256": "c8399f17d788e419271e6393bded2509e1258d891efe4daf59fd80b2a04418d1"
+        },
+        {
+          "title": "Incentive based emergency demand response effectively reduces peak load during heatwave without harm to vulnerable groups",
+          "year": 2023,
+          "source": "https://arxiv.org/html/2406.11282v1#bib.bib39",
+          "referenceTextSha256": "7963363d90159723380f629f1536dca94b11db9121fcde482a29420ce682d83c"
+        },
+        {
+          "title": "Road networks as collections of minimum cost paths",
+          "year": 2015,
+          "source": "https://arxiv.org/html/2406.11282v1#bib.bib40",
+          "referenceTextSha256": "9096e52e5979aac15926a2ceaf3d2fe7f799a8f9f73674f204eec9e689d77f10"
+        },
+        {
+          "title": "A satellite imagery dataset for long-term sustainable development in united states cities",
+          "year": 2023,
+          "source": "https://arxiv.org/html/2406.11282v1#bib.bib41",
+          "referenceTextSha256": "c07fb4159ff101cbc55ab48629e14b086c33bbd2655e018404c7fd5d5480e67e"
+        },
+        {
+          "title": "Road extraction from satellite imagery by road context and full-stage feature",
+          "year": 2022,
+          "source": "https://arxiv.org/html/2406.11282v1#bib.bib42",
+          "referenceTextSha256": "3991976c2252dada6c18e7b3dd259b8ebb843644a9a18a4cb7272c2eb069189b"
+        },
+        {
+          "title": "The role of transport infrastructure in economic growth: Empirical evidence in the uk",
+          "year": 2023,
+          "source": "https://arxiv.org/html/2406.11282v1#bib.bib43",
+          "referenceTextSha256": "6b768077d506b95691451dd12f47a99f3f678e4402ef8b5486db28f2f8fcced5"
+        },
+        {
+          "title": "A fast parallel algorithm for thinning digital patterns",
+          "year": 1984,
+          "source": "https://arxiv.org/html/2406.11282v1#bib.bib44",
+          "referenceTextSha256": "976bb6d9d945ebecd0482bd7d475566bceff211c7fc292c20028b404ad32de75"
+        },
+        {
+          "title": "Road extraction by deep residual u-net",
+          "year": 2018,
+          "source": "https://arxiv.org/html/2406.11282v1#bib.bib45",
+          "referenceTextSha256": "793404699f71aece8ea3824844f9c9afd55cb618c2b6714442d18f14bac24461"
+        },
+        {
+          "title": "Infrastructure investment and regional economic growth: Evidence from yangtze river economic zone",
+          "year": 2021,
+          "source": "https://arxiv.org/html/2406.11282v1#bib.bib46",
+          "referenceTextSha256": "19307ef917c2806fb1555e185132896037aa809dcc885b956e9d186379dc2e23"
+        },
+        {
+          "title": "Uv-sam: Adapting segment anything model for urban village identification",
+          "year": 2024,
+          "source": "https://arxiv.org/html/2406.11282v1#bib.bib47",
+          "referenceTextSha256": "7aa6b3c5994a53f5e321e9d5429ccc25ee2bc96a6278f5fe2a91e53ab4acbfe1"
+        },
+        {
+          "title": "Investigating the completeness and omission roads of openstreetmap data in hubei, china by comparing with street map and street view",
+          "year": 2019,
+          "source": "https://arxiv.org/html/2406.11282v1#bib.bib48",
+          "referenceTextSha256": "d13f975aee9e575e154c75dee14c655eb26bf30663c51666518519172cc2289f",
+          "arxiv": "1909.04323"
+        },
+        {
+          "title": "Road construction, economic growth, and poverty alleviation in china",
+          "year": 2022,
+          "source": "https://arxiv.org/html/2406.11282v1#bib.bib49",
+          "referenceTextSha256": "b6b4f3fac48d59bbf1cc75c34405122f09afefec50262bf549ec71cad2b38a76"
+        }
+      ],
+      "frontierReferenceCandidates": [
+        {
+          "candidate": "candidate-3441a67128059a90",
+          "title": "Generating community road network from gps trajectories via style transfer",
+          "year": 2022,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2406.11282v1#bib.bib18",
+          "existingPaperId": null
+        },
+        {
+          "candidate": "candidate-6d10aa8141b281b0",
+          "title": "A satellite imagery dataset for long-term sustainable development in united states cities",
+          "year": 2023,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2406.11282v1#bib.bib41",
+          "existingPaperId": null
+        },
+        {
+          "candidate": "candidate-9f075c1ddf563294",
+          "title": "Road extraction from satellite imagery by road context and full-stage feature",
+          "year": 2022,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2406.11282v1#bib.bib42",
+          "existingPaperId": null
+        },
+        {
+          "candidate": "candidate-d7f11d00486da9f9",
+          "title": "Uv-sam: Adapting segment anything model for urban village identification",
+          "year": 2024,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2406.11282v1#bib.bib47",
+          "existingPaperId": "arxiv-2401.08083"
+        }
+      ],
+      "reviewedSectionEvidence": [
+        {
+          "heading": "2 Related Work",
+          "sha256": "2446c4606c347e032d803636744173c9fa83225817ceb078b18e5e3afb95c885",
+          "excerptCharacters": 1500
+        },
+        {
+          "heading": "3.2 Road Segmentation",
+          "sha256": "8ad96cdba79fcec4227572b4c8597ff066c7ed47b728a41095b4bc1e5571ec6e",
+          "excerptCharacters": 850
+        },
+        {
+          "heading": "3.4 Graph Extraction",
+          "sha256": "15bcea1f7d06f74fe5b2532d744d181297eba133330c32c4ad77486bc3f5b56b",
+          "excerptCharacters": 1000
+        },
+        {
+          "heading": "4 Experiments",
+          "sha256": "0028cb40b51ebf18fb541ba7f6570b2c7fd82fbf1824bd2671502cd9aa81a6d8",
+          "excerptCharacters": 1500
+        },
+        {
+          "heading": "4.1 Experimental Setup",
+          "sha256": "0028cb40b51ebf18fb541ba7f6570b2c7fd82fbf1824bd2671502cd9aa81a6d8",
+          "excerptCharacters": 1500
+        },
+        {
+          "heading": "4.2 Performance Comparison",
+          "sha256": "14384a287936fa40640e9a869e76b5da49491270551ae9f6dddf6547404f33c4",
+          "excerptCharacters": 1500
+        },
+        {
+          "heading": "Appendix A Additional Information on Experiments",
+          "sha256": "458eb2be84bef0515d83d324598406ff0bb0273cb29968ff83f09c054aa7be74",
+          "excerptCharacters": 1500
+        }
+      ]
+    },
+    "2402.15659": {
+      "arxiv": "2402.15659",
+      "candidate": "candidate-490e6ef0f17d847e",
+      "title": "DeepLight: Reconstructing High-Resolution Observations of Nighttime Light With Multi-Modal Remote Sensing Data",
+      "source": "https://arxiv.org/html/2402.15659v3",
+      "checkedAt": "2026-12-06T23:42:24+00:00",
+      "downloadedPdf": false,
+      "status": "primary-bibliography-parsed",
+      "resolvedUrl": "https://arxiv.org/html/2402.15659v3",
+      "sourceSha256": "d8e78b61ab33d48bd0dacf6eb64986eca2cbc330ad28598e94b048820502f659",
+      "sectionHeadings": [
+        "1 Introduction",
+        "2 Related Work",
+        "2.1 Calibration-Based Methods in Remote Sensing",
+        "2.2 Super-Resolution -Based Methods in Computer Vision",
+        "3 DeepLightMD",
+        "3.1 Data Collection",
+        "3.2 Dataset Exploration",
+        "4 DeepLightSR",
+        "4.1 Overall Architecture",
+        "4.2 The Calibration-Aware Alignment (CAA)",
+        "4.3 Auxiliary-to-main Multi-Modality Feature Fusion (AMFF)",
+        "4.4 Auxiliary-Embedded Refinement (AER)",
+        "5 Experiments",
+        "5.1 Experimental Setups",
+        "5.2 Experimental Results on DeepLightMD",
+        "5.3 Ablation Study",
+        "6 Conclusion and Future Work",
+        "Acknowledgements",
+        "References",
+        "Instructions for reporting errors"
+      ],
+      "bibliographyCount": 43,
+      "parsedBibliographyTitles": 43,
+      "tableCount": 2,
+      "figureCount": 5,
+      "references": [
+        {
+          "title": "Deblurring dmsp nighttime lights: A new method using gaussian filters\nand frequencies of illumination",
+          "year": 2018,
+          "source": "https://arxiv.org/html/2402.15659v3#bib.bib1",
+          "referenceTextSha256": "ec99f3833eadb5628a330f1b4d4554d99c1ea2cb30a851f57f555beef050f08c"
+        },
+        {
+          "title": "An extended time series (2000-2018) of global npp-viirs-like\nnighttime light data from a cross-sensor calibration",
+          "year": 2021,
+          "source": "https://arxiv.org/html/2402.15659v3#bib.bib2",
+          "referenceTextSha256": "b32fc4304e7680e923b79bb07ef743459daf88c0856393214f9e7b609a6fcd04"
+        },
+        {
+          "title": "Deformable convolutional networks",
+          "year": 2017,
+          "source": "https://arxiv.org/html/2402.15659v3#bib.bib3",
+          "referenceTextSha256": "50815dc17f13cc8797135e8ce82319f80a277139fb4901b0be99710e63e393e1"
+        },
+        {
+          "title": "Deep coupled ista network for multi-modal image super-resolution",
+          "year": 2020,
+          "source": "https://arxiv.org/html/2402.15659v3#bib.bib4",
+          "referenceTextSha256": "cd0aad31d6e6cdca876166673699d5e537b84b39ad4213263c9a97651714f3e0"
+        },
+        {
+          "title": "Bidirectional dilation transformer for multispectral and\nhyperspectral image fusion",
+          "year": 2023,
+          "source": "https://arxiv.org/html/2402.15659v3#bib.bib5",
+          "referenceTextSha256": "4dbfa6312bc887fac2641574babc207af62ac12a4475c0ca51a46238ceabd151"
+        },
+        {
+          "title": "Image super-resolution using deep convolutional networks",
+          "year": 2016,
+          "source": "https://arxiv.org/html/2402.15659v3#bib.bib6",
+          "referenceTextSha256": "c012919bcbaf3d55a15770a0456c8344f1dddccffb0d2e47359dd2720f385622"
+        },
+        {
+          "title": "An adaptive image fusion method for sentinel-2 images and\nhigh-resolution images with long-time intervals",
+          "year": 2023,
+          "source": "https://arxiv.org/html/2402.15659v3#bib.bib7",
+          "referenceTextSha256": "ab305201300d33d9b6adeb63d45fd2671083de3afe9779e067f1db80b84198a1"
+        },
+        {
+          "title": "Building bridges across spatial and temporal resolutions:\nReference-based super-resolution via change priors and conditional diffusion\nmodel",
+          "year": 2024,
+          "source": "https://arxiv.org/html/2402.15659v3#bib.bib8",
+          "referenceTextSha256": "d2b9de70aaaef6dc6623be62c05332db46a4a8939447e1fbaa82ab18475f3267",
+          "arxiv": "2403.17460"
+        },
+        {
+          "title": "Mapping city lights with nighttime data from the dmsp operational\nlinescan system",
+          "year": 1997,
+          "source": "https://arxiv.org/html/2402.15659v3#bib.bib9",
+          "referenceTextSha256": "3da61f2535fa1d77e7f7c91cbc1563bdfd4bc80fc0d79ba2d37c295de6af0149"
+        },
+        {
+          "title": "A fifteen year record of global natural gas flaring derived from\nsatellite data",
+          "year": 2009,
+          "source": "https://arxiv.org/html/2402.15659v3#bib.bib10",
+          "referenceTextSha256": "f26943134252aae9889c89de01930a0af5999631cd9d586463c10b1a2bdadb24"
+        },
+        {
+          "title": "The new world atlas of artificial night sky brightness",
+          "year": 2016,
+          "source": "https://arxiv.org/html/2402.15659v3#bib.bib11",
+          "referenceTextSha256": "93a9ac2b7e08d6968c8ef7139b6a90f73139b9951b5be81479d57422cb1ef4fb"
+        },
+        {
+          "title": "Cross-modality high-frequency transformer for mr image\nsuper-resolution",
+          "year": 2022,
+          "source": "https://arxiv.org/html/2402.15659v3#bib.bib12",
+          "referenceTextSha256": "d5c2b3410bbc8bbc73377be3c933c1c15b5441a823a3adcae4b7b1a5579b92a5"
+        },
+        {
+          "title": "Annual maps of global artificial impervious area (gaia) between 1985\nand",
+          "year": 2020,
+          "source": "https://arxiv.org/html/2402.15659v3#bib.bib13",
+          "referenceTextSha256": "aa4f5a86c8be4f7093ce3bfb64f060e7e630b73964442fdb3d9d79f1bf6d2090"
+        },
+        {
+          "title": "Sdgsat-1: the world’s first scientific satellite for sustainable\ndevelopment goals",
+          "year": 2023,
+          "source": "https://arxiv.org/html/2402.15659v3#bib.bib14",
+          "referenceTextSha256": "64184917e438a8be8cddcf85d751e12c1368169caee2cbfe54f5b16445eef426"
+        },
+        {
+          "title": "Toward unaligned guided thermal super-resolution",
+          "year": 2022,
+          "source": "https://arxiv.org/html/2402.15659v3#bib.bib15",
+          "referenceTextSha256": "7a537768526d13317536ec78e6695c0e7bc53c0e9c1823426459d39ed05d6b4e"
+        },
+        {
+          "title": "Remote sensing image superresolution using deep residual channel\nattention",
+          "year": 2019,
+          "source": "https://arxiv.org/html/2402.15659v3#bib.bib16",
+          "referenceTextSha256": "6bb5e4d7c951bc8d8a99757972e30f614b2d4b1d2b7c5dd6117df071b6622d91"
+        },
+        {
+          "title": "Application of dmsp/ols nighttime light images: A meta-analysis and a\nsystematic literature review",
+          "year": 2014,
+          "source": "https://arxiv.org/html/2402.15659v3#bib.bib17",
+          "referenceTextSha256": "825abf81761a9a342d7614d8ef167a82870eeccf081376cbfad606154f70308f"
+        },
+        {
+          "title": "Spatial transformer networks",
+          "year": 2015,
+          "source": "https://arxiv.org/html/2402.15659v3#bib.bib18",
+          "referenceTextSha256": "c42ae8c1e4e45b6548f2d6572ce475ad0cec031af5fd1976dae439d746aaf9b3"
+        },
+        {
+          "title": "Hole-filled srtm for the globe version 4",
+          "year": 2008,
+          "source": "https://arxiv.org/html/2402.15659v3#bib.bib19",
+          "referenceTextSha256": "1841506418746940337aef83d1d547af90d8c405056859517519707a27f72450"
+        },
+        {
+          "title": "The spectral image processing system (sips)—interactive\nvisualization and analysis of imaging spectrometer data",
+          "year": 1993,
+          "source": "https://arxiv.org/html/2402.15659v3#bib.bib20",
+          "referenceTextSha256": "3cb4d4278198b4a6c5e9700f54a1b7f8e3111c48ed849849b532a82cdd2f1404"
+        },
+        {
+          "title": "Photo-realistic single image super-resolution using a generative\nadversarial network",
+          "year": 2017,
+          "source": "https://arxiv.org/html/2402.15659v3#bib.bib21",
+          "referenceTextSha256": "ea532852e10e1e22cdc7be3af85303ece96b7b6321b92d5df789cb6f00c2b718"
+        },
+        {
+          "title": "Remote sensing of night lights: A review and an outlook for the\nfuture",
+          "year": 2020,
+          "source": "https://arxiv.org/html/2402.15659v3#bib.bib22",
+          "referenceTextSha256": "ced06192b7117d8cdf18e49928f947235b53acb2a98f4705c1ee5ced326f4794"
+        },
+        {
+          "title": "Planar block adjustment for china’s land regions with luojia1-01\nnighttime light imagery",
+          "year": 2019,
+          "source": "https://arxiv.org/html/2402.15659v3#bib.bib23",
+          "referenceTextSha256": "e11f02153354335bb4a78fbd0ddcf1581c2f14bf1e23c6e07ef55c46b6c5bfd1"
+        },
+        {
+          "title": "Monitoring hourly night-time light by an unmanned aerial vehicle and\nits implications to satellite remote sensing",
+          "year": 2020,
+          "source": "https://arxiv.org/html/2402.15659v3#bib.bib24",
+          "referenceTextSha256": "b37a7b7c98ee6c1f0643adada2ed5233a7c793ecb82ecdbc286a43b9c32183e7"
+        },
+        {
+          "title": "Unpaired image super-resolution using pseudo-supervision",
+          "year": 2020,
+          "source": "https://arxiv.org/html/2402.15659v3#bib.bib25",
+          "referenceTextSha256": "9183c0697d0b49cec6d9befb7cc14556735000d7707722f2fe58621bd4dc34b1"
+        },
+        {
+          "title": "Earth observations for sustainable development goals",
+          "year": 2023,
+          "source": "https://arxiv.org/html/2402.15659v3#bib.bib26",
+          "referenceTextSha256": "a98e50b954f54864b786b8627890e6bfb314628ca697a97c5d1f4453b88aad5c"
+        },
+        {
+          "title": "Estimating global economic well-being with unlit settlements",
+          "year": 2022,
+          "source": "https://arxiv.org/html/2402.15659v3#bib.bib27",
+          "referenceTextSha256": "723b0992da4a536c26ebea95c1a658badd16ca8a43ff012c0ea0259b96a93fa1"
+        },
+        {
+          "title": "Blind image quality evaluation using perception based features",
+          "year": 2015,
+          "source": "https://arxiv.org/html/2402.15659v3#bib.bib28",
+          "referenceTextSha256": "ab5934957e569f06e4b49bdf77f118e58767de2e852141d935d1822c2003243b"
+        },
+        {
+          "title": "Single pair cross-modality super resolution",
+          "year": 2021,
+          "source": "https://arxiv.org/html/2402.15659v3#bib.bib29",
+          "referenceTextSha256": "7a4cdf5e74514fc6f98c3180df9aca36524f8580f1578d625487939057a34613"
+        },
+        {
+          "title": "Real-time single image and video super-resolution using an efficient\nsub-pixel convolutional neural network",
+          "year": 2016,
+          "source": "https://arxiv.org/html/2402.15659v3#bib.bib30",
+          "referenceTextSha256": "089f6cc36cc7b346ad5cc4fd877402bfb025e6c4881ae7ee6722aa7faa414e44"
+        },
+        {
+          "title": "Learning scene structure guidance via cross-task knowledge transfer\nfor single depth super-resolution",
+          "year": 2021,
+          "source": "https://arxiv.org/html/2402.15659v3#bib.bib31",
+          "referenceTextSha256": "8ebae46a162c32559721355bf7b3f797f0edfb6ff5c1b5e0b5b418f83f3eb79f"
+        },
+        {
+          "title": "Transforming our world: the 2030 agenda for sustainable development",
+          "year": 2015,
+          "source": "https://arxiv.org/html/2402.15659v3#bib.bib32",
+          "referenceTextSha256": "c6c5a34f04234200624cc883f2c531cbe1b4812ba3d34c3ae02bf466bf44e778"
+        },
+        {
+          "title": "A universal image quality index",
+          "year": 2002,
+          "source": "https://arxiv.org/html/2402.15659v3#bib.bib33",
+          "referenceTextSha256": "d07e7f3e89d870d7b2d446259cc65e2d86b50ffbc5e1639c45b33f393c8d9333"
+        },
+        {
+          "title": "A new framework for reconstructing time series dmsp-ols nighttime\nlight data using the improved stepwise calibration (isc) method",
+          "year": 2022,
+          "source": "https://arxiv.org/html/2402.15659v3#bib.bib34",
+          "referenceTextSha256": "a600a1242428cde25617ce0a243f169d4644283dd1689871864aaacd9cdb5468"
+        },
+        {
+          "title": "Intercalibration of dmsp-ols night-time light data by the invariant\nregion method",
+          "year": 2013,
+          "source": "https://arxiv.org/html/2402.15659v3#bib.bib35",
+          "referenceTextSha256": "a3172dcfe1802f5e186dcac3cbe01a964fa3a92b0d9548260126b738732ec632"
+        },
+        {
+          "title": "A satellite imagery dataset for long-term sustainable development in\nunited states cities",
+          "year": 2023,
+          "source": "https://arxiv.org/html/2402.15659v3#bib.bib36",
+          "referenceTextSha256": "37021dc57abbac1abc247a70f888d05be0fc91371df2744e6bd1cab8049c0d19"
+        },
+        {
+          "title": "Mnsrnet: Multimodal transformer network for 3d surface\nsuper-resolution",
+          "year": 2022,
+          "source": "https://arxiv.org/html/2402.15659v3#bib.bib37",
+          "referenceTextSha256": "112b611409708e14ec65b542925d03f0553a05fe72f9119d632625f002a81e29"
+        },
+        {
+          "title": "Learning texture transformer network for image super-resolution",
+          "year": 2020,
+          "source": "https://arxiv.org/html/2402.15659v3#bib.bib38",
+          "referenceTextSha256": "f62fbb2ada939869dd0150aad250135ad3757b6801a174675cb02cc5f2e8b6f5"
+        },
+        {
+          "title": "A robust method to generate a consistent time series from dmsp/ols\nnighttime light data",
+          "year": 2016,
+          "source": "https://arxiv.org/html/2402.15659v3#bib.bib39",
+          "referenceTextSha256": "c558cabb34d5dc3c3001ae1d620edb5f7b008ddec36bbf76a128c622e0814a79"
+        },
+        {
+          "title": "Making low-resolution satellite images reborn: a deep learning\napproach for super-resolution building extraction",
+          "year": 2021,
+          "source": "https://arxiv.org/html/2402.15659v3#bib.bib40",
+          "referenceTextSha256": "b4bfadb497522433fe1dc12c6272a39a1c3049ae20dde19c238a121c44259b57"
+        },
+        {
+          "title": "Monitoring daily nighttime light based on modis and deep learning: A\nbelgium case study",
+          "year": 2021,
+          "source": "https://arxiv.org/html/2402.15659v3#bib.bib41",
+          "referenceTextSha256": "7a948275f549f68e3303e5343b3525e72c1644e6a2d02214f7b30ad5b76c0e63"
+        },
+        {
+          "title": "A prolonged artificial nighttime-light dataset of china (1984-2020)",
+          "year": 2024,
+          "source": "https://arxiv.org/html/2402.15659v3#bib.bib42",
+          "referenceTextSha256": "6d19226d1db1a06f565891374f608fae0146f0eab2d29b04f4c047c7a881d7e5"
+        },
+        {
+          "title": "Swcare: Switchable learning and connectivity-aware refinement method\nfor multi-city and diverse-scenario road mapping using remote sensing images",
+          "year": 2024,
+          "source": "https://arxiv.org/html/2402.15659v3#bib.bib43",
+          "referenceTextSha256": "93355b5b8ce66569dca0a0559efc0fda4b4c0259bb690839fa5354532f23a93e"
+        }
+      ],
+      "frontierReferenceCandidates": [
+        {
+          "candidate": "candidate-0d45c2e77d74e7c5",
+          "title": "Bidirectional dilation transformer for multispectral and\nhyperspectral image fusion",
+          "year": 2023,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2402.15659v3#bib.bib5",
+          "existingPaperId": null
+        },
+        {
+          "candidate": "candidate-24563865f2a3f270",
+          "title": "Sdgsat-1: the world’s first scientific satellite for sustainable\ndevelopment goals",
+          "year": 2023,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2402.15659v3#bib.bib14",
+          "existingPaperId": null
+        },
+        {
+          "candidate": "candidate-1c77398ab2184e95",
+          "title": "Earth observations for sustainable development goals",
+          "year": 2023,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2402.15659v3#bib.bib26",
+          "existingPaperId": null
+        },
+        {
+          "candidate": "candidate-6d10aa8141b281b0",
+          "title": "A satellite imagery dataset for long-term sustainable development in\nunited states cities",
+          "year": 2023,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2402.15659v3#bib.bib36",
+          "existingPaperId": null
+        },
+        {
+          "candidate": "candidate-d2e1229750fed938",
+          "title": "Swcare: Switchable learning and connectivity-aware refinement method\nfor multi-city and diverse-scenario road mapping using remote sensing images",
+          "year": 2024,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2402.15659v3#bib.bib43",
+          "existingPaperId": null
+        }
+      ],
+      "reviewedSectionEvidence": [
+        {
+          "heading": "2 Related Work",
+          "sha256": "5be4a9d79b25d45bf192c9dd215ed7af11783b3bba36cf8dbb28241f7e77284e",
+          "excerptCharacters": 1500
+        },
+        {
+          "heading": "3.2 Dataset Exploration",
+          "sha256": "939bd0f062bbeff57c42b23c2848682961b13273ea520486d9ec2cf7af080fa0",
+          "excerptCharacters": 1500
+        },
+        {
+          "heading": "4.2 The Calibration-Aware Alignment (CAA)",
+          "sha256": "8391c774b7d08dba17fad95454fbba0e1abbec724dfc8c37cb4bf0a6019998ef",
+          "excerptCharacters": 1500
+        },
+        {
+          "heading": "5 Experiments",
+          "sha256": "681faeacd793e2e92aab6a68de7f3036f7e115dd2af9c8bc42dd554dbc6f1c35",
+          "excerptCharacters": 1500
+        },
+        {
+          "heading": "5.1 Experimental Setups",
+          "sha256": "68e526fa30e6d04f9a3539721f3a81ac64892fba03cfccab460e41a325c248d5",
+          "excerptCharacters": 1149
+        },
+        {
+          "heading": "5.2 Experimental Results on DeepLightMD",
+          "sha256": "ccf3fb6adac8f4cf5d41ff3779c4109cfe96f8511a519651cd730c5bdc533c9f",
+          "excerptCharacters": 1500
+        }
+      ]
+    },
+    "2403.05521": {
+      "arxiv": "2403.05521",
+      "candidate": "candidate-2fb73b6ec95df559",
+      "title": "Probabilistic Image-Driven Traffic Modeling via Remote Sensing",
+      "source": "https://arxiv.org/html/2403.05521v2",
+      "checkedAt": "2026-12-06T23:44:02+00:00",
+      "downloadedPdf": false,
+      "status": "primary-bibliography-parsed",
+      "resolvedUrl": "https://arxiv.org/html/2403.05521v2",
+      "sourceSha256": "8f5a9e1d1b24a606992a8cbe25caade6c9bf65e8863b945d110b209122bebb13",
+      "sectionHeadings": [
+        "1 Introduction",
+        "2 Related Work",
+        "3 An Architecture for Image-Driven Traffic Modeling",
+        "3.1 Architecture Overview",
+        "3.2 Incorporating Geo-Temporal Context",
+        "Geo-Temporal Positional Encoding",
+        "Fusing with Visual Features",
+        "3.3 Probabilistic Traffic Speed Estimation",
+        "3.4 Auxiliary Tasks",
+        "3.5 Implementation Details",
+        "4 Experiments",
+        "4.1 Dynamic Traffic Speeds Dataset",
+        "4.2 Traffic Speed Estimation",
+        "4.3 Ablation Study",
+        "4.4 DTS++: A Dataset for Location Adaptation",
+        "5 Applications",
+        "6 Conclusion",
+        "References",
+        "1 Dynamic Traffic Speeds++ (DTS++)",
+        "2 Fine-Grained Visual Categorization",
+        "3 Additional Experiments",
+        "3.1 Extended Ablation",
+        "3.2 Visualizing Geo-Temporal Context",
+        "3.3 Capturing Uncertainty in Traffic Speeds",
+        "3.4 Auxiliary Tasks",
+        "3.5 Complexity Analysis",
+        "4 Application: Estimating Travel Time",
+        "5 Detailed Architecture",
+        "Instructions for reporting errors"
+      ],
+      "bibliographyCount": 54,
+      "parsedBibliographyTitles": 53,
+      "tableCount": 10,
+      "figureCount": 16,
+      "references": [
+        {
+          "title": "Speeds calculation methodology",
+          "year": 2019,
+          "source": "https://arxiv.org/html/2403.05521v2#bib.bib1",
+          "referenceTextSha256": "a9a1f17c665f796259f1f8bf3f19ca50d6d6ac774e885ae8e6c741cb24c998ff"
+        },
+        {
+          "title": "Using convolutional networks and satellite imagery to identify patterns in urban environments at a large scale",
+          "year": 2017,
+          "source": "https://arxiv.org/html/2403.05521v2#bib.bib2",
+          "referenceTextSha256": "05d4a70f0cb04a25ce8c260eeecff069111d5b886e0707fbed268a3e1b2c6141"
+        },
+        {
+          "title": "OSMnx: New methods for acquiring, constructing, analyzing, and visualizing complex street networks",
+          "year": 2017,
+          "source": "https://arxiv.org/html/2403.05521v2#bib.bib4",
+          "referenceTextSha256": "47a4986920814cabb4170fc775d1af9c11ccfd99970787c08eb4deb3d5f7dcc7"
+        },
+        {
+          "title": "Does transportation network centrality determine housing price? Journal of Transport Geography 103, 103397 (2022)",
+          "year": 2022,
+          "source": "https://arxiv.org/html/2403.05521v2#bib.bib5",
+          "referenceTextSha256": "3741703242fdb92f0b9e6bd8fbdf8f32ac9436127260e417abb00e29dfd4c1d6"
+        },
+        {
+          "title": "A survey on visual traffic simulation: Models, evaluations, and applications in autonomous driving",
+          "year": 2020,
+          "source": "https://arxiv.org/html/2403.05521v2#bib.bib6",
+          "referenceTextSha256": "6dcd9f12c74e4cba5038c085bc0a2340e3ba086e4041d99baad045489abe7e9d"
+        },
+        {
+          "title": "The promises of big data and small data for travel behavior (aka human mobility) analysis",
+          "year": 2016,
+          "source": "https://arxiv.org/html/2403.05521v2#bib.bib7",
+          "referenceTextSha256": "572be53decdfcb5d84bddc70d349b254bb492e714252331fdd38737e44480ded"
+        },
+        {
+          "title": "Estimating vehicle and pedestrian activity from town and city traffic cameras",
+          "year": 2021,
+          "source": "https://arxiv.org/html/2403.05521v2#bib.bib8",
+          "referenceTextSha256": "1655df32f298e07b8b892bf722fefc60e083182c5eee186dd7a796502dfe1d3a"
+        },
+        {
+          "title": "Multi-task learning with deep neural networks: A survey",
+          "year": 2009,
+          "source": "https://arxiv.org/html/2403.05521v2#bib.bib9",
+          "referenceTextSha256": "7b682d2b217bc2da0aceb83ba1fc0f822745db29a37a31c79e96891c04c6cd34",
+          "arxiv": "2009.09796"
+        },
+        {
+          "title": "Multimodal trajectory predictions for autonomous driving using deep convolutional networks",
+          "year": 2019,
+          "source": "https://arxiv.org/html/2403.05521v2#bib.bib10",
+          "referenceTextSha256": "0d6adc655605e1c4031699912841314bf3349adf7f18724b3e25fecb70c1fd78"
+        },
+        {
+          "title": "CoAtNet: Marrying convolution and attention for all data sizes",
+          "year": 2021,
+          "source": "https://arxiv.org/html/2403.05521v2#bib.bib11",
+          "referenceTextSha256": "5069caa9cca24f8f412fb6e5d960dec284319215edc15f19c4dccf576749c386"
+        },
+        {
+          "title": "Metaformer: A unified meta framework for fine-grained recognition",
+          "year": 2022,
+          "source": "https://arxiv.org/html/2403.05521v2#bib.bib12",
+          "referenceTextSha256": "13cbcbc6a9ffd764f6959b19675b2bb17589a2a5dd6c3a5b1b56b3dcfaa6887e",
+          "arxiv": "2203.02751"
+        },
+        {
+          "title": "Traffic noise estimation from satellite imagery with deep learning",
+          "year": 2022,
+          "source": "https://arxiv.org/html/2403.05521v2#bib.bib13",
+          "referenceTextSha256": "1e6bd8a7324e6105ddbc34ea9431f06d12d6bbe53992a4cd8152d999712267ef"
+        },
+        {
+          "title": "PyTorch Lightning (2019), https://github.com/Lightning-AI/lightning",
+          "year": 2019,
+          "source": "https://arxiv.org/html/2403.05521v2#bib.bib14",
+          "referenceTextSha256": "09786d16d646188141ae7f3c12b893025d63a0fc4e6fedecc0756ad914c09365"
+        },
+        {
+          "title": "Rethinking efficient lane detection via curve modeling",
+          "year": 2022,
+          "source": "https://arxiv.org/html/2403.05521v2#bib.bib15",
+          "referenceTextSha256": "8f5571b5a8a51e5645e32bcdda8726d74c818089faa3a22469d5065c2bf0a995"
+        },
+        {
+          "title": "Vision-based vehicle speed estimation: A survey",
+          "year": 2021,
+          "source": "https://arxiv.org/html/2403.05521v2#bib.bib16",
+          "referenceTextSha256": "aa4b36d3589a2117ceda705f8bbb116bbcb205c383ae0a7299707950c61584dd"
+        },
+        {
+          "title": "Are we ready for autonomous driving? The KITTI vision benchmark suite",
+          "year": 2012,
+          "source": "https://arxiv.org/html/2403.05521v2#bib.bib17",
+          "referenceTextSha256": "558ad6c5f2356f938b14ade0776ebf75f007f8802fc9c2a879147a0b8ebe6f66"
+        },
+        {
+          "title": "Attention based spatial-temporal graph convolutional networks for traffic flow forecasting",
+          "year": 2019,
+          "source": "https://arxiv.org/html/2403.05521v2#bib.bib18",
+          "referenceTextSha256": "8860062ca1a0d233c79cd490960f1709085587ba6e7efe02ba454a58da01c1c5"
+        },
+        {
+          "title": "RasterNet: Modeling free-flow speed using lidar and overhead imagery",
+          "year": 2020,
+          "source": "https://arxiv.org/html/2403.05521v2#bib.bib19",
+          "referenceTextSha256": "7f376e3ae25551823550de91b38334aa460479098c77c8028f794913eed7d532"
+        },
+        {
+          "title": "Improving traffic behaviour and safety through urban design",
+          "year": 2005,
+          "source": "https://arxiv.org/html/2403.05521v2#bib.bib20",
+          "referenceTextSha256": "f9280c18240f9822c744cca1d91a7c41e8bb8ab1b6eedcbc49d432329a197bc1"
+        },
+        {
+          "title": "DAGMapper: Learning to map by discovering lane topology",
+          "year": 2019,
+          "source": "https://arxiv.org/html/2403.05521v2#bib.bib21",
+          "referenceTextSha256": "dfb0b1155e6168ba34cb1a23ad442453b822c8bcce325a0c154135070656c615"
+        },
+        {
+          "title": "Squeeze-and-excitation networks",
+          "year": 2018,
+          "source": "https://arxiv.org/html/2403.05521v2#bib.bib22",
+          "referenceTextSha256": "20eee497ec0374c99a24b3b3c480d8f2dd6543c8c0186caf4162badb330158ab"
+        },
+        {
+          "title": "A weakly supervised approach for estimating spatial density functions from high-resolution satellite imagery",
+          "year": 2018,
+          "source": "https://arxiv.org/html/2403.05521v2#bib.bib23",
+          "referenceTextSha256": "d62ec110ab3921f1652c1fbc5afc17f7fe4df28483562b50cee602b5c1968c6f"
+        },
+        {
+          "title": "Computer vision for autonomous vehicles: Problems, datasets and state of the art",
+          "year": 2020,
+          "source": "https://arxiv.org/html/2403.05521v2#bib.bib24",
+          "referenceTextSha256": "b4e9daed864f287cd4078ea0a89f13e54575c0490b31e09696c1cd2087b0105a"
+        },
+        {
+          "title": "Rethinking positional encoding in language pre-training",
+          "year": 2020,
+          "source": "https://arxiv.org/html/2403.05521v2#bib.bib25",
+          "referenceTextSha256": "689d9b26d421e012fa20b16c4704a6c624e3f4c0ca522f713703894404caad53"
+        },
+        {
+          "title": "Adam: A method for stochastic optimization",
+          "year": 2014,
+          "source": "https://arxiv.org/html/2403.05521v2#bib.bib26",
+          "referenceTextSha256": "455116fbf334027f83b44319bbcadc775d693a4c72e6e6b28f5bef54dfc61aa3"
+        },
+        {
+          "title": "Citywide reconstruction of traffic flow using the vehicle-mounted moving camera in the CARLA driving simulator",
+          "year": 2022,
+          "source": "https://arxiv.org/html/2403.05521v2#bib.bib27",
+          "referenceTextSha256": "027495aeceb7c7e49bf8159da943ec5b1bdbe2db4e35d12e70389cc07a86688d"
+        },
+        {
+          "title": "Traffic flow prediction with vehicle trajectories",
+          "year": 2021,
+          "source": "https://arxiv.org/html/2403.05521v2#bib.bib28",
+          "referenceTextSha256": "12329030c204d6d7fc5a702f8f00617d99969b45488302cad0e8da4abe79a229"
+        },
+        {
+          "title": "Swin transformer v2: Scaling up capacity and resolution",
+          "year": 2022,
+          "source": "https://arxiv.org/html/2403.05521v2#bib.bib29",
+          "referenceTextSha256": "f114117b07a9b528e91a87945da11f47b8f8fd0ed09ed73e477649b7a683a464"
+        },
+        {
+          "title": "Swin transformer: Hierarchical vision transformer using shifted windows",
+          "year": 2021,
+          "source": "https://arxiv.org/html/2403.05521v2#bib.bib30",
+          "referenceTextSha256": "2aed12790d94288d54fac122d14f68975ee4db40a594c1f32aef36204acef280"
+        },
+        {
+          "title": "Deep learning in remote sensing applications: A meta-analysis and review",
+          "year": 2019,
+          "source": "https://arxiv.org/html/2403.05521v2#bib.bib31",
+          "referenceTextSha256": "381cbb91b7b359f13415c97998c101792cd6527fe3e0956c0e800b923820c8d3"
+        },
+        {
+          "title": "Presence-only geographical priors for fine-grained image classification",
+          "year": 2019,
+          "source": "https://arxiv.org/html/2403.05521v2#bib.bib32",
+          "referenceTextSha256": "1be9b5d778e07dfad97f40382133beb9d2850a986967f868ea03bbec3d723cdf"
+        },
+        {
+          "title": "Data to the people: a review of public and proprietary data for transport models",
+          "year": 2022,
+          "source": "https://arxiv.org/html/2403.05521v2#bib.bib33",
+          "referenceTextSha256": "7f6563dd370ff908a2592deafd6b9f7688ee6578cfa36009db96a8dda81edf17"
+        },
+        {
+          "title": "Community design, street networks, and public health",
+          "year": 2014,
+          "source": "https://arxiv.org/html/2403.05521v2#bib.bib34",
+          "referenceTextSha256": "bbfcddf3a6dbbad93100a6a953711781897854c399b507fb711d8a22396fa065"
+        },
+        {
+          "title": "DeepRoadMapper: Extracting road topology from aerial images",
+          "year": 2017,
+          "source": "https://arxiv.org/html/2403.05521v2#bib.bib35",
+          "referenceTextSha256": "d700cc42b8672d51d1fa9c56959b02fa2110c3b2c381534889b7dcc6f15691e0"
+        },
+        {
+          "title": "Towards indirect top-down road transport emissions estimation",
+          "year": 2021,
+          "source": "https://arxiv.org/html/2403.05521v2#bib.bib36",
+          "referenceTextSha256": "3811d0f8297d70fc25d15008e17616f6ce4df634a6188c8ec74afa98f6ecfb43"
+        },
+        {
+          "title": "Combining satellite imagery and open data to map road safety",
+          "year": 2017,
+          "source": "https://arxiv.org/html/2403.05521v2#bib.bib37",
+          "referenceTextSha256": "49105659c4eba6abac348d0db6f5efcc56d1823be0543586ddd533ba88f24391"
+        },
+        {
+          "title": "PyTorch: An imperative style, high-performance deep learning library",
+          "year": 2019,
+          "source": "https://arxiv.org/html/2403.05521v2#bib.bib38",
+          "referenceTextSha256": "c3ad66a98e4d0bcac1f977c8e055cabee5b2e699f518065c97ba5d2188140d0f"
+        },
+        {
+          "title": "Learning a dynamic map of visual appearance",
+          "year": 2020,
+          "source": "https://arxiv.org/html/2403.05521v2#bib.bib39",
+          "referenceTextSha256": "86423e9865c6e6f4b38b43dd4e53c1350a26b2141458c6a91fefde0163428d27"
+        },
+        {
+          "title": "A multimodal approach to mapping soundscapes",
+          "year": 2018,
+          "source": "https://arxiv.org/html/2403.05521v2#bib.bib40",
+          "referenceTextSha256": "fc9bbf748f62e7ac409aed02da005b87c7690598313ff49a7be5f792db1e6ccb"
+        },
+        {
+          "title": "Implicit neural representations with periodic activation functions",
+          "year": 2020,
+          "source": "https://arxiv.org/html/2403.05521v2#bib.bib41",
+          "referenceTextSha256": "a5eb66694449ffda1c3bcc0c09765dd3948bd82e8b2128b6d88dfe3ad3c4035f"
+        },
+        {
+          "title": "Remote estimation of free-flow speeds",
+          "year": 2019,
+          "source": "https://arxiv.org/html/2403.05521v2#bib.bib42",
+          "referenceTextSha256": "5739754bcfb669f5d718b7cca27af4534cec529e0aaab1a852fa5a37535fa8db"
+        },
+        {
+          "title": "The iNaturalist species classification and detection dataset",
+          "year": 2018,
+          "source": "https://arxiv.org/html/2403.05521v2#bib.bib43",
+          "referenceTextSha256": "3043d8a7ee11c6848e6b82db71ab07676dc2b1c87468b19ca216123622c57532"
+        },
+        {
+          "title": "OpenStreetMap: Challenges and opportunities in machine learning and remote sensing",
+          "year": 2020,
+          "source": "https://arxiv.org/html/2403.05521v2#bib.bib44",
+          "referenceTextSha256": "f28f78cc159d1e354ca305b24aa704960e45bab78c42d8ee53227c4a70c55e2c"
+        },
+        {
+          "title": "A spatio-temporal analysis of the impact of congestion on traffic safety on major roads in the UK",
+          "year": 2013,
+          "source": "https://arxiv.org/html/2403.05521v2#bib.bib45",
+          "referenceTextSha256": "3cc0478c3c68422521a4a8bdcb6eef7d6c1f694e4fc557656c2f095e87521c34"
+        },
+        {
+          "title": "PVT v2: Improved baselines with pyramid vision transformer",
+          "year": 2022,
+          "source": "https://arxiv.org/html/2403.05521v2#bib.bib46",
+          "referenceTextSha256": "311f316614df66f965df0cf93dec8f50374742df0b2e6ce5053d41a937ebc307"
+        },
+        {
+          "title": "Dynamic traffic modeling from overhead imagery",
+          "year": 2020,
+          "source": "https://arxiv.org/html/2403.05521v2#bib.bib47",
+          "referenceTextSha256": "249274d2c7174e28674b9c4fe3b640b848cacd2d8e160123dd85a9318132c00e"
+        },
+        {
+          "title": "Revisiting near/remote sensing with geospatial attention",
+          "year": 2022,
+          "source": "https://arxiv.org/html/2403.05521v2#bib.bib48",
+          "referenceTextSha256": "7980bce0e01100f17706f09087318a1ac7f3f2fababfff88161b151583409961"
+        },
+        {
+          "title": "Understanding and mapping natural beauty",
+          "year": 2017,
+          "source": "https://arxiv.org/html/2403.05521v2#bib.bib49",
+          "referenceTextSha256": "d89e5e0f9bc6131e46fb55ec08d9c84931e268a763bbae230ed16e2feef69863"
+        },
+        {
+          "title": "A unified model for near and remote sensing",
+          "year": 2017,
+          "source": "https://arxiv.org/html/2403.05521v2#bib.bib50",
+          "referenceTextSha256": "7340c3a6c26d89378338c1a0a004744604c07b63dbc8bea700a500a0e3ed543f"
+        },
+        {
+          "title": "SegFormer: Simple and efficient design for semantic segmentation with transformers",
+          "year": 2021,
+          "source": "https://arxiv.org/html/2403.05521v2#bib.bib51",
+          "referenceTextSha256": "2fbf8774c2579be2d2a8ceeddbcf1754a45b12e3bd6ea3dd95c8d2bdf4d7d371"
+        },
+        {
+          "title": "Projecting your view attentively: Monocular road scene layout estimation via cross-view transformation",
+          "year": 2021,
+          "source": "https://arxiv.org/html/2403.05521v2#bib.bib52",
+          "referenceTextSha256": "78000a23aebcdcadda2ec1548a1c95213fd1afc3ef771e9c17f6438b4c47d76b"
+        },
+        {
+          "title": "Spatio-temporal graph structure learning for traffic forecasting",
+          "year": 2020,
+          "source": "https://arxiv.org/html/2403.05521v2#bib.bib53",
+          "referenceTextSha256": "ae55660b5d65f58bb25c17ca8505350e8464ab28fe1cf74731ffc5485f31211c"
+        },
+        {
+          "title": "D-LinkNet: LinkNet with pretrained encoder and dilated convolution for high resolution satellite imagery road extraction",
+          "year": 2018,
+          "source": "https://arxiv.org/html/2403.05521v2#bib.bib54",
+          "referenceTextSha256": "5e93ae45623f06d763fb8c80f8b8f9d7dd516e90d5257522ae56352036624905"
+        }
+      ],
+      "frontierReferenceCandidates": [
+        {
+          "candidate": "candidate-f73af3c7b5d36b5d",
+          "title": "Does transportation network centrality determine housing price? Journal of Transport Geography 103, 103397 (2022)",
+          "year": 2022,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2403.05521v2#bib.bib5",
+          "existingPaperId": null
+        },
+        {
+          "candidate": "candidate-ecf9fcbc2522e081",
+          "title": "Traffic noise estimation from satellite imagery with deep learning",
+          "year": 2022,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2403.05521v2#bib.bib13",
+          "existingPaperId": null
+        },
+        {
+          "candidate": "candidate-a4c57948da455a17",
+          "title": "Revisiting near/remote sensing with geospatial attention",
+          "year": 2022,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2403.05521v2#bib.bib48",
+          "existingPaperId": "arxiv-2204.01807"
+        }
+      ],
+      "reviewedSectionEvidence": [
+        {
+          "heading": "2 Related Work",
+          "sha256": "448b90d427860a707cb332a3bf8f6dc1dbc31f5e273bd697f2311dc47ba5bc3a",
+          "excerptCharacters": 1500
+        },
+        {
+          "heading": "3.2 Incorporating Geo-Temporal Context",
+          "sha256": "d95c5ff692f7651554e8b912f6256136826b7126801ad3a92427655b4476dfd4",
+          "excerptCharacters": 1500
+        },
+        {
+          "heading": "3.4 Auxiliary Tasks",
+          "sha256": "eb0c4edd3a51313d57b6258bec0329252105b1c29962e1eac77f31d950b92380",
+          "excerptCharacters": 652
+        },
+        {
+          "heading": "4 Experiments",
+          "sha256": "0e86eda6336ff5dbea5fc260a2b47f3b03d97980ff28503ae8b22a92b9f4fa5a",
+          "excerptCharacters": 1500
+        },
+        {
+          "heading": "4.2 Traffic Speed Estimation",
+          "sha256": "31738d31cd0d3d431961c09826e12a468007ec009b7af38093660fd4f3f2fa50",
+          "excerptCharacters": 1500
+        },
+        {
+          "heading": "2 Fine-Grained Visual Categorization",
+          "sha256": "ca7543e4c6bfa9c1d4cd9cbca854d4392872f4f07f81072a38c61890eeb9a105",
+          "excerptCharacters": 1500
+        },
+        {
+          "heading": "3 Additional Experiments",
+          "sha256": "8538e2c01591d324c12a96e31c3ec53b40fc5cd58670d538106961ac812e36d9",
+          "excerptCharacters": 1500
+        },
+        {
+          "heading": "3.2 Visualizing Geo-Temporal Context",
+          "sha256": "28c5561afad75f3440ae2299fd860c0be85a0dfed0673e6e9c165cc49ce4f395",
+          "excerptCharacters": 1311
+        },
+        {
+          "heading": "3.4 Auxiliary Tasks",
+          "sha256": "e40d704e18800552e2189db148845fb37971a307ff0a1d706ff4a59a73f75133",
+          "excerptCharacters": 573
+        }
+      ]
+    },
+    "2308.15081": {
+      "arxiv": "2308.15081",
+      "candidate": "candidate-a5833330bff707b3",
+      "title": "Class Prior-Free Positive-Unlabeled Learning with Taylor Variational Loss for Hyperspectral Remote Sensing Imagery",
+      "source": "https://arxiv.org/html/2308.15081v1",
+      "checkedAt": "2026-12-06T23:42:30+00:00",
+      "downloadedPdf": false,
+      "status": "primary-bibliography-parsed",
+      "resolvedUrl": "https://arxiv.org/html/2308.15081v1",
+      "sourceSha256": "f134b41d10c3ba9dee5c5568610088e822e659f35272f65e5e72aeece3ef59aa",
+      "sectionHeadings": [
+        "1 Introduction",
+        "2 Related Works",
+        "Deep Learning Based Classification for HSI",
+        "Positive and Unlabeled Learning",
+        "Other Weakly Supervised Learning Methods",
+        "3 Class Prior-Free PU Learning Framework with Taylor Variational Loss",
+        "3.1 Taylor Variational Loss",
+        "Preliminaries",
+        "Theoretical Analysis of Variational Loss",
+        "Taylor Series Expansion for Variational Loss",
+        "3.2 Self-calibrated Optimization",
+        "4 Experimental Results and Analysis",
+        "4.1 Experimental Settings",
+        "Datasets",
+        "Training Details",
+        "Metrics",
+        "Methods",
+        "4.2 Results on Hyperspectral Datasets",
+        "4.3 Results on CIFAR-10 and STL-10",
+        "4.4 Ablation Experiments Analysis",
+        "Analysis of the Training Process and Training Samples",
+        "Analysis of the Order of the Taylor Series",
+        "Analysis of KL-Teacher",
+        "5 Conclusion",
+        "References",
+        "Appendix",
+        "1. Proof of Eq. 2",
+        "2. Proof of Eq. 16",
+        "3. Training Details for T-HOneCls",
+        "Training Details",
+        "Global Proportional Random Stratified Sampler",
+        "4. The Description of Datasets and Hyperparameters",
+        "5. The Structure of FreeOCNet",
+        "6. More Experimental Results",
+        "7. More Experimental Results for the Training Process and Training Samples",
+        "8. More Experimental Results for the Order of the Taylor Series",
+        "9. More Experimental Results about KL-Teacher",
+        "10. More Experimental Results about Class Prior-based Method with Oracle Class Prior",
+        "Instructions for reporting errors"
+      ],
+      "bibliographyCount": 47,
+      "parsedBibliographyTitles": 47,
+      "tableCount": 14,
+      "figureCount": 53,
+      "references": [
+        {
+          "title": "A closer look at memorization in deep networks",
+          "year": 2017,
+          "source": "https://arxiv.org/html/2308.15081v1#bib.bib1",
+          "referenceTextSha256": "dd8c0ffc2b3a1eab6900d29cfbf205e90facceffc27460c5ca4b2b7338316fb4"
+        },
+        {
+          "title": "Positive unlabeled learning with class-prior approximation",
+          "year": 2021,
+          "source": "https://arxiv.org/html/2308.15081v1#bib.bib2",
+          "referenceTextSha256": "b7b983a9c03c7eb5078d24e01fa537bd1cd9d7d77b8ae3c38e4aa605739b4bf2"
+        },
+        {
+          "title": "A variational approach for learning from positive and unlabeled data",
+          "year": 2020,
+          "source": "https://arxiv.org/html/2308.15081v1#bib.bib3",
+          "referenceTextSha256": "fc6b2ece7807666f9f3277cbc69e328d955a3fa4e1e192d33f37f1ccd09e50f7"
+        },
+        {
+          "title": "Cost-sensitive positive and unlabeled learning",
+          "year": 2021,
+          "source": "https://arxiv.org/html/2308.15081v1#bib.bib4",
+          "referenceTextSha256": "ef27de6224b5b6d8ccbea60c3ac789bd02a2b2a3f1b54057fcc6c5de3a0bbe28"
+        },
+        {
+          "title": "Deep learning-based classification of hyperspectral data",
+          "year": 2094,
+          "source": "https://arxiv.org/html/2308.15081v1#bib.bib5",
+          "referenceTextSha256": "abdd8ed43e4c95c2fb29bd60e6394b0dbde7df5f162b88cd923e3fdce98b2453"
+        },
+        {
+          "title": "Classification of hyperspectral images based on multiclass spatial–spectral generative adversarial networks",
+          "year": 2019,
+          "source": "https://arxiv.org/html/2308.15081v1#bib.bib6",
+          "referenceTextSha256": "423fead3b3ee6a137e16874500f9651f97d7c3691ee2c8066d153f7afce82085"
+        },
+        {
+          "title": "Can cross entropy loss be robust to label noise?",
+          "year": 2021,
+          "source": "https://arxiv.org/html/2308.15081v1#bib.bib7",
+          "referenceTextSha256": "f9361653ea587d0fba70f948db57e365353a151f17dc02bbfcbc54ce9eb6a362"
+        },
+        {
+          "title": "Training set size requirements for the classification of a specific class",
+          "year": 2006,
+          "source": "https://arxiv.org/html/2308.15081v1#bib.bib8",
+          "referenceTextSha256": "9c2952ec294e55f972337f7e38d9a776ef3ca0644e4954927570088827a12908"
+        },
+        {
+          "title": "Advanced spectral classifiers for hyperspectral images: A review",
+          "year": 2017,
+          "source": "https://arxiv.org/html/2308.15081v1#bib.bib9",
+          "referenceTextSha256": "250041b6fa1e327db96ff49acf2eb0a5666a10a7cff81a1af144b5ddef274ea5"
+        },
+        {
+          "title": "Robust loss functions under label noise for deep neural networks",
+          "year": 1919,
+          "source": "https://arxiv.org/html/2308.15081v1#bib.bib10",
+          "referenceTextSha256": "b72fc6f475356803e815db18c2ba6e6f815c7a67ba25de6d10abd92ae1fcd5a5"
+        },
+        {
+          "title": "Training deep neural-networks using a noise adaptation layer",
+          "year": 2017,
+          "source": "https://arxiv.org/html/2308.15081v1#bib.bib11",
+          "referenceTextSha256": "42aa8b31f2464072766b169037dda3578b74e01379f66ca6dba25e365394c609"
+        },
+        {
+          "title": "Margin based pu learning",
+          "year": 2018,
+          "source": "https://arxiv.org/html/2308.15081v1#bib.bib12",
+          "referenceTextSha256": "82273711a366527ba5b535ae3b89207343db9488268f81dcd906d35a6b803f37"
+        },
+        {
+          "title": "A Survey of Label-noise Representation Learning: Past, Present and Future",
+          "year": 2020,
+          "source": "https://arxiv.org/html/2308.15081v1#bib.bib13",
+          "referenceTextSha256": "1eb5fb95a9fca4b94e72f8f3a35e0a7251bf180bd3b64c29b5aa14bc93c91fed"
+        },
+        {
+          "title": "Co-teaching: Robust training of deep neural networks with extremely noisy labels",
+          "year": 2018,
+          "source": "https://arxiv.org/html/2308.15081v1#bib.bib14",
+          "referenceTextSha256": "494f0dabb5c340cb6a55abe16ab4a720feaa3fbeffe5a41a66f0adc2a2a31b2e"
+        },
+        {
+          "title": "Cascaded recurrent neural networks for hyperspectral image classification",
+          "year": 2019,
+          "source": "https://arxiv.org/html/2308.15081v1#bib.bib15",
+          "referenceTextSha256": "7ac2571d1b456aa51ba771b9b7904ad226a11e81491f658f8936f734e43fd05c"
+        },
+        {
+          "title": "Pu learning for matrix completion",
+          "year": 2015,
+          "source": "https://arxiv.org/html/2308.15081v1#bib.bib16",
+          "referenceTextSha256": "121e155a3e1214c627d35124e2df57b2553399114ae6a0c7217485794ed658f9"
+        },
+        {
+          "title": "Predictive adversarial learning from positive and unlabeled data",
+          "year": 2021,
+          "source": "https://arxiv.org/html/2308.15081v1#bib.bib17",
+          "referenceTextSha256": "1af9eef8555e97afdd210ae6c5051fab747fe9e9815e8e8e780631ecfab2a3ff"
+        },
+        {
+          "title": "MentorNet: Learning data-driven curriculum for very deep neural networks on corrupted labels",
+          "year": 2018,
+          "source": "https://arxiv.org/html/2308.15081v1#bib.bib18",
+          "referenceTextSha256": "9744df14fcdf9948aafd3a7e98ea345256b032424bd4ab17277eaa268453a97d"
+        },
+        {
+          "title": "Deep fully convolutional network-based spatial distribution prediction for hyperspectral image classification",
+          "year": 2017,
+          "source": "https://arxiv.org/html/2308.15081v1#bib.bib19",
+          "referenceTextSha256": "6aee4b3a47e8672373f9ad20ba7549cba17dcb98f168b2f154e201e372d7f735"
+        },
+        {
+          "title": "Learning from positive and unlabeled data with a selection bias",
+          "year": 2019,
+          "source": "https://arxiv.org/html/2308.15081v1#bib.bib20",
+          "referenceTextSha256": "b4c58b86156335ca72fc12abdc85e7bfee73aa6ba66b6266a36f3a92f10d46b0"
+        },
+        {
+          "title": "Positive-unlabeled learning with non-negative risk estimator",
+          "year": 2017,
+          "source": "https://arxiv.org/html/2308.15081v1#bib.bib21",
+          "referenceTextSha256": "1b9932d181bdd7f2cd30275b54b1aee2079f0e5412fc573026777a9ec41b82d3"
+        },
+        {
+          "title": "Who is your right mixup partner in positive and unlabeled learning",
+          "year": 2022,
+          "source": "https://arxiv.org/html/2308.15081v1#bib.bib22",
+          "referenceTextSha256": "d58dd6b674abf4489a349cf951762544aad58469ecc738940a8e5b8914384be3"
+        },
+        {
+          "title": "Detecting pine wilt disease at the pixel level from high spatial and spectral resolution uav-borne imagery in complex forest landscapes using deep one-class classification",
+          "year": 2022,
+          "source": "https://arxiv.org/html/2308.15081v1#bib.bib23",
+          "referenceTextSha256": "ab0139dc6027bd52a0870bc3c42883654e42d473a23b14cb718b33bc3fe72268"
+        },
+        {
+          "title": "A positive and unlabeled learning algorithm for one-class classification of remote-sensing data",
+          "year": 2011,
+          "source": "https://arxiv.org/html/2308.15081v1#bib.bib24",
+          "referenceTextSha256": "a7733c45614dd701882d0e1a9f8eb9dbe2fdd447381fd51befd0e48c4674bb69"
+        },
+        {
+          "title": "One-class remote sensing classification from positive and unlabeled background data",
+          "year": 2021,
+          "source": "https://arxiv.org/html/2308.15081v1#bib.bib25",
+          "referenceTextSha256": "c422535eee3b9e0300f969fa4b8e558f543223b908b116b7a1b48c54f2852ccc"
+        },
+        {
+          "title": "Perturbed and strict mean teachers for semi-supervised semantic segmentation",
+          "year": 2022,
+          "source": "https://arxiv.org/html/2308.15081v1#bib.bib26",
+          "referenceTextSha256": "1ae14212b46a62b0cfb4a735b602aa5dd8b8ff33d502767fde8ab1ee73629575"
+        },
+        {
+          "title": "How to automate timely large-scale mangrove mapping with remote sensing",
+          "year": 2021,
+          "source": "https://arxiv.org/html/2308.15081v1#bib.bib27",
+          "referenceTextSha256": "4d194bd0ebeaa13d5abcf5ef36aae91f259c6aa490e89c76be760b851157884f"
+        },
+        {
+          "title": "Does label smoothing mitigate label noise?",
+          "year": 2020,
+          "source": "https://arxiv.org/html/2308.15081v1#bib.bib28",
+          "referenceTextSha256": "eccae1eecfb247ced558d3877e73322d12cf2e1459304f626d6ba44c93be9828"
+        },
+        {
+          "title": "Mixture proportion estimation via kernel embeddings of distributions",
+          "year": 2052,
+          "source": "https://arxiv.org/html/2308.15081v1#bib.bib29",
+          "referenceTextSha256": "e2f858b5e77ae2495e981c35812c34f4586b9360827aa64b9d89187f21721587"
+        },
+        {
+          "title": "Positive unlabeled learning for deceptive reviews detection",
+          "year": 2014,
+          "source": "https://arxiv.org/html/2308.15081v1#bib.bib30",
+          "referenceTextSha256": "50320edcb8d626ab1eca22ca38587418bb9fe4faf7094a6254d9a6a38f91c117"
+        },
+        {
+          "title": "Fixmatch: Simplifying semi-supervised learning with consistency and confidence",
+          "year": 2020,
+          "source": "https://arxiv.org/html/2308.15081v1#bib.bib31",
+          "referenceTextSha256": "7eac6ac3c592041e7c2dde6bb4ce983e2952402a8d93b1a859eb83cfd19eb5e1"
+        },
+        {
+          "title": "Positive-unlabeled learning from imbalanced data",
+          "year": 2021,
+          "source": "https://arxiv.org/html/2308.15081v1#bib.bib32",
+          "referenceTextSha256": "d6d6a5ee664b4d0af3ce499c4587b0cf4f99a9e902a90a5c3dd542f4f4446691"
+        },
+        {
+          "title": "Training convolutional networks with noisy labels",
+          "year": 2015,
+          "source": "https://arxiv.org/html/2308.15081v1#bib.bib33",
+          "referenceTextSha256": "8b912ddcd7969ab29d9f9d77a5edc895d19fb8ef9032853ef924a97531e3c8fd"
+        },
+        {
+          "title": "Mean teachers are better role models: Weight-averaged consistency targets improve semi-supervised deep learning results",
+          "year": 2017,
+          "source": "https://arxiv.org/html/2308.15081v1#bib.bib34",
+          "referenceTextSha256": "82e5c929042a32352a2b47a80cad5ccd8e500ef5fb6334093089f723bd389fde"
+        },
+        {
+          "title": "Symmetric cross entropy for robust learning with noisy labels",
+          "year": 2019,
+          "source": "https://arxiv.org/html/2308.15081v1#bib.bib35",
+          "referenceTextSha256": "2c2bd6d5bcbe6078c027fe04e4a6e08707bc02d2b25094a5e3c0c3f33c42b2b4"
+        },
+        {
+          "title": "Positive-unlabeled learning using random forests via recursive greedy risk minimization",
+          "year": 2022,
+          "source": "https://arxiv.org/html/2308.15081v1#bib.bib36",
+          "referenceTextSha256": "0e440f61a42065f4e64416539e81dba23b93a98a68848e3d3e8c1b6395653e4f"
+        },
+        {
+          "title": "Beyond the patchwise classification: Spectral-spatial fully convolutional networks for hyperspectral image classification",
+          "year": 2020,
+          "source": "https://arxiv.org/html/2308.15081v1#bib.bib37",
+          "referenceTextSha256": "61dfb3e2d92122ba02a385587aa7cf6ae123011974f7c2e0a1da9702ef9ed53f"
+        },
+        {
+          "title": "Spectral–spatial unified networks for hyperspectral image classification",
+          "year": 2018,
+          "source": "https://arxiv.org/html/2308.15081v1#bib.bib38",
+          "referenceTextSha256": "6cbeee0c87ba822c1c7faccd4a28c5206dce0e394b345bca1e693b486498a08f"
+        },
+        {
+          "title": "Positive-unlabeled learning for disease gene identification",
+          "year": 2012,
+          "source": "https://arxiv.org/html/2308.15081v1#bib.bib39",
+          "referenceTextSha256": "b9173221e5cbda76ad2ccd00f932855bbcf2dad33f1b6ffa4cc8c784e9ceb514"
+        },
+        {
+          "title": "How does disagreement help generalization against label corruption?",
+          "year": 2019,
+          "source": "https://arxiv.org/html/2308.15081v1#bib.bib40",
+          "referenceTextSha256": "78ec60e6cff0b6d4fcb890f4c737ff988bd06f65cb92beca3c25136bedd7e364"
+        },
+        {
+          "title": "Positive and unlabeled learning with label disambiguation",
+          "year": 2019,
+          "source": "https://arxiv.org/html/2308.15081v1#bib.bib41",
+          "referenceTextSha256": "756a0b24bddd2ba2298f3989d42b3db9e0d0780f32094f50c2760103863fc7d4"
+        },
+        {
+          "title": "Generalized cross entropy loss for training deep neural networks with noisy labels",
+          "year": 2018,
+          "source": "https://arxiv.org/html/2308.15081v1#bib.bib42",
+          "referenceTextSha256": "c68eb522a29383da80d47861905a68e1c361712aa3b48c6d3f1be4bfeb2ffa1c"
+        },
+        {
+          "title": "Mapping the distribution of invasive tree species using deep one-class classification in the tropical montane landscape of kenya",
+          "year": 2022,
+          "source": "https://arxiv.org/html/2308.15081v1#bib.bib43",
+          "referenceTextSha256": "062cc0fbb1043a76636b7ce62a6e661e467464823e6174751c0c7dc8ef114708"
+        },
+        {
+          "title": "One-class risk estimation for one-class hyperspectral image classification",
+          "year": 2023,
+          "source": "https://arxiv.org/html/2308.15081v1#bib.bib44",
+          "referenceTextSha256": "ded915332d1c28e71a7395e2f275f42fb5107920fa17db24258ec562765c7ce0"
+        },
+        {
+          "title": "Dist-pu: Positive-unlabeled learning from a label distribution perspective",
+          "year": 2022,
+          "source": "https://arxiv.org/html/2308.15081v1#bib.bib45",
+          "referenceTextSha256": "688a78a3cedc5bdc67345781dd616ec21f5b009fee0b8c23527b41ca5a8def94"
+        },
+        {
+          "title": "Fpga: Fast patch-free global learning framework for fully end-to-end hyperspectral image classification",
+          "year": 2020,
+          "source": "https://arxiv.org/html/2308.15081v1#bib.bib46",
+          "referenceTextSha256": "71ea695a7ba2efa822591eee35f4672c8da837eacb8930ba30894f72a805d970"
+        },
+        {
+          "title": "Whu-hi: Uav-borne hyperspectral with high spatial resolution (h2) benchmark datasets and classifier for precise crop identification based on deep convolutional neural network with crf",
+          "year": 2020,
+          "source": "https://arxiv.org/html/2308.15081v1#bib.bib47",
+          "referenceTextSha256": "b43bf0e2cec7c83ad39bb1f17d94578879d9edf22b712a382b59cd2c07d758c7"
+        }
+      ],
+      "frontierReferenceCandidates": [
+        {
+          "candidate": "candidate-3edf16f44f29300e",
+          "title": "Mapping the distribution of invasive tree species using deep one-class classification in the tropical montane landscape of kenya",
+          "year": 2022,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2308.15081v1#bib.bib43",
+          "existingPaperId": null
+        },
+        {
+          "candidate": "candidate-80450f60d3c1ee96",
+          "title": "One-class risk estimation for one-class hyperspectral image classification",
+          "year": 2023,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2308.15081v1#bib.bib44",
+          "existingPaperId": null
+        }
+      ],
+      "reviewedSectionEvidence": [
+        {
+          "heading": "2 Related Works",
+          "sha256": "056731c0d9359192af52d71db2c05db5d39d06fb72ad9f5d589bbce824023837",
+          "excerptCharacters": 1500
+        },
+        {
+          "heading": "3.2 Self-calibrated Optimization",
+          "sha256": "2dac0f140f278223be4f858fe7e417057c2ca791d45e67f0fbfaf71e7dacfefb",
+          "excerptCharacters": 1500
+        },
+        {
+          "heading": "4 Experimental Results and Analysis",
+          "sha256": "d61d5f8a1b424d322f0c1bb3672f56e2f1b2340ac732ae2ed3fdd0c1960baec2",
+          "excerptCharacters": 1500
+        },
+        {
+          "heading": "4.1 Experimental Settings",
+          "sha256": "d61d5f8a1b424d322f0c1bb3672f56e2f1b2340ac732ae2ed3fdd0c1960baec2",
+          "excerptCharacters": 1500
+        },
+        {
+          "heading": "4.2 Results on Hyperspectral Datasets",
+          "sha256": "427d5c5dfcda02947234b81e6815e0ca5ce7d6e91c34d98cc09dfafcce31477d",
+          "excerptCharacters": 1500
+        },
+        {
+          "heading": "4.4 Ablation Experiments Analysis",
+          "sha256": "307e20a4bac22c5b1ccb63a0b04255dcfd1f429ab5e504f3cee40a75d69222be",
+          "excerptCharacters": 1500
+        },
+        {
+          "heading": "6. More Experimental Results",
+          "sha256": "36edd6eb0251d08af5437bdb80dc9a4fb62b34b39abd65451a461e40a149d479",
+          "excerptCharacters": 566
+        },
+        {
+          "heading": "7. More Experimental Results for the Training Process and Training Samples",
+          "sha256": "4ef058a6c8f7ba0b855e4bbbdc1e52e380cee576021c5f624f88648cb9091659",
+          "excerptCharacters": 981
+        },
+        {
+          "heading": "8. More Experimental Results for the Order of the Taylor Series",
+          "sha256": "f5d31a9af9dc1d1fa4ba71c21b06d5e568a2a74924a5f9ddf2ebc4465b750541",
+          "excerptCharacters": 1352
+        },
+        {
+          "heading": "9. More Experimental Results about KL-Teacher",
+          "sha256": "bcf7ab1d0a079f5c2e3bba1fcf794866d1b74ce2903570134028517a906474bb",
+          "excerptCharacters": 1500
+        },
+        {
+          "heading": "10. More Experimental Results about Class Prior-based Method with Oracle Class Prior",
+          "sha256": "12d484ab5645b3237bc49e562640b32cc3d278bbfb7bc204a597ca175cf112df",
+          "excerptCharacters": 542
+        }
+      ]
+    },
+    "2204.04752": {
+      "arxiv": "2204.04752",
+      "candidate": "candidate-1909369b4592eeab",
+      "title": "Beyond Cross-view Image Retrieval: Highly Accurate Vehicle Localization Using Satellite Image",
+      "source": "https://arxiv.org/html/2204.04752v2",
+      "checkedAt": "2026-12-06T23:42:34+00:00",
+      "downloadedPdf": false,
+      "status": "primary-bibliography-parsed",
+      "resolvedUrl": "https://arxiv.org/html/2204.04752v2",
+      "sourceSha256": "31ed18e2226d49733fd57bb3226664121fc3424f448fb1aa0312cae64b5b046a",
+      "sectionHeadings": [
+        "1 Introduction",
+        "2 Prior Arts",
+        "3 Method Overview",
+        "3.1 Deep robust feature learning",
+        "3.2 Cross-view feature alignment",
+        "3.3 Iterative pose refinement",
+        "4 Highly-accurate Pose Optimization",
+        "4.1 Satellite-to-ground geometry projection",
+        "4.2 Multi-level LM optimization",
+        "4.3 Training objective",
+        "5 Satellite-augmented KITTI and Ford Multi-AV dataset",
+        "6 Experiments",
+        "6.1 Comparison with fine-grained image retrieval",
+        "6.2 Method Analysis",
+        "6.2.1 Effectiveness of GP geometry projection",
+        "6.2.2 Superiority of LM optimization",
+        "7 Conclusion",
+        "8 Acknowledgments",
+        "References",
+        "Appendix A Training and Testing Splits of the KITTI and the Ford Multi-AV dataset",
+        "Appendix B Increasing the Grid Sample Density for Image Retrieval-based Methods",
+        "Appendix C Different Initial Values",
+        "Appendix D Additional Comparisons",
+        "Appendix E Coordinates Illustration and Pose Parameterization",
+        "Appendix F Broader Impact",
+        "Instructions for reporting errors"
+      ],
+      "bibliographyCount": 70,
+      "parsedBibliographyTitles": 69,
+      "tableCount": 9,
+      "figureCount": 22,
+      "references": [
+        {
+          "title": "Ford multi-av seasonal dataset",
+          "year": 2020,
+          "source": "https://arxiv.org/html/2204.04752v2#bib.bib2",
+          "referenceTextSha256": "807fcecc26a3764ae51814f309d96c86ed3bd2eb3260876426ccb70e8ea929f2"
+        },
+        {
+          "title": "Netvlad: Cnn architecture for weakly supervised place recognition",
+          "year": 2016,
+          "source": "https://arxiv.org/html/2204.04752v2#bib.bib3",
+          "referenceTextSha256": "08b9df5c7eb41671bd9386acc62303c68c845e7883ad261b5b71cb440237cbe3"
+        },
+        {
+          "title": "Landscapear: Large scale outdoor augmented reality by matching\nphotographs with terrain models using learned descriptors",
+          "year": 2020,
+          "source": "https://arxiv.org/html/2204.04752v2#bib.bib4",
+          "referenceTextSha256": "d6362d85aa649111a791d5d8e29a2c9391767ebd1c1a12bba770792b28ec30f3"
+        },
+        {
+          "title": "Ground-to-aerial image geo-localization with a hard exemplar\nreweighting triplet loss",
+          "year": 2019,
+          "source": "https://arxiv.org/html/2204.04752v2#bib.bib5",
+          "referenceTextSha256": "87f013a7af12da83e62e3a1883f28b4c7b96e3bf6974565efb00156416c18064"
+        },
+        {
+          "title": "Minimal scene descriptions from structure from motion models",
+          "year": 2014,
+          "source": "https://arxiv.org/html/2204.04752v2#bib.bib6",
+          "referenceTextSha256": "7f8222a53aaad83f4bc5ba4eb0fa6ef9340246a74ca8ba2289328ef04fc9d8d2"
+        },
+        {
+          "title": "Semantic cross-view matching",
+          "year": 2015,
+          "source": "https://arxiv.org/html/2204.04752v2#bib.bib7",
+          "referenceTextSha256": "4075158c638d38e3eecc9895330816ed8e295094a0f82f7cefdb2b0ff9dbe695"
+        },
+        {
+          "title": "Deep learning features at scale for visual place recognition",
+          "year": 2017,
+          "source": "https://arxiv.org/html/2204.04752v2#bib.bib8",
+          "referenceTextSha256": "1db1a5142b5745c202035dac687eafcf4f470e4358590ed062c4441db46b4dd2"
+        },
+        {
+          "title": "Fab-map: Probabilistic localization and mapping in the space of\nappearance",
+          "year": 2008,
+          "source": "https://arxiv.org/html/2204.04752v2#bib.bib9",
+          "referenceTextSha256": "b88199ffa076359749dadcbcdca279b9156abfcbec57b0c10079b2755710fa32"
+        },
+        {
+          "title": "Discriminative feature-to-point matching in image-based localization",
+          "year": 2014,
+          "source": "https://arxiv.org/html/2204.04752v2#bib.bib10",
+          "referenceTextSha256": "607bae1cf690d9081998056e79410360f17c27519daad53931d52066a9dd61a0"
+        },
+        {
+          "title": "Consistent map-based 3d localization on mobile devices",
+          "year": 2017,
+          "source": "https://arxiv.org/html/2204.04752v2#bib.bib11",
+          "referenceTextSha256": "7f9152d2fe16b96ab2ad77d3531e430430019a5808731b43ef9bc450840a8c74"
+        },
+        {
+          "title": "Deepview: View synthesis with learned gradient descent",
+          "year": 2019,
+          "source": "https://arxiv.org/html/2204.04752v2#bib.bib12",
+          "referenceTextSha256": "c7990a3d526de51e5c3b4cc6b603c95d66b3083b2ab279cb9a2a030999b183c9"
+        },
+        {
+          "title": "Bags of binary words for fast place recognition in image sequences",
+          "year": 2012,
+          "source": "https://arxiv.org/html/2204.04752v2#bib.bib13",
+          "referenceTextSha256": "60545f2b69dcffbe56ce0f47dcfaa59c7d7d30a4ee27518ca66ca0c5930bd710"
+        },
+        {
+          "title": "Self-supervising fine-grained region similarities for large-scale\nimage localization",
+          "year": 2020,
+          "source": "https://arxiv.org/html/2204.04752v2#bib.bib14",
+          "referenceTextSha256": "6153338359e26246d621349a65c16dc60d4f3d9d42bcbfaff150d0f1c01e6557"
+        },
+        {
+          "title": "Vision meets robotics: The kitti dataset",
+          "year": 2013,
+          "source": "https://arxiv.org/html/2204.04752v2#bib.bib15",
+          "referenceTextSha256": "ed5f19cc4dd9f2d12d9e422ca9e1550f296d733a85e5a59421a8083d95c57f57"
+        },
+        {
+          "title": "Efficient 2d-3d matching for multi-camera visual localization",
+          "year": 2019,
+          "source": "https://arxiv.org/html/2204.04752v2#bib.bib16",
+          "referenceTextSha256": "4fc083e6757118ec3d2cd4d4c07114df2a3b7413f4e9808bae565753bc44583a"
+        },
+        {
+          "title": "Cvm-net: Cross-view matching network for image-based ground-to-aerial\ngeo-localization",
+          "year": 2018,
+          "source": "https://arxiv.org/html/2204.04752v2#bib.bib17",
+          "referenceTextSha256": "334843ef40f385f65b444902750087419e24fb2b022d37521040d6753a0b7d05"
+        },
+        {
+          "title": "Image-based geo-localization using satellite imagery",
+          "year": 2020,
+          "source": "https://arxiv.org/html/2204.04752v2#bib.bib18",
+          "referenceTextSha256": "9a5ceb13e0228d0ad1a8dc14a9dfd2975503e1fdfb4a23cacafb7015f34b0286"
+        },
+        {
+          "title": "Visual-inertial navigation, mapping and localization: A scalable\nreal-time causal approach",
+          "year": 2011,
+          "source": "https://arxiv.org/html/2204.04752v2#bib.bib19",
+          "referenceTextSha256": "c88f8f40271244e28a33850d3bcb6fb04e0c90d1f70b3b7941229bcdd446ffe3"
+        },
+        {
+          "title": "Learned contextual feature reweighting for image geo-localization",
+          "year": 2017,
+          "source": "https://arxiv.org/html/2204.04752v2#bib.bib20",
+          "referenceTextSha256": "16496e31bc9a3512dd69a9f64e7a741afa38151f698a6df612a16e7a4fb3d662"
+        },
+        {
+          "title": "Outlier rejection for absolute pose estimation with known\norientation",
+          "year": 2016,
+          "source": "https://arxiv.org/html/2204.04752v2#bib.bib21",
+          "referenceTextSha256": "45a1196645dcfc8f12c91d5a5bed532212c0bf14895eed918c6d5e583feaa710"
+        },
+        {
+          "title": "A method for the solution of certain non-linear problems in least\nsquares",
+          "year": 1944,
+          "source": "https://arxiv.org/html/2204.04752v2#bib.bib22",
+          "referenceTextSha256": "2891c397ef13312155644b13b66351b54a27e8996f78c64829c555ed893d5ec5"
+        },
+        {
+          "title": "Worldwide pose estimation using 3d point clouds",
+          "year": 2012,
+          "source": "https://arxiv.org/html/2204.04752v2#bib.bib23",
+          "referenceTextSha256": "b5c9be7995d710b64bb244b21d22dc8abb0a1009b54c73c6b062fe56f26b7be8"
+        },
+        {
+          "title": "Location recognition using prioritized feature matching",
+          "year": 2010,
+          "source": "https://arxiv.org/html/2204.04752v2#bib.bib24",
+          "referenceTextSha256": "a9280875fb7f87d161d8620475d7c2fe4de3a45f5d2f7cd83ae29440ed57b908"
+        },
+        {
+          "title": "Deepim: Deep iterative matching for 6d pose estimation",
+          "year": 2018,
+          "source": "https://arxiv.org/html/2204.04752v2#bib.bib25",
+          "referenceTextSha256": "e2e9c3a06284539ed2905d7aed68786359c0f5e4e1975bfde735de8ae0a6db1f"
+        },
+        {
+          "title": "Barf: Bundle-adjusting neural radiance fields",
+          "year": 2021,
+          "source": "https://arxiv.org/html/2204.04752v2#bib.bib26",
+          "referenceTextSha256": "1b0bc67e5605eafd7ddf35180352546352c9879c47e654dc89fd9a3cfe92a1cc",
+          "arxiv": "2104.06405"
+        },
+        {
+          "title": "Lending orientation to neural networks for cross-view\ngeo-localization",
+          "year": 2019,
+          "source": "https://arxiv.org/html/2204.04752v2#bib.bib27",
+          "referenceTextSha256": "51a65afdf4c87d69fa217897905b1046c987d5918888720fe13e57333921ebba"
+        },
+        {
+          "title": "Stochastic attraction-repulsion embedding for large scale image\nlocalization",
+          "year": 2019,
+          "source": "https://arxiv.org/html/2204.04752v2#bib.bib28",
+          "referenceTextSha256": "45ae21069434d201a27c0b09dd141dc277eb36cddfb0f65062f3e03ba81a18f6"
+        },
+        {
+          "title": "Visual place recognition: A survey",
+          "year": 2015,
+          "source": "https://arxiv.org/html/2204.04752v2#bib.bib29",
+          "referenceTextSha256": "6dadc6e16371247aa2be81aa57a8660d3352b57eedc9816d5a01ab4c7fcd1d91"
+        },
+        {
+          "title": "Get out of my lab: Large-scale, real-time visual-inertial\nlocalization",
+          "year": 2015,
+          "source": "https://arxiv.org/html/2204.04752v2#bib.bib30",
+          "referenceTextSha256": "70cc583bdeb55e28c446e82f18cd724715ca8f91599afb1da0f0489168dae471"
+        },
+        {
+          "title": "Large-scale, real-time visual–inertial localization revisited",
+          "year": 2020,
+          "source": "https://arxiv.org/html/2204.04752v2#bib.bib31",
+          "referenceTextSha256": "15968eb064187b1a4e75103247814f0f58e06e6307f20cd5591da3218d059bf1"
+        },
+        {
+          "title": "An algorithm for least-squares estimation of nonlinear parameters",
+          "year": 1963,
+          "source": "https://arxiv.org/html/2204.04752v2#bib.bib32",
+          "referenceTextSha256": "fca81960885f4b86ce365139ae0d4da3b87b78d2b9cea156512ee917d39dd31c"
+        },
+        {
+          "title": "Scalable 6-dof localization on mobile devices",
+          "year": 2014,
+          "source": "https://arxiv.org/html/2204.04752v2#bib.bib33",
+          "referenceTextSha256": "5bcf2202267d8619b00c9ddbf336623757ca64ec84017da1ae303f2f259a2b31"
+        },
+        {
+          "title": "Orb-slam: a versatile and accurate monocular slam system",
+          "year": 2015,
+          "source": "https://arxiv.org/html/2204.04752v2#bib.bib34",
+          "referenceTextSha256": "7dda8b0bbe0bad24ff438e90d0e2cd146d5477ae303da90716063535a42fb143"
+        },
+        {
+          "title": "Visual-inertial monocular slam with map reuse",
+          "year": 2017,
+          "source": "https://arxiv.org/html/2204.04752v2#bib.bib35",
+          "referenceTextSha256": "c92acc39e1611e2dc6ac7c57c9c0c0528fed7e9716a9a26e9de864ab4f79b8e8"
+        },
+        {
+          "title": "Large-scale image retrieval with attentive deep local features",
+          "year": 2017,
+          "source": "https://arxiv.org/html/2204.04752v2#bib.bib36",
+          "referenceTextSha256": "7f2b078f2733bbcdaf05e5a0cee2926523b4662da28d0035549e49dfab5bac09"
+        },
+        {
+          "title": "Bridging the domain gap for ground-to-aerial image matching",
+          "year": 2019,
+          "source": "https://arxiv.org/html/2204.04752v2#bib.bib37",
+          "referenceTextSha256": "4b52a26111ee4af2755c372ab213f74ad295d92b5e351d74e6bb031189b0719d"
+        },
+        {
+          "title": "Back to the feature: Learning robust camera localization from pixels\nto pose",
+          "year": 2021,
+          "source": "https://arxiv.org/html/2204.04752v2#bib.bib38",
+          "referenceTextSha256": "91e69d8135b1147b4e52b1e5e5a36e91e040bd5430dcda78eaac2c1154dcfd87"
+        },
+        {
+          "title": "Hyperpoints and fine vocabularies for large-scale location\nrecognition",
+          "year": 2015,
+          "source": "https://arxiv.org/html/2204.04752v2#bib.bib39",
+          "referenceTextSha256": "d57492917a4f5cab8fa4df902ba665401c24865e0ddda44ff006d36161b64a95"
+        },
+        {
+          "title": "Large-scale location recognition and the geometric burstiness\nproblem",
+          "year": 2016,
+          "source": "https://arxiv.org/html/2204.04752v2#bib.bib40",
+          "referenceTextSha256": "21e3a54aadf0966be7498045083386fc8560b3db8280f38d5c10d478130b7a61"
+        },
+        {
+          "title": "Efficient & effective prioritized matching for large-scale\nimage-based localization",
+          "year": 2016,
+          "source": "https://arxiv.org/html/2204.04752v2#bib.bib41",
+          "referenceTextSha256": "76cb5a1d7f717ed38b8b2be12f18bc964567cf24b7780903220372b92f500b6c"
+        },
+        {
+          "title": "Benchmarking 6dof outdoor visual localization in changing conditions",
+          "year": 2018,
+          "source": "https://arxiv.org/html/2204.04752v2#bib.bib42",
+          "referenceTextSha256": "da48023c40562a95496ff1aaf033394cedc6505325787f2261b7ce6ff9431415"
+        },
+        {
+          "title": "Are large-scale 3d models really necessary for accurate visual\nlocalization?",
+          "year": 2017,
+          "source": "https://arxiv.org/html/2204.04752v2#bib.bib43",
+          "referenceTextSha256": "aae32c32db209ac62dfa3112bdcbd5f906c12464daa94387629ed4169ceb06e4"
+        },
+        {
+          "title": "maplab: An open framework for research in visual-inertial mapping and\nlocalization",
+          "year": 2018,
+          "source": "https://arxiv.org/html/2204.04752v2#bib.bib44",
+          "referenceTextSha256": "0dc3a9f701e10e5709d186779d4d7680f72d1b55cf168b1cbafa0a97fe070c9c"
+        },
+        {
+          "title": "Geometry-guided street-view panorama synthesis from satellite\nimagery",
+          "year": 2022,
+          "source": "https://arxiv.org/html/2204.04752v2#bib.bib45",
+          "referenceTextSha256": "232edabc2c13bb2e52f34f365bea16af91d0e4fab0076d050a06d78ae3b591bb"
+        },
+        {
+          "title": "Spatial-aware feature aggregation for image based cross-view\ngeo-localization",
+          "year": 2019,
+          "source": "https://arxiv.org/html/2204.04752v2#bib.bib46",
+          "referenceTextSha256": "983e113c5da066bf95a9e3698f641733e0b9e91038336298583cd88d888f78ca"
+        },
+        {
+          "title": "Where am I looking at? joint location and orientation estimation by\ncross-view matching",
+          "year": 2020,
+          "source": "https://arxiv.org/html/2204.04752v2#bib.bib47",
+          "referenceTextSha256": "93007e86d660b0e588f803e3125177931a5320e982863667ac7a8d18b2345faf"
+        },
+        {
+          "title": "Accurate 3-dof camera geo-localization via ground-to-satellite image\nmatching",
+          "year": 2022,
+          "source": "https://arxiv.org/html/2204.04752v2#bib.bib48",
+          "referenceTextSha256": "3c0b06be9c55b6101c95b277829d1c2a27b4a3b66e58ded66d509d1c32a40023",
+          "arxiv": "2203.14148"
+        },
+        {
+          "title": "Optimal feature transport for cross-view image geo-localization",
+          "year": 2020,
+          "source": "https://arxiv.org/html/2204.04752v2#bib.bib49",
+          "referenceTextSha256": "30a77c2eec8494f46755f56cbd51e885dc4dac1cd66b45215881a9036cc20709"
+        },
+        {
+          "title": "Using image sequences for long-term visual localization",
+          "year": 2020,
+          "source": "https://arxiv.org/html/2204.04752v2#bib.bib50",
+          "referenceTextSha256": "1582a896768ca2ea9d1fcbd47cd213b5d73ef981e6ad447739ca014451278543"
+        },
+        {
+          "title": "Geocapsnet: Ground to aerial view image geo-localization using\ncapsule network",
+          "year": 2019,
+          "source": "https://arxiv.org/html/2204.04752v2#bib.bib51",
+          "referenceTextSha256": "d15ff314182859acf440c30fcada1d43e5ef0dd78700aba6efb37af50a3ec311"
+        },
+        {
+          "title": "City-scale localization for cameras with known vertical direction",
+          "year": 2016,
+          "source": "https://arxiv.org/html/2204.04752v2#bib.bib52",
+          "referenceTextSha256": "2de9eb4e8265df26f423717fc955b1d9f8fb8ebd37237e8d0774a9fffeed782d"
+        },
+        {
+          "title": "Inloc: Indoor visual localization with dense matching and view\nsynthesis",
+          "year": 2018,
+          "source": "https://arxiv.org/html/2204.04752v2#bib.bib53",
+          "referenceTextSha256": "f3c10e6be52696b16ca46b8dcc51fb46c0145eb35c89765dd35c5ec3e8ab0455"
+        },
+        {
+          "title": "Raft: Recurrent all-pairs field transforms for optical flow",
+          "year": 2020,
+          "source": "https://arxiv.org/html/2204.04752v2#bib.bib54",
+          "referenceTextSha256": "9c0624b0413445c74725af6c316843289ac8b9ba8ca892c7e4d494438821e75b"
+        },
+        {
+          "title": "Cross-view image matching for geo-localization in urban environments",
+          "year": 2017,
+          "source": "https://arxiv.org/html/2204.04752v2#bib.bib55",
+          "referenceTextSha256": "ecba37beaf32722fb89bb6f164f645de2c2ed878e5a5ebd36d15790adbc68ddd"
+        },
+        {
+          "title": "Long-term visual localization revisited",
+          "year": 2020,
+          "source": "https://arxiv.org/html/2204.04752v2#bib.bib56",
+          "referenceTextSha256": "1c5ad7328ef2744581cf86ccbde6eb3eaa4c730b5a90a2e2ddcddb85ed0d62cc"
+        },
+        {
+          "title": "Coming down to earth: Satellite-to-street view synthesis for\ngeo-localization",
+          "year": 2021,
+          "source": "https://arxiv.org/html/2204.04752v2#bib.bib57",
+          "referenceTextSha256": "79129b818dd5d9beddc0ed7fb63e29f13cdabf626f88b7d3e2879e91950d110f"
+        },
+        {
+          "title": "24/7 place recognition by view synthesis",
+          "year": 2015,
+          "source": "https://arxiv.org/html/2204.04752v2#bib.bib58",
+          "referenceTextSha256": "d7eaefebca3b094763c023d363075b8b601c0409be047dfcb3e37810b70be76f"
+        },
+        {
+          "title": "Global localization from monocular slam on a mobile phone",
+          "year": 2014,
+          "source": "https://arxiv.org/html/2204.04752v2#bib.bib59",
+          "referenceTextSha256": "839be9473bb85a18b0451679cfbf4981e2d1d1f835be933c8171098337418732"
+        },
+        {
+          "title": "Localizing and orienting street views using overhead imagery",
+          "year": 2016,
+          "source": "https://arxiv.org/html/2204.04752v2#bib.bib60",
+          "referenceTextSha256": "66ff38ad8a9d8a4a8c4126622d305e625c50e313989998a98ac53f4e986be493"
+        },
+        {
+          "title": "Lm-reloc: Levenberg-marquardt based direct visual relocalization",
+          "year": 2020,
+          "source": "https://arxiv.org/html/2204.04752v2#bib.bib61",
+          "referenceTextSha256": "3a0a6d1b4f0ef529d7b1e32a100d82562b32361c22f9915aeb50d73f9823097c"
+        },
+        {
+          "title": "Nerf–: Neural radiance fields without known camera parameters",
+          "year": 2021,
+          "source": "https://arxiv.org/html/2204.04752v2#bib.bib62",
+          "referenceTextSha256": "b6221b9d1824af5dccf27a984c5ee3ad6445ff89ffde8b2f166d78cce591a7aa",
+          "arxiv": "2102.07064"
+        },
+        {
+          "title": "On the location dependence of convolutional neural network features",
+          "year": 2015,
+          "source": "https://arxiv.org/html/2204.04752v2#bib.bib63",
+          "referenceTextSha256": "022800a8ed05858ab3b728f7e1dc082d46e498c899f87dd8a775d5d36513ea11"
+        },
+        {
+          "title": "Wide-area image geolocalization with aerial reference imagery",
+          "year": 2015,
+          "source": "https://arxiv.org/html/2204.04752v2#bib.bib64",
+          "referenceTextSha256": "3700ff5d0311b9d67374f67ca30ad2b7f5bacba8df371f182abfeb8194dd2581"
+        },
+        {
+          "title": "inerf: Inverting neural radiance fields for pose estimation",
+          "year": 2012,
+          "source": "https://arxiv.org/html/2204.04752v2#bib.bib65",
+          "referenceTextSha256": "c6c6fc61be1ee17e777cf8222ea1b89b8259893ba449c8e9674e80eb17cd59e0",
+          "arxiv": "2012.05877"
+        },
+        {
+          "title": "Camera pose voting for large-scale image-based localization",
+          "year": 2015,
+          "source": "https://arxiv.org/html/2204.04752v2#bib.bib66",
+          "referenceTextSha256": "ae7a79cc70c4dd667a78a483299606c27abc0d2e0ddbf50908f9a03df69e09f2"
+        },
+        {
+          "title": "Predicting ground-level scene layout from aerial imagery",
+          "year": 2017,
+          "source": "https://arxiv.org/html/2204.04752v2#bib.bib67",
+          "referenceTextSha256": "606b17d77cbf9ab1e9d554c6d72dd79d1eb05182a986f32f6edb8d7fb0e14ac2"
+        },
+        {
+          "title": "Da4ad: End-to-end deep attention-based visual localization for\nautonomous driving",
+          "year": 2020,
+          "source": "https://arxiv.org/html/2204.04752v2#bib.bib68",
+          "referenceTextSha256": "04e473274dffb300bf8503ba375123657d1809274cfd21857bf5dd3b5bcccfad"
+        },
+        {
+          "title": "Revisiting street-to-aerial view image geo-localization and\norientation estimation",
+          "year": 2021,
+          "source": "https://arxiv.org/html/2204.04752v2#bib.bib69",
+          "referenceTextSha256": "4f7a26265e62d87309e8b007014bd727b444e967e15e64e52226fb232cd087f0"
+        },
+        {
+          "title": "Vigor: Cross-view image geo-localization beyond one-to-one retrieval",
+          "year": 2021,
+          "source": "https://arxiv.org/html/2204.04752v2#bib.bib70",
+          "referenceTextSha256": "609ed255680464d52a7d4acb9cf049543d0db493da4cbc03864988ed99ffb49d"
+        }
+      ],
+      "frontierReferenceCandidates": [
+        {
+          "candidate": "candidate-3469690d8600fd86",
+          "title": "Geometry-guided street-view panorama synthesis from satellite\nimagery",
+          "year": 2022,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2204.04752v2#bib.bib45",
+          "existingPaperId": null
+        },
+        {
+          "candidate": "candidate-d83208c3054ceb98",
+          "title": "Accurate 3-dof camera geo-localization via ground-to-satellite image\nmatching",
+          "year": 2022,
+          "arxiv": "2203.14148",
+          "source": "https://arxiv.org/html/2204.04752v2#bib.bib48",
+          "existingPaperId": null
+        }
+      ],
+      "reviewedSectionEvidence": [
+        {
+          "heading": "2 Prior Arts",
+          "sha256": "d648d77de87ef234ab09dfa38017eb313aefe57be8423d18be7e92adf6c11a2d",
+          "excerptCharacters": 1500
+        },
+        {
+          "heading": "3.2 Cross-view feature alignment",
+          "sha256": "6855e575f0783c7c108be3f2f288a52b4660613dc490f1afd2e9ccf5810d3a98",
+          "excerptCharacters": 370
+        },
+        {
+          "heading": "4.2 Multi-level LM optimization",
+          "sha256": "3a527e5da765637c464738b65b9cda4c299b90d53a2fbbbb9312d3f0a1078992",
+          "excerptCharacters": 1500
+        },
+        {
+          "heading": "6 Experiments",
+          "sha256": "c16ba67b2a59c82f06a747bfe19942b2209b5f71b51491f1e10faf2bc5355d41",
+          "excerptCharacters": 1500
+        }
+      ]
+    }
+  }
+}

@@ -90,6 +90,7 @@
 
 ## Spatiotemporal Socioeconomic Inference
 
+- Fairness and Representation in Satellite-Based Poverty Maps: Evidence of Urban-Rural Disparities and Their Impacts on Downstream Policy. IJCAI AI for Good'2023. [[Paper](https://www.alphaxiv.org/abs/2305.01783)]
 - Time Series of Satellite Imagery Improve Deep Learning Estimates of Neighborhood-Level Poverty in Africa. IJCAI'2023. [[Paper](https://ijcai.org/proceedings/2023/684) | [Code](https://github.com/AIandGlobalDevelopmentLab/temporal-eo-wealth)]
 
 ## Global Data-Driven Weather Forecasting
@@ -103,3 +104,7 @@
 ## Biodiversity and Species Distribution Modeling
 
 - SatBird: a Dataset for Bird Species Distribution Modeling using Remote Sensing and Citizen Science Data. NeurIPS'2023. [[Paper](https://www.alphaxiv.org/abs/2311.00936) | [Code](https://github.com/RolnickLab/SatBird)]
+
+## Image-Driven Urban Traffic Modeling
+
+- Probabilistic Image-Driven Traffic Modeling via Remote Sensing. ECCV'2024. [[Paper](https://www.alphaxiv.org/abs/2403.05521)]
