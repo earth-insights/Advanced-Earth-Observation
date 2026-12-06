@@ -51,8 +51,8 @@ def load_highlights(paper_ids):
         raise ValueError("Invalid highlights batch paper IDs")
     picks = selection.get("papers", [])
     ids = [pick["id"] for pick in picks]
-    if not 4 <= len(ids) <= 8 or len(ids) != len(set(ids)) or not set(ids) <= set(added):
-        raise ValueError("Highlights must select 4–8 unique papers from the update batch")
+    if not 1 <= len(ids) <= 8 or len(ids) != len(set(ids)) or not set(ids) <= set(added):
+        raise ValueError("Highlights must select 1–8 unique papers from the update batch")
     for pick in picks:
         for value in [pick.get("label"), *(pick.get("reason", {}).get(lang) for lang in ("en", "zh"))]:
             if not isinstance(value, str) or not value.strip():

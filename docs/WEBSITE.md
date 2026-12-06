@@ -12,7 +12,7 @@ uses the existing Markdown topics as its editorial source of truth.
   abstracts or original briefs, provenance, and verified alphaXiv links.
 - `data/guides/<paper-id>.json`: independent English and Chinese AI reading notes.
 - `data/highlights.json`: the latest repository update, its complete added-paper ID
-  snapshot, and 4–8 representative papers with short source-grounded reasons.
+  snapshot, and up to eight representative papers with short source-grounded reasons.
 - `site/`: accessible, responsive HTML, CSS, JavaScript, and local SVG artwork.
 - `scripts/sync_catalog.py`: parse topic entries, preserve all memberships,
   merge records, validate sources and bilingual coverage, and sort papers.
@@ -45,7 +45,8 @@ uses the existing Markdown topics as its editorial source of truth.
    confirmed. An abstract page is not evidence that an AI overview exists.
 6. After an update that adds papers, refresh `data/highlights.json`: set the
    repository update date and a stable batch label, record all new stable IDs in
-   `addedPaperIds`, and choose 4–8 of these as `papers`. Give each pick a short
+   `addedPaperIds`, and choose up to eight of these as `papers` (normally 4–6;
+   select fewer when the batch is small). Give each pick a short
    `label` and specific `reason.en` / `reason.zh` based on its source. Cover
    distinct methods, tasks, or evaluation questions. These are representative
    additions, not a ranking by publication date. Do not turn example keywords

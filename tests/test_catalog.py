@@ -233,6 +233,9 @@ class HighlightsTests(unittest.TestCase):
     def test_valid_selection_records_update_not_publication_date(self):
         selection = self.selection()
         self.assertEqual(self.load(selection), selection)
+        selection["addedPaperIds"] = ["paper-0"]
+        selection["papers"] = selection["papers"][:1]
+        self.assertEqual(self.load(selection), selection)
 
     def test_invalid_highlights_fail_before_publication(self):
         for defect in ("duplicate", "out-of-batch", "unknown", "blank-translation", "future"):
@@ -328,13 +331,13 @@ class RepositoryAndStaticSiteTests(unittest.TestCase):
             subset = [p for p in papers if topic["id"] in p["topics"]]
             self.assertEqual(subset, sorted(subset, key=expected))
 
-    def test_highlights_preserve_batch_membership_and_cover_multiple_topics(self):
+    def test_highlights_preserve_batch_membership_and_bilingual_reasons(self):
         selection = self.catalog["highlights"]
         papers = {p["id"]: p for p in self.catalog["papers"]}
         ids = [pick["id"] for pick in selection["papers"]]
         self.assertEqual(len(ids), len(set(ids)))
         self.assertTrue(set(ids) <= set(selection["addedPaperIds"]) <= set(papers))
-        self.assertGreaterEqual(len({papers[pid]["topics"][0] for pid in ids}), 4)
+        self.assertTrue(all(pick["reason"][lang].strip() for pick in selection["papers"] for lang in ("en", "zh")))
         self.assertLessEqual(selection["updatedAt"], self.catalog["updatedAt"])
         emitted = json.loads((self.output / "data/catalog.json").read_text(encoding="utf-8"))
         self.assertEqual(emitted["highlights"], selection)
