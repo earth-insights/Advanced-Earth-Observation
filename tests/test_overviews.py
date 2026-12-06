@@ -25,7 +25,30 @@ def imported_guide(pid="arxiv-2401.00001"):
     return guide
 
 
+def independent_guide(pid="arxiv-2401.00001"):
+    guide = imported_guide(pid)
+    guide.update(basis="paper", format="longform-v1")
+    guide["source"] = {
+        "name": "Official conference paper", "url": "https://openaccess.thecvf.com/paper.pdf",
+        "paperSha256": "a" * 64, "checkedAt": "2026-12-06T00:00:00+00:00",
+        "languages": {lang: {"sha256": gc.content_hash(guide[lang]["html"])} for lang in ("en", "zh")},
+    }
+    return guide
+
+
 class RichOverviewTests(unittest.TestCase):
+    def test_independent_longform_keeps_rich_body_and_own_provenance(self):
+        paper = sample_paper()
+        paper["guide"] = independent_guide()
+        page = build_site.paper_page(paper, {"sample": {"name": "Sample"}})
+        self.assertEqual(page.count("Original heading"), 2)
+        self.assertEqual(page.count("<table>"), 2)
+        self.assertIn("Official conference paper", page)
+        self.assertIn("independently based", page)
+        self.assertNotIn('data-guide-origin="alphaxiv"', page)
+        self.assertFalse(gc.is_imported(paper["guide"]))
+        self.assertTrue(gc.is_rich(paper["guide"]))
+
     def test_sanitizer_removes_execution_and_keeps_paper_semantics(self):
         raw = '<h2 onclick="bad()">Method</h2><script>alert(1)</script><iframe src="https://evil.test"></iframe><a href="javascript:alert(1)">unsafe</a><img src="https://paper-assets.alphaxiv.org/figure.png" onerror="bad()" alt="A figure"><table><tr><td>42.5</td></tr></table><math><mfrac><mi>x</mi><mn>2</mn></mfrac></math>'
         rendered = gc.sanitize_html(raw)
@@ -64,6 +87,30 @@ class ImportedCatalogTests(unittest.TestCase):
     setUp = fixtures.StrictCatalogFixtureTests.setUp
     write_fixture = fixtures.StrictCatalogFixtureTests.write_fixture
     catalog = fixtures.StrictCatalogFixtureTests.catalog
+
+    def test_independent_longform_validation_preserves_rich_content(self):
+        self.paper["guide"] = independent_guide(self.pid)
+        self.write_fixture()
+        catalog, errors = self.catalog()
+        self.assertEqual(errors, [])
+        self.assertEqual(catalog["papers"][0]["guide"], self.paper["guide"])
+
+    def test_independent_longform_requires_source_and_unchanged_bodies(self):
+        self.paper["guide"] = independent_guide(self.pid)
+        self.paper["guide"]["source"]["paperSha256"] = ""
+        self.write_fixture()
+        with self.assertRaisesRegex(ValueError, "paper checksum"):
+            self.catalog()
+        self.paper["guide"] = independent_guide(self.pid)
+        self.paper["guide"]["zh"]["html"] += "Changed."
+        self.write_fixture()
+        with self.assertRaisesRegex(ValueError, "longform checksum"):
+            self.catalog()
+        self.paper["guide"] = independent_guide(self.pid)
+        self.paper["guide"]["source"]["name"] = "alphaXiv"
+        self.write_fixture()
+        with self.assertRaisesRegex(ValueError, "independent longform source"):
+            self.catalog()
 
     def test_imported_guide_validates_without_legacy_three_part_rewrite(self):
         self.paper["guide"] = imported_guide(self.pid)

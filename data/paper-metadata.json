@@ -16290,6 +16290,87 @@
       "alphaXivVerifiedAt": "2026-12-06",
       "conferenceTrack": "Main conference",
       "authorSource": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/59b6ba30f798d034a739297e3acbf5ae-Abstract-Conference.html"
+    },
+    "arxiv-2303.14672": {
+      "title": "Sat2Density: Faithful Density Learning from Satellite-Ground Image Pairs",
+      "arxiv": "2303.14672",
+      "arxivVersion": 2,
+      "year": 2023,
+      "venue": "ICCV",
+      "authors": [
+        "Ming Qian",
+        "Jincheng Xiong",
+        "Gui-Song Xia",
+        "Nan Xue"
+      ],
+      "published": "2023-03-26T10:15:33Z",
+      "publicationDate": "2023",
+      "doi": "",
+      "abstract": "This paper aims to develop an accurate 3D geometry representation of satellite images using satellite-ground image pairs. Our focus is on the challenging problem of 3D-aware ground-views synthesis from a satellite image. We draw inspiration from the density field representation used in volumetric neural rendering and propose a new approach, called Sat2Density. Our method utilizes the properties of ground-view panoramas for the sky and non-sky regions to learn faithful density fields of 3D scenes in a geometric perspective. Unlike other methods that require extra depth information during training, our Sat2Density can automatically learn accurate and faithful 3D geometry via density representation without depth supervision. This advancement significantly improves the ground-view panorama synthesis task. Additionally, our study provides a new geometric perspective to understand the relationship between satellite and ground-view images in 3D space.",
+      "abstractSource": "arXiv metadata (CC0)",
+      "metadataSource": "https://arxiv.org/abs/2303.14672",
+      "venueSource": "https://openaccess.thecvf.com/content/ICCV2023/html/Qian_Sat2Density_Faithful_Density_Learning_from_Satellite-Ground_Image_Pairs_ICCV_2023_paper.html",
+      "identityUrls": [
+        "https://openaccess.thecvf.com/content/ICCV2023/html/Qian_Sat2Density_Faithful_Density_Learning_from_Satellite-Ground_Image_Pairs_ICCV_2023_paper.html",
+        "https://arxiv.org/abs/2303.14672",
+        "https://www.alphaxiv.org/abs/2303.14672"
+      ],
+      "verifiedAt": "2026-12-06",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2303.14672",
+      "alphaXivVerifiedAt": "2026-12-06"
+    },
+    "paper-7882eaa5d6df04": {
+      "title": "RobSense: A Robust Multi-modal Foundation Model for Remote Sensing with Static, Temporal, and Incomplete Data Adaptability",
+      "year": 2025,
+      "venue": "CVPR",
+      "authors": [
+        "Minh Kha Do",
+        "Kang Han",
+        "Phu Lai",
+        "Khoa T. Phan",
+        "Wei Xiang"
+      ],
+      "published": "",
+      "publicationDate": "2025",
+      "doi": "",
+      "abstract": "Foundation models for remote sensing have garnered increasing attention for their strong performance across various observation tasks. However, current models lack robustness in managing diverse input types and handling incomplete data in downstream tasks. In this paper, we propose RobSense, a robust multi-modal foundation model for Multi-spectral and Synthetic Aperture Radar data. RobSense is designed with modular components and pre-trained by a combination of temporal multi-modal alignment and masked autoencoder strategies on a huge-scale dataset. Therefore, it can effectively support diverse input types, from static to temporal, uni-modal to multi-modal. To further handle the incomplete data, we incorporate two uni-modal latent reconstructors that recover rich representations from incomplete inputs, addressing variability in spectral bands and temporal sequence irregularities. Extensive experiments demonstrate that RobSense consistently outperforms state-of-the-art baselines on complete datasets across four input types for segmentation, classification, and change detection. On incomplete datasets, RobSense outperforms the baselines by considerably larger margins when the missing rate increases. Project page: https://ikhado.github.io/robsense/",
+      "abstractSource": "CVPR official proceedings abstract",
+      "metadataSource": "https://openaccess.thecvf.com/content/CVPR2025/html/Kha_RobSense_A_Robust_Multi-modal_Foundation_Model_for_Remote_Sensing_with_CVPR_2025_paper.html",
+      "venueSource": "https://openaccess.thecvf.com/content/CVPR2025/html/Kha_RobSense_A_Robust_Multi-modal_Foundation_Model_for_Remote_Sensing_with_CVPR_2025_paper.html",
+      "authorSource": "https://openaccess.thecvf.com/content/CVPR2025/html/Kha_RobSense_A_Robust_Multi-modal_Foundation_Model_for_Remote_Sensing_with_CVPR_2025_paper.html",
+      "guideSource": "https://openaccess.thecvf.com/content/CVPR2025/html/Kha_RobSense_A_Robust_Multi-modal_Foundation_Model_for_Remote_Sensing_with_CVPR_2025_paper.html",
+      "identityUrls": [
+        "https://openaccess.thecvf.com/content/CVPR2025/html/Kha_RobSense_A_Robust_Multi-modal_Foundation_Model_for_Remote_Sensing_with_CVPR_2025_paper.html"
+      ],
+      "verifiedAt": "2026-12-06"
+    },
+    "paper-5cf2d0656bea57": {
+      "title": "EcoMapper: Generative Modeling for Climate-Aware Satellite Imagery",
+      "year": 2025,
+      "venue": "ICML",
+      "authors": [
+        "Muhammed Goktepe",
+        "Amir Hossein Shamseddin",
+        "Erencan Uysal",
+        "Javier Muinelo Monteagudo",
+        "Lukas Drees",
+        "Aysim Toker",
+        "Senthold Asseng",
+        "Malte Von Bloh"
+      ],
+      "published": "",
+      "publicationDate": "2025",
+      "doi": "",
+      "abstract": "Satellite imagery is essential for Earth observation, enabling applications like crop yield prediction, environmental monitoring, and climate change assessment. However, integrating satellite imagery with climate data remains a challenge, limiting its utility for forecasting and scenario analysis. We introduce a novel dataset of 2.9 million Sentinel-2 images spanning 15 land cover types with corresponding climate records, forming the foundation for two satellite image generation approaches using fine-tuned Stable Diffusion 3 models. The first is a text-to-image generation model that uses textual prompts with climate and land cover details to produce realistic synthetic imagery for specific regions. The second leverages ControlNet for multi-conditional image generation, preserving spatial structures while mapping climate data or generating time-series to simulate landscape evolution. By combining synthetic image generation with climate and land cover data, our work advances generative modeling in remote sensing, offering realistic inputs for environmental forecasting and new possibilities for climate adaptation and geospatial analysis.",
+      "abstractSource": "ICML official proceedings abstract",
+      "metadataSource": "https://proceedings.mlr.press/v267/goktepe25a.html",
+      "venueSource": "https://proceedings.mlr.press/v267/goktepe25a.html",
+      "authorSource": "https://proceedings.mlr.press/v267/goktepe25a.html",
+      "guideSource": "https://proceedings.mlr.press/v267/goktepe25a.html",
+      "identityUrls": [
+        "https://proceedings.mlr.press/v267/goktepe25a.html"
+      ],
+      "verifiedAt": "2026-12-06"
     }
   }
 }

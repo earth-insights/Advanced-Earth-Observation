@@ -1,0 +1,70 @@
+{
+  "checkedAt": "2026-12-06T17:51:20+00:00",
+  "papers": [
+    {
+      "candidate": "candidate-e88485ec9c593a4f",
+      "paperId": "arxiv-2303.14672",
+      "checkedAt": "2026-12-06T17:51:20+00:00",
+      "decision": "include",
+      "reason": "Explicit volumetric density learned from satellite–ground pairs, without depth supervision, supports novel-view synthesis.",
+      "sources": [
+        "https://openaccess.thecvf.com/content/ICCV2023/html/Qian_Sat2Density_Faithful_Density_Learning_from_Satellite-Ground_Image_Pairs_ICCV_2023_paper.html"
+      ],
+      "memberships": [
+        {
+          "file": "3D.md",
+          "section": "Generative Reconstruction and Scene Synthesis"
+        }
+      ],
+      "basis": "Complete alphaXiv EN/ZH body"
+    },
+    {
+      "candidate": "candidate-7882eaa5d6df04b9",
+      "paperId": "paper-7882eaa5d6df04",
+      "checkedAt": "2026-12-06T17:51:20+00:00",
+      "decision": "include",
+      "reason": "Temporal cross-modal Gaussian distribution alignment and separate latent reconstruction extend MS/SAR foundation models to controlled incomplete-input transfer.",
+      "sources": [
+        "https://openaccess.thecvf.com/content/CVPR2025/html/Kha_RobSense_A_Robust_Multi-modal_Foundation_Model_for_Remote_Sensing_with_CVPR_2025_paper.html"
+      ],
+      "memberships": [
+        {
+          "file": "pretraining.md",
+          "section": "Multisensor and Domain-General Foundation Models"
+        },
+        {
+          "file": "pretraining.md",
+          "section": "Temporal and Predictive Representation Learning"
+        }
+      ],
+      "basis": "Official full main text, tables and references reviewed; exact-title alphaXiv search did not show a matching record; independent full bilingual guide."
+    },
+    {
+      "candidate": "candidate-5cf2d0656bea57e7",
+      "paperId": "paper-5cf2d0656bea57",
+      "checkedAt": "2026-12-06T17:51:20+00:00",
+      "decision": "include",
+      "reason": "Climate-linked global satellite data and text/image-conditioned diffusion introduce controllable landscape synthesis; main-text metrics and limitations reviewed.",
+      "sources": [
+        "https://proceedings.mlr.press/v267/goktepe25a.html"
+      ],
+      "memberships": [
+        {
+          "file": "image_generation.md",
+          "section": "Geographic Generative Models"
+        }
+      ],
+      "basis": "Official full main text, tables and references reviewed; exact-title alphaXiv search did not show a matching record; independent full bilingual guide."
+    }
+  ],
+  "cacheCleanup": {
+    "files": 2,
+    "bytes": 20028
+  },
+  "temporaryFulltextCleanup": {
+    "state": "complete",
+    "receipt": "research/2026-12-conference-audit/temporary-fulltext-cleanup.json",
+    "bytes": 14579729,
+    "files": 8
+  }
+}

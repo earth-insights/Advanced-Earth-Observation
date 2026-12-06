@@ -9,7 +9,7 @@ from pathlib import Path
 from xml.sax.saxutils import escape as xml_escape
 
 from sync_catalog import ROOT, make_catalog, public_url
-from guide_content import is_imported, render_guide, summary
+from guide_content import is_imported, is_rich, render_guide, summary
 
 BASE_URL = "https://earth-insights.github.io/Advanced-Earth-Observation/"
 REPO_URL = "https://github.com/earth-insights/Advanced-Earth-Observation"
@@ -75,7 +75,8 @@ def paper_page(p, topics):
         source_attrs = " ".join(f'data-source-{lang}="{esc(sources[lang]["url"])}#overview"' for lang in ("en", "zh"))
         provenance = f'<p class="guide-provenance" data-guide-origin="alphaxiv" {source_attrs}><span data-i18n="alphaXivAttribution">Reproduced from</span> <a href="{esc(sources["en"]["url"])}#overview" target="_blank" rel="noopener noreferrer">alphaXiv</a></p>'
     else:
-        provenance = f'<p class="guide-provenance"><span data-i18n="guideNote">AI-generated reading guide, independently based on the source below.</span><br>Source: <a href="{esc(p.get("guideSource") or p["metadataSource"])}" target="_blank" rel="noopener noreferrer">{esc(p["abstractSource"])}</a></p>'
+        source = p["guide"].get("source", {})
+        provenance = f'<p class="guide-provenance"><span data-i18n="guideNote">AI-generated reading guide, independently based on the source below.</span><br>Source: <a href="{esc(source.get("url") or p.get("guideSource") or p["metadataSource"])}" target="_blank" rel="noopener noreferrer">{esc(source.get("name") or p["abstractSource"])}</a></p>'
     abstract_label = "Paper abstract" if p.get("abstractSource", "").startswith("arXiv") else "Research brief"
     topic_links = " / ".join(f'<a href="../../?topic={esc(t)}#library">{esc(topics[t]["name"])}</a>' for t in p["topics"])
     content = f'''<article class="paper-detail standalone"><a class="back-link" href="../../#library" data-i18n="back">← Back to the collection</a>
@@ -103,9 +104,11 @@ def build(output, allow_incomplete=False):
     guide_dir.mkdir(exist_ok=True)
     for paper in catalog["papers"]:
         item = {**paper}
-        if is_imported(paper["guide"]):
+        if is_rich(paper["guide"]):
             guide = paper["guide"]
             item["guide"] = {"id": guide["id"], "basis": guide["basis"], "source": guide["source"], **{lang: {"summary": summary(guide, lang)} for lang in ("en", "zh")}}
+            if guide.get("format"):
+                item["guide"]["format"] = guide["format"]
             item["guideUrl"] = "data/guides/" + paper["id"] + ".json"
             (guide_dir / (paper["id"] + ".json")).write_text(json.dumps(guide, ensure_ascii=False, separators=(",", ":")) + "\n", encoding="utf-8")
         index["papers"].append(item)
@@ -121,7 +124,7 @@ def build(output, allow_incomplete=False):
     for topic in catalog["topics"]:
         items = "".join(f'<li><span class="year-badge">{p["year"]}</span> <a href="{esc(p["id"])}/">{esc(p["title"])}</a></li>' for p in catalog["papers"] if topic["id"] in p["topics"])
         sections.append(f'<section><h2 id="{esc(topic["id"])}">{esc(topic["name"])} / {esc(topic["nameZh"])}</h2><ol>{items}</ol></section>')
-    content = '<div class="paper-index"><a class="back-link" href="../#library">← Search and filter</a><h1>The complete research index</h1><p>' + str(len(catalog["papers"])) + ' papers · 20 research themes · oldest first</p>' + "".join(sections) + '</div>'
+    content = '<div class="paper-index"><a class="back-link" href="../#library">← Search and filter</a><h1>The complete research index</h1><p>' + str(len(catalog["papers"])) + ' papers · ' + str(len(catalog["topics"])) + ' research themes · oldest first</p>' + "".join(sections) + '</div>'
     (output / "papers/index.html").write_text(shell("The complete research index", "Browse all papers by topic and year.", content, "../", BASE_URL + "papers/"), encoding="utf-8")
     urls = [BASE_URL, BASE_URL + "papers/"] + [BASE_URL + "papers/" + p["id"] + "/" for p in catalog["papers"]]
     sitemap = '<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' + "".join(f'<url><loc>{xml_escape(url)}</loc></url>' for url in urls) + '</urlset>'

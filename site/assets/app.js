@@ -45,7 +45,8 @@
   const isAlphaXiv = url => {try{return /^(www\.)?alphaxiv\.org$/i.test(new URL(url).hostname);}catch{return false;}};
   const alphaLink = p => {const url=p.alphaXivUrl||p.guide?.source?.languages?.en?.url;return isAlphaXiv(url)&&/^\/abs\//.test(new URL(url).pathname)?url:null;};
   const importedGuide = p => p.guide?.basis==='alphaxiv-overview';
-  const guideSource = (p,selected=lang) => importedGuide(p) ? p.guide.source.languages[selected].url+'#overview' : p.guideSource || p.abstractSourceUrl || p.metadataSource;
+  const richGuide = p => importedGuide(p)||(p.guide?.basis==='paper'&&p.guide?.format==='longform-v1');
+  const guideSource = (p,selected=lang) => importedGuide(p) ? p.guide.source.languages[selected].url+'#overview' : p.guide?.source?.url || p.guideSource || p.abstractSourceUrl || p.metadataSource;
   const guidePreview = (p,selected=lang) => p.guide?.[selected]?.summary || p.guide?.[selected]?.method || p.abstract || '';
   const guideRequests = new Map();
   function syncSavedButtons(){
@@ -172,7 +173,7 @@
   }
   function guideHTML(p,guideLang=lang){
     const guide=(p.fullGuide||p.guide)?.[guideLang];if(!guide)return '';
-    if(importedGuide(p)){
+    if(richGuide(p)){
       if(guide.html)return `<div class="overview-content" lang="${guideLang==='zh'?'zh-CN':'en'}">${overviewHTML(guide.html)}</div>`;
       if(p.guideError)return `<p class="guide-load-error" role="status"><a href="${safe(guideSource(p,guideLang))}" target="_blank" rel="noopener noreferrer">${esc(t('guideLoadError'))} ↗</a></p>`;
       return `<p class="guide-loading" role="status" aria-busy="true">${esc(t('guideLoading'))}</p>`;
@@ -181,7 +182,7 @@
   }
   function provenanceHTML(p){
     if(importedGuide(p))return `<p class="guide-provenance" data-guide-origin="alphaxiv" data-source-en="${safe(guideSource(p,'en'))}" data-source-zh="${safe(guideSource(p,'zh'))}">${esc(t('alphaXivAttribution'))} <a href="${safe(guideSource(p))}" target="_blank" rel="noopener noreferrer">alphaXiv</a></p>`;
-    return `<p class="guide-provenance">${esc(t('guideNote'))}<br>${esc(t('source'))}: <a href="${safe(guideSource(p))}" target="_blank" rel="noopener noreferrer">${esc(p.abstractSource||t('authorMaterials'))}</a></p>`;
+    return `<p class="guide-provenance">${esc(t('guideNote'))}<br>${esc(t('source'))}: <a href="${safe(guideSource(p))}" target="_blank" rel="noopener noreferrer">${esc(p.guide?.source?.name||p.abstractSource||t('authorMaterials'))}</a></p>`;
   }
   async function loadPaperGuide(p){
     if(!p.guideUrl||p.fullGuide)return;
@@ -189,7 +190,7 @@
       if(!guideRequests.has(p.id)){
         const url=new URL(p.guideUrl,base);
         if(url.origin!==base.origin||!url.pathname.startsWith(base.pathname+'data/guides/'))throw Error('Invalid overview path');
-        const request=fetch(url).then(r=>{if(!r.ok)throw Error('Overview HTTP '+r.status);return r.json();}).then(guide=>{if(guide.id!==p.id||guide.basis!=='alphaxiv-overview'||!guide.en?.html||!guide.zh?.html)throw Error('Overview identity mismatch');return guide;});
+        const request=fetch(url).then(r=>{if(!r.ok)throw Error('Overview HTTP '+r.status);return r.json();}).then(guide=>{if(guide.id!==p.id||guide.basis!==p.guide.basis||guide.format!==p.guide.format||!richGuide({guide})||!guide.en?.html||!guide.zh?.html)throw Error('Overview identity mismatch');return guide;});
         guideRequests.set(p.id,request);
       }
       p.fullGuide=await guideRequests.get(p.id);p.guideError=false;

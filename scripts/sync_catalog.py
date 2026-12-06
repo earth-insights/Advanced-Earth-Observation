@@ -14,7 +14,7 @@ from datetime import date, datetime, timezone
 from pathlib import Path
 from urllib.parse import urlparse
 
-from guide_content import content_hash, is_imported, plain_text, summary
+from guide_content import content_hash, is_imported, is_rich, plain_text, summary
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -162,7 +162,30 @@ def make_catalog(allow_incomplete=False):
                             errors.append(f"Future {lang} alphaXiv verification: {pid}")
                     except (TypeError, ValueError):
                         errors.append(f"Invalid {lang} alphaXiv verification date: {pid}")
+        elif is_rich(guide):
+            source = guide.get("source", {})
+            if not source.get("name") or not public_url(source.get("url", "")) or source.get("name") == "alphaXiv":
+                errors.append(f"Invalid independent longform source: {pid}")
+            if not re.fullmatch(r"[0-9a-f]{64}", source.get("paperSha256", "")):
+                errors.append(f"Missing independent paper checksum: {pid}")
+            if not source.get("checkedAt"):
+                errors.append(f"Missing independent source verification: {pid}")
+            else:
+                try:
+                    checked = datetime.fromisoformat(source["checkedAt"].replace("Z", "+00:00"))
+                    if checked.date() > today:
+                        errors.append(f"Future independent source verification: {pid}")
+                except (TypeError, ValueError):
+                    errors.append(f"Invalid independent source verification date: {pid}")
+            for lang in ("en", "zh"):
+                body = guide.get(lang, {}).get("html", "")
+                if not isinstance(body, str) or len(plain_text(body)) < 100 or not summary(guide, lang).strip():
+                    errors.append(f"Missing {lang} independent longform overview: {pid}")
+                elif source.get("languages", {}).get(lang, {}).get("sha256") != content_hash(body):
+                    errors.append(f"Changed {lang} independent longform checksum: {pid}")
         else:
+            if guide.get("format"):
+                errors.append(f"Unsupported independent guide format: {pid}")
             for lang in ("en", "zh"):
                 for field in ("question", "method", "contribution"):
                     text = guide.get(lang, {}).get(field)

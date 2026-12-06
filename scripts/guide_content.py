@@ -115,14 +115,18 @@ def is_imported(guide):
     return guide.get("basis") == "alphaxiv-overview"
 
 
+def is_rich(guide):
+    return is_imported(guide) or (guide.get("basis") == "paper" and guide.get("format") == "longform-v1")
+
+
 def summary(guide, language="en"):
     part = guide.get(language, {})
     return part.get("summary") or part.get("method") or ""
 
 
 def render_guide(guide, language):
-    if is_imported(guide):
-        source = guide.get("source", {}).get("languages", {}).get(language, {}).get("url", "")
+    if is_rich(guide):
+        source = guide.get("source", {}).get("languages", {}).get(language, {}).get("url") or guide.get("source", {}).get("url", "")
         return '<div class="overview-content" lang="' + ("zh-CN" if language == "zh" else "en") + '">' + sanitize_html(guide[language]["html"], source) + "</div>"
     labels = {"en": ("The question", "The approach", "Why it matters"), "zh": ("研究问题", "核心方法", "研究价值")}[language]
     return "<dl>" + "".join(f'<div class="guide-part"><dt>{label}</dt><dd>{html.escape(guide[language][key])}</dd></div>' for label, key in zip(labels, ("question", "method", "contribution"))) + "</dl>"

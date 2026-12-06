@@ -314,12 +314,16 @@ class RepositoryAndStaticSiteTests(unittest.TestCase):
                 self.assertEqual(guide["id"], paper["id"])
                 self.assertIn(guide["basis"], ("abstract", "paper", "project-description", "alphaxiv-overview"))
                 for language in ("en", "zh"):
-                    if guide_content.is_imported(guide):
+                    if guide_content.is_rich(guide):
                         self.assertGreater(len(guide_content.plain_text(guide[language]["html"])), 100)
                         source = guide["source"]["languages"][language]
                         self.assertEqual(source["sha256"], guide_content.content_hash(guide[language]["html"]))
-                        self.assertEqual(urlparse(source["url"]).hostname, "www.alphaxiv.org")
-                        self.assertTrue(source["checkedAt"])
+                        if guide_content.is_imported(guide):
+                            self.assertEqual(urlparse(source["url"]).hostname, "www.alphaxiv.org")
+                            self.assertTrue(source["checkedAt"])
+                        else:
+                            self.assertTrue(sync_catalog.public_url(guide["source"]["url"]))
+                            self.assertTrue(guide["source"]["paperSha256"])
                     else:
                         for field in ("question", "method", "contribution"):
                             self.assertIsInstance(guide[language][field], str)
@@ -368,7 +372,7 @@ class RepositoryAndStaticSiteTests(unittest.TestCase):
         originals = {p["id"]: p["guide"] for p in self.catalog["papers"]}
         for paper in emitted["papers"]:
             guide = originals[paper["id"]]
-            if not guide_content.is_imported(guide):
+            if not guide_content.is_rich(guide):
                 continue
             with self.subTest(paper=paper["id"]):
                 self.assertNotIn("html", paper["guide"]["en"])
@@ -376,9 +380,13 @@ class RepositoryAndStaticSiteTests(unittest.TestCase):
                 full = json.loads((self.output / paper["guideUrl"]).read_text(encoding="utf-8"))
                 self.assertEqual(full, guide)
                 rendered = (self.output / "papers" / paper["id"] / "index.html").read_text(encoding="utf-8")
-                self.assertIn('data-guide-origin="alphaxiv"', rendered)
+                if guide_content.is_imported(guide):
+                    self.assertIn('data-guide-origin="alphaxiv"', rendered)
+                else:
+                    self.assertNotIn('data-guide-origin="alphaxiv"', rendered)
                 for language in ("en", "zh"):
-                    self.assertIn(guide_content.sanitize_html(guide[language]["html"], guide["source"]["languages"][language]["url"]), rendered)
+                    source_url = guide["source"]["languages"][language].get("url") or guide["source"].get("url", "")
+                    self.assertIn(guide_content.sanitize_html(guide[language]["html"], source_url), rendered)
         status_path = ROOT / "data/alphaxiv-status.json"
         if status_path.exists():
             audit = json.loads(status_path.read_text(encoding="utf-8"))

@@ -1,9 +1,97 @@
 {
- "schemaVersion":1,
- "interpretation":"Visible exact-title search absence is evidence of no matching result in that search, not proof that the paper or an alphaXiv record cannot exist. Official primary records verify the papers independently.",
- "papers": {
-  "candidate-7882eaa5d6df04b9":{"title":"RobSense: A Robust Multi-modal Foundation Model for Remote Sensing with Static, Temporal, and Incomplete Data Adaptability","checkedAt":"2026-12-06T17:19:30.067Z","search":"alphaXiv normal signed-in homepage search, acronym then exact full title","matchingRecordVisible":false,"arxivLookup":"No exact-title/author match in saved arXiv API result","visibleNonmatches":["RoboSense: Large-scale Dataset and Benchmark for Egocentric Robot Perception and Navigation in Crowded and Unstructured Environments","SkySense V2: A Unified Foundation Model for Multi-modal Remote Sensing","UniTS: Unified Spatio-Temporal Generative Model for Remote Sensing"],"authorProject":"https://ikhado.github.io/robsense/"},
-  "candidate-5cf2d0656bea57e7":{"title":"EcoMapper: Generative Modeling for Climate-Aware Satellite Imagery","checkedAt":"2026-12-06T17:23:07.811Z","search":"alphaXiv normal signed-in homepage exact full-title search","matchingRecordVisible":false,"arxivLookup":"The returned arXiv2412.16046 is a different segmentation paper and must not be matched","visibleNonmatches":["Segmentation of arbitrary features in very high resolution remote sensing imagery","Generating Physically-Consistent Satellite Imagery for Climate Visualizations","DiffusionSat: A Generative Foundation Model for Satellite Imagery"],"authorProject":"https://github.com/maltevb/ecomapper"},
-  "candidate-34b5432e958df925":{"title":"PhySwin: An Efficient and Physically-Informed Foundation Model for Multispectral Earth Observation","checkedAt":"2026-12-06T17:26:24.846Z","search":"alphaXiv normal signed-in homepage exact full-title search","matchingRecordVisible":false,"visibleNonmatches":["EO-WM: A Physically Informed World Model for Probabilistic Earth Observation Forecasting","MAESTRO: Masked AutoEncoders for Multimodal, Multitemporal, and Multispectral Earth Observation Data","EarthPT: a time series foundation model for Earth Observation"]}
- }
+  "schemaVersion": 1,
+  "interpretation": "Visible exact-title search absence is evidence of no matching result in that search, not proof that the paper or an alphaXiv record cannot exist. Official primary records verify the papers independently.",
+  "papers": {
+    "candidate-7882eaa5d6df04b9": {
+      "title": "RobSense: A Robust Multi-modal Foundation Model for Remote Sensing with Static, Temporal, and Incomplete Data Adaptability",
+      "checkedAt": "2026-12-06T17:19:30.067Z",
+      "search": "alphaXiv normal signed-in homepage search, acronym then exact full title",
+      "matchingRecordVisible": false,
+      "arxivLookup": "No exact-title/author match in saved arXiv API result",
+      "visibleNonmatches": [
+        "RoboSense: Large-scale Dataset and Benchmark for Egocentric Robot Perception and Navigation in Crowded and Unstructured Environments",
+        "SkySense V2: A Unified Foundation Model for Multi-modal Remote Sensing",
+        "UniTS: Unified Spatio-Temporal Generative Model for Remote Sensing"
+      ],
+      "authorProject": "https://ikhado.github.io/robsense/"
+    },
+    "candidate-5cf2d0656bea57e7": {
+      "title": "EcoMapper: Generative Modeling for Climate-Aware Satellite Imagery",
+      "checkedAt": "2026-12-06T17:23:07.811Z",
+      "search": "alphaXiv normal signed-in homepage exact full-title search",
+      "matchingRecordVisible": false,
+      "arxivLookup": "The returned arXiv2412.16046 is a different segmentation paper and must not be matched",
+      "visibleNonmatches": [
+        "Segmentation of arbitrary features in very high resolution remote sensing imagery",
+        "Generating Physically-Consistent Satellite Imagery for Climate Visualizations",
+        "DiffusionSat: A Generative Foundation Model for Satellite Imagery"
+      ],
+      "authorProject": "https://github.com/maltevb/ecomapper"
+    },
+    "candidate-34b5432e958df925": {
+      "title": "PhySwin: An Efficient and Physically-Informed Foundation Model for Multispectral Earth Observation",
+      "checkedAt": "2026-12-06T17:26:24.846Z",
+      "search": "alphaXiv normal signed-in homepage exact full-title search",
+      "matchingRecordVisible": false,
+      "visibleNonmatches": [
+        "EO-WM: A Physically Informed World Model for Probabilistic Earth Observation Forecasting",
+        "MAESTRO: Masked AutoEncoders for Multimodal, Multitemporal, and Multispectral Earth Observation Data",
+        "EarthPT: a time series foundation model for Earth Observation"
+      ]
+    },
+    "candidate-74a8de7430191346": {
+      "title": "SkySplat-OV: Generalizable Language Gaussian Splatting for Open-Vocabulary Scene Understanding from Sparse Satellite Views",
+      "checkedAt": "2026-12-06T17:32:02.293Z",
+      "search": "Normal signed-in alphaXiv homepage search with exact complete title",
+      "url": "https://www.alphaxiv.org/?query=SkySplat-OV%3A+Generalizable+Language+Gaussian+Splatting+for+Open-Vocabulary+Scene+Understanding+from+Sparse+Satellite+Views",
+      "matchingRecordVisible": false,
+      "finding": "No exact match in completed visible results; SkySplat is a different paper and was not substituted.",
+      "interpretation": "No matching record observed, not proof of universal absence; retain official primary identity."
+    },
+    "candidate-04d32024d9279c54": {
+      "title": "TopDiG: Class-Agnostic Topological Directional Graph Extraction From Remote Sensing Images",
+      "checkedAt": "2026-12-06T17:33:42.793Z",
+      "search": "Normal signed-in alphaXiv homepage search with exact complete title",
+      "url": "https://www.alphaxiv.org/?query=TopDiG%3A+Class-Agnostic+Topological+Directional+Graph+Extraction+From+Remote+Sensing+Images",
+      "matchingRecordVisible": false,
+      "finding": "No exact-title record in the completed visible list.",
+      "interpretation": "No matching record observed, not proof of universal absence; retain official primary identity."
+    },
+    "candidate-348195845b1b678b": {
+      "title": "Unmixing Diffusion for Self-Supervised Hyperspectral Image Denoising",
+      "checkedAt": "2026-12-06T17:34:42.566Z",
+      "search": "Normal signed-in alphaXiv homepage search with exact complete title",
+      "url": "https://www.alphaxiv.org/?query=Unmixing+Diffusion+for+Self-Supervised+Hyperspectral+Image+Denoising",
+      "matchingRecordVisible": false,
+      "finding": "No exact title; related DDS2M and other hyperspectral works are separate.",
+      "interpretation": "No matching record observed, not proof of universal absence; retain official primary identity."
+    },
+    "candidate-f8ad6ef1befaa76c": {
+      "title": "MAPLM: A Real-World Large-Scale Vision-Language Benchmark for Map and Traffic Scene Understanding",
+      "checkedAt": "2026-12-06T17:36:24.141Z",
+      "search": "Normal signed-in alphaXiv homepage search with exact complete title",
+      "url": "https://www.alphaxiv.org/?query=MAPLM%3A+A+Real-World+Large-Scale+Vision-Language+Benchmark+for+Map+and+Traffic+Scene+Understanding",
+      "matchingRecordVisible": false,
+      "finding": "No exact paper record; search-assistant text based on the official CVPR record is not a paper overview.",
+      "interpretation": "No matching record observed, not proof of universal absence; retain official primary identity."
+    },
+    "candidate-07a1655bac222b38": {
+      "title": "Learning Representations of Satellite Images From Metadata Supervision",
+      "checkedAt": "2026-12-06T17:40:24.170Z",
+      "search": "Normal signed-in alphaXiv homepage search with exact complete title",
+      "url": "https://www.alphaxiv.org/?query=Learning+Representations+of+Satellite+Images+From+Metadata+Supervision",
+      "matchingRecordVisible": false,
+      "finding": "No exact SatMIP record; search-assistant text was not substituted.",
+      "interpretation": "No matching record observed, not proof of universal absence; retain official primary identity."
+    },
+    "candidate-64c820337c109038": {
+      "title": "MagicCity: Geometry-Aware 3D City Generation from Satellite Imagery with Multi-View Consistency",
+      "checkedAt": "2026-12-06T17:41:10.306Z",
+      "search": "Normal signed-in alphaXiv homepage search with exact complete title",
+      "url": "https://www.alphaxiv.org/?query=MagicCity%3A+Geometry-Aware+3D+City+Generation+from+Satellite+Imagery+with+Multi-View+Consistency",
+      "matchingRecordVisible": false,
+      "finding": "No exact title in completed results; Sat2City and Sat2RealCity were not substituted.",
+      "interpretation": "No matching record observed, not proof of universal absence; retain official primary identity."
+    }
+  }
 }

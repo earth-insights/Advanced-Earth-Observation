@@ -114,50 +114,36 @@
     "No completed claim before tests, strict build, exact-SHA Pages success and public content verification."
   ],
   "nextActions": [
-    "Verify exact-SHA fifth-batch Pages deployment, public JSON and complete bilingual static pages.",
-    "Sixth primary probe has 27 reviewed abstracts. Resolve author-verified aliases for UrbanLLaVA and NeSy-Route, verify non-arXiv identities through author sources and alphaXiv UI search; probe complete bilingual overviews before adding.",
-    "AAAI scans persisted: all 48 current 2026 archive entrances, 11 early 2025 issues. Continue remaining saved 2025/2024/2023/2022 entrances and inspect older archive continuation.",
-    "Resume stored cited-by cursors and extend primary HTML reference checks; MapEval has now been expanded in both directions."
+    "Verify seventh-batch exact-SHA Pages deployment and all three complete bilingual public pages; used temporary full text already deleted after successful strict build.",
+    "AAAI 2022–2026 discovered official issues now fully title-scanned and persisted (121 issues, 14918 titles); continue selected abstract and track screening, and missing other-venue coverage.",
+    "Read remaining unmatched publisher papers and use honest independent longform guides after actual alphaXiv identity searches.",
+    "Continue primary backward-reference checks and Scholar cited-by pages; preserve OpenAlex continuation cursors after HTTP 401."
   ],
   "lastBatch": {
-    "checkedAt": "2026-12-06T17:38:12+00:00",
+    "checkedAt": "2026-12-06T17:51:20+00:00",
     "addedPaperIds": [
-      "arxiv-2603.16307",
-      "arxiv-2604.20623",
-      "arxiv-2301.04944",
-      "arxiv-2306.12085",
-      "arxiv-2401.01482",
-      "arxiv-2403.16605",
-      "arxiv-2407.09920",
-      "arxiv-2310.02031",
-      "arxiv-2307.10422",
-      "arxiv-2401.05932",
-      "arxiv-2306.01984",
-      "arxiv-2402.06861",
-      "arxiv-2402.07204",
-      "arxiv-2406.12360",
-      "arxiv-2407.04952",
-      "arxiv-2506.14674"
+      "arxiv-2303.14672",
+      "paper-7882eaa5d6df04",
+      "paper-5cf2d0656bea57"
     ],
-    "papersAfter": 581,
+    "papersAfter": 584,
     "publicationVerification": "pending",
+    "independentLongformPapers": [
+      "paper-7882eaa5d6df04",
+      "paper-5cf2d0656bea57"
+    ],
     "validation": {
-      "tests": 45,
+      "tests": 48,
       "testsState": "passed",
-      "papers": 581,
-      "memberships": 636,
+      "papers": 584,
+      "memberships": 640,
       "topics": 21,
       "buildWarnings": 0,
-      "diffCheck": "passed"
-    },
-    "deferredPaperIds": [
-      "arxiv-2303.14672"
-    ],
-    "deduplicatedExistingPaperIds": [
-      "arxiv-2506.23219"
-    ]
+      "diffCheck": "passed",
+      "localBrowserQa": "RobSense dynamically lazy-loaded full body; Chinese toggle, result table, honest official-paper source and absence of horizontal overflow verified; dark layout visually inspected."
+    }
   },
-  "lastUpdatedAt": "2026-12-06T17:38:12+00:00",
+  "lastUpdatedAt": "2026-12-06T17:58:13+00:00",
   "coverageSummary": {
     "checkedAt": "2026-12-06T17:16:47+00:00",
     "officialTitleIndexesScanned": 43,
@@ -380,6 +366,59 @@
         "buildWarnings": 0,
         "diffCheck": "passed"
       }
+    },
+    {
+      "checkedAt": "2026-12-06T17:38:12+00:00",
+      "addedPaperIds": [
+        "arxiv-2603.16307",
+        "arxiv-2604.20623",
+        "arxiv-2301.04944",
+        "arxiv-2306.12085",
+        "arxiv-2401.01482",
+        "arxiv-2403.16605",
+        "arxiv-2407.09920",
+        "arxiv-2310.02031",
+        "arxiv-2307.10422",
+        "arxiv-2401.05932",
+        "arxiv-2306.01984",
+        "arxiv-2402.06861",
+        "arxiv-2402.07204",
+        "arxiv-2406.12360",
+        "arxiv-2407.04952",
+        "arxiv-2506.14674"
+      ],
+      "papersAfter": 581,
+      "publicationVerification": {
+        "state": "verified",
+        "receipt": {
+          "checkedAt": "2026-12-06T17:44:23.800175+00:00",
+          "sha": "98194ec8234345e2fbe8b69b968d9cc74ae52e69",
+          "papers": 581,
+          "alphaXivGuides": 563,
+          "newGuidesVerified": 16,
+          "publicCatalogMatchesLocal": true,
+          "responseCacheFiles": 0
+        },
+        "workflowRun": 47680463719,
+        "workflowConclusion": "success",
+        "completeStaticHtmlMatchesLocal": true,
+        "browserQa": "RSRCC full Chinese body, three figures and source attribution inspected; English toggle functional; long title and body have no horizontal overflow."
+      },
+      "validation": {
+        "tests": 45,
+        "testsState": "passed",
+        "papers": 581,
+        "memberships": 636,
+        "topics": 21,
+        "buildWarnings": 0,
+        "diffCheck": "passed"
+      },
+      "deferredPaperIds": [
+        "arxiv-2303.14672"
+      ],
+      "deduplicatedExistingPaperIds": [
+        "arxiv-2506.23219"
+      ]
     }
   ],
   "sourceAccessNotes": {
