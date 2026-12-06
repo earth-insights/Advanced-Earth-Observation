@@ -88,9 +88,9 @@
     stage.classList.toggle('is-static',paused||motion.matches);
     control.setAttribute('aria-pressed',String(paused));
     control.querySelector('[data-globe-action]').textContent=paused?'▶':'Ⅱ';
-    control.querySelector('[data-i18n]').dataset.i18n=paused?'resumeGlobe':'pauseGlobe';
+    control.dataset.i18nAria=paused?'resumeGlobe':'pauseGlobe';
     const zh=document.documentElement.lang.startsWith('zh');
-    control.querySelector('[data-i18n]').textContent=zh?(paused?'继续旋转':'暂停旋转'):(paused?'Resume rotation':'Pause rotation');
+    control.setAttribute('aria-label',zh?(paused?'继续旋转':'暂停旋转'):(paused?'Resume rotation':'Pause rotation'));
   }
   function animate(now) {
     frame=0;

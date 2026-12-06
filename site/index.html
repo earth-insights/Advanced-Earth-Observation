@@ -23,23 +23,22 @@
   </header>
   <main>
     <section class="hero" aria-labelledby="hero-title">
-      <div class="hero-copy"><p class="eyebrow"><span class="status-dot"></span> EARTH INSIGHTS <span class="edition">RESEARCH ATLAS / 01</span></p><h1 id="hero-title">Advanced<br>Earth<br><em>Observation.</em></h1><p class="hero-description" data-i18n="heroDescription">Research at the frontier of Earth observation.</p><a class="explore-link" href="#library"><span data-i18n="explore">Explore the collection</span><span aria-hidden="true">↗</span></a><div class="hero-stats"><div><strong id="stat-papers">—</strong><span data-i18n="researchPapers">research papers</span></div><div><strong id="stat-topics">20</strong><span data-i18n="researchThemes">research themes</span></div></div></div>
+      <div class="hero-copy"><p class="eyebrow"><span class="status-dot"></span> EARTH INSIGHTS <span class="edition">RESEARCH ATLAS / 01</span></p><h1 id="hero-title">Advanced<br>Earth<br><em>Observation.</em></h1><p class="hero-description" data-i18n="heroDescription">Research at the frontier of Earth observation.</p></div>
       <figure class="hero-art">
-        <div class="orbit-label">01 / PLANETARY PERSPECTIVE</div>
         <div class="globe-stage" tabindex="0" role="group" aria-label="Interactive Earth. Drag or use left and right arrow keys to rotate." data-i18n-aria="globeLabel">
           <div class="globe-glow" aria-hidden="true"></div><canvas id="earth-canvas" width="600" height="600" aria-hidden="true"></canvas>
           <svg class="orbital-lines" viewBox="0 0 600 600" fill="none" aria-hidden="true"><ellipse cx="300" cy="300" rx="276" ry="100" transform="rotate(-28 300 300)"/><ellipse cx="300" cy="300" rx="258" ry="137" transform="rotate(53 300 300)"/><circle class="orbit-track" cx="300" cy="300" r="250"/><g class="satellite"><circle cx="79" cy="417" r="4"/><circle class="satellite-halo" cx="79" cy="417" r="10"/></g><path class="crosshair" d="M300 27v14m0 518v14M27 300h14m518 0h14"/></svg>
           <span class="globe-caption" aria-hidden="true">EARTH / OBSERVATION</span>
         </div>
-        <figcaption class="orbit-foot"><span data-i18n="dragGlobe">Drag to explore</span><button id="globe-toggle" type="button" aria-pressed="false"><span data-globe-action aria-hidden="true">Ⅱ</span><span data-i18n="pauseGlobe">Pause rotation</span></button></figcaption>
+        <div class="globe-controls"><button id="globe-toggle" type="button" aria-label="Pause rotation" data-i18n-aria="pauseGlobe" aria-pressed="false"><span data-globe-action aria-hidden="true">Ⅱ</span></button></div>
       </figure>
     </section>
     <section id="highlights" class="highlights-section" aria-labelledby="highlights-title" hidden>
-      <div class="highlights-heading"><div><p class="eyebrow"><span class="status-dot"></span><span data-i18n="updateLabel">THE LATEST REPOSITORY UPDATE</span><time id="highlights-date"></time></p><h2 id="highlights-title" data-i18n="highlightsTitle">A few papers to start with.</h2><p data-i18n="highlightsDescription">Selected from the papers added in this update.</p></div><a class="section-link" href="#library"><span data-i18n="viewLibrary">View the library</span> <span aria-hidden="true">↗</span></a></div>
+      <div class="highlights-heading"><div><p class="eyebrow"><span class="status-dot"></span><span data-i18n="updateLabel">THE LATEST REPOSITORY UPDATE</span><time id="highlights-date"></time></p><h2 id="highlights-title" data-i18n="highlightsTitle">A few papers to start with.</h2><p data-i18n="highlightsDescription">Selected from the papers added in this update.</p></div></div>
       <div id="highlights-grid" class="highlights-grid"></div>
     </section>
     <section class="research-section" id="library" tabindex="-1" aria-label="Research library" data-i18n-aria="library">
-      <div class="section-top"><p class="eyebrow" data-i18n="collectionLabel">THE COLLECTION</p><span class="updated-note" data-i18n="chronologicalNote">Oldest first · Change the order below</span></div>
+      <div class="section-top"><p class="eyebrow" data-i18n="collectionLabel">THE COLLECTION</p></div>
       <div class="library-layout">
         <aside class="sidebar" aria-label="Topic navigation" data-i18n-aria="topicNav"><div class="sidebar-title"><h2 data-i18n="browseTopics">Browse by topic</h2><button id="mobile-topics-toggle" class="mobile-only" type="button" aria-expanded="false" aria-controls="topic-list" aria-label="Show topics">⌄</button></div><nav id="topic-list" class="topic-list" aria-label="Research topics" data-i18n-aria="researchTopics"></nav><button class="saved-filter" id="saved-filter" type="button" aria-pressed="false"><span aria-hidden="true">◇</span><span data-i18n="readingList">My reading list</span><b id="saved-count">0</b></button><div class="sidebar-note"><span class="tiny-orbit" aria-hidden="true">◎</span><p data-i18n="sidebarNote">Big ideas, grounded in a changing planet.</p></div></aside>
         <div class="results-area">
@@ -53,7 +52,7 @@
         </div>
       </div>
     </section>
-    <section class="about-section" id="about"><div><p class="eyebrow" data-i18n="aboutLabel">ABOUT THE ATLAS</p><h2 data-i18n-html="aboutTitle">A wider view.<br><em>A closer read.</em></h2></div><div class="about-copy"><p data-i18n="aboutCopy">Explore methods, datasets, and applications across Earth observation. The library follows the research in the Advanced Earth Observation repository.</p><p data-i18n="provenanceCopy">English and Chinese AI guides are independently generated from the cited paper abstract or author materials. Follow the source links to read the research and explore alphaXiv when available.</p><a href="https://github.com/earth-insights/Advanced-Earth-Observation/pulls" target="_blank" rel="noopener noreferrer" class="explore-link"><span data-i18n="contribute">Help grow the collection</span> ↗</a></div></section>
+    <section class="about-section" id="about"><div><p class="eyebrow" data-i18n="aboutLabel">ABOUT THE ATLAS</p><h2 data-i18n-html="aboutTitle">A wider view.<br><em>A closer read.</em></h2></div><div class="about-copy"><p data-i18n="aboutCopy">Explore methods, datasets, and applications across Earth observation.</p><a href="https://github.com/earth-insights/Advanced-Earth-Observation/pulls" target="_blank" rel="noopener noreferrer" class="explore-link"><span data-i18n="contribute">Help grow the collection</span> ↗</a></div></section>
   </main>
   <footer><a class="footer-brand" href="./">EARTH INSIGHTS <span>↗</span></a><p data-i18n="footer">Open knowledge, for a planet we share.</p><span id="build-date"></span></footer>
   <dialog id="paper-dialog" aria-labelledby="dialog-title"><div class="dialog-toolbar"><span class="eyebrow" data-i18n="fieldNotes">PAPER FIELD NOTES</span><button id="dialog-close" type="button" aria-label="Close paper details" data-i18n-aria="closeDetails">×</button></div><div id="dialog-content"></div></dialog>
