@@ -900,6 +900,17 @@
           "checkedAt": "2026-12-06T20:41:49+00:00",
           "edge": "pair-e479ecc32e02735256a57b27",
           "basis": "Explicit bibliography title; not a related-paper recommendation."
+        },
+        {
+          "source": "Official main-paper PDF bibliography",
+          "seed": "candidate-1581efb0ce62d480",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://openaccess.thecvf.com/content/ICCV2025/papers/Ji_MMGeo_Multimodal_Compositional_Geo-Localization_for_UAVs_ICCV_2025_paper.pdf#page=10",
+          "checkedAt": "2026-12-06T21:40:40+00:00",
+          "edge": "pair-4bb959cf73062ee11cc7833c",
+          "referenceLabel": "CrossLoc",
+          "basis": "Explicit reference entry; target identity and relevance need independent review."
         }
       ],
       "keywordGroups": [
@@ -6605,6 +6616,17 @@
           "checkedAt": "2026-12-06T21:21:24+00:00",
           "edge": "pair-61ad983918c3974686b3d015",
           "basis": "Explicit bibliography title; not a related-paper recommendation."
+        },
+        {
+          "source": "Official main-paper PDF bibliography",
+          "seed": "candidate-34b5432e958df925",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://proceedings.neurips.cc/paper_files/paper/2025/file/7d03c6bf9f07acb4038eea96c63db52d-Paper-Conference.pdf#page=11",
+          "checkedAt": "2026-12-06T21:40:40+00:00",
+          "edge": "pair-28bf81c831a17738f9a43b96",
+          "referenceLabel": "Guo et al. 2024",
+          "basis": "Explicit reference entry; target identity and relevance need independent review."
         }
       ],
       "keywordGroups": [
@@ -10560,6 +10582,17 @@
           "edge": "W4406031107->W4390874514",
           "checkedAt": "2026-12-06T17:11:43+00:00",
           "api": "https://api.openalex.org/works/W4406031107"
+        },
+        {
+          "source": "Official main-paper PDF bibliography",
+          "seed": "candidate-27632d4706e1bab9",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://openaccess.thecvf.com/content/ICCV2025/papers/Burges_Active_Learning_Meets_Foundation_Models_Fast_Remote_Sensing_Data_Annotation_ICCV_2025_paper.pdf#page=9",
+          "checkedAt": "2026-12-06T21:40:40+00:00",
+          "edge": "pair-fd89dd53ace6d69411d41526",
+          "referenceLabel": "6",
+          "basis": "Explicit reference entry; target identity and relevance need independent review."
         }
       ],
       "keywordGroups": [
@@ -10965,6 +10998,28 @@
           "edge": "pair-4b70483394491d3ce434b651",
           "referenceLabel": "Reed et al. 2023",
           "basis": "Explicit reference entry, not a related recommendation; target identity and scope require independent review."
+        },
+        {
+          "source": "Official main-paper PDF bibliography",
+          "seed": "candidate-27632d4706e1bab9",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://openaccess.thecvf.com/content/ICCV2025/papers/Burges_Active_Learning_Meets_Foundation_Models_Fast_Remote_Sensing_Data_Annotation_ICCV_2025_paper.pdf#page=10",
+          "checkedAt": "2026-12-06T21:40:40+00:00",
+          "edge": "pair-1813f1f445d1e524ae3d00ee",
+          "referenceLabel": "30",
+          "basis": "Explicit reference entry; target identity and relevance need independent review."
+        },
+        {
+          "source": "Official main-paper PDF bibliography",
+          "seed": "candidate-34b5432e958df925",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://proceedings.neurips.cc/paper_files/paper/2025/file/7d03c6bf9f07acb4038eea96c63db52d-Paper-Conference.pdf#page=11",
+          "checkedAt": "2026-12-06T21:40:40+00:00",
+          "edge": "pair-f0019a0bad87b2b08d3e2634",
+          "referenceLabel": "Reed et al. 2023",
+          "basis": "Explicit reference entry; target identity and relevance need independent review."
         }
       ],
       "keywordGroups": [
@@ -14179,7 +14234,7 @@
       "url": "https://openaccess.thecvf.com/content/ICCV2025/html/Ji_MMGeo_Multimodal_Compositional_Geo-Localization_for_UAVs_ICCV_2025_paper.html",
       "venue": "ICCV",
       "year": 2025,
-      "status": "needs-abstract-review",
+      "status": "published",
       "existingPaperId": null,
       "discoveredAt": "2026-12-06T15:35:57+00:00",
       "discoveries": [
@@ -14195,7 +14250,25 @@
       "keywordGroups": [
         "geographic-reasoning"
       ],
-      "possibleExistingMatches": []
+      "possibleExistingMatches": [],
+      "paperId": "paper-1581efb0ce62d4",
+      "review": {
+        "checkedAt": "2026-12-06T21:41:34+00:00",
+        "decision": "include",
+        "reason": "Compositional drone queries combine images with point clouds, depth or text against image-only satellite references; learned substitution tokens and derived-modality provenance are distinguished.",
+        "sources": [
+          "https://openaccess.thecvf.com/content/ICCV2025/html/Ji_MMGeo_Multimodal_Compositional_Geo-Localization_for_UAVs_ICCV_2025_paper.html",
+          "https://openaccess.thecvf.com/content/ICCV2025/papers/Ji_MMGeo_Multimodal_Compositional_Geo-Localization_for_UAVs_ICCV_2025_paper.pdf"
+        ],
+        "basis": "Official full main-paper text, method figure, experimental tables and selected explicit bibliography references reviewed; independently attributed bilingual long-form guide.",
+        "memberships": [
+          {
+            "file": "geo-localization.md",
+            "section": "Vision-Language Cross-View Localization"
+          }
+        ],
+        "paperSha256": "4a5f4124628f18f4ebb088f8e12c08e86f878e8eb81fd5451f7d2ee19d7cb615"
+      }
     },
     "candidate-c5df0f2930b9e055": {
       "title": "Multispectral Demosaicing via Dual Cameras",
@@ -14248,7 +14321,7 @@
       "url": "https://openaccess.thecvf.com/content/ICCV2025/html/Burges_Active_Learning_Meets_Foundation_Models_Fast_Remote_Sensing_Data_Annotation_ICCV_2025_paper.html",
       "venue": "ICCV",
       "year": 2025,
-      "status": "needs-abstract-review",
+      "status": "published",
       "existingPaperId": null,
       "discoveredAt": "2026-12-06T15:35:57+00:00",
       "discoveries": [
@@ -14264,7 +14337,25 @@
       "keywordGroups": [
         "earth-observation"
       ],
-      "possibleExistingMatches": []
+      "possibleExistingMatches": [],
+      "paperId": "paper-27632d4706e1ba",
+      "review": {
+        "checkedAt": "2026-12-06T21:41:34+00:00",
+        "decision": "include",
+        "reason": "SAM-guided uncertainty and diversity sampling target low-label remote-sensing detection; dynamic box switching is independently evaluated with a bounded expert study.",
+        "sources": [
+          "https://openaccess.thecvf.com/content/ICCV2025/html/Burges_Active_Learning_Meets_Foundation_Models_Fast_Remote_Sensing_Data_Annotation_ICCV_2025_paper.html",
+          "https://openaccess.thecvf.com/content/ICCV2025/papers/Burges_Active_Learning_Meets_Foundation_Models_Fast_Remote_Sensing_Data_Annotation_ICCV_2025_paper.pdf"
+        ],
+        "basis": "Official full main-paper text, method figure, experimental tables and selected explicit bibliography references reviewed; independently attributed bilingual long-form guide.",
+        "memberships": [
+          {
+            "file": "object_detection.md",
+            "section": "Foundation-Model-Assisted Annotation"
+          }
+        ],
+        "paperSha256": "18e892d98fd83fa9aaaeb9e8f1232008e8629cb8da7029b3d2a01c9bd22372ad"
+      }
     },
     "candidate-ecf1627cd22c3738": {
       "title": "LLM-Assisted Semantic Guidance for Sparsely Annotated Remote Sensing Object Detection",
@@ -19107,6 +19198,17 @@
           "checkedAt": "2026-12-06T21:21:24+00:00",
           "edge": "pair-a046592f4d39d2b471eaa932",
           "basis": "Explicit bibliography title; not a related-paper recommendation."
+        },
+        {
+          "source": "Official main-paper PDF bibliography",
+          "seed": "candidate-34b5432e958df925",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://proceedings.neurips.cc/paper_files/paper/2025/file/7d03c6bf9f07acb4038eea96c63db52d-Paper-Conference.pdf#page=11",
+          "checkedAt": "2026-12-06T21:40:40+00:00",
+          "edge": "pair-ec762209edb2f889ef537562",
+          "referenceLabel": "Cong et al. 2022",
+          "basis": "Explicit reference entry; target identity and relevance need independent review."
         }
       ],
       "keywordGroups": [
@@ -23905,7 +24007,7 @@
       "track": "Main conference",
       "venue": "NeurIPS",
       "year": 2025,
-      "status": "needs-abstract-review",
+      "status": "published",
       "existingPaperId": null,
       "discoveredAt": "2026-12-06T15:39:13+00:00",
       "discoveries": [
@@ -23921,7 +24023,25 @@
       "keywordGroups": [
         "earth-observation"
       ],
-      "possibleExistingMatches": []
+      "possibleExistingMatches": [],
+      "paperId": "paper-34b5432e958df9",
+      "review": {
+        "checkedAt": "2026-12-06T21:41:34+00:00",
+        "decision": "include",
+        "reason": "Spectral grouping, hierarchical masked pretraining and soft reflectance regularizers improve efficient multispectral transfer; physical priors are not hard conservation constraints.",
+        "sources": [
+          "https://proceedings.neurips.cc/paper_files/paper/2025/hash/7d03c6bf9f07acb4038eea96c63db52d-Abstract-Conference.html",
+          "https://proceedings.neurips.cc/paper_files/paper/2025/file/7d03c6bf9f07acb4038eea96c63db52d-Paper-Conference.pdf"
+        ],
+        "basis": "Official full main-paper text, method figure, experimental tables and selected explicit bibliography references reviewed; independently attributed bilingual long-form guide.",
+        "memberships": [
+          {
+            "file": "pretraining.md",
+            "section": "Masked Image Modeling"
+          }
+        ],
+        "paperSha256": "c01dfee7fcb9d88fa10d4ae3cfd8557cc1b1b7796b4215c62bef41e9b08ea907"
+      }
     },
     "candidate-d841f289a521bcd6": {
       "title": "CSBrain: A Cross-scale Spatiotemporal Brain Foundation Model for EEG Decoding",
@@ -25577,7 +25697,7 @@
       "track": "Main conference",
       "venue": "EMNLP",
       "year": 2025,
-      "status": "needs-abstract-review",
+      "status": "published",
       "existingPaperId": null,
       "discoveredAt": "2026-12-06T15:39:33+00:00",
       "discoveries": [
@@ -25593,7 +25713,25 @@
       "keywordGroups": [
         "geographic-reasoning"
       ],
-      "possibleExistingMatches": []
+      "possibleExistingMatches": [],
+      "paperId": "paper-47df732d8006db",
+      "review": {
+        "checkedAt": "2026-12-06T21:41:34+00:00",
+        "decision": "include",
+        "reason": "AOI-aware candidate blocking and diverse group prompting reduce geospatial entity-resolution requests, with supervised AOI inference and one-to-one consistency made explicit.",
+        "sources": [
+          "https://aclanthology.org/2025.emnlp-main.1186/",
+          "https://aclanthology.org/2025.emnlp-main.1186.pdf"
+        ],
+        "basis": "Official full main-paper text, method figure, experimental tables and selected explicit bibliography references reviewed; independently attributed bilingual long-form guide.",
+        "memberships": [
+          {
+            "file": "large_language_model.md",
+            "section": "Geographic Knowledge and Spatial Reasoning"
+          }
+        ],
+        "paperSha256": "40b36e5a62fef6623ed91ce6fc9873f01770919133669065a4a5f6626876cbdd"
+      }
     },
     "candidate-3bc42500602ba5b5": {
       "title": "Hallucination Detection in LLMs Using Spectral Features of Attention Maps",
@@ -26306,6 +26444,17 @@
           "checkedAt": "2026-12-06T21:21:28+00:00",
           "edge": "pair-db23629fc78e60a4e107204b",
           "basis": "Explicit bibliography title; not a related-paper recommendation."
+        },
+        {
+          "source": "Official main-paper PDF bibliography",
+          "seed": "candidate-34b5432e958df925",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://proceedings.neurips.cc/paper_files/paper/2025/file/7d03c6bf9f07acb4038eea96c63db52d-Paper-Conference.pdf#page=10",
+          "checkedAt": "2026-12-06T21:40:40+00:00",
+          "edge": "pair-c250595de87c1f97c6477dee",
+          "referenceLabel": "Hong et al. 2024",
+          "basis": "Explicit reference entry; target identity and relevance need independent review."
         }
       ],
       "keywordGroups": [
@@ -39109,7 +39258,7 @@
       "track": "Proceedings; individual track requires review",
       "venue": "IJCAI",
       "year": 2025,
-      "status": "needs-abstract-review",
+      "status": "published",
       "existingPaperId": null,
       "discoveredAt": "2026-12-06T15:59:26+00:00",
       "discoveries": [
@@ -39125,7 +39274,25 @@
       "keywordGroups": [
         "earth-observation"
       ],
-      "possibleExistingMatches": []
+      "possibleExistingMatches": [],
+      "paperId": "paper-ac93c31d0696da",
+      "review": {
+        "checkedAt": "2026-12-06T21:41:34+00:00",
+        "decision": "include",
+        "reason": "Language-selected visual embeddings initialize hybrid queries for supervised multiscale referring-expression grounding on remote-sensing images.",
+        "sources": [
+          "https://ijcai.org/proceedings/2025/174",
+          "https://ijcai.org/proceedings/2025/0174.pdf"
+        ],
+        "basis": "Official full main-paper text, method figure, experimental tables and selected explicit bibliography references reviewed; independently attributed bilingual long-form guide.",
+        "memberships": [
+          {
+            "file": "object_detection.md",
+            "section": "Language-Guided Grounding and Counting"
+          }
+        ],
+        "paperSha256": "f25a8de7bb675a96498b76cc5f359557bd6c7b7aa3d7e391ece5fbb53dc7ec57"
+      }
     },
     "candidate-57b74176bf222f49": {
       "title": "Dual-Perspective United Transformer for Object Segmentation in Optical Remote Sensing Images",
@@ -88987,6 +89154,17 @@
           "paper": "https://ojs.aaai.org/index.php/AAAI/article/view/32409",
           "checkedAt": "2026-12-06T17:14:28.833Z",
           "basis": "Rendered title only. Scope, paper identity and individual track separately reviewed."
+        },
+        {
+          "source": "Official main-paper PDF bibliography",
+          "seed": "candidate-1581efb0ce62d480",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://openaccess.thecvf.com/content/ICCV2025/papers/Ji_MMGeo_Multimodal_Compositional_Geo-Localization_for_UAVs_ICCV_2025_paper.pdf#page=9",
+          "checkedAt": "2026-12-06T21:40:40+00:00",
+          "edge": "pair-f029571a3ad95a4b904805b6",
+          "referenceLabel": "Game4Loc",
+          "basis": "Explicit reference entry; target identity and relevance need independent review."
         }
       ],
       "keywordGroups": [
@@ -99108,6 +99286,17 @@
           "checkedAt": "2026-12-06T20:41:15+00:00",
           "edge": "pair-a60a2d0ec065fd20f469ad32",
           "basis": "Explicit bibliography title; not a related-paper recommendation."
+        },
+        {
+          "source": "Official main-paper PDF bibliography",
+          "seed": "candidate-ac93c31d0696da37",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://ijcai.org/proceedings/2025/0174.pdf#page=10",
+          "checkedAt": "2026-12-06T21:40:40+00:00",
+          "edge": "pair-b7153486bace2ba92b2c3c07",
+          "referenceLabel": "RSVG",
+          "basis": "Explicit reference entry; target identity and relevance need independent review."
         }
       ],
       "keywordGroups": [
@@ -100339,6 +100528,17 @@
           "checkedAt": "2026-12-06T20:41:15+00:00",
           "edge": "pair-eaf779c538e2e5915bdce5fd",
           "basis": "Explicit bibliography title; not a related-paper recommendation."
+        },
+        {
+          "source": "Official main-paper PDF bibliography",
+          "seed": "candidate-ac93c31d0696da37",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://ijcai.org/proceedings/2025/0174.pdf#page=9",
+          "checkedAt": "2026-12-06T21:40:40+00:00",
+          "edge": "pair-8288c02d0c27d039e87428ab",
+          "referenceLabel": "GeoVG",
+          "basis": "Explicit reference entry; target identity and relevance need independent review."
         }
       ],
       "keywordGroups": [
@@ -104019,7 +104219,182 @@
       "keywordGroups": [
         "maps-and-cities"
       ]
+    },
+    "candidate-dd5fe201eb74a11c": {
+      "title": "Neural plasticity-inspired multimodal foundation model for earth observation",
+      "url": "https://openaccess.thecvf.com/content/ICCV2025/papers/Burges_Active_Learning_Meets_Foundation_Models_Fast_Remote_Sensing_Data_Annotation_ICCV_2025_paper.pdf#page=10",
+      "venue": "Reference citation; venue unverified",
+      "year": 2024,
+      "status": "needs-abstract-review",
+      "existingPaperId": null,
+      "discoveredAt": "2026-12-06T21:40:40+00:00",
+      "discoveries": [
+        {
+          "source": "Official main-paper PDF bibliography",
+          "seed": "candidate-27632d4706e1bab9",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://openaccess.thecvf.com/content/ICCV2025/papers/Burges_Active_Learning_Meets_Foundation_Models_Fast_Remote_Sensing_Data_Annotation_ICCV_2025_paper.pdf#page=10",
+          "checkedAt": "2026-12-06T21:40:40+00:00",
+          "edge": "pair-523f0353c8d986e8088ccc98",
+          "referenceLabel": "43",
+          "basis": "Explicit reference entry; target identity and relevance need independent review."
+        }
+      ],
+      "keywordGroups": [
+        "earth-observation"
+      ]
+    },
+    "candidate-5fb0da404f81c506": {
+      "title": "Dynamicvis: An efficient and general visual foundation model for remote sensing image understanding",
+      "url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/7d03c6bf9f07acb4038eea96c63db52d-Paper-Conference.pdf#page=12",
+      "venue": "Reference citation; venue unverified",
+      "year": 2025,
+      "status": "needs-abstract-review",
+      "existingPaperId": null,
+      "discoveredAt": "2026-12-06T21:40:40+00:00",
+      "discoveries": [
+        {
+          "source": "Official main-paper PDF bibliography",
+          "seed": "candidate-34b5432e958df925",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://proceedings.neurips.cc/paper_files/paper/2025/file/7d03c6bf9f07acb4038eea96c63db52d-Paper-Conference.pdf#page=12",
+          "checkedAt": "2026-12-06T21:40:40+00:00",
+          "edge": "pair-14a082034da0e8a9c54e80b4",
+          "referenceLabel": "Chen et al. 2025",
+          "basis": "Explicit reference entry; target identity and relevance need independent review."
+        }
+      ],
+      "keywordGroups": [
+        "earth-observation"
+      ]
+    },
+    "candidate-7a6923e9bc1be610": {
+      "title": "Geospatial entity resolution",
+      "url": "https://aclanthology.org/2025.emnlp-main.1186.pdf#page=10",
+      "venue": "Reference citation; venue unverified",
+      "year": 2022,
+      "status": "needs-abstract-review",
+      "existingPaperId": null,
+      "discoveredAt": "2026-12-06T21:40:40+00:00",
+      "discoveries": [
+        {
+          "source": "Official main-paper PDF bibliography",
+          "seed": "candidate-47df732d8006db22",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://aclanthology.org/2025.emnlp-main.1186.pdf#page=10",
+          "checkedAt": "2026-12-06T21:40:40+00:00",
+          "edge": "pair-05186d275b60c5ac80724402",
+          "referenceLabel": "Balsebre et al. 2022",
+          "basis": "Explicit reference entry; target identity and relevance need independent review."
+        }
+      ],
+      "keywordGroups": [
+        "geographic-reasoning"
+      ]
+    },
+    "candidate-1f2cc057b4768836": {
+      "title": "Mining geospatial relationships from text",
+      "url": "https://aclanthology.org/2025.emnlp-main.1186.pdf#page=10",
+      "venue": "Reference citation; venue unverified",
+      "year": 2023,
+      "status": "needs-abstract-review",
+      "existingPaperId": null,
+      "discoveredAt": "2026-12-06T21:40:40+00:00",
+      "discoveries": [
+        {
+          "source": "Official main-paper PDF bibliography",
+          "seed": "candidate-47df732d8006db22",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://aclanthology.org/2025.emnlp-main.1186.pdf#page=10",
+          "checkedAt": "2026-12-06T21:40:40+00:00",
+          "edge": "pair-944e24fdaf03b979b0a32342",
+          "referenceLabel": "Balsebre et al. 2023",
+          "basis": "Explicit reference entry; target identity and relevance need independent review."
+        }
+      ],
+      "keywordGroups": [
+        "geographic-reasoning"
+      ]
+    },
+    "candidate-e7d5e6c5df353681": {
+      "title": "Language query based transformer with multi-scale cross-modal alignment for visual grounding on remote sensing images",
+      "url": "https://ijcai.org/proceedings/2025/0174.pdf#page=9",
+      "venue": "Reference citation; venue unverified",
+      "year": 2024,
+      "status": "needs-abstract-review",
+      "existingPaperId": null,
+      "discoveredAt": "2026-12-06T21:40:40+00:00",
+      "discoveries": [
+        {
+          "source": "Official main-paper PDF bibliography",
+          "seed": "candidate-ac93c31d0696da37",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://ijcai.org/proceedings/2025/0174.pdf#page=9",
+          "checkedAt": "2026-12-06T21:40:40+00:00",
+          "edge": "pair-f383e66a5b7fdce6f1c4b431",
+          "referenceLabel": "LQVG",
+          "basis": "Explicit reference entry; target identity and relevance need independent review."
+        }
+      ],
+      "keywordGroups": [
+        "earth-observation"
+      ]
+    },
+    "candidate-a7d253d7aa6cd8db": {
+      "title": "Language-guided progressive attention for visual grounding in remote sensing images",
+      "url": "https://ijcai.org/proceedings/2025/0174.pdf#page=9",
+      "venue": "Reference citation; venue unverified",
+      "year": 2024,
+      "status": "needs-abstract-review",
+      "existingPaperId": null,
+      "discoveredAt": "2026-12-06T21:40:40+00:00",
+      "discoveries": [
+        {
+          "source": "Official main-paper PDF bibliography",
+          "seed": "candidate-ac93c31d0696da37",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://ijcai.org/proceedings/2025/0174.pdf#page=9",
+          "checkedAt": "2026-12-06T21:40:40+00:00",
+          "edge": "pair-f4971b0d1928f6158456b815",
+          "referenceLabel": "LPVA",
+          "basis": "Explicit reference entry; target identity and relevance need independent review."
+        }
+      ],
+      "keywordGroups": [
+        "earth-observation"
+      ]
+    },
+    "candidate-34e0782361fd8807": {
+      "title": "Anyloc: Towards universal visual place recognition",
+      "url": "https://openaccess.thecvf.com/content/ICCV2025/papers/Ji_MMGeo_Multimodal_Compositional_Geo-Localization_for_UAVs_ICCV_2025_paper.pdf#page=9",
+      "venue": "Reference citation; venue unverified",
+      "year": 2023,
+      "status": "needs-abstract-review",
+      "existingPaperId": null,
+      "discoveredAt": "2026-12-06T21:40:40+00:00",
+      "discoveries": [
+        {
+          "source": "Official main-paper PDF bibliography",
+          "seed": "candidate-1581efb0ce62d480",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://openaccess.thecvf.com/content/ICCV2025/papers/Ji_MMGeo_Multimodal_Compositional_Geo-Localization_for_UAVs_ICCV_2025_paper.pdf#page=9",
+          "checkedAt": "2026-12-06T21:40:40+00:00",
+          "edge": "pair-2e9c9f766063a24c18e89962",
+          "referenceLabel": "AnyLoc",
+          "basis": "Explicit reference entry; target identity and relevance need independent review."
+        }
+      ],
+      "keywordGroups": [
+        "geographic-reasoning"
+      ]
     }
   },
-  "updatedAt": "2026-12-06T21:25:05+00:00"
+  "updatedAt": "2026-12-06T21:41:34+00:00"
 }

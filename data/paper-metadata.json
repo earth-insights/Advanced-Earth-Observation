@@ -20720,6 +20720,149 @@
         "arxivSource": "http://arxiv.org/abs/2610.20843v1",
         "note": "Official bibliography retained; source-version and orthographic differences remain explicit."
       }
+    },
+    "paper-27632d4706e1ba": {
+      "title": "Active Learning Meets Foundation Models: Fast Remote Sensing Data Annotation for Object Detection",
+      "year": 2025,
+      "venue": "ICCV",
+      "conferenceName": "ICCV",
+      "authors": [
+        "Marvin Burges",
+        "Philipe Ambrozio Dias",
+        "Carson Woody",
+        "Sarah Walters",
+        "Dalton Lunga"
+      ],
+      "published": "",
+      "publicationDate": "2025",
+      "doi": "",
+      "abstract": "Object detection in remote sensing demands extensive, high-quality annotations--a process that is both labor-intensive and time-consuming. In this work, we introduce a real-time active learning and semi-automated labeling framework that leverages foundation models to streamline dataset annotation for object detection in remote sensing imagery. For example, by integrating a Segment Anything Model (SAM), our approach generates mask-based bounding boxes that serve as the basis for dual sampling: (a) uncertainty estimation to pinpoint challenging samples, and (b) diversity assessment to ensure broad data coverage. Furthermore, our Dynamic Box Switching Module (DBS) addresses the well-known cold start problem for object detection models by replacing its suboptimal initial predictions with SAM-derived masks, thereby enhancing early-stage localization accuracy. Extensive evaluations on multiple remote sensing datasets plus a real-world user study, demonstrate that our framework not only reduces annotation effort, but also significantly boosts detection performance compared to traditional active learning sampling methods. The code for training and the user interface will be made available.",
+      "abstractSource": "ICCV official proceedings abstract",
+      "metadataSource": "https://openaccess.thecvf.com/content/ICCV2025/html/Burges_Active_Learning_Meets_Foundation_Models_Fast_Remote_Sensing_Data_Annotation_ICCV_2025_paper.html",
+      "venueSource": "https://openaccess.thecvf.com/content/ICCV2025/html/Burges_Active_Learning_Meets_Foundation_Models_Fast_Remote_Sensing_Data_Annotation_ICCV_2025_paper.html",
+      "authorSource": "https://openaccess.thecvf.com/content/ICCV2025/html/Burges_Active_Learning_Meets_Foundation_Models_Fast_Remote_Sensing_Data_Annotation_ICCV_2025_paper.html",
+      "guideSource": "https://openaccess.thecvf.com/content/ICCV2025/html/Burges_Active_Learning_Meets_Foundation_Models_Fast_Remote_Sensing_Data_Annotation_ICCV_2025_paper.html",
+      "identityUrls": [
+        "https://openaccess.thecvf.com/content/ICCV2025/html/Burges_Active_Learning_Meets_Foundation_Models_Fast_Remote_Sensing_Data_Annotation_ICCV_2025_paper.html"
+      ],
+      "verifiedAt": "2026-12-06",
+      "officialPublicationDate": "2025",
+      "pages": "6058-6068"
+    },
+    "paper-34b5432e958df9": {
+      "title": "PhySwin: An Efficient and Physically-Informed Foundation Model for Multispectral Earth Observation",
+      "year": 2025,
+      "venue": "NeurIPS",
+      "conferenceName": "NeurIPS",
+      "authors": [
+        "Chong Tang",
+        "Joseph Powell",
+        "Dirk Koch",
+        "Robert Mullins",
+        "Alex Weddell",
+        "Jagmohan Chauhan"
+      ],
+      "published": "",
+      "publicationDate": "2026-04",
+      "doi": "10.52202/085713-2892",
+      "abstract": "Recent progress on Remote Sensing Foundation Models (RSFMs) aims toward universal representations for Earth observation imagery. However, current efforts often scale up in size significantly without addressing efficiency constraints critical for real-world applications (e.g., onboard processing, rapid disaster response) or treat multispectral (MS) data as generic imagery, overlooking valuable physical priors. We introduce PhySwin, a foundation model for MS data that integrates physical priors with computational efficiency. PhySwin combines three innovations: (i) physics-informed pretraining objectives leveraging radiometric constraints to enhance feature learning; (ii) an efficient MixMAE formulation tailored to SwinV2 for low-FLOP, scalable pretraining; and (iii) token-efficient spectral embedding to retain spectral detail without increasing token counts. Pretrained on over 1M Sentinel-2 tiles, PhySwin achieves SOTA results (+1.32\\% mIoU segmentation, +0.80\\% F1 change detection) while reducing inference latency by up to 14.4$\\times$ and computational complexity by up to 43.6$\\times$ compared to ViT-based RSFMs.",
+      "abstractSource": "NeurIPS official proceedings abstract",
+      "metadataSource": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/7d03c6bf9f07acb4038eea96c63db52d-Abstract-Conference.html",
+      "venueSource": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/7d03c6bf9f07acb4038eea96c63db52d-Abstract-Conference.html",
+      "authorSource": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/7d03c6bf9f07acb4038eea96c63db52d-Abstract-Conference.html",
+      "guideSource": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/7d03c6bf9f07acb4038eea96c63db52d-Abstract-Conference.html",
+      "identityUrls": [
+        "https://proceedings.neurips.cc/paper_files/paper/2025/hash/7d03c6bf9f07acb4038eea96c63db52d-Abstract-Conference.html"
+      ],
+      "verifiedAt": "2026-12-06",
+      "conferenceTrack": "Main conference",
+      "officialPublicationDate": "2026-04-23",
+      "pages": "86375-86401"
+    },
+    "paper-47df732d8006db": {
+      "title": "GER-LLM: Efficient and Effective Geospatial Entity Resolution with Large Language Model",
+      "year": 2025,
+      "venue": "EMNLP",
+      "conferenceName": "EMNLP",
+      "authors": [
+        "Haojia Zhu",
+        "Zhicheng Li",
+        "Jiahui Jin"
+      ],
+      "published": "",
+      "publicationDate": "2025-11",
+      "doi": "10.18653/v1/2025.emnlp-main.1186",
+      "abstract": "Geospatial Entity Resolution (GER) plays a central role in integrating spatial data from diverse sources. However, existing methods are limited by their reliance on large amounts of training data and their inability to incorporate commonsense knowledge. While recent advances in Large Language Models (LLMs) offer strong semantic reasoning and zero-shot capabilities, directly applying them to GER remains inadequate due to their limited spatial understanding and high inference cost. In this work, we present GER-LLM, a framework that integrates LLMs into the GER pipeline. To address the challenge of spatial understanding, we design a spatially informed blocking strategy based on adaptive quadtree partitioning and Area of Interest (AOI) detection, preserving both spatial proximity and functional relationships. To mitigate inference overhead, we introduce a group prompting mechanism with graph-based conflict resolution, enabling joint evaluation of diverse candidate pairs and enforcing global consistency across alignment decisions. Extensive experiments on real-world datasets demonstrate the effectiveness of our approach, yielding significant improvements over state-of-the-art methods.",
+      "abstractSource": "EMNLP official proceedings abstract",
+      "metadataSource": "https://aclanthology.org/2025.emnlp-main.1186/",
+      "venueSource": "https://aclanthology.org/2025.emnlp-main.1186/",
+      "authorSource": "https://aclanthology.org/2025.emnlp-main.1186/",
+      "guideSource": "https://aclanthology.org/2025.emnlp-main.1186/",
+      "identityUrls": [
+        "https://aclanthology.org/2025.emnlp-main.1186/"
+      ],
+      "verifiedAt": "2026-12-06",
+      "conferenceTrack": "Main conference",
+      "officialPublicationDate": "2025-11",
+      "pages": "23261-23277"
+    },
+    "paper-ac93c31d0696da": {
+      "title": "Language-Guided Hybrid Representation Learning for Visual Grounding on Remote Sensing Images",
+      "year": 2025,
+      "venue": "IJCAI",
+      "conferenceName": "IJCAI",
+      "authors": [
+        "Biao Liu",
+        "Xu Liu",
+        "Lingling Li",
+        "Licheng Jiao",
+        "Fang Liu",
+        "Xinyu Sun",
+        "Youlin Huang"
+      ],
+      "published": "",
+      "publicationDate": "2025",
+      "doi": "10.24963/ijcai.2025/174",
+      "abstract": "Visual grounding (VG) refers to detecting the specific objects in images based on linguistic expressions, and it has profound significance in the advanced interpretation of natural images. In remote sensing image interpretation, visual grounding is limited by characteristics such as the complex scenes and diverse object sizes. To solve this problem, we propose a novel remote sensing visual grounding (RSVG) framework, named language-guided hybrid representation learning Transformer (LGFormer). Specifically, we designed a multimodal dual-encoder Transformer structure called the adaptive multimodal feature fusion module. This structure innovatively integrates text and visual features as hybrid queries, enabling early-stage decoding queries to perceive the target position accurately. Then, the different modal information from the dual encoders is aggregated by hybrid queries to obtain the final object embedding for coordinate regression. Besides, a multi-scale cross-modal feature enhancement module (MSCM) is designed to enhance the self-representation of the extracted text and visual features and align them semantically. As for the hybrid queries, we use linguistic guidance to select visual features as the visual part and sentence-level features as the textual part. Finally, the LGFormer model we designed achieved the best results compared to existing models on the DIOR-RSVG and OPT-RSVG datasets.",
+      "abstractSource": "IJCAI official proceedings abstract",
+      "metadataSource": "https://ijcai.org/proceedings/2025/174",
+      "venueSource": "https://ijcai.org/proceedings/2025/174",
+      "authorSource": "https://ijcai.org/proceedings/2025/174",
+      "guideSource": "https://ijcai.org/proceedings/2025/174",
+      "identityUrls": [
+        "https://ijcai.org/proceedings/2025/174"
+      ],
+      "verifiedAt": "2026-12-06",
+      "conferenceTrack": "Proceedings; individual track requires review",
+      "officialPublicationDate": "2025",
+      "pages": "1557-1566"
+    },
+    "paper-1581efb0ce62d4": {
+      "title": "MMGeo: Multimodal Compositional Geo-Localization for UAVs",
+      "year": 2025,
+      "venue": "ICCV",
+      "conferenceName": "ICCV",
+      "authors": [
+        "Yuxiang Ji",
+        "Boyong He",
+        "Zhuoyue Tan",
+        "Liaoni Wu"
+      ],
+      "published": "",
+      "publicationDate": "2025",
+      "doi": "",
+      "abstract": "Multimodal geo-localization methods can inherently overcome the limitations of unimodal sensor systems by leveraging complementary information from different modalities. However, existing retrieval-based methods rely on a comprehensive multimodal database, which is often challenging to fulfill in practice. In this paper, we introduce a more practical problem for localizing drone-view images by collaborating multimodal data within a satellite-view reference map, which integrates multimodal information while avoiding the need for an extensive multimodal database. We present MMGeo that learns to push the composition of multimodal representations to the target reference map through a unified framework. By utilizing a comprehensive multimodal query (image, point cloud/depth/text), we can achieve more robust and accurate geo-localization, especially in unknown and complex environments. Additionally, we extend two visual geo-localization datasets GTA-UAV and UAV-VisLoc to multi-modality, establishing the first UAV geo-localization datasets that combine image, point cloud, depth and text data. Experiments demonstrate the effectiveness of MMGeo for UAV multimodal compositional geo-localization, as well as the generalization capabilities to real-world scenarios. The code and dataset are at https://github.com/Yux1angJi/MMGeo.",
+      "abstractSource": "ICCV official proceedings abstract",
+      "metadataSource": "https://openaccess.thecvf.com/content/ICCV2025/html/Ji_MMGeo_Multimodal_Compositional_Geo-Localization_for_UAVs_ICCV_2025_paper.html",
+      "venueSource": "https://openaccess.thecvf.com/content/ICCV2025/html/Ji_MMGeo_Multimodal_Compositional_Geo-Localization_for_UAVs_ICCV_2025_paper.html",
+      "authorSource": "https://openaccess.thecvf.com/content/ICCV2025/html/Ji_MMGeo_Multimodal_Compositional_Geo-Localization_for_UAVs_ICCV_2025_paper.html",
+      "guideSource": "https://openaccess.thecvf.com/content/ICCV2025/html/Ji_MMGeo_Multimodal_Compositional_Geo-Localization_for_UAVs_ICCV_2025_paper.html",
+      "identityUrls": [
+        "https://openaccess.thecvf.com/content/ICCV2025/html/Ji_MMGeo_Multimodal_Compositional_Geo-Localization_for_UAVs_ICCV_2025_paper.html"
+      ],
+      "verifiedAt": "2026-12-06",
+      "officialPublicationDate": "2025",
+      "pages": "25165-25175"
     }
   }
 }

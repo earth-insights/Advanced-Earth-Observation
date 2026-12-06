@@ -33,6 +33,7 @@
 
 ## Language-Guided Grounding and Counting
 
+- Language-Guided Hybrid Representation Learning for Visual Grounding on Remote Sensing Images. IJCAI'2025. [[Paper](https://ijcai.org/proceedings/2025/174)]
 - RSGround-R1: Rethinking Remote Sensing Visual Grounding through Spatial Reasoning. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2601.21634)]
 - RS-OVC: Open-Vocabulary Counting for Remote-Sensing Data. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2604.08704)]
 - A Unified Framework and Dataset for Oriented Object Visual Grounding in Remote Sensing. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2609.28230) | [Project](https://github.com/wokaikaixinxin/ai4rs)]
@@ -57,3 +58,7 @@
 
 - Large Selective Kernel Network for Remote Sensing Object Detection. ICCV'2023. [[Paper](https://www.alphaxiv.org/abs/2303.09030)]
 - Poly Kernel Inception Network for Remote Sensing Detection. CVPR'2024. [[Paper](https://www.alphaxiv.org/abs/2403.06258)]
+
+## Foundation-Model-Assisted Annotation
+
+- Active Learning Meets Foundation Models: Fast Remote Sensing Data Annotation for Object Detection. ICCV'2025. [[Paper](https://openaccess.thecvf.com/content/ICCV2025/html/Burges_Active_Learning_Meets_Foundation_Models_Fast_Remote_Sensing_Data_Annotation_ICCV_2025_paper.html)]

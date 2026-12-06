@@ -83,6 +83,7 @@ See also [surveys](surveys.md), [benchmarks](benchmarks.md), and [Earth observat
 - StefaLand: An Efficient Geoscience Foundation Model That Improves Dynamic Land-Surface Predictions. arXiv'2025. [[Paper](https://www.alphaxiv.org/abs/2509.17942)]
 - GeoLink: Empowering Remote Sensing Foundation Model with OpenStreetMap Data. NeurIPS'2025. [[Paper](https://www.alphaxiv.org/abs/2509.26016) | [Code](https://github.com/bailubin/GeoLink_NeurIPS2025)]
 - OlmoEarth: StableLatentImageModeling for Multimodal Earth Observation. 2025. [[Page](https://pjreddie.com/) | [Paper](https://www.pjreddie.com/static/papers/OlmoEarth.pdf) | [Code](https://github.com/allenai/olmoearth_pretrain)]
+- PhySwin: An Efficient and Physically-Informed Foundation Model for Multispectral Earth Observation. NeurIPS'2025. [[Paper](https://proceedings.neurips.cc/paper_files/paper/2025/hash/7d03c6bf9f07acb4038eea96c63db52d-Abstract-Conference.html)]
 - NeighborMAE: Exploiting Spatial Dependencies between Neighboring Earth Observation Images in Masked Autoencoders Pretraining. CVPR'2026. [[Paper](https://www.alphaxiv.org/abs/2603.02522)]
 - Clay v1.5: An Open Sensor-Agnostic Earth Observation Foundation Model. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2611.35966) | [Project](https://github.com/Clay-foundation/clay-v1.5-paper)]
 

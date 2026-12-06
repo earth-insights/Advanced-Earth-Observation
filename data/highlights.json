@@ -1,67 +1,52 @@
 {
   "updatedAt": "2026-12-06",
-  "batch": "conference-backfill-navigation-vector-maps-and-weather",
+  "batch": "conference-backfill-spatial-grounding-and-efficient-multispectral-learning",
   "addedPaperIds": [
-    "arxiv-2505.18700",
-    "arxiv-2502.07814",
-    "arxiv-2406.14240",
-    "arxiv-2412.03968",
-    "arxiv-2411.16733",
-    "arxiv-2503.16825",
-    "arxiv-2510.18707",
-    "arxiv-2409.19058",
-    "arxiv-2410.05431",
-    "arxiv-2602.12617",
-    "arxiv-2509.04334",
-    "arxiv-2610.20843"
+    "paper-27632d4706e1ba",
+    "paper-34b5432e958df9",
+    "paper-47df732d8006db",
+    "paper-ac93c31d0696da",
+    "paper-1581efb0ce62d4"
   ],
   "papers": [
     {
-      "id": "arxiv-2406.14240",
-      "label": "Real-city aerial navigation",
+      "id": "paper-34b5432e958df9",
+      "label": "Physics-informed multispectral pretraining",
       "reason": {
-        "en": "CityNav pairs human aerial trajectories and language with geographic semantic maps.",
-        "zh": "CityNav 将真实城市中的空中轨迹、语言指令与地理语义地图结合。"
+        "en": "Spectral grouping and soft reflectance priors support efficient multispectral representation learning.",
+        "zh": "结合 spectral grouping 与反射率 soft priors，学习高效多光谱表示。"
       }
     },
     {
-      "id": "arxiv-2502.07814",
-      "label": "Satellite-guided weather downscaling",
+      "id": "paper-27632d4706e1ba",
+      "label": "Foundation models for annotation",
       "reason": {
-        "en": "Conditional diffusion combines satellite imagery, reanalysis and observation guidance.",
-        "zh": "以 conditional diffusion 融合卫星观测、再分析场与观测引导，进行气象降尺度。"
+        "en": "SAM-guided active sampling and reviewed box proposals reduce remote-sensing annotation work.",
+        "zh": "用 SAM 引导主动采样与人工审核候选框，降低遥感标注负担。"
       }
     },
     {
-      "id": "arxiv-2411.16733",
-      "label": "Global road-graph mapping",
+      "id": "paper-47df732d8006db",
+      "label": "Geographic entity resolution",
       "reason": {
-        "en": "SAM-Road++ couples large geographic coverage with node-guided graph extraction.",
-        "zh": "SAM-Road++ 将全球范围数据与 node-guided road graph extraction 结合。"
+        "en": "AOI-aware blocking and grouped LLM comparisons align cross-provider points of interest.",
+        "zh": "结合 AOI-aware blocking 与分组 LLM 比较，对齐跨平台 POI。"
       }
     },
     {
-      "id": "arxiv-2503.16825",
-      "label": "Satellite-ground 3D completion",
+      "id": "paper-1581efb0ce62d4",
+      "label": "Compositional aerial localization",
       "reason": {
-        "en": "Orthogonal satellite and ground views contribute complementary scene geometry.",
-        "zh": "通过卫星与地面正交视角互补，增强 3D semantic scene completion。"
+        "en": "Multimodal drone queries retrieve satellite images from a simple visual reference map.",
+        "zh": "通过多模态 drone query，在 image-only 卫星参考库中检索定位。"
       }
     },
     {
-      "id": "arxiv-2509.04334",
-      "label": "Evaluating geographic reasoning",
+      "id": "paper-ac93c31d0696da",
+      "label": "Language-guided spatial queries",
       "reason": {
-        "en": "GeoArena compares geographic evidence and reasoning through human preferences.",
-        "zh": "GeoArena 通过 human preferences 比较地理证据运用与推理质量。"
-      }
-    },
-    {
-      "id": "arxiv-2610.20843",
-      "label": "Autoregressive vector maps",
-      "reason": {
-        "en": "MARS generates roads and buildings within one interactive map model.",
-        "zh": "MARS 在统一的可交互地图模型中生成道路与建筑矢量。"
+        "en": "Language-selected visual features initialize queries for remote-sensing object grounding.",
+        "zh": "以语言筛选的 visual features 初始化 query，定位遥感图像中的描述目标。"
       }
     }
   ]

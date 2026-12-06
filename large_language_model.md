@@ -97,6 +97,7 @@
 - Mitigating Geospatial Knowledge Hallucination in Large Language Models: Benchmarking and Dynamic Factuality Aligning. Findings of EMNLP'2025. [[Paper](https://www.alphaxiv.org/abs/2507.19586)]
 - TurnBack: A Geospatial Route Cognition Benchmark for Large Language Models through Reverse Route. EMNLP'2025. [[Paper](https://www.alphaxiv.org/abs/2509.18173)]
 - Answering Complex Geographic Questions by Adaptive Reasoning with Visual Context and External Commonsense Knowledge. ACL'2025. [[Paper](https://aclanthology.org/2025.acl-long.1239/)]
+- GER-LLM: Efficient and Effective Geospatial Entity Resolution with Large Language Model. EMNLP'2025. [[Paper](https://aclanthology.org/2025.emnlp-main.1186/)]
 - Spatial-RAG: Spatial Retrieval Augmented Generation for Real-World Geospatial Reasoning Questions. Findings of ACL'2026. [[Paper](https://www.alphaxiv.org/abs/2502.18470)]
 
 ## Efficient High-Resolution Understanding

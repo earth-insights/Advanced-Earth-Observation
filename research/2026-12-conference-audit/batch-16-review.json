@@ -1,0 +1,158 @@
+{
+  "checkedAt": "2026-12-06T21:41:34+00:00",
+  "papers": [
+    {
+      "candidate": "candidate-27632d4706e1bab9",
+      "paperId": "paper-27632d4706e1ba",
+      "checkedAt": "2026-12-06T21:41:34+00:00",
+      "decision": "include",
+      "reason": "SAM-guided uncertainty and diversity sampling target low-label remote-sensing detection; dynamic box switching is independently evaluated with a bounded expert study.",
+      "sources": [
+        "https://openaccess.thecvf.com/content/ICCV2025/html/Burges_Active_Learning_Meets_Foundation_Models_Fast_Remote_Sensing_Data_Annotation_ICCV_2025_paper.html",
+        "https://openaccess.thecvf.com/content/ICCV2025/papers/Burges_Active_Learning_Meets_Foundation_Models_Fast_Remote_Sensing_Data_Annotation_ICCV_2025_paper.pdf"
+      ],
+      "basis": "Official full main-paper text, method figure, experimental tables and selected explicit bibliography references reviewed; independently attributed bilingual long-form guide.",
+      "memberships": [
+        {
+          "file": "object_detection.md",
+          "section": "Foundation-Model-Assisted Annotation"
+        }
+      ],
+      "paperSha256": "18e892d98fd83fa9aaaeb9e8f1232008e8629cb8da7029b3d2a01c9bd22372ad"
+    },
+    {
+      "candidate": "candidate-34b5432e958df925",
+      "paperId": "paper-34b5432e958df9",
+      "checkedAt": "2026-12-06T21:41:34+00:00",
+      "decision": "include",
+      "reason": "Spectral grouping, hierarchical masked pretraining and soft reflectance regularizers improve efficient multispectral transfer; physical priors are not hard conservation constraints.",
+      "sources": [
+        "https://proceedings.neurips.cc/paper_files/paper/2025/hash/7d03c6bf9f07acb4038eea96c63db52d-Abstract-Conference.html",
+        "https://proceedings.neurips.cc/paper_files/paper/2025/file/7d03c6bf9f07acb4038eea96c63db52d-Paper-Conference.pdf"
+      ],
+      "basis": "Official full main-paper text, method figure, experimental tables and selected explicit bibliography references reviewed; independently attributed bilingual long-form guide.",
+      "memberships": [
+        {
+          "file": "pretraining.md",
+          "section": "Masked Image Modeling"
+        }
+      ],
+      "paperSha256": "c01dfee7fcb9d88fa10d4ae3cfd8557cc1b1b7796b4215c62bef41e9b08ea907"
+    },
+    {
+      "candidate": "candidate-47df732d8006db22",
+      "paperId": "paper-47df732d8006db",
+      "checkedAt": "2026-12-06T21:41:34+00:00",
+      "decision": "include",
+      "reason": "AOI-aware candidate blocking and diverse group prompting reduce geospatial entity-resolution requests, with supervised AOI inference and one-to-one consistency made explicit.",
+      "sources": [
+        "https://aclanthology.org/2025.emnlp-main.1186/",
+        "https://aclanthology.org/2025.emnlp-main.1186.pdf"
+      ],
+      "basis": "Official full main-paper text, method figure, experimental tables and selected explicit bibliography references reviewed; independently attributed bilingual long-form guide.",
+      "memberships": [
+        {
+          "file": "large_language_model.md",
+          "section": "Geographic Knowledge and Spatial Reasoning"
+        }
+      ],
+      "paperSha256": "40b36e5a62fef6623ed91ce6fc9873f01770919133669065a4a5f6626876cbdd"
+    },
+    {
+      "candidate": "candidate-ac93c31d0696da37",
+      "paperId": "paper-ac93c31d0696da",
+      "checkedAt": "2026-12-06T21:41:34+00:00",
+      "decision": "include",
+      "reason": "Language-selected visual embeddings initialize hybrid queries for supervised multiscale referring-expression grounding on remote-sensing images.",
+      "sources": [
+        "https://ijcai.org/proceedings/2025/174",
+        "https://ijcai.org/proceedings/2025/0174.pdf"
+      ],
+      "basis": "Official full main-paper text, method figure, experimental tables and selected explicit bibliography references reviewed; independently attributed bilingual long-form guide.",
+      "memberships": [
+        {
+          "file": "object_detection.md",
+          "section": "Language-Guided Grounding and Counting"
+        }
+      ],
+      "paperSha256": "f25a8de7bb675a96498b76cc5f359557bd6c7b7aa3d7e391ece5fbb53dc7ec57"
+    },
+    {
+      "candidate": "candidate-1581efb0ce62d480",
+      "paperId": "paper-1581efb0ce62d4",
+      "checkedAt": "2026-12-06T21:41:34+00:00",
+      "decision": "include",
+      "reason": "Compositional drone queries combine images with point clouds, depth or text against image-only satellite references; learned substitution tokens and derived-modality provenance are distinguished.",
+      "sources": [
+        "https://openaccess.thecvf.com/content/ICCV2025/html/Ji_MMGeo_Multimodal_Compositional_Geo-Localization_for_UAVs_ICCV_2025_paper.html",
+        "https://openaccess.thecvf.com/content/ICCV2025/papers/Ji_MMGeo_Multimodal_Compositional_Geo-Localization_for_UAVs_ICCV_2025_paper.pdf"
+      ],
+      "basis": "Official full main-paper text, method figure, experimental tables and selected explicit bibliography references reviewed; independently attributed bilingual long-form guide.",
+      "memberships": [
+        {
+          "file": "geo-localization.md",
+          "section": "Vision-Language Cross-View Localization"
+        }
+      ],
+      "paperSha256": "4a5f4124628f18f4ebb088f8e12c08e86f878e8eb81fd5451f7d2ee19d7cb615"
+    }
+  ],
+  "addedPaperIds": [
+    "paper-27632d4706e1ba",
+    "paper-34b5432e958df9",
+    "paper-47df732d8006db",
+    "paper-ac93c31d0696da",
+    "paper-1581efb0ce62d4"
+  ],
+  "metadataUpgradedIds": [],
+  "deduplication": {
+    "candidate-27632d4706e1bab9": {
+      "paperId": "paper-27632d4706e1ba",
+      "normalizedTitles": [
+        "activelearningmeetsfoundationmodelsfastremotesensingdataannotationforobjectdetection"
+      ],
+      "doi": "",
+      "existingMatches": []
+    },
+    "candidate-34b5432e958df925": {
+      "paperId": "paper-34b5432e958df9",
+      "normalizedTitles": [
+        "physwinanefficientandphysicallyinformedfoundationmodelformultispectralearthobservation"
+      ],
+      "doi": "10.52202/085713-2892",
+      "existingMatches": []
+    },
+    "candidate-47df732d8006db22": {
+      "paperId": "paper-47df732d8006db",
+      "normalizedTitles": [
+        "gerllmefficientandeffectivegeospatialentityresolutionwithlargelanguagemodel"
+      ],
+      "doi": "10.18653/v1/2025.emnlp-main.1186",
+      "existingMatches": []
+    },
+    "candidate-ac93c31d0696da37": {
+      "paperId": "paper-ac93c31d0696da",
+      "normalizedTitles": [
+        "languageguidedhybridrepresentationlearningforvisualgroundingonremotesensingimages"
+      ],
+      "doi": "10.24963/ijcai.2025/174",
+      "existingMatches": []
+    },
+    "candidate-1581efb0ce62d480": {
+      "paperId": "paper-1581efb0ce62d4",
+      "normalizedTitles": [
+        "mmgeomultimodalcompositionalgeolocalizationforuavs"
+      ],
+      "doi": "",
+      "existingMatches": []
+    }
+  },
+  "preservedExistingGuides": 694,
+  "cacheCleanup": {
+    "files": 0,
+    "bytes": 0
+  },
+  "independentMainPapers": 5,
+  "temporaryFulltextCleanup": "pending public validation",
+  "explicitBibliographyEdges": 25
+}

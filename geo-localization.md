@@ -18,6 +18,7 @@
 
 - GOMAA-Geo: GOal Modality Agnostic Active Geo-localization. NeurIPS'2024. [[Paper](https://www.alphaxiv.org/abs/2406.01917)]
 - GLEAM: Learning to Match and Explain in Cross-View Geo-Localization. arXiv'2025. [[Paper](https://www.alphaxiv.org/abs/2509.07450) | [Project](https://github.com/Lucky-Lance/GLEAM)]
+- MMGeo: Multimodal Compositional Geo-Localization for UAVs. ICCV'2025. [[Paper](https://openaccess.thecvf.com/content/ICCV2025/html/Ji_MMGeo_Multimodal_Compositional_Geo-Localization_for_UAVs_ICCV_2025_paper.html)]
 - SkyLink: A Large Vision-Language Model Driven Re-ranking Framework for Cross-View UAV geolocalization. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2603.08063)]
 - Turning Generators into Retrievers: Unlocking MLLMs for Natural Language-Guided Geo-Localization. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2604.10721) | [Project](https://yuqichen888.github.io/NGCG-MLLMs-web/)]
 - UniGeo: A Multi-modal Large Language Model for Text-Guided Cross-View Geo-Localization. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2608.26722)]

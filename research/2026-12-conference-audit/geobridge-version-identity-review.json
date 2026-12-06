@@ -1,0 +1,61 @@
+{
+  "candidate": "candidate-bdbe7062c7a8ddb7",
+  "checkedAt": "2026-12-06T21:30:59.627380+00:00",
+  "versions": {
+    "v1": {
+      "url": "https://arxiv.org/abs/2512.02697v1",
+      "title": "GeoBridge: A Semantic-Anchored Multi-View Foundation Model Bridging Images and Text for Geo-Localization",
+      "authors": [
+        "Song, Zixuan",
+        "Zhang, Jing",
+        "Wang, Di",
+        "Zhou, Zidie",
+        "Liu, Wenbin",
+        "Guo, Haonan",
+        "Wang, En",
+        "Du, Bo"
+      ],
+      "abstract": "Abstract: Cross-view geo-localization infers a location by retrieving geo-tagged reference images that visually correspond to a query image. However, the traditional satellite-centric paradigm limits robustness when high-resolution or up-to-date satellite imagery is unavailable. It further underexploits complementary cues across views (e.g., drone, satellite, and street) and modalities (e.g., language and image). To address these challenges, we propose GeoBridge, a foundation model that performs bidirectional matching across views and supports language-to-image retrieval. Going beyond traditional satellite-centric formulations, GeoBridge builds on a novel semantic-anchor mechanism that bridges multi-view features through textual descriptions for robust, flexible localization. In support of this task, we construct GeoLoc, the first large-scale, cross-modal, and multi-view aligned dataset comprising over 50,000 pairs of drone, street-view panorama, and satellite images as well as their textual descriptions, collected from 36 countries, ensuring both geographic and semantic alignment. We performed broad evaluations across multiple tasks. Experiments confirm that GeoLoc pre-training markedly improves geo-location accuracy for GeoBridge while promoting cross-domain generalization and cross-modal knowledge transfer. The dataset, source code, and pretrained models were released at this https URL .",
+      "sha256": "c31697b67e1eb5e76dc8afb8272761d9549e7bbdd92b5ecdfe16d8e9339bb87f"
+    },
+    "latest": {
+      "url": "https://arxiv.org/abs/2512.02697",
+      "title": "GeoBridge++: Fact-Guided Geo-Semantic Bridging for Unified Cross-View Geo-Localization",
+      "authors": [
+        "Song, Zixuan",
+        "Zhang, Jing",
+        "Wang, Di",
+        "Luo, Zhiming",
+        "Liu, Wenbin",
+        "Guo, Haonan",
+        "Wang, En",
+        "Du, Bo",
+        "Zhang, Liangpei"
+      ],
+      "abstract": "Abstract: Cross-view geo-localization infers a location by retrieving geo-tagged reference images matching a query image. However, the traditional satellite-centric paradigm limits robustness when high-resolution or up-to-date satellite imagery is unavailable and underexploits complementary cues across views and modalities. To address these challenges, we propose GeoBridge, a novel model that performs bidirectional matching across views and supports language-to-image retrieval. GeoBridge builds on a novel semantic-anchor mechanism that bridges multi-view features through textual descriptions for robust, flexible localization. We further extend GeoBridge to propose GeoBridge++, a fact-guided geo-semantic bridging framework incorporating real-world geographic knowledge to reduce the ambiguity and instability in appearance-dominated supervision. It integrates structured geographic attributes with visual observations to construct factual descriptions and applies targeted guidance based on modality-specific observable content, thereby enhancing geographic discriminability. GeoBridge++ exploits explicit spatial structures encoded by static maps to build a geo-semantic bridge that adaptively aggregates complementary multi-view information and promotes cross-view consistency. In support of this task, we further construct GeoLoc-MM, a million-scale, multi-view, and multi-scale dataset with aligned drone, satellite, street-view, and static-map imagery at six spatial extents per location, enabling systematic evaluation of arbitrary cross-view retrieval, scale robustness, and cross-view generalization. Extensive experiments show that GeoBridge supports robust cross-view and cross-modal geo-localization, while GeoBridge++ achieves consistent improvements across multiple benchmarks. Code and dataset will be released at this https URL .",
+      "sha256": "a5c3ff958fba83ffd1e56a4eab5d3f0ace906eb6826382e550968059847f2f90"
+    }
+  },
+  "alphaXivUi": {
+    "checkedAt": "2026-12-06T21:29:08.871Z",
+    "selectedUrl": "https://www.alphaxiv.org/abs/2512.02697v1",
+    "displayedVersion": "v5",
+    "observation": "Selecting v1 changes the URL but title, abstract, v5 badge and overview remain the latest extended GeoBridge++ body. Do not attribute it to the original conference version."
+  },
+  "officialOriginal": {
+    "title": "GeoBridge: A Semantic-Anchored Multi-View Foundation Model Bridging Images and Text for Geo-Localization",
+    "officialAuthors": [
+      "Song, Zixuan",
+      "Zhang, Jing",
+      "Wang, Di",
+      "Zhou, Zidie",
+      "Liu, Wenbin",
+      "Guo, Haonan",
+      "Wang, En",
+      "Du, Bo"
+    ],
+    "officialUrl": "https://openaccess.thecvf.com/content/CVPR2026/html/Song_GeoBridge_A_Semantic-Anchored_Multi-View_Foundation_Model_Bridging_Images_and_Text_CVPR_2026_paper.html",
+    "officialAbstract": "Cross-view geo-localization infers a location by retrieving geo-tagged reference images that visually correspond to a query image. However, the traditional satellite-centric paradigm limits robustness when high-resolution or up-to-date satellite imagery is unavailable. It further underexploits complementary cues across views (e.g., drone, satellite, and street) and modalities (e.g., language and image). To address these challenges, we propose GeoBridge, a novel model that performs bidirectional matching across views and supports language-to-image retrieval. Going beyond traditional satellite-centric formulations, GeoBridge builds on a novel semantic-anchor mechanism that bridges multi-view features through textual descriptions for robust, flexible localization. In support of this task, we construct GeoLoc, the first large-scale, cross-modal, and multi-view aligned dataset comprising over 50,000 pairs of drone, street-view panorama, and satellite images as well as their textual descriptions, collected from 36 countries, ensuring both geographic and semantic alignment. We performed broad evaluations across multiple tasks. Experiments confirm that GeoLoc pre-training markedly improves geo-location accuracy for GeoBridge while promoting cross-domain generalization and cross-modal knowledge transfer. Code, dataset, and pretrained models will be released at https://github.com/MiliLab/GeoBridge."
+  },
+  "decision": "Verified original CVPR title/author identity in v1; latest is an expanded GeoBridge++ version. Add as one version-aware record with latest guide identity, not two duplicated papers or an original-version guide."
+}
