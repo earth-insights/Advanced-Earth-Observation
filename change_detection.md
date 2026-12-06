@@ -35,6 +35,7 @@
 - Seg2Change: Adapting Open-Vocabulary Semantic Segmentation Model for Remote Sensing Change Detection. arXiv'2026. [[Paper](https://arxiv.org/abs/2604.11231) | [Code](https://github.com/yogurts-sy/Seg2Change)]
 - SegEarth-OV3: Exploring SAM 3 for Open-Vocabulary Semantic Segmentation in Remote Sensing Images. arXiv'2025. [[Paper](https://arxiv.org/abs/2512.08730) | [Code](https://github.com/earth-insights/SegEarth-OV-3)]
 - ReA-OVCD: Reliability-Aware Open-Vocabulary Change Detection via Semantic and Spatial Refinement. arXiv'2026. [[Paper](https://arxiv.org/abs/2606.20032) | [Code](https://github.com/Funny0101/ReA-OVCD)]
+- Look Back Before You Change: Exploring Multimodal LLM Feedback for Training-free Open-Vocabulary Change Detection. arXiv'2026. [[Paper](https://arxiv.org/abs/2611.38701)]
 
 ## Question Answering and Grounding
 

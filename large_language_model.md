@@ -40,3 +40,4 @@
 - GeoVLM-R1: Reinforcement Fine-Tuning for Improved Remote Sensing Reasoning. arXiv'2025. [[Paper](https://arxiv.org/abs/2509.25026) | [Code](https://mustansarfiaz.github.io/GeoVLM-R1/)]
 - Zero-Shot Multi-Spectral Learning: Reimagining a Generalist Multimodal Gemini 2.5 Model for Remote Sensing Applications. arXiv'2025. [[Paper](https://arxiv.org/abs/2509.19087)]
 - GeoDiT: A Diffusion-based Vision-Language Model for Geospatial Understanding. arXiv'2025. [[Paper](https://arxiv.org/abs/2512.02505)]
+- More with Less: a Large Scale Remote Sensing VLM with a Simple Recipe. ACCV'2026. [[Paper](https://arxiv.org/abs/2607.15942) | [Code](https://github.com/insait-institute/MLRS)]

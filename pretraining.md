@@ -102,6 +102,10 @@
 - VLM2GeoVec: Toward Universal Multimodal Embeddings for Remote Sensing. arXiv'2025. [[Paper](https://arxiv.org/abs/2512.11490)]
 - SARCLIP: a multimodal foundation framework for SAR imagery via contrastive language-image pre-training. ISPRS P&PS'2026. [[Paper](https://arxiv.org/pdf/2408.14744) | [Code](https://github.com/SlytherinGe/RSTeller)]
 
+## Multimodal Embeddings
+
+- Geo-Embed: Towards Unified Multimodal Embeddings for Urban Understanding. arXiv'2026. [[Paper](https://arxiv.org/abs/2608.03826)]
+
 ## Vision-Location Contrastive Learning
 
 - CSP: Self-Supervised Contrastive Spatial Pre-Training for Geospatial-Visual Representations. ICML'2023. [[Paper](https://arxiv.org/abs/2305.01118) | [Code](https://gengchenmai.github.io/csp-website)]

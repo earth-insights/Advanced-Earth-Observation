@@ -14,3 +14,7 @@
 - Towards LLM Agents for Earth Observation. ICMLW'2025. [[Paper](https://arxiv.org/abs/2504.12110)]
 - Earth-Agent: Unlocking the Full Landscape of Earth Observation with Agents. ICLR'2026. [[Paper](https://arxiv.org/abs/2509.23141) | [Code](https://github.com/opendatalab/Earth-Agent)]
 - Designing Domain-Specific Agents via Hierarchical Task Abstraction Mechanism. arXiv'2025. [[Paper](https://arxiv.org/abs/2511.17198) | [Code](https://github.com/earth-insights/GeoPlan-bench)]
+- HiRS-Agent: A Hierarchical Multi-Agent System for Reliable Long-Horizon Remote Sensing Task Solving. ACMMM'2026. [[Paper](https://arxiv.org/abs/2608.30672) | [Project](https://github.com/IntelliSensing/HiRS-Agent)]
+- RingMoClaw: An Experience-Inspired Multi-Agent Framework for Self-Evolving Research in Remote Sensing. arXiv'2026. [[Paper](https://arxiv.org/abs/2609.00814)]
+- The Last Remote Sensing Model Built by Humans? Casting Any Earth Observation Task as Recursive Self-Improvement. arXiv'2026. [[Paper](https://arxiv.org/abs/2610.18845) | [Code](https://github.com/Yokoya-Lab-UTokyo/RSI4EO)]
+- RemoteEvolver: Expanding Earth Observation Capabilities through Agent Harness Evolution. arXiv'2026. [[Paper](https://arxiv.org/abs/2611.27110) | [Code](https://github.com/XuShengXianggg/RemoteEvolver)]
