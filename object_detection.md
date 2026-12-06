@@ -2,6 +2,7 @@
 
 ## Open-Vocabulary
 
+- Zero-Shot Aerial Object Detection with Visual Description Regularization. AAAI'2024. [[Paper](https://www.alphaxiv.org/abs/2402.18233)]
 - Toward Open Vocabulary Aerial Object Detection with CLIP-Activated Student-Teacher Learning. ECCV'2024. [[Paper](https://link.springer.com/chapter/10.1007/978-3-031-73016-0_25) | [Code](https://github.com/VisionXLab/CastDet)]
 - OpenRSD: Towards Open-prompts for Object Detection in Remote Sensing Images. ICCV'2025. [[Paper](https://www.alphaxiv.org/abs/2503.06146) | [Code](https://github.com/floatingstarZ/OpenRSD)]
 - InstructSAM: A Training-Free Framework for Instruction-Oriented Remote Sensing Object Recognition. arXiv'2025. [[Paper](https://www.alphaxiv.org/abs/2505.15818) | [Code](https://github.com/VoyagerXvoyagerx/InstructSAM)]

@@ -89,6 +89,7 @@
 - UrbanLLM: Autonomous Urban Activity Planning and Management with Large Language Models. Findings of EMNLP'2024. [[Paper](https://www.alphaxiv.org/abs/2406.12360)]
 - GeoReasoner: Geo-localization with Reasoning in Street Views using a Large Vision-Language Model. ICML'2024. [[Paper](https://www.alphaxiv.org/abs/2406.18572)]
 - Into the Unknown: Generating Geospatial Descriptions for New Environments. Findings of ACL'2024. [[Paper](https://www.alphaxiv.org/abs/2406.19967)]
+- MAPWise: Evaluating Vision-Language Models for Advanced Map Queries. NAACL'2025. [[Paper](https://www.alphaxiv.org/abs/2409.00255)]
 - MapEval: A Map-Based Evaluation of Geo-Spatial Reasoning in Foundation Models. ICML'2025. [[Paper](https://www.alphaxiv.org/abs/2501.00316)]
 - Spatial-RAG: Spatial Retrieval Augmented Generation for Real-World Geospatial Reasoning Questions. Findings of ACL'2026. [[Paper](https://www.alphaxiv.org/abs/2502.18470)]
 

@@ -1,0 +1,70 @@
+{
+  "checkedAt": "2026-12-06T18:49:07+00:00",
+  "sourceUrl": "https://scholar.google.com/scholar?start=60&hl=en&scisbd=1&as_sdt=2005&sciodt=0,5&cites=11844459546479019649&scipsc=",
+  "source": "Normal Google Scholar cited-by list sorted by date; explicit list membership, not recommendations.",
+  "seed": "SpectralGPT",
+  "direction": "cited-by",
+  "nextPageStart": 70,
+  "papers": [
+    {
+      "title": "Many Pixels, One Composition: Self-Supervised Spectra for Specimen-Level Prediction",
+      "url": "https://arxiv.org/abs/2611.06096",
+      "decision": "hold",
+      "reason": "Check whether actual EO imagery or laboratory specimen spectroscopy."
+    },
+    {
+      "title": "ASCoR: Asymmetric Semantic-Spatial Learning for Remote Sensing Domain Generalization",
+      "url": "https://arxiv.org/abs/2611.03382",
+      "decision": "candidate",
+      "reason": "Source-only semantic segmentation generalization; primary methods and identity pending."
+    },
+    {
+      "title": "DAAC: Deep Autoencoder-based Aerosol Clustering from Ground-Based Remote Sensing and its evaluation at a Global Scale",
+      "url": "https://ieeexplore.ieee.org/abstract/document/11770108/",
+      "decision": "hold",
+      "reason": "Check frontier methodological contribution beyond ordinary autoencoder clustering."
+    },
+    {
+      "title": "PIFF-Net: Progressive Interaction and Foreground-Focused Fusion Network for Drone-Based RGBT Tiny Person Detection",
+      "url": "https://ieeexplore.ieee.org/abstract/document/11769980/",
+      "decision": "hold",
+      "reason": "Review frontier relevance beyond task-specific feature fusion."
+    },
+    {
+      "title": "SpecUltra: A Unified Foundation Model for Heterogeneous Spectral Images",
+      "url": "https://arxiv.org/abs/2611.01396",
+      "decision": "candidate",
+      "reason": "Unified heterogeneous spectral foundation model; exact primary record pending."
+    },
+    {
+      "title": "Image Segmentation Method Based on a Dual-Domain Coupled 2-Additive Fuzzy-Measure Capacity Network",
+      "url": "https://www.mdpi.com/2072-4292/18/21/3746",
+      "decision": "hold",
+      "reason": "Primary method relevance to frontier geospatial representations pending."
+    },
+    {
+      "title": "PHM-LLM: A cross-modal pre-trained LLM for bearing fault diagnosis and remaining useful life prediction",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0925231226029498",
+      "decision": "exclude",
+      "reason": "Mechanical bearing diagnosis, not Earth observation."
+    },
+    {
+      "title": "Performance Evaluation of Super-Resolution Techniques for Characterization and Phenotyping of Commodity Crops Using Multispectral Imagery",
+      "url": "https://advanced.onlinelibrary.wiley.com/doi/abs/10.1002/aisy.70610",
+      "decision": "hold",
+      "reason": "Application evaluation; innovative method contribution pending."
+    },
+    {
+      "title": "SPG-Wavelet Co-EvoNet: Detection-Oriented RGB-T Sample Construction for UAV-Borne Tiny Object Detection Under Varying Illumination Conditions",
+      "url": "https://ieeexplore.ieee.org/abstract/document/11763670/",
+      "decision": "hold",
+      "reason": "Check actual generative or generalization contribution before inclusion."
+    },
+    {
+      "title": "SAR-TS-BERT: Physics-Guided Self-Supervised Pre-Training With Polarimetric Features for SAR Time-Series Crop Classification",
+      "url": "https://arxiv.org/abs/2610.41728",
+      "decision": "candidate",
+      "reason": "Physics-guided self-supervised SAR temporal representations; primary identity pending."
+    }
+  ]
+}

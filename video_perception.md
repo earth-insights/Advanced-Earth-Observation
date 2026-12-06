@@ -7,6 +7,7 @@
 
 ## Vision-Language Video Understanding
 
+- UrbanVideo-Bench: Benchmarking Vision-Language Models on Embodied Intelligence with Video Data in Urban Spaces. ACL'2025. [[Paper](https://www.alphaxiv.org/abs/2503.06157)]
 - SkyVLaM: Multimodal Large Language Model for UAV Video Understanding in Remote Sensing. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2607.17386)]
 - RSVideo: Are Your Vision-Language Models Ready for Remote Sensing Videos? arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2608.02039) | [Project](https://github.com/HongjieZhou0329/RSVideo)]
 - ReVA: A Scene-Centric Dataset Beyond Repetition for Remote Sensing Video Question Answering. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2609.35507)]

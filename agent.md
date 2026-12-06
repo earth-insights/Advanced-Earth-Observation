@@ -23,11 +23,11 @@ See also [agent evaluation](benchmarks.md#open-vocabulary-and-agent-evaluation).
 - ThinkGeo: Evaluating Tool-Augmented Agents for Remote Sensing Tasks. arXiv'2025. [[Paper](https://www.alphaxiv.org/abs/2505.23752) | [Code](https://github.com/mbzuai-oryx/ThinkGeo)]
 - RingMo-Agent: A Unified Remote Sensing Foundation Model for Multi-Platform and Multi-Modal Reasoning. arXiv'2025. [[Paper](https://www.alphaxiv.org/abs/2507.20776)]
 - Designing Domain-Specific Agents via Hierarchical Task Abstraction Mechanism. arXiv'2025. [[Paper](https://www.alphaxiv.org/abs/2511.17198) | [Code](https://github.com/earth-insights/GeoPlan-bench)]
-- REMSA: Foundation Model Selection for Remote Sensing via a Constraint-Aware Agent. arXiv'2025. [[Paper](https://www.alphaxiv.org/abs/2511.17442) | [Project](https://github.com/be-chen/REMSA)]
 - VICoT-Agent: A Vision-Interleaved Chain-of-Thought Framework for Interpretable Multimodal Reasoning and Scalable Remote Sensing Analysis. arXiv'2025. [[Paper](https://www.alphaxiv.org/abs/2511.20085)]
 - CangLing-KnowFlow: A Unified Knowledge-and-Flow-fused Agent for Comprehensive Remote Sensing Applications. arXiv'2025. [[Paper](https://www.alphaxiv.org/abs/2512.15231)]
 - Spatial-RAG: Spatial Retrieval Augmented Generation for Real-World Geospatial Reasoning Questions. Findings of ACL'2026. [[Paper](https://www.alphaxiv.org/abs/2502.18470)]
 - Earth-Agent: Unlocking the Full Landscape of Earth Observation with Agents. ICLR'2026. [[Paper](https://www.alphaxiv.org/abs/2509.23141) | [Code](https://github.com/opendatalab/Earth-Agent)]
+- Foundation Model Selection for Remote Sensing via a Constraint-Aware Agent. ECCV'2026. [[Paper](https://www.alphaxiv.org/abs/2511.17442) | [Project](https://github.com/be-chen/REMSA)]
 - IC-EO: Interpretable Code-based assistant for Earth Observation. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2602.00117)]
 - OpenEarthAgent: A Unified Framework for Tool-Augmented Geospatial Agents. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2602.17665) | [Project](https://github.com/mbzuai-oryx/OpenEarthAgent)]
 - OpenEarth-Agent: From Tool Calling to Tool Creation for Open-Environment Earth Observation. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2603.22148)]
@@ -58,7 +58,9 @@ See also [agent evaluation](benchmarks.md#open-vocabulary-and-agent-evaluation).
 
 ## Embodied Geospatial Navigation
 
+- AerialVLN: Vision-and-Language Navigation for UAVs. ICCV'2023. [[Paper](https://www.alphaxiv.org/abs/2308.06735)]
 - VELMA: Verbalization Embodiment of LLM Agents for Vision and Language Navigation in Street View. AAAI'2024. [[Paper](https://www.alphaxiv.org/abs/2307.06082)]
 - GOMAA-Geo: GOal Modality Agnostic Active Geo-localization. NeurIPS'2024. [[Paper](https://www.alphaxiv.org/abs/2406.01917)]
+- CityNavAgent: Aerial Vision-and-Language Navigation with Hierarchical Semantic Planning and Global Memory. ACL'2025. [[Paper](https://www.alphaxiv.org/abs/2505.05622)]
 - NeSy-Route: A Neural-Symbolic Benchmark for Constrained Route Planning in Remote Sensing. ECCV'2026. [[Paper](https://www.alphaxiv.org/abs/2603.16307)]
 - SatNav: A Scalable Benchmark for Long-Horizon UAV Vision-Language Navigation from Satellite Imagery. NeurIPS'2026. [[Paper](https://www.alphaxiv.org/abs/2609.31507)]

@@ -2,7 +2,9 @@
 
 ## Weather and Climate Foundation Models
 
+- Prompt Federated Learning for Weather Forecasting: Toward Foundation Models on Meteorological Data. IJCAI'2023. [[Paper](https://www.alphaxiv.org/abs/2301.09152)]
 - ClimaX: A foundation model for weather and climate. ICML'2023. [[Paper](https://www.alphaxiv.org/abs/2301.10343) | [Code](https://github.com/microsoft/ClimaX)]
+- Personalized Adapter for Large Meteorology Model on Devices: Towards Weather Foundation Models. NeurIPS'2024. [[Paper](https://www.alphaxiv.org/abs/2405.20348)]
 - WeatherGFM: Learning a Weather Generalist Foundation Model via In-context Learning. ICLR'2025. [[Paper](https://www.alphaxiv.org/abs/2411.05420) | [Code](https://github.com/xiangyu-mm/WeatherGFM)]
 
 ## Spatiotemporal Forecasting
@@ -30,3 +32,7 @@
 ## Causal Geospatial Representation Learning
 
 - Weather2vec: Representation Learning for Causal Inference with Non-local Confounding in Air Pollution and Climate Studies. AAAI'2023. [[Paper](https://www.alphaxiv.org/abs/2209.12316)]
+
+## Probabilistic Earth Observation Forecasting
+
+- EO-WM: Toward Physically Informed World Modeling for Probabilistic Earth Observation Forecasting. NeurIPS'2026. [[Paper](https://www.alphaxiv.org/abs/2606.27277)]

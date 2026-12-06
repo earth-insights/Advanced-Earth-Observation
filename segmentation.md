@@ -77,6 +77,7 @@
 
 - RSPrompter: Learning to Prompt for Remote Sensing Instance Segmentation based on Visual Foundation Model. arXiv'2023. [[Paper](https://www.alphaxiv.org/abs/2306.16269)]
 - GeoSAM: Fine-tuning SAM with Multi-Modal Prompts for Mobility Infrastructure Segmentation. arXiv'2023. [[Paper](https://www.alphaxiv.org/abs/2311.11319) | [Project](https://github.com/rafiibnsultan/GeoSAM)]
+- ZoRI: Towards Discriminative Zero-Shot Remote Sensing Instance Segmentation. AAAI'2025. [[Paper](https://www.alphaxiv.org/abs/2412.12798)]
 - RSRefSeg: Referring Remote Sensing Image Segmentation with Foundation Models. arXiv'2025. [[Paper](https://www.alphaxiv.org/abs/2501.06809) | [Project](https://github.com/KyanChen/RSRefSeg)]
 - RS2-SAM2: Customized SAM2 for Referring Remote Sensing Image Segmentation. arXiv'2025. [[Paper](https://www.alphaxiv.org/abs/2503.07266)]
 - ViRefSAM: Visual Reference-Guided Segment Anything Model for Remote Sensing Segmentation. arXiv'2025. [[Paper](https://www.alphaxiv.org/abs/2507.02294)]
@@ -92,3 +93,7 @@
 ## Foundation Models for Urban Mapping
 
 - UV-SAM: Adapting Segment Anything Model for Urban Village Identification. AAAI'2024. [[Paper](https://www.alphaxiv.org/abs/2401.08083)]
+
+## Geometry-Aware Cross-View Fusion
+
+- Revisiting Near/Remote Sensing With Geospatial Attention. CVPR'2022. [[Paper](https://www.alphaxiv.org/abs/2204.01807)]

@@ -22,6 +22,7 @@ Reusable satellite embeddings, aligned multimodal representations, and studies o
 
 - From Pixels to Patches: Pooling Strategies for Earth Embeddings. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2603.02080)]
 - Earth Embeddings Reveal Diverse Urban Signals from Space. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2604.03456)]
+- Textual Supervision Enhances Geospatial Representations in Vision-Language Models. ICML'2026. [[Paper](https://www.alphaxiv.org/abs/2606.07172)]
 - When local gains fail to transfer: Frozen Earth-observation embeddings across wildfires. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2609.34602)]
 - Decomposing Earth Embeddings with Sparse Autoencoders. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2611.11398) | [Project](https://github.com/EarthyScience/geosae)]
 - How, Not What: Attributing Downstream Predictions to Named Concepts in Geospatial Foundation Model Embeddings. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2612.03331)]

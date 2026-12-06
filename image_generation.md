@@ -26,6 +26,7 @@
 ## Hyperspectral Image Generation
 
 - HSIGene: A Foundation Model For Hyperspectral Image Generation. arXiv'2025. [[Paper](https://www.alphaxiv.org/abs/2409.12470) | [Code](https://github.com/LiPang/HSIGene)]
+- AnyBand-Diff: A Unified Remote Sensing Image Generation and Band Repair Framework with Spectral Priors. ICML'2026. [[Paper](https://www.alphaxiv.org/abs/2605.14341)]
 
 ## 3D Generation
 
@@ -38,7 +39,7 @@
 - Uni-RS: A Spatially Faithful Unified Understanding and Generation Model for Remote Sensing. IJCAI'2026. [[Paper](https://www.alphaxiv.org/abs/2601.17673)]
 - Any2Any: Unified Arbitrary Modality Translation for Remote Sensing. ICML'2026. [[Paper](https://www.alphaxiv.org/abs/2603.04114)]
 - MetaEarth-MM: Unified Multimodal Remote Sensing Image Generation with Scene-centered Joint Modeling. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2605.20090) | [Project](https://github.com/YZPioneer/MetaEarth-MM)]
-- EO-WM: A Physically Informed World Model for Probabilistic Earth Observation Forecasting. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2606.27277) | [Project](https://github.com/hku-sail/EO-WM)]
+- EO-WM: Toward Physically Informed World Modeling for Probabilistic Earth Observation Forecasting. NeurIPS'2026. [[Paper](https://www.alphaxiv.org/abs/2606.27277) | [Project](https://github.com/hku-sail/EO-WM)]
 - OmniRSI: Taming Latent Diffusion for Unified Multimodal Remote Sensing Image Generation. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2610.15414) | [Project](https://github.com/MiliLab/OmniRSI)]
 - WeatherDreamer: Learning a World Model from Multimodal Earth Observations. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2611.18393)]
 - EAGLE: Evidence-Aware Generative LatEnts for Any-Modal Earth Observation. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2611.39279) | [Project](https://buddhi19.github.io/EAGLE/)]
@@ -47,11 +48,13 @@
 
 - SAR-to-RGB Translation with Latent Diffusion for Earth Observation. arXiv'2025. [[Paper](https://www.alphaxiv.org/abs/2504.11154)]
 - HuiYanEarth-SAR: A Foundation Model for High-Fidelity and Low-Cost Global Remote Sensing Imagery Generation. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2604.11444)]
+- AnyBand-Diff: A Unified Remote Sensing Image Generation and Band Repair Framework with Spectral Priors. ICML'2026. [[Paper](https://www.alphaxiv.org/abs/2605.14341)]
 
 ## Geographic Generative Models
 
 - SatSynth: Augmenting Image-Mask Pairs through Diffusion Models for Aerial Semantic Segmentation. CVPR'2024. [[Paper](https://www.alphaxiv.org/abs/2403.16605)]
 - Geospecific View Generation - Geometry-Context Aware High-resolution Ground View Inference from Satellite Views. ECCV'2024. [[Paper](https://www.alphaxiv.org/abs/2407.08061)]
 - Around the World in 80 Timesteps: A Generative Approach to Global Visual Geolocation. CVPR'2025. [[Paper](https://www.alphaxiv.org/abs/2412.06781)]
+- Controllable Satellite-to-Street-View Synthesis with Precise Pose Alignment and Zero-Shot Environmental Control. ICLR'2025. [[Paper](https://www.alphaxiv.org/abs/2502.03498)]
 - EcoMapper: Generative Modeling for Climate-Aware Satellite Imagery. ICML'2025. [[Paper](https://proceedings.mlr.press/v267/goktepe25a.html)] [[Code](https://github.com/maltevb/ecomapper)]
 - SatDreamer360: Multiview-Consistent Generation of Ground-Level Scenes from Satellite Imagery. ICLR'2026. [[Paper](https://www.alphaxiv.org/abs/2506.00600)]

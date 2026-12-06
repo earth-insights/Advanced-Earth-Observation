@@ -15,6 +15,8 @@ Related model-specific evaluations are also listed under [vision-language models
 - REOBench: Benchmarking Robustness of Earth Observation Foundation Models. NeurIPS'2025. [[Paper](https://www.alphaxiv.org/abs/2505.16793) | [Project](https://github.com/lx709/REOBench)]
 - Scaling Laws for Geospatial Foundation Models: A case study on PhilEO Bench. arXiv'2025. [[Paper](https://www.alphaxiv.org/abs/2506.14765)]
 - GEO-Bench-2: From Performance to Capability, Rethinking Evaluation in Geospatial AI. arXiv'2025. [[Paper](https://www.alphaxiv.org/abs/2511.15658)]
+- Foundation Model Selection for Remote Sensing via a Constraint-Aware Agent. ECCV'2026. [[Paper](https://www.alphaxiv.org/abs/2511.17442)]
+- How Much of a Model Do We Need? Redundancy and Slimmability in Remote Sensing Foundation Models. NeurIPS'2026. [[Paper](https://www.alphaxiv.org/abs/2601.22841)]
 - Cryo-Bench: Benchmarking Foundation Models for Cryosphere Mapping. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2603.01576)]
 - Pretrain Where? Investigating How Pretraining Data Diversity Impacts Geospatial Foundation Model Performance. CVPRW'2026. [[Paper](https://www.alphaxiv.org/abs/2604.21104) | [Project](https://github.com/kerner-lab/pretrain-where)]
 - Beyond Accuracy: Assessing Calibration of Geospatial Foundation Models and Their Sensitivity to Distribution Shifts. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2608.16614)]
@@ -26,6 +28,7 @@ Related model-specific evaluations are also listed under [vision-language models
 ## Vision-Language Understanding and Reasoning
 
 - UrBench: A Comprehensive Benchmark for Evaluating Large Multimodal Models in Multi-View Urban Scenarios. arXiv'2024. [[Paper](https://www.alphaxiv.org/abs/2408.17267)]
+- MAPWise: Evaluating Vision-Language Models for Advanced Map Queries. NAACL'2025. [[Paper](https://www.alphaxiv.org/abs/2409.00255)]
 - A Vision Centric Remote Sensing Benchmark. arXiv'2025. [[Paper](https://www.alphaxiv.org/abs/2503.15816)]
 - A Benchmark for Ultra-High-Resolution Remote Sensing MLLMs. arXiv'2025. [[Paper](https://www.alphaxiv.org/abs/2512.17319) | [Project](https://github.com/Yunkaidang/RSHR)]
 - CityLens: Evaluating Large Vision-Language Models for Urban Socioeconomic Sensing. ICLR'2026. [[Paper](https://www.alphaxiv.org/abs/2506.00530) | [Project](https://github.com/tsinghua-fib-lab/CityLens)]
@@ -44,6 +47,8 @@ Related model-specific evaluations are also listed under [vision-language models
 
 ## Open-Vocabulary and Agent Evaluation
 
+- AerialVLN: Vision-and-Language Navigation for UAVs. ICCV'2023. [[Paper](https://www.alphaxiv.org/abs/2308.06735)]
+- UrbanVideo-Bench: Benchmarking Vision-Language Models on Embodied Intelligence with Video Data in Urban Spaces. ACL'2025. [[Paper](https://www.alphaxiv.org/abs/2503.06157)]
 - NeSy-Route: A Neural-Symbolic Benchmark for Constrained Route Planning in Remote Sensing. ECCV'2026. [[Paper](https://www.alphaxiv.org/abs/2603.16307)]
 - GeoMMBench and GeoMMAgent: Toward Expert-Level Multimodal Intelligence in Geoscience and Remote Sensing. CVPR'2026. [[Paper](https://www.alphaxiv.org/abs/2604.08896)]
 - EO-Gym: A Multimodal, Interactive Environment for Earth Observation Agents. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2605.01250)]
@@ -59,6 +64,7 @@ Related model-specific evaluations are also listed under [vision-language models
 - Large Language Models are Geographically Biased. ICML'2024. [[Paper](https://www.alphaxiv.org/abs/2402.02680)]
 - MapEval: A Map-Based Evaluation of Geo-Spatial Reasoning in Foundation Models. ICML'2025. [[Paper](https://www.alphaxiv.org/abs/2501.00316)]
 - GeoBrowse: A Geolocation Benchmark for Agentic Tool Use with Expert-Annotated Reasoning Traces. ECCV'2026. [[Paper](https://www.alphaxiv.org/abs/2604.04017)]
+- Textual Supervision Enhances Geospatial Representations in Vision-Language Models. ICML'2026. [[Paper](https://www.alphaxiv.org/abs/2606.07172)]
 
 ## Geolocation Privacy and Responsible Use
 

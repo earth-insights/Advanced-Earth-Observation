@@ -83,6 +83,7 @@ See also [surveys](surveys.md), [benchmarks](benchmarks.md), and [Earth observat
 - StefaLand: An Efficient Geoscience Foundation Model That Improves Dynamic Land-Surface Predictions. arXiv'2025. [[Paper](https://www.alphaxiv.org/abs/2509.17942)]
 - GeoLink: Empowering Remote Sensing Foundation Model with OpenStreetMap Data. NeurIPS'2025. [[Paper](https://www.alphaxiv.org/abs/2509.26016) | [Code](https://github.com/bailubin/GeoLink_NeurIPS2025)]
 - OlmoEarth: StableLatentImageModeling for Multimodal Earth Observation. 2025. [[Page](https://pjreddie.com/) | [Paper](https://www.pjreddie.com/static/papers/OlmoEarth.pdf) | [Code](https://github.com/allenai/olmoearth_pretrain)]
+- NeighborMAE: Exploiting Spatial Dependencies between Neighboring Earth Observation Images in Masked Autoencoders Pretraining. CVPR'2026. [[Paper](https://www.alphaxiv.org/abs/2603.02522)]
 - Clay v1.5: An Open Sensor-Agnostic Earth Observation Foundation Model. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2611.35966) | [Project](https://github.com/Clay-foundation/clay-v1.5-paper)]
 
 ## Image-Text Contrastive Learning
@@ -176,8 +177,10 @@ See [Earth observation embeddings](embeddings.md) for TESSERA, VLM2GeoVec, Geo-E
 ## Efficient Adaptation and Distillation
 
 - Neural Embedding Compression For Efficient Multi-Task Earth Observation Modelling. IGARSS'2024. [[Paper](https://www.alphaxiv.org/abs/2403.17886)]
+- Parameter Efficient Self-Supervised Geospatial Domain Adaptation. CVPR'2024. [[Paper](https://openaccess.thecvf.com/content/CVPR2024/html/Scheibenreif_Parameter_Efficient_Self-Supervised_Geospatial_Domain_Adaptation_CVPR_2024_paper.html)]
 - Parameter-Efficient Adaptation of Geospatial Foundation Models through Embedding Deflection. ICCV'2025. [[Paper](https://www.alphaxiv.org/abs/2503.09493)]
 - Fine-tune Smarter, Not Harder: Parameter-Efficient Fine-Tuning for Geospatial Foundation Models. arXiv'2025. [[Paper](https://www.alphaxiv.org/abs/2504.17397) | [Project](https://github.com/IBM/peft-geofm)]
+- How Much of a Model Do We Need? Redundancy and Slimmability in Remote Sensing Foundation Models. NeurIPS'2026. [[Paper](https://www.alphaxiv.org/abs/2601.22841)]
 - Reuse, Don't Retrain: Efficient, Modality-Versatile Geospatial Foundation Models through Feature Distillation. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2610.32566)]
 - Pale Blue Dot on a Dime: Compute-Efficient Foundation Model Pretraining for Remote Sensing. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2612.03025)]
 
@@ -209,3 +212,11 @@ See [Earth observation embeddings](embeddings.md) for TESSERA, VLM2GeoVec, Geo-E
 ## Urban Spatiotemporal Foundation Models
 
 - Diffusion Transformers as Open-World Spatiotemporal Foundation Models. NeurIPS'2025. [[Paper](https://www.alphaxiv.org/abs/2411.12164)]
+
+## Urban Multiview Representation Learning
+
+- UrbanVLP: Multi-Granularity Vision-Language Pretraining for Urban Socioeconomic Indicator Prediction. AAAI'2025. [[Paper](https://www.alphaxiv.org/abs/2403.16831)]
+
+## Metadata-Guided Representation Learning
+
+- Learning Representations of Satellite Images From Metadata Supervision. ECCV'2024. [[Paper](https://www.ecva.net/papers/eccv_2024/papers_ECCV/html/3849_ECCV_2024_paper.php)]

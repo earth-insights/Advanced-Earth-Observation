@@ -6238,14 +6238,14 @@
       "alphaXivVerifiedAt": "2026-12-06"
     },
     "arxiv-2511.17442": {
-      "title": "REMSA: Foundation Model Selection for Remote Sensing via a Constraint-Aware Agent",
+      "title": "Foundation Model Selection for Remote Sensing via a Constraint-Aware Agent",
       "arxiv": "2511.17442",
-      "arxivVersion": null,
-      "year": 2025,
-      "venue": "arXiv",
+      "arxivVersion": 3,
+      "year": 2026,
+      "venue": "ECCV",
       "authors": [
         "Binger Chen",
-        "Tacettin Emre Bök",
+        "Tacettin Bök",
         "Behnood Rasti",
         "Volker Markl",
         "Begüm Demir"
@@ -6256,11 +6256,49 @@
       "abstractSource": "arXiv metadata (CC0)",
       "metadataSource": "https://arxiv.org/abs/2511.17442",
       "identityUrls": [
-        "https://www.alphaxiv.org/abs/2511.17442"
+        "https://www.alphaxiv.org/abs/2511.17442",
+        "https://eccv.ecva.net/virtual/2026/poster/5448",
+        "https://arxiv.org/abs/2511.17442"
       ],
       "verifiedAt": "2026-12-06",
       "alphaXivUrl": "https://www.alphaxiv.org/abs/2511.17442",
-      "alphaXivVerifiedAt": "2026-12-06"
+      "alphaXivVerifiedAt": "2026-12-06",
+      "publicationDate": "2026",
+      "venueSource": "https://eccv.ecva.net/virtual/2026/poster/5448",
+      "authorSource": "https://eccv.ecva.net/virtual/2026/poster/5448",
+      "conferenceTrack": "Main conference",
+      "aliases": [
+        "REMSA: Foundation Model Selection for Remote Sensing via a Constraint-Aware Agent"
+      ],
+      "identityAliasReview": {
+        "checkedAt": "2026-12-06T18:37:47+00:00",
+        "decision": "verified-title-alias",
+        "basis": "Official ECCV page explicitly links author project; project names same work with REMSA prefix and links arXiv2511.17442. Same five authors in order; project includes full middle name Tacettin Emre Bök. Official evaluation reports 3000 scored configurations; project older abstract reports 900 scored pairs, so version-specific numbers must remain attributed.",
+        "sources": [
+          "https://eccv.ecva.net/virtual/2026/poster/5448",
+          "https://be-chen.github.io/remsa-page/",
+          "https://arxiv.org/abs/2511.17442"
+        ]
+      },
+      "authorVersionProvenance": {
+        "conferenceAuthors": [
+          "Binger Chen",
+          "Tacettin Bök",
+          "Behnood Rasti",
+          "Volker Markl",
+          "Begüm Demir"
+        ],
+        "conferenceSource": "https://eccv.ecva.net/virtual/2026/poster/5448",
+        "arxivAuthors": [
+          "Binger Chen",
+          "Tacettin Emre Bök",
+          "Behnood Rasti",
+          "Volker Markl",
+          "Begüm Demir"
+        ],
+        "arxivSource": "http://arxiv.org/abs/2511.17442v3",
+        "note": "Formal conference bibliography retained; arXiv version differences remain explicit."
+      }
     },
     "arxiv-2511.20085": {
       "title": "VICoT-Agent: A Vision-Interleaved Chain-of-Thought Framework for Interpretable Multimodal Reasoning and Scalable Remote Sensing Analysis",
@@ -13133,11 +13171,11 @@
       "alphaXivVerifiedAt": "2026-12-06"
     },
     "arxiv-2606.27277": {
-      "title": "EO-WM: A Physically Informed World Model for Probabilistic Earth Observation Forecasting",
+      "title": "EO-WM: Toward Physically Informed World Modeling for Probabilistic Earth Observation Forecasting",
       "arxiv": "2606.27277",
-      "arxivVersion": null,
+      "arxivVersion": 1,
       "year": 2026,
-      "venue": "arXiv",
+      "venue": "NeurIPS",
       "authors": [
         "Junwei Luo",
         "Shuai Yuan",
@@ -13152,11 +13190,30 @@
       "abstractSource": "arXiv metadata (CC0)",
       "metadataSource": "https://arxiv.org/abs/2606.27277",
       "identityUrls": [
-        "https://www.alphaxiv.org/abs/2606.27277"
+        "https://www.alphaxiv.org/abs/2606.27277",
+        "https://neurips.cc/virtual/2026/poster/153039",
+        "https://arxiv.org/abs/2606.27277"
       ],
       "verifiedAt": "2026-12-06",
       "alphaXivUrl": "https://www.alphaxiv.org/abs/2606.27277",
-      "alphaXivVerifiedAt": "2026-12-06"
+      "alphaXivVerifiedAt": "2026-12-06",
+      "publicationDate": "2026",
+      "venueSource": "https://neurips.cc/virtual/2026/poster/153039",
+      "authorSource": "https://neurips.cc/virtual/2026/poster/153039",
+      "conferenceTrack": "Main conference",
+      "aliases": [
+        "EO-WM: A Physically Informed World Model for Probabilistic Earth Observation Forecasting"
+      ],
+      "identityAliasReview": {
+        "checkedAt": "2026-12-06T18:37:47+00:00",
+        "decision": "verified-title-alias",
+        "basis": "Official conference page links this author repository; README title and six authors match the conference record and explicitly link arXiv2606.27277. README states that the arXiv version is the preprint and camera-ready revisions are forthcoming. Conference title uses Toward Physically Informed World Modeling; preprint title uses A Physically Informed World Model. Retain both and do not conflate evaluated versions.",
+        "sources": [
+          "https://neurips.cc/virtual/2026/poster/153039",
+          "https://github.com/hku-sail/EO-WM",
+          "https://arxiv.org/abs/2606.27277"
+        ]
+      }
     },
     "arxiv-2610.15414": {
       "title": "OmniRSI: Taming Latent Diffusion for Unified Multimodal Remote Sensing Image Generation",
@@ -16898,6 +16955,642 @@
       "alphaXivUrl": "https://www.alphaxiv.org/abs/2401.08083",
       "alphaXivVerifiedAt": "2026-12-06",
       "conferenceTrack": "AAAI Technical Track on AI for Social Impact Track"
+    },
+    "arxiv-2601.22841": {
+      "title": "How Much of a Model Do We Need? Redundancy and Slimmability in Remote Sensing Foundation Models",
+      "arxiv": "2601.22841",
+      "arxivVersion": 3,
+      "year": 2026,
+      "venue": "NeurIPS",
+      "authors": [
+        "Leonard Hackel",
+        "Tom Burgert",
+        "Begum Demir"
+      ],
+      "published": "2026-01-30T11:08:48Z",
+      "publicationDate": "2026",
+      "doi": "",
+      "abstract": "Large-scale foundation models (FMs) in remote sensing (RS) (denoted as RS FMs) are developed following paradigms established in computer vision (CV), yet the validity of transferring CV scaling laws to RS has not been systematically examined. We hypothesize that RS FMs enter an overparameterized regime at substantially smaller scales than their CV counterparts, with task-relevant information encoded redundantly across model dimensions. To test this hypothesis, we apply post-hoc slimmability, uniform width reduction of pretrained encoder transformer blocks, to measure representational redundancy across ten state-of-the-art RS FMs on classification, segmentation, and change detection. RS FMs retain on average over 85% relative accuracy on RS classification datasets under aggressive width reduction, while masked autoencoder (MAE) and DINOv2 pretrained on natural images (denoted as CV MAE and CV DINOv2) degrade sharply on ImageNet subsets of matched class count over the same range of computational requirements. A CV MAE evaluated directly on the same RS dataset narrows but does not close the gap, indicating that both dataset characteristics and domain-specific pretraining contribute to the differences between the models. Analyses of the representation space of the models indicate that task-relevant variance concentrates in few principal components and is redundantly encoded across model dimensions. We further show that learned slimmable training improves over post-hoc slimmability for contrastive objectives, but reconstruction-based objectives do not benefit consistently from current slimmable training protocols. Our findings establish post-hoc slimming as a practical deployment strategy for resource-constrained RS applications and as a diagnostic tool for representational redundancy in RS FMs. Code is available at https://github.com/hackelle/slimmable-remote-sensing-foundation-models.",
+      "abstractSource": "arXiv metadata (CC0)",
+      "metadataSource": "https://arxiv.org/abs/2601.22841",
+      "venueSource": "https://neurips.cc/virtual/2026/poster/156113",
+      "authorSource": "https://neurips.cc/virtual/2026/poster/156113",
+      "identityUrls": [
+        "https://neurips.cc/virtual/2026/poster/156113",
+        "https://arxiv.org/abs/2601.22841",
+        "https://www.alphaxiv.org/abs/2601.22841"
+      ],
+      "verifiedAt": "2026-12-06",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2601.22841",
+      "alphaXivVerifiedAt": "2026-12-06",
+      "conferenceTrack": "Official conference downloads; individual track requires review",
+      "authorVersionProvenance": {
+        "conferenceAuthors": [
+          "Leonard Hackel",
+          "Tom Burgert",
+          "Begum Demir"
+        ],
+        "conferenceSource": "https://neurips.cc/virtual/2026/poster/156113",
+        "arxivAuthors": [
+          "Leonard Hackel",
+          "Tom Burgert",
+          "Begüm Demir"
+        ],
+        "arxivSource": "http://arxiv.org/abs/2601.22841v3",
+        "note": "Formal conference bibliography retained; arXiv version differences remain explicit."
+      }
+    },
+    "arxiv-2606.07172": {
+      "title": "Textual Supervision Enhances Geospatial Representations in Vision-Language Models",
+      "arxiv": "2606.07172",
+      "arxivVersion": 1,
+      "year": 2026,
+      "venue": "ICML",
+      "authors": [
+        "Marcelo Sartori Locatelli",
+        "Fernando Tonucci",
+        "Jea Kwon",
+        "Luiz Felipe Vecchietti",
+        "Bryan Nathanael Wijaya",
+        "Cheng Yaw Low",
+        "Virgilio Almeida",
+        "Meeyoung Cha"
+      ],
+      "published": "2026-06-05T11:40:13Z",
+      "publicationDate": "2026",
+      "doi": "",
+      "abstract": "Geospatial understanding is a critical yet underexplored dimension in the development of machine learning systems for tasks such as image geolocation and spatial reasoning. In this work, we analyze the geospatial representations acquired by three model families: vision-only architectures (e.g., ViT), vision-language models (e.g., CLIP), and large-scale multimodal foundation models (e.g., LLaVA, Qwen, and Gemma). By evaluating across image clusters, including people, landmarks, and everyday objects, grouped based on the degree of localizability, we reveal systematic gaps in spatial accuracy and show that textual supervision enhances the learning of geospatial representations. Our findings suggest the role of language as an effective complementary modality for encoding spatial context and multimodal learning as a key direction for advancing geospatial AI.",
+      "abstractSource": "arXiv metadata (CC0)",
+      "metadataSource": "https://arxiv.org/abs/2606.07172",
+      "venueSource": "https://icml.cc/virtual/2026/poster/60539",
+      "authorSource": "https://arxiv.org/abs/2606.07172",
+      "identityUrls": [
+        "https://icml.cc/virtual/2026/poster/60539",
+        "https://arxiv.org/abs/2606.07172",
+        "https://www.alphaxiv.org/abs/2606.07172"
+      ],
+      "verifiedAt": "2026-12-06",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2606.07172",
+      "alphaXivVerifiedAt": "2026-12-06",
+      "conferenceTrack": "Official conference downloads; individual track requires review"
+    },
+    "arxiv-2605.14984": {
+      "title": "Sat3DGen: Comprehensive Street-Level 3D Scene Generation from Single Satellite Image",
+      "arxiv": "2605.14984",
+      "arxivVersion": 1,
+      "year": 2026,
+      "venue": "ICLR",
+      "authors": [
+        "Ming Qian",
+        "Zimin Xia",
+        "Changkun Liu",
+        "Shuailei Ma",
+        "Wen Wang",
+        "Zeran Ke",
+        "Bin Tan",
+        "Hang Zhang",
+        "Gui-Song Xia"
+      ],
+      "published": "2026-05-14T15:48:15Z",
+      "publicationDate": "2026",
+      "doi": "",
+      "abstract": "Generating a street-level 3D scene from a single satellite image is a crucial yet challenging task. Current methods present a stark trade-off: geometry-colorization models achieve high geometric fidelity but are typically building-focused and lack semantic diversity. In contrast, proxy-based models use feed-forward image-to-3D frameworks to generate holistic scenes by jointly learning geometry and texture, a process that yields rich content but coarse and unstable geometry. We attribute these geometric failures to the extreme viewpoint gap and sparse, inconsistent supervision inherent in satellite-to-street data. We introduce Sat3DGen to address these fundamental challenges, which embodies a geometry-first methodology. This methodology enhances the feed-forward paradigm by integrating novel geometric constraints with a perspective-view training strategy, explicitly countering the primary sources of geometric error. This geometry-centric strategy yields a dramatic leap in both 3D accuracy and photorealism. For validation, we first constructed a new benchmark by pairing the VIGOR-OOD test set with high-resolution DSM data. On this benchmark, our method improves geometric RMSE from 6.76m to 5.20m. Crucially, this geometric leap also boosts photorealism, reducing the Fréchet Inception Distance (FID) from $\\sim$40 to 19 against the leading method, Sat2Density++, despite using no extra tailored image-quality modules. We demonstrate the versatility of our high-quality 3D assets through diverse downstream applications, including semantic-map-to-3D synthesis, multi-camera video generation, large-scale meshing, and unsupervised single-image Digital Surface Model (DSM) estimation. The code has been released on https://github.com/qianmingduowan/Sat3DGen.",
+      "abstractSource": "arXiv metadata (CC0)",
+      "metadataSource": "https://arxiv.org/abs/2605.14984",
+      "venueSource": "https://iclr.cc/virtual/2026/poster/10010714",
+      "authorSource": "https://arxiv.org/abs/2605.14984",
+      "identityUrls": [
+        "https://iclr.cc/virtual/2026/poster/10010714",
+        "https://arxiv.org/abs/2605.14984",
+        "https://www.alphaxiv.org/abs/2605.14984"
+      ],
+      "verifiedAt": "2026-12-06",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2605.14984",
+      "alphaXivVerifiedAt": "2026-12-06",
+      "conferenceTrack": "Main conference"
+    },
+    "arxiv-2603.02522": {
+      "title": "NeighborMAE: Exploiting Spatial Dependencies between Neighboring Earth Observation Images in Masked Autoencoders Pretraining",
+      "arxiv": "2603.02522",
+      "arxivVersion": 1,
+      "year": 2026,
+      "venue": "CVPR",
+      "authors": [
+        "Liang Zeng",
+        "Valerio Marsocci",
+        "Wufan Zhao",
+        "Andrea Nascetti",
+        "Maarten Vergauwen"
+      ],
+      "published": "2026-03-03T02:14:50Z",
+      "publicationDate": "2026",
+      "doi": "",
+      "abstract": "Masked Image Modeling has been one of the most popular self-supervised learning paradigms to learn representations from large-scale, unlabeled Earth Observation images. While incorporating multi-modal and multi-temporal Earth Observation data into Masked Image Modeling has been widely explored, the spatial dependencies between images captured from neighboring areas remains largely overlooked. Since the Earth's surface is continuous, neighboring images are highly related and offer rich contextual information for self-supervised learning. To close this gap, we propose NeighborMAE, which learns spatial dependencies by joint reconstruction of neighboring Earth Observation images. To ensure that the reconstruction remains challenging, we leverage a heuristic strategy to dynamically adjust the mask ratio and the pixel-level loss weight. Experimental results across various pretraining datasets and downstream tasks show that NeighborMAE significantly outperforms existing baselines, underscoring the value of neighboring images in Masked Image Modeling for Earth Observation and the efficacy of our designs.",
+      "abstractSource": "arXiv metadata (CC0)",
+      "metadataSource": "https://arxiv.org/abs/2603.02522",
+      "venueSource": "https://openaccess.thecvf.com/content/CVPR2026/html/Zeng_NeighborMAE_Exploiting_Spatial_Dependencies_between_Neighboring_Earth_Observation_Images_in_CVPR_2026_paper.html",
+      "authorSource": "https://openaccess.thecvf.com/content/CVPR2026/html/Zeng_NeighborMAE_Exploiting_Spatial_Dependencies_between_Neighboring_Earth_Observation_Images_in_CVPR_2026_paper.html",
+      "identityUrls": [
+        "https://openaccess.thecvf.com/content/CVPR2026/html/Zeng_NeighborMAE_Exploiting_Spatial_Dependencies_between_Neighboring_Earth_Observation_Images_in_CVPR_2026_paper.html",
+        "https://arxiv.org/abs/2603.02522",
+        "https://www.alphaxiv.org/abs/2603.02522"
+      ],
+      "verifiedAt": "2026-12-06",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2603.02522",
+      "alphaXivVerifiedAt": "2026-12-06"
+    },
+    "arxiv-2605.14341": {
+      "title": "AnyBand-Diff: A Unified Remote Sensing Image Generation and Band Repair Framework with Spectral Priors",
+      "arxiv": "2605.14341",
+      "arxivVersion": 1,
+      "year": 2026,
+      "venue": "ICML",
+      "authors": [
+        "Zuopeng Zhao",
+        "Ying Liu",
+        "Xiaoyu Li",
+        "Su Luo",
+        "Lu Li",
+        "Wenwen Liu"
+      ],
+      "published": "2026-05-14T04:04:34Z",
+      "publicationDate": "2026",
+      "doi": "",
+      "abstract": "Existing diffusion models have made significant progress in generating realistic images. However, their direct adaptation to remote sensing imagery often disregards intrinsic physical laws. This oversight frequently leads to spectral distortion and radiometric inconsistency, severely limiting the scientific utility of generated data. To address this issue, this paper introduces AnyBand-Diff, a novel spectral-prior-guided diffusion framework tailored for robust spectral reconstruction. Specifically, we design a Masked Conditional Diffusion backbone integrated with a dual stochastic masking strategy, empowering the model to recover complete spectral information from arbitrary band subsets. Subsequently, to ensure radiometric fidelity, a Physics-Guided Sampling mechanism is proposed, leveraging gradients from a differentiable physical model to explicitly steer the denoising trajectory toward the manifold of physically plausible solutions. Furthermore, a Multi-Scale Physical Loss is formulated to enforce rigorous constraints across pixel, region, and global levels in a joint manner. Extensive experiments confirm the effectiveness of AnyBand-Diff in generating reliable imagery and achieving accurate spectral reconstruction, contributing to the advancement of physics-aware generative methods for Earth observation.",
+      "abstractSource": "arXiv metadata (CC0)",
+      "metadataSource": "https://arxiv.org/abs/2605.14341",
+      "venueSource": "https://icml.cc/virtual/2026/poster/60827",
+      "authorSource": "https://arxiv.org/abs/2605.14341",
+      "identityUrls": [
+        "https://icml.cc/virtual/2026/poster/60827",
+        "https://arxiv.org/abs/2605.14341",
+        "https://www.alphaxiv.org/abs/2605.14341"
+      ],
+      "verifiedAt": "2026-12-06",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2605.14341",
+      "alphaXivVerifiedAt": "2026-12-06",
+      "conferenceTrack": "Official conference downloads; individual track requires review"
+    },
+    "arxiv-2409.00255": {
+      "title": "MAPWise: Evaluating Vision-Language Models for Advanced Map Queries",
+      "arxiv": "2409.00255",
+      "arxivVersion": 1,
+      "year": 2025,
+      "venue": "NAACL",
+      "authors": [
+        "Srija Mukhopadhyay",
+        "Abhishek Rajgaria",
+        "Prerana Khatiwada",
+        "Manish Shrivastava",
+        "Dan Roth",
+        "Vivek Gupta"
+      ],
+      "published": "2024-08-30T20:57:34Z",
+      "publicationDate": "2025",
+      "doi": "",
+      "abstract": "Vision-language models (VLMs) excel at tasks requiring joint understanding of visual and linguistic information. A particularly promising yet under-explored application for these models lies in answering questions based on various kinds of maps. This study investigates the efficacy of VLMs in answering questions based on choropleth maps, which are widely used for data analysis and representation. To facilitate and encourage research in this area, we introduce a novel map-based question-answering benchmark, consisting of maps from three geographical regions (United States, India, China), each containing 1000 questions. Our benchmark incorporates 43 diverse question templates, requiring nuanced understanding of relative spatial relationships, intricate map features, and complex reasoning. It also includes maps with discrete and continuous values, encompassing variations in color-mapping, category ordering, and stylistic patterns, enabling comprehensive analysis. We evaluate the performance of multiple VLMs on this benchmark, highlighting gaps in their abilities and providing insights for improving such models.",
+      "abstractSource": "arXiv metadata (CC0)",
+      "metadataSource": "https://arxiv.org/abs/2409.00255",
+      "venueSource": "https://aclanthology.org/2025.naacl-long.473/",
+      "authorSource": "https://aclanthology.org/2025.naacl-long.473/",
+      "identityUrls": [
+        "https://aclanthology.org/2025.naacl-long.473/",
+        "https://arxiv.org/abs/2409.00255",
+        "https://www.alphaxiv.org/abs/2409.00255"
+      ],
+      "verifiedAt": "2026-12-06",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2409.00255",
+      "alphaXivVerifiedAt": "2026-12-06",
+      "conferenceTrack": "Main conference",
+      "authorVersionProvenance": {
+        "conferenceAuthors": [
+          "Srija Mukhopadhyay",
+          "Abhishek Rajgaria",
+          "Prerana Khatiwada",
+          "Manish Shrivastava",
+          "Dan Roth",
+          "Vivek Gupta"
+        ],
+        "conferenceSource": "https://aclanthology.org/2025.naacl-long.473/",
+        "arxivAuthors": [
+          "Srija Mukhopadhyay",
+          "Abhishek Rajgaria",
+          "Prerana Khatiwada",
+          "Vivek Gupta",
+          "Dan Roth"
+        ],
+        "arxivSource": "http://arxiv.org/abs/2409.00255v1",
+        "note": "Formal conference bibliography retained; arXiv version differences remain explicit."
+      }
+    },
+    "arxiv-2503.06157": {
+      "title": "UrbanVideo-Bench: Benchmarking Vision-Language Models on Embodied Intelligence with Video Data in Urban Spaces",
+      "arxiv": "2503.06157",
+      "arxivVersion": 1,
+      "year": 2025,
+      "venue": "ACL",
+      "authors": [
+        "Baining Zhao",
+        "Jianjie Fang",
+        "Zichao Dai",
+        "Ziyou Wang",
+        "Jirong Zha",
+        "Weichen Zhang",
+        "Chen Gao",
+        "Yue Wang",
+        "Jinqiang Cui",
+        "Xinlei Chen",
+        "Yong Li"
+      ],
+      "published": "2025-03-08T10:47:05Z",
+      "publicationDate": "2025",
+      "doi": "10.18653/v1/2025.acl-long.1558",
+      "abstract": "Large multimodal models exhibit remarkable intelligence, yet their embodied cognitive abilities during motion in open-ended urban 3D space remain to be explored. We introduce a benchmark to evaluate whether video-large language models (Video-LLMs) can naturally process continuous first-person visual observations like humans, enabling recall, perception, reasoning, and navigation. We have manually control drones to collect 3D embodied motion video data from real-world cities and simulated environments, resulting in 1.5k video clips. Then we design a pipeline to generate 5.2k multiple-choice questions. Evaluations of 17 widely-used Video-LLMs reveal current limitations in urban embodied cognition. Correlation analysis provides insight into the relationships between different tasks, showing that causal reasoning has a strong correlation with recall, perception, and navigation, while the abilities for counterfactual and associative reasoning exhibit lower correlation with other tasks. We also validate the potential for Sim-to-Real transfer in urban embodiment through fine-tuning.",
+      "abstractSource": "arXiv metadata (CC0)",
+      "metadataSource": "https://arxiv.org/abs/2503.06157",
+      "venueSource": "https://aclanthology.org/2025.acl-long.1558/",
+      "authorSource": "https://aclanthology.org/2025.acl-long.1558/",
+      "identityUrls": [
+        "https://aclanthology.org/2025.acl-long.1558/",
+        "https://arxiv.org/abs/2503.06157",
+        "https://www.alphaxiv.org/abs/2503.06157"
+      ],
+      "verifiedAt": "2026-12-06",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2503.06157",
+      "alphaXivVerifiedAt": "2026-12-06",
+      "conferenceTrack": "Main conference"
+    },
+    "arxiv-2505.05622": {
+      "title": "CityNavAgent: Aerial Vision-and-Language Navigation with Hierarchical Semantic Planning and Global Memory",
+      "arxiv": "2505.05622",
+      "arxivVersion": 1,
+      "year": 2025,
+      "venue": "ACL",
+      "authors": [
+        "Weichen Zhang",
+        "Chen Gao",
+        "Shiquan Yu",
+        "Ruiying Peng",
+        "Baining Zhao",
+        "Qian Zhang",
+        "Jinqiang Cui",
+        "Xinlei Chen",
+        "Yong Li"
+      ],
+      "published": "2025-05-08T20:01:35Z",
+      "publicationDate": "2025",
+      "doi": "10.18653/v1/2025.acl-long.1511",
+      "abstract": "Aerial vision-and-language navigation (VLN), requiring drones to interpret natural language instructions and navigate complex urban environments, emerges as a critical embodied AI challenge that bridges human-robot interaction, 3D spatial reasoning, and real-world deployment. Although existing ground VLN agents achieved notable results in indoor and outdoor settings, they struggle in aerial VLN due to the absence of predefined navigation graphs and the exponentially expanding action space in long-horizon exploration. In this work, we propose \\textbf{CityNavAgent}, a large language model (LLM)-empowered agent that significantly reduces the navigation complexity for urban aerial VLN. Specifically, we design a hierarchical semantic planning module (HSPM) that decomposes the long-horizon task into sub-goals with different semantic levels. The agent reaches the target progressively by achieving sub-goals with different capacities of the LLM. Additionally, a global memory module storing historical trajectories into a topological graph is developed to simplify navigation for visited targets. Extensive benchmark experiments show that our method achieves state-of-the-art performance with significant improvement. Further experiments demonstrate the effectiveness of different modules of CityNavAgent for aerial VLN in continuous city environments. The code is available at \\href{https://github.com/VinceOuti/CityNavAgent}{link}.",
+      "abstractSource": "arXiv metadata (CC0)",
+      "metadataSource": "https://arxiv.org/abs/2505.05622",
+      "venueSource": "https://aclanthology.org/2025.acl-long.1511/",
+      "authorSource": "https://aclanthology.org/2025.acl-long.1511/",
+      "identityUrls": [
+        "https://aclanthology.org/2025.acl-long.1511/",
+        "https://arxiv.org/abs/2505.05622",
+        "https://www.alphaxiv.org/abs/2505.05622"
+      ],
+      "verifiedAt": "2026-12-06",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2505.05622",
+      "alphaXivVerifiedAt": "2026-12-06",
+      "conferenceTrack": "Main conference"
+    },
+    "arxiv-2403.16831": {
+      "title": "UrbanVLP: Multi-Granularity Vision-Language Pretraining for Urban Socioeconomic Indicator Prediction",
+      "arxiv": "2403.16831",
+      "arxivVersion": 3,
+      "year": 2025,
+      "venue": "AAAI",
+      "authors": [
+        "Xixuan Hao",
+        "Wei Chen",
+        "Yibo Yan",
+        "Siru Zhong",
+        "Kun Wang",
+        "Qingsong Wen",
+        "Yuxuan Liang"
+      ],
+      "published": "2024-03-25T14:57:18Z",
+      "publicationDate": "2025/04/11",
+      "doi": "10.1609/aaai.v39i27.35024",
+      "abstract": "Urban socioeconomic indicator prediction aims to infer various metrics related to sustainable development in diverse urban landscapes using data-driven methods. However, prevalent pretrained models, particularly those reliant on satellite imagery, face dual challenges. Firstly, concentrating solely on macro-level patterns from satellite data may introduce bias, lacking nuanced details at micro levels, such as architectural details at a place. Secondly, the text generated by the precursor work UrbanCLIP, which fully utilizes the extensive knowledge of LLMs, frequently exhibits issues such as hallucination and homogenization, resulting in a lack of reliable quality. In response to these issues, we devise a novel framework entitled UrbanVLP based on Vision-Language Pretraining. Our UrbanVLP seamlessly integrates multi-granularity information from both macro (satellite) and micro (street-view) levels, overcoming the limitations of prior pretrained models. Moreover, it introduces automatic text generation and calibration, providing a robust guarantee for producing high-quality text descriptions of urban imagery. Rigorous experiments conducted across six socioeconomic indicator prediction tasks underscore its superior performance.",
+      "abstractSource": "arXiv metadata (CC0)",
+      "metadataSource": "https://arxiv.org/abs/2403.16831",
+      "venueSource": "https://ojs.aaai.org/index.php/AAAI/article/view/35024",
+      "authorSource": "https://ojs.aaai.org/index.php/AAAI/article/view/35024",
+      "identityUrls": [
+        "https://ojs.aaai.org/index.php/AAAI/article/view/35024",
+        "https://arxiv.org/abs/2403.16831",
+        "https://www.alphaxiv.org/abs/2403.16831"
+      ],
+      "verifiedAt": "2026-12-06",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2403.16831",
+      "alphaXivVerifiedAt": "2026-12-06",
+      "conferenceTrack": "AAAI Technical Track on AI for Social Impact Track"
+    },
+    "arxiv-2412.12798": {
+      "title": "ZoRI: Towards Discriminative Zero-Shot Remote Sensing Instance Segmentation",
+      "arxiv": "2412.12798",
+      "arxivVersion": 1,
+      "year": 2025,
+      "venue": "AAAI",
+      "authors": [
+        "Shiqi Huang",
+        "Shuting He",
+        "Bihan Wen"
+      ],
+      "published": "2024-12-17T11:00:56Z",
+      "publicationDate": "2025/04/11",
+      "doi": "10.1609/aaai.v39i4.32388",
+      "abstract": "Instance segmentation algorithms in remote sensing are typically based on conventional methods, limiting their application to seen scenarios and closed-set predictions. In this work, we propose a novel task called zero-shot remote sensing instance segmentation, aimed at identifying aerial objects that are absent from training data. Challenges arise when classifying aerial categories with high inter-class similarity and intra-class variance. Besides, the domain gap between vision-language models' pretraining datasets and remote sensing datasets hinders the zero-shot capabilities of the pretrained model when it is directly applied to remote sensing images. To address these challenges, we propose a $\\textbf{Z}$ero-Sh$\\textbf{o}$t $\\textbf{R}$emote Sensing $\\textbf{I}$nstance Segmentation framework, dubbed $\\textbf{ZoRI}$. Our approach features a discrimination-enhanced classifier that uses refined textual embeddings to increase the awareness of class disparities. Instead of direct fine-tuning, we propose a knowledge-maintained adaptation strategy that decouples semantic-related information to preserve the pretrained vision-language alignment while adjusting features to capture remote sensing domain-specific visual cues. Additionally, we introduce a prior-injected prediction with cache bank of aerial visual prototypes to supplement the semantic richness of text embeddings and seamlessly integrate aerial representations, adapting to the remote sensing domain. We establish new experimental protocols and benchmarks, and extensive experiments convincingly demonstrate that ZoRI achieves the state-of-art performance on the zero-shot remote sensing instance segmentation task. Our code is available at https://github.com/HuangShiqi128/ZoRI.",
+      "abstractSource": "arXiv metadata (CC0)",
+      "metadataSource": "https://arxiv.org/abs/2412.12798",
+      "venueSource": "https://ojs.aaai.org/index.php/AAAI/article/view/32388",
+      "authorSource": "https://ojs.aaai.org/index.php/AAAI/article/view/32388",
+      "identityUrls": [
+        "https://ojs.aaai.org/index.php/AAAI/article/view/32388",
+        "https://arxiv.org/abs/2412.12798",
+        "https://www.alphaxiv.org/abs/2412.12798"
+      ],
+      "verifiedAt": "2026-12-06",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2412.12798",
+      "alphaXivVerifiedAt": "2026-12-06",
+      "conferenceTrack": "AAAI Technical Track on Computer Vision III"
+    },
+    "arxiv-2402.18233": {
+      "title": "Zero-Shot Aerial Object Detection with Visual Description Regularization",
+      "arxiv": "2402.18233",
+      "arxivVersion": 2,
+      "year": 2024,
+      "venue": "AAAI",
+      "authors": [
+        "Zhengqing Zang",
+        "Chenyu Lin",
+        "Chenwei Tang",
+        "Tao Wang",
+        "Jiancheng Lv"
+      ],
+      "published": "2024-02-28T10:58:01Z",
+      "publicationDate": "2024/03/24",
+      "doi": "10.1609/aaai.v38i7.28518",
+      "abstract": "Existing object detection models are mainly trained on large-scale labeled datasets. However, annotating data for novel aerial object classes is expensive since it is time-consuming and may require expert knowledge. Thus, it is desirable to study label-efficient object detection methods on aerial images. In this work, we propose a zero-shot method for aerial object detection named visual Description Regularization, or DescReg. Concretely, we identify the weak semantic-visual correlation of the aerial objects and aim to address the challenge with prior descriptions of their visual appearance. Instead of directly encoding the descriptions into class embedding space which suffers from the representation gap problem, we propose to infuse the prior inter-class visual similarity conveyed in the descriptions into the embedding learning. The infusion process is accomplished with a newly designed similarity-aware triplet loss which incorporates structured regularization on the representation space. We conduct extensive experiments with three challenging aerial object detection datasets, including DIOR, xView, and DOTA. The results demonstrate that DescReg significantly outperforms the state-of-the-art ZSD methods with complex projection designs and generative frameworks, e.g., DescReg outperforms best reported ZSD method on DIOR by 4.5 mAP on unseen classes and 8.1 in HM. We further show the generalizability of DescReg by integrating it into generative ZSD methods as well as varying the detection architecture.",
+      "abstractSource": "arXiv metadata (CC0)",
+      "metadataSource": "https://arxiv.org/abs/2402.18233",
+      "venueSource": "https://ojs.aaai.org/index.php/AAAI/article/view/28518",
+      "authorSource": "https://ojs.aaai.org/index.php/AAAI/article/view/28518",
+      "identityUrls": [
+        "https://ojs.aaai.org/index.php/AAAI/article/view/28518",
+        "https://arxiv.org/abs/2402.18233",
+        "https://www.alphaxiv.org/abs/2402.18233"
+      ],
+      "verifiedAt": "2026-12-06",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2402.18233",
+      "alphaXivVerifiedAt": "2026-12-06",
+      "conferenceTrack": "AAAI Technical Track on Computer Vision VI"
+    },
+    "arxiv-2308.06735": {
+      "title": "AerialVLN: Vision-and-Language Navigation for UAVs",
+      "arxiv": "2308.06735",
+      "arxivVersion": 1,
+      "year": 2023,
+      "venue": "ICCV",
+      "authors": [
+        "Shubo Liu",
+        "Hongsheng Zhang",
+        "Yuankai Qi",
+        "Peng Wang",
+        "Yanning Zhang",
+        "Qi Wu"
+      ],
+      "published": "2023-08-13T09:55:04Z",
+      "publicationDate": "2023",
+      "doi": "",
+      "abstract": "Recently emerged Vision-and-Language Navigation (VLN) tasks have drawn significant attention in both computer vision and natural language processing communities. Existing VLN tasks are built for agents that navigate on the ground, either indoors or outdoors. However, many tasks require intelligent agents to carry out in the sky, such as UAV-based goods delivery, traffic/security patrol, and scenery tour, to name a few. Navigating in the sky is more complicated than on the ground because agents need to consider the flying height and more complex spatial relationship reasoning. To fill this gap and facilitate research in this field, we propose a new task named AerialVLN, which is UAV-based and towards outdoor environments. We develop a 3D simulator rendered by near-realistic pictures of 25 city-level scenarios. Our simulator supports continuous navigation, environment extension and configuration. We also proposed an extended baseline model based on the widely-used cross-modal-alignment (CMA) navigation methods. We find that there is still a significant gap between the baseline model and human performance, which suggests AerialVLN is a new challenging task. Dataset and code is available at https://github.com/AirVLN/AirVLN.",
+      "abstractSource": "arXiv metadata (CC0)",
+      "metadataSource": "https://arxiv.org/abs/2308.06735",
+      "venueSource": "https://openaccess.thecvf.com/content/ICCV2023/html/Liu_AerialVLN_Vision-and-Language_Navigation_for_UAVs_ICCV_2023_paper.html",
+      "authorSource": "https://openaccess.thecvf.com/content/ICCV2023/html/Liu_AerialVLN_Vision-and-Language_Navigation_for_UAVs_ICCV_2023_paper.html",
+      "identityUrls": [
+        "https://openaccess.thecvf.com/content/ICCV2023/html/Liu_AerialVLN_Vision-and-Language_Navigation_for_UAVs_ICCV_2023_paper.html",
+        "https://arxiv.org/abs/2308.06735",
+        "https://www.alphaxiv.org/abs/2308.06735"
+      ],
+      "verifiedAt": "2026-12-06",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2308.06735",
+      "alphaXivVerifiedAt": "2026-12-06",
+      "authorVersionProvenance": {
+        "conferenceAuthors": [
+          "Shubo Liu",
+          "Hongsheng Zhang",
+          "Yuankai Qi",
+          "Peng Wang",
+          "Yanning Zhang",
+          "Qi Wu"
+        ],
+        "conferenceSource": "https://openaccess.thecvf.com/content/ICCV2023/html/Liu_AerialVLN_Vision-and-Language_Navigation_for_UAVs_ICCV_2023_paper.html",
+        "arxivAuthors": [
+          "Shubo Liu",
+          "Hongsheng Zhang",
+          "Yuankai Qi",
+          "Peng Wang",
+          "Yaning Zhang",
+          "Qi Wu"
+        ],
+        "arxivSource": "http://arxiv.org/abs/2308.06735v1",
+        "note": "Formal conference bibliography retained; arXiv version differences remain explicit."
+      }
+    },
+    "arxiv-2502.03498": {
+      "title": "Controllable Satellite-to-Street-View Synthesis with Precise Pose Alignment and Zero-Shot Environmental Control",
+      "arxiv": "2502.03498",
+      "arxivVersion": 3,
+      "year": 2025,
+      "venue": "ICLR",
+      "authors": [
+        "Xianghui Ze",
+        "Zhenbo Song",
+        "Qiwei Wang",
+        "Jianfeng Lu",
+        "Yujiao Shi"
+      ],
+      "published": "2025-02-05T09:06:39Z",
+      "publicationDate": "2025",
+      "doi": "",
+      "abstract": "Generating street-view images from satellite imagery is a challenging task, particularly in maintaining accurate pose alignment and incorporating diverse environmental conditions. While diffusion models have shown promise in generative tasks, their ability to maintain strict pose alignment throughout the diffusion process is limited. In this paper, we propose a novel Iterative Homography Adjustment (IHA) scheme applied during the denoising process, which effectively addresses pose misalignment and ensures spatial consistency in the generated street-view images. Additionally, currently, available datasets for satellite-to-street-view generation are limited in their diversity of illumination and weather conditions, thereby restricting the generalizability of the generated outputs. To mitigate this, we introduce a text-guided illumination and weather-controlled sampling strategy that enables fine-grained control over the environmental factors. Extensive quantitative and qualitative evaluations demonstrate that our approach significantly improves pose accuracy and enhances the diversity and realism of generated street-view images, setting a new benchmark for satellite-to-street-view generation tasks.",
+      "abstractSource": "arXiv metadata (CC0)",
+      "metadataSource": "https://arxiv.org/abs/2502.03498",
+      "venueSource": "https://iclr.cc/virtual/2025/poster/28891",
+      "authorSource": "https://arxiv.org/abs/2502.03498",
+      "identityUrls": [
+        "https://iclr.cc/virtual/2025/poster/28891",
+        "https://arxiv.org/abs/2502.03498",
+        "https://www.alphaxiv.org/abs/2502.03498"
+      ],
+      "verifiedAt": "2026-12-06",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2502.03498",
+      "alphaXivVerifiedAt": "2026-12-06",
+      "conferenceTrack": "Main conference"
+    },
+    "arxiv-2405.20348": {
+      "title": "Personalized Adapter for Large Meteorology Model on Devices: Towards Weather Foundation Models",
+      "arxiv": "2405.20348",
+      "arxivVersion": 1,
+      "year": 2024,
+      "venue": "NeurIPS",
+      "authors": [
+        "Shengchao Chen",
+        "Guodong Long",
+        "Jing Jiang",
+        "Chengqi Zhang"
+      ],
+      "published": "2024-05-24T15:25:09Z",
+      "publicationDate": "2024",
+      "doi": "",
+      "abstract": "This paper demonstrates that pre-trained language models (PLMs) are strong foundation models for on-device meteorological variables modeling. We present LM-Weather, a generic approach to taming PLMs, that have learned massive sequential knowledge from the universe of natural language databases, to acquire an immediate capability to obtain highly customized models for heterogeneous meteorological data on devices while keeping high efficiency. Concretely, we introduce a lightweight personalized adapter into PLMs and endows it with weather pattern awareness. During communication between clients and the server, low-rank-based transmission is performed to effectively fuse the global knowledge among devices while maintaining high communication efficiency and ensuring privacy. Experiments on real-wold dataset show that LM-Weather outperforms the state-of-the-art results by a large margin across various tasks (e.g., forecasting and imputation at different scales). We provide extensive and in-depth analyses experiments, which verify that LM-Weather can (1) indeed leverage sequential knowledge from natural language to accurately handle meteorological sequence, (2) allows each devices obtain highly customized models under significant heterogeneity, and (3) generalize under data-limited and out-of-distribution (OOD) scenarios.",
+      "abstractSource": "arXiv metadata (CC0)",
+      "metadataSource": "https://arxiv.org/abs/2405.20348",
+      "venueSource": "https://proceedings.neurips.cc/paper_files/paper/2024/hash/9a2b834905136e2b67136df3183a9032-Abstract-Conference.html",
+      "authorSource": "https://proceedings.neurips.cc/paper_files/paper/2024/hash/9a2b834905136e2b67136df3183a9032-Abstract-Conference.html",
+      "identityUrls": [
+        "https://proceedings.neurips.cc/paper_files/paper/2024/hash/9a2b834905136e2b67136df3183a9032-Abstract-Conference.html",
+        "https://arxiv.org/abs/2405.20348",
+        "https://www.alphaxiv.org/abs/2405.20348"
+      ],
+      "verifiedAt": "2026-12-06",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2405.20348",
+      "alphaXivVerifiedAt": "2026-12-06",
+      "conferenceTrack": "Main conference"
+    },
+    "arxiv-2301.09152": {
+      "title": "Prompt Federated Learning for Weather Forecasting: Toward Foundation Models on Meteorological Data",
+      "arxiv": "2301.09152",
+      "arxivVersion": 2,
+      "year": 2023,
+      "venue": "IJCAI",
+      "authors": [
+        "Shengchao Chen",
+        "Guodong Long",
+        "Tao Shen",
+        "Jing Jiang"
+      ],
+      "published": "2023-01-22T16:47:05Z",
+      "publicationDate": "2023",
+      "doi": "",
+      "abstract": "To tackle the global climate challenge, it urgently needs to develop a collaborative platform for comprehensive weather forecasting on large-scale meteorological data. Despite urgency, heterogeneous meteorological sensors across countries and regions, inevitably causing multivariate heterogeneity and data exposure, become the main barrier. This paper develops a foundation model across regions capable of understanding complex meteorological data and providing weather forecasting. To relieve the data exposure concern across regions, a novel federated learning approach has been proposed to collaboratively learn a brand-new spatio-temporal Transformer-based foundation model across participants with heterogeneous meteorological data. Moreover, a novel prompt learning mechanism has been adopted to satisfy low-resourced sensors' communication and computational constraints. The effectiveness of the proposed method has been demonstrated on classical weather forecasting tasks using three meteorological datasets with multivariate time series.",
+      "abstractSource": "arXiv metadata (CC0)",
+      "metadataSource": "https://arxiv.org/abs/2301.09152",
+      "venueSource": "https://ijcai.org/proceedings/2023/393",
+      "authorSource": "https://ijcai.org/proceedings/2023/393",
+      "identityUrls": [
+        "https://ijcai.org/proceedings/2023/393",
+        "https://arxiv.org/abs/2301.09152",
+        "https://www.alphaxiv.org/abs/2301.09152"
+      ],
+      "verifiedAt": "2026-12-06",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2301.09152",
+      "alphaXivVerifiedAt": "2026-12-06",
+      "conferenceTrack": "Proceedings; individual track requires review"
+    },
+    "arxiv-2204.01807": {
+      "title": "Revisiting Near/Remote Sensing With Geospatial Attention",
+      "arxiv": "2204.01807",
+      "arxivVersion": 1,
+      "year": 2022,
+      "venue": "CVPR",
+      "authors": [
+        "Scott Workman",
+        "M. Usman Rafique",
+        "Hunter Blanton",
+        "Nathan Jacobs"
+      ],
+      "published": "2022-04-04T19:19:50Z",
+      "publicationDate": "2022",
+      "doi": "",
+      "abstract": "This work addresses the task of overhead image segmentation when auxiliary ground-level images are available. Recent work has shown that performing joint inference over these two modalities, often called near/remote sensing, can yield significant accuracy improvements. Extending this line of work, we introduce the concept of geospatial attention, a geometry-aware attention mechanism that explicitly considers the geospatial relationship between the pixels in a ground-level image and a geographic location. We propose an approach for computing geospatial attention that incorporates geometric features and the appearance of the overhead and ground-level imagery. We introduce a novel architecture for near/remote sensing that is based on geospatial attention and demonstrate its use for five segmentation tasks. The results demonstrate that our method significantly outperforms the previous state-of-the-art methods.",
+      "abstractSource": "arXiv metadata (CC0)",
+      "metadataSource": "https://arxiv.org/abs/2204.01807",
+      "venueSource": "https://openaccess.thecvf.com/content/CVPR2022/html/Workman_Revisiting_NearRemote_Sensing_With_Geospatial_Attention_CVPR_2022_paper.html",
+      "authorSource": "https://openaccess.thecvf.com/content/CVPR2022/html/Workman_Revisiting_NearRemote_Sensing_With_Geospatial_Attention_CVPR_2022_paper.html",
+      "identityUrls": [
+        "https://openaccess.thecvf.com/content/CVPR2022/html/Workman_Revisiting_NearRemote_Sensing_With_Geospatial_Attention_CVPR_2022_paper.html",
+        "https://arxiv.org/abs/2204.01807",
+        "https://www.alphaxiv.org/abs/2204.01807"
+      ],
+      "verifiedAt": "2026-12-06",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2204.01807",
+      "alphaXivVerifiedAt": "2026-12-06"
+    },
+    "paper-04d32024d9279c": {
+      "title": "TopDiG: Class-Agnostic Topological Directional Graph Extraction From Remote Sensing Images",
+      "year": 2023,
+      "venue": "CVPR",
+      "authors": [
+        "Bingnan Yang",
+        "Mi Zhang",
+        "Zhan Zhang",
+        "Zhili Zhang",
+        "Xiangyun Hu"
+      ],
+      "published": "",
+      "publicationDate": "2023",
+      "doi": "",
+      "abstract": "Rapid development in automatic vector extraction from remote sensing images has been witnessed in recent years. However, the vast majority of existing works concentrate on a specific target, fragile to category variety, and hardly achieve stable performance crossing different categories. In this work, we propose an innovative class-agnostic model, namely TopDiG, to directly extract topological directional graphs from remote sensing images and solve these issues. Firstly, TopDiG employs a topology-concentrated node detector (TCND) to detect nodes and obtain compact perception of topological components. Secondly, we propose a dynamic graph supervision (DGS) strategy to dynamically generate adjacency graph labels from unordered nodes. Finally, the directional graph (DiG) generator module is designed to construct topological directional graphs from predicted nodes. Experiments on the Inria, CrowdAI, GID, GF2 and Massachusetts datasets empirically demonstrate that TopDiG is class-agnostic and achieves competitive performance on all datasets.",
+      "abstractSource": "CVPR official proceedings abstract",
+      "metadataSource": "https://openaccess.thecvf.com/content/CVPR2023/html/Yang_TopDiG_Class-Agnostic_Topological_Directional_Graph_Extraction_From_Remote_Sensing_Images_CVPR_2023_paper.html",
+      "venueSource": "https://openaccess.thecvf.com/content/CVPR2023/html/Yang_TopDiG_Class-Agnostic_Topological_Directional_Graph_Extraction_From_Remote_Sensing_Images_CVPR_2023_paper.html",
+      "authorSource": "https://openaccess.thecvf.com/content/CVPR2023/html/Yang_TopDiG_Class-Agnostic_Topological_Directional_Graph_Extraction_From_Remote_Sensing_Images_CVPR_2023_paper.html",
+      "guideSource": "https://openaccess.thecvf.com/content/CVPR2023/html/Yang_TopDiG_Class-Agnostic_Topological_Directional_Graph_Extraction_From_Remote_Sensing_Images_CVPR_2023_paper.html",
+      "identityUrls": [
+        "https://openaccess.thecvf.com/content/CVPR2023/html/Yang_TopDiG_Class-Agnostic_Topological_Directional_Graph_Extraction_From_Remote_Sensing_Images_CVPR_2023_paper.html"
+      ],
+      "verifiedAt": "2026-12-06"
+    },
+    "paper-07a1655bac222b": {
+      "title": "Learning Representations of Satellite Images From Metadata Supervision",
+      "year": 2024,
+      "venue": "ECCV",
+      "authors": [
+        "Jules Bourcier",
+        "Gohar Dashyan",
+        "Karteek Alahari",
+        "Jocelyn Chanussot"
+      ],
+      "published": "",
+      "publicationDate": "2024",
+      "doi": "",
+      "abstract": "Self-supervised learning is increasingly applied to Earth observation problems that leverage satellite and other remotely sensed data. Within satellite imagery, metadata such as time and location often hold significant semantic information that improves scene understanding. In this paper, we introduce Satellite Metadata-Image Pretraining (SatMIP), a new approach for harnessing metadata in the pretraining phase through a flexible and unified multimodal learning objective. SatMIP represents metadata as textual captions and aligns images with metadata in a shared embedding space by solving a metadata-image contrastive task. Our model learns a non-trivial image representation that can effectively handle recognition tasks. We further enhance this model by combining image self-supervision and metadata supervision, introducing SatMIPS. As a result, SatMIPS improves over its image-image pretraining baseline, SimCLR, and accelerates convergence. Comparison against four recent contrastive and masked autoencoding-based methods for remote sensing also highlight the efficacy of our approach. Furthermore, our framework enables multimodal classification with metadata to improve the performance of visual features, and yields more robust hierarchical pretraining. Code and pretrained models will be made available at: https://github.com/preligens-lab/satmip.",
+      "abstractSource": "ECCV official proceedings abstract",
+      "metadataSource": "https://www.ecva.net/papers/eccv_2024/papers_ECCV/html/3849_ECCV_2024_paper.php",
+      "venueSource": "https://www.ecva.net/papers/eccv_2024/papers_ECCV/html/3849_ECCV_2024_paper.php",
+      "authorSource": "https://www.ecva.net/papers/eccv_2024/papers_ECCV/html/3849_ECCV_2024_paper.php",
+      "guideSource": "https://www.ecva.net/papers/eccv_2024/papers_ECCV/html/3849_ECCV_2024_paper.php",
+      "identityUrls": [
+        "https://www.ecva.net/papers/eccv_2024/papers_ECCV/html/3849_ECCV_2024_paper.php"
+      ],
+      "verifiedAt": "2026-12-06"
+    },
+    "paper-c8306ad0fabf94": {
+      "title": "Parameter Efficient Self-Supervised Geospatial Domain Adaptation",
+      "year": 2024,
+      "venue": "CVPR",
+      "authors": [
+        "Linus Scheibenreif",
+        "Michael Mommert",
+        "Damian Borth"
+      ],
+      "published": "",
+      "publicationDate": "2024",
+      "doi": "",
+      "abstract": "This paper introduces scaled low-rank adapters and masked-autoencoding-based continual pretraining to adapt existing visual foundation models to target remote-sensing domains. Experiments with MAE, SatMAE and Scale-MAE span optical, multispectral and SAR tasks, comparing linear evaluation, adapter tuning, few-shot learning and full fine-tuning.",
+      "abstractSource": "Editorial summary based on official full text",
+      "metadataSource": "https://openaccess.thecvf.com/content/CVPR2024/html/Scheibenreif_Parameter_Efficient_Self-Supervised_Geospatial_Domain_Adaptation_CVPR_2024_paper.html",
+      "venueSource": "https://openaccess.thecvf.com/content/CVPR2024/html/Scheibenreif_Parameter_Efficient_Self-Supervised_Geospatial_Domain_Adaptation_CVPR_2024_paper.html",
+      "authorSource": "https://openaccess.thecvf.com/content/CVPR2024/html/Scheibenreif_Parameter_Efficient_Self-Supervised_Geospatial_Domain_Adaptation_CVPR_2024_paper.html",
+      "guideSource": "https://openaccess.thecvf.com/content/CVPR2024/html/Scheibenreif_Parameter_Efficient_Self-Supervised_Geospatial_Domain_Adaptation_CVPR_2024_paper.html",
+      "identityUrls": [
+        "https://openaccess.thecvf.com/content/CVPR2024/html/Scheibenreif_Parameter_Efficient_Self-Supervised_Geospatial_Domain_Adaptation_CVPR_2024_paper.html"
+      ],
+      "verifiedAt": "2026-12-06"
     }
   }
 }
