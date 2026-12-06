@@ -1,6 +1,8 @@
 
 ![title](https://github.com/user-attachments/assets/b9705d1b-9f2d-49a5-bb93-04e47dc5c449)
 
+**🌐 [Website · 在线浏览论文库 →](https://earth-insights.github.io/Advanced-Earth-Observation/)**
+
 ### 🔥Our goal is to highlight pioneering research and illuminate future directions in Earth observation.🔥
 ### ✨We are looking for partners to build this exciting project together !!!✨
 
@@ -9,8 +11,6 @@
 We prioritize research that directly advances remote sensing and Earth observation through agents, large language and vision-language models, open-world/open-vocabulary learning, foundation models, reusable embeddings, and related generative methods. Broad benchmarks, enabling datasets, surveys, and studies of generalization are included; routine applications of an existing model are selected sparingly.
 
 ## Research Atlas
-
-**[Browse the interactive research library →](https://earth-insights.github.io/Advanced-Earth-Observation/)**
 
 Explore the collection through 20 research themes, full-text search, year and code filters, and an optional reading list stored in your browser. Every paper has a permanent page, a sourced abstract or original research brief, independent AI reading notes in English and Chinese, and a copyable BibTeX citation. Papers appear from oldest to newest by default.
 
