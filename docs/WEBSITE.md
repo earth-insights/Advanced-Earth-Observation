@@ -144,6 +144,14 @@ pages after removing a paper; GitHub Actions always builds in a clean checkout.
   a generating paper tab open until it completes or reports an error; do not
   assume that the initial queued animation establishes a durable background
   job after navigation. Use small batches and respect rate-limit messages.
+  After a generation-frequency warning, pause all new generation submissions,
+  retry one paper after the cooldown, and extend the wait if the warning recurs.
+  Space subsequent individual requests rather than restarting a burst. Record
+  the actual warning, check time, and next retry time in the generation audit;
+  connection resets and a return to the missing screen are separate observations,
+  not proof of a frequency limit. A temporary retry task may continue the backlog
+  without changing the Wednesday/Saturday maintenance schedule; pause that task
+  only after the verified-identifier backlog is imported and deployed.
 - For an existing library, use
   `python scripts/import_alphaxiv.py --pending-only --recheck --apply --clean-cache`
   to check unfinished papers and merge complete bilingual results without
