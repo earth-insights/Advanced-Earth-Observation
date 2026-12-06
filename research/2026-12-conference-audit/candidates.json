@@ -3763,6 +3763,16 @@
           "paper": "https://openaccess.thecvf.com/content/CVPR2023/html/Ji_Multispectral_Video_Semantic_Segmentation_A_Benchmark_Dataset_and_Baseline_CVPR_2023_paper.html",
           "checkedAt": "2026-12-06T15:34:33+00:00",
           "basis": "title-screen"
+        },
+        {
+          "source": "Official main PDF bibliography",
+          "seed": "candidate-7f9b39349418ef3c",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://proceedings.neurips.cc/paper_files/paper/2024/file/78e839f96568985d18463044a064ea0f-Paper-Conference.pdf#page=11",
+          "checkedAt": "2026-12-06T23:16:03+00:00",
+          "edge": "pair-ca324373edb2b2cf40bbb4bb",
+          "basis": "Actual selected bibliography entry; separate identity/relevance review required."
         }
       ],
       "keywordGroups": [
@@ -22768,7 +22778,7 @@
       "track": "Main conference",
       "venue": "NeurIPS",
       "year": 2024,
-      "status": "needs-abstract-review",
+      "status": "published",
       "existingPaperId": null,
       "discoveredAt": "2026-12-06T15:39:00+00:00",
       "discoveries": [
@@ -22784,7 +22794,25 @@
       "keywordGroups": [
         "earth-observation"
       ],
-      "possibleExistingMatches": []
+      "possibleExistingMatches": [],
+      "paperId": "paper-7f9b39349418ef",
+      "review": {
+        "checkedAt": "2026-12-06T23:16:59+00:00",
+        "decision": "include",
+        "reason": "Cross-collaborative consistency and denoised temporal prototype memory improve label-efficient paired RGB/thermal UAV segmentation; new MVUAV video benchmark.",
+        "sources": [
+          "https://proceedings.neurips.cc/paper_files/paper/2024/hash/78e839f96568985d18463044a064ea0f-Abstract-Conference.html",
+          "https://proceedings.neurips.cc/paper_files/paper/2024/file/78e839f96568985d18463044a064ea0f-Paper-Conference.pdf"
+        ],
+        "basis": "Official full main-paper text, method figure, experimental tables and selected explicit bibliography references reviewed; independently attributed bilingual long-form guide.",
+        "memberships": [
+          {
+            "file": "video_perception.md",
+            "section": "Semi-Supervised Multispectral Video Segmentation"
+          }
+        ],
+        "paperSha256": "5cec3736bceea5072fb6006ba7607d4f0e4081dcd03126d76a61b80e40b4d5ed"
+      }
     },
     "candidate-d6f98597a97e290a": {
       "title": "Latent Functional Maps: a spectral framework for representation alignment",
@@ -39638,7 +39666,7 @@
       "track": "Proceedings; individual track requires review",
       "venue": "IJCAI",
       "year": 2023,
-      "status": "needs-abstract-review",
+      "status": "published",
       "existingPaperId": null,
       "discoveredAt": "2026-12-06T15:59:16+00:00",
       "discoveries": [
@@ -39654,7 +39682,25 @@
       "keywordGroups": [
         "earth-observation"
       ],
-      "possibleExistingMatches": []
+      "possibleExistingMatches": [],
+      "paperId": "paper-af29143cdc21fa",
+      "review": {
+        "checkedAt": "2026-12-06T23:16:59+00:00",
+        "decision": "include",
+        "reason": "Confidence-guided recurrent pseudo-interpolation and differentiable patch-specific ridge correction integrate imagery with sparse satellite height measurements.",
+        "sources": [
+          "https://ijcai.org/proceedings/2023/671",
+          "https://ijcai.org/proceedings/2023/0671.pdf"
+        ],
+        "basis": "Official full main-paper text, method figure, experimental tables and selected explicit bibliography references reviewed; independently attributed bilingual long-form guide.",
+        "memberships": [
+          {
+            "file": "3D.md",
+            "section": "Sparse-Observation Height Reconstruction"
+          }
+        ],
+        "paperSha256": "9890828de1e292ee6b11ccd698d84c1d728df56b42365b7cdb8aeab2f563893a"
+      }
     },
     "candidate-1e79dfd5cf0e16b3": {
       "title": "Time Series of Satellite Imagery Improve Deep Learning Estimates of Neighborhood-Level Poverty in Africa",
@@ -39662,7 +39708,7 @@
       "track": "Proceedings; individual track requires review",
       "venue": "IJCAI",
       "year": 2023,
-      "status": "needs-abstract-review",
+      "status": "published",
       "existingPaperId": null,
       "discoveredAt": "2026-12-06T15:59:16+00:00",
       "discoveries": [
@@ -39678,7 +39724,25 @@
       "keywordGroups": [
         "earth-observation"
       ],
-      "possibleExistingMatches": []
+      "possibleExistingMatches": [],
+      "paperId": "paper-1e79dfd5cf0e16",
+      "review": {
+        "checkedAt": "2026-12-06T23:16:59+00:00",
+        "decision": "include",
+        "reason": "Temporal EO representation with distinct area/country/time generalization protocols advances historical asset-wealth estimation; retrospective rather than causal forecasting.",
+        "sources": [
+          "https://ijcai.org/proceedings/2023/684",
+          "https://ijcai.org/proceedings/2023/0684.pdf"
+        ],
+        "basis": "Official full main-paper text, method figure, experimental tables and selected explicit bibliography references reviewed; independently attributed bilingual long-form guide.",
+        "memberships": [
+          {
+            "file": "earth_systems.md",
+            "section": "Spatiotemporal Socioeconomic Inference"
+          }
+        ],
+        "paperSha256": "38810064c34a0b07fb52096f73aee061849aaba30ac12bb3ac742c560254cbb1"
+      }
     },
     "candidate-1e96ac04b17f9d68": {
       "title": "Intensity-Valued Emotions Help Stance Detection of Climate Change Twitter Data",
@@ -40336,7 +40400,7 @@
       "track": "Proceedings; individual track requires review",
       "venue": "IJCAI",
       "year": 2024,
-      "status": "needs-abstract-review",
+      "status": "published",
       "existingPaperId": null,
       "discoveredAt": "2026-12-06T15:59:21+00:00",
       "discoveries": [
@@ -40352,7 +40416,25 @@
       "keywordGroups": [
         "earth-observation"
       ],
-      "possibleExistingMatches": []
+      "possibleExistingMatches": [],
+      "paperId": "paper-fb338ca0d5e76f",
+      "review": {
+        "checkedAt": "2026-12-06T23:16:59+00:00",
+        "decision": "include",
+        "reason": "Lake metadata and compact task embeddings generate small lake-specific water-quality models through a shared compressed hypernetwork.",
+        "sources": [
+          "https://ijcai.org/proceedings/2024/806",
+          "https://ijcai.org/proceedings/2024/0806.pdf"
+        ],
+        "basis": "Official full main-paper text, method figure, experimental tables and selected explicit bibliography references reviewed; independently attributed bilingual long-form guide.",
+        "memberships": [
+          {
+            "file": "earth_systems.md",
+            "section": "Metadata-Conditioned Environmental Modeling"
+          }
+        ],
+        "paperSha256": "25ae11162cfe9c9bf5d150c2f7ddf7a073ff36e8d4755e2cf06daa89901c4096"
+      }
     },
     "candidate-fb9fd1bf7b9e7266": {
       "title": "Enhancing Sustainable Urban Mobility Prediction with Telecom Data: A Spatio-Temporal Framework Approach",
@@ -94125,6 +94207,16 @@
           "paper": "https://ojs.aaai.org/index.php/AAAI/article/view/26675",
           "checkedAt": "2026-12-06T17:55:03.091Z",
           "basis": "Rendered title only. Scope, paper identity and individual track separately reviewed."
+        },
+        {
+          "source": "Official main PDF bibliography",
+          "seed": "candidate-af29143cdc21fa35",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://ijcai.org/proceedings/2023/0671.pdf#page=8",
+          "checkedAt": "2026-12-06T23:16:03+00:00",
+          "edge": "pair-3986791f232ef2baa7919c50",
+          "basis": "Actual selected bibliography entry; separate identity/relevance review required."
         }
       ],
       "keywordGroups": [
@@ -94196,6 +94288,16 @@
           "paper": "https://ojs.aaai.org/index.php/AAAI/article/view/26704",
           "checkedAt": "2026-12-06T17:55:03.091Z",
           "basis": "Rendered title only. Scope, paper identity and individual track separately reviewed."
+        },
+        {
+          "source": "Official main PDF bibliography",
+          "seed": "candidate-af29143cdc21fa35",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://ijcai.org/proceedings/2023/0671.pdf#page=9",
+          "checkedAt": "2026-12-06T23:16:03+00:00",
+          "edge": "pair-974a3eb951c57a5c01567d6d",
+          "basis": "Actual selected bibliography entry; separate identity/relevance review required."
         }
       ],
       "keywordGroups": [
@@ -109831,7 +109933,256 @@
       "keywordGroups": [
         "geographic-reasoning"
       ]
+    },
+    "candidate-66a7425455dee9d3": {
+      "title": "Cart: Caltech aerial rgb-thermal dataset in the wild",
+      "url": "https://arxiv.org/abs/2403.08997",
+      "venue": "Reference citation; venue unverified",
+      "year": 2024,
+      "status": "needs-abstract-review",
+      "existingPaperId": null,
+      "discoveredAt": "2026-12-06T23:16:03+00:00",
+      "discoveries": [
+        {
+          "source": "Official main PDF bibliography",
+          "seed": "candidate-7f9b39349418ef3c",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://proceedings.neurips.cc/paper_files/paper/2024/file/78e839f96568985d18463044a064ea0f-Paper-Conference.pdf#page=14",
+          "checkedAt": "2026-12-06T23:16:03+00:00",
+          "edge": "pair-1f36a5db053203a88434b4e8",
+          "basis": "Actual selected bibliography entry; separate identity/relevance review required."
+        }
+      ],
+      "keywordGroups": [
+        "earth-observation"
+      ]
+    },
+    "candidate-6000584370e318b8": {
+      "title": "Gloria-a globally representative hyperspectral in situ dataset for optical sensing of water quality",
+      "url": "https://ijcai.org/proceedings/2024/0806.pdf#page=8",
+      "venue": "Reference citation; venue unverified",
+      "year": 2023,
+      "status": "needs-abstract-review",
+      "existingPaperId": null,
+      "discoveredAt": "2026-12-06T23:16:03+00:00",
+      "discoveries": [
+        {
+          "source": "Official main PDF bibliography",
+          "seed": "candidate-fb338ca0d5e76f3f",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://ijcai.org/proceedings/2024/0806.pdf#page=8",
+          "checkedAt": "2026-12-06T23:16:03+00:00",
+          "edge": "pair-844389d0d924ce9592d3ff08",
+          "basis": "Actual selected bibliography entry; separate identity/relevance review required."
+        }
+      ],
+      "keywordGroups": [
+        "earth-observation"
+      ]
+    },
+    "candidate-5071989e0b50df9d": {
+      "title": "Global mapping reveals increase in lacustrine algal blooms over the past decade",
+      "url": "https://ijcai.org/proceedings/2024/0806.pdf#page=8",
+      "venue": "Reference citation; venue unverified",
+      "year": 2022,
+      "status": "needs-abstract-review",
+      "existingPaperId": null,
+      "discoveredAt": "2026-12-06T23:16:03+00:00",
+      "discoveries": [
+        {
+          "source": "Official main PDF bibliography",
+          "seed": "candidate-fb338ca0d5e76f3f",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://ijcai.org/proceedings/2024/0806.pdf#page=8",
+          "checkedAt": "2026-12-06T23:16:03+00:00",
+          "edge": "pair-17ba3b330e7723f9f1957bb0",
+          "basis": "Actual selected bibliography entry; separate identity/relevance review required."
+        }
+      ],
+      "keywordGroups": [
+        "maps-and-cities"
+      ]
+    },
+    "candidate-86c38e7fc06c3b17": {
+      "title": "Neural network guided interpolation for mapping canopy height of china’s forests by integrating gedi and icesat-2 data",
+      "url": "https://ijcai.org/proceedings/2023/0671.pdf#page=8",
+      "venue": "Reference citation; venue unverified",
+      "year": 2022,
+      "status": "needs-abstract-review",
+      "existingPaperId": null,
+      "discoveredAt": "2026-12-06T23:16:03+00:00",
+      "discoveries": [
+        {
+          "source": "Official main PDF bibliography",
+          "seed": "candidate-af29143cdc21fa35",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://ijcai.org/proceedings/2023/0671.pdf#page=8",
+          "checkedAt": "2026-12-06T23:16:03+00:00",
+          "edge": "pair-621cafffdcaf30793e6e93e7",
+          "basis": "Actual selected bibliography entry; separate identity/relevance review required."
+        }
+      ],
+      "keywordGroups": [
+        "maps-and-cities"
+      ]
+    },
+    "candidate-09a8a6944409764b": {
+      "title": "Using satellite images and deep learning to measure health and living standards in india",
+      "url": "https://ijcai.org/proceedings/2023/0684.pdf#page=8",
+      "venue": "Reference citation; venue unverified",
+      "year": 2023,
+      "status": "needs-abstract-review",
+      "existingPaperId": null,
+      "discoveredAt": "2026-12-06T23:16:03+00:00",
+      "discoveries": [
+        {
+          "source": "Official main PDF bibliography",
+          "seed": "candidate-1e79dfd5cf0e16b3",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://ijcai.org/proceedings/2023/0684.pdf#page=8",
+          "checkedAt": "2026-12-06T23:16:03+00:00",
+          "edge": "pair-d090273f5c5a218c096ccca3",
+          "basis": "Actual selected bibliography entry; separate identity/relevance review required."
+        }
+      ],
+      "keywordGroups": [
+        "earth-observation"
+      ]
+    },
+    "candidate-b8e547658c97fc90": {
+      "title": "Integrating earth observation data into causal inference: Challenges and opportunities",
+      "url": "https://ijcai.org/proceedings/2023/0684.pdf#page=9",
+      "venue": "Reference citation; venue unverified",
+      "year": 2023,
+      "status": "needs-abstract-review",
+      "existingPaperId": null,
+      "discoveredAt": "2026-12-06T23:16:03+00:00",
+      "discoveries": [
+        {
+          "source": "Official main PDF bibliography",
+          "seed": "candidate-1e79dfd5cf0e16b3",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://ijcai.org/proceedings/2023/0684.pdf#page=9",
+          "checkedAt": "2026-12-06T23:16:03+00:00",
+          "edge": "pair-e4018f26be4ff8604d32f684",
+          "basis": "Actual selected bibliography entry; separate identity/relevance review required."
+        }
+      ],
+      "keywordGroups": [
+        "earth-observation"
+      ]
+    },
+    "candidate-280c02d772fbfdd3": {
+      "title": "M2-DETR: Towards Fast-Convergent Multimodal Object Detection with Dense Matching and Adaptive Denoising",
+      "url": "https://ieeexplore.ieee.org/abstract/document/11701379/",
+      "venue": "Scholar result; primary venue unverified",
+      "year": 2026,
+      "status": "needs-abstract-review",
+      "existingPaperId": null,
+      "discoveries": [
+        {
+          "source": "Google Scholar cited-by GUI",
+          "sourceUrl": "https://scholar.google.com/scholar?start=130&hl=en&scisbd=1&as_sdt=2005&sciodt=0,5&cites=11844459546479019649&scipsc=",
+          "seed": "SpectralGPT",
+          "direction": "cited-by",
+          "depth": 1,
+          "paper": "https://ieeexplore.ieee.org/abstract/document/11701379/",
+          "edge": "scholar-edge-2eafd64ee9e3e671de653ed5",
+          "checkedAt": "2026-12-06T23:16:12+00:00"
+        }
+      ],
+      "discoveredAt": "2026-12-06T23:16:12+00:00"
+    },
+    "candidate-29ff069e26e5f8f3": {
+      "title": "Earth Observation Foundation Models (EO-FMs): A Review of the Conditions for Transferable and Trustworthy Geospatial Representations",
+      "url": "https://www.mdpi.com/2072-4292/18/23/4159",
+      "venue": "Scholar result; primary venue unverified",
+      "year": 2026,
+      "status": "needs-abstract-review",
+      "existingPaperId": null,
+      "discoveries": [
+        {
+          "source": "Google Scholar cited-by GUI",
+          "sourceUrl": "https://scholar.google.com/scholar?start=130&hl=en&scisbd=1&as_sdt=2005&sciodt=0,5&cites=11844459546479019649&scipsc=",
+          "seed": "SpectralGPT",
+          "direction": "cited-by",
+          "depth": 1,
+          "paper": "https://www.mdpi.com/2072-4292/18/23/4159",
+          "edge": "scholar-edge-55bb7d939acf5247ca2d7c2f",
+          "checkedAt": "2026-12-06T23:16:12+00:00"
+        }
+      ],
+      "discoveredAt": "2026-12-06T23:16:12+00:00"
+    },
+    "candidate-8f19ae477c628b78": {
+      "title": "Rethinking AI in Hyperspectral Image Classification: Paradigms, representations, and interpretability",
+      "url": "https://ieeexplore.ieee.org/abstract/document/11698746/",
+      "venue": "Scholar result; primary venue unverified",
+      "year": 2026,
+      "status": "needs-abstract-review",
+      "existingPaperId": null,
+      "discoveries": [
+        {
+          "source": "Google Scholar cited-by GUI",
+          "sourceUrl": "https://scholar.google.com/scholar?start=130&hl=en&scisbd=1&as_sdt=2005&sciodt=0,5&cites=11844459546479019649&scipsc=",
+          "seed": "SpectralGPT",
+          "direction": "cited-by",
+          "depth": 1,
+          "paper": "https://ieeexplore.ieee.org/abstract/document/11698746/",
+          "edge": "scholar-edge-5946ad343834d79a5d1b9af2",
+          "checkedAt": "2026-12-06T23:16:12+00:00"
+        }
+      ],
+      "discoveredAt": "2026-12-06T23:16:12+00:00"
+    },
+    "candidate-b62b9109df807b6b": {
+      "title": "Cross-Architecture Foundation-Model Distillation for Edge Flood Segmentation",
+      "url": "https://arxiv.org/abs/2609.20441",
+      "venue": "Scholar result; primary venue unverified",
+      "year": 2026,
+      "status": "needs-abstract-review",
+      "existingPaperId": null,
+      "discoveries": [
+        {
+          "source": "Google Scholar cited-by GUI",
+          "sourceUrl": "https://scholar.google.com/scholar?start=130&hl=en&scisbd=1&as_sdt=2005&sciodt=0,5&cites=11844459546479019649&scipsc=",
+          "seed": "SpectralGPT",
+          "direction": "cited-by",
+          "depth": 1,
+          "paper": "https://arxiv.org/abs/2609.20441",
+          "edge": "scholar-edge-0163a65c22d816ea06e2a642",
+          "checkedAt": "2026-12-06T23:16:12+00:00"
+        }
+      ],
+      "discoveredAt": "2026-12-06T23:16:12+00:00"
+    },
+    "candidate-0f193d2613911399": {
+      "title": "From Data Collection to Geospatial Intelligence: Trends, Pitfalls, and a Research Agenda for Next-Generation Mobile Mapping",
+      "url": "https://www.mdpi.com/2673-7418/6/6/128",
+      "venue": "Scholar result; primary venue unverified",
+      "year": 2026,
+      "status": "needs-abstract-review",
+      "existingPaperId": null,
+      "discoveries": [
+        {
+          "source": "Google Scholar cited-by GUI",
+          "sourceUrl": "https://scholar.google.com/scholar?start=130&hl=en&scisbd=1&as_sdt=2005&sciodt=0,5&cites=11844459546479019649&scipsc=",
+          "seed": "SpectralGPT",
+          "direction": "cited-by",
+          "depth": 1,
+          "paper": "https://www.mdpi.com/2673-7418/6/6/128",
+          "edge": "scholar-edge-90f474e33a202ea442e46d28",
+          "checkedAt": "2026-12-06T23:16:12+00:00"
+        }
+      ],
+      "discoveredAt": "2026-12-06T23:16:12+00:00"
     }
   },
-  "updatedAt": "2026-12-06T23:02:41+00:00"
+  "updatedAt": "2026-12-06T23:16:59+00:00"
 }

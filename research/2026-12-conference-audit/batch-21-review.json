@@ -1,0 +1,171 @@
+{
+  "checkedAt": "2026-12-06T23:16:59+00:00",
+  "papers": [
+    {
+      "candidate": "candidate-7f9b39349418ef3c",
+      "paperId": "paper-7f9b39349418ef",
+      "checkedAt": "2026-12-06T23:16:59+00:00",
+      "decision": "include",
+      "reason": "Cross-collaborative consistency and denoised temporal prototype memory improve label-efficient paired RGB/thermal UAV segmentation; new MVUAV video benchmark.",
+      "sources": [
+        "https://proceedings.neurips.cc/paper_files/paper/2024/hash/78e839f96568985d18463044a064ea0f-Abstract-Conference.html",
+        "https://proceedings.neurips.cc/paper_files/paper/2024/file/78e839f96568985d18463044a064ea0f-Paper-Conference.pdf"
+      ],
+      "basis": "Official full main-paper text, method figure, experimental tables and selected explicit bibliography references reviewed; independently attributed bilingual long-form guide.",
+      "memberships": [
+        {
+          "file": "video_perception.md",
+          "section": "Semi-Supervised Multispectral Video Segmentation"
+        }
+      ],
+      "paperSha256": "5cec3736bceea5072fb6006ba7607d4f0e4081dcd03126d76a61b80e40b4d5ed"
+    },
+    {
+      "candidate": "candidate-fb338ca0d5e76f3f",
+      "paperId": "paper-fb338ca0d5e76f",
+      "checkedAt": "2026-12-06T23:16:59+00:00",
+      "decision": "include",
+      "reason": "Lake metadata and compact task embeddings generate small lake-specific water-quality models through a shared compressed hypernetwork.",
+      "sources": [
+        "https://ijcai.org/proceedings/2024/806",
+        "https://ijcai.org/proceedings/2024/0806.pdf"
+      ],
+      "basis": "Official full main-paper text, method figure, experimental tables and selected explicit bibliography references reviewed; independently attributed bilingual long-form guide.",
+      "memberships": [
+        {
+          "file": "earth_systems.md",
+          "section": "Metadata-Conditioned Environmental Modeling"
+        }
+      ],
+      "paperSha256": "25ae11162cfe9c9bf5d150c2f7ddf7a073ff36e8d4755e2cf06daa89901c4096"
+    },
+    {
+      "candidate": "candidate-af29143cdc21fa35",
+      "paperId": "paper-af29143cdc21fa",
+      "checkedAt": "2026-12-06T23:16:59+00:00",
+      "decision": "include",
+      "reason": "Confidence-guided recurrent pseudo-interpolation and differentiable patch-specific ridge correction integrate imagery with sparse satellite height measurements.",
+      "sources": [
+        "https://ijcai.org/proceedings/2023/671",
+        "https://ijcai.org/proceedings/2023/0671.pdf"
+      ],
+      "basis": "Official full main-paper text, method figure, experimental tables and selected explicit bibliography references reviewed; independently attributed bilingual long-form guide.",
+      "memberships": [
+        {
+          "file": "3D.md",
+          "section": "Sparse-Observation Height Reconstruction"
+        }
+      ],
+      "paperSha256": "9890828de1e292ee6b11ccd698d84c1d728df56b42365b7cdb8aeab2f563893a"
+    },
+    {
+      "candidate": "candidate-1e79dfd5cf0e16b3",
+      "paperId": "paper-1e79dfd5cf0e16",
+      "checkedAt": "2026-12-06T23:16:59+00:00",
+      "decision": "include",
+      "reason": "Temporal EO representation with distinct area/country/time generalization protocols advances historical asset-wealth estimation; retrospective rather than causal forecasting.",
+      "sources": [
+        "https://ijcai.org/proceedings/2023/684",
+        "https://ijcai.org/proceedings/2023/0684.pdf"
+      ],
+      "basis": "Official full main-paper text, method figure, experimental tables and selected explicit bibliography references reviewed; independently attributed bilingual long-form guide.",
+      "memberships": [
+        {
+          "file": "earth_systems.md",
+          "section": "Spatiotemporal Socioeconomic Inference"
+        }
+      ],
+      "paperSha256": "38810064c34a0b07fb52096f73aee061849aaba30ac12bb3ac742c560254cbb1"
+    }
+  ],
+  "addedPaperIds": [
+    "paper-7f9b39349418ef",
+    "paper-fb338ca0d5e76f",
+    "paper-af29143cdc21fa",
+    "paper-1e79dfd5cf0e16"
+  ],
+  "metadataUpgradedIds": [],
+  "deduplication": {
+    "candidate-7f9b39349418ef3c": {
+      "paperId": "paper-7f9b39349418ef",
+      "normalizedTitles": [
+        "unleashingmultispectralvideospotentialinsemanticsegmentationasemisupervisedviewpointandnewuavviewbenchmark"
+      ],
+      "doi": "10.52202/079017-2100",
+      "existingMatches": []
+    },
+    "candidate-fb338ca0d5e76f3f": {
+      "paperId": "paper-fb338ca0d5e76f",
+      "normalizedTitles": [
+        "remotesensingforwaterqualityamultitaskmetadatadrivenhypernetworkapproach"
+      ],
+      "doi": "10.24963/ijcai.2024/806",
+      "existingMatches": []
+    },
+    "candidate-af29143cdc21fa35": {
+      "paperId": "paper-af29143cdc21fa",
+      "normalizedTitles": [
+        "confidencebasedselfcorrectivelearninganapplicationinheightestimationusingsatellitelidarandimagery"
+      ],
+      "doi": "10.24963/ijcai.2023/671",
+      "existingMatches": []
+    },
+    "candidate-1e79dfd5cf0e16b3": {
+      "paperId": "paper-1e79dfd5cf0e16",
+      "normalizedTitles": [
+        "timeseriesofsatelliteimageryimprovedeeplearningestimatesofneighborhoodlevelpovertyinafrica"
+      ],
+      "doi": "10.24963/ijcai.2023/684",
+      "existingMatches": []
+    }
+  },
+  "preservedExistingGuides": 731,
+  "cacheCleanup": {
+    "files": 0,
+    "bytes": 0
+  },
+  "independentMainPapers": 4,
+  "temporaryFulltextCleanup": "pending public validation",
+  "explicitBibliographyEdges": 29,
+  "validation": {
+    "checkedAt": "2026-12-06T23:19:08+00:00",
+    "unitTests": {
+      "passed": 52,
+      "failed": 0
+    },
+    "strictBuild": {
+      "papers": 735,
+      "memberships": 820,
+      "topics": 21,
+      "warnings": 0
+    },
+    "preservedCatalogRecords": 731,
+    "catalogPositionNote": "Only sourceOrder offsets and membership line positions can change; prior semantic fields, stable IDs and all old memberships remain exact.",
+    "citationGraphPreservation": {
+      "oldNodes": 5008,
+      "newNodes": 5046,
+      "oldEdges": 6601,
+      "newEdges": 6640,
+      "oldNodesExact": true,
+      "allOldObservationsRetained": true
+    },
+    "browserQa": {
+      "paper": "paper-7f9b39349418ef",
+      "bilingualSwitch": true,
+      "horizontalOverflow": false,
+      "visualScreenshotReviewed": true,
+      "figureCheck": "Source crops visually inspected; public image loading pending deployment."
+    }
+  },
+  "identityCaveats": [
+    {
+      "source": "https://ijcai.org/proceedings/2023/0684.pdf#page=9",
+      "identifier": "2206.06410",
+      "titles": [
+        "Estimating Causal Effects Under Image Confounding Bias with an Application to Poverty in Africa",
+        "Integrating earth observation data into causal inference: Challenges and opportunities"
+      ],
+      "decision": "Two bibliography entries reuse an identifier. Separate title-only reference nodes retained; no automatic alias merge or library inclusion."
+    }
+  ]
+}

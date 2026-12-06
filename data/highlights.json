@@ -1,63 +1,43 @@
 {
   "updatedAt": "2026-12-06",
-  "batch": "conference-backfill-earlier-geometry-weather-and-geographic-evaluation",
+  "batch": "conference-backfill-label-efficient-and-environmental-inference",
   "addedPaperIds": [
-    "arxiv-2303.17778",
-    "arxiv-2307.08015",
-    "arxiv-2409.06471",
-    "arxiv-2405.19836",
-    "arxiv-2405.13796",
-    "arxiv-2305.14244",
-    "arxiv-2110.02871",
-    "arxiv-2308.06198"
+    "paper-7f9b39349418ef",
+    "paper-fb338ca0d5e76f",
+    "paper-af29143cdc21fa",
+    "paper-1e79dfd5cf0e16"
   ],
   "papers": [
     {
-      "id": "arxiv-2405.13796",
-      "label": "Forecasting between observed time steps",
+      "id": "paper-7f9b39349418ef",
+      "label": "Label-efficient UAV video",
       "reason": {
-        "en": "Physics-AI hybrid dynamics generalize forecasts beyond the temporal resolution used in training.",
-        "zh": "以 physics-AI hybrid dynamics，将天气预报扩展到比训练观测更细的时间尺度。"
+        "en": "Collaborative RGB–thermal supervision and prototype memory learn from sparsely labeled video.",
+        "zh": "结合 RGB–thermal 协作监督与 prototype memory，利用稀疏标注视频。"
       }
     },
     {
-      "id": "arxiv-2409.06471",
-      "label": "Localization with noisy pose labels",
+      "id": "paper-fb338ca0d5e76f",
+      "label": "Metadata-conditioned water quality",
       "reason": {
-        "en": "Weak supervision and relative-rotation self-supervision refine ground-to-satellite camera localization.",
-        "zh": "用弱监督与相对旋转自监督，从含噪位姿标签学习 ground-to-satellite 精细定位。"
+        "en": "A compressed hypernetwork generates lake-specific predictors from metadata and task embeddings.",
+        "zh": "通过压缩 hypernetwork，将湖泊 metadata 与 task embedding 转成专属预测器。"
       }
     },
     {
-      "id": "arxiv-2405.19836",
-      "label": "When does river topology help?",
+      "id": "paper-af29143cdc21fa",
+      "label": "Sparse-observation height reconstruction",
       "reason": {
-        "en": "A controlled neural flood-forecasting study tests the value of physical graph connections.",
-        "zh": "通过受控的神经洪水预报实验，检验物理河网连接的实际价值。"
+        "en": "Confidence-guided recurrence and closed-form correction connect imagery with sparse height measurements.",
+        "zh": "以 confidence 引导迭代和闭式纠正，连接影像与稀疏高度观测。"
       }
     },
     {
-      "id": "arxiv-2308.06198",
-      "label": "Geographic diversity in generation",
+      "id": "paper-1e79dfd5cf0e16",
+      "label": "Temporal socioeconomic inference",
       "reason": {
-        "en": "Country- and region-level indicators evaluate representation disparities in generated imagery.",
-        "zh": "以国家与地区层面的指标，评估生成图像中的地理表征差异。"
-      }
-    },
-    {
-      "id": "arxiv-2303.17778",
-      "label": "Bridging aerial and ground point clouds",
-      "reason": {
-        "en": "Cross-source 3D descriptors address differences in viewpoint, density and sensor characteristics.",
-        "zh": "以 cross-source 3D descriptors，应对空地之间的视角、点密度与传感器差异。"
-      }
-    },
-    {
-      "id": "arxiv-2305.14244",
-      "label": "Personalized weather models on devices",
-      "reason": {
-        "en": "Federated prompt adaptation shares lightweight knowledge across geographically diverse devices.",
-        "zh": "以 federated prompt adaptation，在地理分布不同的设备间共享轻量知识。"
+        "en": "Image sequences improve historical asset-wealth estimation across area, country and time splits.",
+        "zh": "利用影像序列改善历史资产财富估计，并分别检验地区、国家与时间泛化。"
       }
     }
   ]

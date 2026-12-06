@@ -15,3 +15,7 @@
 ## Aerial Scene Graphs and Relationships
 
 - CYCLO: Cyclic Graph Transformer Approach to Multi-Object Relationship Modeling in Aerial Videos. NeurIPS'2024. [[Paper](https://www.alphaxiv.org/abs/2406.01029)]
+
+## Semi-Supervised Multispectral Video Segmentation
+
+- Unleashing Multispectral Video's Potential in Semantic Segmentation: A Semi-supervised Viewpoint and New UAV-View Benchmark. NeurIPS'2024. [[Paper](https://proceedings.neurips.cc/paper_files/paper/2024/hash/78e839f96568985d18463044a064ea0f-Abstract-Conference.html)]

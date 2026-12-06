@@ -22439,6 +22439,142 @@
           "title": "GitHub - facebookresearch/DIG-In: This library supports evaluating disparities in generated image quality, diversity, and consistency between geographic regions. · GitHub"
         }
       ]
+    },
+    "paper-7f9b39349418ef": {
+      "title": "Unleashing Multispectral Video's Potential in Semantic Segmentation: A Semi-supervised Viewpoint and New UAV-View Benchmark",
+      "year": 2024,
+      "venue": "NeurIPS",
+      "conferenceName": "NeurIPS",
+      "authors": [
+        "Wei Ji",
+        "Jingjing Li",
+        "Wenbo Li",
+        "Yilin Shen",
+        "Li Cheng",
+        "Hongxia Jin"
+      ],
+      "published": "",
+      "publicationDate": "2024-12",
+      "doi": "10.52202/079017-2100",
+      "abstract": "Thanks to the rapid progress in RGB & thermal imaging, also known as multispectral imaging, the task of multispectral video semantic segmentation, or MVSS in short, has recently drawn significant attentions. Noticeably, it offers new opportunities in improving segmentation performance under unfavorable visual conditions such as poor light or overexposure. Unfortunately, there are currently very few datasets available, including for example MVSeg dataset that focuses purely toward eye-level view; and it features the sparse annotation nature due to the intensive demands of labeling process. To address these key challenges of the MVSS task, this paper presents two major contributions: the introduction of MVUAV, a new MVSS benchmark dataset, and the development of a dedicated semi-supervised MVSS baseline - SemiMV. Our MVUAV dataset is captured via Unmanned Aerial Vehicles (UAV), which offers a unique oblique bird’s-eye view complementary to the existing MVSS datasets; it also encompasses a broad range of day/night lighting conditions and over 30 semantic categories. In the meantime, to better leverage the sparse annotations and extra unlabeled RGB-Thermal videos, a semi-supervised learning baseline, SemiMV, is proposed to enforce consistency regularization through a dedicated Cross-collaborative Consistency Learning (C3L) module and a denoised temporal aggregation strategy. Comprehensive empirical evaluations on both MVSeg and MVUAV benchmark datasets have showcased the efficacy of our SemiMV baseline.",
+      "abstractSource": "NeurIPS official proceedings abstract",
+      "metadataSource": "https://proceedings.neurips.cc/paper_files/paper/2024/hash/78e839f96568985d18463044a064ea0f-Abstract-Conference.html",
+      "venueSource": "https://proceedings.neurips.cc/paper_files/paper/2024/hash/78e839f96568985d18463044a064ea0f-Abstract-Conference.html",
+      "authorSource": "https://proceedings.neurips.cc/paper_files/paper/2024/hash/78e839f96568985d18463044a064ea0f-Abstract-Conference.html",
+      "guideSource": "https://proceedings.neurips.cc/paper_files/paper/2024/hash/78e839f96568985d18463044a064ea0f-Abstract-Conference.html",
+      "identityUrls": [
+        "https://proceedings.neurips.cc/paper_files/paper/2024/hash/78e839f96568985d18463044a064ea0f-Abstract-Conference.html"
+      ],
+      "verifiedAt": "2026-12-06",
+      "conferenceTrack": "Main conference",
+      "officialPublicationDate": "2024-12-16",
+      "pages": "65717-65737"
+    },
+    "paper-fb338ca0d5e76f": {
+      "title": "Remote Sensing for Water Quality: A Multi-Task, Metadata-Driven Hypernetwork Approach",
+      "year": 2024,
+      "venue": "IJCAI",
+      "conferenceName": "IJCAI",
+      "authors": [
+        "Olivier Graffeuille",
+        "Yun Sing Koh",
+        "Jörg Wicker",
+        "Moritz Lehmann"
+      ],
+      "published": "",
+      "publicationDate": "2024",
+      "doi": "10.24963/ijcai.2024/806",
+      "abstract": "Inland water quality monitoring is vital for clean water access and aquatic ecosystem management. Remote sensing machine learning models enable large-scale observations, but are difficult to train due to data scarcity and variability across many lakes. Multi-task learning approaches enable learning of lake differences by learning multiple lake functions simultaneously. However, they suffer from a trade-off between parameter efficiency and the ability to model task differences flexibly, and struggle to model many diverse lakes with few samples per task. We propose Multi-Task Hypernetworks, a novel multi-task learning architecture which circumvents this trade-off using a shared hypernetwork to generate different network weights for each task from small task-specific embeddings. Our approach stands out from existing works by providing the added capacity to leverage task-level metadata, such as lake depth and temperature, explicitly. We show empirically that Multi-Task Hypernetworks outperform existing multi-task learning architectures for water quality remote sensing and other tabular data problems, and leverages metadata more effectively than existing methods.",
+      "abstractSource": "IJCAI official proceedings abstract",
+      "metadataSource": "https://ijcai.org/proceedings/2024/806",
+      "venueSource": "https://ijcai.org/proceedings/2024/806",
+      "authorSource": "https://ijcai.org/proceedings/2024/806",
+      "guideSource": "https://ijcai.org/proceedings/2024/806",
+      "identityUrls": [
+        "https://ijcai.org/proceedings/2024/806"
+      ],
+      "verifiedAt": "2026-12-06",
+      "conferenceTrack": "Special Track on AI for Good",
+      "officialPublicationDate": "2024",
+      "pages": "7287-7295",
+      "projectLinkProvenance": [
+        {
+          "url": "https://github.com/OGraffeuille/Multi-Task-Hypernetworks",
+          "httpStatus": 200,
+          "finalUrl": "https://github.com/OGraffeuille/Multi-Task-Hypernetworks",
+          "checkedAt": "2026-12-06T23:11:25+00:00",
+          "source": "https://ijcai.org/proceedings/2024/0806.pdf#page=2",
+          "title": "GitHub - OGraffeuille/Multi-Task-Hypernetworks: Implementation of \"Remote Sensing for Water Quality: A Multi-Task, Metadata-Driven Hypernetwork Approach\" [IJCAI 2024] · GitHub",
+          "label": "Code"
+        }
+      ]
+    },
+    "paper-af29143cdc21fa": {
+      "title": "Confidence-based Self-Corrective Learning: An Application in Height Estimation Using Satellite LiDAR and Imagery",
+      "year": 2023,
+      "venue": "IJCAI",
+      "conferenceName": "IJCAI",
+      "authors": [
+        "Zhili Li",
+        "Yiqun Xie",
+        "Xiaowei Jia"
+      ],
+      "published": "",
+      "publicationDate": "2023",
+      "doi": "10.24963/ijcai.2023/671",
+      "abstract": "Widespread, and rapid, environmental transformation is underway on Earth driven by human activities. Climate shifts such as global warming have led to massive and alarming loss of ice and snow in the high-latitude regions including the Arctic, causing many natural disasters due to sea-level rise, etc. Mitigating the impacts of climate change has also become a United Nations' Sustainable Development Goal for 2030. The recent launch of the ICESat-2 satellites target on heights in the polar regions. However, the observations are only available along very narrow scan lines, leaving large no-data gaps in-between. We aim to fill the gaps by combining the height observations with high-resolution satellite imagery that have large footprints (spatial coverage). The data expansion is a challenging task as the height data are often constrained on one or a few lines per image in real applications, and the images are highly noisy for height estimation. Related work on image-based height prediction and interpolation relies on specific types of images or does not consider the highly-localized height distribution. We propose a spatial self-corrective learning framework, which explicitly uses confidence-based pseudo-interpolation, recurrent self-refinement, and truth-based correction with a regression layer to address the challenges. We carry out experiments on different landscapes in the high-latitude regions and the proposed method shows stable improvements compared to the baseline methods.",
+      "abstractSource": "IJCAI official proceedings abstract",
+      "metadataSource": "https://ijcai.org/proceedings/2023/671",
+      "venueSource": "https://ijcai.org/proceedings/2023/671",
+      "authorSource": "https://ijcai.org/proceedings/2023/671",
+      "guideSource": "https://ijcai.org/proceedings/2023/671",
+      "identityUrls": [
+        "https://ijcai.org/proceedings/2023/671"
+      ],
+      "verifiedAt": "2026-12-06",
+      "conferenceTrack": "Special Track on AI for Good",
+      "officialPublicationDate": "2023",
+      "pages": "6049-6057"
+    },
+    "paper-1e79dfd5cf0e16": {
+      "title": "Time Series of Satellite Imagery Improve Deep Learning Estimates of Neighborhood-Level Poverty in Africa",
+      "year": 2023,
+      "venue": "IJCAI",
+      "conferenceName": "IJCAI",
+      "authors": [
+        "Markus B. Pettersson",
+        "Mohammad Kakooei",
+        "Julia Ortheden",
+        "Fredrik D. Johansson",
+        "Adel Daoud"
+      ],
+      "published": "",
+      "publicationDate": "2023",
+      "doi": "10.24963/ijcai.2023/684",
+      "abstract": "To combat poor health and living conditions, policymakers in Africa require temporally and geographically granular data measuring economic well-being. Machine learning (ML) offers a promising alternative to expensive and time-consuming survey measurements by training models to predict economic conditions from freely available satellite imagery. However,  previous efforts have failed to utilize the temporal information available in earth observation (EO) data, which may capture developments important to standards of living. In this work, we develop an EO-ML method for inferring neighborhood-level material-asset wealth using multi-temporal imagery and recurrent convolutional neural networks. Our model outperforms state-of-the-art models in several aspects of generalization, explaining  72% of the variance in wealth across held-out countries and 75%  held-out time spans. Using our geographically and temporally aware models, we created spatio-temporal material-asset data maps covering the entire continent of Africa from 1990 to 2019, making our data product the largest dataset of its kind. We showcase these results by analyzing which neighborhoods are likely to escape poverty by the year 2030, which is the deadline for when the Sustainable Development Goals (SDG) are evaluated.",
+      "abstractSource": "IJCAI official proceedings abstract",
+      "metadataSource": "https://ijcai.org/proceedings/2023/684",
+      "venueSource": "https://ijcai.org/proceedings/2023/684",
+      "authorSource": "https://ijcai.org/proceedings/2023/684",
+      "guideSource": "https://ijcai.org/proceedings/2023/684",
+      "identityUrls": [
+        "https://ijcai.org/proceedings/2023/684"
+      ],
+      "verifiedAt": "2026-12-06",
+      "conferenceTrack": "Special Track on AI for Good",
+      "officialPublicationDate": "2023",
+      "pages": "6165-6173",
+      "projectLinkProvenance": [
+        {
+          "url": "https://github.com/AIandGlobalDevelopmentLab/temporal-eo-wealth",
+          "httpStatus": 200,
+          "finalUrl": "https://github.com/AIandGlobalDevelopmentLab/temporal-eo-wealth",
+          "checkedAt": "2026-12-06T23:11:27+00:00",
+          "source": "https://ijcai.org/proceedings/2023/0684.pdf#page=1",
+          "title": "GitHub - AIandGlobalDevelopmentLab/temporal-eo-wealth: Official code repository for IJCAI 2023 paper \"Time series of satellite imagery improve deep learning estimates of neighborhood-level poverty in Africa\" · GitHub",
+          "label": "Code"
+        }
+      ]
     }
   }
 }

@@ -83,3 +83,11 @@
 ## Federated and Parameter-Efficient Weather Adaptation
 
 - Federated Prompt Learning for Weather Foundation Models on Devices. IJCAI'2024. [[Paper](https://www.alphaxiv.org/abs/2305.14244) | [Code](https://github.com/shengchaochen82/FedPoD)]
+
+## Metadata-Conditioned Environmental Modeling
+
+- Remote Sensing for Water Quality: A Multi-Task, Metadata-Driven Hypernetwork Approach. IJCAI'2024. [[Paper](https://ijcai.org/proceedings/2024/806) | [Code](https://github.com/OGraffeuille/Multi-Task-Hypernetworks)]
+
+## Spatiotemporal Socioeconomic Inference
+
+- Time Series of Satellite Imagery Improve Deep Learning Estimates of Neighborhood-Level Poverty in Africa. IJCAI'2023. [[Paper](https://ijcai.org/proceedings/2023/684) | [Code](https://github.com/AIandGlobalDevelopmentLab/temporal-eo-wealth)]
