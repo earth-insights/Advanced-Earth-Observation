@@ -111,3 +111,7 @@
 ## Language-Guided Multi-Scale Segmentation
 
 - Rotated Multi-Scale Interaction Network for Referring Remote Sensing Image Segmentation. CVPR'2024. [[Paper](https://www.alphaxiv.org/abs/2312.12470)]
+
+## Adaptive Context and Scale Selection
+
+- Seeing Beyond the Patch: Scale-Adaptive Semantic Segmentation of High-resolution Remote Sensing Imagery based on Reinforcement Learning. ICCV'2023. [[Paper](https://www.alphaxiv.org/abs/2309.15372)]

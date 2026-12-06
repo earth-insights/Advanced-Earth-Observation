@@ -18,12 +18,14 @@
 - Earthfarseer: Versatile Spatio-Temporal Dynamical Systems Modeling in One Model. AAAI'2024. [[Paper](https://www.alphaxiv.org/abs/2312.08403)]
 - ClimODE: Climate and Weather Forecasting with Physics-informed Neural ODEs. ICLR'2024. [[Paper](https://www.alphaxiv.org/abs/2404.10024)]
 - OneForecast: A Universal Framework for Global and Regional Weather Forecasting. ICML'2025. [[Paper](https://www.alphaxiv.org/abs/2502.00338)]
+- PIPE: Physics-Informed Position Encoding for Alignment of Satellite Images and Time Series in Typhoon Forecasting. NeurIPS'2025. [[Paper](https://www.alphaxiv.org/abs/2506.14786)]
 
 ## Data Assimilation and Inverse Modeling
 
 - Gaussian processes at the Helm(holtz): A more fluid model for ocean currents. ICML'2023. [[Paper](https://www.alphaxiv.org/abs/2302.10364)]
 - DiffDA: a Diffusion model for weather-scale Data Assimilation. ICML'2024. [[Paper](https://www.alphaxiv.org/abs/2401.05932)]
 - PrecipDiff: Leveraging Image Diffusion Models to Enhance Satellite-Based Precipitation Observations. AAAI AI for Social Impact'2025. [[Paper](https://www.alphaxiv.org/abs/2501.07447)]
+- DAWP: A framework for global observation forecasting via Data Assimilation and Weather Prediction in satellite observation space. NeurIPS'2025. [[Paper](https://www.alphaxiv.org/abs/2510.15978)]
 
 ## Probabilistic Weather and Climate Modeling
 
@@ -59,6 +61,7 @@
 - Assessing Large Language Models on Climate Information. ICML'2024. [[Paper](https://www.alphaxiv.org/abs/2310.02932)]
 - Validating Climate Models with Spherical Convolutional Wasserstein Distance. NeurIPS'2024. [[Paper](https://www.alphaxiv.org/abs/2401.14657)]
 - CLLMate: A Multimodal Benchmark for Weather and Climate Events Forecasting. EMNLP'2025. [[Paper](https://www.alphaxiv.org/abs/2409.19058)]
+- MFogHub: Bridging Multi-Regional and Multi-Satellite Data for Global Marine Fog Detection and Forecasting. CVPR'2025. [[Paper](https://www.alphaxiv.org/abs/2505.10281)]
 - MMClima: A Framework for Multimodal Climate Science Data and Evaluation. ICML Poster'2026. [[Paper](https://www.alphaxiv.org/abs/2606.10194)]
 
 ## Climate Downscaling

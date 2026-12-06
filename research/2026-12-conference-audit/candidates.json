@@ -83,6 +83,46 @@
           "checkedAt": "2026-12-06T21:21:07+00:00",
           "edge": "pair-5b55c098809c19eaf352798a",
           "basis": "Explicit bibliography title; not a related-paper recommendation."
+        },
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-0e649b61467b139a",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2405.14702v2#bib.bib44",
+          "checkedAt": "2026-12-06T21:49:34+00:00",
+          "edge": "pair-56f7172862c4544733597fa8",
+          "basis": "Explicit bibliography title; not a related-paper recommendation."
+        },
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-bdbe7062c7a8ddb7",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2512.02697v5#bib.bib59",
+          "checkedAt": "2026-12-06T21:50:02+00:00",
+          "edge": "pair-c28ff1096bdfc98e1f065d32",
+          "basis": "Explicit bibliography title; not a related-paper recommendation."
+        },
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-bdbe7062c7a8ddb7",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2512.02697v1#bib.bib49",
+          "checkedAt": "2026-12-06T21:54:52+00:00",
+          "edge": "pair-96767482cd46067747e63d1a",
+          "basis": "Explicit bibliography title; not a related-paper recommendation."
+        },
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-bdbe7062c7a8ddb7",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2512.02697v1#bib.bib50",
+          "checkedAt": "2026-12-06T21:54:52+00:00",
+          "edge": "pair-96767482cd46067747e63d1a",
+          "basis": "Explicit bibliography title; not a related-paper recommendation."
         }
       ],
       "keywordGroups": [
@@ -711,7 +751,7 @@
       "url": "https://openaccess.thecvf.com/content/CVPR2022/html/Yang_Dynamic_MLP_for_Fine-Grained_Image_Classification_by_Leveraging_Geographical_and_CVPR_2022_paper.html",
       "venue": "CVPR",
       "year": 2022,
-      "status": "needs-abstract-review",
+      "status": "published",
       "existingPaperId": null,
       "discoveredAt": "2026-12-06T15:34:21+00:00",
       "discoveries": [
@@ -737,7 +777,25 @@
         "geographic-reasoning"
       ],
       "possibleExistingMatches": [],
-      "openalexId": "https://openalex.org/W4313160266"
+      "openalexId": "https://openalex.org/W4313160266",
+      "paperId": "arxiv-2203.03253",
+      "arxiv": "2203.03253",
+      "review": {
+        "checkedAt": "2026-12-06T22:06:17+00:00",
+        "decision": "include",
+        "reason": "Location/date embeddings parameterize dynamic nonlinear image projections for fine-grained ecological image recognition, connecting geographic priors with adaptive visual networks.",
+        "sources": [
+          "https://openaccess.thecvf.com/content/CVPR2022/html/Yang_Dynamic_MLP_for_Fine-Grained_Image_Classification_by_Leveraging_Geographical_and_CVPR_2022_paper.html",
+          "https://arxiv.org/abs/2203.03253"
+        ],
+        "basis": "Official venue, authors and date metadata; arXiv identity/non-withdrawal; substantive method/benchmark relevance; complete alphaXiv EN/ZH bodies. Bibliography parsing is separately recorded, not represented as manual full-paper close reading.",
+        "memberships": [
+          {
+            "file": "embeddings.md",
+            "section": "Geographic and Temporal Conditioning"
+          }
+        ]
+      }
     },
     "candidate-4d9025ef47454a0e": {
       "title": "Is Mapping Necessary for Realistic PointGoal Navigation?",
@@ -797,6 +855,16 @@
           "paper": "https://arxiv.org/html/2602.12617v1#bib.bib32",
           "checkedAt": "2026-12-06T21:21:46+00:00",
           "edge": "pair-44efdf4308fd15bead191293",
+          "basis": "Explicit bibliography title; not a related-paper recommendation."
+        },
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-f2e6bdbc6f40a684",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2506.03371v2#bib.bib48",
+          "checkedAt": "2026-12-06T21:49:50+00:00",
+          "edge": "pair-7fa6be970d681d4d5b45c983",
           "basis": "Explicit bibliography title; not a related-paper recommendation."
         }
       ],
@@ -2239,6 +2307,26 @@
           "checkedAt": "2026-12-06T20:42:12+00:00",
           "edge": "pair-d102c6d48aea050fe31d13e2",
           "basis": "Explicit bibliography title; not a related-paper recommendation."
+        },
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-d0754d9ac8336e87",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2505.10281v1#bib.bib30",
+          "checkedAt": "2026-12-06T21:49:38+00:00",
+          "edge": "pair-fff971723e218fa3c7bd2c45",
+          "basis": "Explicit bibliography title; not a related-paper recommendation."
+        },
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-1714b766a08216ce",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2510.15978v1#bib.bib53",
+          "checkedAt": "2026-12-06T21:49:42+00:00",
+          "edge": "pair-32030ce728b899902bd2ef44",
+          "basis": "Explicit bibliography title; not a related-paper recommendation."
         }
       ],
       "keywordGroups": [
@@ -2979,6 +3067,16 @@
           "checkedAt": "2026-12-06T21:21:46+00:00",
           "edge": "pair-eae5aeee21901fa72b6d1989",
           "basis": "Explicit bibliography title; not a related-paper recommendation."
+        },
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-0e649b61467b139a",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2405.14702v2#bib.bib3",
+          "checkedAt": "2026-12-06T21:49:34+00:00",
+          "edge": "pair-391ff757a1d6d23312e18d25",
+          "basis": "Explicit bibliography title; not a related-paper recommendation."
         }
       ],
       "keywordGroups": [
@@ -3242,6 +3340,26 @@
           "checkedAt": "2026-12-06T21:21:31+00:00",
           "edge": "pair-4130158e9a03300b05e73c40",
           "basis": "Explicit bibliography title; not a related-paper recommendation."
+        },
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-bdbe7062c7a8ddb7",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2512.02697v5#bib.bib8",
+          "checkedAt": "2026-12-06T21:50:02+00:00",
+          "edge": "pair-ad2d907428775b4cb382b72c",
+          "basis": "Explicit bibliography title; not a related-paper recommendation."
+        },
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-bdbe7062c7a8ddb7",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2512.02697v1#bib.bib11",
+          "checkedAt": "2026-12-06T21:54:52+00:00",
+          "edge": "pair-74243f750131de016fc72f67",
+          "basis": "Explicit bibliography title; not a related-paper recommendation."
         }
       ],
       "keywordGroups": [
@@ -3418,6 +3536,26 @@
           "paper": "https://arxiv.org/html/2503.16825v2#bib.bib27",
           "checkedAt": "2026-12-06T21:21:31+00:00",
           "edge": "pair-3ad445030e0f075e78a502bc",
+          "basis": "Explicit bibliography title; not a related-paper recommendation."
+        },
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-bdbe7062c7a8ddb7",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2512.02697v5#bib.bib5",
+          "checkedAt": "2026-12-06T21:50:02+00:00",
+          "edge": "pair-cd838ef1ffdab98e31f56fd3",
+          "basis": "Explicit bibliography title; not a related-paper recommendation."
+        },
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-bdbe7062c7a8ddb7",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2512.02697v1#bib.bib26",
+          "checkedAt": "2026-12-06T21:54:52+00:00",
+          "edge": "pair-8e19758f1317d8876741881f",
           "basis": "Explicit bibliography title; not a related-paper recommendation."
         }
       ],
@@ -4787,6 +4925,26 @@
           "paper": "https://arxiv.org/html/2509.04334v5#bib.bib13",
           "checkedAt": "2026-12-06T21:21:51+00:00",
           "edge": "pair-90c03c47146d308682470094",
+          "basis": "Explicit bibliography title; not a related-paper recommendation."
+        },
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-0e649b61467b139a",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2405.14702v2#bib.bib5",
+          "checkedAt": "2026-12-06T21:49:34+00:00",
+          "edge": "pair-adb8f8741c500d7526c7cc50",
+          "basis": "Explicit bibliography title; not a related-paper recommendation."
+        },
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-f2e6bdbc6f40a684",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2506.03371v2#bib.bib15",
+          "checkedAt": "2026-12-06T21:49:50+00:00",
+          "edge": "pair-656be1c75ab181d5e2d14933",
           "basis": "Explicit bibliography title; not a related-paper recommendation."
         }
       ],
@@ -9337,7 +9495,7 @@
       "url": "https://openaccess.thecvf.com/content/CVPR2025/html/Xu_MFogHub_Bridging_Multi-Regional_and_Multi-Satellite_Data_for_Global_Marine_Fog_CVPR_2025_paper.html",
       "venue": "CVPR",
       "year": 2025,
-      "status": "needs-abstract-review",
+      "status": "published",
       "existingPaperId": null,
       "discoveredAt": "2026-12-06T15:35:06+00:00",
       "discoveries": [
@@ -9353,7 +9511,25 @@
       "keywordGroups": [
         "earth-observation"
       ],
-      "possibleExistingMatches": []
+      "possibleExistingMatches": [],
+      "paperId": "arxiv-2505.10281",
+      "arxiv": "2505.10281",
+      "review": {
+        "checkedAt": "2026-12-06T22:06:17+00:00",
+        "decision": "include",
+        "reason": "A multi-region, six-satellite marine-fog benchmark exposes cross-geographic and cross-sensor generalization gaps in detection and forecasting.",
+        "sources": [
+          "https://openaccess.thecvf.com/content/CVPR2025/html/Xu_MFogHub_Bridging_Multi-Regional_and_Multi-Satellite_Data_for_Global_Marine_Fog_CVPR_2025_paper.html",
+          "https://arxiv.org/abs/2505.10281"
+        ],
+        "basis": "Official venue, authors and date metadata; arXiv identity/non-withdrawal; substantive method/benchmark relevance; complete alphaXiv EN/ZH bodies. Bibliography parsing is separately recorded, not represented as manual full-paper close reading.",
+        "memberships": [
+          {
+            "file": "earth_systems.md",
+            "section": "Climate Science Data and Evaluation"
+          }
+        ]
+      }
     },
     "candidate-6345de727ba709e9": {
       "title": "AlphaPre: Amplitude-Phase Disentanglement Model for Precipitation Nowcasting",
@@ -10291,7 +10467,7 @@
       "url": "https://openaccess.thecvf.com/content/ICCV2023/html/Liu_Seeing_Beyond_the_Patch_Scale-Adaptive_Semantic_Segmentation_of_High-resolution_Remote_ICCV_2023_paper.html",
       "venue": "ICCV",
       "year": 2023,
-      "status": "needs-abstract-review",
+      "status": "published",
       "existingPaperId": null,
       "discoveredAt": "2026-12-06T15:35:29+00:00",
       "discoveries": [
@@ -10307,7 +10483,25 @@
       "keywordGroups": [
         "earth-observation"
       ],
-      "possibleExistingMatches": []
+      "possibleExistingMatches": [],
+      "paperId": "arxiv-2309.15372",
+      "arxiv": "2309.15372",
+      "review": {
+        "checkedAt": "2026-12-06T22:06:17+00:00",
+        "decision": "include",
+        "reason": "Reinforcement-learned scale selection uses a global thumbnail and location mask to adapt segmentation context beyond fixed high-resolution remote-sensing image patches.",
+        "sources": [
+          "https://openaccess.thecvf.com/content/ICCV2023/html/Liu_Seeing_Beyond_the_Patch_Scale-Adaptive_Semantic_Segmentation_of_High-resolution_Remote_ICCV_2023_paper.html",
+          "https://arxiv.org/abs/2309.15372"
+        ],
+        "basis": "Official venue, authors and date metadata; arXiv identity/non-withdrawal; substantive method/benchmark relevance; complete alphaXiv EN/ZH bodies. Bibliography parsing is separately recorded, not represented as manual full-paper close reading.",
+        "memberships": [
+          {
+            "file": "segmentation.md",
+            "section": "Adaptive Context and Scale Selection"
+          }
+        ]
+      }
     },
     "candidate-ffafc7ee8d412825": {
       "title": "PivotNet: Vectorized Pivot Learning for End-to-end HD Map Construction",
@@ -11228,6 +11422,26 @@
           "paper": "https://openaccess.thecvf.com/content/ICCV2023/html/Deuser_Sample4Geo_Hard_Negative_Sampling_For_Cross-View_Geo-Localisation_ICCV_2023_paper.html",
           "checkedAt": "2026-12-06T15:35:29+00:00",
           "basis": "title-screen"
+        },
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-bdbe7062c7a8ddb7",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2512.02697v5#bib.bib57",
+          "checkedAt": "2026-12-06T21:50:02+00:00",
+          "edge": "pair-906f814db333b92ed90a9c21",
+          "basis": "Explicit bibliography title; not a related-paper recommendation."
+        },
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-bdbe7062c7a8ddb7",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2512.02697v1#bib.bib6",
+          "checkedAt": "2026-12-06T21:54:52+00:00",
+          "edge": "pair-503677af1b5bce83945063ff",
+          "basis": "Explicit bibliography title; not a related-paper recommendation."
         }
       ],
       "keywordGroups": [
@@ -12700,6 +12914,36 @@
           "paper": "https://openaccess.thecvf.com/content/ICCV2025/html/Ye_Where_am_I_Cross-View_Geo-localization_with_Natural_Language_Descriptions_ICCV_2025_paper.html",
           "checkedAt": "2026-12-06T15:35:57+00:00",
           "basis": "title-screen"
+        },
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-bdbe7062c7a8ddb7",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2512.02697v5#bib.bib28",
+          "checkedAt": "2026-12-06T21:50:02+00:00",
+          "edge": "pair-f992e41c6e292bcf585f3222",
+          "basis": "Explicit bibliography title; not a related-paper recommendation."
+        },
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-bdbe7062c7a8ddb7",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2512.02697v1#bib.bib40",
+          "checkedAt": "2026-12-06T21:54:52+00:00",
+          "edge": "pair-e5801a6970fc381ce5387d46",
+          "basis": "Explicit bibliography title; not a related-paper recommendation."
+        },
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-bdbe7062c7a8ddb7",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2512.02697v1#bib.bib43",
+          "checkedAt": "2026-12-06T21:54:52+00:00",
+          "edge": "pair-e5801a6970fc381ce5387d46",
+          "basis": "Explicit bibliography title; not a related-paper recommendation."
         }
       ],
       "keywordGroups": [
@@ -15683,6 +15927,16 @@
           "checkedAt": "2026-12-06T18:12:27+00:00",
           "edge": "2502.00338->2402.04290",
           "basis": "Explicit bibliography title; not a related-paper recommendation."
+        },
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-1714b766a08216ce",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2510.15978v1#bib.bib29",
+          "checkedAt": "2026-12-06T21:49:42+00:00",
+          "edge": "pair-56946a2abc3f4bd1c89efab1",
+          "basis": "Explicit bibliography title; not a related-paper recommendation."
         }
       ],
       "keywordGroups": [
@@ -15706,6 +15960,16 @@
           "paper": "https://proceedings.mlr.press/v235/huang24h.html",
           "checkedAt": "2026-12-06T15:36:25+00:00",
           "basis": "title-screen"
+        },
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-1714b766a08216ce",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2510.15978v1#bib.bib48",
+          "checkedAt": "2026-12-06T21:49:42+00:00",
+          "edge": "pair-42fbc8012c6918aa86021275",
+          "basis": "Explicit bibliography title; not a related-paper recommendation."
         }
       ],
       "keywordGroups": [
@@ -16005,6 +16269,26 @@
           "paper": "https://arxiv.org/html/2509.04334v5#bib.bib28",
           "checkedAt": "2026-12-06T21:21:51+00:00",
           "edge": "pair-bc7e71126b53765f42d4a477",
+          "basis": "Explicit bibliography title; not a related-paper recommendation."
+        },
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-bdbe7062c7a8ddb7",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2512.02697v5#bib.bib36",
+          "checkedAt": "2026-12-06T21:50:02+00:00",
+          "edge": "pair-cb8f5009b740a5dcd25e4461",
+          "basis": "Explicit bibliography title; not a related-paper recommendation."
+        },
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-bdbe7062c7a8ddb7",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2512.02697v1#bib.bib19",
+          "checkedAt": "2026-12-06T21:54:52+00:00",
+          "edge": "pair-5cf7999566a5a42faf3d3bc9",
           "basis": "Explicit bibliography title; not a related-paper recommendation."
         }
       ],
@@ -16402,6 +16686,16 @@
           "paper": "https://proceedings.mlr.press/v235/xiao24a.html",
           "checkedAt": "2026-12-06T15:36:25+00:00",
           "basis": "title-screen"
+        },
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-1714b766a08216ce",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2510.15978v1#bib.bib46",
+          "checkedAt": "2026-12-06T21:49:42+00:00",
+          "edge": "pair-d1d8517b01088f8df6b18408",
+          "basis": "Explicit bibliography title; not a related-paper recommendation."
         }
       ],
       "keywordGroups": [
@@ -19757,6 +20051,16 @@
           "checkedAt": "2026-12-06T20:42:05+00:00",
           "edge": "pair-86fc10d736b217338aa4c2c5",
           "basis": "Explicit bibliography title; not a related-paper recommendation."
+        },
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-1714b766a08216ce",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2510.15978v1#bib.bib34",
+          "checkedAt": "2026-12-06T21:49:42+00:00",
+          "edge": "pair-8a752e32e384ea451aa22edd",
+          "basis": "Explicit bibliography title; not a related-paper recommendation."
         }
       ],
       "keywordGroups": [
@@ -20009,6 +20313,26 @@
           "paper": "https://proceedings.neurips.cc/paper_files/paper/2023/hash/112d8e0c7563de6e3408b49a09b4d8a3-Abstract-Conference.html",
           "checkedAt": "2026-12-06T15:38:49+00:00",
           "basis": "title-screen"
+        },
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-bdbe7062c7a8ddb7",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2512.02697v5#bib.bib63",
+          "checkedAt": "2026-12-06T21:50:02+00:00",
+          "edge": "pair-00fdd76f0d6cbca0796b229a",
+          "basis": "Explicit bibliography title; not a related-paper recommendation."
+        },
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-bdbe7062c7a8ddb7",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2512.02697v1#bib.bib33",
+          "checkedAt": "2026-12-06T21:54:52+00:00",
+          "edge": "pair-b9d7d96bd6e62255450324c9",
+          "basis": "Explicit bibliography title; not a related-paper recommendation."
         }
       ],
       "keywordGroups": [
@@ -20218,6 +20542,16 @@
           "paper": "https://arxiv.org/html/2509.04334v5#bib.bib41",
           "checkedAt": "2026-12-06T21:21:51+00:00",
           "edge": "pair-66e348eb1ed180dcdf102dc5",
+          "basis": "Explicit bibliography title; not a related-paper recommendation."
+        },
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-0e649b61467b139a",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2405.14702v2#bib.bib29",
+          "checkedAt": "2026-12-06T21:49:34+00:00",
+          "edge": "pair-a422045e82947a701a3a4e76",
           "basis": "Explicit bibliography title; not a related-paper recommendation."
         }
       ],
@@ -20907,6 +21241,16 @@
           "checkedAt": "2026-12-06T20:42:12+00:00",
           "edge": "pair-59fd03b725e7ad912c89f079",
           "basis": "Explicit bibliography title; not a related-paper recommendation."
+        },
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-1714b766a08216ce",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2510.15978v1#bib.bib27",
+          "checkedAt": "2026-12-06T21:49:42+00:00",
+          "edge": "pair-b2f238f0d3df9c1fabbc361e",
+          "basis": "Explicit bibliography title; not a related-paper recommendation."
         }
       ],
       "keywordGroups": [
@@ -21167,6 +21511,16 @@
           "paper": "https://proceedings.neurips.cc/paper_files/paper/2024/hash/298c3e32d7d402189444be2ff5d19979-Abstract-Conference.html",
           "checkedAt": "2026-12-06T15:39:00+00:00",
           "basis": "title-screen"
+        },
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-1714b766a08216ce",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2510.15978v1#bib.bib21",
+          "checkedAt": "2026-12-06T21:49:42+00:00",
+          "edge": "pair-f2e54e05b6d550e77468c4b0",
+          "basis": "Explicit bibliography title; not a related-paper recommendation."
         }
       ],
       "keywordGroups": [
@@ -21527,7 +21881,7 @@
       "track": "Main conference",
       "venue": "NeurIPS",
       "year": 2024,
-      "status": "needs-abstract-review",
+      "status": "published",
       "existingPaperId": null,
       "discoveredAt": "2026-12-06T15:39:00+00:00",
       "discoveries": [
@@ -21573,7 +21927,25 @@
       "keywordGroups": [
         "geographic-reasoning"
       ],
-      "possibleExistingMatches": []
+      "possibleExistingMatches": [],
+      "paperId": "arxiv-2405.14702",
+      "arxiv": "2405.14702",
+      "review": {
+        "checkedAt": "2026-12-06T22:06:17+00:00",
+        "decision": "include",
+        "reason": "GPS/text/image alignment, prompt diversification and learned candidate verification combine retrieval and multimodal generation for worldwide photo geolocation.",
+        "sources": [
+          "https://proceedings.neurips.cc/paper_files/paper/2024/hash/5f2f5882d6166d814629ada0cd95f9a0-Abstract-Conference.html",
+          "https://arxiv.org/abs/2405.14702"
+        ],
+        "basis": "Official venue, authors and date metadata; arXiv identity/non-withdrawal; substantive method/benchmark relevance; complete alphaXiv EN/ZH bodies. Bibliography parsing is separately recorded, not represented as manual full-paper close reading.",
+        "memberships": [
+          {
+            "file": "geo-localization.md",
+            "section": "Global Visual Geo-Localization"
+          }
+        ]
+      }
     },
     "candidate-79f81a2e967d88db": {
       "title": "Precipitation Downscaling with Spatiotemporal Video Diffusion",
@@ -22689,7 +23061,7 @@
       "track": "Main conference",
       "venue": "NeurIPS",
       "year": 2024,
-      "status": "needs-abstract-review",
+      "status": "published",
       "existingPaperId": null,
       "discoveredAt": "2026-12-06T15:39:00+00:00",
       "discoveries": [
@@ -22705,7 +23077,25 @@
       "keywordGroups": [
         "geographic-reasoning"
       ],
-      "possibleExistingMatches": []
+      "possibleExistingMatches": [],
+      "paperId": "arxiv-2412.08287",
+      "arxiv": "2412.08287",
+      "review": {
+        "checkedAt": "2026-12-06T22:06:17+00:00",
+        "decision": "include",
+        "reason": "A graph neural network integrates capacitated spanning-tree optimization for structured, decision-aware geographical districting; observed-city optimization is distinct from generic EO interpretation.",
+        "sources": [
+          "https://proceedings.neurips.cc/paper_files/paper/2024/hash/e878c8f38381d0964677fb9536c494ee-Abstract-Conference.html",
+          "https://arxiv.org/abs/2412.08287"
+        ],
+        "basis": "Official venue, authors and date metadata; arXiv identity/non-withdrawal; substantive method/benchmark relevance; complete alphaXiv EN/ZH bodies. Bibliography parsing is separately recorded, not represented as manual full-paper close reading.",
+        "memberships": [
+          {
+            "file": "embeddings.md",
+            "section": "Decision-Aware Geographic Graph Learning"
+          }
+        ]
+      }
     },
     "candidate-bf74585b43554c1d": {
       "title": "Activation Map Compression through Tensor Decomposition for Deep Learning",
@@ -23460,7 +23850,7 @@
       "track": "Main conference",
       "venue": "NeurIPS",
       "year": 2025,
-      "status": "needs-abstract-review",
+      "status": "published",
       "existingPaperId": null,
       "discoveredAt": "2026-12-06T15:39:13+00:00",
       "discoveries": [
@@ -23476,7 +23866,25 @@
       "keywordGroups": [
         "earth-observation"
       ],
-      "possibleExistingMatches": []
+      "possibleExistingMatches": [],
+      "paperId": "arxiv-2506.14786",
+      "arxiv": "2506.14786",
+      "review": {
+        "checkedAt": "2026-12-06T22:06:17+00:00",
+        "decision": "include",
+        "reason": "Physics-informed positional indices and variant-frequency encoding align satellite images with numerical time series in VLM-based typhoon forecasting.",
+        "sources": [
+          "https://proceedings.neurips.cc/paper_files/paper/2025/hash/4c12860f95ba4801b11c8405f7ba5679-Abstract-Conference.html",
+          "https://arxiv.org/abs/2506.14786"
+        ],
+        "basis": "Official venue, authors and date metadata; arXiv identity/non-withdrawal; substantive method/benchmark relevance; complete alphaXiv EN/ZH bodies. Bibliography parsing is separately recorded, not represented as manual full-paper close reading.",
+        "memberships": [
+          {
+            "file": "earth_systems.md",
+            "section": "Spatiotemporal Forecasting"
+          }
+        ]
+      }
     },
     "candidate-63115e4453b43921": {
       "title": "Momentum-SAM: Sharpness Aware Minimization without Computational Overhead",
@@ -24891,7 +25299,7 @@
       "track": "Main conference",
       "venue": "NeurIPS",
       "year": 2025,
-      "status": "needs-abstract-review",
+      "status": "published",
       "existingPaperId": null,
       "discoveredAt": "2026-12-06T15:39:13+00:00",
       "discoveries": [
@@ -24908,7 +25316,25 @@
         "earth-observation",
         "earth-systems"
       ],
-      "possibleExistingMatches": []
+      "possibleExistingMatches": [],
+      "paperId": "arxiv-2510.15978",
+      "arxiv": "2510.15978",
+      "review": {
+        "checkedAt": "2026-12-06T22:06:17+00:00",
+        "decision": "include",
+        "reason": "Masked multimodal satellite assimilation and boundary-conditioned spatiotemporal transformers forecast directly in irregular observation space rather than relying solely on reanalysis targets.",
+        "sources": [
+          "https://proceedings.neurips.cc/paper_files/paper/2025/hash/da8a39bc39ae1c89dd6ebb1e3bcbb3f3-Abstract-Conference.html",
+          "https://arxiv.org/abs/2510.15978"
+        ],
+        "basis": "Official venue, authors and date metadata; arXiv identity/non-withdrawal; substantive method/benchmark relevance; complete alphaXiv EN/ZH bodies. Bibliography parsing is separately recorded, not represented as manual full-paper close reading.",
+        "memberships": [
+          {
+            "file": "earth_systems.md",
+            "section": "Data Assimilation and Inverse Modeling"
+          }
+        ]
+      }
     },
     "candidate-81b906f6cbf509e4": {
       "title": "DiffLiG: Diffusion-enhanced Liquid Graph with Attention Propagation for Grid-to-Station Precipitation Correction",
@@ -25483,7 +25909,7 @@
       "track": "Main conference",
       "venue": "EMNLP",
       "year": 2025,
-      "status": "needs-abstract-review",
+      "status": "published",
       "existingPaperId": null,
       "discoveredAt": "2026-12-06T15:39:33+00:00",
       "discoveries": [
@@ -25499,7 +25925,25 @@
       "keywordGroups": [
         "geographic-reasoning"
       ],
-      "possibleExistingMatches": []
+      "possibleExistingMatches": [],
+      "paperId": "arxiv-2506.03371",
+      "arxiv": "2506.03371",
+      "review": {
+        "checkedAt": "2026-12-06T22:06:17+00:00",
+        "decision": "include",
+        "reason": "Fine-grained Korean street-view geography, functional/high-exposure captions and a three-path VLM protocol reveal modality-dependent location exposure and spatial biases.",
+        "sources": [
+          "https://aclanthology.org/2025.emnlp-main.501/",
+          "https://arxiv.org/abs/2506.03371"
+        ],
+        "basis": "Official venue, authors and date metadata; arXiv identity/non-withdrawal; substantive method/benchmark relevance; complete alphaXiv EN/ZH bodies. Bibliography parsing is separately recorded, not represented as manual full-paper close reading.",
+        "memberships": [
+          {
+            "file": "benchmarks.md",
+            "section": "Geolocation Privacy and Responsible Use"
+          }
+        ]
+      }
     },
     "candidate-ad2255fc6e170a09": {
       "title": "Voice of a Continent: Mapping Africa’s Speech Technology Frontier",
@@ -31080,6 +31524,26 @@
           "edge": "W4407023398->W4367859967",
           "checkedAt": "2026-12-06T15:49:51+00:00",
           "api": "https://api.openalex.org/works?filter=cites%3AW4367859967%2Cfrom_publication_date%3A2022-01-01%2Cto_publication_date%3A2026-12-06&per-page=100&sort=publication_date%3Adesc&cursor=%2A"
+        },
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-bdbe7062c7a8ddb7",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2512.02697v5#bib.bib11",
+          "checkedAt": "2026-12-06T21:50:02+00:00",
+          "edge": "pair-4b0542cdd01b3f39f8aa0f8f",
+          "basis": "Explicit bibliography title; not a related-paper recommendation."
+        },
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-bdbe7062c7a8ddb7",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2512.02697v1#bib.bib17",
+          "checkedAt": "2026-12-06T21:54:52+00:00",
+          "edge": "pair-a71c2f06de56cbea75f0bfab",
+          "basis": "Explicit bibliography title; not a related-paper recommendation."
         }
       ],
       "keywordGroups": [
@@ -31349,6 +31813,16 @@
           "paper": "https://arxiv.org/html/2509.04334v5#bib.bib58",
           "checkedAt": "2026-12-06T21:21:51+00:00",
           "edge": "pair-1ad25bba70044e2e208dbf2b",
+          "basis": "Explicit bibliography title; not a related-paper recommendation."
+        },
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-0e649b61467b139a",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2405.14702v2#bib.bib43",
+          "checkedAt": "2026-12-06T21:49:34+00:00",
+          "edge": "pair-b36529f3f4a0f42cb25e1ec1",
           "basis": "Explicit bibliography title; not a related-paper recommendation."
         }
       ],
@@ -32443,6 +32917,16 @@
           "paper": "https://arxiv.org/html/2602.12617v1#bib.bib53",
           "checkedAt": "2026-12-06T21:21:46+00:00",
           "edge": "pair-606c231ec0e4ac9c78ab2563",
+          "basis": "Explicit bibliography title; not a related-paper recommendation."
+        },
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-0e649b61467b139a",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2405.14702v2#bib.bib20",
+          "checkedAt": "2026-12-06T21:49:34+00:00",
+          "edge": "pair-14a0f6aa32053bd0e5317999",
           "basis": "Explicit bibliography title; not a related-paper recommendation."
         }
       ],
@@ -35812,6 +36296,16 @@
           "paper": "https://iclr.cc/virtual/2025/poster/27936",
           "checkedAt": "2026-12-06T15:58:56+00:00",
           "basis": "title-screen"
+        },
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-1714b766a08216ce",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2510.15978v1#bib.bib28",
+          "checkedAt": "2026-12-06T21:49:42+00:00",
+          "edge": "pair-8d9f81ab2d7fb61e97d5dc3c",
+          "basis": "Explicit bibliography title; not a related-paper recommendation."
         }
       ],
       "keywordGroups": [
@@ -36099,6 +36593,16 @@
           "paper": "https://iclr.cc/virtual/2025/poster/28660",
           "checkedAt": "2026-12-06T15:58:56+00:00",
           "basis": "title-screen"
+        },
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-1714b766a08216ce",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2510.15978v1#bib.bib20",
+          "checkedAt": "2026-12-06T21:49:42+00:00",
+          "edge": "pair-3b767085285cdbe09577a853",
+          "basis": "Explicit bibliography title; not a related-paper recommendation."
         }
       ],
       "keywordGroups": [
@@ -39197,6 +39701,26 @@
           "paper": "https://ijcai.org/proceedings/2025/133",
           "checkedAt": "2026-12-06T15:59:26+00:00",
           "basis": "title-screen"
+        },
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-bdbe7062c7a8ddb7",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2512.02697v5#bib.bib61",
+          "checkedAt": "2026-12-06T21:50:02+00:00",
+          "edge": "pair-76a2d6bf2baca23750bea0da",
+          "basis": "Explicit bibliography title; not a related-paper recommendation."
+        },
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-bdbe7062c7a8ddb7",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2512.02697v1#bib.bib14",
+          "checkedAt": "2026-12-06T21:54:52+00:00",
+          "edge": "pair-26ec6769484730b521cf8529",
+          "basis": "Explicit bibliography title; not a related-paper recommendation."
         }
       ],
       "keywordGroups": [
@@ -41423,6 +41947,16 @@
           "paper": "https://arxiv.org/html/2508.03209v2#bib.bib30",
           "checkedAt": "2026-12-06T19:22:51+00:00",
           "edge": "2508.03209->2407.04952",
+          "basis": "Explicit bibliography title; not a related-paper recommendation."
+        },
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-f2e6bdbc6f40a684",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2506.03371v2#bib.bib13",
+          "checkedAt": "2026-12-06T21:49:50+00:00",
+          "edge": "pair-f406e16086b836b3b312b52b",
           "basis": "Explicit bibliography title; not a related-paper recommendation."
         }
       ],
@@ -44228,7 +44762,7 @@
       "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Song_GeoBridge_A_Semantic-Anchored_Multi-View_Foundation_Model_Bridging_Images_and_Text_CVPR_2026_paper.html",
       "venue": "CVPR",
       "year": 2026,
-      "status": "needs-abstract-review",
+      "status": "published",
       "existingPaperId": null,
       "discoveredAt": "2026-12-06T16:01:43+00:00",
       "discoveries": [
@@ -44239,12 +44773,40 @@
           "paper": "https://openaccess.thecvf.com/content/CVPR2026/html/Song_GeoBridge_A_Semantic-Anchored_Multi-View_Foundation_Model_Bridging_Images_and_Text_CVPR_2026_paper.html",
           "checkedAt": "2026-12-06T16:01:43+00:00",
           "basis": "title-screen"
+        },
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-bdbe7062c7a8ddb7",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2512.02697v5#bib.bib14",
+          "checkedAt": "2026-12-06T21:50:02+00:00",
+          "edge": "pair-b29d44231b3e697e4aae2956",
+          "basis": "Explicit bibliography title; not a related-paper recommendation."
         }
       ],
       "keywordGroups": [
         "geographic-reasoning"
       ],
-      "possibleExistingMatches": []
+      "possibleExistingMatches": [],
+      "paperId": "arxiv-2512.02697",
+      "arxiv": "2512.02697v1",
+      "review": {
+        "checkedAt": "2026-12-06T22:06:17+00:00",
+        "decision": "include",
+        "reason": "The original GeoBridge semantic-anchor model aligns drone, satellite, street-view and text; its exact v1 overview is kept distinct from the later GeoBridge++ extension.",
+        "sources": [
+          "https://openaccess.thecvf.com/content/CVPR2026/html/Song_GeoBridge_A_Semantic-Anchored_Multi-View_Foundation_Model_Bridging_Images_and_Text_CVPR_2026_paper.html",
+          "https://arxiv.org/abs/2512.02697v1"
+        ],
+        "basis": "Official venue, authors and date metadata; arXiv identity/non-withdrawal; substantive method/benchmark relevance; complete alphaXiv EN/ZH bodies. Bibliography parsing is separately recorded, not represented as manual full-paper close reading.",
+        "memberships": [
+          {
+            "file": "geo-localization.md",
+            "section": "Vision-Language Cross-View Localization"
+          }
+        ]
+      }
     },
     "candidate-b87481feed5b9b32": {
       "title": "ScenDi: 3D-to-2D Scene Diffusion Cascades for Urban Generation",
@@ -47063,6 +47625,26 @@
           "paper": "https://www.ecva.net/papers/eccv_2024/papers_ECCV/html/4592_ECCV_2024_paper.php",
           "checkedAt": "2026-12-06T16:02:21+00:00",
           "basis": "title-screen"
+        },
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-bdbe7062c7a8ddb7",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2512.02697v5#bib.bib34",
+          "checkedAt": "2026-12-06T21:50:02+00:00",
+          "edge": "pair-11b82be0f2b3eaa0ae39810b",
+          "basis": "Explicit bibliography title; not a related-paper recommendation."
+        },
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-bdbe7062c7a8ddb7",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2512.02697v1#bib.bib39",
+          "checkedAt": "2026-12-06T21:54:52+00:00",
+          "edge": "pair-638cd76f25276aa89ef0d20c",
+          "basis": "Explicit bibliography title; not a related-paper recommendation."
         }
       ],
       "keywordGroups": [
@@ -47273,6 +47855,36 @@
           "paper": "https://www.ecva.net/papers/eccv_2024/papers_ECCV/html/5379_ECCV_2024_paper.php",
           "checkedAt": "2026-12-06T16:02:21+00:00",
           "basis": "title-screen"
+        },
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-bdbe7062c7a8ddb7",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2512.02697v5#bib.bib15",
+          "checkedAt": "2026-12-06T21:50:02+00:00",
+          "edge": "pair-f7dd3adf41445b63f62fec79",
+          "basis": "Explicit bibliography title; not a related-paper recommendation."
+        },
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-bdbe7062c7a8ddb7",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2512.02697v1#bib.bib41",
+          "checkedAt": "2026-12-06T21:54:52+00:00",
+          "edge": "pair-912980d2217a11eb5697243e",
+          "basis": "Explicit bibliography title; not a related-paper recommendation."
+        },
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-bdbe7062c7a8ddb7",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2512.02697v1#bib.bib42",
+          "checkedAt": "2026-12-06T21:54:52+00:00",
+          "edge": "pair-912980d2217a11eb5697243e",
+          "basis": "Explicit bibliography title; not a related-paper recommendation."
         }
       ],
       "keywordGroups": [
@@ -48020,6 +48632,16 @@
           "paper": "https://www.ecva.net/papers/eccv_2024/papers_ECCV/html/8031_ECCV_2024_paper.php",
           "checkedAt": "2026-12-06T16:02:21+00:00",
           "basis": "title-screen"
+        },
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-f2e6bdbc6f40a684",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2506.03371v2#bib.bib5",
+          "checkedAt": "2026-12-06T21:49:50+00:00",
+          "edge": "pair-e17e8f778d6d528cf8c532a1",
+          "basis": "Explicit bibliography title; not a related-paper recommendation."
         }
       ],
       "keywordGroups": [
@@ -79647,6 +80269,16 @@
           "paper": "https://icml.cc/virtual/2026/poster/66614",
           "checkedAt": "2026-12-06T16:32:16+00:00",
           "basis": "title-screen"
+        },
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-bdbe7062c7a8ddb7",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2512.02697v5#bib.bib37",
+          "checkedAt": "2026-12-06T21:50:02+00:00",
+          "edge": "pair-d15ab0fafdfeeccc6bd8f3d5",
+          "basis": "Explicit bibliography title; not a related-paper recommendation."
         }
       ],
       "keywordGroups": [
@@ -79762,6 +80394,16 @@
           "paper": "https://icml.cc/virtual/2026/poster/64426",
           "checkedAt": "2026-12-06T16:32:16+00:00",
           "basis": "title-screen"
+        },
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-1714b766a08216ce",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2510.15978v1#bib.bib19",
+          "checkedAt": "2026-12-06T21:49:42+00:00",
+          "edge": "pair-9775f717ada03eadf385360e",
+          "basis": "Explicit bibliography title; not a related-paper recommendation."
         }
       ],
       "keywordGroups": [
@@ -87720,6 +88362,16 @@
           "paper": "https://ojs.aaai.org/index.php/AAAI/article/view/40681",
           "checkedAt": "2026-12-06T17:06:41.958Z",
           "basis": "Rendered official issue title; candidate only, no inclusion decision."
+        },
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-bdbe7062c7a8ddb7",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2512.02697v5#bib.bib27",
+          "checkedAt": "2026-12-06T21:50:02+00:00",
+          "edge": "pair-9b81d27a466fe222455b384a",
+          "basis": "Explicit bibliography title; not a related-paper recommendation."
         }
       ],
       "keywordGroups": [
@@ -90873,6 +91525,26 @@
           "paper": "https://ojs.aaai.org/index.php/AAAI/article/view/28554",
           "checkedAt": "2026-12-06T17:36:09.503Z",
           "basis": "Rendered title only. Scope, paper identity and individual track separately reviewed."
+        },
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-bdbe7062c7a8ddb7",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2512.02697v5#bib.bib60",
+          "checkedAt": "2026-12-06T21:50:02+00:00",
+          "edge": "pair-68d0db976a66cce1340cede5",
+          "basis": "Explicit bibliography title; not a related-paper recommendation."
+        },
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-bdbe7062c7a8ddb7",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2512.02697v1#bib.bib44",
+          "checkedAt": "2026-12-06T21:54:52+00:00",
+          "edge": "pair-73d5d3781e38304b417bbbd7",
+          "basis": "Explicit bibliography title; not a related-paper recommendation."
         }
       ],
       "keywordGroups": [
@@ -91813,6 +92485,16 @@
           "checkedAt": "2026-12-06T21:21:46+00:00",
           "edge": "pair-c9eac00d3940d9f974180fb3",
           "basis": "Explicit bibliography title; not a related-paper recommendation."
+        },
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-bdbe7062c7a8ddb7",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2512.02697v5#bib.bib65",
+          "checkedAt": "2026-12-06T21:50:02+00:00",
+          "edge": "pair-34b3e9e25f31ac2331134566",
+          "basis": "Explicit bibliography title; not a related-paper recommendation."
         }
       ],
       "keywordGroups": [
@@ -91954,6 +92636,16 @@
           "paper": "https://arxiv.org/html/2509.04334v5#bib.bib54",
           "checkedAt": "2026-12-06T21:21:51+00:00",
           "edge": "pair-9de8f3095f863a8fbee41959",
+          "basis": "Explicit bibliography title; not a related-paper recommendation."
+        },
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-0e649b61467b139a",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2405.14702v2#bib.bib37",
+          "checkedAt": "2026-12-06T21:49:34+00:00",
+          "edge": "pair-6e3399c2346902e3a2e967c9",
           "basis": "Explicit bibliography title; not a related-paper recommendation."
         }
       ],
@@ -92345,6 +93037,16 @@
           "paper": "https://arxiv.org/html/2509.04334v5#bib.bib55",
           "checkedAt": "2026-12-06T21:21:51+00:00",
           "edge": "pair-459cc9914f4e705f4ca2f11a",
+          "basis": "Explicit bibliography title; not a related-paper recommendation."
+        },
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-0e649b61467b139a",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2405.14702v2#bib.bib39",
+          "checkedAt": "2026-12-06T21:49:34+00:00",
+          "edge": "pair-637f70494f34a34a866af5ac",
           "basis": "Explicit bibliography title; not a related-paper recommendation."
         }
       ],
@@ -92949,6 +93651,26 @@
           "checkedAt": "2026-12-06T21:21:42+00:00",
           "edge": "pair-261d9026bb38ba028b98620c",
           "basis": "Explicit bibliography title; not a related-paper recommendation."
+        },
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-1714b766a08216ce",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2510.15978v1#bib.bib3",
+          "checkedAt": "2026-12-06T21:49:42+00:00",
+          "edge": "pair-dc03febaa1f742fd3873b12a",
+          "basis": "Explicit bibliography title; not a related-paper recommendation."
+        },
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-63b886e09ea54362",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2506.14786v1#bib.bib3",
+          "checkedAt": "2026-12-06T21:54:47+00:00",
+          "edge": "pair-6c37a52c1898cfc1deb95712",
+          "basis": "Explicit bibliography title; not a related-paper recommendation."
         }
       ],
       "keywordGroups": [
@@ -93082,6 +93804,16 @@
           "checkedAt": "2026-12-06T21:21:42+00:00",
           "edge": "pair-faa4b19b5f3e619e63422bb8",
           "basis": "Explicit bibliography title; not a related-paper recommendation."
+        },
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-1714b766a08216ce",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2510.15978v1#bib.bib24",
+          "checkedAt": "2026-12-06T21:49:42+00:00",
+          "edge": "pair-f47a7a9c6becff496311481e",
+          "basis": "Explicit bibliography title; not a related-paper recommendation."
         }
       ],
       "keywordGroups": [
@@ -93175,6 +93907,16 @@
           "paper": "https://arxiv.org/html/2410.05431v2#bib.bib21",
           "checkedAt": "2026-12-06T21:21:42+00:00",
           "edge": "pair-62ec915c0ae86501d0833d17",
+          "basis": "Explicit bibliography title; not a related-paper recommendation."
+        },
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-1714b766a08216ce",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2510.15978v1#bib.bib4",
+          "checkedAt": "2026-12-06T21:49:42+00:00",
+          "edge": "pair-99bba8276e5ab69cf947fd65",
           "basis": "Explicit bibliography title; not a related-paper recommendation."
         }
       ],
@@ -93349,6 +94091,16 @@
           "checkedAt": "2026-12-06T21:21:35+00:00",
           "edge": "pair-11bdc20274679078d3268336",
           "basis": "Explicit bibliography title; not a related-paper recommendation."
+        },
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-1714b766a08216ce",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2510.15978v1#bib.bib22",
+          "checkedAt": "2026-12-06T21:49:42+00:00",
+          "edge": "pair-39718751fa26428cfbb71e42",
+          "basis": "Explicit bibliography title; not a related-paper recommendation."
         }
       ],
       "keywordGroups": [
@@ -93521,6 +94273,16 @@
           "checkedAt": "2026-12-06T18:13:52+00:00",
           "edge": "2303.16198->bibliography-f6e0ebfa7a4ce871",
           "basis": "Explicit bibliography title; not a related-paper recommendation."
+        },
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-1714b766a08216ce",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2510.15978v1#bib.bib50",
+          "checkedAt": "2026-12-06T21:49:42+00:00",
+          "edge": "pair-3e85c0fa0b60d0d375ea5955",
+          "basis": "Explicit bibliography title; not a related-paper recommendation."
         }
       ],
       "keywordGroups": [
@@ -93564,6 +94326,16 @@
           "paper": "https://arxiv.org/html/2310.05517v2#bib.bib42",
           "checkedAt": "2026-12-06T20:42:05+00:00",
           "edge": "pair-f926a95c5b77b8ff95f0942a",
+          "basis": "Explicit bibliography title; not a related-paper recommendation."
+        },
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-1714b766a08216ce",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2510.15978v1#bib.bib26",
+          "checkedAt": "2026-12-06T21:49:42+00:00",
+          "edge": "pair-45e3f403724621adc90edef0",
           "basis": "Explicit bibliography title; not a related-paper recommendation."
         }
       ],
@@ -93638,6 +94410,16 @@
           "paper": "https://arxiv.org/html/2510.18707v1#bib.bib4",
           "checkedAt": "2026-12-06T21:21:35+00:00",
           "edge": "pair-59b4d7bb6a85fd8ef0d4c451",
+          "basis": "Explicit bibliography title; not a related-paper recommendation."
+        },
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-1714b766a08216ce",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2510.15978v1#bib.bib6",
+          "checkedAt": "2026-12-06T21:49:42+00:00",
+          "edge": "pair-a81ee86822d6a906a4cbe085",
           "basis": "Explicit bibliography title; not a related-paper recommendation."
         }
       ],
@@ -93732,6 +94514,16 @@
           "paper": "https://arxiv.org/html/2410.05431v2#bib.bib6",
           "checkedAt": "2026-12-06T21:21:42+00:00",
           "edge": "pair-483f9f1f92daba70ca8f9c48",
+          "basis": "Explicit bibliography title; not a related-paper recommendation."
+        },
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-1714b766a08216ce",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2510.15978v1#bib.bib5",
+          "checkedAt": "2026-12-06T21:49:42+00:00",
+          "edge": "pair-cd50d226c5bb6fd5e2db2bf8",
           "basis": "Explicit bibliography title; not a related-paper recommendation."
         }
       ],
@@ -94290,6 +95082,16 @@
           "checkedAt": "2026-12-06T20:42:12+00:00",
           "edge": "pair-62342ea7d556c3dddd5ab2e2",
           "basis": "Explicit bibliography title; not a related-paper recommendation."
+        },
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-d0754d9ac8336e87",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2505.10281v1#bib.bib31",
+          "checkedAt": "2026-12-06T21:49:38+00:00",
+          "edge": "pair-93343e61fec7df432e66b2c0",
+          "basis": "Explicit bibliography title; not a related-paper recommendation."
         }
       ],
       "keywordGroups": [
@@ -94463,6 +95265,16 @@
           "paper": "https://arxiv.org/html/2509.04334v5#bib.bib53",
           "checkedAt": "2026-12-06T21:21:51+00:00",
           "edge": "pair-8322ca929abeaf843c145154",
+          "basis": "Explicit bibliography title; not a related-paper recommendation."
+        },
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-0e649b61467b139a",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2405.14702v2#bib.bib36",
+          "checkedAt": "2026-12-06T21:49:34+00:00",
+          "edge": "pair-2e1bc72e9e526edbda57587e",
           "basis": "Explicit bibliography title; not a related-paper recommendation."
         }
       ],
@@ -94800,6 +95612,16 @@
           "checkedAt": "2026-12-06T18:13:52+00:00",
           "edge": "2303.16198->bibliography-0b6aa64ca6a04392",
           "basis": "Explicit bibliography title; not a related-paper recommendation."
+        },
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-d0754d9ac8336e87",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2505.10281v1#bib.bib29",
+          "checkedAt": "2026-12-06T21:49:38+00:00",
+          "edge": "pair-f9def9dd52eb80893609f320",
+          "basis": "Explicit bibliography title; not a related-paper recommendation."
         }
       ],
       "keywordGroups": [
@@ -95017,6 +95839,16 @@
           "checkedAt": "2026-12-06T18:44:53+00:00",
           "edge": "2603.02522->bibliography-3ed4f169a3214291",
           "basis": "Explicit bibliography title; not a related-paper recommendation."
+        },
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-b3d474f13d1b6794",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2309.15372v1#bib.bib38",
+          "checkedAt": "2026-12-06T21:49:58+00:00",
+          "edge": "pair-c5a04c38455ddfe3c1502b76",
+          "basis": "Explicit bibliography title; not a related-paper recommendation."
         }
       ],
       "keywordGroups": [
@@ -95164,6 +95996,16 @@
           "paper": "https://arxiv.org/html/2403.16831v3#bib.bib16",
           "checkedAt": "2026-12-06T18:44:57+00:00",
           "edge": "2403.16831->bibliography-53bb75bc8911fe10",
+          "basis": "Explicit bibliography title; not a related-paper recommendation."
+        },
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-f2e6bdbc6f40a684",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2506.03371v2#bib.bib37",
+          "checkedAt": "2026-12-06T21:49:50+00:00",
+          "edge": "pair-5934f3e458e71f93383b8bf1",
           "basis": "Explicit bibliography title; not a related-paper recommendation."
         }
       ],
@@ -97342,6 +98184,16 @@
           "checkedAt": "2026-12-06T21:21:51+00:00",
           "edge": "pair-73122158cb3e9a514ef0ad13",
           "basis": "Explicit bibliography title; not a related-paper recommendation."
+        },
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-f2e6bdbc6f40a684",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2506.03371v2#bib.bib18",
+          "checkedAt": "2026-12-06T21:49:50+00:00",
+          "edge": "pair-71c536e34b39cedab2dfdde7",
+          "basis": "Explicit bibliography title; not a related-paper recommendation."
         }
       ],
       "keywordGroups": [
@@ -97385,6 +98237,16 @@
           "paper": "https://arxiv.org/html/2602.12617v1#bib.bib56",
           "checkedAt": "2026-12-06T21:21:46+00:00",
           "edge": "pair-a87c951e1d97e530a501dd50",
+          "basis": "Explicit bibliography title; not a related-paper recommendation."
+        },
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-f2e6bdbc6f40a684",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2506.03371v2#bib.bib46",
+          "checkedAt": "2026-12-06T21:49:50+00:00",
+          "edge": "pair-e46dc5d395c969d43efe133c",
           "basis": "Explicit bibliography title; not a related-paper recommendation."
         }
       ],
@@ -97505,6 +98367,16 @@
           "paper": "https://arxiv.org/html/2408.12116v2#bib.bib32",
           "checkedAt": "2026-12-06T19:22:47+00:00",
           "edge": "bibliography-103ab3733f184f7f->2403.00813",
+          "basis": "Explicit bibliography title; not a related-paper recommendation."
+        },
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-63b886e09ea54362",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2506.14786v1#bib.bib23",
+          "checkedAt": "2026-12-06T21:54:47+00:00",
+          "edge": "pair-791074f267f81764adfce27e",
           "basis": "Explicit bibliography title; not a related-paper recommendation."
         }
       ],
@@ -102374,6 +103246,16 @@
           "checkedAt": "2026-12-06T21:21:51+00:00",
           "edge": "pair-7face44853b456032f4ca000",
           "basis": "Explicit bibliography title; not a related-paper recommendation."
+        },
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-f2e6bdbc6f40a684",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2506.03371v2#bib.bib45",
+          "checkedAt": "2026-12-06T21:49:50+00:00",
+          "edge": "pair-c863a9e53dfd108b852465f2",
+          "basis": "Explicit bibliography title; not a related-paper recommendation."
         }
       ],
       "keywordGroups": [
@@ -102431,6 +103313,16 @@
           "paper": "https://arxiv.org/html/2509.04334v5#bib.bib59",
           "checkedAt": "2026-12-06T21:21:51+00:00",
           "edge": "pair-516740e798224cc38c914b9a",
+          "basis": "Explicit bibliography title; not a related-paper recommendation."
+        },
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-0e649b61467b139a",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2405.14702v2#bib.bib47",
+          "checkedAt": "2026-12-06T21:49:34+00:00",
+          "edge": "pair-4eb1502ac86fe0ba23058c39",
           "basis": "Explicit bibliography title; not a related-paper recommendation."
         }
       ],
@@ -102721,6 +103613,16 @@
           "checkedAt": "2026-12-06T21:21:12+00:00",
           "edge": "pair-7d1d4f6d2bce4bec1f65c33b",
           "basis": "Explicit bibliography title; not a related-paper recommendation."
+        },
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-1714b766a08216ce",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2510.15978v1#bib.bib16",
+          "checkedAt": "2026-12-06T21:49:42+00:00",
+          "edge": "pair-86be1e49a28f31f18137c8ba",
+          "basis": "Explicit bibliography title; not a related-paper recommendation."
         }
       ],
       "keywordGroups": [
@@ -102792,6 +103694,16 @@
           "paper": "https://arxiv.org/html/2502.07814v1#bib.bib41",
           "checkedAt": "2026-12-06T21:21:12+00:00",
           "edge": "pair-4ca84ee1b9570228f128d89e",
+          "basis": "Explicit bibliography title; not a related-paper recommendation."
+        },
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-1714b766a08216ce",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2510.15978v1#bib.bib30",
+          "checkedAt": "2026-12-06T21:49:42+00:00",
+          "edge": "pair-1fd366e21867ad85051cd278",
           "basis": "Explicit bibliography title; not a related-paper recommendation."
         }
       ],
@@ -103432,6 +104344,16 @@
           "checkedAt": "2026-12-06T21:21:38+00:00",
           "edge": "pair-f8501b1978490367fd5a67ac",
           "basis": "Explicit bibliography title; not a related-paper recommendation."
+        },
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-63b886e09ea54362",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2506.14786v1#bib.bib20",
+          "checkedAt": "2026-12-06T21:54:47+00:00",
+          "edge": "pair-a4e45b4b0f3c30cfb3fd9b7f",
+          "basis": "Explicit bibliography title; not a related-paper recommendation."
         }
       ],
       "keywordGroups": [
@@ -103456,6 +104378,16 @@
           "paper": "https://arxiv.org/html/2409.19058v2#bib.bib26",
           "checkedAt": "2026-12-06T21:21:38+00:00",
           "edge": "pair-75ef09f2d40fc947efebd364",
+          "basis": "Explicit bibliography title; not a related-paper recommendation."
+        },
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-d0754d9ac8336e87",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2505.10281v1#bib.bib13",
+          "checkedAt": "2026-12-06T21:49:38+00:00",
+          "edge": "pair-74a73a543a8039a22b730d90",
           "basis": "Explicit bibliography title; not a related-paper recommendation."
         }
       ],
@@ -103720,6 +104652,26 @@
           "paper": "https://arxiv.org/html/2410.05431v2#bib.bib34",
           "checkedAt": "2026-12-06T21:21:42+00:00",
           "edge": "pair-2a1fdb3d83a24d7260e01946",
+          "basis": "Explicit bibliography title; not a related-paper recommendation."
+        },
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-1714b766a08216ce",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2510.15978v1#bib.bib23",
+          "checkedAt": "2026-12-06T21:49:42+00:00",
+          "edge": "pair-c4f84310f7fbde8646ed6f57",
+          "basis": "Explicit bibliography title; not a related-paper recommendation."
+        },
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-63b886e09ea54362",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2506.14786v1#bib.bib38",
+          "checkedAt": "2026-12-06T21:54:47+00:00",
+          "edge": "pair-1f496257c7c0640bb4a10b35",
           "basis": "Explicit bibliography title; not a related-paper recommendation."
         }
       ],
@@ -104166,6 +105118,16 @@
           "checkedAt": "2026-12-06T21:21:51+00:00",
           "edge": "pair-280102af2c8f51712bbfc7d1",
           "basis": "Explicit bibliography title; not a related-paper recommendation."
+        },
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-0e649b61467b139a",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2405.14702v2#bib.bib35",
+          "checkedAt": "2026-12-06T21:49:34+00:00",
+          "edge": "pair-aca9bafee76567846d24240c",
+          "basis": "Explicit bibliography title; not a related-paper recommendation."
         }
       ],
       "keywordGroups": [
@@ -104394,7 +105356,1396 @@
       "keywordGroups": [
         "geographic-reasoning"
       ]
+    },
+    "candidate-b8904ae1ee9776a8": {
+      "title": "Machine learning for fog-and-low-stratus nowcasting from meteosat seviri satellite images",
+      "url": "https://arxiv.org/html/2505.10281v1#bib.bib1",
+      "venue": "Reference citation; venue unverified",
+      "year": 2023,
+      "status": "needs-abstract-review",
+      "existingPaperId": null,
+      "discoveredAt": "2026-12-06T21:49:38+00:00",
+      "discoveries": [
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-d0754d9ac8336e87",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2505.10281v1#bib.bib1",
+          "checkedAt": "2026-12-06T21:49:38+00:00",
+          "edge": "pair-e75b4fbfbf4ed174af791602",
+          "basis": "Explicit bibliography title; not a related-paper recommendation."
+        }
+      ],
+      "keywordGroups": [
+        "earth-observation"
+      ]
+    },
+    "candidate-8631f437f60f848d": {
+      "title": "Weakly supervised sea fog detection in remote sensing images via prototype learning",
+      "url": "https://arxiv.org/html/2505.10281v1#bib.bib12",
+      "venue": "Reference citation; venue unverified",
+      "year": 2023,
+      "status": "needs-abstract-review",
+      "existingPaperId": null,
+      "discoveredAt": "2026-12-06T21:49:38+00:00",
+      "discoveries": [
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-d0754d9ac8336e87",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2505.10281v1#bib.bib12",
+          "checkedAt": "2026-12-06T21:49:38+00:00",
+          "edge": "pair-ab686f55efb710152b7089b1",
+          "basis": "Explicit bibliography title; not a related-paper recommendation."
+        }
+      ],
+      "keywordGroups": [
+        "earth-observation"
+      ]
+    },
+    "candidate-f78275aeca98abd3": {
+      "title": "Daytime sea fog identification based on multi-satellite information and the eca-transunet model",
+      "url": "https://arxiv.org/html/2505.10281v1#bib.bib19",
+      "venue": "Reference citation; venue unverified",
+      "year": 2023,
+      "status": "needs-abstract-review",
+      "existingPaperId": null,
+      "discoveredAt": "2026-12-06T21:49:38+00:00",
+      "discoveries": [
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-d0754d9ac8336e87",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2505.10281v1#bib.bib19",
+          "checkedAt": "2026-12-06T21:49:38+00:00",
+          "edge": "pair-6de7a2509d0d831501cacb59",
+          "basis": "Explicit bibliography title; not a related-paper recommendation."
+        }
+      ],
+      "keywordGroups": [
+        "earth-observation"
+      ]
+    },
+    "candidate-054e46585157b0f4": {
+      "title": "Enhanced oceanic fog nowcasting through satellite-based recurrent neural networks",
+      "url": "https://arxiv.org/html/2505.10281v1#bib.bib21",
+      "venue": "Reference citation; venue unverified",
+      "year": 2024,
+      "status": "needs-abstract-review",
+      "existingPaperId": null,
+      "discoveredAt": "2026-12-06T21:49:38+00:00",
+      "discoveries": [
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-d0754d9ac8336e87",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2505.10281v1#bib.bib21",
+          "checkedAt": "2026-12-06T21:49:38+00:00",
+          "edge": "pair-bc7c5e778478cc9836cb1d4f",
+          "basis": "Explicit bibliography title; not a related-paper recommendation."
+        }
+      ],
+      "keywordGroups": [
+        "earth-observation",
+        "earth-systems"
+      ]
+    },
+    "candidate-ad67efd807f82f9c": {
+      "title": "Spatio-temporal network for sea fog forecasting",
+      "url": "https://arxiv.org/html/2505.10281v1#bib.bib24",
+      "venue": "Reference citation; venue unverified",
+      "year": 2022,
+      "status": "needs-abstract-review",
+      "existingPaperId": null,
+      "discoveredAt": "2026-12-06T21:49:38+00:00",
+      "discoveries": [
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-d0754d9ac8336e87",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2505.10281v1#bib.bib24",
+          "checkedAt": "2026-12-06T21:49:38+00:00",
+          "edge": "pair-58f087ca655af79e4391b40a",
+          "basis": "Explicit bibliography title; not a related-paper recommendation."
+        }
+      ],
+      "keywordGroups": [
+        "maps-and-cities"
+      ]
+    },
+    "candidate-e211d08f83eef327": {
+      "title": "Automatic detection of daytime sea fog based on supervised classification techniques for fy-3d satellite",
+      "url": "https://arxiv.org/html/2505.10281v1#bib.bib36",
+      "venue": "Reference citation; venue unverified",
+      "year": 2023,
+      "status": "needs-abstract-review",
+      "existingPaperId": null,
+      "discoveredAt": "2026-12-06T21:49:38+00:00",
+      "discoveries": [
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-d0754d9ac8336e87",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2505.10281v1#bib.bib36",
+          "checkedAt": "2026-12-06T21:49:38+00:00",
+          "edge": "pair-234a275ca7e564036be5dd61",
+          "basis": "Explicit bibliography title; not a related-paper recommendation."
+        }
+      ],
+      "keywordGroups": [
+        "earth-observation"
+      ]
+    },
+    "candidate-fb75249579896cdf": {
+      "title": "Seamae: Masked pre-training with meteorological satellite imagery for sea fog detection",
+      "url": "https://arxiv.org/html/2505.10281v1#bib.bib39",
+      "venue": "Reference citation; venue unverified",
+      "year": 2023,
+      "status": "needs-abstract-review",
+      "existingPaperId": null,
+      "discoveredAt": "2026-12-06T21:49:38+00:00",
+      "discoveries": [
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-d0754d9ac8336e87",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2505.10281v1#bib.bib39",
+          "checkedAt": "2026-12-06T21:49:38+00:00",
+          "edge": "pair-52c229d67ffbf7384a405310",
+          "basis": "Explicit bibliography title; not a related-paper recommendation."
+        }
+      ],
+      "keywordGroups": [
+        "earth-observation",
+        "earth-systems"
+      ]
+    },
+    "candidate-8713ab96033d6da4": {
+      "title": "Physical processes in sea fog formation and characteristics of turbulent air-sea fluxes at socheongcho ocean research station in the yellow sea",
+      "url": "https://arxiv.org/html/2505.10281v1#bib.bib41",
+      "venue": "Reference citation; venue unverified",
+      "year": 2022,
+      "status": "needs-abstract-review",
+      "existingPaperId": null,
+      "discoveredAt": "2026-12-06T21:49:38+00:00",
+      "discoveries": [
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-d0754d9ac8336e87",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2505.10281v1#bib.bib41",
+          "checkedAt": "2026-12-06T21:49:38+00:00",
+          "edge": "pair-347df1b68c0ff779beffa401",
+          "basis": "Explicit bibliography title; not a related-paper recommendation."
+        }
+      ],
+      "keywordGroups": [
+        "earth-systems"
+      ]
+    },
+    "candidate-b1d7161eac41e160": {
+      "title": "Dual-branch neural network for sea fog detection in geostationary ocean color imager",
+      "url": "https://arxiv.org/html/2505.10281v1#bib.bib42",
+      "venue": "Reference citation; venue unverified",
+      "year": 2022,
+      "status": "needs-abstract-review",
+      "existingPaperId": null,
+      "discoveredAt": "2026-12-06T21:49:38+00:00",
+      "discoveries": [
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-d0754d9ac8336e87",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2505.10281v1#bib.bib42",
+          "checkedAt": "2026-12-06T21:49:38+00:00",
+          "edge": "pair-331ad63f24c0e860f13e256b",
+          "basis": "Explicit bibliography title; not a related-paper recommendation."
+        }
+      ],
+      "keywordGroups": [
+        "earth-systems"
+      ]
+    },
+    "candidate-fb2334ebc0f3f135": {
+      "title": "End-to-end data-driven weather prediction",
+      "url": "https://arxiv.org/html/2510.15978v1#bib.bib2",
+      "venue": "Reference citation; venue unverified",
+      "year": 2025,
+      "status": "needs-abstract-review",
+      "existingPaperId": null,
+      "discoveredAt": "2026-12-06T21:49:42+00:00",
+      "discoveries": [
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-1714b766a08216ce",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2510.15978v1#bib.bib2",
+          "checkedAt": "2026-12-06T21:49:42+00:00",
+          "edge": "pair-5ab0bf1f217a4f7a0b9c09aa",
+          "basis": "Explicit bibliography title; not a related-paper recommendation."
+        }
+      ],
+      "keywordGroups": [
+        "earth-systems"
+      ]
+    },
+    "candidate-0349639d8265917c": {
+      "title": "Omg-hd: A high-resolution ai weather model for end-to-end forecasts from observations",
+      "url": "https://arxiv.org/html/2510.15978v1#bib.bib15",
+      "venue": "Reference citation; venue unverified",
+      "year": 2025,
+      "status": "needs-abstract-review",
+      "existingPaperId": null,
+      "discoveredAt": "2026-12-06T21:49:42+00:00",
+      "discoveries": [
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-1714b766a08216ce",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2510.15978v1#bib.bib15",
+          "checkedAt": "2026-12-06T21:49:42+00:00",
+          "edge": "pair-2b2e7e758e24aa93a2501a6c",
+          "basis": "Explicit bibliography title; not a related-paper recommendation."
+        }
+      ],
+      "keywordGroups": [
+        "earth-systems"
+      ]
+    },
+    "candidate-7b7e5d608f0017c9": {
+      "title": "Graphdop: Towards skilful data-driven medium-range weather forecasts learnt and initialised directly from observations",
+      "url": "https://arxiv.org/abs/2412.15687",
+      "venue": "Reference citation; venue unverified",
+      "year": 2024,
+      "status": "needs-abstract-review",
+      "existingPaperId": null,
+      "discoveredAt": "2026-12-06T21:49:42+00:00",
+      "discoveries": [
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-1714b766a08216ce",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2510.15978v1#bib.bib17",
+          "checkedAt": "2026-12-06T21:49:42+00:00",
+          "edge": "pair-4d921a851f3d6748d872cab6",
+          "basis": "Explicit bibliography title; not a related-paper recommendation."
+        }
+      ],
+      "keywordGroups": [
+        "earth-systems"
+      ]
+    },
+    "candidate-8f9125cceea17e06": {
+      "title": "Fengwu-ghr: Learning the kilometer-scale medium-range global weather forecasting",
+      "url": "https://arxiv.org/abs/2402.00059",
+      "venue": "Reference citation; venue unverified",
+      "year": 2024,
+      "status": "needs-abstract-review",
+      "existingPaperId": null,
+      "discoveredAt": "2026-12-06T21:49:42+00:00",
+      "discoveries": [
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-1714b766a08216ce",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2510.15978v1#bib.bib18",
+          "checkedAt": "2026-12-06T21:49:42+00:00",
+          "edge": "pair-87cf831341540bc72995d68b",
+          "basis": "Explicit bibliography title; not a related-paper recommendation."
+        }
+      ],
+      "keywordGroups": [
+        "earth-systems"
+      ]
+    },
+    "candidate-fa2fe7c4bae865ac": {
+      "title": "Rainformer: Features extraction balanced network for radar-based precipitation nowcasting",
+      "url": "https://arxiv.org/html/2510.15978v1#bib.bib51",
+      "venue": "Reference citation; venue unverified",
+      "year": 2022,
+      "status": "needs-abstract-review",
+      "existingPaperId": null,
+      "discoveredAt": "2026-12-06T21:49:42+00:00",
+      "discoveries": [
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-1714b766a08216ce",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2510.15978v1#bib.bib51",
+          "checkedAt": "2026-12-06T21:49:42+00:00",
+          "edge": "pair-2676d9f1c23752e8992d529f",
+          "basis": "Explicit bibliography title; not a related-paper recommendation."
+        }
+      ],
+      "keywordGroups": [
+        "earth-systems"
+      ]
+    },
+    "candidate-a086bad83b9091ec": {
+      "title": "Cra5: Extreme compression of era5 for portable global climate and weather research via an efficient variational transformer",
+      "url": "https://arxiv.org/abs/2405.03376",
+      "venue": "Reference citation; venue unverified",
+      "year": 2024,
+      "status": "needs-abstract-review",
+      "existingPaperId": null,
+      "discoveredAt": "2026-12-06T21:49:42+00:00",
+      "discoveries": [
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-1714b766a08216ce",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2510.15978v1#bib.bib55",
+          "checkedAt": "2026-12-06T21:49:42+00:00",
+          "edge": "pair-592931b46ce90984b26aedf4",
+          "basis": "Explicit bibliography title; not a related-paper recommendation."
+        }
+      ],
+      "keywordGroups": [
+        "earth-systems"
+      ]
+    },
+    "candidate-537c83694380b23e": {
+      "title": "A street-view-based method to detect urban growth and decline: a case study of midtown in detroit, michigan, usa ",
+      "url": "https://arxiv.org/html/2506.03371v2#bib.bib40",
+      "venue": "Reference citation; venue unverified",
+      "year": 2022,
+      "status": "needs-abstract-review",
+      "existingPaperId": null,
+      "discoveredAt": "2026-12-06T21:49:50+00:00",
+      "discoveries": [
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-f2e6bdbc6f40a684",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2506.03371v2#bib.bib40",
+          "checkedAt": "2026-12-06T21:49:50+00:00",
+          "edge": "pair-ba84a69f4230fdf9a2deae72",
+          "basis": "Explicit bibliography title; not a related-paper recommendation."
+        }
+      ],
+      "keywordGroups": [
+        "geographic-reasoning",
+        "maps-and-cities"
+      ]
+    },
+    "candidate-be21f1150adcc970": {
+      "title": "GAEA: a geolocation aware conversational assistant ",
+      "url": "https://arxiv.org/abs/2503.16423",
+      "venue": "Reference citation; venue unverified",
+      "year": 2025,
+      "status": "needs-abstract-review",
+      "existingPaperId": null,
+      "discoveredAt": "2026-12-06T21:49:50+00:00",
+      "discoveries": [
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-f2e6bdbc6f40a684",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2506.03371v2#bib.bib47",
+          "checkedAt": "2026-12-06T21:49:50+00:00",
+          "edge": "pair-4f3a92d935ab0a4f56d1aff2",
+          "basis": "Explicit bibliography title; not a related-paper recommendation."
+        }
+      ],
+      "keywordGroups": [
+        "geographic-reasoning"
+      ]
+    },
+    "candidate-9d3b25bfd3a59b4a": {
+      "title": "Ocean-ocr: towards general ocr application via a vision-language model ",
+      "url": "https://arxiv.org/abs/2501.15558",
+      "venue": "Reference citation; venue unverified",
+      "year": 2025,
+      "status": "needs-abstract-review",
+      "existingPaperId": null,
+      "discoveredAt": "2026-12-06T21:49:50+00:00",
+      "discoveries": [
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-f2e6bdbc6f40a684",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2506.03371v2#bib.bib32",
+          "checkedAt": "2026-12-06T21:49:50+00:00",
+          "edge": "pair-f6506c4d72eda81af43644a3",
+          "basis": "Explicit bibliography title; not a related-paper recommendation."
+        }
+      ],
+      "keywordGroups": [
+        "earth-systems"
+      ]
+    },
+    "candidate-bf211ba9f66ff95c": {
+      "title": "CV-cities: advancing cross-view geo-localization in global cities ",
+      "url": "https://arxiv.org/html/2506.03371v2#bib.bib9",
+      "venue": "Reference citation; venue unverified",
+      "year": 2025,
+      "status": "needs-abstract-review",
+      "existingPaperId": null,
+      "discoveredAt": "2026-12-06T21:49:50+00:00",
+      "discoveries": [
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-f2e6bdbc6f40a684",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2506.03371v2#bib.bib9",
+          "checkedAt": "2026-12-06T21:49:50+00:00",
+          "edge": "pair-6800dbbab55537231eb0f45a",
+          "basis": "Explicit bibliography title; not a related-paper recommendation."
+        }
+      ],
+      "keywordGroups": [
+        "geographic-reasoning"
+      ]
+    },
+    "candidate-f5f728fe3220974c": {
+      "title": "Doxing via the lens: revealing privacy leakage in image geolocation for agentic multi-modal large reasoning model ",
+      "url": "https://arxiv.org/abs/2504.19373",
+      "venue": "Reference citation; venue unverified",
+      "year": 2025,
+      "status": "needs-abstract-review",
+      "existingPaperId": null,
+      "discoveredAt": "2026-12-06T21:49:50+00:00",
+      "discoveries": [
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-f2e6bdbc6f40a684",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2506.03371v2#bib.bib14",
+          "checkedAt": "2026-12-06T21:49:50+00:00",
+          "edge": "pair-c70991e7d31e66fd98bf067d",
+          "basis": "Explicit bibliography title; not a related-paper recommendation."
+        }
+      ],
+      "keywordGroups": [
+        "geographic-reasoning"
+      ]
+    },
+    "candidate-accd7526a0685f58": {
+      "title": "GeoDE: a geographically diverse evaluation dataset for object recognition ",
+      "url": "https://arxiv.org/html/2506.03371v2#bib.bib43",
+      "venue": "Reference citation; venue unverified",
+      "year": 2023,
+      "status": "needs-abstract-review",
+      "existingPaperId": null,
+      "discoveredAt": "2026-12-06T21:49:50+00:00",
+      "discoveries": [
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-f2e6bdbc6f40a684",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2506.03371v2#bib.bib43",
+          "checkedAt": "2026-12-06T21:49:50+00:00",
+          "edge": "pair-32eec2421e21693db7f43ee2",
+          "basis": "Explicit bibliography title; not a related-paper recommendation."
+        }
+      ],
+      "keywordGroups": [
+        "geographic-reasoning"
+      ]
+    },
+    "candidate-d454e93739c67e7c": {
+      "title": "Comparing traditional and llm-based search for image geolocation ",
+      "url": "https://arxiv.org/html/2506.03371v2#bib.bib39",
+      "venue": "Reference citation; venue unverified",
+      "year": 2024,
+      "status": "needs-abstract-review",
+      "existingPaperId": null,
+      "discoveredAt": "2026-12-06T21:49:50+00:00",
+      "discoveries": [
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-f2e6bdbc6f40a684",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2506.03371v2#bib.bib39",
+          "checkedAt": "2026-12-06T21:49:50+00:00",
+          "edge": "pair-237748fa7407820d6f31334d",
+          "basis": "Explicit bibliography title; not a related-paper recommendation."
+        }
+      ],
+      "keywordGroups": [
+        "geographic-reasoning"
+      ]
+    },
+    "candidate-2959c3e512cd14fc": {
+      "title": "Looking outside the window: Wide-context transformer for the semantic segmentation of high-resolution remote sensing images",
+      "url": "https://arxiv.org/html/2309.15372v1#bib.bib11",
+      "venue": "Reference citation; venue unverified",
+      "year": 2022,
+      "status": "needs-abstract-review",
+      "existingPaperId": null,
+      "discoveredAt": "2026-12-06T21:49:58+00:00",
+      "discoveries": [
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-b3d474f13d1b6794",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2309.15372v1#bib.bib11",
+          "checkedAt": "2026-12-06T21:49:58+00:00",
+          "edge": "pair-9a1b80c85905b7cec79cd1d9",
+          "basis": "Explicit bibliography title; not a related-paper recommendation."
+        }
+      ],
+      "keywordGroups": [
+        "earth-observation"
+      ]
+    },
+    "candidate-4e19563f722b0f6b": {
+      "title": "High-resolution mapping of losses and gains of earth’s tidal wetlands",
+      "url": "https://arxiv.org/html/2309.15372v1#bib.bib30",
+      "venue": "Reference citation; venue unverified",
+      "year": 2022,
+      "status": "needs-abstract-review",
+      "existingPaperId": null,
+      "discoveredAt": "2026-12-06T21:49:58+00:00",
+      "discoveries": [
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-b3d474f13d1b6794",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2309.15372v1#bib.bib30",
+          "checkedAt": "2026-12-06T21:49:58+00:00",
+          "edge": "pair-40d60777bfa01dc64445b8f8",
+          "basis": "Explicit bibliography title; not a related-paper recommendation."
+        }
+      ],
+      "keywordGroups": [
+        "maps-and-cities"
+      ]
+    },
+    "candidate-88fbf1db7e7098de": {
+      "title": "Cross-sensor domain adaptation for high spatial resolution urban land-cover mapping: From airborne to spaceborne imagery",
+      "url": "https://arxiv.org/html/2309.15372v1#bib.bib41",
+      "venue": "Reference citation; venue unverified",
+      "year": 2022,
+      "status": "needs-abstract-review",
+      "existingPaperId": null,
+      "discoveredAt": "2026-12-06T21:49:58+00:00",
+      "discoveries": [
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-b3d474f13d1b6794",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2309.15372v1#bib.bib41",
+          "checkedAt": "2026-12-06T21:49:58+00:00",
+          "edge": "pair-25dbea43756777df7e3bd773",
+          "basis": "Explicit bibliography title; not a related-paper recommendation."
+        }
+      ],
+      "keywordGroups": [
+        "earth-observation",
+        "maps-and-cities"
+      ]
+    },
+    "candidate-affded0d31324b96": {
+      "title": "Cross-view geo-localization: a survey ",
+      "url": "https://arxiv.org/html/2512.02697v5#bib.bib1",
+      "venue": "Reference citation; venue unverified",
+      "year": 2024,
+      "status": "needs-abstract-review",
+      "existingPaperId": null,
+      "discoveredAt": "2026-12-06T21:50:02+00:00",
+      "discoveries": [
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-bdbe7062c7a8ddb7",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2512.02697v5#bib.bib1",
+          "checkedAt": "2026-12-06T21:50:02+00:00",
+          "edge": "pair-82eaf5fc250694789f4ace26",
+          "basis": "Explicit bibliography title; not a related-paper recommendation."
+        },
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-bdbe7062c7a8ddb7",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2512.02697v1#bib.bib8",
+          "checkedAt": "2026-12-06T21:54:52+00:00",
+          "edge": "pair-176904cd9b14205bab844838",
+          "basis": "Explicit bibliography title; not a related-paper recommendation."
+        }
+      ],
+      "keywordGroups": [
+        "geographic-reasoning"
+      ]
+    },
+    "candidate-0feae8fc8057b726": {
+      "title": "GeoEyes: on-demand visual focusing for evidence-grounded understanding of ultra-high-resolution remote sensing imagery ",
+      "url": "https://arxiv.org/abs/2602.14201",
+      "venue": "Reference citation; venue unverified",
+      "year": 2026,
+      "status": "already-in-library",
+      "existingPaperId": "arxiv-2602.14201",
+      "discoveredAt": "2026-12-06T21:50:02+00:00",
+      "discoveries": [
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-bdbe7062c7a8ddb7",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2512.02697v5#bib.bib2",
+          "checkedAt": "2026-12-06T21:50:02+00:00",
+          "edge": "pair-d01be1d8cbbc0daffe6ee0c7",
+          "basis": "Explicit bibliography title; not a related-paper recommendation."
+        }
+      ],
+      "keywordGroups": [
+        "earth-observation"
+      ]
+    },
+    "candidate-ac831d085f3f55be": {
+      "title": "UAV-geoloc: a large-vocabulary dataset and geometry-transformed method for uav geo-localization ",
+      "url": "https://arxiv.org/html/2512.02697v5#bib.bib10",
+      "venue": "Reference citation; venue unverified",
+      "year": 2025,
+      "status": "needs-abstract-review",
+      "existingPaperId": null,
+      "discoveredAt": "2026-12-06T21:50:02+00:00",
+      "discoveries": [
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-bdbe7062c7a8ddb7",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2512.02697v5#bib.bib10",
+          "checkedAt": "2026-12-06T21:50:02+00:00",
+          "edge": "pair-dae425c5dc0cc186f11e5c17",
+          "basis": "Explicit bibliography title; not a related-paper recommendation."
+        },
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-bdbe7062c7a8ddb7",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2512.02697v1#bib.bib36",
+          "checkedAt": "2026-12-06T21:54:52+00:00",
+          "edge": "pair-56867872bcbfa8663fc0d224",
+          "basis": "Explicit bibliography title; not a related-paper recommendation."
+        }
+      ],
+      "keywordGroups": [
+        "geographic-reasoning"
+      ]
+    },
+    "candidate-50445b0fd1b7c75c": {
+      "title": "Vision-based uav self-positioning in low-altitude urban environments ",
+      "url": "https://arxiv.org/html/2512.02697v5#bib.bib19",
+      "venue": "Reference citation; venue unverified",
+      "year": 2023,
+      "status": "needs-abstract-review",
+      "existingPaperId": null,
+      "discoveredAt": "2026-12-06T21:50:02+00:00",
+      "discoveries": [
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-bdbe7062c7a8ddb7",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2512.02697v5#bib.bib19",
+          "checkedAt": "2026-12-06T21:50:02+00:00",
+          "edge": "pair-40904e7607a0c8f9f45e5107",
+          "basis": "Explicit bibliography title; not a related-paper recommendation."
+        },
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-bdbe7062c7a8ddb7",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2512.02697v1#bib.bib5",
+          "checkedAt": "2026-12-06T21:54:52+00:00",
+          "edge": "pair-9d88bebce3e2a4790c382423",
+          "basis": "Explicit bibliography title; not a related-paper recommendation."
+        }
+      ],
+      "keywordGroups": [
+        "maps-and-cities"
+      ]
+    },
+    "candidate-df326ab62ee3677b": {
+      "title": "HyperSIGMA: hyperspectral intelligence comprehension foundation model ",
+      "url": "https://arxiv.org/html/2512.02697v5#bib.bib4",
+      "venue": "Reference citation; venue unverified",
+      "year": 2025,
+      "status": "already-in-library",
+      "existingPaperId": "arxiv-2406.11519",
+      "discoveredAt": "2026-12-06T21:50:02+00:00",
+      "discoveries": [
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-bdbe7062c7a8ddb7",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2512.02697v5#bib.bib4",
+          "checkedAt": "2026-12-06T21:50:02+00:00",
+          "edge": "pair-d02f9d79956312800576d4e6",
+          "basis": "Explicit bibliography title; not a related-paper recommendation."
+        }
+      ],
+      "keywordGroups": [
+        "earth-observation"
+      ]
+    },
+    "candidate-d435a94f855b0aa8": {
+      "title": "TiMo: spatiotemporal foundation model for satellite image time series ",
+      "url": "https://arxiv.org/abs/2505.08723",
+      "venue": "Reference citation; venue unverified",
+      "year": 2025,
+      "status": "already-in-library",
+      "existingPaperId": "arxiv-2505.08723",
+      "discoveredAt": "2026-12-06T21:50:02+00:00",
+      "discoveries": [
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-bdbe7062c7a8ddb7",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2512.02697v5#bib.bib7",
+          "checkedAt": "2026-12-06T21:50:02+00:00",
+          "edge": "pair-1fea74f72f772b3224f3f92a",
+          "basis": "Explicit bibliography title; not a related-paper recommendation."
+        }
+      ],
+      "keywordGroups": [
+        "earth-observation",
+        "maps-and-cities"
+      ]
+    },
+    "candidate-8970e2c1a261ba91": {
+      "title": "GeoZero: incentivizing reasoning from scratch on geospatial scenes ",
+      "url": "https://arxiv.org/abs/2511.22645",
+      "venue": "Reference citation; venue unverified",
+      "year": 2025,
+      "status": "already-in-library",
+      "existingPaperId": "arxiv-2511.22645",
+      "discoveredAt": "2026-12-06T21:50:02+00:00",
+      "discoveries": [
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-bdbe7062c7a8ddb7",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2512.02697v5#bib.bib38",
+          "checkedAt": "2026-12-06T21:50:02+00:00",
+          "edge": "pair-4e2d08f91ef0eff1d1208224",
+          "basis": "Explicit bibliography title; not a related-paper recommendation."
+        }
+      ],
+      "keywordGroups": [
+        "geographic-reasoning"
+      ]
+    },
+    "candidate-9c5422365ad2127c": {
+      "title": "GeoFormer: an effective transformer-based siamese network for uav geolocalization ",
+      "url": "https://arxiv.org/html/2512.02697v5#bib.bib17",
+      "venue": "Reference citation; venue unverified",
+      "year": 2024,
+      "status": "needs-abstract-review",
+      "existingPaperId": null,
+      "discoveredAt": "2026-12-06T21:50:02+00:00",
+      "discoveries": [
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-bdbe7062c7a8ddb7",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2512.02697v5#bib.bib17",
+          "checkedAt": "2026-12-06T21:50:02+00:00",
+          "edge": "pair-bdb64ed0fefaf43e043a3944",
+          "basis": "Explicit bibliography title; not a related-paper recommendation."
+        },
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-bdbe7062c7a8ddb7",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2512.02697v1#bib.bib20",
+          "checkedAt": "2026-12-06T21:54:52+00:00",
+          "edge": "pair-f9a23667b0187d75d47d653e",
+          "basis": "Explicit bibliography title; not a related-paper recommendation."
+        }
+      ],
+      "keywordGroups": [
+        "geographic-reasoning"
+      ]
+    },
+    "candidate-0b07c2095aff56e6": {
+      "title": "Direction-guided multiscale feature fusion network for geo-localization ",
+      "url": "https://arxiv.org/html/2512.02697v5#bib.bib20",
+      "venue": "Reference citation; venue unverified",
+      "year": 2024,
+      "status": "needs-abstract-review",
+      "existingPaperId": null,
+      "discoveredAt": "2026-12-06T21:50:02+00:00",
+      "discoveries": [
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-bdbe7062c7a8ddb7",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2512.02697v5#bib.bib20",
+          "checkedAt": "2026-12-06T21:50:02+00:00",
+          "edge": "pair-fe69167c6e9372e47d42112f",
+          "basis": "Explicit bibliography title; not a related-paper recommendation."
+        },
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-bdbe7062c7a8ddb7",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2512.02697v1#bib.bib23",
+          "checkedAt": "2026-12-06T21:54:52+00:00",
+          "edge": "pair-572af1c88c77f8f007e6d8d6",
+          "basis": "Explicit bibliography title; not a related-paper recommendation."
+        }
+      ],
+      "keywordGroups": [
+        "geographic-reasoning"
+      ]
+    },
+    "candidate-dd65d1355b710568": {
+      "title": "Seeing clearly without training: mitigating hallucinations in multimodal llms for remote sensing ",
+      "url": "https://arxiv.org/abs/2603.02754",
+      "venue": "Reference citation; venue unverified",
+      "year": 2026,
+      "status": "already-in-library",
+      "existingPaperId": "arxiv-2603.02754",
+      "discoveredAt": "2026-12-06T21:50:02+00:00",
+      "discoveries": [
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-bdbe7062c7a8ddb7",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2512.02697v5#bib.bib43",
+          "checkedAt": "2026-12-06T21:50:02+00:00",
+          "edge": "pair-bce7bf6398d0d62b20c87137",
+          "basis": "Explicit bibliography title; not a related-paper recommendation."
+        }
+      ],
+      "keywordGroups": [
+        "earth-observation"
+      ]
+    },
+    "candidate-54967b022e38a9a8": {
+      "title": "SUES-200: a multi-height multi-scene cross-view image benchmark across drone and satellite ",
+      "url": "https://arxiv.org/html/2512.02697v5#bib.bib18",
+      "venue": "Reference citation; venue unverified",
+      "year": 2023,
+      "status": "needs-abstract-review",
+      "existingPaperId": null,
+      "discoveredAt": "2026-12-06T21:50:02+00:00",
+      "discoveries": [
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-bdbe7062c7a8ddb7",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2512.02697v5#bib.bib18",
+          "checkedAt": "2026-12-06T21:50:02+00:00",
+          "edge": "pair-84758ae25226f4909c12be27",
+          "basis": "Explicit bibliography title; not a related-paper recommendation."
+        },
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-bdbe7062c7a8ddb7",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2512.02697v1#bib.bib47",
+          "checkedAt": "2026-12-06T21:54:52+00:00",
+          "edge": "pair-8ab4f4d4bbcabf3fc797f56c",
+          "basis": "Explicit bibliography title; not a related-paper recommendation."
+        }
+      ],
+      "keywordGroups": [
+        "earth-observation",
+        "geographic-reasoning"
+      ]
+    },
+    "candidate-fd6b5afc754f557f": {
+      "title": "Simple, effective and general: a new backbone for cross-view image geo-localization ",
+      "url": "https://arxiv.org/abs/2302.01572",
+      "venue": "Reference citation; venue unverified",
+      "year": 2023,
+      "status": "needs-abstract-review",
+      "existingPaperId": null,
+      "discoveredAt": "2026-12-06T21:50:02+00:00",
+      "discoveries": [
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-bdbe7062c7a8ddb7",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2512.02697v5#bib.bib49",
+          "checkedAt": "2026-12-06T21:50:02+00:00",
+          "edge": "pair-b7a43981532473f27be18ba4",
+          "basis": "Explicit bibliography title; not a related-paper recommendation."
+        },
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-bdbe7062c7a8ddb7",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2512.02697v1#bib.bib51",
+          "checkedAt": "2026-12-06T21:54:52+00:00",
+          "edge": "pair-f0c6c7cbb6e50d3be0058d3c",
+          "basis": "Explicit bibliography title; not a related-paper recommendation."
+        }
+      ],
+      "keywordGroups": [
+        "geographic-reasoning"
+      ]
+    },
+    "candidate-e49ff83e96071388": {
+      "title": "Learning cross-view geo-localization embeddings via dynamic weighted decorrelation regularization ",
+      "url": "https://arxiv.org/html/2512.02697v5#bib.bib50",
+      "venue": "Reference citation; venue unverified",
+      "year": 2024,
+      "status": "needs-abstract-review",
+      "existingPaperId": null,
+      "discoveredAt": "2026-12-06T21:50:02+00:00",
+      "discoveries": [
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-bdbe7062c7a8ddb7",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2512.02697v5#bib.bib50",
+          "checkedAt": "2026-12-06T21:50:02+00:00",
+          "edge": "pair-3e3cdf83a0b7b135ebe024ab",
+          "basis": "Explicit bibliography title; not a related-paper recommendation."
+        },
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-bdbe7062c7a8ddb7",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2512.02697v1#bib.bib32",
+          "checkedAt": "2026-12-06T21:54:52+00:00",
+          "edge": "pair-76ad9e971b8a820b85cbd2e2",
+          "basis": "Explicit bibliography title; not a related-paper recommendation."
+        }
+      ],
+      "keywordGroups": [
+        "geographic-reasoning"
+      ]
+    },
+    "candidate-379103a79566b5db": {
+      "title": "UAV’s status is worth considering: a fusion representations matching method for geo-localization ",
+      "url": "https://arxiv.org/html/2512.02697v5#bib.bib51",
+      "venue": "Reference citation; venue unverified",
+      "year": 2023,
+      "status": "needs-abstract-review",
+      "existingPaperId": null,
+      "discoveredAt": "2026-12-06T21:50:02+00:00",
+      "discoveries": [
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-bdbe7062c7a8ddb7",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2512.02697v5#bib.bib51",
+          "checkedAt": "2026-12-06T21:50:02+00:00",
+          "edge": "pair-4f840fb524b664a8655a54ad",
+          "basis": "Explicit bibliography title; not a related-paper recommendation."
+        },
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-bdbe7062c7a8ddb7",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2512.02697v1#bib.bib46",
+          "checkedAt": "2026-12-06T21:54:52+00:00",
+          "edge": "pair-562961549cdc5653d43e2d0a",
+          "basis": "Explicit bibliography title; not a related-paper recommendation."
+        }
+      ],
+      "keywordGroups": [
+        "geographic-reasoning"
+      ]
+    },
+    "candidate-a255a63408fe241d": {
+      "title": "MCCG: a convnext-based multiple-classifier method for cross-view geo-localization ",
+      "url": "https://arxiv.org/html/2512.02697v5#bib.bib52",
+      "venue": "Reference citation; venue unverified",
+      "year": 2024,
+      "status": "needs-abstract-review",
+      "existingPaperId": null,
+      "discoveredAt": "2026-12-06T21:50:02+00:00",
+      "discoveries": [
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-bdbe7062c7a8ddb7",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2512.02697v5#bib.bib52",
+          "checkedAt": "2026-12-06T21:50:02+00:00",
+          "edge": "pair-3b501340535f5a910a23fd58",
+          "basis": "Explicit bibliography title; not a related-paper recommendation."
+        },
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-bdbe7062c7a8ddb7",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2512.02697v1#bib.bib27",
+          "checkedAt": "2026-12-06T21:54:52+00:00",
+          "edge": "pair-6ce2611124f752d7da881104",
+          "basis": "Explicit bibliography title; not a related-paper recommendation."
+        }
+      ],
+      "keywordGroups": [
+        "geographic-reasoning"
+      ]
+    },
+    "candidate-6e8593e2120c43b1": {
+      "title": "Segcn: a semantic-aware graph convolutional network for uav geo-localization ",
+      "url": "https://arxiv.org/html/2512.02697v5#bib.bib53",
+      "venue": "Reference citation; venue unverified",
+      "year": 2024,
+      "status": "needs-abstract-review",
+      "existingPaperId": null,
+      "discoveredAt": "2026-12-06T21:50:02+00:00",
+      "discoveries": [
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-bdbe7062c7a8ddb7",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2512.02697v5#bib.bib53",
+          "checkedAt": "2026-12-06T21:50:02+00:00",
+          "edge": "pair-600acec104ff58736c190c04",
+          "basis": "Explicit bibliography title; not a related-paper recommendation."
+        },
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-bdbe7062c7a8ddb7",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2512.02697v1#bib.bib22",
+          "checkedAt": "2026-12-06T21:54:52+00:00",
+          "edge": "pair-a173907b4bb2aeedd8bf4f09",
+          "basis": "Explicit bibliography title; not a related-paper recommendation."
+        }
+      ],
+      "keywordGroups": [
+        "geographic-reasoning"
+      ]
+    },
+    "candidate-89a1bc1e232acb33": {
+      "title": "CCR: a counterfactual causal reasoning-based method for cross-view geo-localization ",
+      "url": "https://arxiv.org/html/2512.02697v5#bib.bib54",
+      "venue": "Reference citation; venue unverified",
+      "year": 2024,
+      "status": "needs-abstract-review",
+      "existingPaperId": null,
+      "discoveredAt": "2026-12-06T21:50:02+00:00",
+      "discoveries": [
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-bdbe7062c7a8ddb7",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2512.02697v5#bib.bib54",
+          "checkedAt": "2026-12-06T21:50:02+00:00",
+          "edge": "pair-a3859124f676e3441780c1fb",
+          "basis": "Explicit bibliography title; not a related-paper recommendation."
+        },
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-bdbe7062c7a8ddb7",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2512.02697v1#bib.bib7",
+          "checkedAt": "2026-12-06T21:54:52+00:00",
+          "edge": "pair-73efccfbf1ba54bcddd717c7",
+          "basis": "Explicit bibliography title; not a related-paper recommendation."
+        }
+      ],
+      "keywordGroups": [
+        "geographic-reasoning"
+      ]
+    },
+    "candidate-c2f4df8e47b05ec5": {
+      "title": "Multilevel embedding and alignment network with consistency and invariance learning for cross-view geo-localization ",
+      "url": "https://arxiv.org/html/2512.02697v5#bib.bib55",
+      "venue": "Reference citation; venue unverified",
+      "year": 2025,
+      "status": "needs-abstract-review",
+      "existingPaperId": null,
+      "discoveredAt": "2026-12-06T21:50:02+00:00",
+      "discoveries": [
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-bdbe7062c7a8ddb7",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2512.02697v5#bib.bib55",
+          "checkedAt": "2026-12-06T21:50:02+00:00",
+          "edge": "pair-3e57ecff7e3c5b2df8bc48ef",
+          "basis": "Explicit bibliography title; not a related-paper recommendation."
+        },
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-bdbe7062c7a8ddb7",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2512.02697v1#bib.bib2",
+          "checkedAt": "2026-12-06T21:54:52+00:00",
+          "edge": "pair-e6a69dd0e07c59fd91a75315",
+          "basis": "Explicit bibliography title; not a related-paper recommendation."
+        }
+      ],
+      "keywordGroups": [
+        "geographic-reasoning"
+      ]
+    },
+    "candidate-9b771a5819f9b9aa": {
+      "title": "Enhancing cross-view geo-localization with domain alignment and scene consistency ",
+      "url": "https://arxiv.org/html/2512.02697v5#bib.bib56",
+      "venue": "Reference citation; venue unverified",
+      "year": 2024,
+      "status": "needs-abstract-review",
+      "existingPaperId": null,
+      "discoveredAt": "2026-12-06T21:50:02+00:00",
+      "discoveries": [
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-bdbe7062c7a8ddb7",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2512.02697v5#bib.bib56",
+          "checkedAt": "2026-12-06T21:50:02+00:00",
+          "edge": "pair-709d68de1cbf9a0ff50698f3",
+          "basis": "Explicit bibliography title; not a related-paper recommendation."
+        },
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-bdbe7062c7a8ddb7",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2512.02697v1#bib.bib37",
+          "checkedAt": "2026-12-06T21:54:52+00:00",
+          "edge": "pair-f32bd9c6b52c6369d5bf7b89",
+          "basis": "Explicit bibliography title; not a related-paper recommendation."
+        }
+      ],
+      "keywordGroups": [
+        "geographic-reasoning"
+      ]
+    },
+    "candidate-cb20cd2bd1fb0979": {
+      "title": "CGSI: context-guided and uav’s status informed multimodal framework for generalizable cross-view geo-localization ",
+      "url": "https://arxiv.org/html/2512.02697v5#bib.bib58",
+      "venue": "Reference citation; venue unverified",
+      "year": 2025,
+      "status": "needs-abstract-review",
+      "existingPaperId": null,
+      "discoveredAt": "2026-12-06T21:50:02+00:00",
+      "discoveries": [
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-bdbe7062c7a8ddb7",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2512.02697v5#bib.bib58",
+          "checkedAt": "2026-12-06T21:50:02+00:00",
+          "edge": "pair-c873f17fe2fb1d90fecdca1b",
+          "basis": "Explicit bibliography title; not a related-paper recommendation."
+        },
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-bdbe7062c7a8ddb7",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2512.02697v1#bib.bib28",
+          "checkedAt": "2026-12-06T21:54:52+00:00",
+          "edge": "pair-22a56bb5764f3dee41a7c27b",
+          "basis": "Explicit bibliography title; not a related-paper recommendation."
+        }
+      ],
+      "keywordGroups": [
+        "geographic-reasoning"
+      ]
+    },
+    "candidate-248878a5f6074c74": {
+      "title": "Cross-view geo-localization with panoramic street-view and vhr satellite imagery in decentrality settings ",
+      "url": "https://arxiv.org/html/2512.02697v5#bib.bib62",
+      "venue": "Reference citation; venue unverified",
+      "year": 2025,
+      "status": "needs-abstract-review",
+      "existingPaperId": null,
+      "discoveredAt": "2026-12-06T21:50:02+00:00",
+      "discoveries": [
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-bdbe7062c7a8ddb7",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2512.02697v5#bib.bib62",
+          "checkedAt": "2026-12-06T21:50:02+00:00",
+          "edge": "pair-94474cb26a2a25c47c140bba",
+          "basis": "Explicit bibliography title; not a related-paper recommendation."
+        },
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-bdbe7062c7a8ddb7",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2512.02697v1#bib.bib38",
+          "checkedAt": "2026-12-06T21:54:52+00:00",
+          "edge": "pair-9cdefb17f69403ce24561046",
+          "basis": "Explicit bibliography title; not a related-paper recommendation."
+        }
+      ],
+      "keywordGroups": [
+        "earth-observation",
+        "geographic-reasoning"
+      ]
+    },
+    "candidate-181a3f06fa96f476": {
+      "title": "Camp: a cross-view geo-localization method using contrastive attributes mining and position-aware partitioning ",
+      "url": "https://arxiv.org/html/2512.02697v5#bib.bib64",
+      "venue": "Reference citation; venue unverified",
+      "year": 2024,
+      "status": "needs-abstract-review",
+      "existingPaperId": null,
+      "discoveredAt": "2026-12-06T21:50:02+00:00",
+      "discoveries": [
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-bdbe7062c7a8ddb7",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2512.02697v5#bib.bib64",
+          "checkedAt": "2026-12-06T21:50:02+00:00",
+          "edge": "pair-b4ac6544eeb457a5f2f13fbb",
+          "basis": "Explicit bibliography title; not a related-paper recommendation."
+        },
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-bdbe7062c7a8ddb7",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2512.02697v1#bib.bib35",
+          "checkedAt": "2026-12-06T21:54:52+00:00",
+          "edge": "pair-84d9ad1f15716f832d2cdc5c",
+          "basis": "Explicit bibliography title; not a related-paper recommendation."
+        }
+      ],
+      "keywordGroups": [
+        "geographic-reasoning"
+      ]
+    },
+    "candidate-f244face67dd23cb": {
+      "title": "RSGPT: a remote sensing vision language model and benchmark ",
+      "url": "https://arxiv.org/html/2512.02697v5#bib.bib46",
+      "venue": "Reference citation; venue unverified",
+      "year": 2025,
+      "status": "already-in-library",
+      "existingPaperId": "arxiv-2307.15266",
+      "discoveredAt": "2026-12-06T21:50:02+00:00",
+      "discoveries": [
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-bdbe7062c7a8ddb7",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2512.02697v5#bib.bib46",
+          "checkedAt": "2026-12-06T21:50:02+00:00",
+          "edge": "pair-feeb12d81bcb7a50def327de",
+          "basis": "Explicit bibliography title; not a related-paper recommendation."
+        },
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-bdbe7062c7a8ddb7",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2512.02697v1#bib.bib13",
+          "checkedAt": "2026-12-06T21:54:52+00:00",
+          "edge": "pair-86d2ca6c065442e4143c7f94",
+          "basis": "Explicit bibliography title; not a related-paper recommendation."
+        }
+      ],
+      "keywordGroups": [
+        "earth-observation"
+      ]
+    },
+    "candidate-ec49f03594bba29d": {
+      "title": "Hyperspectral Aquatic Understanding Foundation Model: A physics-aware and cross-platform learning strategy",
+      "url": "https://ieeexplore.ieee.org/abstract/document/11718976/",
+      "venue": "Scholar citing result; venue unverified",
+      "year": 2026,
+      "status": "needs-abstract-review",
+      "existingPaperId": null,
+      "discoveredAt": "2026-12-06T21:55:23+00:00",
+      "discoveries": [
+        {
+          "source": "Google Scholar normal GUI",
+          "sourceUrl": "https://scholar.google.com/scholar?start=100&hl=en&scisbd=1&as_sdt=2005&sciodt=0,5&cites=11844459546479019649&scipsc=",
+          "seed": "SpectralGPT",
+          "direction": "cited-by",
+          "depth": 1,
+          "paper": "https://ieeexplore.ieee.org/abstract/document/11718976/",
+          "checkedAt": "2026-12-06T21:55:23+00:00",
+          "edge": "scholar-edge-fc6dd7a572b6d6666b709d4b",
+          "basis": "Observed cited-by result; not a related recommendation."
+        }
+      ],
+      "keywordGroups": [
+        "earth-observation"
+      ]
+    },
+    "candidate-89ddfe0ece2da122": {
+      "title": "FairRSFM: A Biome-Aware Benchmark and Debiasing Framework for Remote Sensing Foundation Models",
+      "url": "https://arxiv.org/abs/2610.05790",
+      "venue": "Scholar citing result; venue unverified",
+      "year": 2026,
+      "status": "needs-abstract-review",
+      "existingPaperId": null,
+      "discoveredAt": "2026-12-06T21:55:23+00:00",
+      "discoveries": [
+        {
+          "source": "Google Scholar normal GUI",
+          "sourceUrl": "https://scholar.google.com/scholar?start=100&hl=en&scisbd=1&as_sdt=2005&sciodt=0,5&cites=11844459546479019649&scipsc=",
+          "seed": "SpectralGPT",
+          "direction": "cited-by",
+          "depth": 1,
+          "paper": "https://arxiv.org/abs/2610.05790",
+          "checkedAt": "2026-12-06T21:55:23+00:00",
+          "edge": "scholar-edge-b54870e26a3d01b16cfd8dcf",
+          "basis": "Observed cited-by result; not a related recommendation."
+        }
+      ],
+      "keywordGroups": [
+        "earth-observation"
+      ]
     }
   },
-  "updatedAt": "2026-12-06T21:41:34+00:00"
+  "updatedAt": "2026-12-06T22:06:17+00:00"
 }

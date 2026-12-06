@@ -16,6 +16,7 @@ from pathlib import Path
 import re
 import threading
 import time
+import unicodedata
 from urllib.parse import urlparse
 
 from guide_content import content_hash, plain_text, sanitize_html
@@ -26,12 +27,46 @@ NEXT_REQUEST = 0.0
 ACCESS_RESTRICTED = threading.Event()
 
 
-def extract_overview(source, identifier, language, url):
+def extract_overview(source, identifier, language, url, *, version_identity=None):
     from bs4 import BeautifulSoup
     soup = BeautifulSoup(source, "html.parser")
     canonical = soup.select_one('link[rel="canonical"]')
     canonical_path = urlparse(canonical.get("href", "")).path if canonical else ""
-    if not canonical_path.endswith("/abs/" + identifier):
+    base_identifier = re.sub(r"v\d+$", "", identifier)
+    version_check = None
+    if version_identity is not None:
+        clean = lambda value: re.sub(r"[^a-z0-9]", "", unicodedata.normalize("NFKD", value).encode("ascii", "ignore").decode().lower())
+        title = soup.select_one('meta[name="citation_title"]')
+        identity_title = title.get("content", "") if title else ""
+        authors = [item.get("content", "") for item in soup.select('meta[name="citation_author"]')]
+        identity_source = "citation-meta"
+        # Localized pages omit citation meta tags but expose the same original
+        # title and ordered authors in their public ScholarlyArticle JSON-LD.
+        if not title and not authors:
+            articles = []
+            for item in soup.select('script[type="application/ld+json"]'):
+                try:
+                    value = json.loads(item.get_text())
+                except (ValueError, TypeError):
+                    continue
+                if isinstance(value, dict) and value.get("@type") == "ScholarlyArticle":
+                    articles.append(value)
+            if len(articles) == 1:
+                article = articles[0]
+                identity_title = article.get("headline", "")
+                author_rows = article.get("author", [])
+                authors = [item.get("name", "") for item in author_rows if isinstance(item, dict)] if isinstance(author_rows, list) else []
+                identity_source = "scholarly-article-jsonld"
+        if (not re.fullmatch(r"\d{4}\.\d{4,5}v\d+", identifier)
+                or version_identity.get("identifier") != identifier
+                or not identity_title or clean(identity_title) != clean(version_identity.get("title", ""))
+                or not authors or [clean(name) for name in authors] != [clean(name) for name in version_identity.get("authors", [])]):
+            raise ValueError("Pinned version title or ordered author identity mismatch")
+        version_check = {"identifier": identifier, "canonicalUrl": canonical.get("href", "") if canonical else "", "title": identity_title, "authors": authors, "identitySource": identity_source}
+    canonical_matches = canonical_path.endswith("/abs/" + identifier)
+    # A version-specific page may advertise its unversioned SEO canonical.
+    # Accept that only with independently verified exact title/author binding.
+    if not canonical_matches and not (version_check and canonical_path.endswith("/abs/" + base_identifier)):
         raise ValueError("Paper identity mismatch in canonical URL")
     citation_id = soup.select_one('meta[name="citation_arxiv_id"]')
     if citation_id and citation_id.get("content", "").removesuffix("v1") != identifier:
@@ -76,16 +111,21 @@ def extract_overview(source, identifier, language, url):
         return {"status": "missing-translation", "url": url, "reason": "Chinese route has no Chinese overview"}
     paragraphs = (plain_text(sanitize_html(str(paragraph), url)) for paragraph in body.find_all("p"))
     excerpt = next((value for value in paragraphs if len(value) > 30), text[:600])
-    return {"status": "available", "url": url, "html": html, "summary": excerpt, "sha256": content_hash(html), "textSha256": content_hash(text), "sourceTextSha256": content_hash(signature(body.get_text())), "sourceHtmlSha256": source_html_sha256, "sourceNormalizations": {"cloudflareTextTokensDecoded": decoded_tokens}, "characters": len(text), "headings": len(body.find_all(["h2", "h3", "h4"])), "title": soup.title.get_text(strip=True) if soup.title else ""}
+    normalizations = {"cloudflareTextTokensDecoded": decoded_tokens}
+    if version_check:
+        normalizations["versionIdentity"] = version_check
+    return {"status": "available", "url": url, "html": html, "summary": excerpt, "sha256": content_hash(html), "textSha256": content_hash(text), "sourceTextSha256": content_hash(signature(body.get_text())), "sourceHtmlSha256": source_html_sha256, "sourceNormalizations": normalizations, "characters": len(text), "headings": len(body.find_all(["h2", "h3", "h4"])), "title": soup.title.get_text(strip=True) if soup.title else ""}
 
 
 def fetch(identifier, language, args):
     import requests
     global NEXT_REQUEST
+    version_identity = getattr(args, "version_identities", {}).get(identifier)
     cache = args.cache / (identifier.replace("/", "-") + "." + language + ".json")
     if cache.exists() and not args.recheck:
         data = json.loads(cache.read_text(encoding="utf-8"))
-        if data.get("status") in ("available", "missing-translation") or data.get("status") == "missing" and data.get("confirmedAbsent"):
+        identity_matches = not version_identity or data.get("sourceNormalizations", {}).get("versionIdentity", {}).get("identifier") == identifier and data.get("sourceNormalizations", {}).get("versionIdentity", {}).get("title") == version_identity.get("title") and data.get("sourceNormalizations", {}).get("versionIdentity", {}).get("authors") == version_identity.get("authors")
+        if identity_matches and (data.get("status") in ("available", "missing-translation") or data.get("status") == "missing" and data.get("confirmedAbsent")):
             return data
     url = "https://www.alphaxiv.org/" + ("zh/" if language == "zh" else "") + "abs/" + identifier
     if ACCESS_RESTRICTED.is_set():
@@ -109,7 +149,7 @@ def fetch(identifier, language, args):
             data = {"status": "not-found", "url": url, "httpStatus": 404}
         else:
             response.raise_for_status()
-            data = extract_overview(response.text, identifier, language, url)
+            data = extract_overview(response.text, identifier, language, url, version_identity=version_identity)
             data["httpStatus"] = response.status_code
     except (requests.RequestException, ValueError) as error:
         data = {"status": "unavailable", "url": url, "reason": str(error)[:240]}
@@ -123,7 +163,15 @@ def run(args):
     metadata = json.loads((ROOT / "data/paper-metadata.json").read_text(encoding="utf-8"))["papers"]
     matches_path = ROOT / "data/alphaxiv-matches.json"
     matches = json.loads(matches_path.read_text(encoding="utf-8")) if matches_path.exists() else {}
-    jobs = [(pid, paper.get("arxiv") or matches.get(pid, {}).get("arxiv")) for pid, paper in metadata.items()]
+    jobs = [(pid, paper.get("overviewArxiv") or paper.get("arxiv") or matches.get(pid, {}).get("arxiv")) for pid, paper in metadata.items()]
+    args.version_identities = {}
+    for pid, identifier in jobs:
+        if not identifier or not metadata[pid].get("overviewArxiv"):
+            continue
+        if (not re.fullmatch(r"\d{4}\.\d{4,5}v\d+", identifier)
+                or re.sub(r"v\d+$", "", identifier) != metadata[pid].get("arxiv")):
+            raise ValueError("Invalid pinned overview identifier: " + pid)
+        args.version_identities[identifier] = {"identifier": identifier, "title": metadata[pid]["title"], "authors": metadata[pid]["authors"]}
     if args.ids:
         requested = set(args.ids.split(","))
         if not requested <= metadata.keys():

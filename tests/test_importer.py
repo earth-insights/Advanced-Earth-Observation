@@ -38,6 +38,31 @@ class SourceTextExtractionTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, 'Invalid encoded source text'):
             importer.extract_overview(self.source('<span data-cfemail="xyz">hidden</span>'), '2401.00001', 'en', 'https://www.alphaxiv.org/abs/2401.00001')
 
+    def test_pinned_version_accepts_shared_canonical_only_with_exact_identity(self):
+        source = '<meta name="citation_title" content="Original geographic model"><meta name="citation_author" content="First Author"><meta name="citation_author" content="Second Author">' + self.source('')
+        identity = {"identifier": "2401.00001v1", "title": "Original geographic model", "authors": ["First Author", "Second Author"]}
+        row = importer.extract_overview(source, identity['identifier'], 'en', 'https://www.alphaxiv.org/abs/2401.00001v1', version_identity=identity)
+        self.assertEqual(row['sourceNormalizations']['versionIdentity']['identifier'], '2401.00001v1')
+        with self.assertRaisesRegex(ValueError, 'canonical URL'):
+            importer.extract_overview(source, identity['identifier'], 'en', 'https://www.alphaxiv.org/abs/2401.00001v1')
+        with self.assertRaisesRegex(ValueError, 'ordered author identity'):
+            importer.extract_overview(source.replace('Original geographic model', 'Expanded geographic model'), identity['identifier'], 'en', 'https://www.alphaxiv.org/abs/2401.00001v1', version_identity=identity)
+        with self.assertRaisesRegex(ValueError, 'ordered author identity'):
+            importer.extract_overview(source, identity['identifier'], 'en', 'https://www.alphaxiv.org/abs/2401.00001v1', version_identity={**identity, 'authors': list(reversed(identity['authors']))})
+        with self.assertRaisesRegex(ValueError, 'canonical URL'):
+            importer.extract_overview(source.replace('/abs/2401.00001', '/abs/2401.99999'), identity['identifier'], 'en', 'https://www.alphaxiv.org/abs/2401.00001v1', version_identity=identity)
+
+    def test_pinned_localized_version_uses_original_jsonld_identity(self):
+        identity = {"identifier": "2401.00001v1", "title": "Original geographic model", "authors": ["First Author", "Second Author"]}
+        article = {"@type": "ScholarlyArticle", "headline": identity['title'], "author": [{"name": name} for name in identity['authors']]}
+        source = '<script type="application/ld+json">' + json.dumps(article) + '</script>' + self.source('中文概述内容。' * 30)
+        row = importer.extract_overview(source, identity['identifier'], 'zh', 'https://www.alphaxiv.org/zh/abs/2401.00001v1', version_identity=identity)
+        self.assertEqual(row['sourceNormalizations']['versionIdentity']['identitySource'], 'scholarly-article-jsonld')
+        with self.assertRaisesRegex(ValueError, 'ordered author identity'):
+            importer.extract_overview(source.replace('Original geographic model', 'Expanded geographic model'), identity['identifier'], 'zh', row['url'], version_identity=identity)
+        with self.assertRaisesRegex(ValueError, 'ordered author identity'):
+            importer.extract_overview(source, identity['identifier'], 'zh', row['url'], version_identity={**identity, 'authors': list(reversed(identity['authors']))})
+
 
 class IncrementalImportTests(unittest.TestCase):
     def setUp(self):

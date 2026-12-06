@@ -20863,6 +20863,485 @@
       "verifiedAt": "2026-12-06",
       "officialPublicationDate": "2025",
       "pages": "25165-25175"
+    },
+    "arxiv-2405.14702": {
+      "title": "G3: An Effective and Adaptive Framework for Worldwide Geolocalization Using Large Multi-Modality Models",
+      "arxiv": "2405.14702",
+      "arxivVersion": 2,
+      "year": 2024,
+      "venue": "NeurIPS",
+      "conferenceName": "NeurIPS",
+      "authors": [
+        "Pengyue Jia",
+        "Yiding Liu",
+        "Xiaopeng Li",
+        "Yuhao Wang",
+        "Yantong Du",
+        "Xiao Han",
+        "Xuetao Wei",
+        "Shuaiqiang Wang",
+        "Dawei Yin",
+        "Xiangyu Zhao"
+      ],
+      "published": "2024-05-23T15:37:06Z",
+      "publicationDate": "2024-12",
+      "doi": "10.52202/079017-1685",
+      "abstract": "Worldwide geolocalization aims to locate the precise location at the coordinate level of photos taken anywhere on the Earth. It is very challenging due to 1) the difficulty of capturing subtle location-aware visual semantics, and 2) the heterogeneous geographical distribution of image data. As a result, existing studies have clear limitations when scaled to a worldwide context. They may easily confuse distant images with similar visual contents, or cannot adapt to various locations worldwide with different amounts of relevant data. To resolve these limitations, we propose G3, a novel framework based on Retrieval-Augmented Generation (RAG). In particular, G3 consists of three steps, i.e., Geo-alignment, Geo-diversification, and Geo-verification to optimize both retrieval and generation phases of worldwide geolocalization. During Geo-alignment, our solution jointly learns expressive multi-modal representations for images, GPS and textual descriptions, which allows us to capture location-aware semantics for retrieving nearby images for a given query. During Geo-diversification, we leverage a prompt ensembling method that is robust to inconsistent retrieval performance for different image queries. Finally, we combine both retrieved and generated GPS candidates in Geo-verification for location prediction. Experiments on two well-established datasets IM2GPS3k and YFCC4k verify the superiority of G3 compared to other state-of-the-art methods. Our code and data are available online for reproduction.",
+      "abstractSource": "arXiv metadata (CC0)",
+      "metadataSource": "https://arxiv.org/abs/2405.14702",
+      "venueSource": "https://proceedings.neurips.cc/paper_files/paper/2024/hash/5f2f5882d6166d814629ada0cd95f9a0-Abstract-Conference.html",
+      "authorSource": "https://proceedings.neurips.cc/paper_files/paper/2024/hash/5f2f5882d6166d814629ada0cd95f9a0-Abstract-Conference.html",
+      "identityUrls": [
+        "https://proceedings.neurips.cc/paper_files/paper/2024/hash/5f2f5882d6166d814629ada0cd95f9a0-Abstract-Conference.html",
+        "https://arxiv.org/abs/2405.14702",
+        "https://www.alphaxiv.org/abs/2405.14702"
+      ],
+      "verifiedAt": "2026-12-06",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2405.14702",
+      "alphaXivVerifiedAt": "2026-12-06",
+      "conferenceTrack": "Main conference",
+      "officialPublicationDate": "2024-12-16",
+      "pages": "53198-53221",
+      "officialAuthorStrings": [
+        "Jia, Pengyue",
+        "Liu, Yiding",
+        "Li, Xiaopeng",
+        "Wang, Yuhao",
+        "Du, Yantong",
+        "Han, Xiao",
+        "Wei, Xuetao",
+        "Wang, Shuaiqiang",
+        "Yin, Dawei",
+        "Zhao, Xiangyu"
+      ]
+    },
+    "arxiv-2505.10281": {
+      "title": "MFogHub: Bridging Multi-Regional and Multi-Satellite Data for Global Marine Fog Detection and Forecasting",
+      "arxiv": "2505.10281",
+      "arxivVersion": 1,
+      "year": 2025,
+      "venue": "CVPR",
+      "conferenceName": "CVPR",
+      "authors": [
+        "Mengqiu Xu",
+        "Kaixin Chen",
+        "Heng Guo",
+        "Yixiang Huang",
+        "Ming Wu",
+        "Zhenwei Shi",
+        "Chuang Zhang",
+        "Jun Guo"
+      ],
+      "published": "2025-05-15T13:29:40Z",
+      "publicationDate": "2025",
+      "doi": "",
+      "abstract": "Deep learning approaches for marine fog detection and forecasting have outperformed traditional methods, demonstrating significant scientific and practical importance. However, the limited availability of open-source datasets remains a major challenge. Existing datasets, often focused on a single region or satellite, restrict the ability to evaluate model performance across diverse conditions and hinder the exploration of intrinsic marine fog characteristics. To address these limitations, we introduce \\textbf{MFogHub}, the first multi-regional and multi-satellite dataset to integrate annotated marine fog observations from 15 coastal fog-prone regions and six geostationary satellites, comprising over 68,000 high-resolution samples. By encompassing diverse regions and satellite perspectives, MFogHub facilitates rigorous evaluation of both detection and forecasting methods under varying conditions. Extensive experiments with 16 baseline models demonstrate that MFogHub can reveal generalization fluctuations due to regional and satellite discrepancy, while also serving as a valuable resource for the development of targeted and scalable fog prediction techniques. Through MFogHub, we aim to advance both the practical monitoring and scientific understanding of marine fog dynamics on a global scale. The dataset and code are at \\href{https://github.com/kaka0910/MFogHub}{https://github.com/kaka0910/MFogHub}.",
+      "abstractSource": "arXiv metadata (CC0)",
+      "metadataSource": "https://arxiv.org/abs/2505.10281",
+      "venueSource": "https://openaccess.thecvf.com/content/CVPR2025/html/Xu_MFogHub_Bridging_Multi-Regional_and_Multi-Satellite_Data_for_Global_Marine_Fog_CVPR_2025_paper.html",
+      "authorSource": "https://openaccess.thecvf.com/content/CVPR2025/html/Xu_MFogHub_Bridging_Multi-Regional_and_Multi-Satellite_Data_for_Global_Marine_Fog_CVPR_2025_paper.html",
+      "identityUrls": [
+        "https://openaccess.thecvf.com/content/CVPR2025/html/Xu_MFogHub_Bridging_Multi-Regional_and_Multi-Satellite_Data_for_Global_Marine_Fog_CVPR_2025_paper.html",
+        "https://arxiv.org/abs/2505.10281",
+        "https://www.alphaxiv.org/abs/2505.10281"
+      ],
+      "verifiedAt": "2026-12-06",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2505.10281",
+      "alphaXivVerifiedAt": "2026-12-06",
+      "officialPublicationDate": "2025",
+      "pages": "12637-12646",
+      "officialAuthorStrings": [
+        "Xu, Mengqiu",
+        "Chen, Kaixin",
+        "Guo, Heng",
+        "Huang, Yixiang",
+        "Wu, Ming",
+        "Shi, Zhenwei",
+        "Zhang, Chuang",
+        "Guo, Jun"
+      ]
+    },
+    "arxiv-2510.15978": {
+      "title": "DAWP: A framework for global observation forecasting via Data Assimilation and Weather Prediction in satellite observation space",
+      "arxiv": "2510.15978",
+      "arxivVersion": 1,
+      "year": 2025,
+      "venue": "NeurIPS",
+      "conferenceName": "NeurIPS",
+      "authors": [
+        "Junchao Gong",
+        "Jingyi Xu",
+        "Ben Fei",
+        "Fenghua Ling",
+        "Wenlong Zhang",
+        "Kun Chen",
+        "Wanghan Xu",
+        "Weidong Yang",
+        "Xiaokang Yang",
+        "LEI BAI"
+      ],
+      "published": "2025-10-13T03:13:35Z",
+      "publicationDate": "2026-04",
+      "doi": "10.52202/085713-4972",
+      "abstract": "Weather prediction is a critical task for human society, where impressive progress has been made by training artificial intelligence weather prediction (AIWP) methods with reanalysis data. However, reliance on reanalysis data limits the AIWPs with shortcomings, including data assimilation biases and temporal discrepancies. To liberate AIWPs from the reanalysis data, observation forecasting emerges as a transformative paradigm for weather prediction. One of the key challenges in observation forecasting is learning spatiotemporal dynamics across disparate measurement systems with irregular high-resolution observation data, which constrains the design and prediction of AIWPs. To this end, we propose our DAWP as an innovative framework to enable AIWPs to operate in a complete observation space by initialization with an artificial intelligence data assimilation (AIDA) module. Specifically, our AIDA module applies a mask multi-modality autoencoder(MMAE)for assimilating irregular satellite observation tokens encoded by mask ViT-VAEs. For AIWP, we introduce a spatiotemporal decoupling transformer with cross-regional boundary conditioning (CBC), learning the dynamics in observation space, to enable sub-image-based global observation forecasting. Comprehensive experiments demonstrate that AIDA initialization significantly improves the roll out and efficiency of AIWP. Additionally, we show that DAWP holds promising potential to be applied in global precipitation forecasting.",
+      "abstractSource": "arXiv metadata (CC0)",
+      "metadataSource": "https://arxiv.org/abs/2510.15978",
+      "venueSource": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/da8a39bc39ae1c89dd6ebb1e3bcbb3f3-Abstract-Conference.html",
+      "authorSource": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/da8a39bc39ae1c89dd6ebb1e3bcbb3f3-Abstract-Conference.html",
+      "identityUrls": [
+        "https://proceedings.neurips.cc/paper_files/paper/2025/hash/da8a39bc39ae1c89dd6ebb1e3bcbb3f3-Abstract-Conference.html",
+        "https://arxiv.org/abs/2510.15978",
+        "https://www.alphaxiv.org/abs/2510.15978"
+      ],
+      "verifiedAt": "2026-12-06",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2510.15978",
+      "alphaXivVerifiedAt": "2026-12-06",
+      "conferenceTrack": "Main conference",
+      "officialPublicationDate": "2026-04-23",
+      "pages": "148646-148682",
+      "officialAuthorStrings": [
+        "Gong, Junchao",
+        "Xu, Jingyi",
+        "Fei, Ben",
+        "Ling, Fenghua",
+        "Zhang, Wenlong",
+        "Chen, Kun",
+        "Xu, Wanghan",
+        "Yang, Weidong",
+        "Yang, Xiaokang",
+        "BAI, LEI"
+      ],
+      "authorVersionProvenance": {
+        "conferenceAuthors": [
+          "Junchao Gong",
+          "Jingyi Xu",
+          "Ben Fei",
+          "Fenghua Ling",
+          "Wenlong Zhang",
+          "Kun Chen",
+          "Wanghan Xu",
+          "Weidong Yang",
+          "Xiaokang Yang",
+          "LEI BAI"
+        ],
+        "conferenceSource": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/da8a39bc39ae1c89dd6ebb1e3bcbb3f3-Abstract-Conference.html",
+        "arxivAuthors": [
+          "Junchao Gong",
+          "Jingyi Xu",
+          "Ben Fei",
+          "Fenghua Ling",
+          "Wenlong Zhang",
+          "Kun Chen",
+          "Wanghan Xu",
+          "Weidong Yang",
+          "Xiaokang Yang",
+          "Lei Bai"
+        ],
+        "arxivSource": "http://arxiv.org/abs/2510.15978v1",
+        "note": "Official bibliography retained; source-version and orthographic differences remain explicit."
+      }
+    },
+    "arxiv-2412.08287": {
+      "title": "DistrictNet: Decision-aware learning for geographical districting",
+      "arxiv": "2412.08287",
+      "arxivVersion": 1,
+      "year": 2024,
+      "venue": "NeurIPS",
+      "conferenceName": "NeurIPS",
+      "authors": [
+        "Cheikh Ahmed",
+        "Alexandre Forel",
+        "Axel Parmentier",
+        "Thibaut Vidal"
+      ],
+      "published": "2024-12-11T11:02:48Z",
+      "publicationDate": "2024-12",
+      "doi": "10.52202/079017-4084",
+      "abstract": "Districting is a complex combinatorial problem that consists in partitioning a geographical area into small districts. In logistics, it is a major strategic decision determining operating costs for several years. Solving districting problems using traditional methods is intractable even for small geographical areas and existing heuristics often provide sub-optimal results. We present a structured learning approach to find high-quality solutions to real-world districting problems in a few minutes. It is based on integrating a combinatorial optimization layer, the capacitated minimum spanning tree problem, into a graph neural network architecture. To train this pipeline in a decision-aware fashion, we show how to construct target solutions embedded in a suitable space and learn from target solutions. Experiments show that our approach outperforms existing methods as it can significantly reduce costs on real-world cities.",
+      "abstractSource": "arXiv metadata (CC0)",
+      "metadataSource": "https://arxiv.org/abs/2412.08287",
+      "venueSource": "https://proceedings.neurips.cc/paper_files/paper/2024/hash/e878c8f38381d0964677fb9536c494ee-Abstract-Conference.html",
+      "authorSource": "https://proceedings.neurips.cc/paper_files/paper/2024/hash/e878c8f38381d0964677fb9536c494ee-Abstract-Conference.html",
+      "identityUrls": [
+        "https://proceedings.neurips.cc/paper_files/paper/2024/hash/e878c8f38381d0964677fb9536c494ee-Abstract-Conference.html",
+        "https://arxiv.org/abs/2412.08287",
+        "https://www.alphaxiv.org/abs/2412.08287"
+      ],
+      "verifiedAt": "2026-12-06",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2412.08287",
+      "alphaXivVerifiedAt": "2026-12-06",
+      "conferenceTrack": "Main conference",
+      "officialPublicationDate": "2024-12-16",
+      "pages": "128574-128602",
+      "officialAuthorStrings": [
+        "Ahmed, Cheikh",
+        "Forel, Alexandre",
+        "Parmentier, Axel",
+        "Vidal, Thibaut"
+      ]
+    },
+    "arxiv-2506.03371": {
+      "title": "AI Knows Where You Are: Exposure, Bias, and Inference in Multimodal Geolocation with KoreaGEO",
+      "arxiv": "2506.03371",
+      "arxivVersion": 2,
+      "year": 2025,
+      "venue": "EMNLP",
+      "conferenceName": "EMNLP",
+      "authors": [
+        "Xiaonan Wang",
+        "Bo Shao",
+        "Hansaem Kim"
+      ],
+      "published": "2025-06-03T20:28:55Z",
+      "publicationDate": "2025-11",
+      "doi": "10.18653/v1/2025.emnlp-main.501",
+      "abstract": "Recent advances in vision-language models (VLMs) have enabled accurate image-based geolocation, raising serious concerns about location privacy risks in everyday social media posts. Yet, a systematic evaluation of such risks is still lacking: existing benchmarks show coarse granularity, linguistic bias, and a neglect of multimodal privacy risks. To address these gaps, we introduce KoreaGEO, the first fine-grained, multimodal, and privacy-aware benchmark for geolocation, built on Korean street views. The benchmark covers four socio-spatial clusters and nine place types with rich contextual annotations and two captioning styles that simulate real-world privacy exposure. To evaluate mainstream VLMs, we design a three-path protocol spanning image-only, functional-caption, and high-risk-caption inputs, enabling systematic analysis of localization accuracy, spatial bias, and reasoning behavior. Results show that input modality exerts a stronger influence on localization precision and privacy exposure than model scale or architecture, with high-risk captions substantially boosting accuracy. Moreover, they highlight structural prediction biases toward core cities.",
+      "abstractSource": "arXiv metadata (CC0)",
+      "metadataSource": "https://arxiv.org/abs/2506.03371",
+      "venueSource": "https://aclanthology.org/2025.emnlp-main.501/",
+      "authorSource": "https://aclanthology.org/2025.emnlp-main.501/",
+      "identityUrls": [
+        "https://aclanthology.org/2025.emnlp-main.501/",
+        "https://arxiv.org/abs/2506.03371",
+        "https://www.alphaxiv.org/abs/2506.03371"
+      ],
+      "verifiedAt": "2026-12-06",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2506.03371",
+      "alphaXivVerifiedAt": "2026-12-06",
+      "conferenceTrack": "Main conference",
+      "officialPublicationDate": "2025-11",
+      "pages": "9886-9903"
+    },
+    "arxiv-2203.03253": {
+      "title": "Dynamic MLP for Fine-Grained Image Classification by Leveraging Geographical and Temporal Information",
+      "arxiv": "2203.03253",
+      "arxivVersion": 1,
+      "year": 2022,
+      "venue": "CVPR",
+      "conferenceName": "CVPR",
+      "authors": [
+        "Lingfeng Yang",
+        "Xiang Li",
+        "Renjie Song",
+        "Borui Zhao",
+        "Juntian Tao",
+        "Shihao Zhou",
+        "Jiajun Liang",
+        "Jian Yang"
+      ],
+      "published": "2022-03-07T10:21:59Z",
+      "publicationDate": "2022",
+      "doi": "",
+      "abstract": "Fine-grained image classification is a challenging computer vision task where various species share similar visual appearances, resulting in misclassification if merely based on visual clues. Therefore, it is helpful to leverage additional information, e.g., the locations and dates for data shooting, which can be easily accessible but rarely exploited. In this paper, we first demonstrate that existing multimodal methods fuse multiple features only on a single dimension, which essentially has insufficient help in feature discrimination. To fully explore the potential of multimodal information, we propose a dynamic MLP on top of the image representation, which interacts with multimodal features at a higher and broader dimension. The dynamic MLP is an efficient structure parameterized by the learned embeddings of variable locations and dates. It can be regarded as an adaptive nonlinear projection for generating more discriminative image representations in visual tasks. To our best knowledge, it is the first attempt to explore the idea of dynamic networks to exploit multimodal information in fine-grained image classification tasks. Extensive experiments demonstrate the effectiveness of our method. The t-SNE algorithm visually indicates that our technique improves the recognizability of image representations that are visually similar but with different categories. Furthermore, among published works across multiple fine-grained datasets, dynamic MLP consistently achieves SOTA results https://paperswithcode.com/dataset/inaturalist and takes third place in the iNaturalist challenge at FGVC8 https://www.kaggle.com/c/inaturalist-2021/leaderboard. Code is available at https://github.com/ylingfeng/DynamicMLP.git",
+      "abstractSource": "arXiv metadata (CC0)",
+      "metadataSource": "https://arxiv.org/abs/2203.03253",
+      "venueSource": "https://openaccess.thecvf.com/content/CVPR2022/html/Yang_Dynamic_MLP_for_Fine-Grained_Image_Classification_by_Leveraging_Geographical_and_CVPR_2022_paper.html",
+      "authorSource": "https://openaccess.thecvf.com/content/CVPR2022/html/Yang_Dynamic_MLP_for_Fine-Grained_Image_Classification_by_Leveraging_Geographical_and_CVPR_2022_paper.html",
+      "identityUrls": [
+        "https://openaccess.thecvf.com/content/CVPR2022/html/Yang_Dynamic_MLP_for_Fine-Grained_Image_Classification_by_Leveraging_Geographical_and_CVPR_2022_paper.html",
+        "https://arxiv.org/abs/2203.03253",
+        "https://www.alphaxiv.org/abs/2203.03253"
+      ],
+      "verifiedAt": "2026-12-06",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2203.03253",
+      "alphaXivVerifiedAt": "2026-12-06",
+      "officialPublicationDate": "2022",
+      "pages": "10945-10954",
+      "officialAuthorStrings": [
+        "Yang, Lingfeng",
+        "Li, Xiang",
+        "Song, Renjie",
+        "Zhao, Borui",
+        "Tao, Juntian",
+        "Zhou, Shihao",
+        "Liang, Jiajun",
+        "Yang, Jian"
+      ]
+    },
+    "arxiv-2309.15372": {
+      "title": "Seeing Beyond the Patch: Scale-Adaptive Semantic Segmentation of High-resolution Remote Sensing Imagery based on Reinforcement Learning",
+      "arxiv": "2309.15372",
+      "arxivVersion": 1,
+      "year": 2023,
+      "venue": "ICCV",
+      "conferenceName": "ICCV",
+      "authors": [
+        "Yinhe Liu",
+        "Sunan Shi",
+        "Junjue Wang",
+        "Yanfei Zhong"
+      ],
+      "published": "2023-09-27T02:48:04Z",
+      "publicationDate": "2023",
+      "doi": "",
+      "abstract": "In remote sensing imagery analysis, patch-based methods have limitations in capturing information beyond the sliding window. This shortcoming poses a significant challenge in processing complex and variable geo-objects, which results in semantic inconsistency in segmentation results. To address this challenge, we propose a dynamic scale perception framework, named GeoAgent, which adaptively captures appropriate scale context information outside the image patch based on the different geo-objects. In GeoAgent, each image patch's states are represented by a global thumbnail and a location mask. The global thumbnail provides context beyond the patch, and the location mask guides the perceived spatial relationships. The scale-selection actions are performed through a Scale Control Agent (SCA). A feature indexing module is proposed to enhance the ability of the agent to distinguish the current image patch's location. The action switches the patch scale and context branch of a dual-branch segmentation network that extracts and fuses the features of multi-scale patches. The GeoAgent adjusts the network parameters to perform the appropriate scale-selection action based on the reward received for the selected scale. The experimental results, using two publicly available datasets and our newly constructed dataset WUSU, demonstrate that GeoAgent outperforms previous segmentation methods, particularly for large-scale mapping applications.",
+      "abstractSource": "arXiv metadata (CC0)",
+      "metadataSource": "https://arxiv.org/abs/2309.15372",
+      "venueSource": "https://openaccess.thecvf.com/content/ICCV2023/html/Liu_Seeing_Beyond_the_Patch_Scale-Adaptive_Semantic_Segmentation_of_High-resolution_Remote_ICCV_2023_paper.html",
+      "authorSource": "https://openaccess.thecvf.com/content/ICCV2023/html/Liu_Seeing_Beyond_the_Patch_Scale-Adaptive_Semantic_Segmentation_of_High-resolution_Remote_ICCV_2023_paper.html",
+      "identityUrls": [
+        "https://openaccess.thecvf.com/content/ICCV2023/html/Liu_Seeing_Beyond_the_Patch_Scale-Adaptive_Semantic_Segmentation_of_High-resolution_Remote_ICCV_2023_paper.html",
+        "https://arxiv.org/abs/2309.15372",
+        "https://www.alphaxiv.org/abs/2309.15372"
+      ],
+      "verifiedAt": "2026-12-06",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2309.15372",
+      "alphaXivVerifiedAt": "2026-12-06",
+      "officialPublicationDate": "2023",
+      "pages": "16868-16878",
+      "officialAuthorStrings": [
+        "Liu, Yinhe",
+        "Shi, Sunan",
+        "Wang, Junjue",
+        "Zhong, Yanfei"
+      ]
+    },
+    "arxiv-2512.02697": {
+      "title": "GeoBridge: A Semantic-Anchored Multi-View Foundation Model Bridging Images and Text for Geo-Localization",
+      "arxiv": "2512.02697",
+      "arxivVersion": 1,
+      "year": 2026,
+      "venue": "CVPR",
+      "conferenceName": "CVPR",
+      "authors": [
+        "Zixuan Song",
+        "Jing Zhang",
+        "Di Wang",
+        "Zidie Zhou",
+        "Wenbin Liu",
+        "Haonan Guo",
+        "En Wang",
+        "Bo Du"
+      ],
+      "published": "2025-12-02T12:28:22Z",
+      "publicationDate": "2026",
+      "doi": "",
+      "abstract": "Cross-view geo-localization infers a location by retrieving geo-tagged reference images that visually correspond to a query image. However, the traditional satellite-centric paradigm limits robustness when high-resolution or up-to-date satellite imagery is unavailable. It further underexploits complementary cues across views (e.g., drone, satellite, and street) and modalities (e.g., language and image). To address these challenges, we propose GeoBridge, a foundation model that performs bidirectional matching across views and supports language-to-image retrieval. Going beyond traditional satellite-centric formulations, GeoBridge builds on a novel semantic-anchor mechanism that bridges multi-view features through textual descriptions for robust, flexible localization. In support of this task, we construct GeoLoc, the first large-scale, cross-modal, and multi-view aligned dataset comprising over 50,000 pairs of drone, street-view panorama, and satellite images as well as their textual descriptions, collected from 36 countries, ensuring both geographic and semantic alignment. We performed broad evaluations across multiple tasks. Experiments confirm that GeoLoc pre-training markedly improves geo-location accuracy for GeoBridge while promoting cross-domain generalization and cross-modal knowledge transfer. The dataset, source code, and pretrained models were released at https://github.com/MiliLab/GeoBridge.",
+      "abstractSource": "arXiv metadata (CC0)",
+      "metadataSource": "https://arxiv.org/abs/2512.02697v1",
+      "venueSource": "https://openaccess.thecvf.com/content/CVPR2026/html/Song_GeoBridge_A_Semantic-Anchored_Multi-View_Foundation_Model_Bridging_Images_and_Text_CVPR_2026_paper.html",
+      "authorSource": "https://openaccess.thecvf.com/content/CVPR2026/html/Song_GeoBridge_A_Semantic-Anchored_Multi-View_Foundation_Model_Bridging_Images_and_Text_CVPR_2026_paper.html",
+      "identityUrls": [
+        "https://openaccess.thecvf.com/content/CVPR2026/html/Song_GeoBridge_A_Semantic-Anchored_Multi-View_Foundation_Model_Bridging_Images_and_Text_CVPR_2026_paper.html",
+        "https://arxiv.org/abs/2512.02697v1",
+        "https://www.alphaxiv.org/abs/2512.02697v1"
+      ],
+      "verifiedAt": "2026-12-06",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2512.02697v1",
+      "alphaXivVerifiedAt": "2026-12-06",
+      "officialPublicationDate": "2026",
+      "pages": "27793-27803",
+      "overviewArxiv": "2512.02697v1",
+      "versionIdentityProvenance": {
+        "overviewVersion": "2512.02697v1",
+        "originalConferenceSource": "https://openaccess.thecvf.com/content/CVPR2026/html/Song_GeoBridge_A_Semantic-Anchored_Multi-View_Foundation_Model_Bridging_Images_and_Text_CVPR_2026_paper.html",
+        "latestExtensionTitle": "GeoBridge++: Fact-Guided Geo-Semantic Bridging for Unified Cross-View Geo-Localization",
+        "latestExtensionAuthors": [
+          "Zixuan Song",
+          "Jing Zhang",
+          "Di Wang",
+          "Zhiming Luo",
+          "Wenbin Liu",
+          "Haonan Guo",
+          "En Wang",
+          "Bo Du",
+          "Liangpei Zhang"
+        ],
+        "audit": "research/2026-12-conference-audit/geobridge-version-identity-review.json",
+        "note": "Imported guide is for the original conference-associated version; latest extension remains a separately identified version in this lineage."
+      },
+      "aliases": [
+        "GeoBridge++: Fact-Guided Geo-Semantic Bridging for Unified Cross-View Geo-Localization"
+      ],
+      "officialAuthorStrings": [
+        "Song, Zixuan",
+        "Zhang, Jing",
+        "Wang, Di",
+        "Zhou, Zidie",
+        "Liu, Wenbin",
+        "Guo, Haonan",
+        "Wang, En",
+        "Du, Bo"
+      ]
+    },
+    "arxiv-2506.14786": {
+      "title": "PIPE: Physics-Informed Position Encoding for Alignment of Satellite Images and Time Series in Typhoon Forecasting",
+      "arxiv": "2506.14786",
+      "arxivVersion": 1,
+      "year": 2025,
+      "venue": "NeurIPS",
+      "conferenceName": "NeurIPS",
+      "authors": [
+        "Haobo Li",
+        "Eunseo Jung",
+        "Zixin CHEN",
+        "Zhaowei Wang",
+        "Yueya WANG",
+        "Huamin Qu",
+        "Alexis Lau"
+      ],
+      "published": "2025-05-27T04:03:41Z",
+      "publicationDate": "2026-04",
+      "doi": "10.52202/085713-1756",
+      "abstract": "Multimodal time series forecasting is foundational in various fields, such as utilizing satellite imagery and numerical data for predicting typhoons in climate science. However, existing multimodal approaches primarily focus on utilizing text data to help time series forecasting, leaving the visual data in existing time series datasets untouched. Furthermore, it is challenging for models to effectively capture the physical information embedded in visual data, such as satellite imagery's temporal and geospatial context, which extends beyond images themselves. To address this gap, we propose physics-informed positional encoding (PIPE), a lightweight method that embeds physical information into vision language models (VLMs). PIPE introduces two key innovations: (1) a physics-informed positional indexing scheme for mapping physics to positional IDs, and (2) a variant-frequency positional encoding mechanism for encoding frequency information of physical variables and sequential order of tokens within the embedding space. By preserving both the physical information and sequential order information, PIPE significantly improves multimodal alignment and forecasting accuracy. Through the experiments on the most representative and the largest open-sourced satellite image dataset, PIPE achieves state-of-the-art performance in both deep learning forecasting and climate domain methods, demonstrating superiority across benchmarks, including a 12% improvement in typhoon intensity forecasting over prior works. Our code is provided in the supplementary material.",
+      "abstractSource": "arXiv metadata (CC0)",
+      "metadataSource": "https://arxiv.org/abs/2506.14786",
+      "venueSource": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/4c12860f95ba4801b11c8405f7ba5679-Abstract-Conference.html",
+      "authorSource": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/4c12860f95ba4801b11c8405f7ba5679-Abstract-Conference.html",
+      "identityUrls": [
+        "https://proceedings.neurips.cc/paper_files/paper/2025/hash/4c12860f95ba4801b11c8405f7ba5679-Abstract-Conference.html",
+        "https://arxiv.org/abs/2506.14786",
+        "https://www.alphaxiv.org/abs/2506.14786"
+      ],
+      "verifiedAt": "2026-12-06",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2506.14786",
+      "alphaXivVerifiedAt": "2026-12-06",
+      "conferenceTrack": "Main conference",
+      "officialPublicationDate": "2026-04-23",
+      "pages": "52668-52698",
+      "aliases": [
+        "PIPE: Physics-Informed Position Encoding for Alignment of Satellite Images and Time Series"
+      ],
+      "identityAliasReview": {
+        "decision": "verified-title-alias",
+        "basis": "Same PIPE method, all seven corresponding author identities in order and matching multimodal satellite/time-series abstract; conference title adds for Typhoon Forecasting.",
+        "sources": [
+          "https://proceedings.neurips.cc/paper_files/paper/2025/hash/4c12860f95ba4801b11c8405f7ba5679-Abstract-Conference.html",
+          "http://arxiv.org/abs/2506.14786v1"
+        ]
+      },
+      "officialAuthorStrings": [
+        "Li, Haobo",
+        "Jung, Eunseo",
+        "CHEN, Zixin",
+        "Wang, Zhaowei",
+        "WANG, Yueya",
+        "Qu, Huamin",
+        "Lau, Alexis"
+      ],
+      "authorVersionProvenance": {
+        "conferenceAuthors": [
+          "Haobo Li",
+          "Eunseo Jung",
+          "Zixin CHEN",
+          "Zhaowei Wang",
+          "Yueya WANG",
+          "Huamin Qu",
+          "Alexis Lau"
+        ],
+        "conferenceSource": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/4c12860f95ba4801b11c8405f7ba5679-Abstract-Conference.html",
+        "arxivAuthors": [
+          "Haobo Li",
+          "Eunseo Jung",
+          "Zixin Chen",
+          "Zhaowei Wang",
+          "Yueya Wang",
+          "Huamin Qu",
+          "Alexis Kai Hon Lau"
+        ],
+        "arxivSource": "http://arxiv.org/abs/2506.14786v1",
+        "note": "Official bibliography retained; source-version and orthographic differences remain explicit."
+      }
     }
   }
 }

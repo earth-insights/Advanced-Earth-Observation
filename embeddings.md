@@ -38,3 +38,11 @@ Reusable satellite embeddings, aligned multimodal representations, and studies o
 ## Geo-Textual Urban Representations
 
 - Reconciling Geospatial Prediction and Retrieval via Sparse Representations. NeurIPS'2025. [[Paper](https://proceedings.neurips.cc/paper_files/paper/2025/hash/b97bc7daac28c69ab28e9ab92f822645-Abstract-Conference.html)]
+
+## Decision-Aware Geographic Graph Learning
+
+- DistrictNet: Decision-aware learning for geographical districting. NeurIPS'2024. [[Paper](https://www.alphaxiv.org/abs/2412.08287)]
+
+## Geographic and Temporal Conditioning
+
+- Dynamic MLP for Fine-Grained Image Classification by Leveraging Geographical and Temporal Information. CVPR'2022. [[Paper](https://www.alphaxiv.org/abs/2203.03253)]

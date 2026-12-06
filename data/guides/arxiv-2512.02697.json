@@ -1,0 +1,73 @@
+{
+  "id": "arxiv-2512.02697",
+  "basis": "alphaxiv-overview",
+  "source": {
+    "name": "alphaXiv",
+    "arxiv": "2512.02697v1",
+    "languages": {
+      "en": {
+        "url": "https://www.alphaxiv.org/abs/2512.02697v1",
+        "checkedAt": "2026-12-06T21:59:41+00:00",
+        "sha256": "71d0841830cec6ca82d5fbbc88b6b349c161638239ea5afc9fb591738e7501b2",
+        "originalSha256": "71d0841830cec6ca82d5fbbc88b6b349c161638239ea5afc9fb591738e7501b2",
+        "kind": "alphaxiv",
+        "terminology": {},
+        "sourceHtmlSha256": "7f1ee4f89235d2f0ebd95fba13f343182ccfda3e093d975436373cfe93519e0c",
+        "sourceNormalizations": {
+          "cloudflareTextTokensDecoded": 0,
+          "versionIdentity": {
+            "identifier": "2512.02697v1",
+            "canonicalUrl": "https://www.alphaxiv.org/abs/2512.02697",
+            "title": "GeoBridge: A Semantic-Anchored Multi-View Foundation Model Bridging Images and Text for Geo-Localization",
+            "authors": [
+              "Zixuan Song",
+              "Jing Zhang",
+              "Di Wang",
+              "Zidie Zhou",
+              "Wenbin Liu",
+              "Haonan Guo",
+              "En Wang",
+              "Bo Du"
+            ]
+          }
+        }
+      },
+      "zh": {
+        "url": "https://www.alphaxiv.org/zh/abs/2512.02697v1",
+        "checkedAt": "2026-12-06T22:02:09+00:00",
+        "sha256": "67d1e84cf3914ac15fb2c0e7e5313b798152260b51734aeb60731925d56317fc",
+        "originalSha256": "67d1e84cf3914ac15fb2c0e7e5313b798152260b51734aeb60731925d56317fc",
+        "kind": "alphaxiv",
+        "terminology": {},
+        "sourceHtmlSha256": "4e03057b7465346ea19cd918c0fdb8e630f8c5481cd6ad2b644283eb8c774ad2",
+        "sourceNormalizations": {
+          "cloudflareTextTokensDecoded": 0,
+          "versionIdentity": {
+            "identifier": "2512.02697v1",
+            "canonicalUrl": "https://www.alphaxiv.org/zh/abs/2512.02697",
+            "title": "GeoBridge: A Semantic-Anchored Multi-View Foundation Model Bridging Images and Text for Geo-Localization",
+            "authors": [
+              "Zixuan Song",
+              "Jing Zhang",
+              "Di Wang",
+              "Zidie Zhou",
+              "Wenbin Liu",
+              "Haonan Guo",
+              "En Wang",
+              "Bo Du"
+            ],
+            "identitySource": "scholarly-article-jsonld"
+          }
+        }
+      }
+    }
+  },
+  "en": {
+    "summary": "Geo-localization means finding where an image was taken by retrieving a geographically tagged reference image. Most established systems do this through satellite imagery, which is awkward when that imagery is missing, stale, or simply not the best match available. GeoBridge targets that gap by also enabling drone-to-street-view retrieval. Its central move is to use a concise description of stable scene features, such as roads, buildings, and their spatial relations, as a bridge between visually different views during training. At inference, text is optional: a query image can retrieve another view directly, or a text description can retrieve images. [p2] On the authors' new GeoLoc benchmark, this lets GeoBridge retrieve street panoramas from drone images more accurately than the strongest listed baseline.",
+    "html": "<p>Geo-localization means finding where an image was taken by retrieving a geographically tagged reference image. Most established systems do this through satellite imagery, which is awkward when that imagery is missing, stale, or simply not the best match available. GeoBridge targets that gap by also enabling drone-to-street-view retrieval. Its central move is to use a concise description of stable scene features, such as roads, buildings, and their spatial relations, as a bridge between visually different views during training. At inference, text is optional: a query image can retrieve another view directly, or a text description can retrieve images. <sup>[p2]</sup> On the authors&#x27; new GeoLoc benchmark, this lets GeoBridge retrieve street panoramas from drone images more accurately than the strongest listed baseline.</p>\n<figure><img alt=\"Table 5: GeoLoc retrieval comparison across methods\" height=\"217\" src=\"https://paper-assets.alphaxiv.org/paper-figures/019ae2d0-ba75-78cc-8568-44912a4dabdd/01a24d59-a6f1-7cfa-b640-99bc2916f8f2.png\" title=\"Table 5: GeoLoc retrieval comparison across methods\" width=\"315\" loading=\"lazy\" decoding=\"async\"><figcaption>Reported GeoLoc retrieval results (D = drone, P = street panorama, S = satellite). In the drone-to-panorama direction, GeoBridge reaches 41.22 R@1 and 43.54 AP, against 29.51 and 31.17 for the strongest listed baseline, Sample4Geo. D2P and P2D appear in both blocks with different baseline groups; they are not additional tasks.</figcaption></figure>\n<h2><span><span>A shared description, not a shared viewpoint</span></span></h2>\n<p>A drone image and a street panorama of the same place look very different, so comparing their appearance directly is hard. GeoBridge instead gives each GeoLoc location a single concise description that is shared by its drone, panorama, and satellite images. The description emphasizes stable, viewpoint-agnostic features and their relations, and leaves out transient details and viewpoint-specific phrasing. <sup>[p4]</sup></p>\n<p>The model uses separate CLIP-based visual encoders for the three views and a shared text encoder. During training, contrastive alignment pulls matching image-view pairs together and also aligns each view with its matching description. In plain terms, the description supplies a common semantic reference, while the direct image-to-image matches keep the views linked to one another. At inference, a query can be an image or text, and retrieval finds nearest neighbors in the shared representation space. <sup>[p2]</sup></p>\n<p>This is an extension of text-guided localization rather than its first appearance. <a href=\"https://www.alphaxiv.org/abs/2412.17007\" target=\"_blank\" rel=\"noopener noreferrer\">CrossText2Loc</a> already uses text queries to retrieve satellite imagery or OpenStreetMap data, and <a href=\"https://www.alphaxiv.org/abs/2303.11851\" target=\"_blank\" rel=\"noopener noreferrer\">Sample4Geo</a> is a strong image-only baseline built on contrastive learning with hard-negative sampling. GeoBridge&#x27;s distinctive claim is a shared semantic bridge across drone, panorama, and satellite views, including drone-to-street-view retrieval.</p>\n<p>The authors also motivate text queries practically: language-based rapid localization could matter where text is easier to capture and transmit than images. <sup>[p2]</sup> That is a use-case rationale; the paper measures retrieval accuracy, not bandwidth savings or field deployment.</p>\n<h2><span><span>Putting the bridge to the test</span></span></h2>\n<p>GeoLoc contains 52,679 co-located drone–panorama–satellite triplets from 36 countries, with 5,351 triplets from non-overlapping cities reserved as the held-out evaluation set. <sup>[p5]</sup> R@1 is the share of queries whose correct reference is ranked first; average precision (AP) summarizes ranking quality over the whole result list. <sup>[p6]</sup></p>\n<p>On drone-to-panorama retrieval, GeoBridge reports R@1 of 41.22 and AP of 43.54, while Sample4Geo, the strongest listed baseline for that direction, reports 29.51 and 31.17. <sup>[p6]</sup> <sup>[p6]</sup> The authors also report that GeoBridge leads across the listed GeoLoc retrieval directions. <sup>[p7]</sup></p>\n<p>A benchmark score does not by itself show that the text bridge is responsible, so the alignment ablation is the more telling test. For drone-to-panorama R@1, image-only alignment scores 7.16, text-only alignment 39.00, and the combined GeoBridge strategy 41.23. <sup>[p8]</sup> The combined strategy is highest, and text-only alignment is already far above image-only in this task. The authors read this as semantic anchors narrowing the gap between views; the comparison supports the relative performance of these strategies but does not prove that is the only explanation. <sup>[p8]</sup></p>\n<figure><img alt=\"Table 8: alignment strategy ablation across six retrieval directions\" height=\"75\" src=\"https://paper-assets.alphaxiv.org/paper-figures/019ae2d0-ba75-78cc-8568-44912a4dabdd/01a24d59-a6f3-745d-a040-17abfe7b01d0.png\" title=\"Table 8: alignment strategy ablation across six retrieval directions\" width=\"309\" loading=\"lazy\" decoding=\"async\"><figcaption>Alignment-strategy ablation, reporting R@1 across six retrieval directions (D2S, S2D, P2S, S2P, D2P, P2D). The combined GeoBridge strategy is highest in every listed direction; for drone-to-panorama the three rows read 7.16, 39.00, and 41.23.</figcaption></figure>\n<h2><span><span>What this does and does not show</span></span></h2>\n<p>Read together, the two results say that in the tested drone-to-panorama setting, direct image matching alone struggles, text-aligned training scores far higher, and the combination scores highest, even though text need not be supplied at inference.</p>\n<p>The limits are specific. The evidence is benchmark retrieval, including a held-out-city split; the paper does not run a controlled study with missing or outdated satellite sources, and it does not show real-world deployment. GeoLoc itself depends on Google Street View and satellite imagery being available, quality filtering removes some especially difficult scenes, drone collection does not cover every UAV platform or flight condition, and the generated descriptions may carry stylistic or semantic bias. <sup>[p25]</sup> The <a href=\"https://github.com/MiliLab/GeoBridge\" target=\"_blank\" rel=\"noopener noreferrer\">GitHub repository</a> notes that Google Street View and satellite images cannot be redistributed, so researchers must reconstruct that part of the data under Google&#x27;s terms.</p>"
+  },
+  "zh": {
+    "summary": "地理定位是指通过检索带有地理标签的参考图像，找出一张图像的拍摄地点。大多数成熟系统通过卫星图像来实现这一目标；当卫星图像缺失、过时，或根本不是最佳匹配时，这种方式就不太理想。GeoBridge 旨在弥补这一缺口，还支持从无人机图像检索街景图像。其核心做法是在训练期间，为每个地点的稳定场景特征（例如道路、建筑物及其空间关系）生成简洁描述，以此作为视觉差异显著的不同视角之间的桥梁。推理时，文本是可选的：查询图像可以直接检索另一种视角的图像，文本描述也可以检索图像。[p2] 在作者新建的 GeoLoc 基准上，与已列出的最强基线相比，GeoBridge 能更准确地根据无人机图像检索街景全景图。",
+    "html": "<p>地理定位是指通过检索带有地理标签的参考图像，找出一张图像的拍摄地点。大多数成熟系统通过卫星图像来实现这一目标；当卫星图像缺失、过时，或根本不是最佳匹配时，这种方式就不太理想。GeoBridge 旨在弥补这一缺口，还支持从无人机图像检索街景图像。其核心做法是在训练期间，为每个地点的稳定场景特征（例如道路、建筑物及其空间关系）生成简洁描述，以此作为视觉差异显著的不同视角之间的桥梁。推理时，文本是可选的：查询图像可以直接检索另一种视角的图像，文本描述也可以检索图像。<sup>[p2]</sup>在作者新建的 GeoLoc 基准上，与已列出的最强基线相比，GeoBridge 能更准确地根据无人机图像检索街景全景图。</p>\n<figure><img alt=\"表 5：不同方法在 GeoLoc 上的检索比较\" height=\"217\" src=\"https://paper-assets.alphaxiv.org/paper-figures/019ae2d0-ba75-78cc-8568-44912a4dabdd/01a24d59-a6f1-7cfa-b640-99bc2916f8f2.png\" title=\"表 5：不同方法在 GeoLoc 上的检索比较\" width=\"315\" loading=\"lazy\" decoding=\"async\"><figcaption>报告的 GeoLoc 检索结果（D = 无人机，P = 街景全景，S = 卫星）。在无人机到全景图的检索方向上，GeoBridge 的 R@1 达到 41.22，AP 达到 43.54；已列出的最强基线 Sample4Geo 对应数值为 29.51 和 31.17。D2P 和 P2D 在两个区块中均有出现，但对应的基线组不同；它们不是额外的任务。</figcaption></figure>\n<h2><span><span>共享的是描述，而非视角</span></span></h2>\n<p>无人机图像和同一地点的街景全景图看起来非常不同，因此直接比较它们的外观很困难。GeoBridge 改为给 GeoLoc 中的每个地点提供一条简洁描述，并让该地点的无人机、全景和卫星图像共享这条描述。描述强调稳定且与视角无关的特征及其关系，不包含短暂细节和特定视角的措辞。<sup>[p4]</sup></p>\n<p>该模型为三种视角分别使用基于 CLIP 的视觉编码器，并使用一个共享的文本编码器。在训练期间，对比式对齐会拉近匹配的图像视角对，同时也会将每种视角与对应描述对齐。简单来说，描述提供共同的语义参照，而直接的图像到图像匹配则维持不同视角之间的联系。推理时，查询可以是图像或文本，检索则在共享表示空间中寻找最近邻。<sup>[p2]</sup></p>\n<p>这属于文本引导定位的拓展，而非其首次出现。<a href=\"https://www.alphaxiv.org/abs/2412.17007\" target=\"_blank\" rel=\"noopener noreferrer\">CrossText2Loc</a> 已经使用文本查询来检索卫星图像或 OpenStreetMap 数据，而 <a href=\"https://www.alphaxiv.org/abs/2303.11851\" target=\"_blank\" rel=\"noopener noreferrer\">Sample4Geo</a> 是一种强大的纯图像基线，基于对比学习和困难负样本采样。GeoBridge 的独特主张是通过共享的语义桥梁连接无人机、全景和卫星视角，其中包括从无人机图像检索街景图像。</p>\n<p>作者还从实用角度阐述了文本查询的意义：在比图像更容易采集和传输文本的场景中，基于语言的快速定位可能很重要。<sup>[p2]</sup>这是对应用场景的论证；论文衡量的是检索准确率，并未衡量带宽节省或实地部署效果。</p>\n<h2><span><span>检验这座桥梁</span></span></h2>\n<p>GeoLoc 包含来自 36 个国家的 52,679 组同地无人机–全景–卫星三元组，其中 5,351 组来自不重叠的城市，被留作保留评估集。<sup>[p5]</sup>R@1 表示正确参考图像排在首位的查询所占比例；平均精度（AP）则概括整个结果列表的排序质量。<sup>[p6]</sup></p>\n<p>在无人机到全景图的检索中，GeoBridge 报告的 R@1 为 41.22，AP 为 43.54；该方向上已列出的最强基线 Sample4Geo 对应数值为 29.51 和 31.17。<sup>[p6]</sup> <sup>[p6]</sup>作者还报告称，在 GeoLoc 上列出的所有检索方向中，GeoBridge 均领先。<sup>[p7]</sup></p>\n<p>基准分数本身并不能证明文本桥梁起了作用，因此，对齐消融实验更能说明问题。在无人机到全景图的检索中，仅图像对齐的 R@1 为 7.16，仅文本对齐为 39.00，而 GeoBridge 的组合策略为 41.23。<sup>[p8]</sup>组合策略得分最高，且在这项任务中，仅文本对齐的表现已远高于仅图像对齐。作者认为，这表明语义锚点缩小了不同视角之间的差距；该比较支持这些策略在相对表现上的差异，但不能证明这是唯一的解释。<sup>[p8]</sup></p>\n<figure><img alt=\"表 8：六种检索方向上的对齐策略消融实验\" height=\"75\" src=\"https://paper-assets.alphaxiv.org/paper-figures/019ae2d0-ba75-78cc-8568-44912a4dabdd/01a24d59-a6f3-745d-a040-17abfe7b01d0.png\" title=\"表 8：六种检索方向上的对齐策略消融实验\" width=\"309\" loading=\"lazy\" decoding=\"async\"><figcaption>对齐策略消融实验，报告六种检索方向（D2S、S2D、P2S、S2P、D2P、P2D）的 R@1。GeoBridge 组合策略在所有列出的方向上均为最高；无人机到全景图方向的三行数值依次为 7.16、39.00 和 41.23。</figcaption></figure>\n<h2><span><span>这些结果说明了什么，又没有说明什么</span></span></h2>\n<p>综合来看，这两项结果表明：在所测试的无人机到全景图场景中，仅靠直接图像匹配效果不佳，采用文本对齐训练的得分高得多，而组合策略得分最高；尽管推理时不必提供文本。</p>\n<p>局限性是明确的。证据来自基准检索实验，包括按保留城市划分的数据集；论文没有针对卫星图像源缺失或过时的情况开展受控研究，也没有展示真实世界部署。GeoLoc 本身依赖 Google 街景和卫星图像的可用性；质量筛选会剔除一些特别困难的场景；无人机数据采集未覆盖所有无人机平台或飞行条件；生成的描述也可能存在风格或语义偏差。<sup>[p25]</sup><a href=\"https://github.com/MiliLab/GeoBridge\" target=\"_blank\" rel=\"noopener noreferrer\">GitHub repository</a>指出，Google 街景和卫星图像无法再分发，因此研究人员必须遵循 Google 的条款，自行重建这部分数据。</p>"
+  }
+}

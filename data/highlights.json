@@ -1,52 +1,64 @@
 {
   "updatedAt": "2026-12-06",
-  "batch": "conference-backfill-spatial-grounding-and-efficient-multispectral-learning",
+  "batch": "conference-backfill-geographic-structure-and-observation-forecasting",
   "addedPaperIds": [
-    "paper-27632d4706e1ba",
-    "paper-34b5432e958df9",
-    "paper-47df732d8006db",
-    "paper-ac93c31d0696da",
-    "paper-1581efb0ce62d4"
+    "arxiv-2405.14702",
+    "arxiv-2505.10281",
+    "arxiv-2510.15978",
+    "arxiv-2412.08287",
+    "arxiv-2506.03371",
+    "arxiv-2203.03253",
+    "arxiv-2309.15372",
+    "arxiv-2512.02697",
+    "arxiv-2506.14786"
   ],
   "papers": [
     {
-      "id": "paper-34b5432e958df9",
-      "label": "Physics-informed multispectral pretraining",
+      "id": "arxiv-2510.15978",
+      "label": "Forecasting in satellite observation space",
       "reason": {
-        "en": "Spectral grouping and soft reflectance priors support efficient multispectral representation learning.",
-        "zh": "结合 spectral grouping 与反射率 soft priors，学习高效多光谱表示。"
+        "en": "Masked multimodal assimilation initializes observation-space weather dynamics.",
+        "zh": "用 masked multimodal assimilation 初始化观测空间中的天气动力学预报。"
       }
     },
     {
-      "id": "paper-27632d4706e1ba",
-      "label": "Foundation models for annotation",
+      "id": "arxiv-2506.14786",
+      "label": "Physical context in visual time series",
       "reason": {
-        "en": "SAM-guided active sampling and reviewed box proposals reduce remote-sensing annotation work.",
-        "zh": "用 SAM 引导主动采样与人工审核候选框，降低遥感标注负担。"
+        "en": "Physics-informed positional encoding aligns satellite imagery and numerical sequences.",
+        "zh": "以 physics-informed positional encoding 对齐卫星图像与数值序列。"
       }
     },
     {
-      "id": "paper-47df732d8006db",
-      "label": "Geographic entity resolution",
+      "id": "arxiv-2505.10281",
+      "label": "Cross-satellite marine-fog evaluation",
       "reason": {
-        "en": "AOI-aware blocking and grouped LLM comparisons align cross-provider points of interest.",
-        "zh": "结合 AOI-aware blocking 与分组 LLM 比较，对齐跨平台 POI。"
+        "en": "Multiple coastal regions and satellites test detection and forecasting transfer.",
+        "zh": "通过多沿海区域、多卫星数据评估海雾检测与预报迁移。"
       }
     },
     {
-      "id": "paper-1581efb0ce62d4",
-      "label": "Compositional aerial localization",
+      "id": "arxiv-2309.15372",
+      "label": "Adaptive remote-sensing context",
       "reason": {
-        "en": "Multimodal drone queries retrieve satellite images from a simple visual reference map.",
-        "zh": "通过多模态 drone query，在 image-only 卫星参考库中检索定位。"
+        "en": "Learned scale actions gather useful segmentation context beyond fixed patches.",
+        "zh": "学习 scale-selection actions，获取固定 patch 之外的有效分割上下文。"
       }
     },
     {
-      "id": "paper-ac93c31d0696da",
-      "label": "Language-guided spatial queries",
+      "id": "arxiv-2412.08287",
+      "label": "Decision-aware geographic structure",
       "reason": {
-        "en": "Language-selected visual features initialize queries for remote-sensing object grounding.",
-        "zh": "以语言筛选的 visual features 初始化 query，定位遥感图像中的描述目标。"
+        "en": "Graph learning incorporates a combinatorial optimization layer for districting.",
+        "zh": "在 graph learning 中融入组合优化层，学习地理区域划分。"
+      }
+    },
+    {
+      "id": "arxiv-2512.02697",
+      "label": "Semantic anchors across geographic views",
+      "reason": {
+        "en": "Text bridges drone, satellite and street-view representations in GeoBridge.",
+        "zh": "通过 text semantic anchors 对齐 drone、satellite 与 street-view 表示。"
       }
     }
   ]

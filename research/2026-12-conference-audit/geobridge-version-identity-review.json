@@ -40,7 +40,8 @@
     "checkedAt": "2026-12-06T21:29:08.871Z",
     "selectedUrl": "https://www.alphaxiv.org/abs/2512.02697v1",
     "displayedVersion": "v5",
-    "observation": "Selecting v1 changes the URL but title, abstract, v5 badge and overview remain the latest extended GeoBridge++ body. Do not attribute it to the original conference version."
+    "observation": "Selecting v1 changes the URL but title, abstract, v5 badge and overview remain the latest extended GeoBridge++ body. Do not attribute it to the original conference version.",
+    "interpretation": "Historical transient state immediately after client-side version switch; superseded by stable version-specific direct navigation."
   },
   "officialOriginal": {
     "title": "GeoBridge: A Semantic-Anchored Multi-View Foundation Model Bridging Images and Text for Geo-Localization",
@@ -57,5 +58,78 @@
     "officialUrl": "https://openaccess.thecvf.com/content/CVPR2026/html/Song_GeoBridge_A_Semantic-Anchored_Multi-View_Foundation_Model_Bridging_Images_and_Text_CVPR_2026_paper.html",
     "officialAbstract": "Cross-view geo-localization infers a location by retrieving geo-tagged reference images that visually correspond to a query image. However, the traditional satellite-centric paradigm limits robustness when high-resolution or up-to-date satellite imagery is unavailable. It further underexploits complementary cues across views (e.g., drone, satellite, and street) and modalities (e.g., language and image). To address these challenges, we propose GeoBridge, a novel model that performs bidirectional matching across views and supports language-to-image retrieval. Going beyond traditional satellite-centric formulations, GeoBridge builds on a novel semantic-anchor mechanism that bridges multi-view features through textual descriptions for robust, flexible localization. In support of this task, we construct GeoLoc, the first large-scale, cross-modal, and multi-view aligned dataset comprising over 50,000 pairs of drone, street-view panorama, and satellite images as well as their textual descriptions, collected from 36 countries, ensuring both geographic and semantic alignment. We performed broad evaluations across multiple tasks. Experiments confirm that GeoLoc pre-training markedly improves geo-location accuracy for GeoBridge while promoting cross-domain generalization and cross-modal knowledge transfer. Code, dataset, and pretrained models will be released at https://github.com/MiliLab/GeoBridge."
   },
-  "decision": "Verified original CVPR title/author identity in v1; latest is an expanded GeoBridge++ version. Add as one version-aware record with latest guide identity, not two duplicated papers or an original-version guide."
+  "decision": "Keep one stable paper ID for the lineage. Prefer the explicitly identified original CVPR v1 overview; preserve latest GeoBridge++ title as version provenance. No PDF download.",
+  "stableVersionSpecificUi": {
+    "checkedAt": "2026-12-06T21:50:49+00:00",
+    "url": "https://www.alphaxiv.org/abs/2512.02697v1#overview",
+    "title": "GeoBridge: A Semantic-Anchored Multi-View Foundation Model Bridging Images and Text for Geo-Localization",
+    "version": "v1",
+    "authors": [
+      "Zixuan Song",
+      "Jing Zhang",
+      "Di Wang",
+      "Zidie Zhou",
+      "Wenbin Liu",
+      "Haonan Guo",
+      "En Wang",
+      "Bo Du"
+    ],
+    "overviewState": "No overview, normal Generate overview button available. Latest extension already has a separate complete overview.",
+    "decision": "Use the original-version UI and version-specific overview source for the CVPR entry; do not import the latest extension as the conference guide."
+  },
+  "completedImport": {
+    "checkedAt": "2026-12-06T22:07:39.150680+00:00",
+    "paperId": "arxiv-2512.02697",
+    "sourceArxiv": "2512.02697v1",
+    "languages": {
+      "en": {
+        "url": "https://www.alphaxiv.org/abs/2512.02697v1",
+        "checkedAt": "2026-12-06T21:59:41+00:00",
+        "sha256": "71d0841830cec6ca82d5fbbc88b6b349c161638239ea5afc9fb591738e7501b2",
+        "sourceNormalizations": {
+          "cloudflareTextTokensDecoded": 0,
+          "versionIdentity": {
+            "identifier": "2512.02697v1",
+            "canonicalUrl": "https://www.alphaxiv.org/abs/2512.02697",
+            "title": "GeoBridge: A Semantic-Anchored Multi-View Foundation Model Bridging Images and Text for Geo-Localization",
+            "authors": [
+              "Zixuan Song",
+              "Jing Zhang",
+              "Di Wang",
+              "Zidie Zhou",
+              "Wenbin Liu",
+              "Haonan Guo",
+              "En Wang",
+              "Bo Du"
+            ]
+          }
+        }
+      },
+      "zh": {
+        "url": "https://www.alphaxiv.org/zh/abs/2512.02697v1",
+        "checkedAt": "2026-12-06T22:02:09+00:00",
+        "sha256": "67d1e84cf3914ac15fb2c0e7e5313b798152260b51734aeb60731925d56317fc",
+        "sourceNormalizations": {
+          "cloudflareTextTokensDecoded": 0,
+          "versionIdentity": {
+            "identifier": "2512.02697v1",
+            "canonicalUrl": "https://www.alphaxiv.org/zh/abs/2512.02697",
+            "title": "GeoBridge: A Semantic-Anchored Multi-View Foundation Model Bridging Images and Text for Geo-Localization",
+            "authors": [
+              "Zixuan Song",
+              "Jing Zhang",
+              "Di Wang",
+              "Zidie Zhou",
+              "Wenbin Liu",
+              "Haonan Guo",
+              "En Wang",
+              "Bo Du"
+            ],
+            "identitySource": "scholarly-article-jsonld"
+          }
+        }
+      }
+    },
+    "browserQa": "Original title, eight authors, version-pinned links, full EN/ZH switching, loaded tables and no horizontal overflow confirmed on local built page."
+  }
 }

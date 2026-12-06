@@ -72,6 +72,7 @@ Related model-specific evaluations are also listed under [vision-language models
 ## Geolocation Privacy and Responsible Use
 
 - Granular Privacy Control for Geolocation with Vision Language Models. EMNLP'2024. [[Paper](https://www.alphaxiv.org/abs/2407.04952)]
+- AI Knows Where You Are: Exposure, Bias, and Inference in Multimodal Geolocation with KoreaGEO. EMNLP'2025. [[Paper](https://www.alphaxiv.org/abs/2506.03371)]
 - GeoShield: Safeguarding Geolocation Privacy from Vision-Language Models via Adversarial Perturbations. AAAI Philosophy and Ethics of AI'2026. [[Paper](https://www.alphaxiv.org/abs/2508.03209)]
 
 ## Geographic Reasoning and Reliability
