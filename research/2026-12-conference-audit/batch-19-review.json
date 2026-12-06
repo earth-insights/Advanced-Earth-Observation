@@ -1,0 +1,170 @@
+{
+  "checkedAt": "2026-12-06T22:37:46+00:00",
+  "papers": [
+    {
+      "candidate": "candidate-64c820337c109038",
+      "paperId": "paper-64c820337c1090",
+      "checkedAt": "2026-12-06T22:37:46+00:00",
+      "decision": "include",
+      "reason": "Satellite-derived geometry conditions multiview city generation and consistency-guided 3D Gaussian reconstruction; pseudo-depth and synthetic-data boundaries retained.",
+      "sources": [
+        "https://openaccess.thecvf.com/content/ICCV2025/html/Yao_MagicCity_Geometry-Aware_3D_City_Generation_from_Satellite_Imagery_with_Multi-View_ICCV_2025_paper.html",
+        "https://openaccess.thecvf.com/content/ICCV2025/papers/Yao_MagicCity_Geometry-Aware_3D_City_Generation_from_Satellite_Imagery_with_Multi-View_ICCV_2025_paper.pdf"
+      ],
+      "basis": "Official full main-paper text, method figure, experimental tables and selected explicit bibliography references reviewed; independently attributed bilingual long-form guide.",
+      "memberships": [
+        {
+          "file": "3D.md",
+          "section": "Generative Reconstruction and Scene Synthesis"
+        }
+      ],
+      "paperSha256": "0edfbf389c1313187426ef04255ec8d1009b951210fa9c53caefff90aa8109f3"
+    },
+    {
+      "candidate": "candidate-8aedc05dbd4c7b12",
+      "paperId": "paper-8aedc05dbd4c7b",
+      "checkedAt": "2026-12-06T22:37:46+00:00",
+      "decision": "include",
+      "reason": "Segment-quadtree geographic embeddings share knowledge across incompatible spatial units and support adapted CO2 and air-quality forecasting.",
+      "sources": [
+        "https://proceedings.mlr.press/v267/wang25cu.html",
+        "https://raw.githubusercontent.com/mlresearch/v267/main/assets/wang25cu/wang25cu.pdf"
+      ],
+      "basis": "Official full main-paper text, method figure, experimental tables and selected explicit bibliography references reviewed; independently attributed bilingual long-form guide.",
+      "memberships": [
+        {
+          "file": "embeddings.md",
+          "section": "Multigranularity Geographic Embeddings"
+        }
+      ],
+      "paperSha256": "213efb2994e41a1561dbc8d3123c483c4449234e1c06939fd3083b5f58d80a28"
+    },
+    {
+      "candidate": "candidate-2c2d648ca4007674",
+      "paperId": "paper-2c2d648ca40076",
+      "checkedAt": "2026-12-06T22:37:46+00:00",
+      "decision": "include",
+      "reason": "Pose-aware geographic text regularizes scene-coordinate regression during training; distillation retains single-scan LiDAR-only inference.",
+      "sources": [
+        "https://proceedings.neurips.cc/paper_files/paper/2025/hash/c745bfa5b50544882938ff4f89ff26ac-Abstract-Conference.html",
+        "https://proceedings.neurips.cc/paper_files/paper/2025/file/c745bfa5b50544882938ff4f89ff26ac-Paper-Conference.pdf"
+      ],
+      "basis": "Official full main-paper text, method figure, experimental tables and selected explicit bibliography references reviewed; independently attributed bilingual long-form guide.",
+      "memberships": [
+        {
+          "file": "geo-localization.md",
+          "section": "Language-Regularized LiDAR Localization"
+        }
+      ],
+      "paperSha256": "c04874f8606310b797a5266df957c64d2829fc473fe193c5ea7a71fef35336c8"
+    },
+    {
+      "candidate": "candidate-de97d399490bb1e8",
+      "paperId": "paper-de97d399490bb1",
+      "checkedAt": "2026-12-06T22:37:46+00:00",
+      "decision": "include",
+      "reason": "A locally aligned VLM teacher and nested descriptor learning improve the semantic/visual tradeoff for efficient street-level geographic retrieval.",
+      "sources": [
+        "https://openaccess.thecvf.com/content/ICCV2025/html/Zhang_Efficient_Visual_Place_Recognition_Through_Multimodal_Semantic_Knowledge_Integration_ICCV_2025_paper.html",
+        "https://openaccess.thecvf.com/content/ICCV2025/papers/Zhang_Efficient_Visual_Place_Recognition_Through_Multimodal_Semantic_Knowledge_Integration_ICCV_2025_paper.pdf"
+      ],
+      "basis": "Official full main-paper text, method figure, experimental tables and selected explicit bibliography references reviewed; independently attributed bilingual long-form guide.",
+      "memberships": [
+        {
+          "file": "geo-localization.md",
+          "section": "Compact Semantic Place Recognition"
+        }
+      ],
+      "paperSha256": "ace0c48c1cee756868d9e97edb2d55b9e3ec6deef21ce35b0873698ba0780853"
+    },
+    {
+      "candidate": "candidate-25e81caf8c84b1be",
+      "paperId": "paper-25e81caf8c84b1",
+      "checkedAt": "2026-12-06T22:37:46+00:00",
+      "decision": "include",
+      "reason": "Selective replay and optimal-transport query distillation address sequential remote-sensing domain shifts in a fixed-label detection protocol.",
+      "sources": [
+        "https://openaccess.thecvf.com/content/ICCV2025/html/Sun_Dual_Domain_Control_via_Active_Learning_for_Remote_Sensing_Domain_ICCV_2025_paper.html",
+        "https://openaccess.thecvf.com/content/ICCV2025/papers/Sun_Dual_Domain_Control_via_Active_Learning_for_Remote_Sensing_Domain_ICCV_2025_paper.pdf"
+      ],
+      "basis": "Official full main-paper text, method figure, experimental tables and selected explicit bibliography references reviewed; independently attributed bilingual long-form guide.",
+      "memberships": [
+        {
+          "file": "object_detection.md",
+          "section": "Continual and Domain-Incremental Detection"
+        }
+      ],
+      "paperSha256": "79422de50bd240caeda1f4ca7fc31becbd4a108a5261abab626fc03d3231b259"
+    }
+  ],
+  "addedPaperIds": [
+    "paper-64c820337c1090",
+    "paper-8aedc05dbd4c7b",
+    "paper-2c2d648ca40076",
+    "paper-de97d399490bb1",
+    "paper-25e81caf8c84b1"
+  ],
+  "metadataUpgradedIds": [],
+  "deduplication": {
+    "candidate-64c820337c109038": {
+      "paperId": "paper-64c820337c1090",
+      "normalizedTitles": [
+        "magiccitygeometryaware3dcitygenerationfromsatelliteimagerywithmultiviewconsistency"
+      ],
+      "doi": "",
+      "existingMatches": []
+    },
+    "candidate-8aedc05dbd4c7b12": {
+      "paperId": "paper-8aedc05dbd4c7b",
+      "normalizedTitles": [
+        "unifyingknowledgefromdiversedatasetstoenhancespatialtemporalmodelingagranularityadaptivegeographicalembeddingapproach"
+      ],
+      "doi": "",
+      "existingMatches": []
+    },
+    "candidate-2c2d648ca4007674": {
+      "paperId": "paper-2c2d648ca40076",
+      "normalizedTitles": [
+        "gtrlocgeospatialtextregularizationassistedoutdoorlidarlocalization"
+      ],
+      "doi": "10.52202/085713-4554",
+      "existingMatches": []
+    },
+    "candidate-de97d399490bb1e8": {
+      "paperId": "paper-de97d399490bb1",
+      "normalizedTitles": [
+        "efficientvisualplacerecognitionthroughmultimodalsemanticknowledgeintegration"
+      ],
+      "doi": "",
+      "existingMatches": []
+    },
+    "candidate-25e81caf8c84b1be": {
+      "paperId": "paper-25e81caf8c84b1",
+      "normalizedTitles": [
+        "dualdomaincontrolviaactivelearningforremotesensingdomainincrementalobjectdetection"
+      ],
+      "doi": "",
+      "existingMatches": []
+    }
+  },
+  "preservedExistingGuides": 718,
+  "cacheCleanup": {
+    "files": 0,
+    "bytes": 0
+  },
+  "independentMainPapers": 5,
+  "temporaryFulltextCleanup": "pending public validation",
+  "explicitBibliographyEdges": 34,
+  "validation": {
+    "checkedAt": "2026-12-06T22:39:49+00:00",
+    "tests": 52,
+    "testResult": "passed",
+    "strictBuildWarnings": 0,
+    "papers": 723,
+    "memberships": 808,
+    "topics": 21,
+    "preservedExistingIdsAndMemberships": 718,
+    "unchangedExistingGuides": 718,
+    "browserQa": "pending"
+  }
+}

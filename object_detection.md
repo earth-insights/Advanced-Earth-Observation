@@ -66,3 +66,7 @@
 ## Long-Tailed and Parameter-Efficient Adaptation
 
 - Learning De-Biased Representations for Remote-Sensing Imagery. NeurIPS'2024. [[Paper](https://www.alphaxiv.org/abs/2410.04546)]
+
+## Continual and Domain-Incremental Detection
+
+- Dual Domain Control via Active Learning for Remote Sensing Domain Incremental Object Detection. ICCV'2025. [[Paper](https://openaccess.thecvf.com/content/ICCV2025/html/Sun_Dual_Domain_Control_via_Active_Learning_for_Remote_Sensing_Domain_ICCV_2025_paper.html)]

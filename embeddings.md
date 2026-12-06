@@ -52,3 +52,7 @@ Reusable satellite embeddings, aligned multimodal representations, and studies o
 ## Satellite-Informed Urban Mobility Generation
 
 - Sat2Flow: A Structure-Aware Diffusion Framework for Human Flow Generation from Satellite Imagery. AAAI'2026. [[Paper](https://www.alphaxiv.org/abs/2508.19499)]
+
+## Multigranularity Geographic Embeddings
+
+- Unifying Knowledge from Diverse Datasets to Enhance Spatial-Temporal Modeling: A Granularity-Adaptive Geographical Embedding Approach. ICML'2025. [[Paper](https://proceedings.mlr.press/v267/wang25cu.html)]

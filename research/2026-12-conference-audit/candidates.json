@@ -2784,6 +2784,16 @@
           "paper": "https://openaccess.thecvf.com/content/CVPR2023/html/Shen_StructVPR_Distill_Structural_Knowledge_With_Weighting_Samples_for_Visual_Place_CVPR_2023_paper.html",
           "checkedAt": "2026-12-06T15:34:33+00:00",
           "basis": "title-screen"
+        },
+        {
+          "source": "Official main PDF bibliography",
+          "seed": "candidate-de97d399490bb1e8",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://openaccess.thecvf.com/content/ICCV2025/papers/Zhang_Efficient_Visual_Place_Recognition_Through_Multimodal_Semantic_Knowledge_Integration_ICCV_2025_paper.pdf#page=10",
+          "checkedAt": "2026-12-06T22:36:47+00:00",
+          "edge": "pair-6ed23ac86e837470e340b320",
+          "basis": "Actual selected bibliography entry; separate identity/relevance review required."
         }
       ],
       "keywordGroups": [
@@ -4565,6 +4575,16 @@
           "checkedAt": "2026-12-06T22:17:39+00:00",
           "edge": "pair-a2e7aa98662170bf8237c71c",
           "basis": "Explicit bibliography title; not a related-paper recommendation."
+        },
+        {
+          "source": "Official main PDF bibliography",
+          "seed": "candidate-de97d399490bb1e8",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://openaccess.thecvf.com/content/ICCV2025/papers/Zhang_Efficient_Visual_Place_Recognition_Through_Multimodal_Semantic_Knowledge_Integration_ICCV_2025_paper.pdf#page=9",
+          "checkedAt": "2026-12-06T22:36:47+00:00",
+          "edge": "pair-c3dff4fac09a8d0515a43a9e",
+          "basis": "Actual selected bibliography entry; separate identity/relevance review required."
         }
       ],
       "keywordGroups": [
@@ -6558,6 +6578,16 @@
           "paper": "https://openaccess.thecvf.com/content/CVPR2024/html/Lu_CricaVPR_Cross-image_Correlation-aware_Representation_Learning_for_Visual_Place_Recognition_CVPR_2024_paper.html",
           "checkedAt": "2026-12-06T15:34:48+00:00",
           "basis": "title-screen"
+        },
+        {
+          "source": "Official main PDF bibliography",
+          "seed": "candidate-de97d399490bb1e8",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://openaccess.thecvf.com/content/ICCV2025/papers/Zhang_Efficient_Visual_Place_Recognition_Through_Multimodal_Semantic_Knowledge_Integration_ICCV_2025_paper.pdf#page=10",
+          "checkedAt": "2026-12-06T22:36:47+00:00",
+          "edge": "pair-5f03a69fcdf8db2520e618b3",
+          "basis": "Actual selected bibliography entry; separate identity/relevance review required."
         }
       ],
       "keywordGroups": [
@@ -11243,6 +11273,16 @@
           "checkedAt": "2026-12-06T22:17:39+00:00",
           "edge": "pair-ee8e16461f5e4eeff2466e9e",
           "basis": "Explicit bibliography title; not a related-paper recommendation."
+        },
+        {
+          "source": "Official main PDF bibliography",
+          "seed": "candidate-de97d399490bb1e8",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://openaccess.thecvf.com/content/ICCV2025/papers/Zhang_Efficient_Visual_Place_Recognition_Through_Multimodal_Semantic_Knowledge_Integration_ICCV_2025_paper.pdf#page=9",
+          "checkedAt": "2026-12-06T22:36:47+00:00",
+          "edge": "pair-065d685383ccad671352180c",
+          "basis": "Actual selected bibliography entry; separate identity/relevance review required."
         }
       ],
       "keywordGroups": [
@@ -13481,7 +13521,7 @@
       "url": "https://openaccess.thecvf.com/content/ICCV2025/html/Sun_Dual_Domain_Control_via_Active_Learning_for_Remote_Sensing_Domain_ICCV_2025_paper.html",
       "venue": "ICCV",
       "year": 2025,
-      "status": "needs-abstract-review",
+      "status": "published",
       "existingPaperId": null,
       "discoveredAt": "2026-12-06T15:35:57+00:00",
       "discoveries": [
@@ -13497,7 +13537,25 @@
       "keywordGroups": [
         "earth-observation"
       ],
-      "possibleExistingMatches": []
+      "possibleExistingMatches": [],
+      "paperId": "paper-25e81caf8c84b1",
+      "review": {
+        "checkedAt": "2026-12-06T22:37:46+00:00",
+        "decision": "include",
+        "reason": "Selective replay and optimal-transport query distillation address sequential remote-sensing domain shifts in a fixed-label detection protocol.",
+        "sources": [
+          "https://openaccess.thecvf.com/content/ICCV2025/html/Sun_Dual_Domain_Control_via_Active_Learning_for_Remote_Sensing_Domain_ICCV_2025_paper.html",
+          "https://openaccess.thecvf.com/content/ICCV2025/papers/Sun_Dual_Domain_Control_via_Active_Learning_for_Remote_Sensing_Domain_ICCV_2025_paper.pdf"
+        ],
+        "basis": "Official full main-paper text, method figure, experimental tables and selected explicit bibliography references reviewed; independently attributed bilingual long-form guide.",
+        "memberships": [
+          {
+            "file": "object_detection.md",
+            "section": "Continual and Domain-Incremental Detection"
+          }
+        ],
+        "paperSha256": "79422de50bd240caeda1f4ca7fc31becbd4a108a5261abab626fc03d3231b259"
+      }
     },
     "candidate-207bd1d7c05014ab": {
       "title": "Splat-LOAM: Gaussian Splatting LiDAR Odometry and Mapping",
@@ -14149,7 +14207,7 @@
       "url": "https://openaccess.thecvf.com/content/ICCV2025/html/Yao_MagicCity_Geometry-Aware_3D_City_Generation_from_Satellite_Imagery_with_Multi-View_ICCV_2025_paper.html",
       "venue": "ICCV",
       "year": 2025,
-      "status": "needs-abstract-review",
+      "status": "published",
       "existingPaperId": null,
       "discoveredAt": "2026-12-06T15:35:57+00:00",
       "discoveries": [
@@ -14165,7 +14223,25 @@
       "keywordGroups": [
         "earth-observation"
       ],
-      "possibleExistingMatches": []
+      "possibleExistingMatches": [],
+      "paperId": "paper-64c820337c1090",
+      "review": {
+        "checkedAt": "2026-12-06T22:37:46+00:00",
+        "decision": "include",
+        "reason": "Satellite-derived geometry conditions multiview city generation and consistency-guided 3D Gaussian reconstruction; pseudo-depth and synthetic-data boundaries retained.",
+        "sources": [
+          "https://openaccess.thecvf.com/content/ICCV2025/html/Yao_MagicCity_Geometry-Aware_3D_City_Generation_from_Satellite_Imagery_with_Multi-View_ICCV_2025_paper.html",
+          "https://openaccess.thecvf.com/content/ICCV2025/papers/Yao_MagicCity_Geometry-Aware_3D_City_Generation_from_Satellite_Imagery_with_Multi-View_ICCV_2025_paper.pdf"
+        ],
+        "basis": "Official full main-paper text, method figure, experimental tables and selected explicit bibliography references reviewed; independently attributed bilingual long-form guide.",
+        "memberships": [
+          {
+            "file": "3D.md",
+            "section": "Generative Reconstruction and Scene Synthesis"
+          }
+        ],
+        "paperSha256": "0edfbf389c1313187426ef04255ec8d1009b951210fa9c53caefff90aa8109f3"
+      }
     },
     "candidate-14d5ade9c130ff5b": {
       "title": "ArgoTweak: Towards Self-Updating HD Maps through Structured Priors",
@@ -14310,7 +14386,7 @@
       "url": "https://openaccess.thecvf.com/content/ICCV2025/html/Zhang_Efficient_Visual_Place_Recognition_Through_Multimodal_Semantic_Knowledge_Integration_ICCV_2025_paper.html",
       "venue": "ICCV",
       "year": 2025,
-      "status": "needs-abstract-review",
+      "status": "published",
       "existingPaperId": null,
       "discoveredAt": "2026-12-06T15:35:57+00:00",
       "discoveries": [
@@ -14326,7 +14402,25 @@
       "keywordGroups": [
         "geographic-reasoning"
       ],
-      "possibleExistingMatches": []
+      "possibleExistingMatches": [],
+      "paperId": "paper-de97d399490bb1",
+      "review": {
+        "checkedAt": "2026-12-06T22:37:46+00:00",
+        "decision": "include",
+        "reason": "A locally aligned VLM teacher and nested descriptor learning improve the semantic/visual tradeoff for efficient street-level geographic retrieval.",
+        "sources": [
+          "https://openaccess.thecvf.com/content/ICCV2025/html/Zhang_Efficient_Visual_Place_Recognition_Through_Multimodal_Semantic_Knowledge_Integration_ICCV_2025_paper.html",
+          "https://openaccess.thecvf.com/content/ICCV2025/papers/Zhang_Efficient_Visual_Place_Recognition_Through_Multimodal_Semantic_Knowledge_Integration_ICCV_2025_paper.pdf"
+        ],
+        "basis": "Official full main-paper text, method figure, experimental tables and selected explicit bibliography references reviewed; independently attributed bilingual long-form guide.",
+        "memberships": [
+          {
+            "file": "geo-localization.md",
+            "section": "Compact Semantic Place Recognition"
+          }
+        ],
+        "paperSha256": "ace0c48c1cee756868d9e97edb2d55b9e3ec6deef21ce35b0873698ba0780853"
+      }
     },
     "candidate-384ab3aa9930f229": {
       "title": "Extrapolated Urban View Synthesis Benchmark",
@@ -17956,7 +18050,7 @@
       "url": "https://proceedings.mlr.press/v267/wang25cu.html",
       "venue": "ICML",
       "year": 2025,
-      "status": "needs-abstract-review",
+      "status": "published",
       "existingPaperId": null,
       "discoveredAt": "2026-12-06T15:36:31+00:00",
       "discoveries": [
@@ -17972,7 +18066,25 @@
       "keywordGroups": [
         "geographic-reasoning"
       ],
-      "possibleExistingMatches": []
+      "possibleExistingMatches": [],
+      "paperId": "paper-8aedc05dbd4c7b",
+      "review": {
+        "checkedAt": "2026-12-06T22:37:46+00:00",
+        "decision": "include",
+        "reason": "Segment-quadtree geographic embeddings share knowledge across incompatible spatial units and support adapted CO2 and air-quality forecasting.",
+        "sources": [
+          "https://proceedings.mlr.press/v267/wang25cu.html",
+          "https://raw.githubusercontent.com/mlresearch/v267/main/assets/wang25cu/wang25cu.pdf"
+        ],
+        "basis": "Official full main-paper text, method figure, experimental tables and selected explicit bibliography references reviewed; independently attributed bilingual long-form guide.",
+        "memberships": [
+          {
+            "file": "embeddings.md",
+            "section": "Multigranularity Geographic Embeddings"
+          }
+        ],
+        "paperSha256": "213efb2994e41a1561dbc8d3123c483c4449234e1c06939fd3083b5f58d80a28"
+      }
     },
     "candidate-1cb8aa0868d3fb00": {
       "title": "Discovering Latent Causal Graphs from Spatiotemporal Data",
@@ -25555,7 +25667,7 @@
       "track": "Main conference",
       "venue": "NeurIPS",
       "year": 2025,
-      "status": "needs-abstract-review",
+      "status": "published",
       "existingPaperId": null,
       "discoveredAt": "2026-12-06T15:39:13+00:00",
       "discoveries": [
@@ -25571,7 +25683,25 @@
       "keywordGroups": [
         "geographic-reasoning"
       ],
-      "possibleExistingMatches": []
+      "possibleExistingMatches": [],
+      "paperId": "paper-2c2d648ca40076",
+      "review": {
+        "checkedAt": "2026-12-06T22:37:46+00:00",
+        "decision": "include",
+        "reason": "Pose-aware geographic text regularizes scene-coordinate regression during training; distillation retains single-scan LiDAR-only inference.",
+        "sources": [
+          "https://proceedings.neurips.cc/paper_files/paper/2025/hash/c745bfa5b50544882938ff4f89ff26ac-Abstract-Conference.html",
+          "https://proceedings.neurips.cc/paper_files/paper/2025/file/c745bfa5b50544882938ff4f89ff26ac-Paper-Conference.pdf"
+        ],
+        "basis": "Official full main-paper text, method figure, experimental tables and selected explicit bibliography references reviewed; independently attributed bilingual long-form guide.",
+        "memberships": [
+          {
+            "file": "geo-localization.md",
+            "section": "Language-Regularized LiDAR Localization"
+          }
+        ],
+        "paperSha256": "c04874f8606310b797a5266df957c64d2829fc473fe193c5ea7a71fef35336c8"
+      }
     },
     "candidate-0deba78b80261705": {
       "title": "ZeCO: Zero-Communication Overhead Sequence Parallelism for Linear Attention",
@@ -35817,6 +35947,16 @@
           "paper": "https://iclr.cc/virtual/2024/poster/18569",
           "checkedAt": "2026-12-06T15:58:51+00:00",
           "basis": "title-screen"
+        },
+        {
+          "source": "Official main PDF bibliography",
+          "seed": "candidate-de97d399490bb1e8",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://openaccess.thecvf.com/content/ICCV2025/papers/Zhang_Efficient_Visual_Place_Recognition_Through_Multimodal_Semantic_Knowledge_Integration_ICCV_2025_paper.pdf#page=10",
+          "checkedAt": "2026-12-06T22:36:47+00:00",
+          "edge": "pair-44b584a8fbe73995c0a2b2db",
+          "basis": "Actual selected bibliography entry; separate identity/relevance review required."
         }
       ],
       "keywordGroups": [
@@ -106329,6 +106469,16 @@
           "checkedAt": "2026-12-06T22:17:39+00:00",
           "edge": "pair-be801f3672ec0ac8b694c0f9",
           "basis": "Explicit bibliography title; not a related-paper recommendation."
+        },
+        {
+          "source": "Official main PDF bibliography",
+          "seed": "candidate-de97d399490bb1e8",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://openaccess.thecvf.com/content/ICCV2025/papers/Zhang_Efficient_Visual_Place_Recognition_Through_Multimodal_Semantic_Knowledge_Integration_ICCV_2025_paper.pdf#page=9",
+          "checkedAt": "2026-12-06T22:36:47+00:00",
+          "edge": "pair-dacf8d79e17cc3072a363bad",
+          "basis": "Actual selected bibliography entry; separate identity/relevance review required."
         }
       ],
       "keywordGroups": [
@@ -108734,5 +108884,5 @@
       ]
     }
   },
-  "updatedAt": "2026-12-06T22:26:51+00:00"
+  "updatedAt": "2026-12-06T22:37:46+00:00"
 }

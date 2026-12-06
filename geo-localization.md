@@ -40,3 +40,11 @@
 - Recognition through Reasoning: Reinforcing Image Geo-localization with Large Vision-Language Models. NeurIPS'2025. [[Paper](https://www.alphaxiv.org/abs/2506.14674)]
 - Scaling Image Geo-Localization to Continent Level. NeurIPS'2025. [[Paper](https://www.alphaxiv.org/abs/2510.26795) | [Project](https://scaling-geoloc.github.io)]
 - GeoAgent: Learning to Geolocate Everywhere with Reinforced Geographic Characteristics. CVPR'2026. [[Paper](https://www.alphaxiv.org/abs/2602.12617)]
+
+## Language-Regularized LiDAR Localization
+
+- GTR-Loc: Geospatial Text Regularization Assisted Outdoor LiDAR Localization. NeurIPS'2025. [[Paper](https://proceedings.neurips.cc/paper_files/paper/2025/hash/c745bfa5b50544882938ff4f89ff26ac-Abstract-Conference.html) | [Code](https://github.com/PSYZ1234/GTR-Loc)]
+
+## Compact Semantic Place Recognition
+
+- Efficient Visual Place Recognition Through Multimodal Semantic Knowledge Integration. ICCV'2025. [[Paper](https://openaccess.thecvf.com/content/ICCV2025/html/Zhang_Efficient_Visual_Place_Recognition_Through_Multimodal_Semantic_Knowledge_Integration_ICCV_2025_paper.html)]
