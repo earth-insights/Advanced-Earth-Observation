@@ -114,45 +114,48 @@
     "No completed claim before tests, strict build, exact-SHA Pages success and public content verification."
   ],
   "nextActions": [
-    "Verify fourth batch workflow SHA and public catalog, JSON, full static bilingual pages; then continue the fifth batch of 2022–2024 conference omissions.",
-    "Fifth metadata/probe in ../conference-expansion-staging: two title aliases verified by exact ordered authors; seven missing overviews require normal UI generation. First two pages are open without submissions.",
-    "AAAI 2026 has 33 actually scanned issue pages; continue only saved unscanned entrances, then older years.",
-    "GeoLM and WildSAT frontiers expanded, and GeoLM→SpaBERT observed before depth-2 expansion. Resume recorded cited-by cursors; do not treat keyword candidates as accepted."
+    "Verify exact-SHA fifth-batch Pages deployment, public JSON and complete bilingual static pages.",
+    "Sixth primary probe has 27 reviewed abstracts. Resolve author-verified aliases for UrbanLLaVA and NeSy-Route, verify non-arXiv identities through author sources and alphaXiv UI search; probe complete bilingual overviews before adding.",
+    "AAAI scans persisted: all 48 current 2026 archive entrances, 11 early 2025 issues. Continue remaining saved 2025/2024/2023/2022 entrances and inspect older archive continuation.",
+    "Resume stored cited-by cursors and extend primary HTML reference checks; MapEval has now been expanded in both directions."
   ],
   "lastBatch": {
-    "checkedAt": "2026-12-06T16:56:28+00:00",
+    "checkedAt": "2026-12-06T17:15:49+00:00",
     "addedPaperIds": [
-      "arxiv-2606.23503",
-      "arxiv-2605.20006",
-      "arxiv-2609.31507",
-      "arxiv-2611.08081",
-      "arxiv-2604.04017",
-      "arxiv-2603.04114",
-      "arxiv-2605.23144",
-      "arxiv-2604.13565",
-      "arxiv-2602.14225"
+      "arxiv-2210.12213",
+      "arxiv-2301.01893",
+      "arxiv-2310.14777",
+      "arxiv-2410.01698",
+      "arxiv-2406.01917",
+      "arxiv-2406.18572",
+      "arxiv-2111.15491",
+      "arxiv-2204.13861",
+      "arxiv-2404.11537",
+      "arxiv-2407.08061",
+      "arxiv-2406.19967",
+      "arxiv-2402.01444"
     ],
-    "papersAfter": 553,
+    "papersAfter": 565,
     "publicationVerification": "pending",
     "validation": {
       "tests": 45,
       "testsState": "passed",
-      "papers": 553,
-      "memberships": 594,
+      "papers": 565,
+      "memberships": 611,
       "topics": 21,
       "buildWarnings": 0,
       "diffCheck": "passed"
     }
   },
-  "lastUpdatedAt": "2026-12-06T16:58:18+00:00",
+  "lastUpdatedAt": "2026-12-06T17:15:49+00:00",
   "coverageSummary": {
-    "checkedAt": "2026-12-06T16:45:13+00:00",
+    "checkedAt": "2026-12-06T17:16:47+00:00",
     "officialTitleIndexesScanned": 43,
     "parsedTitleCount": 116761,
-    "candidateCount": 3045,
-    "coverageLevel": "Official title screening; six abstract-aware arXiv result pages; partial AAAI issue scans; recorded citation expansions and five primary-HTML bibliography checks. Candidate and semantic review remains incomplete.",
-    "aaaiIssuesScanned": 33,
-    "aaaiTitlesScanned": 3173
+    "candidateCount": 3165,
+    "coverageLevel": "Official title screening; six abstract-aware arXiv result pages; AAAI 2026 archive entrances scanned plus 2025 partial issues; citation expansions including a depth-2 SpaBERT expansion; three visible Scholar cited-by pages. Abstract review remains incomplete.",
+    "aaaiIssuesScanned": 59,
+    "aaaiTitlesScanned": 6276
   },
   "completedBatches": [
     {
@@ -284,6 +287,46 @@
           "reason": "Rerun created duplicate github-pages artifacts. Recovery: fresh workflow dispatch at the same SHA, without deleting artifacts."
         }
       ]
+    },
+    {
+      "checkedAt": "2026-12-06T16:56:28+00:00",
+      "addedPaperIds": [
+        "arxiv-2606.23503",
+        "arxiv-2605.20006",
+        "arxiv-2609.31507",
+        "arxiv-2611.08081",
+        "arxiv-2604.04017",
+        "arxiv-2603.04114",
+        "arxiv-2605.23144",
+        "arxiv-2604.13565",
+        "arxiv-2602.14225"
+      ],
+      "papersAfter": 553,
+      "publicationVerification": {
+        "state": "verified",
+        "receipt": {
+          "checkedAt": "2026-12-06T17:01:17.920333+00:00",
+          "sha": "bd408e80513b4b4239dd5100975e6385830ccede",
+          "papers": 553,
+          "alphaXivGuides": 535,
+          "newGuidesVerified": 9,
+          "publicCatalogMatchesLocal": true,
+          "responseCacheFiles": 0
+        },
+        "workflowRun": 47676246018,
+        "workflowConclusion": "success",
+        "completeStaticHtmlMatchesLocal": true,
+        "browserQa": "Latest highlights, Agents filter (46 papers), oldest-first selection and Embodied Geospatial Navigation subsection rendered correctly; no undefined labels."
+      },
+      "validation": {
+        "tests": 45,
+        "testsState": "passed",
+        "papers": 553,
+        "memberships": 594,
+        "topics": 21,
+        "buildWarnings": 0,
+        "diffCheck": "passed"
+      }
     }
   ]
 }

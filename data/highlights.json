@@ -1,64 +1,67 @@
 {
   "updatedAt": "2026-12-06",
-  "batch": "conference-backfill-universal-sensing-generation-and-reasoning",
+  "batch": "conference-backfill-geographic-language-and-generative-sensing",
   "addedPaperIds": [
-    "arxiv-2606.23503",
-    "arxiv-2605.20006",
-    "arxiv-2609.31507",
-    "arxiv-2611.08081",
-    "arxiv-2604.04017",
-    "arxiv-2603.04114",
-    "arxiv-2605.23144",
-    "arxiv-2604.13565",
-    "arxiv-2602.14225"
+    "arxiv-2210.12213",
+    "arxiv-2301.01893",
+    "arxiv-2310.14777",
+    "arxiv-2410.01698",
+    "arxiv-2406.01917",
+    "arxiv-2406.18572",
+    "arxiv-2111.15491",
+    "arxiv-2204.13861",
+    "arxiv-2404.11537",
+    "arxiv-2407.08061",
+    "arxiv-2406.19967",
+    "arxiv-2402.01444"
   ],
   "papers": [
     {
-      "id": "arxiv-2606.23503",
-      "label": "Sensor-agnostic pretraining",
+      "id": "arxiv-2210.12213",
+      "label": "Spatial language pretraining",
       "reason": {
-        "en": "Shares a universal patch encoder across sensing modalities and spatial, spectral and temporal resolutions.",
-        "zh": "通过通用 patch encoder，在多种传感器及空间、光谱与时间分辨率之间共享表征。"
+        "en": "Pretrains geo-entity representations from neighboring map entities with spatial coordinate embeddings.",
+        "zh": "结合邻近地图实体与空间坐标 embedding，预训练 geo-entity 表征。"
       }
     },
     {
-      "id": "arxiv-2605.20006",
-      "label": "Verifiable geospatial self-play",
+      "id": "arxiv-2410.01698",
+      "label": "Diffusion-assisted satellite compression",
       "reason": {
-        "en": "Learns satellite-image spatial reasoning through self-play, executable programs and verifiable rewards.",
-        "zh": "通过 self-play、可执行程序与可验证奖励，学习卫星影像空间推理。"
+        "en": "Pairs a lightweight onboard encoder with metadata-conditioned diffusion reconstruction on the ground.",
+        "zh": "将轻量星载 encoder 与地面端 metadata-conditioned diffusion 重建结合。"
       }
     },
     {
-      "id": "arxiv-2609.31507",
-      "label": "Long-horizon aerial navigation",
+      "id": "arxiv-2406.01917",
+      "label": "Goal-modality-agnostic aerial navigation",
       "reason": {
-        "en": "Builds a city-scale satellite-based testbed for instruction following and long-horizon navigation memory.",
-        "zh": "基于卫星影像构建城市尺度测试环境，评估指令跟随与长程导航记忆。"
+        "en": "Combines cross-modal pretraining and reinforcement learning to localize image or language goals through aerial observations.",
+        "zh": "结合跨模态预训练与 reinforcement learning，利用连续航空观测定位图像或语言目标。"
       }
     },
     {
-      "id": "arxiv-2611.08081",
-      "label": "Open-vocabulary Earth segmentation",
+      "id": "arxiv-2406.18572",
+      "label": "Reasoning for visual geolocation",
       "reason": {
-        "en": "Pairs multimodal Earth observations with geographic mask semantics for open-vocabulary segmentation.",
-        "zh": "结合多模态地球观测与地理语义 mask，支持 open-vocabulary segmentation。"
+        "en": "Uses geolocation-game knowledge and staged vision-language tuning to explain and predict street-view locations.",
+        "zh": "利用地理定位游戏知识及分阶段 vision-language tuning，对街景位置进行推理。"
       }
     },
     {
-      "id": "arxiv-2603.04114",
-      "label": "Unified modality translation",
+      "id": "arxiv-2404.11537",
+      "label": "Spatial-spectral diffusion fusion",
       "reason": {
-        "en": "Uses one latent diffusion framework for translation across heterogeneous remote-sensing modalities.",
-        "zh": "用统一 latent diffusion 框架，实现不同遥感模态之间的转换。"
+        "en": "Separates spatial and spectral branches, then fuses them with alternating projections and frequency modulation.",
+        "zh": "分离空间与光谱分支，再通过 alternating projection 和频率调制进行 diffusion 融合。"
       }
     },
     {
-      "id": "arxiv-2604.13565",
-      "label": "Budgeted high-resolution understanding",
+      "id": "arxiv-2407.08061",
+      "label": "Satellite-to-ground view generation",
       "reason": {
-        "en": "Selects query-relevant visual tokens while preserving small-object evidence within a fixed context budget.",
-        "zh": "在固定 context budget 内选择查询相关 visual tokens，并保留小目标证据。"
+        "en": "Conditions diffusion on refined satellite geometry and local geographic priors to generate ground views.",
+        "zh": "利用修正后的卫星几何和局部地理先验，为 diffusion 生成地面视图提供条件。"
       }
     }
   ]

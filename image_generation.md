@@ -50,5 +50,6 @@
 
 ## Geographic Generative Models
 
+- Geospecific View Generation - Geometry-Context Aware High-resolution Ground View Inference from Satellite Views. ECCV'2024. [[Paper](https://www.alphaxiv.org/abs/2407.08061)]
 - Around the World in 80 Timesteps: A Generative Approach to Global Visual Geolocation. CVPR'2025. [[Paper](https://www.alphaxiv.org/abs/2412.06781)]
 - SatDreamer360: Multiview-Consistent Generation of Ground-Level Scenes from Satellite Imagery. ICLR'2026. [[Paper](https://www.alphaxiv.org/abs/2506.00600)]

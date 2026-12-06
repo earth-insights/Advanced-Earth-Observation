@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "method": "Normal signed-in Google Scholar GUI; visible result titles/URLs and explicit Cited by navigation. No PDF downloads or challenge bypass.",
+  "coverageNote": "Only the ten rendered results on each of three pages were inspected. Approximate search totals are not reviewed-paper counts. Citation edges are Google Scholar index observations, not independent full-reference verification.",
+  "pages": [
+    {
+      "checkedAt": "2026-12-06T16:59:45.153Z",
+      "url": "https://scholar.google.com/scholar?hl=en&as_ylo=2022&as_yhi=2026&q=%22remote+sensing%22+%28%22foundation+model%22+OR+%22vision-language%22%29",
+      "kind": "query",
+      "renderedResultCount": 10,
+      "query": "\"remote sensing\" (\"foundation model\" OR \"vision-language\")",
+      "years": [2022, 2026],
+      "nextUrl": "https://scholar.google.com/scholar?start=10&q=%22remote+sensing%22+(%22foundation+model%22+OR+%22vision-language%22)&hl=en&as_sdt=0,5&as_ylo=2022&as_yhi=2026",
+      "titles": [
+        "SpectralGPT: Spectral remote sensing foundation model",
+        "Rsgpt: A remote sensing vision language model and benchmark",
+        "Advancing plain vision transformer toward remote sensing foundation model",
+        "Skyeyegpt: Unifying remote sensing vision-language tasks via instruction tuning with large language model",
+        "Skyscript: A large and semantically diverse vision-language dataset for remote sensing",
+        "Geochat: Grounded large vision-language model for remote sensing",
+        "Vrsbench: A versatile vision-language benchmark dataset for remote sensing image understanding",
+        "Remoteclip: A vision language foundation model for remote sensing",
+        "Remote sensing vision-language foundation models without annotations via ground remote alignment",
+        "Vision-language models in remote sensing: Current progress and future trends"
+      ]
+    },
+    {
+      "checkedAt": "2026-12-06T16:59:47.781Z",
+      "url": "https://scholar.google.com/scholar?cites=11844459546479019649&as_sdt=2005&sciodt=0,5&hl=en",
+      "kind": "cited-by",
+      "seedPaperId": "arxiv-2311.07113",
+      "seedTitle": "SpectralGPT: Spectral Remote Sensing Foundation Model",
+      "depth": 1,
+      "renderedResultCount": 10,
+      "sort": "relevance",
+      "nextUrl": "https://scholar.google.com/scholar?start=10&hl=en&as_sdt=2005&sciodt=0,5&cites=11844459546479019649&scipsc=",
+      "titles": [
+        "Artificial intelligence for geoscience: Progress, challenges, and perspectives",
+        "Towards the next generation of Geospatial Artificial Intelligence",
+        "Skysense: A multi-modal remote sensing foundation model towards universal interpretation for earth observation imagery",
+        "HyperSIGMA: Hyperspectral intelligence comprehension foundation model",
+        "Tessera: Temporal embeddings of surface spectra for earth representation and analysis",
+        "Artificial intelligence in gas sensing: a review",
+        "Foundation models for remote sensing and earth observation: A survey",
+        "Vision foundation models in remote sensing: A survey",
+        "CasFormer: Cascaded transformers for fusion-aware computational hyperspectral imaging",
+        "Bright: a globally distributed multimodal building damage assessment dataset with very-high-resolution for all-weather disaster response"
+      ],
+      "excludedFromCandidateSelection": [{"title": "Artificial intelligence in gas sensing: a review", "reason": "General gas-sensor review; visible description does not establish frontier Earth/geo relevance."}]
+    },
+    {
+      "checkedAt": "2026-12-06T17:00:07.414Z",
+      "url": "https://scholar.google.com/scholar?hl=en&as_sdt=2005&sciodt=0,5&cites=11844459546479019649&scipsc=&q=&scisbd=1",
+      "kind": "cited-by",
+      "seedPaperId": "arxiv-2311.07113",
+      "seedTitle": "SpectralGPT: Spectral Remote Sensing Foundation Model",
+      "depth": 1,
+      "renderedResultCount": 10,
+      "sort": "date",
+      "nextUrl": "https://scholar.google.com/scholar?start=10&hl=en&scisbd=1&as_sdt=2005&sciodt=0,5&cites=11844459546479019649&scipsc=",
+      "results": [
+        {"title": "HeteroMix: A Metadata-Conditioned Mixture-of-Experts Foundation Model for Heterogeneous Earth Observation", "url": "https://arxiv.org/abs/2612.03257", "arxiv": "2612.03257", "existingPaperId": "arxiv-2612.03257"},
+        {"title": "Global–Local Spatial–Spectral Context Modeling via Tree-structured Mamba and Hypergraph for Hyperspectral Image Classification", "url": "https://ieeexplore.ieee.org/abstract/document/11816696/", "status": "needs-abstract-review"},
+        {"title": "From Frozen Features to Gaussian Token Spaces: Gradient-Free Kernel Prediction for Earth Observation", "url": "https://arxiv.org/abs/2611.38700", "arxiv": "2611.38700", "status": "needs-abstract-review"},
+        {"title": "Post-Training Quantization of Vision Transformers Based on Quantization Error Compensation", "url": "https://www.mdpi.com/2079-9292/15/23/5562/pdf", "status": "not-selected-title-screen", "reason": "Visible description is generic ViT quantization and does not establish an Earth-specific contribution."},
+        {"title": "Evaluating the Diversity and Representativeness of Large-Scale and General-Purpose AI4EO Datasets", "status": "primary-source-needed", "reason": "Visible result pointed to a ResearchGate PDF; no file downloaded or publication identity inferred."},
+        {"title": "From sensors to systems: Perspectives and opportunities for earth observation to enable scalable biodiversity monitoring", "url": "https://www.sciencedirect.com/science/article/pii/S0034425726005699", "status": "held-date-review", "displayedYear": 2027, "reason": "Displayed volume year is outside the cutoff. Online-first date would require primary verification."},
+        {"title": "Clay v1. 5: An Open Sensor-Agnostic Earth Observation Foundation Model", "url": "https://arxiv.org/abs/2611.35966", "arxiv": "2611.35966", "existingPaperId": "arxiv-2611.35966"},
+        {"title": "Luniris: A Support-Conditioned Multimodal Foundation Model for Lunar Remote Sensing", "url": "https://arxiv.org/abs/2611.35644", "arxiv": "2611.35644", "status": "held-scope-review", "reason": "Lunar rather than Earth remote sensing."},
+        {"title": "Analemma : A Temporal Benchmark for Geospatial Foundation Models", "url": "https://arxiv.org/abs/2611.34240", "arxiv": "2611.34240", "existingPaperId": "arxiv-2611.34240"},
+        {"title": "UAV-Based Federated Learning Incentive Mechanism for Latency-Aware Multimodal Target Tracking", "url": "https://ieeexplore.ieee.org/abstract/document/11814309/", "status": "needs-abstract-review"}
+      ]
+    }
+  ]
+}

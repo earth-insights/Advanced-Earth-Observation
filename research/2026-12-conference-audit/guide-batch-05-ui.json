@@ -1,0 +1,157 @@
+{
+  "schemaVersion": 1,
+  "batch": "conference-backfill-2022-2024-fifth",
+  "method": "Normal signed-in alphaXiv generation controls. Public English/Chinese body availability is verified separately before import.",
+  "rateLimitObserved": false,
+  "generationRequests": [
+    {
+      "arxiv": "2310.14777",
+      "at": "2026-12-06T16:58:40.320Z",
+      "accepted": true,
+      "progressText": "正在排队处理…",
+      "progressPercent": 0
+    },
+    {
+      "arxiv": "2410.01698",
+      "at": "2026-12-06T17:00:39.897Z",
+      "accepted": true,
+      "progressText": "正在排队处理…",
+      "progressPercent": 0
+    },
+    {
+      "arxiv": "2204.13861",
+      "at": "2026-12-06T17:02:44.716Z",
+      "accepted": true,
+      "progressText": "正在排队处理…",
+      "progressPercent": 0
+    },
+    {
+      "arxiv": "2404.11537",
+      "at": "2026-12-06T17:05:21.786Z",
+      "accepted": true,
+      "progressText": "正在排队处理…",
+      "progressPercent": 0
+    },
+    {
+      "arxiv": "2407.08061",
+      "at": "2026-12-06T17:06:55.242Z",
+      "accepted": true,
+      "progressText": "正在排队处理…",
+      "progressPercent": 0
+    },
+    {
+      "arxiv": "2406.19967",
+      "at": "2026-12-06T17:09:53.196Z",
+      "accepted": true,
+      "progressText": "正在排队处理…",
+      "progressPercent": 0
+    },
+    {
+      "arxiv": "2402.01444",
+      "at": "2026-12-06T17:11:58.734Z",
+      "accepted": true,
+      "progressText": "正在排队处理…",
+      "progressPercent": 0
+    }
+  ],
+  "chineseRenderedEvidence": [
+    {
+      "arxiv": "2310.14777",
+      "checkedAt": "2026-12-06T17:05:35Z",
+      "language": "zh",
+      "state": "complete-rendered",
+      "url": "https://www.alphaxiv.org/abs/2310.14777#overview",
+      "headings": [
+        "比较的是分布，而不是生成答案的数量",
+        "偏斜现象持续存在，频率是一个合理的解释",
+        "有针对性的调整及其局限",
+        "证据所涵盖的范围"
+      ],
+      "method": "Read visible article DOM. Full source bodies and checksums separately verified before import."
+    },
+    {
+      "arxiv": "2410.01698",
+      "checkedAt": "2026-12-06T17:09:22.821Z",
+      "language": "zh",
+      "state": "complete-rendered",
+      "url": "https://www.alphaxiv.org/abs/2410.01698#overview",
+      "headings": [
+        "带宽瓶颈",
+        "轻量级编码器，地面端修复",
+        "对比结果能说明什么",
+        "适用范围的局限"
+      ],
+      "method": "Read visible article headings and opening paragraphs; complete bodies and checksums separately verified."
+    },
+    {
+      "arxiv": "2204.13861",
+      "checkedAt": "2026-12-06T17:09:22.853Z",
+      "language": "zh",
+      "state": "complete-rendered",
+      "url": "https://www.alphaxiv.org/abs/2204.13861#overview",
+      "headings": [
+        "一个共享模型读取两种视图",
+        "对比结果说明了什么",
+        "效果有所局限",
+        "上下文有所帮助，但歧义依然存在"
+      ],
+      "method": "Read visible article headings and opening paragraphs; complete bodies and checksums separately verified."
+    },
+    {
+      "arxiv": "2404.11537",
+      "checkedAt": "2026-12-06T17:12:20Z",
+      "language": "zh",
+      "state": "complete-rendered",
+      "url": "https://www.alphaxiv.org/abs/2404.11537#overview",
+      "headings": [
+        "分开信号，再进行融合",
+        "融合方式重要吗？",
+        "解读基准测试",
+        "分支拆分带来的可能性"
+      ],
+      "method": "Read visible article headings and opening paragraphs; complete bodies and checksums separately verified."
+    },
+    {
+      "arxiv": "2407.08061",
+      "checkedAt": "2026-12-06T17:12:20Z",
+      "language": "zh",
+      "state": "complete-rendered",
+      "url": "https://www.alphaxiv.org/abs/2407.08061#overview",
+      "headings": [
+        "从卫星纹理到街景",
+        "与早期工作的不同之处",
+        "测试结果说明了什么",
+        "局限性"
+      ],
+      "method": "Read visible article headings and opening paragraphs; complete bodies and checksums separately verified."
+    },
+    {
+      "arxiv": "2406.19967",
+      "checkedAt": "2026-12-06T17:15:28.717Z",
+      "language": "zh",
+      "state": "complete-rendered",
+      "url": "https://www.alphaxiv.org/abs/2406.19967#overview",
+      "headings": [
+        "根据地图构建线索",
+        "证据表明了什么",
+        "数量与质量",
+        "局限"
+      ],
+      "method": "Read visible article DOM; full bilingual bodies and checksums checked separately."
+    },
+    {
+      "arxiv": "2402.01444",
+      "checkedAt": "2026-12-06T17:15:28.717Z",
+      "language": "zh",
+      "state": "complete-rendered",
+      "url": "https://www.alphaxiv.org/abs/2402.01444#overview",
+      "headings": [
+        "数据有何不同",
+        "让方法和测试与地图相匹配",
+        "一项研究议程，而不只是一个模型",
+        "本文确立了什么，又没有确立什么"
+      ],
+      "method": "Read visible article DOM; full bilingual bodies and checksums checked separately."
+    }
+  ]
+}

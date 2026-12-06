@@ -11,6 +11,7 @@
 
 ## Vision-Language Cross-View Localization
 
+- GOMAA-Geo: GOal Modality Agnostic Active Geo-localization. NeurIPS'2024. [[Paper](https://www.alphaxiv.org/abs/2406.01917)]
 - GLEAM: Learning to Match and Explain in Cross-View Geo-Localization. arXiv'2025. [[Paper](https://www.alphaxiv.org/abs/2509.07450) | [Project](https://github.com/Lucky-Lance/GLEAM)]
 - SkyLink: A Large Vision-Language Model Driven Re-ranking Framework for Cross-View UAV geolocalization. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2603.08063)]
 - Turning Generators into Retrievers: Unlocking MLLMs for Natural Language-Guided Geo-Localization. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2604.10721) | [Project](https://yuqichen888.github.io/NGCG-MLLMs-web/)]
@@ -19,5 +20,7 @@
 
 ## Global Visual Geo-Localization
 
+- Where in the World Is This Image? Transformer-Based Geo-Localization in the Wild. ECCV'2022. [[Paper](https://www.alphaxiv.org/abs/2204.13861)]
+- GeoReasoner: Geo-localization with Reasoning in Street Views using a Large Vision-Language Model. ICML'2024. [[Paper](https://www.alphaxiv.org/abs/2406.18572)]
 - Around the World in 80 Timesteps: A Generative Approach to Global Visual Geolocation. CVPR'2025. [[Paper](https://www.alphaxiv.org/abs/2412.06781)]
 - GeoRanker: Distance-Aware Ranking for Worldwide Image Geolocalization. NeurIPS'2025. [[Paper](https://www.alphaxiv.org/abs/2505.13731)]

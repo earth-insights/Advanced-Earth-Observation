@@ -1,0 +1,269 @@
+{
+  "checkedAt": "2026-12-06T17:15:49+00:00",
+  "papers": [
+    {
+      "candidate": "candidate-d4796db1eeef795e",
+      "paperId": "arxiv-2210.12213",
+      "title": "SpaBERT: A Pretrained Language Model from Geographic Data for Geo-Entity Representation",
+      "checkedAt": "2026-12-06T17:15:49+00:00",
+      "decision": "include",
+      "reason": "A spatially grounded BERT objective learns reusable geographic entity representations from map context, linking language pretraining with explicit 2D spatial structure.",
+      "sources": [
+        "https://aclanthology.org/2022.findings-emnlp.200/",
+        "https://arxiv.org/abs/2210.12213"
+      ],
+      "basis": "Official proceedings and primary abstract, exact-title or explicitly author-verified arXiv alias, non-withdrawal and complete bilingual alphaXiv bodies.",
+      "conferenceTrack": "Findings",
+      "memberships": [
+        {
+          "file": "embeddings.md",
+          "section": "Geographic Location and Geometry Encoders"
+        },
+        {
+          "file": "large_language_model.md",
+          "section": "Geographic Knowledge and Spatial Reasoning"
+        }
+      ]
+    },
+    {
+      "candidate": "candidate-4c4ab3deff3a9d20",
+      "paperId": "arxiv-2301.01893",
+      "title": "GIVL: Improving Geographical Inclusivity of Vision-Language Models With Pre-Training Methods",
+      "checkedAt": "2026-12-06T17:15:49+00:00",
+      "decision": "include",
+      "reason": "Geographically inclusive image-knowledge matching and image-edit checking explicitly address regional visual-language representation disparities.",
+      "sources": [
+        "https://openaccess.thecvf.com/content/CVPR2023/html/Yin_GIVL_Improving_Geographical_Inclusivity_of_Vision-Language_Models_With_Pre-Training_Methods_CVPR_2023_paper.html",
+        "https://arxiv.org/abs/2301.01893"
+      ],
+      "basis": "Official proceedings and primary abstract, exact-title or explicitly author-verified arXiv alias, non-withdrawal and complete bilingual alphaXiv bodies.",
+      "conferenceTrack": null,
+      "memberships": [
+        {
+          "file": "pretraining.md",
+          "section": "Image-Text Contrastive Learning"
+        }
+      ]
+    },
+    {
+      "candidate": "candidate-6c35fc3c0d915952",
+      "paperId": "arxiv-2310.14777",
+      "title": "Geographical Erasure in Language Generation",
+      "checkedAt": "2026-12-06T17:15:49+00:00",
+      "decision": "include",
+      "reason": "An explicit country-probability evaluation connects geospatial representation, training-data imbalance and targeted language-model adaptation.",
+      "sources": [
+        "https://aclanthology.org/2023.findings-emnlp.823/",
+        "https://arxiv.org/abs/2310.14777"
+      ],
+      "basis": "Official proceedings and primary abstract, exact-title or explicitly author-verified arXiv alias, non-withdrawal and complete bilingual alphaXiv bodies.",
+      "conferenceTrack": "Findings",
+      "memberships": [
+        {
+          "file": "benchmarks.md",
+          "section": "Geographic Knowledge and Bias Evaluation"
+        }
+      ]
+    },
+    {
+      "candidate": "candidate-9003040a64c17ea8",
+      "paperId": "arxiv-2410.01698",
+      "title": "COSMIC: Compress Satellite Image Efficiently via Diffusion Compensation",
+      "checkedAt": "2026-12-06T17:15:49+00:00",
+      "decision": "include",
+      "reason": "An asymmetric learned satellite-image codec uses coordinates and timestamps to condition ground-side diffusion compensation while respecting onboard compute limits.",
+      "sources": [
+        "https://proceedings.neurips.cc/paper_files/paper/2024/hash/a76653a4209b5d098107e5e7e9295ba8-Abstract-Conference.html",
+        "https://arxiv.org/abs/2410.01698"
+      ],
+      "basis": "Official proceedings and primary abstract, exact-title or explicitly author-verified arXiv alias, non-withdrawal and complete bilingual alphaXiv bodies.",
+      "conferenceTrack": "Main conference",
+      "memberships": [
+        {
+          "file": "low_level.md",
+          "section": "Image Compression"
+        }
+      ]
+    },
+    {
+      "candidate": "candidate-5a620ce09c0b01d4",
+      "paperId": "arxiv-2406.01917",
+      "title": "GOMAA-Geo: GOal Modality Agnostic Active Geo-localization",
+      "checkedAt": "2026-12-06T17:15:49+00:00",
+      "decision": "include",
+      "reason": "Aerial active geolocation joins contrastive foundation-model representations with sequential reinforcement learning and zero-shot transfer across goal modalities.",
+      "sources": [
+        "https://proceedings.neurips.cc/paper_files/paper/2024/hash/bd8b52c2fefdb37e3b3953a37408e9dc-Abstract-Conference.html",
+        "https://arxiv.org/abs/2406.01917"
+      ],
+      "basis": "Official proceedings and primary abstract, exact-title or explicitly author-verified arXiv alias, non-withdrawal and complete bilingual alphaXiv bodies.",
+      "conferenceTrack": "Main conference",
+      "memberships": [
+        {
+          "file": "agent.md",
+          "section": "Embodied Geospatial Navigation"
+        },
+        {
+          "file": "geo-localization.md",
+          "section": "Vision-Language Cross-View Localization"
+        }
+      ]
+    },
+    {
+      "candidate": "candidate-5e7e26f99c9ddfb4",
+      "paperId": "arxiv-2406.18572",
+      "title": "GeoReasoner: Geo-localization with Reasoning in Street Views using a Large Vision-Language Model",
+      "checkedAt": "2026-12-06T17:15:49+00:00",
+      "decision": "include",
+      "reason": "A large vision-language model integrates explicit human geolocation knowledge through reasoning and location tuning rather than treating geolocation only as visual retrieval.",
+      "sources": [
+        "https://proceedings.mlr.press/v235/li24ch.html",
+        "https://arxiv.org/abs/2406.18572"
+      ],
+      "basis": "Official proceedings and primary abstract, exact-title or explicitly author-verified arXiv alias, non-withdrawal and complete bilingual alphaXiv bodies.",
+      "conferenceTrack": null,
+      "memberships": [
+        {
+          "file": "geo-localization.md",
+          "section": "Global Visual Geo-Localization"
+        },
+        {
+          "file": "large_language_model.md",
+          "section": "Geographic Knowledge and Spatial Reasoning"
+        }
+      ]
+    },
+    {
+      "candidate": "candidate-781a322115a48196",
+      "paperId": "arxiv-2111.15491",
+      "title": "PolyWorld: Polygonal Building Extraction With Graph Neural Networks in Satellite Images",
+      "checkedAt": "2026-12-06T17:15:49+00:00",
+      "decision": "include",
+      "reason": "Graph-based vertex connectivity and differentiable optimal transport turn satellite-image perception into structured vector geometry; the 2021 preprint belongs to the verified CVPR 2022 proceedings.",
+      "sources": [
+        "https://openaccess.thecvf.com/content/CVPR2022/html/Zorzi_PolyWorld_Polygonal_Building_Extraction_With_Graph_Neural_Networks_in_Satellite_CVPR_2022_paper.html",
+        "https://arxiv.org/abs/2111.15491"
+      ],
+      "basis": "Official proceedings and primary abstract, exact-title or explicitly author-verified arXiv alias, non-withdrawal and complete bilingual alphaXiv bodies.",
+      "conferenceTrack": null,
+      "memberships": [
+        {
+          "file": "vectorization.md",
+          "section": "Vector Mapping and Structured Extraction"
+        }
+      ]
+    },
+    {
+      "candidate": "candidate-62abbddcb27ef012",
+      "paperId": "arxiv-2204.13861",
+      "title": "Where in the World Is This Image? Transformer-Based Geo-Localization in the Wild",
+      "checkedAt": "2026-12-06T17:15:49+00:00",
+      "decision": "include",
+      "reason": "Dual-branch transformer interaction and joint scene/location learning address planet-scale geolocation under substantial appearance changes.",
+      "sources": [
+        "https://www.ecva.net/papers/eccv_2022/papers_ECCV/html/6867_ECCV_2022_paper.php",
+        "https://arxiv.org/abs/2204.13861"
+      ],
+      "basis": "Official proceedings and primary abstract, exact-title or explicitly author-verified arXiv alias, non-withdrawal and complete bilingual alphaXiv bodies.",
+      "conferenceTrack": "Main conference",
+      "memberships": [
+        {
+          "file": "geo-localization.md",
+          "section": "Global Visual Geo-Localization"
+        }
+      ]
+    },
+    {
+      "candidate": "candidate-f0df5ce38c60275d",
+      "paperId": "arxiv-2404.11537",
+      "title": "SSDiff: Spatial-spectral Integrated Diffusion Model for Remote Sensing Pansharpening",
+      "checkedAt": "2026-12-06T17:15:49+00:00",
+      "decision": "include",
+      "reason": "Spatial-spectral subspace decomposition, alternating-projection diffusion and branch-wise LoRA-like tuning directly address multispectral pansharpening.",
+      "sources": [
+        "https://proceedings.neurips.cc/paper_files/paper/2024/hash/8e851181b937e2c519ff4c9adbe32be8-Abstract-Conference.html",
+        "https://arxiv.org/abs/2404.11537"
+      ],
+      "basis": "Official proceedings and primary abstract, exact-title or explicitly author-verified arXiv alias, non-withdrawal and complete bilingual alphaXiv bodies.",
+      "conferenceTrack": "Main conference",
+      "memberships": [
+        {
+          "file": "low_level.md",
+          "section": "Spatial-Spectral Fusion"
+        }
+      ]
+    },
+    {
+      "candidate": "candidate-45d912af0dbb8093",
+      "paperId": "arxiv-2407.08061",
+      "title": "Geospecific View Generation - Geometry-Context Aware High-resolution Ground View Inference from Satellite Views",
+      "checkedAt": "2026-12-06T17:15:49+00:00",
+      "decision": "include",
+      "reason": "Geometry-context conditioning and a geospecific diffusion prior connect multi-view satellite reconstruction with location-faithful ground-view synthesis.",
+      "sources": [
+        "https://www.ecva.net/papers/eccv_2024/papers_ECCV/html/6376_ECCV_2024_paper.php",
+        "https://arxiv.org/abs/2407.08061"
+      ],
+      "basis": "Official proceedings and primary abstract, exact-title or explicitly author-verified arXiv alias, non-withdrawal and complete bilingual alphaXiv bodies.",
+      "conferenceTrack": "Main conference",
+      "memberships": [
+        {
+          "file": "3D.md",
+          "section": "Generative Reconstruction and Scene Synthesis"
+        },
+        {
+          "file": "image_generation.md",
+          "section": "Geographic Generative Models"
+        }
+      ]
+    },
+    {
+      "candidate": "candidate-3454013ab5142b02",
+      "paperId": "arxiv-2406.19967",
+      "title": "Into the Unknown: Generating Geospatial Descriptions for New Environments",
+      "checkedAt": "2026-12-06T17:15:49+00:00",
+      "decision": "include",
+      "reason": "Explicit spatial knowledge graphs and grammar/LLM data generation investigate generalization of map-based language reasoning to new environments.",
+      "sources": [
+        "https://aclanthology.org/2024.findings-acl.133/",
+        "https://arxiv.org/abs/2406.19967"
+      ],
+      "basis": "Official proceedings and primary abstract, exact-title or explicitly author-verified arXiv alias, non-withdrawal and complete bilingual alphaXiv bodies.",
+      "conferenceTrack": "Findings",
+      "memberships": [
+        {
+          "file": "large_language_model.md",
+          "section": "Geographic Knowledge and Spatial Reasoning"
+        },
+        {
+          "file": "data_augmentation.md",
+          "section": "Geospatial Language Data Generation"
+        }
+      ]
+    },
+    {
+      "candidate": "candidate-2eb133713244e4fb",
+      "paperId": "arxiv-2402.01444",
+      "title": "Position: Mission Critical – Satellite Data is a Distinct Modality in Machine Learning",
+      "checkedAt": "2026-12-06T17:15:49+00:00",
+      "decision": "include",
+      "reason": "This verified ICML Position paper articulates a satellite-specific machine-learning research agenda and is preserved as a perspective rather than a standard empirical main-track paper.",
+      "sources": [
+        "https://proceedings.mlr.press/v235/rolf24a.html",
+        "https://arxiv.org/abs/2402.01444"
+      ],
+      "basis": "Official proceedings and primary abstract, exact-title or explicitly author-verified arXiv alias, non-withdrawal and complete bilingual alphaXiv bodies.",
+      "conferenceTrack": "Position paper",
+      "memberships": [
+        {
+          "file": "surveys.md",
+          "section": "Perspectives and Evaluation Practice"
+        }
+      ]
+    }
+  ],
+  "cacheCleanup": {
+    "files": 24,
+    "bytes": 254425
+  }
+}

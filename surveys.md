@@ -29,6 +29,7 @@ For methods and datasets, see [pretraining](pretraining.md), [embeddings](embedd
 
 ## Perspectives and Evaluation Practice
 
+- Position: Mission Critical – Satellite Data is a Distinct Modality in Machine Learning. ICML'2024. [[Paper](https://www.alphaxiv.org/abs/2402.01444)]
 - No One Knows the State of the Art in Geospatial Foundation Models. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2605.12678)]
 - Spatial Representation Learning Beyond Pixels: Unifying Raster Data and Vector Semantics for Human-Centric Geospatial Foundation Models. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2606.02374)]
 - Scalable and Trustworthy Earth Observation Foundation Models. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2607.07758)]

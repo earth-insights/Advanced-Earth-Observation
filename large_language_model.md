@@ -80,9 +80,12 @@
 
 ## Geographic Knowledge and Spatial Reasoning
 
+- SpaBERT: A Pretrained Language Model from Geographic Data for Geo-Entity Representation. Findings of EMNLP'2022. [[Paper](https://www.alphaxiv.org/abs/2210.12213)]
 - GeoLM: Empowering Language Models for Geospatially Grounded Language Understanding. EMNLP'2023. [[Paper](https://www.alphaxiv.org/abs/2310.14478)]
 - GeoLLM: Extracting Geospatial Knowledge from Large Language Models. ICLR'2024. [[Paper](https://www.alphaxiv.org/abs/2310.06213)]
 - Large Language Models are Geographically Biased. ICML'2024. [[Paper](https://www.alphaxiv.org/abs/2402.02680)]
+- GeoReasoner: Geo-localization with Reasoning in Street Views using a Large Vision-Language Model. ICML'2024. [[Paper](https://www.alphaxiv.org/abs/2406.18572)]
+- Into the Unknown: Generating Geospatial Descriptions for New Environments. Findings of ACL'2024. [[Paper](https://www.alphaxiv.org/abs/2406.19967)]
 - MapEval: A Map-Based Evaluation of Geo-Spatial Reasoning in Foundation Models. ICML'2025. [[Paper](https://www.alphaxiv.org/abs/2501.00316)]
 - Spatial-RAG: Spatial Retrieval Augmented Generation for Real-World Geospatial Reasoning Questions. Findings of ACL'2026. [[Paper](https://www.alphaxiv.org/abs/2502.18470)]
 

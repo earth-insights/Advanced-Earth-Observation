@@ -87,6 +87,7 @@ See also [surveys](surveys.md), [benchmarks](benchmarks.md), and [Earth observat
 
 ## Image-Text Contrastive Learning
 
+- GIVL: Improving Geographical Inclusivity of Vision-Language Models With Pre-Training Methods. CVPR'2023. [[Paper](https://www.alphaxiv.org/abs/2301.01893)]
 - S-CLIP: Semi-supervised Vision-Language Learning using Few Specialist Captions. NeurIPS'2023. [[Paper](https://www.alphaxiv.org/abs/2305.14095)]
 - RemoteCLIP: A Vision Language Foundation Model for Remote Sensing. TGRS'2024. [[Paper](https://www.alphaxiv.org/abs/2306.11029) | [Code](https://github.com/ChenDelong1999/RemoteCLIP)]
 - RS5M and GeoRSCLIP: A Large Scale Vision-Language Dataset and A Vision-Language Foundation Model for Remote Sensing. TGRS'2024. [[Paper](https://www.alphaxiv.org/abs/2306.11300) | [Code](https://github.com/om-ai-lab/RS5M)]

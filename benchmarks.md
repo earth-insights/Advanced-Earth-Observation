@@ -53,6 +53,7 @@ Related model-specific evaluations are also listed under [vision-language models
 
 ## Geographic Knowledge and Bias Evaluation
 
+- Geographical Erasure in Language Generation. Findings of EMNLP'2023. [[Paper](https://www.alphaxiv.org/abs/2310.14777)]
 - Large Language Models are Geographically Biased. ICML'2024. [[Paper](https://www.alphaxiv.org/abs/2402.02680)]
 - MapEval: A Map-Based Evaluation of Geo-Spatial Reasoning in Foundation Models. ICML'2025. [[Paper](https://www.alphaxiv.org/abs/2501.00316)]
 - GeoBrowse: A Geolocation Benchmark for Agentic Tool Use with Expert-Annotated Reasoning Traces. ECCV'2026. [[Paper](https://www.alphaxiv.org/abs/2604.04017)]

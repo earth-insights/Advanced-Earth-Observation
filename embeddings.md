@@ -28,5 +28,6 @@ Reusable satellite embeddings, aligned multimodal representations, and studies o
 
 ## Geographic Location and Geometry Encoders
 
-- Poly2Vec: Polymorphic Fourier-Based Encoding of Geospatial Objects for GeoAI Applications. ICML'2025. [[Paper](https://www.alphaxiv.org/abs/2408.14806) | [Code](https://github.com/USC-InfoLab/poly2vec)]
+- SpaBERT: A Pretrained Language Model from Geographic Data for Geo-Entity Representation. Findings of EMNLP'2022. [[Paper](https://www.alphaxiv.org/abs/2210.12213)]
 - Geographic Location Encoding with Spherical Harmonics and Sinusoidal Representation Networks. ICLR'2024. [[Paper](https://www.alphaxiv.org/abs/2310.06743)]
+- Poly2Vec: Polymorphic Fourier-Based Encoding of Geospatial Objects for GeoAI Applications. ICML'2025. [[Paper](https://www.alphaxiv.org/abs/2408.14806) | [Code](https://github.com/USC-InfoLab/poly2vec)]

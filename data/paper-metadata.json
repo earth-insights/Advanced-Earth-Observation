@@ -15384,6 +15384,391 @@
       "alphaXivUrl": "https://www.alphaxiv.org/abs/2602.14225",
       "alphaXivVerifiedAt": "2026-12-06",
       "conferenceTrack": "Official conference downloads; individual track requires review"
+    },
+    "arxiv-2210.12213": {
+      "title": "SpaBERT: A Pretrained Language Model from Geographic Data for Geo-Entity Representation",
+      "arxiv": "2210.12213",
+      "arxivVersion": 1,
+      "year": 2022,
+      "venue": "Findings of EMNLP",
+      "authors": [
+        "Zekun Li",
+        "Jina Kim",
+        "Yao-Yi Chiang",
+        "Muhao Chen"
+      ],
+      "published": "2022-10-21T19:42:32Z",
+      "publicationDate": "2022",
+      "doi": "",
+      "abstract": "Named geographic entities (geo-entities for short) are the building blocks of many geographic datasets. Characterizing geo-entities is integral to various application domains, such as geo-intelligence and map comprehension, while a key challenge is to capture the spatial-varying context of an entity. We hypothesize that we shall know the characteristics of a geo-entity by its surrounding entities, similar to knowing word meanings by their linguistic context. Accordingly, we propose a novel spatial language model, SpaBERT, which provides a general-purpose geo-entity representation based on neighboring entities in geospatial data. SpaBERT extends BERT to capture linearized spatial context, while incorporating a spatial coordinate embedding mechanism to preserve spatial relations of entities in the 2-dimensional space. SpaBERT is pretrained with masked language modeling and masked entity prediction tasks to learn spatial dependencies. We apply SpaBERT to two downstream tasks: geo-entity typing and geo-entity linking. Compared with the existing language models that do not use spatial context, SpaBERT shows significant performance improvement on both tasks. We also analyze the entity representation from SpaBERT in various settings and the effect of spatial coordinate embedding.",
+      "abstractSource": "arXiv metadata (CC0)",
+      "metadataSource": "https://arxiv.org/abs/2210.12213",
+      "venueSource": "https://aclanthology.org/2022.findings-emnlp.200/",
+      "identityUrls": [
+        "https://aclanthology.org/2022.findings-emnlp.200/",
+        "https://arxiv.org/abs/2210.12213",
+        "https://www.alphaxiv.org/abs/2210.12213"
+      ],
+      "verifiedAt": "2026-12-06",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2210.12213",
+      "alphaXivVerifiedAt": "2026-12-06",
+      "conferenceTrack": "Findings",
+      "authorSource": "https://aclanthology.org/2022.findings-emnlp.200/"
+    },
+    "arxiv-2301.01893": {
+      "title": "GIVL: Improving Geographical Inclusivity of Vision-Language Models With Pre-Training Methods",
+      "arxiv": "2301.01893",
+      "arxivVersion": 1,
+      "year": 2023,
+      "venue": "CVPR",
+      "authors": [
+        "Da Yin",
+        "Feng Gao",
+        "Govind Thattai",
+        "Michael Johnston",
+        "Kai-Wei Chang"
+      ],
+      "published": "2023-01-05T03:43:45Z",
+      "publicationDate": "2023",
+      "doi": "",
+      "abstract": "A key goal for the advancement of AI is to develop technologies that serve the needs not just of one group but of all communities regardless of their geographical region. In fact, a significant proportion of knowledge is locally shared by people from certain regions but may not apply equally in other regions because of cultural differences. If a model is unaware of regional characteristics, it may lead to performance disparity across regions and result in bias against underrepresented groups. We propose GIVL, a Geographically Inclusive Vision-and-Language Pre-trained model. There are two attributes of geo-diverse visual concepts which can help to learn geo-diverse knowledge: 1) concepts under similar categories have unique knowledge and visual characteristics, 2) concepts with similar visual features may fall in completely different categories. Motivated by the attributes, we design new pre-training objectives Image Knowledge Matching (IKM) and Image Edit Checking (IEC) to pre-train GIVL. Compared with similar-size models pre-trained with similar scale of data, GIVL achieves state-of-the-art (SOTA) and more balanced performance on geo-diverse V&L tasks.",
+      "abstractSource": "arXiv metadata (CC0)",
+      "metadataSource": "https://arxiv.org/abs/2301.01893",
+      "venueSource": "https://openaccess.thecvf.com/content/CVPR2023/html/Yin_GIVL_Improving_Geographical_Inclusivity_of_Vision-Language_Models_With_Pre-Training_Methods_CVPR_2023_paper.html",
+      "identityUrls": [
+        "https://openaccess.thecvf.com/content/CVPR2023/html/Yin_GIVL_Improving_Geographical_Inclusivity_of_Vision-Language_Models_With_Pre-Training_Methods_CVPR_2023_paper.html",
+        "https://arxiv.org/abs/2301.01893",
+        "https://www.alphaxiv.org/abs/2301.01893"
+      ],
+      "verifiedAt": "2026-12-06",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2301.01893",
+      "alphaXivVerifiedAt": "2026-12-06",
+      "authorSource": "https://openaccess.thecvf.com/content/CVPR2023/html/Yin_GIVL_Improving_Geographical_Inclusivity_of_Vision-Language_Models_With_Pre-Training_Methods_CVPR_2023_paper.html"
+    },
+    "arxiv-2310.14777": {
+      "title": "Geographical Erasure in Language Generation",
+      "arxiv": "2310.14777",
+      "arxivVersion": 1,
+      "year": 2023,
+      "venue": "Findings of EMNLP",
+      "authors": [
+        "Pola Schwöbel",
+        "Jacek Golebiowski",
+        "Michele Donini",
+        "Cédric Archambeau",
+        "Danish Pruthi"
+      ],
+      "published": "2023-10-23T10:26:14Z",
+      "publicationDate": "2023",
+      "doi": "",
+      "abstract": "Large language models (LLMs) encode vast amounts of world knowledge. However, since these models are trained on large swaths of internet data, they are at risk of inordinately capturing information about dominant groups. This imbalance can propagate into generated language. In this work, we study and operationalise a form of geographical erasure, wherein language models underpredict certain countries. We demonstrate consistent instances of erasure across a range of LLMs. We discover that erasure strongly correlates with low frequencies of country mentions in the training corpus. Lastly, we mitigate erasure by finetuning using a custom objective.",
+      "abstractSource": "arXiv metadata (CC0)",
+      "metadataSource": "https://arxiv.org/abs/2310.14777",
+      "venueSource": "https://aclanthology.org/2023.findings-emnlp.823/",
+      "identityUrls": [
+        "https://aclanthology.org/2023.findings-emnlp.823/",
+        "https://arxiv.org/abs/2310.14777",
+        "https://www.alphaxiv.org/abs/2310.14777"
+      ],
+      "verifiedAt": "2026-12-06",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2310.14777",
+      "alphaXivVerifiedAt": "2026-12-06",
+      "conferenceTrack": "Findings",
+      "authorSource": "https://aclanthology.org/2023.findings-emnlp.823/"
+    },
+    "arxiv-2410.01698": {
+      "title": "COSMIC: Compress Satellite Image Efficiently via Diffusion Compensation",
+      "arxiv": "2410.01698",
+      "arxivVersion": 2,
+      "year": 2024,
+      "venue": "NeurIPS",
+      "authors": [
+        "Ziyuan Zhang",
+        "Han Qiu",
+        "Maosen Zhang",
+        "Jun Liu",
+        "Bin Chen",
+        "Tianwei Zhang",
+        "Hewu Li"
+      ],
+      "published": "2024-10-02T16:05:15Z",
+      "publicationDate": "2024",
+      "doi": "",
+      "abstract": "With the rapidly increasing number of satellites in space and their enhanced capabilities, the amount of earth observation images collected by satellites is exceeding the transmission limits of satellite-to-ground links. Although existing learned image compression solutions achieve remarkable performance by using a sophisticated encoder to extract fruitful features as compression and using a decoder to reconstruct, it is still hard to directly deploy those complex encoders on current satellites' embedded GPUs with limited computing capability and power supply to compress images in orbit. In this paper, we propose COSMIC, a simple yet effective learned compression solution to transmit satellite images. We first design a lightweight encoder (i.e. reducing FLOPs by 2.6~5x) on satellite to achieve a high image compression ratio to save satellite-to-ground links. Then, for reconstructions on the ground, to deal with the feature extraction ability degradation due to simplifying encoders, we propose a diffusion-based model to compensate image details when decoding. Our insight is that satellite's earth observation photos are not just images but indeed multi-modal data with a nature of Text-to-Image pairing since they are collected with rich sensor data (e.g. coordinates, timestamp, etc.) that can be used as the condition for diffusion generation. Extensive experiments show that COSMIC outperforms state-of-the-art baselines on both perceptual and distortion metrics.",
+      "abstractSource": "arXiv metadata (CC0)",
+      "metadataSource": "https://arxiv.org/abs/2410.01698",
+      "venueSource": "https://proceedings.neurips.cc/paper_files/paper/2024/hash/a76653a4209b5d098107e5e7e9295ba8-Abstract-Conference.html",
+      "identityUrls": [
+        "https://proceedings.neurips.cc/paper_files/paper/2024/hash/a76653a4209b5d098107e5e7e9295ba8-Abstract-Conference.html",
+        "https://arxiv.org/abs/2410.01698",
+        "https://www.alphaxiv.org/abs/2410.01698"
+      ],
+      "verifiedAt": "2026-12-06",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2410.01698",
+      "alphaXivVerifiedAt": "2026-12-06",
+      "conferenceTrack": "Main conference",
+      "authorSource": "https://proceedings.neurips.cc/paper_files/paper/2024/hash/a76653a4209b5d098107e5e7e9295ba8-Abstract-Conference.html",
+      "aliases": [
+        "COSMIC: Compress Satellite Images Efficiently via Diffusion Compensation"
+      ],
+      "identityAliasReview": {
+        "decision": "verified-title-alias",
+        "officialTitle": "COSMIC: Compress Satellite Image Efficiently via Diffusion Compensation",
+        "preprintTitle": "COSMIC: Compress Satellite Images Efficiently via Diffusion Compensation",
+        "authorOrderExactAfterSurnameNormalization": true,
+        "source": "https://export.arxiv.org/api/query?id_list=2402.01444%2C2410.01698",
+        "reason": "Official title uses singular Image; preprint uses plural Images"
+      }
+    },
+    "arxiv-2406.01917": {
+      "title": "GOMAA-Geo: GOal Modality Agnostic Active Geo-localization",
+      "arxiv": "2406.01917",
+      "arxivVersion": 1,
+      "year": 2024,
+      "venue": "NeurIPS",
+      "authors": [
+        "Anindya Sarkar",
+        "Srikumar Sastry",
+        "Aleksis Pirinen",
+        "Chongjie Zhang",
+        "Nathan Jacobs",
+        "Yevgeniy Vorobeychik"
+      ],
+      "published": "2024-06-04T02:59:36Z",
+      "publicationDate": "2024",
+      "doi": "",
+      "abstract": "We consider the task of active geo-localization (AGL) in which an agent uses a sequence of visual cues observed during aerial navigation to find a target specified through multiple possible modalities. This could emulate a UAV involved in a search-and-rescue operation navigating through an area, observing a stream of aerial images as it goes. The AGL task is associated with two important challenges. Firstly, an agent must deal with a goal specification in one of multiple modalities (e.g., through a natural language description) while the search cues are provided in other modalities (aerial imagery). The second challenge is limited localization time (e.g., limited battery life, urgency) so that the goal must be localized as efficiently as possible, i.e. the agent must effectively leverage its sequentially observed aerial views when searching for the goal. To address these challenges, we propose GOMAA-Geo - a goal modality agnostic active geo-localization agent - for zero-shot generalization between different goal modalities. Our approach combines cross-modality contrastive learning to align representations across modalities with supervised foundation model pretraining and reinforcement learning to obtain highly effective navigation and localization policies. Through extensive evaluations, we show that GOMAA-Geo outperforms alternative learnable approaches and that it generalizes across datasets - e.g., to disaster-hit areas without seeing a single disaster scenario during training - and goal modalities - e.g., to ground-level imagery or textual descriptions, despite only being trained with goals specified as aerial views. Code and models are publicly available at https://github.com/mvrl/GOMAA-Geo/tree/main.",
+      "abstractSource": "arXiv metadata (CC0)",
+      "metadataSource": "https://arxiv.org/abs/2406.01917",
+      "venueSource": "https://proceedings.neurips.cc/paper_files/paper/2024/hash/bd8b52c2fefdb37e3b3953a37408e9dc-Abstract-Conference.html",
+      "identityUrls": [
+        "https://proceedings.neurips.cc/paper_files/paper/2024/hash/bd8b52c2fefdb37e3b3953a37408e9dc-Abstract-Conference.html",
+        "https://arxiv.org/abs/2406.01917",
+        "https://www.alphaxiv.org/abs/2406.01917"
+      ],
+      "verifiedAt": "2026-12-06",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2406.01917",
+      "alphaXivVerifiedAt": "2026-12-06",
+      "conferenceTrack": "Main conference",
+      "authorSource": "https://proceedings.neurips.cc/paper_files/paper/2024/hash/bd8b52c2fefdb37e3b3953a37408e9dc-Abstract-Conference.html"
+    },
+    "arxiv-2406.18572": {
+      "title": "GeoReasoner: Geo-localization with Reasoning in Street Views using a Large Vision-Language Model",
+      "arxiv": "2406.18572",
+      "arxivVersion": 4,
+      "year": 2024,
+      "venue": "ICML",
+      "authors": [
+        "Ling Li",
+        "Yu Ye",
+        "Bingchuan Jiang",
+        "Wei Zeng"
+      ],
+      "published": "2024-06-03T18:08:56Z",
+      "publicationDate": "2024",
+      "doi": "",
+      "abstract": "This work tackles the problem of geo-localization with a new paradigm using a large vision-language model (LVLM) augmented with human inference knowledge. A primary challenge here is the scarcity of data for training the LVLM - existing street-view datasets often contain numerous low-quality images lacking visual clues, and lack any reasoning inference. To address the data-quality issue, we devise a CLIP-based network to quantify the degree of street-view images being locatable, leading to the creation of a new dataset comprising highly locatable street views. To enhance reasoning inference, we integrate external knowledge obtained from real geo-localization games, tapping into valuable human inference capabilities. The data are utilized to train GeoReasoner, which undergoes fine-tuning through dedicated reasoning and location-tuning stages. Qualitative and quantitative evaluations illustrate that GeoReasoner outperforms counterpart LVLMs by more than 25% at country-level and 38% at city-level geo-localization tasks, and surpasses StreetCLIP performance while requiring fewer training resources. The data and code are available at https://github.com/lingli1996/GeoReasoner.",
+      "abstractSource": "arXiv metadata (CC0)",
+      "metadataSource": "https://arxiv.org/abs/2406.18572",
+      "venueSource": "https://proceedings.mlr.press/v235/li24ch.html",
+      "identityUrls": [
+        "https://proceedings.mlr.press/v235/li24ch.html",
+        "https://arxiv.org/abs/2406.18572",
+        "https://www.alphaxiv.org/abs/2406.18572"
+      ],
+      "verifiedAt": "2026-12-06",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2406.18572",
+      "alphaXivVerifiedAt": "2026-12-06",
+      "authorSource": "https://proceedings.mlr.press/v235/li24ch.html"
+    },
+    "arxiv-2111.15491": {
+      "title": "PolyWorld: Polygonal Building Extraction With Graph Neural Networks in Satellite Images",
+      "arxiv": "2111.15491",
+      "arxivVersion": 3,
+      "year": 2022,
+      "venue": "CVPR",
+      "authors": [
+        "Stefano Zorzi",
+        "Shabab Bazrafkan",
+        "Stefan Habenschuss",
+        "Friedrich Fraundorfer"
+      ],
+      "published": "2021-11-30T15:23:17Z",
+      "publicationDate": "2022",
+      "doi": "",
+      "abstract": "While most state-of-the-art instance segmentation methods produce binary segmentation masks, geographic and cartographic applications typically require precise vector polygons of extracted objects instead of rasterized output. This paper introduces PolyWorld, a neural network that directly extracts building vertices from an image and connects them correctly to create precise polygons. The model predicts the connection strength between each pair of vertices using a graph neural network and estimates the assignments by solving a differentiable optimal transport problem. Moreover, the vertex positions are optimized by minimizing a combined segmentation and polygonal angle difference loss. PolyWorld significantly outperforms the state of the art in building polygonization and achieves not only notable quantitative results, but also produces visually pleasing building polygons. Code and trained weights are publicly available at https://github.com/zorzi-s/PolyWorldPretrainedNetwork.",
+      "abstractSource": "arXiv metadata (CC0)",
+      "metadataSource": "https://arxiv.org/abs/2111.15491",
+      "venueSource": "https://openaccess.thecvf.com/content/CVPR2022/html/Zorzi_PolyWorld_Polygonal_Building_Extraction_With_Graph_Neural_Networks_in_Satellite_CVPR_2022_paper.html",
+      "identityUrls": [
+        "https://openaccess.thecvf.com/content/CVPR2022/html/Zorzi_PolyWorld_Polygonal_Building_Extraction_With_Graph_Neural_Networks_in_Satellite_CVPR_2022_paper.html",
+        "https://arxiv.org/abs/2111.15491",
+        "https://www.alphaxiv.org/abs/2111.15491"
+      ],
+      "verifiedAt": "2026-12-06",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2111.15491",
+      "alphaXivVerifiedAt": "2026-12-06",
+      "authorSource": "https://openaccess.thecvf.com/content/CVPR2022/html/Zorzi_PolyWorld_Polygonal_Building_Extraction_With_Graph_Neural_Networks_in_Satellite_CVPR_2022_paper.html"
+    },
+    "arxiv-2204.13861": {
+      "title": "Where in the World Is This Image? Transformer-Based Geo-Localization in the Wild",
+      "arxiv": "2204.13861",
+      "arxivVersion": 2,
+      "year": 2022,
+      "venue": "ECCV",
+      "authors": [
+        "Shraman Pramanick",
+        "Ewa M. Nowara",
+        "Joshua Gleason",
+        "Carlos D. Castillo",
+        "Rama Chellappa"
+      ],
+      "published": "2022-04-29T03:27:23Z",
+      "publicationDate": "2022",
+      "doi": "",
+      "abstract": "Predicting the geographic location (geo-localization) from a single ground-level RGB image taken anywhere in the world is a very challenging problem. The challenges include huge diversity of images due to different environmental scenarios, drastic variation in the appearance of the same location depending on the time of the day, weather, season, and more importantly, the prediction is made from a single image possibly having only a few geo-locating cues. For these reasons, most existing works are restricted to specific cities, imagery, or worldwide landmarks. In this work, we focus on developing an efficient solution to planet-scale single-image geo-localization. To this end, we propose TransLocator, a unified dual-branch transformer network that attends to tiny details over the entire image and produces robust feature representation under extreme appearance variations. TransLocator takes an RGB image and its semantic segmentation map as inputs, interacts between its two parallel branches after each transformer layer, and simultaneously performs geo-localization and scene recognition in a multi-task fashion. We evaluate TransLocator on four benchmark datasets - Im2GPS, Im2GPS3k, YFCC4k, YFCC26k and obtain 5.5%, 14.1%, 4.9%, 9.9% continent-level accuracy improvement over the state-of-the-art. TransLocator is also validated on real-world test images and found to be more effective than previous methods.",
+      "abstractSource": "arXiv metadata (CC0)",
+      "metadataSource": "https://arxiv.org/abs/2204.13861",
+      "venueSource": "https://www.ecva.net/papers/eccv_2022/papers_ECCV/html/6867_ECCV_2022_paper.php",
+      "identityUrls": [
+        "https://www.ecva.net/papers/eccv_2022/papers_ECCV/html/6867_ECCV_2022_paper.php",
+        "https://arxiv.org/abs/2204.13861",
+        "https://www.alphaxiv.org/abs/2204.13861"
+      ],
+      "verifiedAt": "2026-12-06",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2204.13861",
+      "alphaXivVerifiedAt": "2026-12-06",
+      "conferenceTrack": "Main conference"
+    },
+    "arxiv-2404.11537": {
+      "title": "SSDiff: Spatial-spectral Integrated Diffusion Model for Remote Sensing Pansharpening",
+      "arxiv": "2404.11537",
+      "arxivVersion": 1,
+      "year": 2024,
+      "venue": "NeurIPS",
+      "authors": [
+        "Yu Zhong",
+        "Xiao Wu",
+        "Zihan Cao",
+        "Hong-Xia Dou",
+        "Liang-Jian Deng"
+      ],
+      "published": "2024-04-17T16:30:56Z",
+      "publicationDate": "2024",
+      "doi": "",
+      "abstract": "Pansharpening is a significant image fusion technique that merges the spatial content and spectral characteristics of remote sensing images to generate high-resolution multispectral images. Recently, denoising diffusion probabilistic models have been gradually applied to visual tasks, enhancing controllable image generation through low-rank adaptation (LoRA). In this paper, we introduce a spatial-spectral integrated diffusion model for the remote sensing pansharpening task, called SSDiff, which considers the pansharpening process as the fusion process of spatial and spectral components from the perspective of subspace decomposition. Specifically, SSDiff utilizes spatial and spectral branches to learn spatial details and spectral features separately, then employs a designed alternating projection fusion module (APFM) to accomplish the fusion. Furthermore, we propose a frequency modulation inter-branch module (FMIM) to modulate the frequency distribution between branches. The two components of SSDiff can perform favorably against the APFM when utilizing a LoRA-like branch-wise alternative fine-tuning method. It refines SSDiff to capture component-discriminating features more sufficiently. Finally, extensive experiments on four commonly used datasets, i.e., WorldView-3, WorldView-2, GaoFen-2, and QuickBird, demonstrate the superiority of SSDiff both visually and quantitatively. The code will be made open source after possible acceptance.",
+      "abstractSource": "arXiv metadata (CC0)",
+      "metadataSource": "https://arxiv.org/abs/2404.11537",
+      "venueSource": "https://proceedings.neurips.cc/paper_files/paper/2024/hash/8e851181b937e2c519ff4c9adbe32be8-Abstract-Conference.html",
+      "identityUrls": [
+        "https://proceedings.neurips.cc/paper_files/paper/2024/hash/8e851181b937e2c519ff4c9adbe32be8-Abstract-Conference.html",
+        "https://arxiv.org/abs/2404.11537",
+        "https://www.alphaxiv.org/abs/2404.11537"
+      ],
+      "verifiedAt": "2026-12-06",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2404.11537",
+      "alphaXivVerifiedAt": "2026-12-06",
+      "conferenceTrack": "Main conference",
+      "authorSource": "https://proceedings.neurips.cc/paper_files/paper/2024/hash/8e851181b937e2c519ff4c9adbe32be8-Abstract-Conference.html"
+    },
+    "arxiv-2407.08061": {
+      "title": "Geospecific View Generation - Geometry-Context Aware High-resolution Ground View Inference from Satellite Views",
+      "arxiv": "2407.08061",
+      "arxivVersion": 4,
+      "year": 2024,
+      "venue": "ECCV",
+      "authors": [
+        "Ningli Xu",
+        "Rongjun Qin"
+      ],
+      "published": "2024-07-10T21:51:50Z",
+      "publicationDate": "2024",
+      "doi": "",
+      "abstract": "Predicting realistic ground views from satellite imagery in urban scenes is a challenging task due to the significant view gaps between satellite and ground-view images. We propose a novel pipeline to tackle this challenge, by generating geospecifc views that maximally respect the weak geometry and texture from multi-view satellite images. Different from existing approaches that hallucinate images from cues such as partial semantics or geometry from overhead satellite images, our method directly predicts ground-view images at geolocation by using a comprehensive set of information from the satellite image, resulting in ground-level images with a resolution boost at a factor of ten or more. We leverage a novel building refinement method to reduce geometric distortions in satellite data at ground level, which ensures the creation of accurate conditions for view synthesis using diffusion networks. Moreover, we proposed a novel geospecific prior, which prompts distribution learning of diffusion models to respect image samples that are closer to the geolocation of the predicted images. We demonstrate our pipeline is the first to generate close-to-real and geospecific ground views merely based on satellite images.",
+      "abstractSource": "arXiv metadata (CC0)",
+      "metadataSource": "https://arxiv.org/abs/2407.08061",
+      "venueSource": "https://www.ecva.net/papers/eccv_2024/papers_ECCV/html/6376_ECCV_2024_paper.php",
+      "identityUrls": [
+        "https://www.ecva.net/papers/eccv_2024/papers_ECCV/html/6376_ECCV_2024_paper.php",
+        "https://arxiv.org/abs/2407.08061",
+        "https://www.alphaxiv.org/abs/2407.08061"
+      ],
+      "verifiedAt": "2026-12-06",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2407.08061",
+      "alphaXivVerifiedAt": "2026-12-06",
+      "conferenceTrack": "Main conference"
+    },
+    "arxiv-2406.19967": {
+      "title": "Into the Unknown: Generating Geospatial Descriptions for New Environments",
+      "arxiv": "2406.19967",
+      "arxivVersion": 1,
+      "year": 2024,
+      "venue": "Findings of ACL",
+      "authors": [
+        "Tzuf Paz-Argaman",
+        "John Palowitch",
+        "Sayali Kulkarni",
+        "Reut Tsarfaty",
+        "Jason Baldridge"
+      ],
+      "published": "2024-06-28T14:56:21Z",
+      "publicationDate": "2024",
+      "doi": "",
+      "abstract": "Similar to vision-and-language navigation (VLN) tasks that focus on bridging the gap between vision and language for embodied navigation, the new Rendezvous (RVS) task requires reasoning over allocentric spatial relationships (independent of the observer's viewpoint) using non-sequential navigation instructions and maps. However, performance substantially drops in new environments with no training data. Using opensource descriptions paired with coordinates (e.g., Wikipedia) provides training data but suffers from limited spatially-oriented text resulting in low geolocation resolution. We propose a large-scale augmentation method for generating high-quality synthetic data for new environments using readily available geospatial data. Our method constructs a grounded knowledge-graph, capturing entity relationships. Sampled entities and relations (`shop north of school') generate navigation instructions via (i) generating numerous templates using context-free grammar (CFG) to embed specific entities and relations; (ii) feeding the entities and relation into a large language model (LLM) for instruction generation. A comprehensive evaluation on RVS, showed that our approach improves the 100-meter accuracy by 45.83% on unseen environments. Furthermore, we demonstrate that models trained with CFG-based augmentation achieve superior performance compared with those trained with LLM-based augmentation, both in unseen and seen environments. These findings suggest that the potential advantages of explicitly structuring spatial information for text-based geospatial reasoning in previously unknown, can unlock data-scarce scenarios.",
+      "abstractSource": "arXiv metadata (CC0)",
+      "metadataSource": "https://arxiv.org/abs/2406.19967",
+      "venueSource": "https://aclanthology.org/2024.findings-acl.133/",
+      "identityUrls": [
+        "https://aclanthology.org/2024.findings-acl.133/",
+        "https://arxiv.org/abs/2406.19967",
+        "https://www.alphaxiv.org/abs/2406.19967"
+      ],
+      "verifiedAt": "2026-12-06",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2406.19967",
+      "alphaXivVerifiedAt": "2026-12-06",
+      "conferenceTrack": "Findings",
+      "authorSource": "https://aclanthology.org/2024.findings-acl.133/"
+    },
+    "arxiv-2402.01444": {
+      "title": "Position: Mission Critical – Satellite Data is a Distinct Modality in Machine Learning",
+      "arxiv": "2402.01444",
+      "arxivVersion": 1,
+      "year": 2024,
+      "venue": "ICML",
+      "authors": [
+        "Esther Rolf",
+        "Konstantin Klemmer",
+        "Caleb Robinson",
+        "Hannah Kerner"
+      ],
+      "published": "2024-02-02T14:36:50Z",
+      "publicationDate": "2024",
+      "doi": "",
+      "abstract": "Satellite data has the potential to inspire a seismic shift for machine learning -- one in which we rethink existing practices designed for traditional data modalities. As machine learning for satellite data (SatML) gains traction for its real-world impact, our field is at a crossroads. We can either continue applying ill-suited approaches, or we can initiate a new research agenda that centers around the unique characteristics and challenges of satellite data. This position paper argues that satellite data constitutes a distinct modality for machine learning research and that we must recognize it as such to advance the quality and impact of SatML research across theory, methods, and deployment. We outline critical discussion questions and actionable suggestions to transform SatML from merely an intriguing application area to a dedicated research discipline that helps move the needle on big challenges for machine learning and society.",
+      "abstractSource": "arXiv metadata (CC0)",
+      "metadataSource": "https://arxiv.org/abs/2402.01444",
+      "venueSource": "https://proceedings.mlr.press/v235/rolf24a.html",
+      "identityUrls": [
+        "https://proceedings.mlr.press/v235/rolf24a.html",
+        "https://arxiv.org/abs/2402.01444",
+        "https://www.alphaxiv.org/abs/2402.01444"
+      ],
+      "verifiedAt": "2026-12-06",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2402.01444",
+      "alphaXivVerifiedAt": "2026-12-06",
+      "conferenceTrack": "Position paper",
+      "authorSource": "https://proceedings.mlr.press/v235/rolf24a.html",
+      "aliases": [
+        "Mission Critical -- Satellite Data is a Distinct Modality in Machine Learning"
+      ],
+      "identityAliasReview": {
+        "decision": "verified-title-alias",
+        "officialTitle": "Position: Mission Critical – Satellite Data is a Distinct Modality in Machine Learning",
+        "preprintTitle": "Mission Critical -- Satellite Data is a Distinct Modality in Machine Learning",
+        "authorOrderExactAfterSurnameNormalization": true,
+        "source": "https://export.arxiv.org/api/query?id_list=2402.01444%2C2410.01698",
+        "reason": "Conference Position prefix and punctuation difference"
+      }
     }
   }
 }
