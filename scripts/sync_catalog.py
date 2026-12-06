@@ -14,6 +14,8 @@ from datetime import date, datetime, timezone
 from pathlib import Path
 from urllib.parse import urlparse
 
+from guide_content import content_hash, is_imported, plain_text, summary
+
 ROOT = Path(__file__).resolve().parents[1]
 
 
@@ -131,13 +133,41 @@ def make_catalog(allow_incomplete=False):
             if paper.get(key) and not public_url(paper[key]):
                 errors.append(f"Unsafe URL in {key}: {pid}")
         guide = paper.get("guide", {})
-        if guide.get("id") != pid or guide.get("basis") not in ("abstract", "project-description", "paper"):
+        if guide.get("id") != pid or guide.get("basis") not in ("abstract", "project-description", "paper", "alphaxiv-overview"):
             errors.append(f"Invalid guide identity or basis: {pid}")
-        for lang in ("en", "zh"):
-            for field in ("question", "method", "contribution"):
-                text = guide.get(lang, {}).get(field)
-                if not isinstance(text, str) or not text.strip():
-                    errors.append(f"Missing {lang}.{field}: {pid}")
+        if is_imported(guide):
+            source = guide.get("source", {})
+            identifier = source.get("arxiv", "")
+            if source.get("name") != "alphaXiv" or not re.fullmatch(r"\d{4}\.\d{4,5}(?:v\d+)?", identifier):
+                errors.append(f"Invalid alphaXiv source identity: {pid}")
+            if paper.get("arxiv") and re.sub(r"v\d+$", "", paper["arxiv"]) != re.sub(r"v\d+$", "", identifier):
+                errors.append(f"Mismatched alphaXiv paper: {pid}")
+            for lang in ("en", "zh"):
+                body = guide.get(lang, {}).get("html", "")
+                origin = source.get("languages", {}).get(lang, {})
+                url = origin.get("url", "")
+                parsed = urlparse(url)
+                if not public_url(url) or parsed.hostname not in ("www.alphaxiv.org", "alphaxiv.org") or parsed.path != ("/zh" if lang == "zh" and origin.get("kind") != "translation" else "") + "/abs/" + identifier:
+                    errors.append(f"Invalid {lang} alphaXiv source URL: {pid}")
+                if not isinstance(body, str) or len(plain_text(body)) < 100 or not summary(guide, lang).strip():
+                    errors.append(f"Missing {lang} alphaXiv overview: {pid}")
+                elif origin.get("sha256") != content_hash(body):
+                    errors.append(f"Changed {lang} alphaXiv overview checksum: {pid}")
+                if not origin.get("checkedAt"):
+                    errors.append(f"Missing {lang} alphaXiv verification: {pid}")
+                else:
+                    try:
+                        checked = datetime.fromisoformat(origin["checkedAt"].replace("Z", "+00:00"))
+                        if checked.date() > today:
+                            errors.append(f"Future {lang} alphaXiv verification: {pid}")
+                    except (TypeError, ValueError):
+                        errors.append(f"Invalid {lang} alphaXiv verification date: {pid}")
+        else:
+            for lang in ("en", "zh"):
+                for field in ("question", "method", "contribution"):
+                    text = guide.get(lang, {}).get(field)
+                    if not isinstance(text, str) or not text.strip():
+                        errors.append(f"Missing {lang}.{field}: {pid}")
         paper["tags"] = [label for label, pattern in [
             ("Agent", r"\bagents?\b"), ("VLM", r"\bVLMs?\b|vision.language"),
             ("LLM", r"\bLLMs?\b|large language"), ("CLIP", r"\bCLIP\b"),

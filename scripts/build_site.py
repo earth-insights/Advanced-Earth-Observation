@@ -9,6 +9,7 @@ from pathlib import Path
 from xml.sax.saxutils import escape as xml_escape
 
 from sync_catalog import ROOT, make_catalog, public_url
+from guide_content import is_imported, render_guide, summary
 
 BASE_URL = "https://earth-insights.github.io/Advanced-Earth-Observation/"
 REPO_URL = "https://github.com/earth-insights/Advanced-Earth-Observation"
@@ -59,15 +60,22 @@ def shell(title, description, content, base, canonical):
 def paper_page(p, topics):
     primary = next((x["url"] for x in p["links"] if x["label"].lower() == "paper"), p["metadataSource"])
     links = [link(primary, "Read paper", True)]
-    if p.get("alphaXivUrl"):
-        links.append(link(p["alphaXivUrl"], "alphaXiv"))
+    overview_url = p.get("alphaXivUrl") or p["guide"].get("source", {}).get("languages", {}).get("en", {}).get("url")
+    if overview_url:
+        links.append(link(overview_url + "#overview", "alphaXiv"))
     for item in p["links"]:
         if item["url"] != primary and item["url"] != p.get("alphaXivUrl"):
             links.append(link(item["url"], item["label"]))
     guide_sections = []
     for lang in ("en", "zh"):
-        parts = "".join(f'<div class="guide-part"><dt>{LABELS[lang][key]}</dt><dd>{esc(p["guide"][lang][key])}</dd></div>' for key in ("question", "method", "contribution"))
-        guide_sections.append(f'<div data-guide-content="{lang}" lang="{lang}" {"hidden" if lang == "zh" else ""}><dl>{parts}</dl></div>')
+        parts = render_guide(p["guide"], lang)
+        guide_sections.append(f'<div data-guide-content="{lang}" lang="{lang}" {"hidden" if lang == "zh" else ""}>{parts}</div>')
+    if is_imported(p["guide"]):
+        sources = p["guide"]["source"]["languages"]
+        source_attrs = " ".join(f'data-source-{lang}="{esc(sources[lang]["url"])}#overview"' for lang in ("en", "zh"))
+        provenance = f'<p class="guide-provenance" data-guide-origin="alphaxiv" {source_attrs}><span data-i18n="alphaXivAttribution">Reproduced from</span> <a href="{esc(sources["en"]["url"])}#overview" target="_blank" rel="noopener noreferrer">alphaXiv</a></p>'
+    else:
+        provenance = f'<p class="guide-provenance"><span data-i18n="guideNote">AI-generated reading guide, independently based on the source below.</span><br>Source: <a href="{esc(p.get("guideSource") or p["metadataSource"])}" target="_blank" rel="noopener noreferrer">{esc(p["abstractSource"])}</a></p>'
     abstract_label = "Paper abstract" if p.get("abstractSource", "").startswith("arXiv") else "Research brief"
     topic_links = " / ".join(f'<a href="../../?topic={esc(t)}#library">{esc(topics[t]["name"])}</a>' for t in p["topics"])
     content = f'''<article class="paper-detail standalone"><a class="back-link" href="../../#library" data-i18n="back">← Back to the collection</a>
@@ -75,9 +83,9 @@ def paper_page(p, topics):
 <h1>{esc(p["title"])}</h1><p class="author-list">{esc(" · ".join(p["authors"]))}</p><div class="detail-links">{"".join(links)}</div>
 <section class="detail-section"><h2>{abstract_label}</h2><p class="abstract-text">{esc(p["abstract"])}</p></section>
 <section class="detail-section"><div class="detail-section-header"><h2 data-i18n="guide">AI field notes</h2><div class="guide-languages" aria-label="Guide language"><button type="button" data-guide-lang="en" aria-pressed="true">EN</button><button type="button" data-guide-lang="zh" aria-pressed="false">中文</button></div></div>
-{"".join(guide_sections)}<p class="guide-provenance"><span data-i18n="guideNote">Independent AI guide based on the cited abstract or author materials. Check the original paper for evidence and limitations.</span><br>Source: <a href="{esc(p["metadataSource"])}" target="_blank" rel="noopener noreferrer">{esc(p["abstractSource"])}</a></p></section>
+{"".join(guide_sections)}{provenance}</section>
 <section class="detail-section"><h2>Cite this paper</h2><pre id="citation-text" class="citation-text">{esc(bibtex(p))}</pre><div class="detail-bottom"><button type="button" data-copy="{esc(p["id"])}" data-i18n="copyCitation">Copy BibTeX</button><button type="button" data-save="{esc(p["id"])}" data-i18n="save">Save to reading list</button></div></section></article>'''
-    page = shell(p["title"], p["guide"]["en"]["method"], content, "../../", BASE_URL + "papers/" + p["id"] + "/")
+    page = shell(p["title"], summary(p["guide"]), content, "../../", BASE_URL + "papers/" + p["id"] + "/")
     structured = {"@context": "https://schema.org", "@type": "ScholarlyArticle", "headline": p["title"], "url": BASE_URL + "papers/" + p["id"] + "/",
                   "author": [{"@type": "Person", "name": a} for a in p["authors"]], "datePublished": str(p["published"] or p["year"])[:10], "abstract": p["abstract"]}
     return page.replace("</head>", '<script type="application/ld+json">' + json.dumps(structured, ensure_ascii=False).replace("<", "\\u003c") + "</script></head>")
@@ -88,7 +96,20 @@ def build(output, allow_incomplete=False):
     output.mkdir(parents=True, exist_ok=True)
     shutil.copytree(ROOT / "site", output, dirs_exist_ok=True)
     (output / "data").mkdir(exist_ok=True)
-    (output / "data/catalog.json").write_text(json.dumps(catalog, ensure_ascii=False, separators=(",", ":")) + "\n", encoding="utf-8")
+    # Overview bodies are loaded only when a reader opens a paper; the index
+    # retains bilingual excerpts and attribution, not hundreds of long essays.
+    index = {**catalog, "papers": []}
+    guide_dir = output / "data/guides"
+    guide_dir.mkdir(exist_ok=True)
+    for paper in catalog["papers"]:
+        item = {**paper}
+        if is_imported(paper["guide"]):
+            guide = paper["guide"]
+            item["guide"] = {"id": guide["id"], "basis": guide["basis"], "source": guide["source"], **{lang: {"summary": summary(guide, lang)} for lang in ("en", "zh")}}
+            item["guideUrl"] = "data/guides/" + paper["id"] + ".json"
+            (guide_dir / (paper["id"] + ".json")).write_text(json.dumps(guide, ensure_ascii=False, separators=(",", ":")) + "\n", encoding="utf-8")
+        index["papers"].append(item)
+    (output / "data/catalog.json").write_text(json.dumps(index, ensure_ascii=False, separators=(",", ":")) + "\n", encoding="utf-8")
     (output / ".nojekyll").touch()
     topics = {t["id"]: t for t in catalog["topics"]}
     for paper in catalog["papers"]:

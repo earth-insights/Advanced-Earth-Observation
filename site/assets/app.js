@@ -21,12 +21,16 @@
   Object.assign(i18n.en, {
     highlightsNav:'Update picks', updateLabel:'THE LATEST REPOSITORY UPDATE',
     highlightsTitle:'A few papers to start with.', highlightsDescription:'latest papers',
-    globeLabel:'Interactive Earth. Drag or use left and right arrow keys to rotate.'
+    globeLabel:'Interactive Earth. Drag or use left and right arrow keys to rotate.',
+    alphaXivAttribution:'Reproduced from', guideLoading:'Loading the overview…',
+    guideLoadError:'The overview could not be loaded. Read it on alphaXiv.'
   });
   Object.assign(i18n.zh, {
     highlightsNav:'更新精选', updateLabel:'本次更新精选',
     highlightsTitle:'从这几篇开始探索。', highlightsDescription:'最新论文',
-    globeLabel:'交互地球。拖动鼠标或使用左右方向键旋转。'
+    globeLabel:'交互地球。拖动鼠标或使用左右方向键旋转。',
+    alphaXivAttribution:'转载自', guideLoading:'正在加载导读…',
+    guideLoadError:'导读暂时加载失败，可前往 alphaXiv 阅读。'
   });
   const t = key => i18n[lang][key] ?? key;
   const topicName = topic => lang === 'zh' ? topic.nameZh : topic.name;
@@ -35,8 +39,11 @@
   const codeLink = p => p.links.find(x => /code/i.test(x.label));
   const paperLink = p => p.links.find(x => /paper/i.test(x.label))?.url || p.metadataSource;
   const isAlphaXiv = url => {try{return /^(www\.)?alphaxiv\.org$/i.test(new URL(url).hostname);}catch{return false;}};
-  const alphaLink = p => isAlphaXiv(p.alphaXivUrl) && /^\/abs\//.test(new URL(p.alphaXivUrl).pathname) ? p.alphaXivUrl : null;
-  const guideSource = p => p.guideSource || p.abstractSourceUrl || p.metadataSource;
+  const alphaLink = p => {const url=p.alphaXivUrl||p.guide?.source?.languages?.en?.url;return isAlphaXiv(url)&&/^\/abs\//.test(new URL(url).pathname)?url:null;};
+  const importedGuide = p => p.guide?.basis==='alphaxiv-overview';
+  const guideSource = (p,selected=lang) => importedGuide(p) ? p.guide.source.languages[selected].url+'#overview' : p.guideSource || p.abstractSourceUrl || p.metadataSource;
+  const guidePreview = (p,selected=lang) => p.guide?.[selected]?.summary || p.guide?.[selected]?.method || p.abstract || '';
+  const guideRequests = new Map();
   function syncSavedButtons(){
     $$('[data-save]').forEach(button=>{
       const selected=saved.has(button.dataset.save);
@@ -49,6 +56,7 @@
   function syncGuideLanguage(root=document, selected=lang){
     $$('[data-guide-content]',root).forEach(el=>el.hidden=el.dataset.guideContent!==selected);
     $$('[data-guide-lang]',root).forEach(button=>button.setAttribute('aria-pressed',String(button.dataset.guideLang===selected)));
+    $$('.guide-provenance[data-guide-origin="alphaxiv"]',root).forEach(el=>{const url=el.getAttribute('data-source-'+selected);if(url&&$('a',el))$('a',el).href=url;});
   }
   function chronology(p){
     const arxiv=String(p.arxiv||'').replace(/v\d+$/,'');
@@ -93,7 +101,7 @@
     const primary=$('.detail-links .primary',article);if(primary)primary.dataset.i18n='viewPaper';
     $$('.detail-links a',article).filter(a=>isAlphaXiv(a.href)).forEach(a=>a.dataset.i18n='originalOverview');
     const provenance=$('.guide-provenance',article);
-    if(provenance){
+    if(provenance&&!provenance.dataset.guideOrigin){
       const source=$('a',provenance);
       provenance.replaceChildren();
       const note=document.createElement('span');note.dataset.i18n='guideNote';provenance.append(note,document.createElement('br'));
@@ -126,7 +134,7 @@
   function fillSections(){const el=$('#section-filter');if(!el)return;const sections=state.topic?[...new Set(catalog.papers.flatMap(p=>p.memberships.filter(m=>m.topic===state.topic).map(m=>m.section)))]:[];el.innerHTML=`<option value="">${esc(t('allSubtopics'))}</option>`+sections.filter(s=>s!=='General').map(s=>`<option value="${esc(s)}">${esc(s)}</option>`).join('');if(!sections.includes(state.section))state.section='';el.value=state.section;el.disabled=!state.topic;}
   function searchData(p){return [p.title,...p.authors,...(p.aliases||[]),p.abstract,...(p.tags||[]),...p.topics.map(x=>{const a=topicFor(x);return `${a.name} ${a.nameZh}`;}),...Object.values(p.guide?.en||{}),...Object.values(p.guide?.zh||{})].join(' ').normalize('NFKC').toLowerCase();}
   function filtered(){const terms=state.query.normalize('NFKC').toLowerCase().trim().split(/\s+/).filter(Boolean);let papers=catalog.papers.filter(p=>(!state.topic||p.topics.includes(state.topic))&&(!state.year||String(p.year)===state.year)&&(!state.section||p.memberships.some(m=>m.topic===state.topic&&m.section===state.section))&&(!state.code||codeLink(p))&&(!state.saved||saved.has(p.id))&&terms.every(term=>p.searchText.includes(term)));papers.sort(comparePapers);return papers;}
-  function card(p){const topic=topicFor(state.topic||p.topics[0]);const summary=p.guide?.[lang]?.method||p.abstract||'';return `<article class="paper-card">${bookmark(p)}<div class="card-meta"><span class="year-badge">${esc(p.year||'—')}</span><span class="venue-badge">${esc(p.venue||'Research')}</span></div><h3><a href="${esc(href(p))}" data-open="${esc(p.id)}">${esc(p.title)}</a></h3><p class="card-description">${esc(summary)}</p><div class="card-tags"><span class="tag">${esc(topicName(topic))}</span>${(p.tags||[]).slice(0,2).map(tag=>`<span class="tag">${esc(tag)}</span>`).join('')}</div><div class="card-footer"><button class="guide-button" data-open="${esc(p.id)}" type="button">${esc(t('readGuide'))} <span aria-hidden="true">↗</span></button><div class="external-links"><a href="${safe(paperLink(p))}" target="_blank" rel="noopener noreferrer">${esc(isAlphaXiv(paperLink(p))?'alphaXiv':t('paper'))} ↗</a>${codeLink(p)?`<a href="${safe(codeLink(p).url)}" target="_blank" rel="noopener noreferrer">${esc(t('code'))} ↗</a>`:''}</div></div></article>`;}
+  function card(p){const topic=topicFor(state.topic||p.topics[0]);const summary=guidePreview(p);return `<article class="paper-card">${bookmark(p)}<div class="card-meta"><span class="year-badge">${esc(p.year||'—')}</span><span class="venue-badge">${esc(p.venue||'Research')}</span></div><h3><a href="${esc(href(p))}" data-open="${esc(p.id)}">${esc(p.title)}</a></h3><p class="card-description">${esc(summary)}</p><div class="card-tags"><span class="tag">${esc(topicName(topic))}</span>${(p.tags||[]).slice(0,2).map(tag=>`<span class="tag">${esc(tag)}</span>`).join('')}</div><div class="card-footer"><button class="guide-button" data-open="${esc(p.id)}" type="button">${esc(t('readGuide'))} <span aria-hidden="true">↗</span></button><div class="external-links"><a href="${safe(paperLink(p))}" target="_blank" rel="noopener noreferrer">${esc(isAlphaXiv(paperLink(p))?'alphaXiv':t('paper'))} ↗</a>${codeLink(p)?`<a href="${safe(codeLink(p).url)}" target="_blank" rel="noopener noreferrer">${esc(t('code'))} ↗</a>`:''}</div></div></article>`;}
   function render(){
     const focused=document.activeElement;const focusKey=focused?.dataset?['topic','page','open','save'].find(key=>focused.dataset[key]!==undefined):null;
     renderTopics();const papers=filtered();const pages=Math.max(1,Math.ceil(papers.length/pageSize));state.page=Math.min(state.page,pages);const start=(state.page-1)*pageSize;$('#paper-grid').setAttribute('aria-busy','false');$('#paper-grid').innerHTML=papers.slice(start,start+pageSize).map(card).join('');$('#empty-state').hidden=!!papers.length;$('#results-title').textContent=state.saved?t('readingList'):state.topic?topicName(topicFor(state.topic)):t('allResearch');$('#results-count').textContent=t('showing')(papers.length?start+1:0,Math.min(start+pageSize,papers.length),papers.length);$('#clear-filters').hidden=!(state.query||state.topic||state.year||state.code||state.saved||state.section);$('#saved-filter').setAttribute('aria-pressed',state.saved);
@@ -134,9 +142,61 @@
     const params=new URLSearchParams();for(const k of ['query','topic','section','year'])if(state[k])params.set(k==='query'?'q':k,state[k]);if(state.code)params.set('code','1');if(state.saved)params.set('saved','1');if(state.sort!=='oldest')params.set('sort',state.sort);if(state.page>1)params.set('page',state.page);history.replaceState(null,'',location.pathname+(params.size?'?'+params:'')+location.hash);
     if(focusKey&&!focused.isConnected){const replacement=$$(`[data-${focusKey}]`).find(el=>el.dataset[focusKey]===focused.dataset[focusKey]&&el.tagName===focused.tagName);replacement?.focus({preventScroll:true});}
   }
-  function guideHTML(p,guideLang=lang){const guide=p.guide?.[guideLang];if(!guide)return '';return `<dl lang="${guideLang==='zh'?'zh-CN':'en'}">${['question','method','contribution'].map(k=>`<div class="guide-part"><dt>${esc(i18n[guideLang][k])}</dt><dd>${esc(guide[k])}</dd></div>`).join('')}</dl>`;}
-  function detail(p){const memberships=[...new Set(p.topics)].map(x=>topicName(topicFor(x)));return `<article class="paper-detail"><div class="detail-meta"><span class="year-badge">${esc(p.year||'—')}</span><span>${esc(p.venue||'Research')}</span><span>·</span><span>${esc(memberships.join(' / '))}</span></div><h2 id="dialog-title" class="detail-title">${esc(p.title)}</h2><p class="author-list">${esc(p.authors.join(' · '))}</p><div class="detail-links"><a class="detail-link primary" href="${safe(paperLink(p))}" target="_blank" rel="noopener noreferrer">${esc(t('viewPaper'))} ↗</a>${alphaLink(p)?`<a class="detail-link" href="${safe(alphaLink(p))}" target="_blank" rel="noopener noreferrer">${esc(t('originalOverview'))} ↗</a>`:''}${codeLink(p)?`<a class="detail-link" href="${safe(codeLink(p).url)}" target="_blank" rel="noopener noreferrer">${esc(t('code'))} ↗</a>`:''}${p.links.filter(l=>!/paper|code/i.test(l.label)).slice(0,2).map(l=>`<a class="detail-link" href="${safe(l.url)}" target="_blank" rel="noopener noreferrer">${esc(l.label)} ↗</a>`).join('')}</div><section class="detail-section"><h3>${esc(t(p.abstractSource?.startsWith('arXiv')?'abstract':'researchBrief'))}</h3><p class="abstract-text" lang="en">${esc(p.abstract)}</p></section><section class="detail-section"><div class="detail-section-header"><h3>${esc(t('guide'))}</h3><div class="guide-languages" aria-label="${esc(t('guideLanguage'))}"><button type="button" data-guide-lang="en" aria-pressed="${lang==='en'}">EN</button><button type="button" data-guide-lang="zh" aria-pressed="${lang==='zh'}">中文</button></div></div><div id="active-guide">${guideHTML(p)}</div><p class="guide-provenance">${esc(t('guideNote'))}<br>${esc(t('source'))}: <a href="${safe(guideSource(p))}" target="_blank" rel="noopener noreferrer">${esc(p.abstractSource||t('authorMaterials'))}</a></p></section><div class="detail-bottom"><button type="button" data-copy="${esc(p.id)}">${esc(t('copyCitation'))} ⧉</button><button type="button" data-save="${esc(p.id)}" aria-pressed="${saved.has(p.id)}">${esc(t(saved.has(p.id)?'unsave':'save'))}</button><a href="${esc(href(p))}">${esc(t('permalink'))}</a></div></article>`;}
-  function openPaper(id){const p=catalog.papers.find(x=>x.id===id);if(!p)return;activePaper=p;$('#dialog-content').innerHTML=detail(p);const dlg=$('#paper-dialog');if(!dlg.open){dialogOpener=document.activeElement;dlg.showModal();}$('#dialog-content').scrollTop=0;}
+  const overviewTags = new Set('p h2 h3 h4 h5 h6 strong b em i u s del code pre blockquote ul ol li dl dt dd table caption thead tbody tfoot tr th td figure figcaption img a br hr sup sub span div video source math semantics annotation mrow mi mn mo mtext mspace msup msub msubsup mfrac msqrt mroot munder mover munderover mtable mtr mtd mfenced menclose mpadded mphantom mstyle'.split(' '));
+  function overviewHTML(value){
+    const template=document.createElement('template');template.innerHTML=String(value||'');
+    const validURL=value=>{try{const u=new URL(value);return ['https:','http:'].includes(u.protocol)&&!u.username&&!u.password;}catch{return false;}};
+    const mathAttrs=new Set('display mathvariant stretchy separator fence accent accentunder columnalign rowalign columnspacing rowspacing lspace rspace width height depth notation encoding displaystyle scriptlevel rowspan columnspan'.split(' '));
+    for(const el of [...template.content.querySelectorAll('*')]){
+      const tag=el.localName;
+      if(['script','style','iframe','object','embed','svg','form','input','textarea','select'].includes(tag)){el.remove();continue;}
+      if(!overviewTags.has(tag)){el.replaceWith(...el.childNodes);continue;}
+      for(const attr of [...el.attributes]){
+        const k=attr.name,v=attr.value;
+        const url=(tag==='a'&&k==='href'||['img','video','source'].includes(tag)&&['src','poster'].includes(k))&&validURL(v);
+        const text=['alt','title'].includes(k);
+        const number=['colspan','rowspan','start','value','width','height'].includes(k)&&/^\d{1,5}$/.test(v);
+        const math=(tag.startsWith('m')||tag==='annotation')&&mathAttrs.has(k);
+        const namespace=tag==='math'&&k==='xmlns'&&v==='http://www.w3.org/1998/Math/MathML';
+        if(!(url||text||number||math||namespace))el.removeAttribute(k);
+      }
+      if(tag==='a'){el.target='_blank';el.rel='noopener noreferrer';}
+      if(tag==='img'){el.loading='lazy';el.decoding='async';}
+      if(tag==='video'){el.controls=true;el.preload='none';el.setAttribute('playsinline','');}
+    }
+    return template.innerHTML;
+  }
+  function guideHTML(p,guideLang=lang){
+    const guide=(p.fullGuide||p.guide)?.[guideLang];if(!guide)return '';
+    if(importedGuide(p)){
+      if(guide.html)return `<div class="overview-content" lang="${guideLang==='zh'?'zh-CN':'en'}">${overviewHTML(guide.html)}</div>`;
+      if(p.guideError)return `<p class="guide-load-error" role="status"><a href="${safe(guideSource(p,guideLang))}" target="_blank" rel="noopener noreferrer">${esc(t('guideLoadError'))} ↗</a></p>`;
+      return `<p class="guide-loading" role="status" aria-busy="true">${esc(t('guideLoading'))}</p>`;
+    }
+    return `<dl lang="${guideLang==='zh'?'zh-CN':'en'}">${['question','method','contribution'].map(k=>`<div class="guide-part"><dt>${esc(i18n[guideLang][k])}</dt><dd>${esc(guide[k])}</dd></div>`).join('')}</dl>`;
+  }
+  function provenanceHTML(p){
+    if(importedGuide(p))return `<p class="guide-provenance" data-guide-origin="alphaxiv" data-source-en="${safe(guideSource(p,'en'))}" data-source-zh="${safe(guideSource(p,'zh'))}">${esc(t('alphaXivAttribution'))} <a href="${safe(guideSource(p))}" target="_blank" rel="noopener noreferrer">alphaXiv</a></p>`;
+    return `<p class="guide-provenance">${esc(t('guideNote'))}<br>${esc(t('source'))}: <a href="${safe(guideSource(p))}" target="_blank" rel="noopener noreferrer">${esc(p.abstractSource||t('authorMaterials'))}</a></p>`;
+  }
+  async function loadPaperGuide(p){
+    if(!p.guideUrl||p.fullGuide)return;
+    try{
+      if(!guideRequests.has(p.id)){
+        const url=new URL(p.guideUrl,base);
+        if(url.origin!==base.origin||!url.pathname.startsWith(base.pathname+'data/guides/'))throw Error('Invalid overview path');
+        const request=fetch(url).then(r=>{if(!r.ok)throw Error('Overview HTTP '+r.status);return r.json();}).then(guide=>{if(guide.id!==p.id||guide.basis!=='alphaxiv-overview'||!guide.en?.html||!guide.zh?.html)throw Error('Overview identity mismatch');return guide;});
+        guideRequests.set(p.id,request);
+      }
+      p.fullGuide=await guideRequests.get(p.id);p.guideError=false;
+    }catch{guideRequests.delete(p.id);p.guideError=true;}
+    if(activePaper?.id===p.id&&$('#paper-dialog')?.open){
+      const selected=$('#paper-dialog [data-guide-lang][aria-pressed="true"]')?.dataset.guideLang||lang;
+      $('#active-guide').innerHTML=guideHTML(p,selected);
+    }
+  }
+  function detail(p){const memberships=[...new Set(p.topics)].map(x=>topicName(topicFor(x)));return `<article class="paper-detail"><div class="detail-meta"><span class="year-badge">${esc(p.year||'—')}</span><span>${esc(p.venue||'Research')}</span><span>·</span><span>${esc(memberships.join(' / '))}</span></div><h2 id="dialog-title" class="detail-title">${esc(p.title)}</h2><p class="author-list">${esc(p.authors.join(' · '))}</p><div class="detail-links"><a class="detail-link primary" href="${safe(paperLink(p))}" target="_blank" rel="noopener noreferrer">${esc(t('viewPaper'))} ↗</a>${alphaLink(p)?`<a class="detail-link" href="${safe(alphaLink(p)+'#overview')}" target="_blank" rel="noopener noreferrer">${esc(t('originalOverview'))} ↗</a>`:''}${codeLink(p)?`<a class="detail-link" href="${safe(codeLink(p).url)}" target="_blank" rel="noopener noreferrer">${esc(t('code'))} ↗</a>`:''}${p.links.filter(l=>!/paper|code/i.test(l.label)).slice(0,2).map(l=>`<a class="detail-link" href="${safe(l.url)}" target="_blank" rel="noopener noreferrer">${esc(l.label)} ↗</a>`).join('')}</div><section class="detail-section"><h3>${esc(t(p.abstractSource?.startsWith('arXiv')?'abstract':'researchBrief'))}</h3><p class="abstract-text" lang="en">${esc(p.abstract)}</p></section><section class="detail-section"><div class="detail-section-header"><h3>${esc(t('guide'))}</h3><div class="guide-languages" aria-label="${esc(t('guideLanguage'))}"><button type="button" data-guide-lang="en" aria-pressed="${lang==='en'}">EN</button><button type="button" data-guide-lang="zh" aria-pressed="${lang==='zh'}">中文</button></div></div><div id="active-guide">${guideHTML(p)}</div>${provenanceHTML(p)}</section><div class="detail-bottom"><button type="button" data-copy="${esc(p.id)}">${esc(t('copyCitation'))} ⧉</button><button type="button" data-save="${esc(p.id)}" aria-pressed="${saved.has(p.id)}">${esc(t(saved.has(p.id)?'unsave':'save'))}</button><a href="${esc(href(p))}">${esc(t('permalink'))}</a></div></article>`;}
+  function openPaper(id){const p=catalog.papers.find(x=>x.id===id);if(!p)return;activePaper=p;p.guideError=false;$('#dialog-content').innerHTML=detail(p);const dlg=$('#paper-dialog');if(!dlg.open){dialogOpener=document.activeElement;dlg.showModal();}dlg.scrollTop=0;$('#dialog-content').scrollTop=0;loadPaperGuide(p);}
   function bibtex(p){const clean=s=>String(s).replace(/[{}]/g,'');return `@${p.arxiv?'misc':'article'}{${clean(p.id).replace(/[^a-zA-Z0-9]/g,'')},\n  title = {${clean(p.title)}},\n${p.authors.length?'  author = {'+p.authors.map(clean).join(' and ')+'},\n':''}${p.year?'  year = {'+p.year+'},\n':''}${p.arxiv?'  eprint = {'+p.arxiv+'},\n  archivePrefix = {arXiv},\n':''}${p.doi?'  doi = {'+clean(p.doi)+'},\n':''}  url = {${paperLink(p)}}\n}`;}
   async function copyCitation(id){
     const p=catalog?.papers.find(x=>x.id===id);const text=p?bibtex(p):$('#citation-text')?.textContent;if(!text)return;
@@ -155,7 +215,7 @@
     if(catalog&&$('#paper-grid'))render();
     syncSavedButtons();
   }
-  document.addEventListener('click',event=>{const save=event.target.closest('[data-save]');if(save){toggleSave(save.dataset.save);return;}const copy=event.target.closest('[data-copy]');if(copy){copyCitation(copy.dataset.copy);return;}const open=event.target.closest('[data-open]');if(open&&event.button===0&&!(event.ctrlKey||event.metaKey||event.shiftKey||event.altKey)){event.preventDefault();openPaper(open.dataset.open);return;}const gl=event.target.closest('[data-guide-lang]');if(gl){const l=gl.dataset.guideLang;if(!['en','zh'].includes(l))return;const container=gl.closest('.detail-section');$$('[data-guide-lang]',container).forEach(b=>b.setAttribute('aria-pressed',b.dataset.guideLang===l));const dynamic=$('#active-guide',container);if(dynamic)dynamic.innerHTML=guideHTML(activePaper,l);else{syncGuideLanguage(container,l);}return;}const topic=event.target.closest('[data-topic]');if(topic){state.topic=topic.dataset.topic;state.section='';state.page=1;fillSections();render();return;}const page=event.target.closest('[data-page]');if(page&&!page.disabled){state.page=Number(page.dataset.page);render();$('#results-title')?.focus({preventScroll:true});$('#library').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth'});}});
+  document.addEventListener('click',event=>{const save=event.target.closest('[data-save]');if(save){toggleSave(save.dataset.save);return;}const copy=event.target.closest('[data-copy]');if(copy){copyCitation(copy.dataset.copy);return;}const open=event.target.closest('[data-open]');if(open&&event.button===0&&!(event.ctrlKey||event.metaKey||event.shiftKey||event.altKey)){event.preventDefault();openPaper(open.dataset.open);return;}const gl=event.target.closest('[data-guide-lang]');if(gl){const l=gl.dataset.guideLang;if(!['en','zh'].includes(l))return;const container=gl.closest('.detail-section');$$('[data-guide-lang]',container).forEach(b=>b.setAttribute('aria-pressed',b.dataset.guideLang===l));const dynamic=$('#active-guide',container);if(dynamic)dynamic.innerHTML=guideHTML(activePaper,l);syncGuideLanguage(container,l);return;}const topic=event.target.closest('[data-topic]');if(topic){state.topic=topic.dataset.topic;state.section='';state.page=1;fillSections();render();return;}const page=event.target.closest('[data-page]');if(page&&!page.disabled){state.page=Number(page.dataset.page);render();$('#results-title')?.focus({preventScroll:true});$('#library').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth'});}});
   $('#language-toggle')?.addEventListener('click',()=>{lang=lang==='en'?'zh':'en';storage.set('eo-language',lang);translateUI();if(catalog&&$('#paper-grid')){fillSections();render();if(activePaper&&$('#paper-dialog').open)$('#dialog-content').innerHTML=detail(activePaper);}else{syncGuideLanguage();}});
   $('#dialog-close')?.addEventListener('click',()=>$('#paper-dialog').close());$('#paper-dialog')?.addEventListener('close',()=>{if(dialogOpener?.isConnected)dialogOpener.focus({preventScroll:true});else $$('[data-open]').find(el=>el.dataset.open===activePaper?.id)?.focus({preventScroll:true});});$('#paper-dialog')?.addEventListener('click',event=>{if(event.target===$('#paper-dialog')){const box=event.target.getBoundingClientRect();if(event.clientX<box.left||event.clientX>box.right||event.clientY<box.top||event.clientY>box.bottom)event.target.close();}});
   $('#mobile-topics-toggle')?.addEventListener('click',event=>{const expanded=$('.sidebar').classList.toggle('expanded');event.currentTarget.setAttribute('aria-expanded',expanded);event.currentTarget.setAttribute('aria-label',t(expanded?'collapseTopics':'expandTopics'));});

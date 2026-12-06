@@ -1,0 +1,202 @@
+"""Import existing alphaXiv overviews and their existing Chinese versions.
+
+Network-only maintenance utility: pip install requests beautifulsoup4.
+Never requests generation of new overviews, signs in, or bypasses access checks.
+Downloads are cached outside the repository; normal builds remain offline.
+"""
+from __future__ import annotations
+
+import argparse
+from concurrent.futures import ThreadPoolExecutor, as_completed
+from datetime import datetime, timezone
+from difflib import SequenceMatcher
+import json
+from pathlib import Path
+import re
+import threading
+import time
+from urllib.parse import urlparse
+
+from guide_content import content_hash, plain_text, sanitize_html
+
+ROOT = Path(__file__).resolve().parents[1]
+LOCK = threading.Lock()
+NEXT_REQUEST = 0.0
+ACCESS_RESTRICTED = threading.Event()
+
+
+def extract_overview(source, identifier, language, url):
+    from bs4 import BeautifulSoup
+    soup = BeautifulSoup(source, "html.parser")
+    canonical = soup.select_one('link[rel="canonical"]')
+    canonical_path = urlparse(canonical.get("href", "")).path if canonical else ""
+    if not canonical_path.endswith("/abs/" + identifier):
+        raise ValueError("Paper identity mismatch in canonical URL")
+    citation_id = soup.select_one('meta[name="citation_arxiv_id"]')
+    if citation_id and citation_id.get("content", "").removesuffix("v1") != identifier:
+        if re.sub(r"v\d+$", "", citation_id.get("content", "")) != re.sub(r"v\d+$", "", identifier):
+            raise ValueError("Paper identity mismatch in citation metadata")
+    section = soup.select_one("#overview")
+    body = section.select_one(".markdown-content.blog-post") if section else None
+    if not body:
+        absent = bool(section and any(text in section.get_text(" ", strip=True) for text in ("No overview yet", "暂无概述", "尚无概述", "还没有概述")))
+        return {"status": "missing" if absent else "unavailable", "confirmedAbsent": absent, "url": url, "reason": "No overview yet" if absent else "Overview state could not be confirmed from the public page"}
+    for el in body.select("script,style,svg,.katex-html,[data-heading-control]"):
+        el.decompose()
+    for button in body.find_all("button"):
+        if button.find("sup"):
+            button.unwrap()
+        else:
+            button.decompose()
+    html = sanitize_html(body.decode_contents(), url)
+    text = plain_text(html)
+    signature = lambda value: re.sub(r"\s+", "", value)
+    if signature(body.get_text()) != signature(text):
+        raise ValueError("Overview text changed during safe HTML conversion")
+    if len(text) < 200:
+        raise ValueError("Overview body is unexpectedly short")
+    if language == "zh" and sum("\u4e00" <= c <= "\u9fff" for c in text) < 40:
+        return {"status": "missing-translation", "url": url, "reason": "Chinese route has no Chinese overview"}
+    paragraphs = (plain_text(sanitize_html(str(paragraph), url)) for paragraph in body.find_all("p"))
+    excerpt = next((value for value in paragraphs if len(value) > 30), text[:600])
+    return {"status": "available", "url": url, "html": html, "summary": excerpt, "sha256": content_hash(html), "textSha256": content_hash(text), "sourceTextSha256": content_hash(signature(body.get_text())), "characters": len(text), "headings": len(body.find_all(["h2", "h3", "h4"])), "title": soup.title.get_text(strip=True) if soup.title else ""}
+
+
+def fetch(identifier, language, args):
+    import requests
+    global NEXT_REQUEST
+    cache = args.cache / (identifier.replace("/", "-") + "." + language + ".json")
+    if cache.exists() and not args.recheck:
+        data = json.loads(cache.read_text(encoding="utf-8"))
+        if data.get("status") in ("available", "missing-translation") or data.get("status") == "missing" and data.get("confirmedAbsent"):
+            return data
+    url = "https://www.alphaxiv.org/" + ("zh/" if language == "zh" else "") + "abs/" + identifier
+    if ACCESS_RESTRICTED.is_set():
+        return {"status": "unavailable", "url": url, "reason": "Requests stopped after an access or rate restriction"}
+    session = requests.Session()
+    if args.proxy:
+        session.proxies.update({"http": args.proxy, "https": args.proxy})
+    with LOCK:
+        delay = max(0, NEXT_REQUEST - time.monotonic())
+        NEXT_REQUEST = max(NEXT_REQUEST, time.monotonic()) + args.interval
+    if delay:
+        time.sleep(delay)
+    try:
+        if ACCESS_RESTRICTED.is_set():
+            return {"status": "unavailable", "url": url, "reason": "Requests stopped after an access or rate restriction"}
+        response = session.get(url, timeout=45)
+        if response.status_code in (401, 403, 429):
+            ACCESS_RESTRICTED.set()
+            data = {"status": "unavailable", "url": url, "httpStatus": response.status_code, "reason": "Access or rate restriction; not bypassed"}
+        elif response.status_code == 404:
+            data = {"status": "not-found", "url": url, "httpStatus": 404}
+        else:
+            response.raise_for_status()
+            data = extract_overview(response.text, identifier, language, url)
+            data["httpStatus"] = response.status_code
+    except (requests.RequestException, ValueError) as error:
+        data = {"status": "unavailable", "url": url, "reason": str(error)[:240]}
+    data.update(checkedAt=datetime.now(timezone.utc).isoformat(timespec="seconds"), identifier=identifier, language=language)
+    cache.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    return data
+
+
+def run(args):
+    args.cache.mkdir(parents=True, exist_ok=True)
+    metadata = json.loads((ROOT / "data/paper-metadata.json").read_text(encoding="utf-8"))["papers"]
+    matches_path = ROOT / "data/alphaxiv-matches.json"
+    matches = json.loads(matches_path.read_text(encoding="utf-8")) if matches_path.exists() else {}
+    jobs = [(pid, paper.get("arxiv") or matches.get(pid, {}).get("arxiv")) for pid, paper in metadata.items()]
+    if args.apply and (args.ids or args.limit < sum(bool(identifier) for _, identifier in jobs)):
+        raise ValueError("Use a complete run with --apply so the public audit covers the full library")
+    if args.ids:
+        jobs = [(pid, arxiv) for pid, arxiv in jobs if pid in args.ids.split(",")]
+    jobs = [(pid, arxiv) for pid, arxiv in jobs if arxiv][:args.limit]
+    results = {}
+
+    def retrieve(item):
+        pid, identifier = item
+        en = fetch(identifier, "en", args)
+        if en["status"] == "available":
+            title = en.get("title", "").removesuffix(" | alphaXiv")
+            clean = lambda text: re.sub(r"[^a-z0-9]", "", text.lower())
+            candidates = [metadata[pid]["title"], *metadata[pid].get("aliases", [])]
+            if max(SequenceMatcher(None, clean(title), clean(candidate)).ratio() for candidate in candidates) < 0.55:
+                en = {**en, "status": "identity-review", "reason": "Paper title requires manual verification"}
+        zh = fetch(identifier, "zh", args) if en["status"] == "available" else {"status": "not-checked", "reason": "English overview unavailable"}
+        return pid, {"arxiv": identifier, "en": en, "zh": zh}
+
+    with ThreadPoolExecutor(max_workers=args.workers) as pool:
+        futures = [pool.submit(retrieve, item) for item in jobs]
+        for future in as_completed(futures):
+            pid, result = future.result()
+            results[pid] = result
+            print(json.dumps({"checked": len(results), "total": len(jobs), "id": pid, "en": result["en"]["status"], "zh": result["zh"]["status"]}), flush=True)
+            progress = args.cache.parent / "progress.json"
+            temporary = progress.with_suffix(".tmp")
+            temporary.write_text(json.dumps({k: {"arxiv": v["arxiv"], **{lang: {key: value for key, value in v[lang].items() if key not in ("html", "summary")} for lang in ("en", "zh")}} for k, v in results.items()}, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+            temporary.replace(progress)
+    report = {"checkedAt": datetime.now(timezone.utc).isoformat(timespec="seconds"), "papers": {k: {"arxiv": v["arxiv"], **{lang: {key: value for key, value in v[lang].items() if key not in ("html", "summary")} for lang in ("en", "zh")}} for k, v in sorted(results.items())}}
+    (args.cache.parent / "audit.json").write_text(json.dumps(report, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    if args.apply:
+        install(report, args.cache, metadata, matches)
+    print(json.dumps({"complete": True, "checked": len(results), "bilingual": sum(v["en"]["status"] == v["zh"]["status"] == "available" for v in results.values()), "cache": str(args.cache)}), flush=True)
+
+
+def install(report, cache, metadata, matches):
+    pending = [pid for pid, row in report["papers"].items() if row["en"]["status"] == "available" and row["zh"]["status"] != "available"]
+    if pending:
+        raise ValueError("Existing English overviews need a complete Chinese translation before import: " + ", ".join(pending))
+    count = 0
+    for pid, row in report["papers"].items():
+        if row["en"]["status"] != "available":
+            continue
+        source = {"name": "alphaXiv", "arxiv": row["arxiv"], "languages": {}}
+        guide = {"id": pid, "basis": "alphaxiv-overview", "source": source}
+        for language in ("en", "zh"):
+            data = json.loads((cache / (row["arxiv"] + "." + language + ".json")).read_text(encoding="utf-8"))
+            # mspace is an empty MathML element, not an HTML void element.
+            body = re.sub(r'(<mspace\b[^>]*>)(?!</mspace>)', r'\1</mspace>', data["html"])
+            body = sanitize_html(body, data["url"])
+            terms = {}
+            if language == "zh":
+                en = guide["en"]["html"]
+                if re.search(r"\bagents?\b", en, re.I):
+                    terms["智能体"] = "Agent"
+                if re.search(r"\btransformers?\b", en, re.I):
+                    terms.update({"变换器": "Transformer", "变压器": "Transformer"})
+                for original, replacement in terms.items():
+                    body = body.replace(original, replacement)
+            guide[language] = {"summary": data["summary"], "html": body}
+            if not guide[language]["summary"].strip():
+                from bs4 import BeautifulSoup
+                paragraphs = (plain_text(str(p)) for p in BeautifulSoup(body, "html.parser").find_all("p"))
+                guide[language]["summary"] = next((value for value in paragraphs if len(value) > 30), plain_text(body)[:600])
+            for original, replacement in terms.items():
+                guide[language]["summary"] = guide[language]["summary"].replace(original, replacement)
+            source["languages"][language] = {"url": data["url"], "checkedAt": data["checkedAt"], "sha256": content_hash(body), "originalSha256": data["sha256"], "kind": "alphaxiv", "terminology": terms}
+        path = ROOT / "data/guides" / (pid + ".json")
+        path.write_text(json.dumps(guide, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+        count += 1
+    statuses = {}
+    for pid, paper in metadata.items():
+        if pid in report["papers"]:
+            statuses[pid] = report["papers"][pid]
+        else:
+            statuses[pid] = {"status": "unmatched", "checkedAt": matches.get(pid, {}).get("checkedAt"), "reason": "No verified alphaXiv identifier; original sourced guide retained"}
+    audit = {"checkedAt": report["checkedAt"], "imported": count, "papers": statuses}
+    (ROOT / "data/alphaxiv-status.json").write_text(json.dumps(audit, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    print(json.dumps({"imported": count, "existingGuidesRetained": len(metadata) - count}), flush=True)
+
+
+if __name__ == "__main__":
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--cache", type=Path, default=ROOT.parent / "alphaxiv-import/cache")
+    parser.add_argument("--proxy", default="")
+    parser.add_argument("--workers", type=int, default=3)
+    parser.add_argument("--interval", type=float, default=0.5)
+    parser.add_argument("--limit", type=int, default=10000)
+    parser.add_argument("--ids", default="")
+    parser.add_argument("--recheck", action="store_true")
+    parser.add_argument("--apply", action="store_true", help="Write verified bilingual overviews and the audit after all checks finish")
+    run(parser.parse_args())

@@ -10,7 +10,7 @@ uses the existing Markdown topics as its editorial source of truth.
 - `data/topics.json`: English and Chinese display names for the topic files.
 - `data/paper-metadata.json`: stable paper IDs, author metadata, sourced
   abstracts or original briefs, provenance, and verified alphaXiv links.
-- `data/guides/<paper-id>.json`: independent English and Chinese AI reading notes.
+- `data/guides/<paper-id>.json`: complete alphaXiv overviews and Chinese versions when available; sourced original notes for papers without an overview.
 - `data/highlights.json`: the latest repository update, its complete added-paper ID
   snapshot, and up to eight representative papers with short source-grounded reasons.
 - `site/`: accessible, responsive HTML, CSS, JavaScript, and local SVG artwork.
@@ -107,14 +107,32 @@ pages after removing a paper; GitHub Actions always builds in a clean checkout.
 - Other entries use an original research brief with a first-party or publisher
   source. Complete publisher abstracts used during research are not included
   unless a reusable source is established.
-- English and Chinese AI notes are independently written from the stated
-  abstract, paper, or author project material. They are not alphaXiv summaries.
-  Each detail page identifies its source; project-based notes retain that basis.
-- alphaXiv is linked as an external reading destination. Its long AI overviews
-  are not mirrored in this repository.
+- Existing alphaXiv AI Overviews are imported in full, with their existing
+  Chinese versions when available. Each imported guide is attributed to alphaXiv
+  and links to the matching source-language overview. The source URL, verification
+  timestamp, original checksum, and published checksum are recorded per language.
+  Technical terms such as Agent and Transformer are retained in Chinese text.
+- When alphaXiv has no existing overview, retain the original notes based on the
+  stated abstract, paper, or author material. Never label an independent guide
+  as an alphaXiv original. An inaccessible page is not evidence of absence.
+- `data/alphaxiv-status.json` records the checked overview state for every paper;
+  `data/alphaxiv-matches.json` records verified identifiers for publisher-linked
+  entries without changing stable paper IDs or repository chronology.
+- Fetch existing overviews with `python scripts/import_alphaxiv.py --apply`
+  (`requests` and `beautifulsoup4` are needed only for this network utility).
+  Use `--proxy URL` when the local environment requires a proxy. The importer
+  uses a small concurrency limit and a request interval, caches outside the
+  repository, and does not request new overview generation. Check unresolved
+  states and translate any missing Chinese version before applying. Normal
+  builds remain offline and require only Python standard-library modules.
+- The catalog contains brief bilingual excerpts. Full overviews are loaded
+  per paper in the dialog; both complete languages are also rendered into each
+  static paper page. Headings, tables, figures, links, and native MathML are
+  preserved while scripts, event handlers, and source-site controls are removed.
 - The hero globe uses public-domain land geometry from
   [Natural Earth](https://www.naturalearthdata.com/about/terms-of-use/), projected
-  and styled into a local SVG. The site loads no remote images or fonts.
+  and styled on Canvas. Imported overviews can reference original alphaXiv
+  figures or videos; these load on demand. The site loads no external fonts.
 
 ## GitHub Pages
 

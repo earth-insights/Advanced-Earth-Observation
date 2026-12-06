@@ -25,6 +25,7 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
 import build_site  # noqa: E402
 import sync_catalog  # noqa: E402
+import guide_content  # noqa: E402
 
 
 class ParsedHTML(HTMLParser):
@@ -294,7 +295,7 @@ class RepositoryAndStaticSiteTests(unittest.TestCase):
             self.assertEqual(set(paper["topics"]), {m["topic"] for m in paper["memberships"]})
             self.assertTrue(set(paper["topics"]) <= declared)
 
-    def test_every_paper_has_sourced_metadata_and_six_guide_fields(self):
+    def test_every_paper_has_sourced_metadata_and_complete_bilingual_guide(self):
         today = datetime.now(timezone.utc).date()
         for paper in self.catalog["papers"]:
             with self.subTest(paper=paper["id"]):
@@ -311,11 +312,18 @@ class RepositoryAndStaticSiteTests(unittest.TestCase):
                     self.assertEqual(urlparse(paper["alphaXivUrl"]).hostname, "www.alphaxiv.org")
                 guide = paper["guide"]
                 self.assertEqual(guide["id"], paper["id"])
-                self.assertIn(guide["basis"], ("abstract", "paper", "project-description"))
+                self.assertIn(guide["basis"], ("abstract", "paper", "project-description", "alphaxiv-overview"))
                 for language in ("en", "zh"):
-                    for field in ("question", "method", "contribution"):
-                        self.assertIsInstance(guide[language][field], str)
-                        self.assertTrue(guide[language][field].strip())
+                    if guide_content.is_imported(guide):
+                        self.assertGreater(len(guide_content.plain_text(guide[language]["html"])), 100)
+                        source = guide["source"]["languages"][language]
+                        self.assertEqual(source["sha256"], guide_content.content_hash(guide[language]["html"]))
+                        self.assertEqual(urlparse(source["url"]).hostname, "www.alphaxiv.org")
+                        self.assertTrue(source["checkedAt"])
+                    else:
+                        for field in ("question", "method", "contribution"):
+                            self.assertIsInstance(guide[language][field], str)
+                            self.assertTrue(guide[language][field].strip())
                 if paper.get("published"):
                     self.assertRegex(paper["published"], r"^\d{4}-\d{2}-\d{2}")
                     self.assertLessEqual(date.fromisoformat(paper["published"][:10]), today)
@@ -354,6 +362,30 @@ class RepositoryAndStaticSiteTests(unittest.TestCase):
         self.assertEqual(published_catalog["entryCount"], self.catalog["entryCount"])
         self.assertEqual({p["id"] for p in published_catalog["papers"]}, expected)
         self.assertTrue((self.output / ".nojekyll").is_file())
+
+    def test_original_overviews_are_complete_but_loaded_per_paper(self):
+        emitted = json.loads((self.output / "data/catalog.json").read_text(encoding="utf-8"))
+        originals = {p["id"]: p["guide"] for p in self.catalog["papers"]}
+        for paper in emitted["papers"]:
+            guide = originals[paper["id"]]
+            if not guide_content.is_imported(guide):
+                continue
+            with self.subTest(paper=paper["id"]):
+                self.assertNotIn("html", paper["guide"]["en"])
+                self.assertNotIn("html", paper["guide"]["zh"])
+                full = json.loads((self.output / paper["guideUrl"]).read_text(encoding="utf-8"))
+                self.assertEqual(full, guide)
+                rendered = (self.output / "papers" / paper["id"] / "index.html").read_text(encoding="utf-8")
+                self.assertIn('data-guide-origin="alphaxiv"', rendered)
+                for language in ("en", "zh"):
+                    self.assertIn(guide_content.sanitize_html(guide[language]["html"], guide["source"]["languages"][language]["url"]), rendered)
+        status_path = ROOT / "data/alphaxiv-status.json"
+        if status_path.exists():
+            audit = json.loads(status_path.read_text(encoding="utf-8"))
+            self.assertEqual(set(audit["papers"]), set(originals))
+            available = {pid for pid, row in audit["papers"].items() if row.get("en", {}).get("status") == row.get("zh", {}).get("status") == "available"}
+            self.assertEqual(available, {pid for pid, guide in originals.items() if guide_content.is_imported(guide)})
+            self.assertEqual(audit["imported"], len(available))
 
     def test_all_static_navigation_and_asset_links_resolve(self):
         base_path = urlparse(build_site.BASE_URL).path
