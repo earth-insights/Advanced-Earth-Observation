@@ -3,6 +3,7 @@
 ## Weather and Climate Foundation Models
 
 - ClimaX: A foundation model for weather and climate. ICML'2023. [[Paper](https://www.alphaxiv.org/abs/2301.10343) | [Code](https://github.com/microsoft/ClimaX)]
+- WeatherGFM: Learning a Weather Generalist Foundation Model via In-context Learning. ICLR'2025. [[Paper](https://www.alphaxiv.org/abs/2411.05420) | [Code](https://github.com/xiangyu-mm/WeatherGFM)]
 
 ## Spatiotemporal Forecasting
 

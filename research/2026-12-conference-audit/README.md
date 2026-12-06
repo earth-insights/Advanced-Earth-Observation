@@ -15,6 +15,14 @@ It supplements the original library rather than replacing its editorial scope.
   are discovery evidence; the reference text is not independently verified
   unless a later review explicitly records that check.
 - `source-errors.json`: provider restrictions and failed discovery attempts.
+- `arxiv-search.json`: exact abstract-aware arXiv queries, returned metadata
+  pages, result totals and resumable `nextStart` offsets. These are candidate
+  discoveries, not accepted conference papers or completed relevance reviews.
+- `aaai-issues.json`: browser-discovered official issue entrances and individual
+  issue-scan evidence. Entrance discovery alone does not constitute title coverage.
+- `guide-batch-02-ui.json`: accepted normal-UI overview requests and rendered
+  Chinese-body checks for newly discovered papers, separate from the original
+  506-paper retry baseline.
 
 The title index is deliberately broad. Medical cross-view papers, optimization
 overhead, ordinary camera restoration and unrelated uses of "maps" can appear
@@ -29,6 +37,7 @@ Public discovery utilities keep raw responses only in memory:
 ```sh
 python scripts/discover_conference_papers.py --sources cvpr-2025,icml-2025 --limit 2
 python scripts/expand_citation_frontier.py --seed <candidate-id> --openalex-id <verified-work-id>
+python scripts/discover_arxiv_frontier.py --start 75 --max-results 75
 ```
 
 Both utilities accept `--proxy`. The citation utility checks exact normalized

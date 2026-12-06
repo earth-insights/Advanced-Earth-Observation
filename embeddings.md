@@ -13,6 +13,7 @@ Reusable satellite embeddings, aligned multimodal representations, and studies o
 
 ## Aligned and Multimodal Embeddings
 
+- DUNIA: Pixel-Sized Embeddings via Cross-Modal Alignment for Earth Observation Applications. ICML'2025. [[Paper](https://www.alphaxiv.org/abs/2502.17066) | [Code](https://github.com/AI4Forest/DUNIA)]
 - VLM2GeoVec: Toward Universal Multimodal Embeddings for Remote Sensing. arXiv'2025. [[Paper](https://www.alphaxiv.org/abs/2512.11490)]
 - Geo-Embed: Towards Unified Multimodal Embeddings for Urban Understanding. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2608.03826)]
 - Towards Consistent Geospatial Representations: Aligning One Encoder to Many Foundation Models. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2610.28313)]
@@ -24,3 +25,8 @@ Reusable satellite embeddings, aligned multimodal representations, and studies o
 - When local gains fail to transfer: Frozen Earth-observation embeddings across wildfires. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2609.34602)]
 - Decomposing Earth Embeddings with Sparse Autoencoders. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2611.11398) | [Project](https://github.com/EarthyScience/geosae)]
 - How, Not What: Attributing Downstream Predictions to Named Concepts in Geospatial Foundation Model Embeddings. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2612.03331)]
+
+## Geographic Location and Geometry Encoders
+
+- Poly2Vec: Polymorphic Fourier-Based Encoding of Geospatial Objects for GeoAI Applications. ICML'2025. [[Paper](https://www.alphaxiv.org/abs/2408.14806) | [Code](https://github.com/USC-InfoLab/poly2vec)]
+- Geographic Location Encoding with Spherical Harmonics and Sinusoidal Representation Networks. ICLR'2024. [[Paper](https://www.alphaxiv.org/abs/2310.06743)]

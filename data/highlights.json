@@ -1,43 +1,62 @@
 {
   "updatedAt": "2026-12-06",
-  "batch": "conference-backfill-2022-2026-first-batch",
+  "batch": "conference-backfill-2022-2026-geospatial-and-earth-systems",
   "addedPaperIds": [
-    "arxiv-2204.00097",
-    "arxiv-2412.06781",
-    "arxiv-2301.10343",
-    "arxiv-2207.05833"
+    "arxiv-2502.17066",
+    "arxiv-2408.14806",
+    "arxiv-2310.06213",
+    "arxiv-2310.06743",
+    "arxiv-2411.05420",
+    "arxiv-2402.02680",
+    "arxiv-2505.13731"
   ],
   "papers": [
     {
-      "id": "arxiv-2204.00097",
-      "label": "Cross-view localization",
+      "id": "arxiv-2502.17066",
+      "label": "Pixel-level cross-modal learning",
       "reason": {
-        "en": "Connects Transformer representations and attention-guided image selection for satellite–ground matching.",
-        "zh": "将 Transformer 表征与 attention 引导的图像选择用于卫星—地面跨视角匹配。"
+        "en": "Aligns pixel-sized satellite representations with full-waveform LiDAR for zero-shot environmental monitoring.",
+        "zh": "将像素级卫星表征与 full-waveform LiDAR 对齐，用于 zero-shot 环境监测。"
       }
     },
     {
-      "id": "arxiv-2412.06781",
-      "label": "Probabilistic geolocation",
+      "id": "arxiv-2408.14806",
+      "label": "Geospatial geometry encoding",
       "reason": {
-        "en": "Treats image geolocation as a distribution on Earth using diffusion and Riemannian flow matching.",
-        "zh": "以 diffusion 和 Riemannian flow matching 建模地球表面的位置分布与视觉定位不确定性。"
+        "en": "Uses Fourier magnitude and phase to encode points, polylines, and polygons in a shared representation.",
+        "zh": "用 Fourier 幅度与相位统一编码点、折线与多边形。"
       }
     },
     {
-      "id": "arxiv-2301.10343",
-      "label": "Weather foundation model",
+      "id": "arxiv-2310.06213",
+      "label": "Geographic knowledge in LLMs",
       "reason": {
-        "en": "Pretrains a flexible Transformer on heterogeneous climate data and adapts it across weather and climate tasks.",
-        "zh": "在异构气候数据上预训练灵活的 Transformer，并迁移到多种天气与气候任务。"
+        "en": "Combines LLM knowledge and OpenStreetMap context for geospatial prediction with limited local labels.",
+        "zh": "结合 LLM 知识与 OpenStreetMap 上下文，在本地标签有限时开展地理空间预测。"
       }
     },
     {
-      "id": "arxiv-2207.05833",
-      "label": "Earth system forecasting",
+      "id": "arxiv-2411.05420",
+      "label": "Generalist weather modeling",
       "reason": {
-        "en": "Uses Cuboid Attention and global vectors to model Earth-system dynamics across space and time.",
-        "zh": "通过 Cuboid Attention 与 global vectors 建模地球系统的时空动态。"
+        "en": "Unifies weather tasks and modalities through visual prompts and in-context learning.",
+        "zh": "通过 visual prompts 与 in-context learning 统一多种天气任务和模态。"
+      }
+    },
+    {
+      "id": "arxiv-2402.02680",
+      "label": "Evaluating geographic bias",
+      "reason": {
+        "en": "Measures spatial prediction errors and geographic biases in large language models.",
+        "zh": "评估大型语言模型在空间预测中的误差与地理偏差。"
+      }
+    },
+    {
+      "id": "arxiv-2505.13731",
+      "label": "Distance-aware visual geolocation",
+      "reason": {
+        "en": "Uses multimodal candidate interactions and relative-distance ranking for worldwide image geolocation.",
+        "zh": "用多模态候选交互与相对距离排序，完成全球图像地理定位。"
       }
     }
   ]

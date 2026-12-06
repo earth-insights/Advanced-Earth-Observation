@@ -14592,6 +14592,225 @@
       "verifiedAt": "2026-12-06",
       "alphaXivUrl": "https://www.alphaxiv.org/abs/2207.05833",
       "alphaXivVerifiedAt": "2026-12-06"
+    },
+    "arxiv-2502.17066": {
+      "title": "DUNIA: Pixel-Sized Embeddings via Cross-Modal Alignment for Earth Observation Applications",
+      "arxiv": "2502.17066",
+      "arxivVersion": 2,
+      "year": 2025,
+      "venue": "ICML",
+      "authors": [
+        "Ibrahim Fayad",
+        "Max Zimmer",
+        "Martin Schwartz",
+        "Fabian Gieseke",
+        "Philippe Ciais",
+        "Gabriel Belouze",
+        "Sarah Brood",
+        "Aurélien De Truchis",
+        "Alexandre D’Aspremont"
+      ],
+      "published": "2025-02-24T11:28:00Z",
+      "publicationDate": "2025",
+      "doi": "",
+      "abstract": "Significant efforts have been directed towards adapting self-supervised multimodal learning for Earth observation applications. However, most current methods produce coarse patch-sized embeddings, limiting their effectiveness and integration with other modalities like LiDAR. To close this gap, we present DUNIA, an approach to learn pixel-sized embeddings through cross-modal alignment between images and full-waveform LiDAR data. As the model is trained in a contrastive manner, the embeddings can be directly leveraged in the context of a variety of environmental monitoring tasks in a zero-shot setting. In our experiments, we demonstrate the effectiveness of the embeddings for seven such tasks: canopy height mapping, fractional canopy cover, land cover mapping, tree species identification, plant area index, crop type classification, and per-pixel waveform-based vertical structure mapping. The results show that the embeddings, along with zero-shot classifiers, often outperform specialized supervised models, even in low-data regimes. In the fine-tuning setting, we show strong performances near or better than the state-of-the-art on five out of six tasks.",
+      "abstractSource": "arXiv metadata (CC0)",
+      "metadataSource": "https://arxiv.org/abs/2502.17066",
+      "venueSource": "https://proceedings.mlr.press/v267/fayad25a.html",
+      "identityUrls": [
+        "https://proceedings.mlr.press/v267/fayad25a.html",
+        "https://arxiv.org/abs/2502.17066",
+        "https://www.alphaxiv.org/abs/2502.17066"
+      ],
+      "verifiedAt": "2026-12-06",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2502.17066",
+      "alphaXivVerifiedAt": "2026-12-06",
+      "authorSource": "https://proceedings.mlr.press/v267/fayad25a.html"
+    },
+    "arxiv-2408.14806": {
+      "title": "Poly2Vec: Polymorphic Fourier-Based Encoding of Geospatial Objects for GeoAI Applications",
+      "arxiv": "2408.14806",
+      "arxivVersion": 2,
+      "year": 2025,
+      "venue": "ICML",
+      "authors": [
+        "Maria Despoina Siampou",
+        "Jialiang Li",
+        "John Krumm",
+        "Cyrus Shahabi",
+        "Hua Lu"
+      ],
+      "published": "2024-08-27T06:28:35Z",
+      "publicationDate": "2025",
+      "doi": "",
+      "abstract": "Encoding geospatial objects is fundamental for geospatial artificial intelligence (GeoAI) applications, which leverage machine learning (ML) models to analyze spatial information. Common approaches transform each object into known formats, like image and text, for compatibility with ML models. However, this process often discards crucial spatial information, such as the object's position relative to the entire space, reducing downstream task effectiveness. Alternative encoding methods that preserve some spatial properties are often devised for specific data objects (e.g., point encoders), making them unsuitable for tasks that involve different data types (i.e., points, polylines, and polygons). To this end, we propose Poly2Vec, a polymorphic Fourier-based encoding approach that unifies the representation of geospatial objects, while preserving the essential spatial properties. Poly2Vec incorporates a learned fusion module that adaptively integrates the magnitude and phase of the Fourier transform for different tasks and geometries. We evaluate Poly2Vec on five diverse tasks, organized into two categories. The first empirically demonstrates that Poly2Vec consistently outperforms object-specific baselines in preserving three key spatial relationships: topology, direction, and distance. The second shows that integrating Poly2Vec into a state-of-the-art GeoAI workflow improves the performance in two popular tasks: population prediction and land use inference.",
+      "abstractSource": "arXiv metadata (CC0)",
+      "metadataSource": "https://arxiv.org/abs/2408.14806",
+      "venueSource": "https://proceedings.mlr.press/v267/siampou25a.html",
+      "identityUrls": [
+        "https://proceedings.mlr.press/v267/siampou25a.html",
+        "https://arxiv.org/abs/2408.14806",
+        "https://www.alphaxiv.org/abs/2408.14806"
+      ],
+      "verifiedAt": "2026-12-06",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2408.14806",
+      "alphaXivVerifiedAt": "2026-12-06",
+      "authorSource": "https://proceedings.mlr.press/v267/siampou25a.html"
+    },
+    "arxiv-2310.06213": {
+      "title": "GeoLLM: Extracting Geospatial Knowledge from Large Language Models",
+      "arxiv": "2310.06213",
+      "arxivVersion": 2,
+      "year": 2024,
+      "venue": "ICLR",
+      "authors": [
+        "Rohin Manvi",
+        "Samar Khanna",
+        "Gengchen Mai",
+        "Marshall Burke",
+        "David Lobell",
+        "Stefano Ermon"
+      ],
+      "published": "2023-10-10T00:03:23Z",
+      "publicationDate": "2024",
+      "doi": "",
+      "abstract": "The application of machine learning (ML) in a range of geospatial tasks is increasingly common but often relies on globally available covariates such as satellite imagery that can either be expensive or lack predictive power. Here we explore the question of whether the vast amounts of knowledge found in Internet language corpora, now compressed within large language models (LLMs), can be leveraged for geospatial prediction tasks. We first demonstrate that LLMs embed remarkable spatial information about locations, but naively querying LLMs using geographic coordinates alone is ineffective in predicting key indicators like population density. We then present GeoLLM, a novel method that can effectively extract geospatial knowledge from LLMs with auxiliary map data from OpenStreetMap. We demonstrate the utility of our approach across multiple tasks of central interest to the international community, including the measurement of population density and economic livelihoods. Across these tasks, our method demonstrates a 70% improvement in performance (measured using Pearson's $r^2$) relative to baselines that use nearest neighbors or use information directly from the prompt, and performance equal to or exceeding satellite-based benchmarks in the literature. With GeoLLM, we observe that GPT-3.5 outperforms Llama 2 and RoBERTa by 19% and 51% respectively, suggesting that the performance of our method scales well with the size of the model and its pretraining dataset. Our experiments reveal that LLMs are remarkably sample-efficient, rich in geospatial information, and robust across the globe. Crucially, GeoLLM shows promise in mitigating the limitations of existing geospatial covariates and complementing them well. Code is available on the project website: https://rohinmanvi.github.io/GeoLLM",
+      "abstractSource": "arXiv metadata (CC0)",
+      "metadataSource": "https://arxiv.org/abs/2310.06213",
+      "venueSource": "https://iclr.cc/virtual/2024/poster/18551",
+      "identityUrls": [
+        "https://iclr.cc/virtual/2024/poster/18551",
+        "https://arxiv.org/abs/2310.06213",
+        "https://www.alphaxiv.org/abs/2310.06213"
+      ],
+      "verifiedAt": "2026-12-06",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2310.06213",
+      "alphaXivVerifiedAt": "2026-12-06"
+    },
+    "arxiv-2310.06743": {
+      "title": "Geographic Location Encoding with Spherical Harmonics and Sinusoidal Representation Networks",
+      "arxiv": "2310.06743",
+      "arxivVersion": 2,
+      "year": 2024,
+      "venue": "ICLR",
+      "authors": [
+        "Marc Rußwurm",
+        "Konstantin Klemmer",
+        "Esther Rolf",
+        "Robin Zbinden",
+        "Devis Tuia"
+      ],
+      "published": "2023-10-10T16:12:17Z",
+      "publicationDate": "2024",
+      "doi": "",
+      "abstract": "Learning representations of geographical space is vital for any machine learning model that integrates geolocated data, spanning application domains such as remote sensing, ecology, or epidemiology. Recent work embeds coordinates using sine and cosine projections based on Double Fourier Sphere (DFS) features. These embeddings assume a rectangular data domain even on global data, which can lead to artifacts, especially at the poles. At the same time, little attention has been paid to the exact design of the neural network architectures with which these functional embeddings are combined. This work proposes a novel location encoder for globally distributed geographic data that combines spherical harmonic basis functions, natively defined on spherical surfaces, with sinusoidal representation networks (SirenNets) that can be interpreted as learned Double Fourier Sphere embedding. We systematically evaluate positional embeddings and neural network architectures across various benchmarks and synthetic evaluation datasets. In contrast to previous approaches that require the combination of both positional encoding and neural networks to learn meaningful representations, we show that both spherical harmonics and sinusoidal representation networks are competitive on their own but set state-of-the-art performances across tasks when combined. The model code and experiments are available at https://github.com/marccoru/locationencoder.",
+      "abstractSource": "arXiv metadata (CC0)",
+      "metadataSource": "https://arxiv.org/abs/2310.06743",
+      "venueSource": "https://iclr.cc/virtual/2024/poster/18690",
+      "identityUrls": [
+        "https://iclr.cc/virtual/2024/poster/18690",
+        "https://arxiv.org/abs/2310.06743",
+        "https://www.alphaxiv.org/abs/2310.06743"
+      ],
+      "verifiedAt": "2026-12-06",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2310.06743",
+      "alphaXivVerifiedAt": "2026-12-06"
+    },
+    "arxiv-2411.05420": {
+      "title": "WeatherGFM: Learning a Weather Generalist Foundation Model via In-context Learning",
+      "arxiv": "2411.05420",
+      "arxivVersion": 2,
+      "year": 2025,
+      "venue": "ICLR",
+      "authors": [
+        "Xiangyu Zhao",
+        "Zhiwang Zhou",
+        "Wenlong Zhang",
+        "Yihao Liu",
+        "Xiangyu Chen",
+        "Junchao Gong",
+        "Hao Chen",
+        "Ben Fei",
+        "Shiqi Chen",
+        "Wanli Ouyang",
+        "Xiao-Ming Wu",
+        "Lei Bai"
+      ],
+      "published": "2024-11-08T09:14:19Z",
+      "publicationDate": "2025",
+      "doi": "",
+      "abstract": "The Earth's weather system encompasses intricate weather data modalities and diverse weather understanding tasks, which hold significant value to human life. Existing data-driven models focus on single weather understanding tasks (e.g., weather forecasting). Although these models have achieved promising results, they fail to tackle various complex tasks within a single and unified model. Moreover, the paradigm that relies on limited real observations for a single scenario hinders the model's performance upper bound. In response to these limitations, we draw inspiration from the in-context learning paradigm employed in state-of-the-art visual foundation models and large language models. In this paper, we introduce the first generalist weather foundation model (WeatherGFM), designed to address a wide spectrum of weather understanding tasks in a unified manner. More specifically, we initially unify the representation and definition of the diverse weather understanding tasks. Subsequently, we devised weather prompt formats to manage different weather data modalities, namely single, multiple, and temporal modalities. Finally, we adopt a visual prompting question-answering paradigm for the training of unified weather understanding tasks. Extensive experiments indicate that our WeatherGFM can effectively handle up to ten weather understanding tasks, including weather forecasting, super-resolution, weather image translation, and post-processing. Our method also showcases generalization ability on unseen tasks.",
+      "abstractSource": "arXiv metadata (CC0)",
+      "metadataSource": "https://arxiv.org/abs/2411.05420",
+      "venueSource": "https://iclr.cc/virtual/2025/poster/28660",
+      "identityUrls": [
+        "https://iclr.cc/virtual/2025/poster/28660",
+        "https://arxiv.org/abs/2411.05420",
+        "https://www.alphaxiv.org/abs/2411.05420"
+      ],
+      "verifiedAt": "2026-12-06",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2411.05420",
+      "alphaXivVerifiedAt": "2026-12-06"
+    },
+    "arxiv-2402.02680": {
+      "title": "Large Language Models are Geographically Biased",
+      "arxiv": "2402.02680",
+      "arxivVersion": 2,
+      "year": 2024,
+      "venue": "ICML",
+      "authors": [
+        "Rohin Manvi",
+        "Samar Khanna",
+        "Marshall Burke",
+        "David B. Lobell",
+        "Stefano Ermon"
+      ],
+      "published": "2024-02-05T02:32:09Z",
+      "publicationDate": "2024",
+      "doi": "",
+      "abstract": "Large Language Models (LLMs) inherently carry the biases contained in their training corpora, which can lead to the perpetuation of societal harm. As the impact of these foundation models grows, understanding and evaluating their biases becomes crucial to achieving fairness and accuracy. We propose to study what LLMs know about the world we live in through the lens of geography. This approach is particularly powerful as there is ground truth for the numerous aspects of human life that are meaningfully projected onto geographic space such as culture, race, language, politics, and religion. We show various problematic geographic biases, which we define as systemic errors in geospatial predictions. Initially, we demonstrate that LLMs are capable of making accurate zero-shot geospatial predictions in the form of ratings that show strong monotonic correlation with ground truth (Spearman's $ρ$ of up to 0.89). We then show that LLMs exhibit common biases across a range of objective and subjective topics. In particular, LLMs are clearly biased against locations with lower socioeconomic conditions (e.g. most of Africa) on a variety of sensitive subjective topics such as attractiveness, morality, and intelligence (Spearman's $ρ$ of up to 0.70). Finally, we introduce a bias score to quantify this and find that there is significant variation in the magnitude of bias across existing LLMs. Code is available on the project website: https://rohinmanvi.github.io/GeoLLM",
+      "abstractSource": "arXiv metadata (CC0)",
+      "metadataSource": "https://arxiv.org/abs/2402.02680",
+      "venueSource": "https://proceedings.mlr.press/v235/manvi24a.html",
+      "identityUrls": [
+        "https://proceedings.mlr.press/v235/manvi24a.html",
+        "https://arxiv.org/abs/2402.02680",
+        "https://www.alphaxiv.org/abs/2402.02680"
+      ],
+      "verifiedAt": "2026-12-06",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2402.02680",
+      "alphaXivVerifiedAt": "2026-12-06",
+      "authorSource": "https://proceedings.mlr.press/v235/manvi24a.html"
+    },
+    "arxiv-2505.13731": {
+      "title": "GeoRanker: Distance-Aware Ranking for Worldwide Image Geolocalization",
+      "arxiv": "2505.13731",
+      "arxivVersion": 4,
+      "year": 2025,
+      "venue": "NeurIPS",
+      "authors": [
+        "Pengyue Jia",
+        "Seongheon Park",
+        "Song Gao",
+        "Xiangyu Zhao",
+        "Sharon Li"
+      ],
+      "published": "2025-05-19T21:04:46Z",
+      "publicationDate": "2025",
+      "doi": "",
+      "abstract": "Worldwide image geolocalization-the task of predicting GPS coordinates from images taken anywhere on Earth-poses a fundamental challenge due to the vast diversity in visual content across regions. While recent approaches adopt a two-stage pipeline of retrieving candidates and selecting the best match, they typically rely on simplistic similarity heuristics and point-wise supervision, failing to model spatial relationships among candidates. In this paper, we propose GeoRanker, a distance-aware ranking framework that leverages large vision-language models to jointly encode query-candidate interactions and predict geographic proximity. In addition, we introduce a multi-order distance loss that ranks both absolute and relative distances, enabling the model to reason over structured spatial relationships. To support this, we curate GeoRanking, the first dataset explicitly designed for geographic ranking tasks with multimodal candidate information. GeoRanker achieves state-of-the-art results on two well-established benchmarks (IM2GPS3K and YFCC4K), significantly outperforming current best methods.",
+      "abstractSource": "arXiv metadata (CC0)",
+      "metadataSource": "https://arxiv.org/abs/2505.13731",
+      "venueSource": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/19b30d80dbb996efe36fd51a702800b7-Abstract-Conference.html",
+      "identityUrls": [
+        "https://proceedings.neurips.cc/paper_files/paper/2025/hash/19b30d80dbb996efe36fd51a702800b7-Abstract-Conference.html",
+        "https://arxiv.org/abs/2505.13731",
+        "https://www.alphaxiv.org/abs/2505.13731"
+      ],
+      "verifiedAt": "2026-12-06",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2505.13731",
+      "alphaXivVerifiedAt": "2026-12-06",
+      "authorSource": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/19b30d80dbb996efe36fd51a702800b7-Abstract-Conference.html"
     }
   }
 }

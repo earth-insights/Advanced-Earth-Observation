@@ -74,3 +74,8 @@
 - GeoArbiter: Verifiability-Guided Grounding for Remote-Sensing Multimodal LLMs. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2608.00877)]
 - LongEarth-R1: Benchmarking and Aligning Vision-Language Models for Long-Horizon Earth Observation Reasoning. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2608.13344)]
 - ReDiS: Reasoning-Diagnosis Self-Evolution for Multimodal Reasoning in Remote Sensing. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2610.18388)]
+
+## Geographic Knowledge and Spatial Reasoning
+
+- GeoLLM: Extracting Geospatial Knowledge from Large Language Models. ICLR'2024. [[Paper](https://www.alphaxiv.org/abs/2310.06213)]
+- Large Language Models are Geographically Biased. ICML'2024. [[Paper](https://www.alphaxiv.org/abs/2402.02680)]

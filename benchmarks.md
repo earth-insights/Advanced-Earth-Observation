@@ -49,3 +49,7 @@ Related model-specific evaluations are also listed under [vision-language models
 - OVEarth-Bench: Evaluating Category Breadth and Query Diversity for Open-Vocabulary Earth Observation. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2607.27278) | [Project](https://earth-insights.github.io/OVEarth-bench/)]
 - SciOVS: Benchmarking Open-Vocabulary Segmentation for Scientific Applications in Earth Observation. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2612.03538)]
 - PhiLiveBench: Benchmarking LLMs in Agentic Frameworks for Earth Observation. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2612.03735)]
+
+## Geographic Knowledge and Bias Evaluation
+
+- Large Language Models are Geographically Biased. ICML'2024. [[Paper](https://www.alphaxiv.org/abs/2402.02680)]

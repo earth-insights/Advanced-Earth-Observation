@@ -17,6 +17,7 @@
 - UniGeo: A Multi-modal Large Language Model for Text-Guided Cross-View Geo-Localization. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2608.26722)]
 - What Words Keep of a Place: Zero-Shot Language Reasoning for Cross-View Geo-Localization. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2610.07269) | [Project](https://github.com/AyeshAbuLehyeh/GeoLingual)]
 
-## Generative Global Geo-Localization
+## Global Visual Geo-Localization
 
 - Around the World in 80 Timesteps: A Generative Approach to Global Visual Geolocation. CVPR'2025. [[Paper](https://www.alphaxiv.org/abs/2412.06781)]
+- GeoRanker: Distance-Aware Ranking for Worldwide Image Geolocalization. NeurIPS'2025. [[Paper](https://www.alphaxiv.org/abs/2505.13731)]

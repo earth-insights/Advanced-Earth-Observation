@@ -114,37 +114,76 @@
     "No completed claim before tests, strict build, exact-SHA Pages success and public content verification."
   ],
   "nextActions": [
-    "Verify this batch deployment and public pages; then continue pending official venue/year coverage, including ICLR/AAAI/IJCAI and 2026 proceedings.",
-    "Screen candidates with abstracts and methods; expand references and cited-by in citation-graph.json, including pending cursors and a second relevant frontier.",
-    "Prioritize several themes; resolve RobSense alphaXiv identity without mistaking its Satlas citation for its own arXiv ID.",
-    "Generate and import complete bilingual guides through normal UI, preserve source distinctions, publish small validated batches until deadline."
+    "Verify this batch deployment, public guide JSON and full static HTML, then continue the conference and citation expansion until deadline.",
+    "Scan the 121 browser-discovered AAAI issue links; Python requests returned HTTP 520 while normal browser navigation loaded. Retain track distinctions.",
+    "Resume arxiv-search.json nextStart cursors, pending cited-by cursors and official source-review-needed coverage.",
+    "Resolve RobSense, EcoMapper, Mission Critical and PhySwin identities via author/OpenReview/alphaXiv exact-title search; do not mistake failed searches for absence."
   ],
   "lastBatch": {
-    "checkedAt": "2026-12-06T16:01:43+00:00",
+    "checkedAt": "2026-12-06T16:20:02+00:00",
     "addedPaperIds": [
-      "arxiv-2204.00097",
-      "arxiv-2412.06781",
-      "arxiv-2301.10343",
-      "arxiv-2207.05833"
+      "arxiv-2502.17066",
+      "arxiv-2408.14806",
+      "arxiv-2310.06213",
+      "arxiv-2310.06743",
+      "arxiv-2411.05420",
+      "arxiv-2402.02680",
+      "arxiv-2505.13731"
     ],
-    "papersAfter": 528,
+    "papersAfter": 535,
     "publicationVerification": "pending",
     "validation": {
-      "tests": 39,
+      "tests": 42,
       "testsState": "passed",
-      "papers": 528,
-      "memberships": 559,
+      "papers": 535,
+      "memberships": 568,
       "topics": 21,
       "buildWarnings": 0,
       "diffCheck": "passed"
     }
   },
-  "lastUpdatedAt": "2026-12-06T16:04:12+00:00",
+  "lastUpdatedAt": "2026-12-06T16:21:05+00:00",
   "coverageSummary": {
-    "checkedAt": "2026-12-06T16:04:12+00:00",
+    "checkedAt": "2026-12-06T16:21:05+00:00",
     "officialTitleIndexesScanned": 40,
     "parsedTitleCount": 98157,
-    "candidateCount": 1995,
-    "coverageLevel": "Title screening only; abstract and citation screening in progress"
-  }
+    "candidateCount": 2266,
+    "coverageLevel": "Title screening plus three first-page abstract-aware arXiv queries and recorded citation expansions; semantic and candidate review remains incomplete."
+  },
+  "completedBatches": [
+    {
+      "checkedAt": "2026-12-06T16:01:43+00:00",
+      "addedPaperIds": [
+        "arxiv-2204.00097",
+        "arxiv-2412.06781",
+        "arxiv-2301.10343",
+        "arxiv-2207.05833"
+      ],
+      "papersAfter": 528,
+      "publicationVerification": {
+        "state": "verified",
+        "receipt": {
+          "checkedAt": "2026-12-06T16:08:29.834583+00:00",
+          "sha": "d68af5dad1b669e5b14401c93d1653373733cae2",
+          "papers": 528,
+          "alphaXivGuides": 510,
+          "newGuidesVerified": 15,
+          "publicCatalogMatchesLocal": true,
+          "responseCacheFiles": 0
+        },
+        "workflowRun": 47670778284,
+        "workflowConclusion": "success",
+        "completeStaticHtmlMatchesLocal": true
+      },
+      "validation": {
+        "tests": 39,
+        "testsState": "passed",
+        "papers": 528,
+        "memberships": 559,
+        "topics": 21,
+        "buildWarnings": 0,
+        "diffCheck": "passed"
+      }
+    }
+  ]
 }
