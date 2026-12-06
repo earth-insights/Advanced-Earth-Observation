@@ -5,7 +5,6 @@
   const ctx = canvas.getContext('2d', {alpha: true});
   if (!ctx) return;
   const stage = document.querySelector('.globe-stage');
-  const control = document.querySelector('#globe-toggle');
   const motion = matchMedia('(prefers-reduced-motion: reduce)');
   const rad = Math.PI / 180;
   const tilt = 18 * rad;
@@ -86,11 +85,6 @@
   function syncState() {
     stage.dataset.motion=paused?'paused':'playing';
     stage.classList.toggle('is-static',paused||motion.matches);
-    control.setAttribute('aria-pressed',String(paused));
-    control.querySelector('[data-globe-action]').textContent=paused?'▶':'Ⅱ';
-    control.dataset.i18nAria=paused?'resumeGlobe':'pauseGlobe';
-    const zh=document.documentElement.lang.startsWith('zh');
-    control.setAttribute('aria-label',zh?(paused?'继续旋转':'暂停旋转'):(paused?'Resume rotation':'Pause rotation'));
   }
   function animate(now) {
     frame=0;
@@ -108,7 +102,6 @@
     canvas.width=Math.round(size*Math.min(devicePixelRatio||1,2));canvas.height=canvas.width;
     paint();
   }
-  control.addEventListener('click',()=>{paused=!paused;syncState();schedule();});
   stage.addEventListener('pointerdown',e=>{
     if(e.button!==0)return;dragging=true;pointerX=e.clientX;
     stage.setPointerCapture(e.pointerId);stage.classList.add('dragging');

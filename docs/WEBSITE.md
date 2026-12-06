@@ -136,13 +136,11 @@ paper pages as the main library.
 `site/assets/globe.js` projects Natural Earth land geometry onto a rotating
 orthographic globe with Canvas 2D, without a third-party graphics library.
 `site/assets/land.json` is a rounded-coordinate derivative of the public-domain
-Natural Earth 1:110m land data. The globe supports pointer dragging, arrow keys,
-and an explicit pause/resume button. It starts still for reduced-motion users,
+Natural Earth 1:110m land data. The globe supports pointer dragging and arrow keys. It starts still for reduced-motion users,
 suspends rendering offscreen and in background tabs, caps the pixel ratio at two,
 and draws at approximately 24 fps. Geometry fetch failure leaves a usable globe
-grid and does not affect the library. All animations respect reduced motion;
-explicitly resuming rotation still allows a user to opt into the globe motion.
+grid and does not affect the library. All animations respect reduced motion.
 
 When reviewing interface changes, also check highlight links and translations,
-real continent movement, pause/resume, dragging, offscreen suspension,
+real continent movement, dragging, offscreen suspension,
 reduced-motion behavior, keyboard focus, hover feedback, and small-screen cards.

@@ -20,14 +20,12 @@
   };
   Object.assign(i18n.en, {
     highlightsNav:'Update picks', updateLabel:'THE LATEST REPOSITORY UPDATE',
-    highlightsTitle:'A few papers to start with.', highlightsDescription:'Selected from the papers added in this update.',
-    pauseGlobe:'Pause rotation', resumeGlobe:'Resume rotation',
+    highlightsTitle:'A few papers to start with.', highlightsDescription:'latest papers',
     globeLabel:'Interactive Earth. Drag or use left and right arrow keys to rotate.'
   });
   Object.assign(i18n.zh, {
     highlightsNav:'更新精选', updateLabel:'本次更新精选',
-    highlightsTitle:'从这几篇开始探索。', highlightsDescription:'从本次仓库新增论文中，选取不同方向的代表研究。',
-    pauseGlobe:'暂停旋转', resumeGlobe:'继续旋转',
+    highlightsTitle:'从这几篇开始探索。', highlightsDescription:'最新论文',
     globeLabel:'交互地球。拖动鼠标或使用左右方向键旋转。'
   });
   const t = key => i18n[lang][key] ?? key;
