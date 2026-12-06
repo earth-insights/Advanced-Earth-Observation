@@ -62,3 +62,7 @@
 
 - Hard-Constrained Deep Learning for Climate Downscaling. ICLR'2024. [[Paper](https://www.alphaxiv.org/abs/2208.05424)]
 - Self-Supervised Vision for Climate Downscaling. IJCAI AI for Good'2024. [[Paper](https://www.alphaxiv.org/abs/2401.09466)]
+
+## Hydrologic and Flood Modeling
+
+- Pluvial Flood Emulation with Hydraulics-informed Message Passing. ICML'2024. [[Paper](https://proceedings.mlr.press/v235/kazadi24a.html)]

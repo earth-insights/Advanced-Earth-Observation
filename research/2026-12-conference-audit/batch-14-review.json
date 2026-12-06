@@ -1,0 +1,197 @@
+{
+  "checkedAt": "2026-12-06T21:09:40+00:00",
+  "papers": [
+    {
+      "candidate": "candidate-595016b78443a070",
+      "paperId": "paper-595016b78443a0",
+      "checkedAt": "2026-12-06T21:09:40+00:00",
+      "decision": "include",
+      "reason": "Cross-modal transformer matching transfers sharp MSI structure to HSI through multiscale query/key/value alignment; Wald-protocol and metric trade-offs remain explicit.",
+      "sources": [
+        "https://proceedings.mlr.press/v235/huang24s.html",
+        "https://raw.githubusercontent.com/mlresearch/v235/main/assets/huang24s/huang24s.pdf"
+      ],
+      "basis": "Official full main-paper text, method figure, experimental tables and selected explicit bibliography references reviewed; independently attributed bilingual long-form guide.",
+      "memberships": [
+        {
+          "file": "low_level.md",
+          "section": "Spatial-Spectral Fusion"
+        }
+      ],
+      "paperSha256": "ab19fb0e1adb82a2fddb45d8f2a877cba93cb705c7bbcefe5f0a1224225fb163"
+    },
+    {
+      "candidate": "candidate-335cc96ba3f7cdfe",
+      "paperId": "paper-335cc96ba3f7cd",
+      "checkedAt": "2026-12-06T21:09:40+00:00",
+      "decision": "include",
+      "reason": "Hydraulics-informed graph message passing learns a simulator-trained pluvial-flood surrogate from terrain and radar rainfall; latent conservation bias is distinguished from hard physical conservation.",
+      "sources": [
+        "https://proceedings.mlr.press/v235/kazadi24a.html",
+        "https://raw.githubusercontent.com/mlresearch/v235/main/assets/kazadi24a/kazadi24a.pdf"
+      ],
+      "basis": "Official full main-paper text, method figure, experimental tables and selected explicit bibliography references reviewed; independently attributed bilingual long-form guide.",
+      "memberships": [
+        {
+          "file": "earth_systems.md",
+          "section": "Hydrologic and Flood Modeling"
+        }
+      ],
+      "paperSha256": "4e27d824982ba80a87f634728a4d7ea840a631078e937d680f2a7f6b673cb32d"
+    },
+    {
+      "candidate": "candidate-d34f5f230477f6e0",
+      "paperId": "paper-d34f5f230477f6",
+      "checkedAt": "2026-12-06T21:09:40+00:00",
+      "decision": "include",
+      "reason": "Symbiotic multimodal diffusion jointly models paired remote-sensing modalities with label-derived CLIP conditions and labeled/unlabeled training; neither open-vocabulary inference nor a single universal checkpoint is claimed.",
+      "sources": [
+        "https://ijcai.org/proceedings/2024/174",
+        "https://ijcai.org/proceedings/2024/0174.pdf"
+      ],
+      "basis": "Official full main-paper text, method figure, experimental tables and selected explicit bibliography references reviewed; independently attributed bilingual long-form guide.",
+      "memberships": [
+        {
+          "file": "classification.md",
+          "section": "Multisource Generative Representation Learning"
+        }
+      ],
+      "paperSha256": "9c178b44d1d0dd309fea21c1697da22b1337ca672c0e6f34e4fe030a14c6bff7"
+    },
+    {
+      "candidate": "candidate-0f3275e792444997",
+      "paperId": "paper-0f3275e7924449",
+      "checkedAt": "2026-12-06T21:09:40+00:00",
+      "decision": "include",
+      "reason": "Compact recurrent sequence-to-sequence denoising supports variable spectral lengths and region-aware dependencies; CPU/GPU speed differences and natural-HSI versus remote-sensing evaluation remain explicit.",
+      "sources": [
+        "https://www.ecva.net/papers/eccv_2024/papers_ECCV/html/7745_ECCV_2024_paper.php",
+        "https://www.ecva.net/papers/eccv_2024/papers_ECCV/papers/07745.pdf"
+      ],
+      "basis": "Official full main-paper text, method figure, experimental tables and selected explicit bibliography references reviewed; independently attributed bilingual long-form guide.",
+      "memberships": [
+        {
+          "file": "low_level.md",
+          "section": "Image Restoration"
+        }
+      ],
+      "paperSha256": "9a53be369414fd272527aca15d7ca2ab689fe01e6afc71118d4b9142d82cad6f"
+    },
+    {
+      "candidate": "candidate-3b6572475b101bac",
+      "paperId": "paper-3b6572475b101b",
+      "checkedAt": "2026-12-06T21:09:40+00:00",
+      "decision": "include",
+      "reason": "H3-neighborhood geographic pretraining and graph-derived weak supervision improve address matching with a compact language model at inference; neighborhood context is not equated with exact-building identity.",
+      "sources": [
+        "https://aclanthology.org/2024.emnlp-industry.58/",
+        "https://aclanthology.org/2024.emnlp-industry.58.pdf"
+      ],
+      "basis": "Official full main-paper text, method figure, experimental tables and selected explicit bibliography references reviewed; independently attributed bilingual long-form guide.",
+      "memberships": [
+        {
+          "file": "large_language_model.md",
+          "section": "Geographic Knowledge and Spatial Reasoning"
+        }
+      ],
+      "paperSha256": "a767ecbe8c348122e9512e27ca390b888c7dc37afd3b7baf26a682b841326ee0"
+    },
+    {
+      "candidate": "candidate-09c425f739865125",
+      "paperId": "paper-09c425f7398651",
+      "checkedAt": "2026-12-06T21:09:40+00:00",
+      "decision": "include",
+      "reason": "Transformer-based geographic attribute prediction constrains ontology candidates for toponym resolution; English-news scope, candidate constraints and detected-mention evaluation are explicitly bounded.",
+      "sources": [
+        "https://aclanthology.org/2024.naacl-short.3/",
+        "https://aclanthology.org/2024.naacl-short.3.pdf"
+      ],
+      "basis": "Official full main-paper text, method figure, experimental tables and selected explicit bibliography references reviewed; independently attributed bilingual long-form guide.",
+      "memberships": [
+        {
+          "file": "large_language_model.md",
+          "section": "Geographic Knowledge and Spatial Reasoning"
+        }
+      ],
+      "paperSha256": "58fb6ddc138ea92c6ba37b761d73525a3bb422f2a3e7f9babbc7bbb5727c5ebb"
+    }
+  ],
+  "addedPaperIds": [
+    "paper-595016b78443a0",
+    "paper-335cc96ba3f7cd",
+    "paper-d34f5f230477f6",
+    "paper-0f3275e7924449",
+    "paper-3b6572475b101b",
+    "paper-09c425f7398651"
+  ],
+  "metadataUpgradedIds": [],
+  "deduplication": {
+    "candidate-595016b78443a070": {
+      "paperId": "paper-595016b78443a0",
+      "normalizedTitles": [
+        "mftnamultiscalefeaturetransfernetworkbasedonimatchformerforhyperspectralimagesuperresolution"
+      ],
+      "doi": "",
+      "existingMatches": []
+    },
+    "candidate-335cc96ba3f7cdfe": {
+      "paperId": "paper-335cc96ba3f7cd",
+      "normalizedTitles": [
+        "pluvialfloodemulationwithhydraulicsinformedmessagepassing"
+      ],
+      "doi": "",
+      "existingMatches": []
+    },
+    "candidate-d34f5f230477f6e0": {
+      "paperId": "paper-d34f5f230477f6",
+      "normalizedTitles": [
+        "fusionfromadistributionalperspectiveaunifiedsymbioticdiffusionframeworkforanymultisourceremotesensingdataclassification"
+      ],
+      "doi": "10.24963/ijcai.2024/174",
+      "existingMatches": []
+    },
+    "candidate-0f3275e792444997": {
+      "paperId": "paper-0f3275e7924449",
+      "normalizedTitles": [
+        "regionawaresequencetosequencelearningforhyperspectraldenoising"
+      ],
+      "doi": "",
+      "existingMatches": []
+    },
+    "candidate-3b6572475b101bac": {
+      "paperId": "paper-3b6572475b101b",
+      "normalizedTitles": [
+        "pretrainingandfinetuninglanguagemodelsongeospatialnetworksforaccurateaddressmatching"
+      ],
+      "doi": "10.18653/v1/2024.emnlp-industry.58",
+      "existingMatches": []
+    },
+    "candidate-09c425f739865125": {
+      "paperId": "paper-09c425f7398651",
+      "normalizedTitles": [
+        "improvingtoponymresolutionbypredictingattributestoconstraingeographicalontologyentries"
+      ],
+      "doi": "10.18653/v1/2024.naacl-short.3",
+      "existingMatches": []
+    }
+  },
+  "preservedExistingGuides": 676,
+  "cacheCleanup": {
+    "files": 0,
+    "bytes": 0
+  },
+  "independentMainPapers": 6,
+  "temporaryFulltextCleanup": "pending public validation",
+  "explicitBibliographyEdges": 40,
+  "validation": {
+    "testsPassed": 50,
+    "build": {
+      "papers": 682,
+      "memberships": 760,
+      "topics": 21,
+      "warnings": 0
+    },
+    "diffCheck": "passed",
+    "localBrowserQa": "GeoPLACE complete EN/ZH bodies and language toggle inspected, no horizontal overflow; official abstract sentence-boundary whitespace repaired. All method crops inspected during full-text review; absolute-URL images require public deployment."
+  }
+}

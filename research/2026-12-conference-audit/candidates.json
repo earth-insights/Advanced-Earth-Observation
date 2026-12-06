@@ -15257,7 +15257,7 @@
       "url": "https://proceedings.mlr.press/v235/huang24s.html",
       "venue": "ICML",
       "year": 2024,
-      "status": "needs-abstract-review",
+      "status": "published",
       "existingPaperId": null,
       "discoveredAt": "2026-12-06T15:36:25+00:00",
       "discoveries": [
@@ -15284,7 +15284,25 @@
       "keywordGroups": [
         "earth-observation"
       ],
-      "possibleExistingMatches": []
+      "possibleExistingMatches": [],
+      "paperId": "paper-595016b78443a0",
+      "review": {
+        "checkedAt": "2026-12-06T21:09:40+00:00",
+        "decision": "include",
+        "reason": "Cross-modal transformer matching transfers sharp MSI structure to HSI through multiscale query/key/value alignment; Wald-protocol and metric trade-offs remain explicit.",
+        "sources": [
+          "https://proceedings.mlr.press/v235/huang24s.html",
+          "https://raw.githubusercontent.com/mlresearch/v235/main/assets/huang24s/huang24s.pdf"
+        ],
+        "basis": "Official full main-paper text, method figure, experimental tables and selected explicit bibliography references reviewed; independently attributed bilingual long-form guide.",
+        "memberships": [
+          {
+            "file": "low_level.md",
+            "section": "Spatial-Spectral Fusion"
+          }
+        ],
+        "paperSha256": "ab19fb0e1adb82a2fddb45d8f2a877cba93cb705c7bbcefe5f0a1224225fb163"
+      }
     },
     "candidate-7250e699b024e577": {
       "title": "EVEREST: Efficient Masked Video Autoencoder by Removing Redundant Spatiotemporal Tokens",
@@ -15314,7 +15332,7 @@
       "url": "https://proceedings.mlr.press/v235/kazadi24a.html",
       "venue": "ICML",
       "year": 2024,
-      "status": "needs-abstract-review",
+      "status": "published",
       "existingPaperId": null,
       "discoveredAt": "2026-12-06T15:36:25+00:00",
       "discoveries": [
@@ -15330,7 +15348,25 @@
       "keywordGroups": [
         "earth-systems"
       ],
-      "possibleExistingMatches": []
+      "possibleExistingMatches": [],
+      "paperId": "paper-335cc96ba3f7cd",
+      "review": {
+        "checkedAt": "2026-12-06T21:09:40+00:00",
+        "decision": "include",
+        "reason": "Hydraulics-informed graph message passing learns a simulator-trained pluvial-flood surrogate from terrain and radar rainfall; latent conservation bias is distinguished from hard physical conservation.",
+        "sources": [
+          "https://proceedings.mlr.press/v235/kazadi24a.html",
+          "https://raw.githubusercontent.com/mlresearch/v235/main/assets/kazadi24a/kazadi24a.pdf"
+        ],
+        "basis": "Official full main-paper text, method figure, experimental tables and selected explicit bibliography references reviewed; independently attributed bilingual long-form guide.",
+        "memberships": [
+          {
+            "file": "earth_systems.md",
+            "section": "Hydrologic and Flood Modeling"
+          }
+        ],
+        "paperSha256": "4e27d824982ba80a87f634728a4d7ea840a631078e937d680f2a7f6b673cb32d"
+      }
     },
     "candidate-922cf2ec56c23148": {
       "title": "Achieving Lossless Gradient Sparsification via Mapping to Alternative Space in Federated Learning",
@@ -37339,7 +37375,7 @@
       "track": "Proceedings; individual track requires review",
       "venue": "IJCAI",
       "year": 2024,
-      "status": "needs-abstract-review",
+      "status": "published",
       "existingPaperId": null,
       "discoveredAt": "2026-12-06T15:59:21+00:00",
       "discoveries": [
@@ -37355,7 +37391,25 @@
       "keywordGroups": [
         "earth-observation"
       ],
-      "possibleExistingMatches": []
+      "possibleExistingMatches": [],
+      "paperId": "paper-d34f5f230477f6",
+      "review": {
+        "checkedAt": "2026-12-06T21:09:40+00:00",
+        "decision": "include",
+        "reason": "Symbiotic multimodal diffusion jointly models paired remote-sensing modalities with label-derived CLIP conditions and labeled/unlabeled training; neither open-vocabulary inference nor a single universal checkpoint is claimed.",
+        "sources": [
+          "https://ijcai.org/proceedings/2024/174",
+          "https://ijcai.org/proceedings/2024/0174.pdf"
+        ],
+        "basis": "Official full main-paper text, method figure, experimental tables and selected explicit bibliography references reviewed; independently attributed bilingual long-form guide.",
+        "memberships": [
+          {
+            "file": "classification.md",
+            "section": "Multisource Generative Representation Learning"
+          }
+        ],
+        "paperSha256": "9c178b44d1d0dd309fea21c1697da22b1337ca672c0e6f34e4fe030a14c6bff7"
+      }
     },
     "candidate-90f584149a30ff7c": {
       "title": "Multi-Modality Spatio-Temporal Forecasting via Self-Supervised Learning",
@@ -40422,7 +40476,7 @@
       "track": "Other conference track",
       "venue": "EMNLP",
       "year": 2024,
-      "status": "needs-abstract-review",
+      "status": "published",
       "existingPaperId": null,
       "discoveredAt": "2026-12-06T15:59:53+00:00",
       "discoveries": [
@@ -40438,7 +40492,25 @@
       "keywordGroups": [
         "geographic-reasoning"
       ],
-      "possibleExistingMatches": []
+      "possibleExistingMatches": [],
+      "paperId": "paper-3b6572475b101b",
+      "review": {
+        "checkedAt": "2026-12-06T21:09:40+00:00",
+        "decision": "include",
+        "reason": "H3-neighborhood geographic pretraining and graph-derived weak supervision improve address matching with a compact language model at inference; neighborhood context is not equated with exact-building identity.",
+        "sources": [
+          "https://aclanthology.org/2024.emnlp-industry.58/",
+          "https://aclanthology.org/2024.emnlp-industry.58.pdf"
+        ],
+        "basis": "Official full main-paper text, method figure, experimental tables and selected explicit bibliography references reviewed; independently attributed bilingual long-form guide.",
+        "memberships": [
+          {
+            "file": "large_language_model.md",
+            "section": "Geographic Knowledge and Spatial Reasoning"
+          }
+        ],
+        "paperSha256": "a767ecbe8c348122e9512e27ca390b888c7dc37afd3b7baf26a682b841326ee0"
+      }
     },
     "candidate-0a3afbde79db1ac9": {
       "title": "ItiNera: Integrating Spatial Optimization with Large Language Models for Open-domain Urban Itinerary Planning",
@@ -40786,7 +40858,7 @@
       "track": "Main conference",
       "venue": "NAACL",
       "year": 2024,
-      "status": "needs-abstract-review",
+      "status": "published",
       "existingPaperId": null,
       "discoveredAt": "2026-12-06T16:00:08+00:00",
       "discoveries": [
@@ -40802,7 +40874,25 @@
       "keywordGroups": [
         "geographic-reasoning"
       ],
-      "possibleExistingMatches": []
+      "possibleExistingMatches": [],
+      "paperId": "paper-09c425f7398651",
+      "review": {
+        "checkedAt": "2026-12-06T21:09:40+00:00",
+        "decision": "include",
+        "reason": "Transformer-based geographic attribute prediction constrains ontology candidates for toponym resolution; English-news scope, candidate constraints and detected-mention evaluation are explicitly bounded.",
+        "sources": [
+          "https://aclanthology.org/2024.naacl-short.3/",
+          "https://aclanthology.org/2024.naacl-short.3.pdf"
+        ],
+        "basis": "Official full main-paper text, method figure, experimental tables and selected explicit bibliography references reviewed; independently attributed bilingual long-form guide.",
+        "memberships": [
+          {
+            "file": "large_language_model.md",
+            "section": "Geographic Knowledge and Spatial Reasoning"
+          }
+        ],
+        "paperSha256": "58fb6ddc138ea92c6ba37b761d73525a3bb422f2a3e7f9babbc7bbb5727c5ebb"
+      }
     },
     "candidate-872aa198465a528b": {
       "title": "DirectFisheye-GS: Enabling Native Fisheye Input in Gaussian Splatting with Cross-View Joint Optimization",
@@ -46691,7 +46781,7 @@
       "track": "Main conference",
       "venue": "ECCV",
       "year": 2024,
-      "status": "needs-abstract-review",
+      "status": "published",
       "existingPaperId": null,
       "discoveredAt": "2026-12-06T16:02:21+00:00",
       "discoveries": [
@@ -46707,7 +46797,25 @@
       "keywordGroups": [
         "earth-observation"
       ],
-      "possibleExistingMatches": []
+      "possibleExistingMatches": [],
+      "paperId": "paper-0f3275e7924449",
+      "review": {
+        "checkedAt": "2026-12-06T21:09:40+00:00",
+        "decision": "include",
+        "reason": "Compact recurrent sequence-to-sequence denoising supports variable spectral lengths and region-aware dependencies; CPU/GPU speed differences and natural-HSI versus remote-sensing evaluation remain explicit.",
+        "sources": [
+          "https://www.ecva.net/papers/eccv_2024/papers_ECCV/html/7745_ECCV_2024_paper.php",
+          "https://www.ecva.net/papers/eccv_2024/papers_ECCV/papers/07745.pdf"
+        ],
+        "basis": "Official full main-paper text, method figure, experimental tables and selected explicit bibliography references reviewed; independently attributed bilingual long-form guide.",
+        "memberships": [
+          {
+            "file": "low_level.md",
+            "section": "Image Restoration"
+          }
+        ],
+        "paperSha256": "9a53be369414fd272527aca15d7ca2ab689fe01e6afc71118d4b9142d82cad6f"
+      }
     },
     "candidate-2fb73b6ec95df559": {
       "title": "Probabilistic Image-Driven Traffic Modeling via Remote Sensing",
@@ -100592,5 +100700,5 @@
       ]
     }
   },
-  "updatedAt": "2026-12-06T21:06:07+00:00"
+  "updatedAt": "2026-12-06T21:09:40+00:00"
 }

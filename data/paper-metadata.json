@@ -19999,6 +19999,164 @@
         "arxivSource": "http://arxiv.org/abs/2312.06719v2",
         "note": "Official bibliography retained; source-version and orthographic differences remain explicit."
       }
+    },
+    "paper-595016b78443a0": {
+      "title": "MFTN: A Multi-scale Feature Transfer Network Based on IMatchFormer for Hyperspectral Image Super-Resolution",
+      "year": 2024,
+      "venue": "ICML",
+      "conferenceName": "ICML",
+      "authors": [
+        "Shuying Huang",
+        "Mingyang Ren",
+        "Yong Yang",
+        "Xiaozheng Wang",
+        "Yingzhi Wei"
+      ],
+      "published": "",
+      "publicationDate": "2024-07",
+      "doi": "",
+      "abstract": "Hyperspectral image super-resolution (HISR) aims to fuse a low-resolution hyperspectral image (LR-HSI) with a high-resolution multispectral image (HR-MSI) to obtain a high-resolution hyperspectral image (HR-HSI). Due to some existing HISR methods ignoring the significant feature difference between LR-HSI and HR-MSI, the reconstructed HR-HSI typically exhibits spectral distortion and blurring of spatial texture. To solve this issue, we propose a multi-scale feature transfer network (MFTN) for HISR. Firstly, three multi-scale feature extractors are constructed to extract features of different scales from the input images. Then, a multi-scale feature transfer module (MFTM) consisting of three improved feature matching Transformers (IMatchFormers) is designed to learn the detail features of different scales from HR-MSI by establishing the cross-model feature correlation between LR-HSI and degraded HR-MSI. Finally, a multiscale dynamic aggregation module (MDAM) containing three spectral aware aggregation modules (SAAMs) is constructed to reconstruct the final HR-HSI by gradually aggregating features of different scales. Extensive experimental results on three commonly used datasets demonstrate that the proposed model achieves better performance compared to state- of-the-art (SOTA) methods.",
+      "abstractSource": "ICML official proceedings abstract",
+      "metadataSource": "https://proceedings.mlr.press/v235/huang24s.html",
+      "venueSource": "https://proceedings.mlr.press/v235/huang24s.html",
+      "authorSource": "https://proceedings.mlr.press/v235/huang24s.html",
+      "guideSource": "https://proceedings.mlr.press/v235/huang24s.html",
+      "identityUrls": [
+        "https://proceedings.mlr.press/v235/huang24s.html"
+      ],
+      "verifiedAt": "2026-12-06",
+      "officialPublicationDate": "2024-07-08"
+    },
+    "paper-335cc96ba3f7cd": {
+      "title": "Pluvial Flood Emulation with Hydraulics-informed Message Passing",
+      "year": 2024,
+      "venue": "ICML",
+      "conferenceName": "ICML",
+      "authors": [
+        "Arnold Kazadi",
+        "James Doss-Gollin",
+        "Arlei Lopes Da Silva"
+      ],
+      "published": "",
+      "publicationDate": "2024-07",
+      "doi": "",
+      "abstract": "Machine Learning (ML) has emerged as a promising alternative to numerical methods for physics-based simulation due to its flexibility and efficiency. Flood modeling is a key case study for ML-based simulation due to its relevance as a tool for supporting preventive and emergency measures to mitigate flood risks. However, the complexity of the topography or domain (ground elevation) and the sparsity of the time-evolving precipitations (external forcing) can be challenging for most existing ML approaches for simulating flooding processes in space and time. Another critical challenge is incorporating physics domain knowledge (hydraulics) into these data-driven models. This paper addresses these challenges by introducing a hydraulics-informed graph neural network for flood simulation. Given a (geographical) region and precipitation data, our model predicts water depths in an auto-regressive fashion. We propose a message-passing framework inspired by the conservation of momentum and mass expressed in the shallow-water equations, which describe the physical process of a flooding event. Empirical results on a dataset covering 9 regions and 7 historical precipitation events demonstrate that our model outperforms the best baseline, and can capture the propagation of water flow more effectively, especially at the very early stage of the flooding event when the amount of water in the domain is scarce. Differently from some of the most recent methods for ML-based simulation, which tend to work well only when the domain is a smooth surface (e.g., flat terrain), we show that our solution achieves accurate results for real ground elevation data.",
+      "abstractSource": "ICML official proceedings abstract",
+      "metadataSource": "https://proceedings.mlr.press/v235/kazadi24a.html",
+      "venueSource": "https://proceedings.mlr.press/v235/kazadi24a.html",
+      "authorSource": "https://proceedings.mlr.press/v235/kazadi24a.html",
+      "guideSource": "https://proceedings.mlr.press/v235/kazadi24a.html",
+      "identityUrls": [
+        "https://proceedings.mlr.press/v235/kazadi24a.html"
+      ],
+      "verifiedAt": "2026-12-06",
+      "officialPublicationDate": "2024-07-08"
+    },
+    "paper-d34f5f230477f6": {
+      "title": "Fusion from a Distributional Perspective: A Unified Symbiotic Diffusion Framework for Any Multisource Remote Sensing Data Classification",
+      "year": 2024,
+      "venue": "IJCAI",
+      "conferenceName": "IJCAI",
+      "authors": [
+        "Teng Yang",
+        "Song Xiao",
+        "Wenqian Dong",
+        "Jiahui Qu",
+        "Yueguang Yang"
+      ],
+      "published": "",
+      "publicationDate": "2024",
+      "doi": "10.24963/ijcai.2024/174",
+      "abstract": "The joint classification of multisource remote sensing data is a prominent research field. However, most of the existing works are tailored for two specific data sources, which fail to effectively address the diverse combinations of data sources in practical applications. The importance of designing a unified network with applicability has been disregarded. In this paper, we propose a unified and self-supervised Symbiotic Diffusion framework (named SymDiffuser), which achieves the joint classification of any pair of different remote sensing data sources in a single model. The SymDiffuser captures the inter-modal relationship through establishing reciprocal conditional distributions across diverse sources step by step. The fusion process of multisource data is consistently represented within the framework from a data distribution perspective. Subsequently, features under the current conditional distribution at each time step is integrated during the downstream phase to accomplish the classification task. Such joint classification methodology transcends source-specific considerations, rendering it applicable to remote sensing data from any diverse sources. The experimental results showcase the framework's potential in achieving state-of-the-art performance in multimodal fusion classification task.",
+      "abstractSource": "IJCAI official proceedings abstract",
+      "metadataSource": "https://ijcai.org/proceedings/2024/174",
+      "venueSource": "https://ijcai.org/proceedings/2024/174",
+      "authorSource": "https://ijcai.org/proceedings/2024/174",
+      "guideSource": "https://ijcai.org/proceedings/2024/174",
+      "identityUrls": [
+        "https://ijcai.org/proceedings/2024/174"
+      ],
+      "verifiedAt": "2026-12-06",
+      "conferenceTrack": "Main Track",
+      "officialPublicationDate": "2024",
+      "pages": "1570-1578"
+    },
+    "paper-0f3275e7924449": {
+      "title": "Region-Aware Sequence-to-Sequence Learning for Hyperspectral Denoising",
+      "year": 2024,
+      "venue": "ECCV",
+      "conferenceName": "ECCV",
+      "authors": [
+        "JiaHua Xiao",
+        "Yang Liu",
+        "Xing Wei"
+      ],
+      "published": "",
+      "publicationDate": "2024",
+      "doi": "",
+      "abstract": "Proper spectral modeling within hyperspectral image (HSI) is critical yet highly challenging for HSI denoising. In contrast to existing methods that struggle between effectiveness and flexibility in modeling long-range spectral dependencies and directly explore spatial-spectral information without region discrimination, we introduce RAS2S—a simple yet effective sequence-to-sequence (Seq2Seq) learning framework for better HSI denoising. RAS2S treats HSI denoising as a Seq2Seq translation problem, which converts the noisy spectral sequence to its clean ones in an autoregressive fashion. In addition, spatial-spectral information exploration without region discrimination contradicts the intrinsic spatial-spectral diversity of HSIs, leading to negative interference from spatial-spectral unrelated regions. Thus we propose a novel spatial-spectral region-aware module to distinctively perceive the semantic regions with different spatial-spectral representations, maximizing the spectral modeling potential of Seq2Seq learning. With such an improved Seq2Seq learning paradigm, RAS2S not only shows huge potential in capturing long-range spectral dependencies, but also maintains the flexibility to handle diverse HSIs. Extensive experiments demonstrate that RAS2S outperforms existing state-of-the-art methods quantitatively and qualitatively with a minimal model size, merely 0.08M. Source code is available at https: //github.com/MIV-XJTU/RAS2S.",
+      "abstractSource": "ECCV official proceedings abstract",
+      "metadataSource": "https://www.ecva.net/papers/eccv_2024/papers_ECCV/html/7745_ECCV_2024_paper.php",
+      "venueSource": "https://www.ecva.net/papers/eccv_2024/papers_ECCV/html/7745_ECCV_2024_paper.php",
+      "authorSource": "https://www.ecva.net/papers/eccv_2024/papers_ECCV/html/7745_ECCV_2024_paper.php",
+      "guideSource": "https://www.ecva.net/papers/eccv_2024/papers_ECCV/html/7745_ECCV_2024_paper.php",
+      "identityUrls": [
+        "https://www.ecva.net/papers/eccv_2024/papers_ECCV/html/7745_ECCV_2024_paper.php"
+      ],
+      "verifiedAt": "2026-12-06",
+      "conferenceTrack": "Main conference"
+    },
+    "paper-3b6572475b101b": {
+      "title": "Pretraining and Finetuning Language Models on Geospatial Networks for Accurate Address Matching",
+      "year": 2024,
+      "venue": "EMNLP",
+      "conferenceName": "EMNLP",
+      "authors": [
+        "Saket Maheshwary",
+        "Arpan Paul",
+        "Saurabh Sohoney"
+      ],
+      "published": "",
+      "publicationDate": "2024-11",
+      "doi": "10.18653/v1/2024.emnlp-industry.58",
+      "abstract": "We propose a novel framework for pretraining and fine-tuning language models with the goal of determining whether two addresses represent the same physical building. Address matching and building authoritative address catalogues are important to many applications and businesses, such as delivery services, online retail, emergency services, logistics, etc. We propose to view a collection of addresses as an address graph and curate inputs for language models by placing geospatially linked addresses in the same context. Our approach jointly integrates concepts from graph theory and weak supervision with address text and geospatial semantics. This integration enables us to generate informative and diverse address pairs, facilitating pretraining and fine-tuning in a self-supervised manner. Experiments and ablation studies on manually curated datasets and comparisons with state-of-the-art techniques demonstrate the efficacy of our approach. We achieve a 24.49% improvement in recall while maintaining 95% precision on average, in comparison to the current baseline across multiple geographies. Further, we deploy our proposed approach and show the positive impact of improving address matching on geocode learning.",
+      "abstractSource": "EMNLP official proceedings abstract",
+      "metadataSource": "https://aclanthology.org/2024.emnlp-industry.58/",
+      "venueSource": "https://aclanthology.org/2024.emnlp-industry.58/",
+      "authorSource": "https://aclanthology.org/2024.emnlp-industry.58/",
+      "guideSource": "https://aclanthology.org/2024.emnlp-industry.58/",
+      "identityUrls": [
+        "https://aclanthology.org/2024.emnlp-industry.58/"
+      ],
+      "verifiedAt": "2026-12-06",
+      "conferenceTrack": "Industry Track",
+      "officialPublicationDate": "2024-11"
+    },
+    "paper-09c425f7398651": {
+      "title": "Improving Toponym Resolution by Predicting Attributes to Constrain Geographical Ontology Entries",
+      "year": 2024,
+      "venue": "NAACL",
+      "conferenceName": "NAACL",
+      "authors": [
+        "Zeyu Zhang",
+        "Egoitz Laparra",
+        "Steven Bethard"
+      ],
+      "published": "",
+      "publicationDate": "2024-06",
+      "doi": "10.18653/v1/2024.naacl-short.3",
+      "abstract": "Geocoding is the task of converting location mentions in text into structured geospatial data. We propose a new prompt-based paradigm for geocoding, where the machine learning algorithm encodes only the location mention and its context. We design a transformer network for predicting the country, state, and feature class of a location mention, and a deterministic algorithm that leverages the country, state, and feature class predictions as constraints in a search for compatible entries in the ontology. Our architecture, GeoPLACE, achieves new state-of-the-art performance on multiple datasets. Code and models are available at https://github.com/clulab/geonorm .",
+      "abstractSource": "NAACL official proceedings abstract",
+      "metadataSource": "https://aclanthology.org/2024.naacl-short.3/",
+      "venueSource": "https://aclanthology.org/2024.naacl-short.3/",
+      "authorSource": "https://aclanthology.org/2024.naacl-short.3/",
+      "guideSource": "https://aclanthology.org/2024.naacl-short.3/",
+      "identityUrls": [
+        "https://aclanthology.org/2024.naacl-short.3/"
+      ],
+      "verifiedAt": "2026-12-06",
+      "conferenceTrack": "Short Papers",
+      "officialPublicationDate": "2024-06"
     }
   }
 }

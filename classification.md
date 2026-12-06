@@ -16,3 +16,7 @@
 ## Efficient Vision Architectures
 
 - LeMeViT: Efficient Vision Transformer with Learnable Meta Tokens for Remote Sensing Image Interpretation. IJCAI'2024. [[Paper](https://www.alphaxiv.org/abs/2405.09789)]
+
+## Multisource Generative Representation Learning
+
+- Fusion from a Distributional Perspective: A Unified Symbiotic Diffusion Framework for Any Multisource Remote Sensing Data Classification. IJCAI'2024. [[Paper](https://ijcai.org/proceedings/2024/174)]

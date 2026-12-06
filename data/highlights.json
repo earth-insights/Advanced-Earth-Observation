@@ -1,75 +1,61 @@
 {
   "updatedAt": "2026-12-06",
-  "batch": "conference-backfill-context-geometry-and-climate",
+  "batch": "conference-backfill-geographic-language-and-physical-representations",
   "addedPaperIds": [
-    "arxiv-2112.09081",
-    "arxiv-2304.00844",
-    "arxiv-2312.12470",
-    "arxiv-2312.04548",
-    "arxiv-2403.06258",
-    "arxiv-2303.09030",
-    "arxiv-2309.09067",
-    "arxiv-2310.02932",
-    "arxiv-2401.14657",
-    "arxiv-2404.15174",
-    "arxiv-2410.12269",
-    "arxiv-2404.10024",
-    "arxiv-2208.05424",
-    "arxiv-2405.09789",
-    "arxiv-2310.05517",
-    "arxiv-2401.09466",
-    "arxiv-2312.02819",
-    "arxiv-2407.16269",
-    "arxiv-2407.02422",
-    "arxiv-2312.06719"
+    "paper-595016b78443a0",
+    "paper-335cc96ba3f7cd",
+    "paper-d34f5f230477f6",
+    "paper-0f3275e7924449",
+    "paper-3b6572475b101b",
+    "paper-09c425f7398651"
   ],
   "papers": [
     {
-      "id": "arxiv-2312.12470",
-      "label": "Language-guided segmentation",
+      "id": "paper-335cc96ba3f7cd",
+      "label": "Hydraulics-informed flood learning",
       "reason": {
-        "en": "Rotated multi-scale fusion grounds textual queries in aerial masks.",
-        "zh": "通过 rotated multi-scale fusion，将文本查询定位为航拍分割掩膜。"
+        "en": "Terrain and radar rainfall drive graph message passing for rapid pluvial-flood emulation.",
+        "zh": "以地形和雷达降雨驱动 hydraulics-informed graph message passing，快速模拟城市内涝。"
       }
     },
     {
-      "id": "arxiv-2404.10024",
-      "label": "Continuous-time weather modeling",
+      "id": "paper-09c425f7398651",
+      "label": "Constrained geographic grounding",
       "reason": {
-        "en": "Physics-informed neural transport models weather evolution and uncertainty.",
-        "zh": "通过 physics-informed neural transport 建模天气演化及其不确定性。"
+        "en": "Predicted geographic attributes narrow ontology search for contextual toponym resolution.",
+        "zh": "预测地理属性并约束 ontology 候选，消歧文本中的地名。"
       }
     },
     {
-      "id": "arxiv-2410.12269",
-      "label": "Aerial localization with city maps",
+      "id": "paper-d34f5f230477f6",
+      "label": "Multisource symbiotic diffusion",
       "reason": {
-        "en": "Learned wireframe alignment matches aerial views with lightweight LoD geometry.",
-        "zh": "以 learned wireframe alignment 将航拍视角与轻量 LoD 城市几何对齐。"
+        "en": "Joint diffusion learns complementary multisource remote-sensing representations.",
+        "zh": "以 joint diffusion 学习多源遥感的互补表示。"
       }
     },
     {
-      "id": "arxiv-2403.06258",
-      "label": "Adaptive spatial context",
+      "id": "paper-595016b78443a0",
+      "label": "Cross-modal spectral transfer",
       "reason": {
-        "en": "Poly-kernel features and context-anchor attention support scale-varying aerial detection.",
-        "zh": "通过 poly-kernel features 与 context-anchor attention 支持多尺度航拍检测。"
+        "en": "Multiscale transformer matching transfers high-resolution spatial detail into hyperspectral observations.",
+        "zh": "通过多尺度 transformer matching，将高分辨率空间细节传入高光谱观测。"
       }
     },
     {
-      "id": "arxiv-2309.09067",
-      "label": "Multimodal crop forecasting",
+      "id": "paper-3b6572475b101b",
+      "label": "Geographic language pretraining",
       "reason": {
-        "en": "Satellite images and meteorology connect through contrastive and spatial-temporal learning.",
-        "zh": "以 contrastive learning 与时空建模连接卫星影像和气象数据，预测作物产量。"
+        "en": "Geographic neighborhood pretraining and graph-derived supervision strengthen address matching.",
+        "zh": "通过地理邻域预训练与 graph-derived supervision，增强地址匹配。"
       }
     },
     {
-      "id": "arxiv-2407.16269",
-      "label": "Hyperspectral architecture search",
+      "id": "paper-0f3275e7924449",
+      "label": "Region-aware spectral sequences",
       "reason": {
-        "en": "A dedicated benchmark measures how search strategies discover hyperspectral transformers.",
-        "zh": "通过专门基准评估不同 search 策略发现 hyperspectral transformer 的能力。"
+        "en": "A compact bidirectional recurrent model denoises hyperspectral sequences with variable bands.",
+        "zh": "以紧凑的双向 recurrent model 对可变波段高光谱序列去噪。"
       }
     }
   ]
