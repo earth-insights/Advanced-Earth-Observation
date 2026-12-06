@@ -68,10 +68,12 @@
 - GeoViS: Geospatially Rewarded Visual Search for Remote Sensing Visual Grounding. arXiv'2025. [[Paper](https://www.alphaxiv.org/abs/2512.02715)]
 - GeoReason: Aligning Thinking And Answering In Remote Sensing Vision-Language Models Via Logical Consistency Reinforcement Learning. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2601.04118)]
 - GeoEyes: On-Demand Visual Focusing for Evidence-Grounded Understanding of Ultra-High-Resolution Remote Sensing Imagery. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2602.14201)]
+- Text Before Vision: Staged Knowledge Injection Matters for Agentic RLVR in Ultra-High-Resolution Remote Sensing Understanding. ICML'2026. [[Paper](https://www.alphaxiv.org/abs/2602.14225)]
 - Seeing Clearly without Training: Mitigating Hallucinations in Multimodal LLMs for Remote Sensing. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2603.02754) | [Project](https://github.com/MiliLab/RADAR)]
 - GeoSolver: Scaling Test-Time Reasoning in Remote Sensing with Fine-Grained Process Supervision. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2603.09551)]
 - TerraScope: Pixel-Grounded Visual Reasoning for Earth Observation. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2603.19039)]
 - RemoteZero: Geospatial Reasoning with Zero Labels. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2605.04451)]
+- GeoX: Mastering Geospatial Reasoning Through Self-Play and Verifiable Rewards. NeurIPS'2026. [[Paper](https://www.alphaxiv.org/abs/2605.20006)]
 - GeoArbiter: Verifiability-Guided Grounding for Remote-Sensing Multimodal LLMs. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2608.00877)]
 - LongEarth-R1: Benchmarking and Aligning Vision-Language Models for Long-Horizon Earth Observation Reasoning. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2608.13344)]
 - ReDiS: Reasoning-Diagnosis Self-Evolution for Multimodal Reasoning in Remote Sensing. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2610.18388)]
@@ -83,3 +85,7 @@
 - Large Language Models are Geographically Biased. ICML'2024. [[Paper](https://www.alphaxiv.org/abs/2402.02680)]
 - MapEval: A Map-Based Evaluation of Geo-Spatial Reasoning in Foundation Models. ICML'2025. [[Paper](https://www.alphaxiv.org/abs/2501.00316)]
 - Spatial-RAG: Spatial Retrieval Augmented Generation for Real-World Geospatial Reasoning Questions. Findings of ACL'2026. [[Paper](https://www.alphaxiv.org/abs/2502.18470)]
+
+## Efficient High-Resolution Understanding
+
+- UHR-BAT: Budget-Aware Token Compression Vision-Language model for Ultra-High-Resolution Remote Sensing. ICML'2026. [[Paper](https://www.alphaxiv.org/abs/2604.13565)]

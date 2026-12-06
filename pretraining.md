@@ -111,6 +111,7 @@ See also [surveys](surveys.md), [benchmarks](benchmarks.md), and [Earth observat
 - Beyond AlphaEarth: Toward Human-Centered Spatial Representation via POI-Guided Contrastive Learning. arXiv'2025. [[Paper](https://www.alphaxiv.org/abs/2510.09894) | [Code](https://github.com/inwind0212/AETHER)]
 - SARVLM: A Vision Language Foundation Model for Semantic Understanding and Target Recognition in SAR Imagery. arXiv'2025. [[Paper](https://www.alphaxiv.org/abs/2510.22665)]
 - RSTeller: Scaling up visual language modeling in remote sensing with rich linguistic semantics from openly available data and large language models. ISPRS P&RS'2025. [[Paper](https://doi.org/10.1016/j.isprsjprs.2025.05.002) | [Code](https://github.com/SlytherinGe/RSTeller)]
+- SLIP-RS: Structured-Attribute Language-Image Pre-Training for Remote Sensing Object Detection. ICML'2026. [[Paper](https://www.alphaxiv.org/abs/2605.23144)]
 - AlignJEPA: Predictive Vision-Language Alignment for Remote Sensing Foundation Models. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2608.15456)]
 - SARCLIP: a multimodal foundation framework for SAR imagery via contrastive language-image pre-training. ISPRS P&RS'2026. [[Paper](https://doi.org/10.1016/j.isprsjprs.2025.10.017) | [Code](https://github.com/CAESAR-Radi/SARCLIP)]
 
@@ -158,6 +159,7 @@ See [Earth observation embeddings](embeddings.md) for TESSERA, VLM2GeoVec, Geo-E
 - RAMEN: Resolution-Adjustable Multimodal Encoder for Earth Observation. CVPR'2026. [[Paper](https://www.alphaxiv.org/abs/2512.05025) | [Project](https://github.com/nicolashoudre/RAMEN)]
 - THOR: A Versatile Foundation Model for Earth Observation Climate and Society Applications. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2601.16011)]
 - HighFM: Towards a Foundation Model for Learning Representations from High-Frequency Earth Observation Data. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2604.04306)]
+- UniverSat: Resolution- and Modality-Agnostic Transformers for Earth Observation. NeurIPS'2026. [[Paper](https://www.alphaxiv.org/abs/2606.23503)]
 - HeteroMix: A Metadata-Conditioned Mixture-of-Experts Foundation Model for Heterogeneous Earth Observation. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2612.03257) | [Project](https://github.com/jinsun1999/HeteroMix)]
 
 ## Ocean and Ecological Foundation Models

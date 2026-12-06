@@ -1,64 +1,64 @@
 {
   "updatedAt": "2026-12-06",
-  "batch": "conference-backfill-map-language-generation-and-memory",
+  "batch": "conference-backfill-universal-sensing-generation-and-reasoning",
   "addedPaperIds": [
-    "arxiv-2501.00316",
-    "arxiv-2310.14478",
-    "arxiv-2412.13047",
-    "arxiv-2412.14428",
-    "arxiv-2509.16970",
-    "arxiv-2506.00600",
-    "arxiv-2601.17673",
-    "arxiv-2607.24772",
-    "arxiv-2502.18470"
+    "arxiv-2606.23503",
+    "arxiv-2605.20006",
+    "arxiv-2609.31507",
+    "arxiv-2611.08081",
+    "arxiv-2604.04017",
+    "arxiv-2603.04114",
+    "arxiv-2605.23144",
+    "arxiv-2604.13565",
+    "arxiv-2602.14225"
   ],
   "papers": [
     {
-      "id": "arxiv-2501.00316",
-      "label": "Map-based reasoning",
+      "id": "arxiv-2606.23503",
+      "label": "Sensor-agnostic pretraining",
       "reason": {
-        "en": "Evaluates map reasoning across text, API interactions and visual maps.",
-        "zh": "从文本、API 交互与视觉地图评估 foundation models 的地理空间推理。"
+        "en": "Shares a universal patch encoder across sensing modalities and spatial, spectral and temporal resolutions.",
+        "zh": "通过通用 patch encoder，在多种传感器及空间、光谱与时间分辨率之间共享表征。"
       }
     },
     {
-      "id": "arxiv-2412.13047",
-      "label": "Efficient satellite photogrammetry",
+      "id": "arxiv-2605.20006",
+      "label": "Verifiable geospatial self-play",
       "reason": {
-        "en": "Adapts Gaussian splatting to satellite photogrammetry with radiometric, shadow and consistency modeling.",
-        "zh": "将 Gaussian splatting 用于卫星摄影测量，结合辐射校正、阴影与一致性建模。"
+        "en": "Learns satellite-image spatial reasoning through self-play, executable programs and verifiable rewards.",
+        "zh": "通过 self-play、可执行程序与可验证奖励，学习卫星影像空间推理。"
       }
     },
     {
-      "id": "arxiv-2412.14428",
-      "label": "Ecological representation learning",
+      "id": "arxiv-2609.31507",
+      "label": "Long-horizon aerial navigation",
       "reason": {
-        "en": "Learns satellite representations from species observations and textual habitat descriptions.",
-        "zh": "利用物种观测及栖息地文本描述学习卫星影像表征。"
+        "en": "Builds a city-scale satellite-based testbed for instruction following and long-horizon navigation memory.",
+        "zh": "基于卫星影像构建城市尺度测试环境，评估指令跟随与长程导航记忆。"
       }
     },
     {
-      "id": "arxiv-2506.00600",
-      "label": "Satellite-to-ground generation",
+      "id": "arxiv-2611.08081",
+      "label": "Open-vocabulary Earth segmentation",
       "reason": {
-        "en": "Generates consistent ground-level panorama sequences from a satellite image and camera trajectory.",
-        "zh": "从卫星影像和相机轨迹生成跨视角一致的地面全景序列。"
+        "en": "Pairs multimodal Earth observations with geographic mask semantics for open-vocabulary segmentation.",
+        "zh": "结合多模态地球观测与地理语义 mask，支持 open-vocabulary segmentation。"
       }
     },
     {
-      "id": "arxiv-2601.17673",
-      "label": "Spatially faithful unified modeling",
+      "id": "arxiv-2603.04114",
+      "label": "Unified modality translation",
       "reason": {
-        "en": "Unifies remote-sensing understanding and generation with explicit spatial-layout planning.",
-        "zh": "通过显式空间布局规划，统一遥感影像理解与生成。"
+        "en": "Uses one latent diffusion framework for translation across heterogeneous remote-sensing modalities.",
+        "zh": "用统一 latent diffusion 框架，实现不同遥感模态之间的转换。"
       }
     },
     {
-      "id": "arxiv-2607.24772",
-      "label": "Knowledge and evolving memory",
+      "id": "arxiv-2604.13565",
+      "label": "Budgeted high-resolution understanding",
       "reason": {
-        "en": "Combines hierarchical geoscience knowledge with failure-aware memory for remote-sensing tool use.",
-        "zh": "结合层次化地学知识与失败感知记忆，改进遥感 Agent 的工具执行。"
+        "en": "Selects query-relevant visual tokens while preserving small-object evidence within a fixed context budget.",
+        "zh": "在固定 context budget 内选择查询相关 visual tokens，并保留小目标证据。"
       }
     }
   ]

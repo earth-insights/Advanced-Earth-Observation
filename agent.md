@@ -28,6 +28,7 @@ See also [agent evaluation](benchmarks.md#open-vocabulary-and-agent-evaluation).
 - IC-EO: Interpretable Code-based assistant for Earth Observation. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2602.00117)]
 - OpenEarthAgent: A Unified Framework for Tool-Augmented Geospatial Agents. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2602.17665) | [Project](https://github.com/mbzuai-oryx/OpenEarthAgent)]
 - OpenEarth-Agent: From Tool Calling to Tool Creation for Open-Environment Earth Observation. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2603.22148)]
+- GeoBrowse: A Geolocation Benchmark for Agentic Tool Use with Expert-Annotated Reasoning Traces. ECCV'2026. [[Paper](https://www.alphaxiv.org/abs/2604.04017)]
 - RemoteAgent: Bridging Vague Human Intents and Earth Observation with RL-based Agentic MLLMs. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2604.07765)]
 - RS-Claw: Progressive Active Tool Exploration via Hierarchical Skill Trees for Remote Sensing Agents. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2605.13391)]
 - Bringing Agentic Search to Earth Observation Data Discovery. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2607.02387)]
@@ -43,6 +44,7 @@ See also [agent evaluation](benchmarks.md#open-vocabulary-and-agent-evaluation).
 
 ## Learning and Self-Evolution
 
+- GeoX: Mastering Geospatial Reasoning Through Self-Play and Verifiable Rewards. NeurIPS'2026. [[Paper](https://www.alphaxiv.org/abs/2605.20006)]
 - RSMeM: Knowledge-Enhanced Memory Evolution for Remote Sensing Agents with Systematic Evaluation. ACL'2026. [[Paper](https://www.alphaxiv.org/abs/2607.24772)]
 - GeoForge: Non-Parametric Self-Evolving Agents for Earth-Observation Reasoning. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2608.10494)]
 - SimCRAFT: Distilling Remote Sensing Agents via Synthetic Trajectories and Contextual Retrieval-Augmented Fine-Tuning. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2608.30277)]
@@ -50,3 +52,7 @@ See also [agent evaluation](benchmarks.md#open-vocabulary-and-agent-evaluation).
 - RS-Claw-Evolution: Environment-Feedback-Driven Evolution for Lightweight Remote Sensing Agents in Long-Horizon Tasks. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2609.22258)]
 - The Last Remote Sensing Model Built by Humans? Casting Any Earth Observation Task as Recursive Self-Improvement. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2610.18845) | [Code](https://github.com/Yokoya-Lab-UTokyo/RSI4EO)]
 - RemoteEvolver: Expanding Earth Observation Capabilities through Agent Harness Evolution. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2611.27110) | [Code](https://github.com/XuShengXianggg/RemoteEvolver)]
+
+## Embodied Geospatial Navigation
+
+- SatNav: A Scalable Benchmark for Long-Horizon UAV Vision-Language Navigation from Satellite Imagery. NeurIPS'2026. [[Paper](https://www.alphaxiv.org/abs/2609.31507)]

@@ -114,43 +114,45 @@
     "No completed claim before tests, strict build, exact-SHA Pages success and public content verification."
   ],
   "nextActions": [
-    "Verify this batch deployment, public guide JSON and full static HTML, then continue the conference and citation expansion until deadline.",
-    "Scan the 121 browser-discovered AAAI issue links; Python requests returned HTTP 520 while normal browser navigation loaded. Retain track distinctions.",
-    "Resume arxiv-search.json nextStart cursors, pending cited-by cursors and official source-review-needed coverage.",
-    "Resolve RobSense, EcoMapper, Mission Critical and PhySwin identities via author/OpenReview/alphaXiv exact-title search; do not mistake failed searches for absence."
+    "Verify fourth batch workflow SHA and public catalog, JSON, full static bilingual pages; then continue the fifth batch of 2022–2024 conference omissions.",
+    "Fifth metadata/probe in ../conference-expansion-staging: two title aliases verified by exact ordered authors; seven missing overviews require normal UI generation. First two pages are open without submissions.",
+    "AAAI 2026 has 33 actually scanned issue pages; continue only saved unscanned entrances, then older years.",
+    "GeoLM and WildSAT frontiers expanded, and GeoLM→SpaBERT observed before depth-2 expansion. Resume recorded cited-by cursors; do not treat keyword candidates as accepted."
   ],
   "lastBatch": {
-    "checkedAt": "2026-12-06T16:42:36+00:00",
+    "checkedAt": "2026-12-06T16:56:28+00:00",
     "addedPaperIds": [
-      "arxiv-2501.00316",
-      "arxiv-2310.14478",
-      "arxiv-2412.13047",
-      "arxiv-2412.14428",
-      "arxiv-2509.16970",
-      "arxiv-2506.00600",
-      "arxiv-2601.17673",
-      "arxiv-2607.24772",
-      "arxiv-2502.18470"
+      "arxiv-2606.23503",
+      "arxiv-2605.20006",
+      "arxiv-2609.31507",
+      "arxiv-2611.08081",
+      "arxiv-2604.04017",
+      "arxiv-2603.04114",
+      "arxiv-2605.23144",
+      "arxiv-2604.13565",
+      "arxiv-2602.14225"
     ],
-    "papersAfter": 544,
+    "papersAfter": 553,
     "publicationVerification": "pending",
     "validation": {
       "tests": 45,
       "testsState": "passed",
-      "papers": 544,
-      "memberships": 581,
+      "papers": 553,
+      "memberships": 594,
       "topics": 21,
       "buildWarnings": 0,
       "diffCheck": "passed"
     }
   },
-  "lastUpdatedAt": "2026-12-06T16:45:13+00:00",
+  "lastUpdatedAt": "2026-12-06T16:58:18+00:00",
   "coverageSummary": {
     "checkedAt": "2026-12-06T16:45:13+00:00",
     "officialTitleIndexesScanned": 43,
     "parsedTitleCount": 116761,
-    "candidateCount": 2967,
-    "coverageLevel": "Official title screening; six abstract-aware arXiv result pages; partial AAAI issue scans; recorded citation expansions and five primary-HTML bibliography checks. Candidate and semantic review remains incomplete."
+    "candidateCount": 3045,
+    "coverageLevel": "Official title screening; six abstract-aware arXiv result pages; partial AAAI issue scans; recorded citation expansions and five primary-HTML bibliography checks. Candidate and semantic review remains incomplete.",
+    "aaaiIssuesScanned": 33,
+    "aaaiTitlesScanned": 3173
   },
   "completedBatches": [
     {
@@ -224,6 +226,64 @@
         "buildWarnings": 0,
         "diffCheck": "passed"
       }
+    },
+    {
+      "checkedAt": "2026-12-06T16:42:36+00:00",
+      "addedPaperIds": [
+        "arxiv-2501.00316",
+        "arxiv-2310.14478",
+        "arxiv-2412.13047",
+        "arxiv-2412.14428",
+        "arxiv-2509.16970",
+        "arxiv-2506.00600",
+        "arxiv-2601.17673",
+        "arxiv-2607.24772",
+        "arxiv-2502.18470"
+      ],
+      "papersAfter": 544,
+      "publicationVerification": {
+        "state": "verified",
+        "receipt": {
+          "checkedAt": "2026-12-06T16:52:10.213468+00:00",
+          "sha": "a184daa657a3c33afb5faa8bcba7c45af1b1f256",
+          "papers": 544,
+          "alphaXivGuides": 526,
+          "newGuidesVerified": 9,
+          "publicCatalogMatchesLocal": true,
+          "responseCacheFiles": 0
+        },
+        "workflowRun": 47675450063,
+        "workflowConclusion": "success",
+        "completeStaticHtmlMatchesLocal": true,
+        "browserQa": "MapEval bilingual detail page, hierarchy and attribution inspected; rendered title, text and navigation fit the existing dark layout."
+      },
+      "validation": {
+        "tests": 45,
+        "testsState": "passed",
+        "papers": 544,
+        "memberships": 581,
+        "topics": 21,
+        "buildWarnings": 0,
+        "diffCheck": "passed"
+      },
+      "publicationAttempts": [
+        {
+          "workflowRun": 47674993846,
+          "sha": "a184daa657a3c33afb5faa8bcba7c45af1b1f256",
+          "attempt": 1,
+          "state": "failed",
+          "stage": "Deploy",
+          "reason": "GitHub Pages deployment_failed; validation and upload succeeded."
+        },
+        {
+          "workflowRun": 47674993846,
+          "sha": "a184daa657a3c33afb5faa8bcba7c45af1b1f256",
+          "attempt": 2,
+          "state": "failed",
+          "stage": "Deploy",
+          "reason": "Rerun created duplicate github-pages artifacts. Recovery: fresh workflow dispatch at the same SHA, without deleting artifacts."
+        }
+      ]
     }
   ]
 }

@@ -15092,6 +15092,298 @@
       "alphaXivVerifiedAt": "2026-12-06",
       "conferenceTrack": "Findings",
       "authorSource": "https://aclanthology.org/2026.findings-acl.539/"
+    },
+    "arxiv-2606.23503": {
+      "title": "UniverSat: Resolution- and Modality-Agnostic Transformers for Earth Observation",
+      "arxiv": "2606.23503",
+      "arxivVersion": 2,
+      "year": 2026,
+      "venue": "NeurIPS",
+      "authors": [
+        "Yohann Perron",
+        "Guillaume Astruc",
+        "Nicolas Gonthier",
+        "Clement Mallet",
+        "Loic Landrieu"
+      ],
+      "published": "2026-06-22T15:49:45Z",
+      "publicationDate": "2026",
+      "doi": "",
+      "abstract": "Vision Transformers (ViT) dominate computer vision. However, their reliance on rigid patch projectors hinders transfer to Earth Observation (EO), where input modalities, scales, and resolutions vary widely. We introduce UniverSat, a ViT-style backbone built around a Universal Patch Encoder that maps patches from arbitrary spatial, spectral, and temporal resolutions, and from both optical and non-optical sensors, into a shared embedding space with a shared set of weights. This enables training a single model on heterogeneous multimodal corpora via self-supervision, yielding robust, sensor-agnostic spatial features. We validate this approach with strong results across classification and segmentation on standard EO benchmarks from GeoBench, PANGEABench, and SpectralEarth. Our code and models are available at https://github.com/gastruc/UniverSat.",
+      "abstractSource": "arXiv metadata (CC0)",
+      "metadataSource": "https://arxiv.org/abs/2606.23503",
+      "venueSource": "https://neurips.cc/virtual/2026/poster/152652",
+      "identityUrls": [
+        "https://neurips.cc/virtual/2026/poster/152652",
+        "https://arxiv.org/abs/2606.23503",
+        "https://www.alphaxiv.org/abs/2606.23503"
+      ],
+      "verifiedAt": "2026-12-06",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2606.23503",
+      "alphaXivVerifiedAt": "2026-12-06",
+      "conferenceTrack": "Official conference downloads; individual track requires review"
+    },
+    "arxiv-2605.20006": {
+      "title": "GeoX: Mastering Geospatial Reasoning Through Self-Play and Verifiable Rewards",
+      "arxiv": "2605.20006",
+      "arxivVersion": 1,
+      "year": 2026,
+      "venue": "NeurIPS",
+      "authors": [
+        "Kyeongjin Ahn",
+        "Seungeon Lee",
+        "Krishna P. Gummadi",
+        "Meeyoung Cha"
+      ],
+      "published": "2026-05-19T15:37:01Z",
+      "publicationDate": "2026",
+      "doi": "",
+      "abstract": "Geospatial reasoning requires solving image-grounded problems over the complex spatial structure of a scene. However, developing this capability is hindered by the cost of annotating a vast and combinatorial question space. We propose GeoX, a self-play framework that acquires spatial logic through executable programs that yield verifiable rewards, without relying on large-scale human-curated data Given a satellite or aerial image, our framework employs a single multimodal policy that proposes spatial problems as executable programs and solves them under three reasoning modes-abduction, deduction, and induction-over spatial primitives and an image understanding tool. A verifier executes each program to covert a reward signal that jointly optimizes the two roles via reinforcement learning. GeoX consistently improves its base VLMs by up to 5.5 points on average, matching or exceeding conventional baselines trained on millions of curated data. Along-side the proposed method, we release a benchmark for geospatial understanding accumulated through self-play.",
+      "abstractSource": "arXiv metadata (CC0)",
+      "metadataSource": "https://arxiv.org/abs/2605.20006",
+      "venueSource": "https://neurips.cc/virtual/2026/poster/154006",
+      "identityUrls": [
+        "https://neurips.cc/virtual/2026/poster/154006",
+        "https://arxiv.org/abs/2605.20006",
+        "https://www.alphaxiv.org/abs/2605.20006"
+      ],
+      "verifiedAt": "2026-12-06",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2605.20006",
+      "alphaXivVerifiedAt": "2026-12-06",
+      "conferenceTrack": "Official conference downloads; individual track requires review"
+    },
+    "arxiv-2609.31507": {
+      "title": "SatNav: A Scalable Benchmark for Long-Horizon UAV Vision-Language Navigation from Satellite Imagery",
+      "arxiv": "2609.31507",
+      "arxivVersion": 1,
+      "year": 2026,
+      "venue": "NeurIPS",
+      "authors": [
+        "Jiajun Jiang",
+        "Chunliang Hua",
+        "Zichun Chen",
+        "Yanxing Wu",
+        "Zeyuan Yang",
+        "Jie Song",
+        "Xiao Hu"
+      ],
+      "published": "2026-09-25T16:48:44Z",
+      "publicationDate": "2026",
+      "doi": "",
+      "abstract": "Urban uncrewed aerial vehicle (UAV) vision-language navigation (VLN) requires agents to follow instructions across extended urban spaces, inherently demanding long-term memory and geospatial grounding. However, scaling existing benchmarks remains difficult because of their reliance on costly reconstructed 3D assets, limiting geographic diversity and episode scale. To address this, we introduce SatNav, a scalable, long-horizon UAV VLN benchmark built from high-resolution satellite imagery. SatNav targets city-level navigation missions and uses satellite crops as approximations of UAV nadir views for visual observations. Through an automated cue-to-episode pipeline, SatNav constructs 118K episodes from 59 scenes across 18 cities, with an average trajectory length of 379 m. To stress-test long-horizon memory and geospatial reasoning, SatNav defines three task families: Boundary, Landmark, and Route, targeting loop progress tracking, landmark-based spatial grounding, and route following with counting cues. Benchmarking classical VLN agents and recent agents based on large vision-language models (LVLMs) on SatNav shows that city-scale navigation remains challenging. We further introduce SwiftVLN, a modular framework with switchable memory components, and conduct systematic memory-design ablations. Finally, satellite-to-UAV transfer experiments show that satellite-trained navigation models can operate on real-flight UAV observations, showing the practical relevance of SatNav. Our project page: https://eku127.github.io/SatNav/",
+      "abstractSource": "arXiv metadata (CC0)",
+      "metadataSource": "https://arxiv.org/abs/2609.31507",
+      "venueSource": "https://neurips.cc/virtual/2026/poster/139165",
+      "identityUrls": [
+        "https://neurips.cc/virtual/2026/poster/139165",
+        "https://arxiv.org/abs/2609.31507",
+        "https://www.alphaxiv.org/abs/2609.31507"
+      ],
+      "verifiedAt": "2026-12-06",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2609.31507",
+      "alphaXivVerifiedAt": "2026-12-06",
+      "conferenceTrack": "Official conference downloads; individual track requires review"
+    },
+    "arxiv-2611.08081": {
+      "title": "TerraMesh-Masks: Open‑Vocabulary Segmentation for Earth Observation",
+      "arxiv": "2611.08081",
+      "arxivVersion": 1,
+      "year": 2026,
+      "venue": "NeurIPS",
+      "authors": [
+        "Benedikt Blumenstiel",
+        "Hugues Devimeux",
+        "Johannes Jakubik",
+        "Konrad Schindler"
+      ],
+      "published": "2026-11-05T14:31:02Z",
+      "publicationDate": "2026",
+      "doi": "",
+      "abstract": "Open-vocabulary segmentation (OVS) enables models to segment a variety of concepts specified in natural language, removing the need for fixed label sets and fine-tuning. While recent OVS approaches have shown strong performance on natural images, they transfer poorly to Earth observation (EO) data due to differing semantics, scales, sensing modality, and geographic context. To date, large-scale EO-specific datasets and benchmarks for OVS remain scarce. We, therefore, introduce TerraMesh-Masks, a large-scale open-vocabulary segmentation dataset for EO, comprising 16 million binary masks aligned with nine million multimodal TerraMesh samples and annotated using OpenStreetMap and Overture-derived semantics. In addition, we provide an expert-reviewed evaluation set of 523 samples covering over 200 classes to enable robust evaluation. To demonstrate the impact of TerraMesh-Masks, we build an open-vocabulary version of TerraMind. Our results demonstrate significantly improved performance over general-purpose state-of-the-art models reaching 35.18% IoU versus 16.29% for DINOv3.txt and 11.33% for SAM-3. We release the dataset publicly under a permissive license at https://huggingface.co/datasets/ibm-esa-geospatial/TerraMesh-Masks.",
+      "abstractSource": "arXiv metadata (CC0)",
+      "metadataSource": "https://arxiv.org/abs/2611.08081",
+      "venueSource": "https://neurips.cc/virtual/2026/poster/139302",
+      "identityUrls": [
+        "https://neurips.cc/virtual/2026/poster/139302",
+        "https://arxiv.org/abs/2611.08081",
+        "https://www.alphaxiv.org/abs/2611.08081"
+      ],
+      "verifiedAt": "2026-12-06",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2611.08081",
+      "alphaXivVerifiedAt": "2026-12-06",
+      "conferenceTrack": "Official conference downloads; individual track requires review"
+    },
+    "arxiv-2604.04017": {
+      "title": "GeoBrowse: A Geolocation Benchmark for Agentic Tool Use with Expert-Annotated Reasoning Traces",
+      "arxiv": "2604.04017",
+      "arxivVersion": 1,
+      "year": 2026,
+      "venue": "ECCV",
+      "authors": [
+        "Xinyu Geng",
+        "Yanjing Xiao",
+        "Yuyang Zhang",
+        "Hanwen Wang",
+        "Xinyan Liu",
+        "Rui Min",
+        "Tianqing Fang",
+        "Yi R. Fung"
+      ],
+      "published": "2026-04-05T08:29:52Z",
+      "publicationDate": "2026",
+      "doi": "",
+      "abstract": "Deep research agents integrate fragmented evidence through multi-step tool use. BrowseComp offers a text-only testbed for such agents, but existing multimodal benchmarks rarely require both weak visual cues composition and BrowseComp-style multi-hop verification. Geolocation is a natural testbed because answers depend on combining multiple ambiguous visual cues and validating them with open-web evidence. Thus, we introduce GeoBrowse, a geolocation benchmark that combines visual reasoning with knowledge-intensive multi-hop queries. Level 1 tests extracting and composing fragmented visual cues, and Level 2 increases query difficulty by injecting long-tail knowledge and obfuscating key entities. To support evaluation, we provide an agentic workflow GATE with five think-with-image tools and four knowledge-intensive tools, and release expert-annotated stepwise traces grounded in verifiable evidence for trajectory-level analysis. Experiments show that GATE outperforms direct inference and open-source agents, indicating that no-tool, search-only or image-only setups are insufficient. Gains come from coherent, level-specific tool-use plans rather than more tool calls, as they more reliably reach annotated key evidence steps and make fewer errors when integrating into the final decision. The GeoBrowse bernchmark and codes are provided in https://github.com/ornamentt/GeoBrowse",
+      "abstractSource": "arXiv metadata (CC0)",
+      "metadataSource": "https://arxiv.org/abs/2604.04017",
+      "venueSource": "https://eccv.ecva.net/virtual/2026/poster/3259",
+      "identityUrls": [
+        "https://eccv.ecva.net/virtual/2026/poster/3259",
+        "https://arxiv.org/abs/2604.04017",
+        "https://www.alphaxiv.org/abs/2604.04017"
+      ],
+      "verifiedAt": "2026-12-06",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2604.04017",
+      "alphaXivVerifiedAt": "2026-12-06",
+      "conferenceTrack": "Main conference accepted list"
+    },
+    "arxiv-2603.04114": {
+      "title": "Any2Any: Unified Arbitrary Modality Translation for Remote Sensing",
+      "arxiv": "2603.04114",
+      "arxivVersion": 2,
+      "year": 2026,
+      "venue": "ICML",
+      "authors": [
+        "Haoyang Chen",
+        "Jing Zhang",
+        "Hebaixu Wang",
+        "Shiqin Wang",
+        "Pohsun Huang",
+        "Jiayuan Li",
+        "Haonan Guo",
+        "Di Wang",
+        "Zheng Wang",
+        "Bo Du"
+      ],
+      "published": "2026-03-04T14:33:26Z",
+      "publicationDate": "2026",
+      "doi": "",
+      "abstract": "Multi-modal remote sensing imagery provides complementary observations of the same geographic scene, yet such observations are frequently incomplete in practice. Existing cross-modal translation methods treat each modality pair as an independent task, resulting in quadratic complexity and limited generalization to unseen modality combinations. We formulate Any-to-Any translation as inference over a shared latent representation of the scene, where different modalities correspond to partial observations of the same underlying semantics. Based on this formulation, we propose Any2Any, a unified latent diffusion framework that projects heterogeneous inputs into a geometrically aligned latent space. Such structure performs anchored latent regression with a shared backbone, decoupling modality-specific representation learning from semantic mapping. Moreover, lightweight target-specific residual adapters are used to correct systematic latent mismatches without increasing inference complexity. To support learning under sparse but connected supervision, we introduce RST-1M, the first million-scale remote sensing dataset with paired observations across five sensing modalities, providing supervision anchors for any-to-any translation. Experiments across 14 translation tasks show that Any2Any consistently outperforms pairwise translation methods and exhibits strong zero-shot generalization to unseen modality pairs. Code and models are available at https://github.com/MiliLab/Any2Any.",
+      "abstractSource": "arXiv metadata (CC0)",
+      "metadataSource": "https://arxiv.org/abs/2603.04114",
+      "venueSource": "https://icml.cc/virtual/2026/poster/66068",
+      "identityUrls": [
+        "https://icml.cc/virtual/2026/poster/66068",
+        "https://arxiv.org/abs/2603.04114",
+        "https://www.alphaxiv.org/abs/2603.04114"
+      ],
+      "verifiedAt": "2026-12-06",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2603.04114",
+      "alphaXivVerifiedAt": "2026-12-06",
+      "conferenceTrack": "Official conference downloads; individual track requires review"
+    },
+    "arxiv-2605.23144": {
+      "title": "SLIP-RS: Structured-Attribute Language-Image Pre-Training for Remote Sensing Object Detection",
+      "arxiv": "2605.23144",
+      "arxivVersion": 1,
+      "year": 2026,
+      "venue": "ICML",
+      "authors": [
+        "Chenxu Wang",
+        "Yuxuan Li",
+        "Yunheng Li",
+        "Xiang Li",
+        "Jingyuan Xia",
+        "Qibin Hou"
+      ],
+      "published": "2026-05-22T01:50:19Z",
+      "publicationDate": "2026",
+      "doi": "",
+      "abstract": "Existing language-image pre-training for remote sensing object detection is constrained by Monolithic Label Learning, which relies on exhaustively enumerating open-set categories via black-box data to acquire fine-grained representations, creating a dependency incompatible with the domain's inherent data scarcity. To transcend this bottleneck, we propose SLIP-RS, establishing a Structured-Attribute Decoupling Paradigm that maps the open-ended category space into a finite, physically meaningful attribute space, unlocking fine-grained discriminability via explicit structural logic. This paradigm is realized via two technical pillars: (1) Structured-Attribute Contrastive Learning, which enforces the learning of decoupled intrinsic visual logic via combinatorial attribute augmentation; and (2) Conformal Attribute Reliability Engine, which leverages conformal prediction theory to rigorously distill high-fidelity supervision from noisy sources, yielding RS-Attribute-15M, the largest dataset with over 15 million attribute annotations. Extensive experiments demonstrate that SLIP-RS establishes unprecedented performance in fine-grained detection and cross-domain generalization, validating structured attributes as a vital foundation for remote sensing. Code: https://github.com/facias914/SLIP-RS.",
+      "abstractSource": "arXiv metadata (CC0)",
+      "metadataSource": "https://arxiv.org/abs/2605.23144",
+      "venueSource": "https://icml.cc/virtual/2026/poster/64396",
+      "identityUrls": [
+        "https://icml.cc/virtual/2026/poster/64396",
+        "https://arxiv.org/abs/2605.23144",
+        "https://www.alphaxiv.org/abs/2605.23144"
+      ],
+      "verifiedAt": "2026-12-06",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2605.23144",
+      "alphaXivVerifiedAt": "2026-12-06",
+      "conferenceTrack": "Official conference downloads; individual track requires review"
+    },
+    "arxiv-2604.13565": {
+      "title": "UHR-BAT: Budget-Aware Token Compression Vision-Language model for Ultra-High-Resolution Remote Sensing",
+      "arxiv": "2604.13565",
+      "arxivVersion": 1,
+      "year": 2026,
+      "venue": "ICML",
+      "authors": [
+        "Yunkai Dang",
+        "Minxin Dai",
+        "Yuekun Yang",
+        "Zhangnan Li",
+        "Wenbin Li",
+        "Feng Miao",
+        "Yang Gao"
+      ],
+      "published": "2026-04-15T07:21:37Z",
+      "publicationDate": "2026",
+      "doi": "",
+      "abstract": "Ultra-high-resolution (UHR) remote sensing imagery couples kilometer-scale context with query-critical evidence that may occupy only a few pixels. Such vast spatial scale leads to a quadratic explosion of visual tokens and hinders the extraction of information from small objects. Previous works utilize direct downsampling, dense tiling, or global top-k pruning, which either compromise query-critical image details or incur unpredictable compute. In this paper, we propose UHR-BAT, a query-guided and region-faithful token compression framework to efficiently select visual tokens under a strict context budget. Specifically, we leverage text-guided, multi-scale importance estimation for visual tokens, effectively tackling the challenge of achieving precise yet low-cost feature extraction. Furthermore, by introducing region-wise preserve and merge strategies, we mitigate visual token redundancy, further driving down the computational budget. Experimental results show that UHR-BAT achieves state-of-the-art performance across various benchmarks. Code will be available at https://github.com/Yunkaidang/UHR.",
+      "abstractSource": "arXiv metadata (CC0)",
+      "metadataSource": "https://arxiv.org/abs/2604.13565",
+      "venueSource": "https://icml.cc/virtual/2026/poster/65754",
+      "identityUrls": [
+        "https://icml.cc/virtual/2026/poster/65754",
+        "https://arxiv.org/abs/2604.13565",
+        "https://www.alphaxiv.org/abs/2604.13565"
+      ],
+      "verifiedAt": "2026-12-06",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2604.13565",
+      "alphaXivVerifiedAt": "2026-12-06",
+      "conferenceTrack": "Official conference downloads; individual track requires review"
+    },
+    "arxiv-2602.14225": {
+      "title": "Text Before Vision: Staged Knowledge Injection Matters for Agentic RLVR in Ultra-High-Resolution Remote Sensing Understanding",
+      "arxiv": "2602.14225",
+      "arxivVersion": 1,
+      "year": 2026,
+      "venue": "ICML",
+      "authors": [
+        "Fengxiang Wang",
+        "Mingshuo Chen",
+        "Yueying Li",
+        "Yajie Yang",
+        "Yuhao Zhou",
+        "Di Wang",
+        "Yifan Zhang",
+        "Haoyu Wang",
+        "Haiyan Zhao",
+        "Hongda Sun",
+        "Long Lan",
+        "Jun Song",
+        "Yulin Wang",
+        "Jing Zhang",
+        "Wenlong Zhang",
+        "Bo Du"
+      ],
+      "published": "2026-02-15T16:40:33Z",
+      "publicationDate": "2026",
+      "doi": "",
+      "abstract": "Multimodal reasoning for ultra-high-resolution (UHR) remote sensing (RS) is usually bottlenecked by visual evidence acquisition: the model necessitates localizing tiny task-relevant regions in massive pixel spaces. While Agentic Reinforcement Learning with Verifiable Rewards (RLVR) using zoom-in tools offers a path forward, we find that standard reinforcement learning struggles to navigate these vast visual spaces without structured domain priors. In this paper, we investigate the interplay between post-training paradigms: comparing Cold-start Supervised Fine-Tuning (SFT), RLVR, and Agentic RLVR on the UHR RS benchmark.Our controlled studies yield a counter-intuitive finding: high-quality Earth-science text-only QA is a primary driver of UHR visual reasoning gains. Despite lacking images, domain-specific text injects the concepts, mechanistic explanations, and decision rules necessary to guide visual evidence retrieval.Based on this, we propose a staged knowledge injection recipe: (1) cold-starting with scalable, knowledge-graph-verified Earth-science text QA to instill reasoning structures;and (2) \"pre-warming\" on the same hard UHR image-text examples during SFT to stabilize and amplify subsequent tool-based RL. This approach achieves a 60.40% Pass@1 on XLRS-Bench, significantly outperforming larger general purpose models (e.g., GPT-5.2, Gemini 3.0 Pro, Intern-S1) and establishing a new state-of-the-art.",
+      "abstractSource": "arXiv metadata (CC0)",
+      "metadataSource": "https://arxiv.org/abs/2602.14225",
+      "venueSource": "https://icml.cc/virtual/2026/poster/66614",
+      "identityUrls": [
+        "https://icml.cc/virtual/2026/poster/66614",
+        "https://arxiv.org/abs/2602.14225",
+        "https://www.alphaxiv.org/abs/2602.14225"
+      ],
+      "verifiedAt": "2026-12-06",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2602.14225",
+      "alphaXivVerifiedAt": "2026-12-06",
+      "conferenceTrack": "Official conference downloads; individual track requires review"
     }
   }
 }

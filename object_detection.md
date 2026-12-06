@@ -25,6 +25,7 @@
 ## Open-World and Multimodal Detection
 
 - Beyond Open Vocabulary: Multimodal Prompting for Object Detection in Remote Sensing Images. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2602.01954)]
+- SLIP-RS: Structured-Attribute Language-Image Pre-Training for Remote Sensing Object Detection. ICML'2026. [[Paper](https://www.alphaxiv.org/abs/2605.23144)]
 - Hyperbolic Geometry for Open-World Object Detection in Remote Sensing Imagery. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2609.09626)]
 - SetOPD: From Few Visual Exemplars to Multimodal Candidate Sets for Remote-Sensing Open-Prompt Detection. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2609.32529)]
 

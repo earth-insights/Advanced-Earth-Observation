@@ -47,6 +47,7 @@ Related model-specific evaluations are also listed under [vision-language models
 - EO-Gym: A Multimodal, Interactive Environment for Earth Observation Agents. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2605.01250)]
 - Can LLM Agents Respond to Disasters? Benchmarking Heterogeneous Geospatial Reasoning in Emergency Operations. NeurIPS'2026. [[Paper](https://www.alphaxiv.org/abs/2605.11633) | [Project](https://github.com/Junjue-Wang/DORA)]
 - OVEarth-Bench: Evaluating Category Breadth and Query Diversity for Open-Vocabulary Earth Observation. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2607.27278) | [Project](https://earth-insights.github.io/OVEarth-bench/)]
+- SatNav: A Scalable Benchmark for Long-Horizon UAV Vision-Language Navigation from Satellite Imagery. NeurIPS'2026. [[Paper](https://www.alphaxiv.org/abs/2609.31507)]
 - SciOVS: Benchmarking Open-Vocabulary Segmentation for Scientific Applications in Earth Observation. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2612.03538)]
 - PhiLiveBench: Benchmarking LLMs in Agentic Frameworks for Earth Observation. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2612.03735)]
 
@@ -54,3 +55,4 @@ Related model-specific evaluations are also listed under [vision-language models
 
 - Large Language Models are Geographically Biased. ICML'2024. [[Paper](https://www.alphaxiv.org/abs/2402.02680)]
 - MapEval: A Map-Based Evaluation of Geo-Spatial Reasoning in Foundation Models. ICML'2025. [[Paper](https://www.alphaxiv.org/abs/2501.00316)]
+- GeoBrowse: A Geolocation Benchmark for Agentic Tool Use with Expert-Annotated Reasoning Traces. ECCV'2026. [[Paper](https://www.alphaxiv.org/abs/2604.04017)]

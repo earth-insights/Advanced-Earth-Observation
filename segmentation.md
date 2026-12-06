@@ -23,6 +23,7 @@
 - Few-Shot Open-Vocabulary Remote Sensing Segmentation via Textual Inversion. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2607.25563)]
 - Standalone DINOv3 for Training-Free Open-Vocabulary Semantic Segmentation in Remote Sensing. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2608.03023)]
 - SatOV: Restoring Spatial Priors for Training-Free Open-Vocabulary Segmentation in Remote Sensing Imagery. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2609.22834)]
+- TerraMesh-Masks: Open‑Vocabulary Segmentation for Earth Observation. NeurIPS'2026. [[Paper](https://www.alphaxiv.org/abs/2611.08081)]
 - Puzzle: One Pass Is Not Enough for Open-Vocabulary Remote Sensing Segmentation. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2611.19146)]
 - ROSE-SAM3: Response-Oriented Prompt Selection for Open-Vocabulary Remote Sensing Segmentation. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2611.28112) | [Project](https://github.com/YanghuiSong/ROSE-SAM3)]
 - HS-OVSeg: Multi-Granularity Open-Vocabulary Semantic Segmentation in Remote Sensing via Heterogeneous Supervision. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2611.32518)]
