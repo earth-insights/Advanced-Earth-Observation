@@ -120,34 +120,44 @@
     "Resume stored cited-by cursors and extend primary HTML reference checks; MapEval has now been expanded in both directions."
   ],
   "lastBatch": {
-    "checkedAt": "2026-12-06T17:15:49+00:00",
+    "checkedAt": "2026-12-06T17:38:12+00:00",
     "addedPaperIds": [
-      "arxiv-2210.12213",
-      "arxiv-2301.01893",
-      "arxiv-2310.14777",
-      "arxiv-2410.01698",
-      "arxiv-2406.01917",
-      "arxiv-2406.18572",
-      "arxiv-2111.15491",
-      "arxiv-2204.13861",
-      "arxiv-2404.11537",
-      "arxiv-2407.08061",
-      "arxiv-2406.19967",
-      "arxiv-2402.01444"
+      "arxiv-2603.16307",
+      "arxiv-2604.20623",
+      "arxiv-2301.04944",
+      "arxiv-2306.12085",
+      "arxiv-2401.01482",
+      "arxiv-2403.16605",
+      "arxiv-2407.09920",
+      "arxiv-2310.02031",
+      "arxiv-2307.10422",
+      "arxiv-2401.05932",
+      "arxiv-2306.01984",
+      "arxiv-2402.06861",
+      "arxiv-2402.07204",
+      "arxiv-2406.12360",
+      "arxiv-2407.04952",
+      "arxiv-2506.14674"
     ],
-    "papersAfter": 565,
+    "papersAfter": 581,
     "publicationVerification": "pending",
     "validation": {
       "tests": 45,
       "testsState": "passed",
-      "papers": 565,
-      "memberships": 611,
+      "papers": 581,
+      "memberships": 636,
       "topics": 21,
       "buildWarnings": 0,
       "diffCheck": "passed"
-    }
+    },
+    "deferredPaperIds": [
+      "arxiv-2303.14672"
+    ],
+    "deduplicatedExistingPaperIds": [
+      "arxiv-2506.23219"
+    ]
   },
-  "lastUpdatedAt": "2026-12-06T17:15:49+00:00",
+  "lastUpdatedAt": "2026-12-06T17:38:12+00:00",
   "coverageSummary": {
     "checkedAt": "2026-12-06T17:16:47+00:00",
     "officialTitleIndexesScanned": 43,
@@ -327,6 +337,59 @@
         "buildWarnings": 0,
         "diffCheck": "passed"
       }
+    },
+    {
+      "checkedAt": "2026-12-06T17:15:49+00:00",
+      "addedPaperIds": [
+        "arxiv-2210.12213",
+        "arxiv-2301.01893",
+        "arxiv-2310.14777",
+        "arxiv-2410.01698",
+        "arxiv-2406.01917",
+        "arxiv-2406.18572",
+        "arxiv-2111.15491",
+        "arxiv-2204.13861",
+        "arxiv-2404.11537",
+        "arxiv-2407.08061",
+        "arxiv-2406.19967",
+        "arxiv-2402.01444"
+      ],
+      "papersAfter": 565,
+      "publicationVerification": {
+        "state": "verified",
+        "receipt": {
+          "checkedAt": "2026-12-06T17:20:44.429094+00:00",
+          "sha": "23e4c82e11636fef0f27442643d93c3b77e1a898",
+          "papers": 565,
+          "alphaXivGuides": 547,
+          "newGuidesVerified": 12,
+          "publicCatalogMatchesLocal": true,
+          "responseCacheFiles": 0
+        },
+        "workflowRun": 47678219736,
+        "workflowConclusion": "success",
+        "completeStaticHtmlMatchesLocal": true,
+        "browserQa": "Mission Critical full Chinese body, figures and source attribution inspected; English toggle functional and long title fits without horizontal overflow."
+      },
+      "validation": {
+        "tests": 45,
+        "testsState": "passed",
+        "papers": 565,
+        "memberships": 611,
+        "topics": 21,
+        "buildWarnings": 0,
+        "diffCheck": "passed"
+      }
     }
-  ]
+  ],
+  "sourceAccessNotes": {
+    "openalexContinuation": {
+      "state": "permission-error",
+      "httpStatus": 401,
+      "seed": "candidate-dd5d78b92b1e56b4",
+      "checkedAt": "2026-12-06T17:31:03+00:00",
+      "continuationSaved": true,
+      "action": "Do not treat authorization error as rate limiting. Preserve remaining cursors and use primary references and Scholar citation pages."
+    }
+  }
 }

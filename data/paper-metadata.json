@@ -7855,11 +7855,24 @@
       "abstractSource": "arXiv metadata (CC0)",
       "metadataSource": "https://arxiv.org/abs/2506.23219",
       "identityUrls": [
-        "https://www.alphaxiv.org/abs/2506.23219"
+        "https://www.alphaxiv.org/abs/2506.23219",
+        "https://openaccess.thecvf.com/content/ICCV2025/html/Feng_UrbanLLaVA_A_Multi-modal_Large_Language_Model_for_Urban_Intelligence_ICCV_2025_paper.html"
       ],
       "verifiedAt": "2026-12-06",
       "alphaXivUrl": "https://www.alphaxiv.org/abs/2506.23219",
-      "alphaXivVerifiedAt": "2026-12-06"
+      "alphaXivVerifiedAt": "2026-12-06",
+      "aliases": [
+        "UrbanLLaVA: A Multi-modal Large Language Model for Urban Intelligence"
+      ],
+      "venueSource": "https://openaccess.thecvf.com/content/ICCV2025/html/Feng_UrbanLLaVA_A_Multi-modal_Large_Language_Model_for_Urban_Intelligence_ICCV_2025_paper.html",
+      "identityAliasReview": {
+        "decision": "verified-title-alias",
+        "officialTitle": "UrbanLLaVA: A Multi-modal Large Language Model for Urban Intelligence",
+        "preprintTitle": "UrbanLLaVA: A Multi-modal Large Language Model for Urban Intelligence with Spatial Reasoning and Understanding",
+        "authorOrderExactAfterSurnameNormalization": true,
+        "source": "https://openaccess.thecvf.com/content/ICCV2025/html/Feng_UrbanLLaVA_A_Multi-modal_Large_Language_Model_for_Urban_Intelligence_ICCV_2025_paper.html",
+        "reason": "The author-listed arXiv link and exactly matching ordered authors confirm the preprint with the longer subtitle."
+      }
     },
     "arxiv-2507.21745": {
       "title": "Few-Shot Vision-Language Reasoning for Satellite Imagery via Verifiable Rewards",
@@ -15769,6 +15782,514 @@
         "source": "https://export.arxiv.org/api/query?id_list=2402.01444%2C2410.01698",
         "reason": "Conference Position prefix and punctuation difference"
       }
+    },
+    "arxiv-2603.16307": {
+      "title": "NeSy-Route: A Neural-Symbolic Benchmark for Constrained Route Planning in Remote Sensing",
+      "arxiv": "2603.16307",
+      "arxivVersion": 3,
+      "year": 2026,
+      "venue": "ECCV",
+      "authors": [
+        "Ming Yang",
+        "Zhi Zhou",
+        "Shi-Yu Tian",
+        "Kun-Yang Yu",
+        "Lan-Zhe Guo",
+        "Yu-Feng Li"
+      ],
+      "published": "2026-03-17T09:43:00Z",
+      "publicationDate": "2026",
+      "doi": "",
+      "abstract": "Remote sensing underpins crucial applications such as disaster relief and ecological field surveys, where systems must understand complex scenes and constraints and make reliable decisions. Current remote-sensing benchmarks mainly focus on evaluating perception and reasoning capabilities of multimodal large language models (MLLMs). They fail to assess planning capability, stemming either from the difficulty of curating and validating planning tasks at scale or from evaluation protocols that are inaccurate and inadequate. To address these limitations, we introduce NeSy-Route, a large-scale neuro-symbolic benchmark for constrained route planning in remote sensing. Within this benchmark, we introduce an automated data-generation framework that integrates high-fidelity semantic masks with heuristic search to produce diverse route-planning tasks with provably optimal solutions. This allows NeSy-Route to comprehensively evaluate planning across 10,821 route-planning samples, nearly 10 times larger than the largest prior benchmark. Furthermore, a three-level hierarchical neuro-symbolic evaluation protocol is developed to enable accurate assessment and support fine-grained analysis on perception, reasoning, and planning simultaneously. Our comprehensive evaluation of various state-of-the-art MLLMs demonstrates that existing MLLMs show significant deficiencies in perception and planning capabilities. We hope NeSy-Route can support further research and development of more powerful MLLMs for remote sensing. The dataset and code are available at https://mingyang1010.github.io/NeSy-Route/.",
+      "abstractSource": "arXiv metadata (CC0)",
+      "metadataSource": "https://arxiv.org/abs/2603.16307",
+      "venueSource": "https://eccv.ecva.net/virtual/2026/poster/4443",
+      "identityUrls": [
+        "https://eccv.ecva.net/virtual/2026/poster/4443",
+        "https://arxiv.org/abs/2603.16307",
+        "https://www.alphaxiv.org/abs/2603.16307"
+      ],
+      "verifiedAt": "2026-12-06",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2603.16307",
+      "alphaXivVerifiedAt": "2026-12-06",
+      "conferenceTrack": "Main conference accepted list",
+      "authorSource": "https://mingyang1010.github.io/NeSy-Route/",
+      "aliases": [
+        "NeSy-Route: A Neuro-Symbolic Benchmark for Constrained Route Planning in Remote Sensing"
+      ],
+      "identityAliasReview": {
+        "decision": "verified-title-alias",
+        "officialTitle": "NeSy-Route: A Neural-Symbolic Benchmark for Constrained Route Planning in Remote Sensing",
+        "preprintTitle": "NeSy-Route: A Neuro-Symbolic Benchmark for Constrained Route Planning in Remote Sensing",
+        "authorOrderExactAfterSurnameNormalization": true,
+        "source": "https://mingyang1010.github.io/NeSy-Route/",
+        "reason": "Conference title says Neural-Symbolic; the linked author project and arXiv say Neuro-Symbolic. The project directly links this arXiv record and lists all six authors in identical order."
+      }
+    },
+    "arxiv-2604.20623": {
+      "title": "RSRCC: A Remote Sensing Regional Change Comprehension Benchmark Constructed via Retrieval-Augmented Best-of-𝑁 Ranking",
+      "arxiv": "2604.20623",
+      "arxivVersion": 2,
+      "year": 2026,
+      "venue": "NeurIPS",
+      "authors": [
+        "Roie Kazoom",
+        "Yotam Gigi",
+        "George Leifman",
+        "Tomer Shekel",
+        "Genady Beryozkin"
+      ],
+      "published": "2026-04-22T14:38:41Z",
+      "publicationDate": "2026",
+      "doi": "",
+      "abstract": "Traditional change detection identifies where changes occur, but does not explain what changed in natural language. Existing remote sensing change captioning datasets typically describe overall image-level differences, leaving fine-grained localized semantic reasoning largely unexplored. To close this gap, we present RSRCC, a new benchmark for remote sensing change question-answering containing 126k questions, split into 87k training, 17.1k validation, and 22k test instances. Unlike prior datasets, RSRCC is built around localized, change-specific questions that require reasoning about a particular semantic change. To the best of our knowledge, this is the first remote sensing change question-answering benchmark designed explicitly for such fine-grained reasoning-based supervision. To construct RSRCC, we introduce a hierarchical semi-supervised curation pipeline that uses Best-of-N ranking as a critical final ambiguity-resolution stage. First, candidate change regions are extracted from semantic segmentation masks, then initially screened using an image-text embedding model, and finally validated through retrieval-augmented vision-language curation with Best-of-N ranking. This process enables scalable filtering of noisy and ambiguous candidates while preserving semantically meaningful changes. The dataset is available at https://huggingface.co/datasets/google/RSRCC.",
+      "abstractSource": "arXiv metadata (CC0)",
+      "metadataSource": "https://arxiv.org/abs/2604.20623",
+      "venueSource": "https://neurips.cc/virtual/2026/poster/139454",
+      "identityUrls": [
+        "https://neurips.cc/virtual/2026/poster/139454",
+        "https://arxiv.org/abs/2604.20623",
+        "https://www.alphaxiv.org/abs/2604.20623"
+      ],
+      "verifiedAt": "2026-12-06",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2604.20623",
+      "alphaXivVerifiedAt": "2026-12-06",
+      "conferenceTrack": "Main conference poster"
+    },
+    "arxiv-2301.04944": {
+      "title": "ViTs for SITS: Vision Transformers for Satellite Image Time Series",
+      "arxiv": "2301.04944",
+      "arxivVersion": 3,
+      "year": 2023,
+      "venue": "CVPR",
+      "authors": [
+        "Michail Tarasiou",
+        "Erik Chavez",
+        "Stefanos Zafeiriou"
+      ],
+      "published": "2023-01-12T11:33:07Z",
+      "publicationDate": "2023",
+      "doi": "",
+      "abstract": "In this paper we introduce the Temporo-Spatial Vision Transformer (TSViT), a fully-attentional model for general Satellite Image Time Series (SITS) processing based on the Vision Transformer (ViT). TSViT splits a SITS record into non-overlapping patches in space and time which are tokenized and subsequently processed by a factorized temporo-spatial encoder. We argue, that in contrast to natural images, a temporal-then-spatial factorization is more intuitive for SITS processing and present experimental evidence for this claim. Additionally, we enhance the model's discriminative power by introducing two novel mechanisms for acquisition-time-specific temporal positional encodings and multiple learnable class tokens. The effect of all novel design choices is evaluated through an extensive ablation study. Our proposed architecture achieves state-of-the-art performance, surpassing previous approaches by a significant margin in three publicly available SITS semantic segmentation and classification datasets. All model, training and evaluation codes are made publicly available to facilitate further research.",
+      "abstractSource": "arXiv metadata (CC0)",
+      "metadataSource": "https://arxiv.org/abs/2301.04944",
+      "venueSource": "https://openaccess.thecvf.com/content/CVPR2023/html/Tarasiou_ViTs_for_SITS_Vision_Transformers_for_Satellite_Image_Time_Series_CVPR_2023_paper.html",
+      "identityUrls": [
+        "https://openaccess.thecvf.com/content/CVPR2023/html/Tarasiou_ViTs_for_SITS_Vision_Transformers_for_Satellite_Image_Time_Series_CVPR_2023_paper.html",
+        "https://arxiv.org/abs/2301.04944",
+        "https://www.alphaxiv.org/abs/2301.04944"
+      ],
+      "verifiedAt": "2026-12-06",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2301.04944",
+      "alphaXivVerifiedAt": "2026-12-06",
+      "authorSource": "https://openaccess.thecvf.com/content/CVPR2023/html/Tarasiou_ViTs_for_SITS_Vision_Transformers_for_Satellite_Image_Time_Series_CVPR_2023_paper.html"
+    },
+    "arxiv-2306.12085": {
+      "title": "HSR-Diff: Hyperspectral Image Super-Resolution via Conditional Diffusion Models",
+      "arxiv": "2306.12085",
+      "arxivVersion": 1,
+      "year": 2023,
+      "venue": "ICCV",
+      "authors": [
+        "Chanyue Wu",
+        "Dong Wang",
+        "Yunpeng Bai",
+        "Hanyu Mao",
+        "Ying Li",
+        "Qiang Shen"
+      ],
+      "published": "2023-06-21T08:04:30Z",
+      "publicationDate": "2023",
+      "doi": "",
+      "abstract": "Despite the proven significance of hyperspectral images (HSIs) in performing various computer vision tasks, its potential is adversely affected by the low-resolution (LR) property in the spatial domain, resulting from multiple physical factors. Inspired by recent advancements in deep generative models, we propose an HSI Super-resolution (SR) approach with Conditional Diffusion Models (HSR-Diff) that merges a high-resolution (HR) multispectral image (MSI) with the corresponding LR-HSI. HSR-Diff generates an HR-HSI via repeated refinement, in which the HR-HSI is initialized with pure Gaussian noise and iteratively refined. At each iteration, the noise is removed with a Conditional Denoising Transformer (CDF ormer) that is trained on denoising at different noise levels, conditioned on the hierarchical feature maps of HR-MSI and LR-HSI. In addition, a progressive learning strategy is employed to exploit the global information of full-resolution images. Systematic experiments have been conducted on four public datasets, demonstrating that HSR-Diff outperforms state-of-the-art methods.",
+      "abstractSource": "arXiv metadata (CC0)",
+      "metadataSource": "https://arxiv.org/abs/2306.12085",
+      "venueSource": "https://openaccess.thecvf.com/content/ICCV2023/html/Wu_HSR-Diff_Hyperspectral_Image_Super-Resolution_via_Conditional_Diffusion_Models_ICCV_2023_paper.html",
+      "identityUrls": [
+        "https://openaccess.thecvf.com/content/ICCV2023/html/Wu_HSR-Diff_Hyperspectral_Image_Super-Resolution_via_Conditional_Diffusion_Models_ICCV_2023_paper.html",
+        "https://arxiv.org/abs/2306.12085",
+        "https://www.alphaxiv.org/abs/2306.12085"
+      ],
+      "verifiedAt": "2026-12-06",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2306.12085",
+      "alphaXivVerifiedAt": "2026-12-06",
+      "authorSource": "https://openaccess.thecvf.com/content/ICCV2023/html/Wu_HSR-Diff_Hyperspectral_Image_Super-Resolution_via_Conditional_Diffusion_Models_ICCV_2023_paper.html"
+    },
+    "arxiv-2401.01482": {
+      "title": "Incorporating Geo-Diverse Knowledge into Prompting for Increased Geographical Robustness in Object Recognition",
+      "arxiv": "2401.01482",
+      "arxivVersion": 2,
+      "year": 2024,
+      "venue": "CVPR",
+      "authors": [
+        "Kyle Buettner",
+        "Sina Malakouti",
+        "Xiang Lorraine Li",
+        "Adriana Kovashka"
+      ],
+      "published": "2024-01-03T01:11:16Z",
+      "publicationDate": "2024",
+      "doi": "",
+      "abstract": "Existing object recognition models have been shown to lack robustness in diverse geographical scenarios due to domain shifts in design and context. Class representations need to be adapted to more accurately reflect an object concept under these shifts. In the absence of training data from target geographies, we hypothesize that geographically diverse descriptive knowledge of categories can enhance robustness. For this purpose, we explore the feasibility of probing a large language model for geography-based object knowledge, and we examine the effects of integrating knowledge into zero-shot and learnable soft prompting with CLIP. Within this exploration, we propose geography knowledge regularization to ensure that soft prompts trained on a source set of geographies generalize to an unseen target set. Accuracy gains over prompting baselines on DollarStreet while training only on Europe data are up to +2.8/1.2/1.6 on target data from Africa/Asia/Americas, and +4.6 overall on the hardest classes. Competitive performance is shown vs. few-shot target training, and analysis is provided to direct future study of geographical robustness.",
+      "abstractSource": "arXiv metadata (CC0)",
+      "metadataSource": "https://arxiv.org/abs/2401.01482",
+      "venueSource": "https://openaccess.thecvf.com/content/CVPR2024/html/Buettner_Incorporating_Geo-Diverse_Knowledge_into_Prompting_for_Increased_Geographical_Robustness_in_CVPR_2024_paper.html",
+      "identityUrls": [
+        "https://openaccess.thecvf.com/content/CVPR2024/html/Buettner_Incorporating_Geo-Diverse_Knowledge_into_Prompting_for_Increased_Geographical_Robustness_in_CVPR_2024_paper.html",
+        "https://arxiv.org/abs/2401.01482",
+        "https://www.alphaxiv.org/abs/2401.01482"
+      ],
+      "verifiedAt": "2026-12-06",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2401.01482",
+      "alphaXivVerifiedAt": "2026-12-06",
+      "authorSource": "https://openaccess.thecvf.com/content/CVPR2024/html/Buettner_Incorporating_Geo-Diverse_Knowledge_into_Prompting_for_Increased_Geographical_Robustness_in_CVPR_2024_paper.html"
+    },
+    "arxiv-2403.16605": {
+      "title": "SatSynth: Augmenting Image-Mask Pairs through Diffusion Models for Aerial Semantic Segmentation",
+      "arxiv": "2403.16605",
+      "arxivVersion": 1,
+      "year": 2024,
+      "venue": "CVPR",
+      "authors": [
+        "Aysim Toker",
+        "Marvin Eisenberger",
+        "Daniel Cremers",
+        "Laura Leal-Taixé"
+      ],
+      "published": "2024-03-25T10:30:22Z",
+      "publicationDate": "2024",
+      "doi": "",
+      "abstract": "In recent years, semantic segmentation has become a pivotal tool in processing and interpreting satellite imagery. Yet, a prevalent limitation of supervised learning techniques remains the need for extensive manual annotations by experts. In this work, we explore the potential of generative image diffusion to address the scarcity of annotated data in earth observation tasks. The main idea is to learn the joint data manifold of images and labels, leveraging recent advancements in denoising diffusion probabilistic models. To the best of our knowledge, we are the first to generate both images and corresponding masks for satellite segmentation. We find that the obtained pairs not only display high quality in fine-scale features but also ensure a wide sampling diversity. Both aspects are crucial for earth observation data, where semantic classes can vary severely in scale and occurrence frequency. We employ the novel data instances for downstream segmentation, as a form of data augmentation. In our experiments, we provide comparisons to prior works based on discriminative diffusion models or GANs. We demonstrate that integrating generated samples yields significant quantitative improvements for satellite semantic segmentation -- both compared to baselines and when training only on the original data.",
+      "abstractSource": "arXiv metadata (CC0)",
+      "metadataSource": "https://arxiv.org/abs/2403.16605",
+      "venueSource": "https://openaccess.thecvf.com/content/CVPR2024/html/Toker_SatSynth_Augmenting_Image-Mask_Pairs_through_Diffusion_Models_for_Aerial_Semantic_CVPR_2024_paper.html",
+      "identityUrls": [
+        "https://openaccess.thecvf.com/content/CVPR2024/html/Toker_SatSynth_Augmenting_Image-Mask_Pairs_through_Diffusion_Models_for_Aerial_Semantic_CVPR_2024_paper.html",
+        "https://arxiv.org/abs/2403.16605",
+        "https://www.alphaxiv.org/abs/2403.16605"
+      ],
+      "verifiedAt": "2026-12-06",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2403.16605",
+      "alphaXivVerifiedAt": "2026-12-06",
+      "authorSource": "https://openaccess.thecvf.com/content/CVPR2024/html/Toker_SatSynth_Augmenting_Image-Mask_Pairs_through_Diffusion_Models_for_Aerial_Semantic_CVPR_2024_paper.html"
+    },
+    "arxiv-2407.09920": {
+      "title": "MutDet: Mutually Optimizing Pre-training for Remote Sensing Object Detection",
+      "arxiv": "2407.09920",
+      "arxivVersion": 2,
+      "year": 2024,
+      "venue": "ECCV",
+      "authors": [
+        "Ziyue Huang",
+        "Yongchao Feng",
+        "Qingjie Liu",
+        "Yunhong Wang"
+      ],
+      "published": "2024-07-13T15:28:15Z",
+      "publicationDate": "2024",
+      "doi": "",
+      "abstract": "Detection pre-training methods for the DETR series detector have been extensively studied in natural scenes, e.g., DETReg. However, the detection pre-training remains unexplored in remote sensing scenes. In existing pre-training methods, alignment between object embeddings extracted from a pre-trained backbone and detector features is significant. However, due to differences in feature extraction methods, a pronounced feature discrepancy still exists and hinders the pre-training performance. The remote sensing images with complex environments and more densely distributed objects exacerbate the discrepancy. In this work, we propose a novel Mutually optimizing pre-training framework for remote sensing object Detection, dubbed as MutDet. In MutDet, we propose a systemic solution against this challenge. Firstly, we propose a mutual enhancement module, which fuses the object embeddings and detector features bidirectionally in the last encoder layer, enhancing their information interaction.Secondly, contrastive alignment loss is employed to guide this alignment process softly and simultaneously enhances detector features' discriminativity. Finally, we design an auxiliary siamese head to mitigate the task gap arising from the introduction of enhancement module. Comprehensive experiments on various settings show new state-of-the-art transfer performance. The improvement is particularly pronounced when data quantity is limited. When using 10% of the DIOR-R data, MutDet improves DetReg by 6.1% in AP50. Codes and models are available at: https://github.com/floatingstarZ/MutDet.",
+      "abstractSource": "arXiv metadata (CC0)",
+      "metadataSource": "https://arxiv.org/abs/2407.09920",
+      "venueSource": "https://www.ecva.net/papers/eccv_2024/papers_ECCV/html/1812_ECCV_2024_paper.php",
+      "identityUrls": [
+        "https://www.ecva.net/papers/eccv_2024/papers_ECCV/html/1812_ECCV_2024_paper.php",
+        "https://arxiv.org/abs/2407.09920",
+        "https://www.alphaxiv.org/abs/2407.09920"
+      ],
+      "verifiedAt": "2026-12-06",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2407.09920",
+      "alphaXivVerifiedAt": "2026-12-06",
+      "conferenceTrack": "Main conference"
+    },
+    "arxiv-2310.02031": {
+      "title": "OceanGPT: A Large Language Model for Ocean Science Tasks",
+      "arxiv": "2310.02031",
+      "arxivVersion": 8,
+      "year": 2024,
+      "venue": "ACL",
+      "authors": [
+        "Zhen Bi",
+        "Ningyu Zhang",
+        "Yida Xue",
+        "Yixin Ou",
+        "Daxiong Ji",
+        "Guozhou Zheng",
+        "Huajun Chen"
+      ],
+      "published": "2023-10-03T13:17:35Z",
+      "publicationDate": "2024",
+      "doi": "",
+      "abstract": "Ocean science, which delves into the oceans that are reservoirs of life and biodiversity, is of great significance given that oceans cover over 70% of our planet's surface. Recently, advances in Large Language Models (LLMs) have transformed the paradigm in science. Despite the success in other domains, current LLMs often fall short in catering to the needs of domain experts like oceanographers, and the potential of LLMs for ocean science is under-explored. The intrinsic reasons are the immense and intricate nature of ocean data as well as the necessity for higher granularity and richness in knowledge. To alleviate these issues, we introduce OceanGPT, the first-ever large language model in the ocean domain, which is expert in various ocean science tasks. We also propose OceanGPT, a novel framework to automatically obtain a large volume of ocean domain instruction data, which generates instructions based on multi-agent collaboration. Additionally, we construct the first oceanography benchmark, OceanBench, to evaluate the capabilities of LLMs in the ocean domain. Though comprehensive experiments, OceanGPT not only shows a higher level of knowledge expertise for oceans science tasks but also gains preliminary embodied intelligence capabilities in ocean technology.",
+      "abstractSource": "arXiv metadata (CC0)",
+      "metadataSource": "https://arxiv.org/abs/2310.02031",
+      "venueSource": "https://aclanthology.org/2024.acl-long.184/",
+      "identityUrls": [
+        "https://aclanthology.org/2024.acl-long.184/",
+        "https://arxiv.org/abs/2310.02031",
+        "https://www.alphaxiv.org/abs/2310.02031"
+      ],
+      "verifiedAt": "2026-12-06",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2310.02031",
+      "alphaXivVerifiedAt": "2026-12-06",
+      "conferenceTrack": "Main conference",
+      "authorSource": "https://aclanthology.org/2024.acl-long.184/"
+    },
+    "arxiv-2307.10422": {
+      "title": "PreDiff: Precipitation Nowcasting with Latent Diffusion Models",
+      "arxiv": "2307.10422",
+      "arxivVersion": 2,
+      "year": 2023,
+      "venue": "NeurIPS",
+      "authors": [
+        "Zhihan Gao",
+        "Xingjian Shi",
+        "Boran Han",
+        "Hao Wang",
+        "Xiaoyong Jin",
+        "Danielle Maddix",
+        "Yi Zhu",
+        "Mu Li",
+        "Yuyang (Bernie) Wang"
+      ],
+      "published": "2023-07-19T19:19:13Z",
+      "publicationDate": "2023",
+      "doi": "",
+      "abstract": "Earth system forecasting has traditionally relied on complex physical models that are computationally expensive and require significant domain expertise. In the past decade, the unprecedented increase in spatiotemporal Earth observation data has enabled data-driven forecasting models using deep learning techniques. These models have shown promise for diverse Earth system forecasting tasks but either struggle with handling uncertainty or neglect domain-specific prior knowledge, resulting in averaging possible futures to blurred forecasts or generating physically implausible predictions. To address these limitations, we propose a two-stage pipeline for probabilistic spatiotemporal forecasting: 1) We develop PreDiff, a conditional latent diffusion model capable of probabilistic forecasts. 2) We incorporate an explicit knowledge alignment mechanism to align forecasts with domain-specific physical constraints. This is achieved by estimating the deviation from imposed constraints at each denoising step and adjusting the transition distribution accordingly. We conduct empirical studies on two datasets: N-body MNIST, a synthetic dataset with chaotic behavior, and SEVIR, a real-world precipitation nowcasting dataset. Specifically, we impose the law of conservation of energy in N-body MNIST and anticipated precipitation intensity in SEVIR. Experiments demonstrate the effectiveness of PreDiff in handling uncertainty, incorporating domain-specific prior knowledge, and generating forecasts that exhibit high operational utility.",
+      "abstractSource": "arXiv metadata (CC0)",
+      "metadataSource": "https://arxiv.org/abs/2307.10422",
+      "venueSource": "https://proceedings.neurips.cc/paper_files/paper/2023/hash/f82ba6a6b981fbbecf5f2ee5de7db39c-Abstract-Conference.html",
+      "identityUrls": [
+        "https://proceedings.neurips.cc/paper_files/paper/2023/hash/f82ba6a6b981fbbecf5f2ee5de7db39c-Abstract-Conference.html",
+        "https://arxiv.org/abs/2307.10422",
+        "https://www.alphaxiv.org/abs/2307.10422"
+      ],
+      "verifiedAt": "2026-12-06",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2307.10422",
+      "alphaXivVerifiedAt": "2026-12-06",
+      "conferenceTrack": "Main conference",
+      "authorSource": "https://proceedings.neurips.cc/paper_files/paper/2023/hash/f82ba6a6b981fbbecf5f2ee5de7db39c-Abstract-Conference.html"
+    },
+    "arxiv-2401.05932": {
+      "title": "DiffDA: a Diffusion model for weather-scale Data Assimilation",
+      "arxiv": "2401.05932",
+      "arxivVersion": 3,
+      "year": 2024,
+      "venue": "ICML",
+      "authors": [
+        "Langwen Huang",
+        "Lukas Gianinazzi",
+        "Yuejiang Yu",
+        "Peter Dominik Dueben",
+        "Torsten Hoefler"
+      ],
+      "published": "2024-01-11T14:11:12Z",
+      "publicationDate": "2024",
+      "doi": "",
+      "abstract": "The generation of initial conditions via accurate data assimilation is crucial for weather forecasting and climate modeling. We propose DiffDA as a denoising diffusion model capable of assimilating atmospheric variables using predicted states and sparse observations. Acknowledging the similarity between a weather forecast model and a denoising diffusion model dedicated to weather applications, we adapt the pretrained GraphCast neural network as the backbone of the diffusion model. Through experiments based on simulated observations from the ERA5 reanalysis dataset, our method can produce assimilated global atmospheric data consistent with observations at 0.25 deg (~30km) resolution globally. This marks the highest resolution achieved by ML data assimilation models. The experiments also show that the initial conditions assimilated from sparse observations (less than 0.96% of gridded data) and 48-hour forecast can be used for forecast models with a loss of lead time of at most 24 hours compared to initial conditions from state-of-the-art data assimilation in ERA5. This enables the application of the method to real-world applications, such as creating reanalysis datasets with autoregressive data assimilation.",
+      "abstractSource": "arXiv metadata (CC0)",
+      "metadataSource": "https://arxiv.org/abs/2401.05932",
+      "venueSource": "https://proceedings.mlr.press/v235/huang24h.html",
+      "identityUrls": [
+        "https://proceedings.mlr.press/v235/huang24h.html",
+        "https://arxiv.org/abs/2401.05932",
+        "https://www.alphaxiv.org/abs/2401.05932"
+      ],
+      "verifiedAt": "2026-12-06",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2401.05932",
+      "alphaXivVerifiedAt": "2026-12-06",
+      "authorSource": "https://proceedings.mlr.press/v235/huang24h.html"
+    },
+    "arxiv-2306.01984": {
+      "title": "DYffusion: A Dynamics-informed Diffusion Model for Spatiotemporal Forecasting",
+      "arxiv": "2306.01984",
+      "arxivVersion": 2,
+      "year": 2023,
+      "venue": "NeurIPS",
+      "authors": [
+        "Salva Rühling Cachay",
+        "Bo Zhao",
+        "Hailey Joren",
+        "Rose Yu"
+      ],
+      "published": "2023-06-03T02:46:31Z",
+      "publicationDate": "2023",
+      "doi": "",
+      "abstract": "While diffusion models can successfully generate data and make predictions, they are predominantly designed for static images. We propose an approach for efficiently training diffusion models for probabilistic spatiotemporal forecasting, where generating stable and accurate rollout forecasts remains challenging, Our method, DYffusion, leverages the temporal dynamics in the data, directly coupling it with the diffusion steps in the model. We train a stochastic, time-conditioned interpolator and a forecaster network that mimic the forward and reverse processes of standard diffusion models, respectively. DYffusion naturally facilitates multi-step and long-range forecasting, allowing for highly flexible, continuous-time sampling trajectories and the ability to trade-off performance with accelerated sampling at inference time. In addition, the dynamics-informed diffusion process in DYffusion imposes a strong inductive bias and significantly improves computational efficiency compared to traditional Gaussian noise-based diffusion models. Our approach performs competitively on probabilistic forecasting of complex dynamics in sea surface temperatures, Navier-Stokes flows, and spring mesh systems.",
+      "abstractSource": "arXiv metadata (CC0)",
+      "metadataSource": "https://arxiv.org/abs/2306.01984",
+      "venueSource": "https://proceedings.neurips.cc/paper_files/paper/2023/hash/8df90a1440ce782d1f5607b7a38f2531-Abstract-Conference.html",
+      "identityUrls": [
+        "https://proceedings.neurips.cc/paper_files/paper/2023/hash/8df90a1440ce782d1f5607b7a38f2531-Abstract-Conference.html",
+        "https://arxiv.org/abs/2306.01984",
+        "https://www.alphaxiv.org/abs/2306.01984"
+      ],
+      "verifiedAt": "2026-12-06",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2306.01984",
+      "alphaXivVerifiedAt": "2026-12-06",
+      "conferenceTrack": "Main conference",
+      "authorSource": "https://proceedings.neurips.cc/paper_files/paper/2023/hash/8df90a1440ce782d1f5607b7a38f2531-Abstract-Conference.html"
+    },
+    "arxiv-2402.06861": {
+      "title": "UrbanKGent: A Unified Large Language Model Agent Framework for Urban Knowledge Graph Construction",
+      "arxiv": "2402.06861",
+      "arxivVersion": 2,
+      "year": 2024,
+      "venue": "NeurIPS",
+      "authors": [
+        "Yansong Ning",
+        "Hao Liu"
+      ],
+      "published": "2024-02-10T01:50:19Z",
+      "publicationDate": "2024",
+      "doi": "",
+      "abstract": "Urban knowledge graph has recently worked as an emerging building block to distill critical knowledge from multi-sourced urban data for diverse urban application scenarios. Despite its promising benefits, urban knowledge graph construction (UrbanKGC) still heavily relies on manual effort, hindering its potential advancement. This paper presents UrbanKGent, a unified large language model agent framework, for urban knowledge graph construction. Specifically, we first construct the knowledgeable instruction set for UrbanKGC tasks (such as relational triplet extraction and knowledge graph completion) via heterogeneity-aware and geospatial-infused instruction generation. Moreover, we propose a tool-augmented iterative trajectory refinement module to enhance and refine the trajectories distilled from GPT-4. Through hybrid instruction fine-tuning with augmented trajectories on Llama 2 and Llama 3 family, we obtain UrbanKGC agent family, consisting of UrbanKGent-7/8/13B version. We perform a comprehensive evaluation on two real-world datasets using both human and GPT-4 self-evaluation. The experimental results demonstrate that UrbanKGent family can not only significantly outperform 31 baselines in UrbanKGC tasks, but also surpass the state-of-the-art LLM, GPT-4, by more than 10% with approximately 20 times lower cost. Compared with the existing benchmark, the UrbanKGent family could help construct an UrbanKG with hundreds of times richer relationships using only one-fifth of the data. Our data and code are available at https://github.com/usail-hkust/UrbanKGent.",
+      "abstractSource": "arXiv metadata (CC0)",
+      "metadataSource": "https://arxiv.org/abs/2402.06861",
+      "venueSource": "https://proceedings.neurips.cc/paper_files/paper/2024/hash/decd42d78c42cea59c95c7c3d40d5e0f-Abstract-Conference.html",
+      "identityUrls": [
+        "https://proceedings.neurips.cc/paper_files/paper/2024/hash/decd42d78c42cea59c95c7c3d40d5e0f-Abstract-Conference.html",
+        "https://arxiv.org/abs/2402.06861",
+        "https://www.alphaxiv.org/abs/2402.06861"
+      ],
+      "verifiedAt": "2026-12-06",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2402.06861",
+      "alphaXivVerifiedAt": "2026-12-06",
+      "conferenceTrack": "Main conference",
+      "authorSource": "https://proceedings.neurips.cc/paper_files/paper/2024/hash/decd42d78c42cea59c95c7c3d40d5e0f-Abstract-Conference.html"
+    },
+    "arxiv-2402.07204": {
+      "title": "ItiNera: Integrating Spatial Optimization with Large Language Models for Open-domain Urban Itinerary Planning",
+      "arxiv": "2402.07204",
+      "arxivVersion": 5,
+      "year": 2024,
+      "venue": "EMNLP Industry",
+      "authors": [
+        "Yihong Tang",
+        "Zhaokai Wang",
+        "Ao Qu",
+        "Yihao Yan",
+        "Zhaofeng Wu",
+        "Dingyi Zhuang",
+        "Jushi Kai",
+        "Kebing Hou",
+        "Xiaotong Guo",
+        "Jinhua Zhao",
+        "Zhan Zhao",
+        "Wei Ma"
+      ],
+      "published": "2024-02-11T13:30:53Z",
+      "publicationDate": "2024",
+      "doi": "10.18653/v1/2024.emnlp-industry.104",
+      "abstract": "Citywalk, a recently popular form of urban travel, requires genuine personalization and understanding of fine-grained requests compared to traditional itinerary planning. In this paper, we introduce the novel task of Open-domain Urban Itinerary Planning (OUIP), which generates personalized urban itineraries from user requests in natural language. We then present ITINERA, an OUIP system that integrates spatial optimization with large language models to provide customized urban itineraries based on user needs. This involves decomposing user requests, selecting candidate points of interest (POIs), ordering the POIs based on cluster-aware spatial optimization, and generating the itinerary. Experiments on real-world datasets and the performance of the deployed system demonstrate our system's capacity to deliver personalized and spatially coherent itineraries compared to current solutions. Source codes of ITINERA are available at https://github.com/YihongT/ITINERA.",
+      "abstractSource": "arXiv metadata (CC0)",
+      "metadataSource": "https://arxiv.org/abs/2402.07204",
+      "venueSource": "https://aclanthology.org/2024.emnlp-industry.104/",
+      "identityUrls": [
+        "https://aclanthology.org/2024.emnlp-industry.104/",
+        "https://arxiv.org/abs/2402.07204",
+        "https://www.alphaxiv.org/abs/2402.07204"
+      ],
+      "verifiedAt": "2026-12-06",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2402.07204",
+      "alphaXivVerifiedAt": "2026-12-06",
+      "conferenceTrack": "Industry",
+      "authorSource": "https://aclanthology.org/2024.emnlp-industry.104/"
+    },
+    "arxiv-2406.12360": {
+      "title": "UrbanLLM: Autonomous Urban Activity Planning and Management with Large Language Models",
+      "arxiv": "2406.12360",
+      "arxivVersion": 1,
+      "year": 2024,
+      "venue": "Findings of EMNLP",
+      "authors": [
+        "Yue Jiang",
+        "Qin Chao",
+        "Yile Chen",
+        "Xiucheng Li",
+        "Shuai Liu",
+        "Gao Cong"
+      ],
+      "published": "2024-06-18T07:41:42Z",
+      "publicationDate": "2024",
+      "doi": "",
+      "abstract": "Location-based services play an critical role in improving the quality of our daily lives. Despite the proliferation of numerous specialized AI models within spatio-temporal context of location-based services, these models struggle to autonomously tackle problems regarding complex urban planing and management. To bridge this gap, we introduce UrbanLLM, a fine-tuned large language model (LLM) designed to tackle diverse problems in urban scenarios. UrbanLLM functions as a problem-solver by decomposing urban-related queries into manageable sub-tasks, identifying suitable spatio-temporal AI models for each sub-task, and generating comprehensive responses to the given queries. Our experimental results indicate that UrbanLLM significantly outperforms other established LLMs, such as Llama and the GPT series, in handling problems concerning complex urban activity planning and management. UrbanLLM exhibits considerable potential in enhancing the effectiveness of solving problems in urban scenarios, reducing the workload and reliance for human experts.",
+      "abstractSource": "arXiv metadata (CC0)",
+      "metadataSource": "https://arxiv.org/abs/2406.12360",
+      "venueSource": "https://aclanthology.org/2024.findings-emnlp.98/",
+      "identityUrls": [
+        "https://aclanthology.org/2024.findings-emnlp.98/",
+        "https://arxiv.org/abs/2406.12360",
+        "https://www.alphaxiv.org/abs/2406.12360"
+      ],
+      "verifiedAt": "2026-12-06",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2406.12360",
+      "alphaXivVerifiedAt": "2026-12-06",
+      "conferenceTrack": "Findings",
+      "authorSource": "https://aclanthology.org/2024.findings-emnlp.98/"
+    },
+    "arxiv-2407.04952": {
+      "title": "Granular Privacy Control for Geolocation with Vision Language Models",
+      "arxiv": "2407.04952",
+      "arxivVersion": 2,
+      "year": 2024,
+      "venue": "EMNLP",
+      "authors": [
+        "Ethan Mendes",
+        "Yang Chen",
+        "James Hays",
+        "Sauvik Das",
+        "Wei Xu",
+        "Alan Ritter"
+      ],
+      "published": "2024-07-06T04:06:55Z",
+      "publicationDate": "2024",
+      "doi": "",
+      "abstract": "Vision Language Models (VLMs) are rapidly advancing in their capability to answer information-seeking questions. As these models are widely deployed in consumer applications, they could lead to new privacy risks due to emergent abilities to identify people in photos, geolocate images, etc. As we demonstrate, somewhat surprisingly, current open-source and proprietary VLMs are very capable image geolocators, making widespread geolocation with VLMs an immediate privacy risk, rather than merely a theoretical future concern. As a first step to address this challenge, we develop a new benchmark, GPTGeoChat, to test the ability of VLMs to moderate geolocation dialogues with users. We collect a set of 1,000 image geolocation conversations between in-house annotators and GPT-4v, which are annotated with the granularity of location information revealed at each turn. Using this new dataset, we evaluate the ability of various VLMs to moderate GPT-4v geolocation conversations by determining when too much location information has been revealed. We find that custom fine-tuned models perform on par with prompted API-based models when identifying leaked location information at the country or city level; however, fine-tuning on supervised data appears to be needed to accurately moderate finer granularities, such as the name of a restaurant or building.",
+      "abstractSource": "arXiv metadata (CC0)",
+      "metadataSource": "https://arxiv.org/abs/2407.04952",
+      "venueSource": "https://aclanthology.org/2024.emnlp-main.957/",
+      "identityUrls": [
+        "https://aclanthology.org/2024.emnlp-main.957/",
+        "https://arxiv.org/abs/2407.04952",
+        "https://www.alphaxiv.org/abs/2407.04952"
+      ],
+      "verifiedAt": "2026-12-06",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2407.04952",
+      "alphaXivVerifiedAt": "2026-12-06",
+      "conferenceTrack": "Main conference",
+      "authorSource": "https://aclanthology.org/2024.emnlp-main.957/"
+    },
+    "arxiv-2506.14674": {
+      "title": "Recognition through Reasoning: Reinforcing Image Geo-localization with Large Vision-Language Models",
+      "arxiv": "2506.14674",
+      "arxivVersion": 2,
+      "year": 2025,
+      "venue": "NeurIPS",
+      "authors": [
+        "Ling Li",
+        "Yao Zhou",
+        "Yuxuan Liang",
+        "Fugee Tsung",
+        "Jiaheng Wei"
+      ],
+      "published": "2025-06-17T16:07:58Z",
+      "publicationDate": "2025",
+      "doi": "",
+      "abstract": "Previous methods for image geo-localization have typically treated the task as either classification or retrieval, often relying on black-box decisions that lack interpretability. The rise of large vision-language models (LVLMs) has enabled a rethinking of geo-localization as a reasoning-driven task grounded in visual cues. However, two major challenges persist. On the data side, existing reasoning-focused datasets are primarily based on street-view imagery, offering limited scene diversity and constrained viewpoints. On the modeling side, current approaches predominantly rely on supervised fine-tuning, which yields only marginal improvements in reasoning capabilities. To address these challenges, we propose a novel pipeline that constructs a reasoning-oriented geo-localization dataset, MP16-Reason, using diverse social media images. We introduce GLOBE, Group-relative policy optimization for Localizability assessment and Optimized visual-cue reasoning, yielding Bi-objective geo-Enhancement for the VLM in recognition and reasoning. GLOBE incorporates task-specific rewards that jointly enhance localizability assessment, visual-cue reasoning, and geolocation accuracy. Both qualitative and quantitative results demonstrate that GLOBE outperforms state-of-the-art open-source LVLMs on geo-localization tasks, particularly in diverse visual scenes, while also generating more insightful and interpretable reasoning trajectories. The data and code are available at https://github.com/lingli1996/GLOBE.",
+      "abstractSource": "arXiv metadata (CC0)",
+      "metadataSource": "https://arxiv.org/abs/2506.14674",
+      "venueSource": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/59b6ba30f798d034a739297e3acbf5ae-Abstract-Conference.html",
+      "identityUrls": [
+        "https://proceedings.neurips.cc/paper_files/paper/2025/hash/59b6ba30f798d034a739297e3acbf5ae-Abstract-Conference.html",
+        "https://arxiv.org/abs/2506.14674",
+        "https://www.alphaxiv.org/abs/2506.14674"
+      ],
+      "verifiedAt": "2026-12-06",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2506.14674",
+      "alphaXivVerifiedAt": "2026-12-06",
+      "conferenceTrack": "Main conference",
+      "authorSource": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/59b6ba30f798d034a739297e3acbf5ae-Abstract-Conference.html"
     }
   }
 }

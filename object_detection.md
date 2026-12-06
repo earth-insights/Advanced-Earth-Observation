@@ -34,3 +34,7 @@
 - RSGround-R1: Rethinking Remote Sensing Visual Grounding through Spatial Reasoning. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2601.21634)]
 - RS-OVC: Open-Vocabulary Counting for Remote-Sensing Data. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2604.08704)]
 - A Unified Framework and Dataset for Oriented Object Visual Grounding in Remote Sensing. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2609.28230) | [Project](https://github.com/wokaikaixinxin/ai4rs)]
+
+## Task-Specific Detection Pretraining
+
+- MutDet: Mutually Optimizing Pre-training for Remote Sensing Object Detection. ECCV'2024. [[Paper](https://www.alphaxiv.org/abs/2407.09920)]

@@ -60,6 +60,7 @@
 ## Grounded Reasoning and Reinforcement Learning
 
 - TinyRS-R1: Compact Multimodal Language Model for Remote Sensing. arXiv'2025. [[Paper](https://www.alphaxiv.org/abs/2505.12099) | [Project](https://github.com/aybora/TinyRS)]
+- Recognition through Reasoning: Reinforcing Image Geo-localization with Large Vision-Language Models. NeurIPS'2025. [[Paper](https://www.alphaxiv.org/abs/2506.14674)]
 - Towards Faithful Reasoning in Remote Sensing: A Perceptually-Grounded GeoSpatial Chain-of-Thought for Vision-Language Models. arXiv'2025. [[Paper](https://www.alphaxiv.org/abs/2509.22221)]
 - Unlocking Zero-Shot Geospatial Reasoning via Indirect Rewards. arXiv'2025. [[Paper](https://www.alphaxiv.org/abs/2510.00072)]
 - ZoomEarth: Active Perception for Ultra-High-Resolution Geospatial Vision-Language Tasks. arXiv'2025. [[Paper](https://www.alphaxiv.org/abs/2511.12267)]
@@ -84,6 +85,8 @@
 - GeoLM: Empowering Language Models for Geospatially Grounded Language Understanding. EMNLP'2023. [[Paper](https://www.alphaxiv.org/abs/2310.14478)]
 - GeoLLM: Extracting Geospatial Knowledge from Large Language Models. ICLR'2024. [[Paper](https://www.alphaxiv.org/abs/2310.06213)]
 - Large Language Models are Geographically Biased. ICML'2024. [[Paper](https://www.alphaxiv.org/abs/2402.02680)]
+- UrbanKGent: A Unified Large Language Model Agent Framework for Urban Knowledge Graph Construction. NeurIPS'2024. [[Paper](https://www.alphaxiv.org/abs/2402.06861)]
+- UrbanLLM: Autonomous Urban Activity Planning and Management with Large Language Models. Findings of EMNLP'2024. [[Paper](https://www.alphaxiv.org/abs/2406.12360)]
 - GeoReasoner: Geo-localization with Reasoning in Street Views using a Large Vision-Language Model. ICML'2024. [[Paper](https://www.alphaxiv.org/abs/2406.18572)]
 - Into the Unknown: Generating Geospatial Descriptions for New Environments. Findings of ACL'2024. [[Paper](https://www.alphaxiv.org/abs/2406.19967)]
 - MapEval: A Map-Based Evaluation of Geo-Spatial Reasoning in Foundation Models. ICML'2025. [[Paper](https://www.alphaxiv.org/abs/2501.00316)]
@@ -92,3 +95,7 @@
 ## Efficient High-Resolution Understanding
 
 - UHR-BAT: Budget-Aware Token Compression Vision-Language model for Ultra-High-Resolution Remote Sensing. ICML'2026. [[Paper](https://www.alphaxiv.org/abs/2604.13565)]
+
+## Earth System and Ocean Language Models
+
+- OceanGPT: A Large Language Model for Ocean Science Tasks. ACL'2024. [[Paper](https://www.alphaxiv.org/abs/2310.02031)]

@@ -28,4 +28,5 @@
 
 ## Spatial-Spectral Fusion
 
+- HSR-Diff: Hyperspectral Image Super-Resolution via Conditional Diffusion Models. ICCV'2023. [[Paper](https://www.alphaxiv.org/abs/2306.12085)]
 - SSDiff: Spatial-spectral Integrated Diffusion Model for Remote Sensing Pansharpening. NeurIPS'2024. [[Paper](https://www.alphaxiv.org/abs/2404.11537)]

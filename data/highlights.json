@@ -1,67 +1,63 @@
 {
   "updatedAt": "2026-12-06",
-  "batch": "conference-backfill-geographic-language-and-generative-sensing",
+  "batch": "conference-backfill-temporal-generative-and-geographic-reasoning",
   "addedPaperIds": [
-    "arxiv-2210.12213",
-    "arxiv-2301.01893",
-    "arxiv-2310.14777",
-    "arxiv-2410.01698",
-    "arxiv-2406.01917",
-    "arxiv-2406.18572",
-    "arxiv-2111.15491",
-    "arxiv-2204.13861",
-    "arxiv-2404.11537",
-    "arxiv-2407.08061",
-    "arxiv-2406.19967",
-    "arxiv-2402.01444"
+    "arxiv-2603.16307",
+    "arxiv-2604.20623",
+    "arxiv-2301.04944",
+    "arxiv-2306.12085",
+    "arxiv-2401.01482",
+    "arxiv-2403.16605",
+    "arxiv-2407.09920",
+    "arxiv-2310.02031",
+    "arxiv-2307.10422",
+    "arxiv-2401.05932",
+    "arxiv-2306.01984",
+    "arxiv-2402.06861",
+    "arxiv-2402.07204",
+    "arxiv-2406.12360",
+    "arxiv-2407.04952",
+    "arxiv-2506.14674"
   ],
   "papers": [
     {
-      "id": "arxiv-2210.12213",
-      "label": "Spatial language pretraining",
+      "id": "arxiv-2603.16307",
+      "label": "Constrained remote-sensing route planning",
       "reason": {
-        "en": "Pretrains geo-entity representations from neighboring map entities with spatial coordinate embeddings.",
-        "zh": "结合邻近地图实体与空间坐标 embedding，预训练 geo-entity 表征。"
+        "en": "Separates perception, rule grounding and route construction in a neuro-symbolic planning benchmark.",
+        "zh": "通过 neuro-symbolic benchmark，分别检验感知、规则 grounding 与路径构建。"
       }
     },
     {
-      "id": "arxiv-2410.01698",
-      "label": "Diffusion-assisted satellite compression",
+      "id": "arxiv-2604.20623",
+      "label": "Localized change comprehension",
       "reason": {
-        "en": "Pairs a lightweight onboard encoder with metadata-conditioned diffusion reconstruction on the ground.",
-        "zh": "将轻量星载 encoder 与地面端 metadata-conditioned diffusion 重建结合。"
+        "en": "Builds region-specific change questions with retrieval-augmented vision-language curation and Best-of-N ranking.",
+        "zh": "通过 retrieval-augmented vision-language 筛选与 Best-of-N ranking，构建针对局部变化的问答。"
       }
     },
     {
-      "id": "arxiv-2406.01917",
-      "label": "Goal-modality-agnostic aerial navigation",
+      "id": "arxiv-2301.04944",
+      "label": "Temporal-spatial satellite transformers",
       "reason": {
-        "en": "Combines cross-modal pretraining and reinforcement learning to localize image or language goals through aerial observations.",
-        "zh": "结合跨模态预训练与 reinforcement learning，利用连续航空观测定位图像或语言目标。"
+        "en": "Factorizes attention in temporal-then-spatial order and encodes satellite acquisition times.",
+        "zh": "按先时间、后空间分解 attention，并编码卫星观测时间。"
       }
     },
     {
-      "id": "arxiv-2406.18572",
-      "label": "Reasoning for visual geolocation",
+      "id": "arxiv-2403.16605",
+      "label": "Joint satellite image-mask generation",
       "reason": {
-        "en": "Uses geolocation-game knowledge and staged vision-language tuning to explain and predict street-view locations.",
-        "zh": "利用地理定位游戏知识及分阶段 vision-language tuning，对街景位置进行推理。"
+        "en": "Learns a joint diffusion distribution over satellite images and segmentation labels for data augmentation.",
+        "zh": "通过 diffusion 联合生成卫星图像及 segmentation label，用于训练数据扩充。"
       }
     },
     {
-      "id": "arxiv-2404.11537",
-      "label": "Spatial-spectral diffusion fusion",
+      "id": "arxiv-2401.05932",
+      "label": "Diffusion-based weather assimilation",
       "reason": {
-        "en": "Separates spatial and spectral branches, then fuses them with alternating projections and frequency modulation.",
-        "zh": "分离空间与光谱分支，再通过 alternating projection 和频率调制进行 diffusion 融合。"
-      }
-    },
-    {
-      "id": "arxiv-2407.08061",
-      "label": "Satellite-to-ground view generation",
-      "reason": {
-        "en": "Conditions diffusion on refined satellite geometry and local geographic priors to generate ground views.",
-        "zh": "利用修正后的卫星几何和局部地理先验，为 diffusion 生成地面视图提供条件。"
+        "en": "Adapts GraphCast as a diffusion backbone to combine forecast states with sparse atmospheric observations.",
+        "zh": "将 GraphCast 适配为 diffusion backbone，融合预测状态与稀疏大气观测。"
       }
     }
   ]

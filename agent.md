@@ -5,8 +5,11 @@ See also [agent evaluation](benchmarks.md#open-vocabulary-and-agent-evaluation).
 ## Tool Use and Geospatial Workflows
 
 - Tree-GPT: Modular Large Language Model Expert System for Forest Remote Sensing Image Understanding and Interactive Analysis. arXiv'2023. [[Paper](https://www.alphaxiv.org/abs/2310.04698)]
+- UrbanKGent: A Unified Large Language Model Agent Framework for Urban Knowledge Graph Construction. NeurIPS'2024. [[Paper](https://www.alphaxiv.org/abs/2402.06861)]
+- ItiNera: Integrating Spatial Optimization with Large Language Models for Open-domain Urban Itinerary Planning. EMNLP Industry'2024. [[Paper](https://www.alphaxiv.org/abs/2402.07204)]
 - Evaluating Tool-Augmented Agents in Remote Sensing Platforms. arXiv'2024. [[Paper](https://www.alphaxiv.org/abs/2405.00709)]
 - RS-Agent: Automating Remote Sensing Tasks through Intelligent Agent. arXiv'2024. [[Project](https://intellisensing.github.io/RS-Agent/) | [Paper](https://www.alphaxiv.org/abs/2406.07089) | [Code](https://github.com/IntelliSensing/RS-Agent)]
+- UrbanLLM: Autonomous Urban Activity Planning and Management with Large Language Models. Findings of EMNLP'2024. [[Paper](https://www.alphaxiv.org/abs/2406.12360)]
 - RescueADI: Adaptive Disaster Interpretation in Remote Sensing Images with Autonomous Agents. arXiv'2024. [[Paper](https://www.alphaxiv.org/abs/2410.13384)]
 - An LLM Agent for Automatic Geospatial Data Analysis. arXiv'2024. [[Paper](https://www.alphaxiv.org/abs/2410.18792) | [Code](https://github.com/Yusin2Chen/GeoAgent)]
 - MineAgent: Towards Remote-Sensing Mineral Exploration with Multimodal Large Language Models. arXiv'2024. [[Paper](https://www.alphaxiv.org/abs/2412.17339)]
@@ -56,4 +59,5 @@ See also [agent evaluation](benchmarks.md#open-vocabulary-and-agent-evaluation).
 ## Embodied Geospatial Navigation
 
 - GOMAA-Geo: GOal Modality Agnostic Active Geo-localization. NeurIPS'2024. [[Paper](https://www.alphaxiv.org/abs/2406.01917)]
+- NeSy-Route: A Neural-Symbolic Benchmark for Constrained Route Planning in Remote Sensing. ECCV'2026. [[Paper](https://www.alphaxiv.org/abs/2603.16307)]
 - SatNav: A Scalable Benchmark for Long-Horizon UAV Vision-Language Navigation from Satellite Imagery. NeurIPS'2026. [[Paper](https://www.alphaxiv.org/abs/2609.31507)]

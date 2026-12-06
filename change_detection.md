@@ -42,6 +42,7 @@
 ## Question Answering and Grounding
 
 - Show Me What and Where has Changed? Question Answering and Grounding for Remote Sensing Change Detection. arXiv'2024. [[Paper](https://www.alphaxiv.org/abs/2410.23828) | [Code](https://github.com/like413/VisTA)]
+- RSRCC: A Remote Sensing Regional Change Comprehension Benchmark Constructed via Retrieval-Augmented Best-of-𝑁 Ranking. NeurIPS'2026. [[Paper](https://www.alphaxiv.org/abs/2604.20623)]
 
 ## Foundation Models for Change Detection
 

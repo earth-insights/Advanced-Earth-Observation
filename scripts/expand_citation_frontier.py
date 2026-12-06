@@ -54,7 +54,7 @@ def main():
         reference_ids = work.get("referenced_works", [])
         references = []
         reference_queries = []
-        for offset in range(0, len(reference_ids), 40):
+        for offset in range(0, len(reference_ids) if args.cited_by_cursor == '*' else 0, 40):
             identifiers = "|".join(w.rsplit("/",1)[-1] for w in reference_ids[offset:offset+40])
             data, url = get("https://api.openalex.org/works", {"filter":"openalex_id:"+identifiers, "per-page":100})
             references.extend(data.get("results", []))
@@ -91,6 +91,7 @@ def main():
         seed["openalexId"] = seed_id
         graph["expansions"].append({"seed":args.seed,"openalexId":seed_id,"checkedAt":checked,"depth":args.depth,
             "referenceIds":len(reference_ids),"referenceMetadataResolved":len(references),
+            "referencesSkippedOnContinuation":args.cited_by_cursor != '*',
             "citedByResultsThisPage":len(cited.get("results",[])),"citedByTotalInRange":cited.get("meta",{}).get("count"),
             "nextCitedByCursor":cited.get("meta",{}).get("next_cursor"),
             "citedByCursor":args.cited_by_cursor,"newTitleCandidates":additions,"requests":requests_made})

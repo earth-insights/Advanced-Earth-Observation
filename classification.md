@@ -8,3 +8,7 @@
 ## World-Model Representation Learning
 
 - FusDreamer: Label-efficient Remote Sensing World Model for Multimodal Data Classification. arXiv'2025. [[Paper](https://www.alphaxiv.org/abs/2503.13814) | [Project](https://github.com/Cimy-wang/FusDreamer)]
+
+## Satellite Image Time Series
+
+- ViTs for SITS: Vision Transformers for Satellite Image Time Series. CVPR'2023. [[Paper](https://www.alphaxiv.org/abs/2301.04944)]

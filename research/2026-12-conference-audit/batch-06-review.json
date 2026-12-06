@@ -1,0 +1,377 @@
+{
+  "checkedAt": "2026-12-06T17:38:12+00:00",
+  "papers": [
+    {
+      "candidate": "candidate-89b88256a6f51d85",
+      "paperId": "arxiv-2506.23219",
+      "title": "UrbanLLaVA: A Multi-modal Large Language Model for Urban Intelligence",
+      "checkedAt": "2026-12-06T17:38:12+00:00",
+      "decision": "verified-existing-title-alias",
+      "source": "https://openaccess.thecvf.com/content/ICCV2025/html/Feng_UrbanLLaVA_A_Multi-modal_Large_Language_Model_for_Urban_Intelligence_ICCV_2025_paper.html"
+    },
+    {
+      "candidate": "candidate-46b8b21945139be0",
+      "paperId": "arxiv-2603.16307",
+      "title": "NeSy-Route: A Neural-Symbolic Benchmark for Constrained Route Planning in Remote Sensing",
+      "checkedAt": "2026-12-06T17:38:12+00:00",
+      "decision": "include",
+      "reason": "A neuro-symbolic route-planning benchmark joins overhead semantic masks, language constraints, A* reference solutions and hierarchical evaluation rather than only testing image question answering.",
+      "sources": [
+        "https://eccv.ecva.net/virtual/2026/poster/4443",
+        "https://arxiv.org/abs/2603.16307"
+      ],
+      "basis": "Official proceedings and primary abstract, exact-title or explicitly author-verified arXiv alias, non-withdrawal and complete bilingual alphaXiv bodies.",
+      "conferenceTrack": "Main conference accepted list",
+      "memberships": [
+        {
+          "file": "benchmarks.md",
+          "section": "Open-Vocabulary and Agent Evaluation"
+        },
+        {
+          "file": "agent.md",
+          "section": "Embodied Geospatial Navigation"
+        }
+      ]
+    },
+    {
+      "candidate": "candidate-7e8e74a2e8b47d87",
+      "paperId": "arxiv-2604.20623",
+      "title": "RSRCC: A Remote Sensing Regional Change Comprehension Benchmark Constructed via Retrieval-Augmented Best-of-𝑁 Ranking",
+      "checkedAt": "2026-12-06T17:38:12+00:00",
+      "decision": "include",
+      "reason": "Localized change reasoning, image-text embedding screening and retrieval-augmented VLM curation advance beyond binary change masks and image-level captioning.",
+      "sources": [
+        "https://neurips.cc/virtual/2026/poster/139454",
+        "https://arxiv.org/abs/2604.20623"
+      ],
+      "basis": "Official proceedings and primary abstract, exact-title or explicitly author-verified arXiv alias, non-withdrawal and complete bilingual alphaXiv bodies.",
+      "conferenceTrack": "Main conference poster",
+      "memberships": [
+        {
+          "file": "change_detection.md",
+          "section": "Question Answering and Grounding"
+        },
+        {
+          "file": "benchmarks.md",
+          "section": "Vision-Language Understanding and Reasoning"
+        }
+      ]
+    },
+    {
+      "candidate": "candidate-a6fa61c0bf7ece13",
+      "paperId": "arxiv-2301.04944",
+      "title": "ViTs for SITS: Vision Transformers for Satellite Image Time Series",
+      "checkedAt": "2026-12-06T17:38:12+00:00",
+      "decision": "include",
+      "reason": "A fully attentional satellite-image-time-series architecture introduces temporal-first factorization, acquisition-time positional encodings and class tokens for classification and dense prediction.",
+      "sources": [
+        "https://openaccess.thecvf.com/content/CVPR2023/html/Tarasiou_ViTs_for_SITS_Vision_Transformers_for_Satellite_Image_Time_Series_CVPR_2023_paper.html",
+        "https://arxiv.org/abs/2301.04944"
+      ],
+      "basis": "Official proceedings and primary abstract, exact-title or explicitly author-verified arXiv alias, non-withdrawal and complete bilingual alphaXiv bodies.",
+      "conferenceTrack": null,
+      "memberships": [
+        {
+          "file": "classification.md",
+          "section": "Satellite Image Time Series"
+        },
+        {
+          "file": "segmentation.md",
+          "section": "Temporal Transformer Architectures"
+        }
+      ]
+    },
+    {
+      "candidate": "candidate-864c3be52be191ec",
+      "paperId": "arxiv-2306.12085",
+      "title": "HSR-Diff: Hyperspectral Image Super-Resolution via Conditional Diffusion Models",
+      "checkedAt": "2026-12-06T17:38:12+00:00",
+      "decision": "include",
+      "reason": "Conditional diffusion and a denoising transformer combine high-resolution multispectral and low-resolution hyperspectral observations for spectral-spatial reconstruction.",
+      "sources": [
+        "https://openaccess.thecvf.com/content/ICCV2023/html/Wu_HSR-Diff_Hyperspectral_Image_Super-Resolution_via_Conditional_Diffusion_Models_ICCV_2023_paper.html",
+        "https://arxiv.org/abs/2306.12085"
+      ],
+      "basis": "Official proceedings and primary abstract, exact-title or explicitly author-verified arXiv alias, non-withdrawal and complete bilingual alphaXiv bodies.",
+      "conferenceTrack": null,
+      "memberships": [
+        {
+          "file": "low_level.md",
+          "section": "Spatial-Spectral Fusion"
+        }
+      ]
+    },
+    {
+      "candidate": "candidate-57ee8f8717b5f3c0",
+      "paperId": "arxiv-2401.01482",
+      "title": "Incorporating Geo-Diverse Knowledge into Prompting for Increased Geographical Robustness in Object Recognition",
+      "checkedAt": "2026-12-06T17:38:12+00:00",
+      "decision": "include",
+      "reason": "Geographically diverse LLM knowledge and soft-prompt regularization explicitly address geographic representation disparities under held-out-region evaluation.",
+      "sources": [
+        "https://openaccess.thecvf.com/content/CVPR2024/html/Buettner_Incorporating_Geo-Diverse_Knowledge_into_Prompting_for_Increased_Geographical_Robustness_in_CVPR_2024_paper.html",
+        "https://arxiv.org/abs/2401.01482"
+      ],
+      "basis": "Official proceedings and primary abstract, exact-title or explicitly author-verified arXiv alias, non-withdrawal and complete bilingual alphaXiv bodies.",
+      "conferenceTrack": null,
+      "memberships": [
+        {
+          "file": "pretraining.md",
+          "section": "Image-Text Contrastive Learning"
+        }
+      ]
+    },
+    {
+      "candidate": "candidate-eaf1734902423341",
+      "paperId": "arxiv-2403.16605",
+      "title": "SatSynth: Augmenting Image-Mask Pairs through Diffusion Models for Aerial Semantic Segmentation",
+      "checkedAt": "2026-12-06T17:38:12+00:00",
+      "decision": "include",
+      "reason": "Joint generative diffusion of images and semantic masks targets label scarcity and class diversity in satellite segmentation.",
+      "sources": [
+        "https://openaccess.thecvf.com/content/CVPR2024/html/Toker_SatSynth_Augmenting_Image-Mask_Pairs_through_Diffusion_Models_for_Aerial_Semantic_CVPR_2024_paper.html",
+        "https://arxiv.org/abs/2403.16605"
+      ],
+      "basis": "Official proceedings and primary abstract, exact-title or explicitly author-verified arXiv alias, non-withdrawal and complete bilingual alphaXiv bodies.",
+      "conferenceTrack": null,
+      "memberships": [
+        {
+          "file": "image_generation.md",
+          "section": "Geographic Generative Models"
+        },
+        {
+          "file": "data_augmentation.md",
+          "section": "Diffusion-Based Image-Mask Augmentation"
+        }
+      ]
+    },
+    {
+      "candidate": "candidate-83d650e3e54b30a1",
+      "paperId": "arxiv-2407.09920",
+      "title": "MutDet: Mutually Optimizing Pre-training for Remote Sensing Object Detection",
+      "checkedAt": "2026-12-06T17:38:12+00:00",
+      "decision": "include",
+      "reason": "Task-specific DETR pretraining with mutual feature interaction, contrastive alignment and an auxiliary siamese head addresses transfer to dense remote-sensing object detection.",
+      "sources": [
+        "https://www.ecva.net/papers/eccv_2024/papers_ECCV/html/1812_ECCV_2024_paper.php",
+        "https://arxiv.org/abs/2407.09920"
+      ],
+      "basis": "Official proceedings and primary abstract, exact-title or explicitly author-verified arXiv alias, non-withdrawal and complete bilingual alphaXiv bodies.",
+      "conferenceTrack": "Main conference",
+      "memberships": [
+        {
+          "file": "pretraining.md",
+          "section": "Detection-Specific Pretraining"
+        },
+        {
+          "file": "object_detection.md",
+          "section": "Task-Specific Detection Pretraining"
+        }
+      ]
+    },
+    {
+      "candidate": "candidate-d4616543341639bf",
+      "paperId": "arxiv-2310.02031",
+      "title": "OceanGPT: A Large Language Model for Ocean Science Tasks",
+      "checkedAt": "2026-12-06T17:38:12+00:00",
+      "decision": "include",
+      "reason": "Ocean-domain language-model adaptation and multi-agent instruction generation extend geoscience foundation-model tooling beyond general chat tasks.",
+      "sources": [
+        "https://aclanthology.org/2024.acl-long.184/",
+        "https://arxiv.org/abs/2310.02031"
+      ],
+      "basis": "Official proceedings and primary abstract, exact-title or explicitly author-verified arXiv alias, non-withdrawal and complete bilingual alphaXiv bodies.",
+      "conferenceTrack": "Main conference",
+      "memberships": [
+        {
+          "file": "large_language_model.md",
+          "section": "Earth System and Ocean Language Models"
+        },
+        {
+          "file": "pretraining.md",
+          "section": "Ocean and Ecological Foundation Models"
+        }
+      ]
+    },
+    {
+      "candidate": "candidate-e2f8e1a9457c3d64",
+      "paperId": "arxiv-2307.10422",
+      "title": "PreDiff: Precipitation Nowcasting with Latent Diffusion Models",
+      "checkedAt": "2026-12-06T17:38:12+00:00",
+      "decision": "include",
+      "reason": "Latent diffusion for Earth-observation precipitation data explicitly represents uncertainty and incorporates domain constraints during sampling.",
+      "sources": [
+        "https://proceedings.neurips.cc/paper_files/paper/2023/hash/f82ba6a6b981fbbecf5f2ee5de7db39c-Abstract-Conference.html",
+        "https://arxiv.org/abs/2307.10422"
+      ],
+      "basis": "Official proceedings and primary abstract, exact-title or explicitly author-verified arXiv alias, non-withdrawal and complete bilingual alphaXiv bodies.",
+      "conferenceTrack": "Main conference",
+      "memberships": [
+        {
+          "file": "earth_systems.md",
+          "section": "Spatiotemporal Forecasting"
+        }
+      ]
+    },
+    {
+      "candidate": "candidate-4a9a6106210a9109",
+      "paperId": "arxiv-2401.05932",
+      "title": "DiffDA: a Diffusion model for weather-scale Data Assimilation",
+      "checkedAt": "2026-12-06T17:38:12+00:00",
+      "decision": "include",
+      "reason": "A pretrained graph weather model becomes a conditional diffusion assimilator; results use simulated sparse ERA5 observations rather than claims of operational sensor deployment.",
+      "sources": [
+        "https://proceedings.mlr.press/v235/huang24h.html",
+        "https://arxiv.org/abs/2401.05932"
+      ],
+      "basis": "Official proceedings and primary abstract, exact-title or explicitly author-verified arXiv alias, non-withdrawal and complete bilingual alphaXiv bodies.",
+      "conferenceTrack": null,
+      "memberships": [
+        {
+          "file": "earth_systems.md",
+          "section": "Data Assimilation and Inverse Modeling"
+        }
+      ]
+    },
+    {
+      "candidate": "candidate-f02c7db788e966f3",
+      "paperId": "arxiv-2306.01984",
+      "title": "DYffusion: A Dynamics-informed Diffusion Model for Spatiotemporal Forecasting",
+      "checkedAt": "2026-12-06T17:38:12+00:00",
+      "decision": "include",
+      "reason": "A dynamics-informed diffusion process uses time-conditioned interpolation for probabilistic multistep forecasting with an explicit sea-surface-temperature evaluation.",
+      "sources": [
+        "https://proceedings.neurips.cc/paper_files/paper/2023/hash/8df90a1440ce782d1f5607b7a38f2531-Abstract-Conference.html",
+        "https://arxiv.org/abs/2306.01984"
+      ],
+      "basis": "Official proceedings and primary abstract, exact-title or explicitly author-verified arXiv alias, non-withdrawal and complete bilingual alphaXiv bodies.",
+      "conferenceTrack": "Main conference",
+      "memberships": [
+        {
+          "file": "earth_systems.md",
+          "section": "Spatiotemporal Forecasting"
+        }
+      ]
+    },
+    {
+      "candidate": "candidate-0a466dc305edd3f5",
+      "paperId": "arxiv-2402.06861",
+      "title": "UrbanKGent: A Unified Large Language Model Agent Framework for Urban Knowledge Graph Construction",
+      "checkedAt": "2026-12-06T17:38:12+00:00",
+      "decision": "include",
+      "reason": "Geospatially infused instructions and iterative tool-assisted trajectory refinement target the construction of urban knowledge graphs.",
+      "sources": [
+        "https://proceedings.neurips.cc/paper_files/paper/2024/hash/decd42d78c42cea59c95c7c3d40d5e0f-Abstract-Conference.html",
+        "https://arxiv.org/abs/2402.06861"
+      ],
+      "basis": "Official proceedings and primary abstract, exact-title or explicitly author-verified arXiv alias, non-withdrawal and complete bilingual alphaXiv bodies.",
+      "conferenceTrack": "Main conference",
+      "memberships": [
+        {
+          "file": "agent.md",
+          "section": "Tool Use and Geospatial Workflows"
+        },
+        {
+          "file": "large_language_model.md",
+          "section": "Geographic Knowledge and Spatial Reasoning"
+        }
+      ]
+    },
+    {
+      "candidate": "candidate-0a3afbde79db1ac9",
+      "paperId": "arxiv-2402.07204",
+      "title": "ItiNera: Integrating Spatial Optimization with Large Language Models for Open-domain Urban Itinerary Planning",
+      "checkedAt": "2026-12-06T17:38:12+00:00",
+      "decision": "include",
+      "reason": "An explicitly geospatial LLM workflow integrates query decomposition, POI retrieval and spatial optimization; preserved as an EMNLP Industry Track contribution.",
+      "sources": [
+        "https://aclanthology.org/2024.emnlp-industry.104/",
+        "https://arxiv.org/abs/2402.07204"
+      ],
+      "basis": "Official proceedings and primary abstract, exact-title or explicitly author-verified arXiv alias, non-withdrawal and complete bilingual alphaXiv bodies.",
+      "conferenceTrack": "Industry",
+      "memberships": [
+        {
+          "file": "agent.md",
+          "section": "Tool Use and Geospatial Workflows"
+        }
+      ]
+    },
+    {
+      "candidate": "candidate-5b16486679dc7d33",
+      "paperId": "arxiv-2406.12360",
+      "title": "UrbanLLM: Autonomous Urban Activity Planning and Management with Large Language Models",
+      "checkedAt": "2026-12-06T17:38:12+00:00",
+      "decision": "include",
+      "reason": "Language-model orchestration of specialist spatiotemporal predictors targets location-based urban planning rather than generic question answering; preserved as Findings of EMNLP.",
+      "sources": [
+        "https://aclanthology.org/2024.findings-emnlp.98/",
+        "https://arxiv.org/abs/2406.12360"
+      ],
+      "basis": "Official proceedings and primary abstract, exact-title or explicitly author-verified arXiv alias, non-withdrawal and complete bilingual alphaXiv bodies.",
+      "conferenceTrack": "Findings",
+      "memberships": [
+        {
+          "file": "agent.md",
+          "section": "Tool Use and Geospatial Workflows"
+        },
+        {
+          "file": "large_language_model.md",
+          "section": "Geographic Knowledge and Spatial Reasoning"
+        }
+      ]
+    },
+    {
+      "candidate": "candidate-cccbdbdd4cf60d23",
+      "paperId": "arxiv-2407.04952",
+      "title": "Granular Privacy Control for Geolocation with Vision Language Models",
+      "checkedAt": "2026-12-06T17:38:12+00:00",
+      "decision": "include",
+      "reason": "An image-geolocation dialogue benchmark studies location-granularity moderation and VLM adaptation for geographic privacy.",
+      "sources": [
+        "https://aclanthology.org/2024.emnlp-main.957/",
+        "https://arxiv.org/abs/2407.04952"
+      ],
+      "basis": "Official proceedings and primary abstract, exact-title or explicitly author-verified arXiv alias, non-withdrawal and complete bilingual alphaXiv bodies.",
+      "conferenceTrack": "Main conference",
+      "memberships": [
+        {
+          "file": "benchmarks.md",
+          "section": "Geolocation Privacy and Responsible Use"
+        }
+      ]
+    },
+    {
+      "candidate": "candidate-302c368a05552e03",
+      "paperId": "arxiv-2506.14674",
+      "title": "Recognition through Reasoning: Reinforcing Image Geo-localization with Large Vision-Language Models",
+      "checkedAt": "2026-12-06T17:38:12+00:00",
+      "decision": "include",
+      "reason": "Task-specific reinforcement learning and reasoning-oriented geolocation data connect LVLM visual evidence with interpretable global localization.",
+      "sources": [
+        "https://proceedings.neurips.cc/paper_files/paper/2025/hash/59b6ba30f798d034a739297e3acbf5ae-Abstract-Conference.html",
+        "https://arxiv.org/abs/2506.14674"
+      ],
+      "basis": "Official proceedings and primary abstract, exact-title or explicitly author-verified arXiv alias, non-withdrawal and complete bilingual alphaXiv bodies.",
+      "conferenceTrack": "Main conference",
+      "memberships": [
+        {
+          "file": "geo-localization.md",
+          "section": "Global Visual Geo-Localization"
+        },
+        {
+          "file": "large_language_model.md",
+          "section": "Grounded Reasoning and Reinforcement Learning"
+        }
+      ]
+    }
+  ],
+  "cacheCleanup": {
+    "files": 32,
+    "bytes": 404057,
+    "existingIdentityVerificationCaches": {
+      "files": 2,
+      "bytes": 18959
+    }
+  }
+}

@@ -1706,7 +1706,7 @@
       "url": "https://openaccess.thecvf.com/content/CVPR2023/html/Tarasiou_ViTs_for_SITS_Vision_Transformers_for_Satellite_Image_Time_Series_CVPR_2023_paper.html",
       "venue": "CVPR",
       "year": 2023,
-      "status": "needs-abstract-review",
+      "status": "published",
       "existingPaperId": null,
       "discoveredAt": "2026-12-06T15:34:33+00:00",
       "discoveries": [
@@ -1722,7 +1722,30 @@
       "keywordGroups": [
         "earth-observation"
       ],
-      "possibleExistingMatches": []
+      "possibleExistingMatches": [],
+      "paperId": "arxiv-2301.04944",
+      "arxiv": "2301.04944",
+      "review": {
+        "checkedAt": "2026-12-06T17:38:12+00:00",
+        "decision": "include",
+        "reason": "A fully attentional satellite-image-time-series architecture introduces temporal-first factorization, acquisition-time positional encodings and class tokens for classification and dense prediction.",
+        "sources": [
+          "https://openaccess.thecvf.com/content/CVPR2023/html/Tarasiou_ViTs_for_SITS_Vision_Transformers_for_Satellite_Image_Time_Series_CVPR_2023_paper.html",
+          "https://arxiv.org/abs/2301.04944"
+        ],
+        "basis": "Official proceedings and primary abstract, exact-title or explicitly author-verified arXiv alias, non-withdrawal and complete bilingual alphaXiv bodies.",
+        "conferenceTrack": null,
+        "memberships": [
+          {
+            "file": "classification.md",
+            "section": "Satellite Image Time Series"
+          },
+          {
+            "file": "segmentation.md",
+            "section": "Temporal Transformer Architectures"
+          }
+        ]
+      }
     },
     "candidate-946aa11b595a88d6": {
       "title": "Semi-Supervised Stereo-Based 3D Object Detection via Cross-View Consensus",
@@ -3891,7 +3914,7 @@
       "url": "https://openaccess.thecvf.com/content/CVPR2024/html/Buettner_Incorporating_Geo-Diverse_Knowledge_into_Prompting_for_Increased_Geographical_Robustness_in_CVPR_2024_paper.html",
       "venue": "CVPR",
       "year": 2024,
-      "status": "needs-abstract-review",
+      "status": "published",
       "existingPaperId": null,
       "discoveredAt": "2026-12-06T15:34:48+00:00",
       "discoveries": [
@@ -3907,7 +3930,26 @@
       "keywordGroups": [
         "geographic-reasoning"
       ],
-      "possibleExistingMatches": []
+      "possibleExistingMatches": [],
+      "paperId": "arxiv-2401.01482",
+      "arxiv": "2401.01482",
+      "review": {
+        "checkedAt": "2026-12-06T17:38:12+00:00",
+        "decision": "include",
+        "reason": "Geographically diverse LLM knowledge and soft-prompt regularization explicitly address geographic representation disparities under held-out-region evaluation.",
+        "sources": [
+          "https://openaccess.thecvf.com/content/CVPR2024/html/Buettner_Incorporating_Geo-Diverse_Knowledge_into_Prompting_for_Increased_Geographical_Robustness_in_CVPR_2024_paper.html",
+          "https://arxiv.org/abs/2401.01482"
+        ],
+        "basis": "Official proceedings and primary abstract, exact-title or explicitly author-verified arXiv alias, non-withdrawal and complete bilingual alphaXiv bodies.",
+        "conferenceTrack": null,
+        "memberships": [
+          {
+            "file": "pretraining.md",
+            "section": "Image-Text Contrastive Learning"
+          }
+        ]
+      }
     },
     "candidate-a2622fa304735883": {
       "title": "View From Above: Orthogonal-View aware Cross-view Localization",
@@ -5613,7 +5655,7 @@
       "url": "https://openaccess.thecvf.com/content/CVPR2024/html/Toker_SatSynth_Augmenting_Image-Mask_Pairs_through_Diffusion_Models_for_Aerial_Semantic_CVPR_2024_paper.html",
       "venue": "CVPR",
       "year": 2024,
-      "status": "needs-abstract-review",
+      "status": "published",
       "existingPaperId": null,
       "discoveredAt": "2026-12-06T15:34:48+00:00",
       "discoveries": [
@@ -5629,7 +5671,30 @@
       "keywordGroups": [
         "earth-observation"
       ],
-      "possibleExistingMatches": []
+      "possibleExistingMatches": [],
+      "paperId": "arxiv-2403.16605",
+      "arxiv": "2403.16605",
+      "review": {
+        "checkedAt": "2026-12-06T17:38:12+00:00",
+        "decision": "include",
+        "reason": "Joint generative diffusion of images and semantic masks targets label scarcity and class diversity in satellite segmentation.",
+        "sources": [
+          "https://openaccess.thecvf.com/content/CVPR2024/html/Toker_SatSynth_Augmenting_Image-Mask_Pairs_through_Diffusion_Models_for_Aerial_Semantic_CVPR_2024_paper.html",
+          "https://arxiv.org/abs/2403.16605"
+        ],
+        "basis": "Official proceedings and primary abstract, exact-title or explicitly author-verified arXiv alias, non-withdrawal and complete bilingual alphaXiv bodies.",
+        "conferenceTrack": null,
+        "memberships": [
+          {
+            "file": "image_generation.md",
+            "section": "Geographic Generative Models"
+          },
+          {
+            "file": "data_augmentation.md",
+            "section": "Diffusion-Based Image-Mask Augmentation"
+          }
+        ]
+      }
     },
     "candidate-0fef65667553a19a": {
       "title": "PBWR: Parametric-Building-Wireframe Reconstruction from Aerial LiDAR Point Clouds",
@@ -8449,7 +8514,7 @@
       "url": "https://openaccess.thecvf.com/content/ICCV2023/html/Wu_HSR-Diff_Hyperspectral_Image_Super-Resolution_via_Conditional_Diffusion_Models_ICCV_2023_paper.html",
       "venue": "ICCV",
       "year": 2023,
-      "status": "needs-abstract-review",
+      "status": "published",
       "existingPaperId": null,
       "discoveredAt": "2026-12-06T15:35:29+00:00",
       "discoveries": [
@@ -8465,7 +8530,26 @@
       "keywordGroups": [
         "earth-observation"
       ],
-      "possibleExistingMatches": []
+      "possibleExistingMatches": [],
+      "paperId": "arxiv-2306.12085",
+      "arxiv": "2306.12085",
+      "review": {
+        "checkedAt": "2026-12-06T17:38:12+00:00",
+        "decision": "include",
+        "reason": "Conditional diffusion and a denoising transformer combine high-resolution multispectral and low-resolution hyperspectral observations for spectral-spatial reconstruction.",
+        "sources": [
+          "https://openaccess.thecvf.com/content/ICCV2023/html/Wu_HSR-Diff_Hyperspectral_Image_Super-Resolution_via_Conditional_Diffusion_Models_ICCV_2023_paper.html",
+          "https://arxiv.org/abs/2306.12085"
+        ],
+        "basis": "Official proceedings and primary abstract, exact-title or explicitly author-verified arXiv alias, non-withdrawal and complete bilingual alphaXiv bodies.",
+        "conferenceTrack": null,
+        "memberships": [
+          {
+            "file": "low_level.md",
+            "section": "Spatial-Spectral Fusion"
+          }
+        ]
+      }
     },
     "candidate-0239403633ffbf7b": {
       "title": "Spatio-temporal Prompting Network for Robust Video Feature Extraction",
@@ -12756,8 +12840,8 @@
       "url": "https://openaccess.thecvf.com/content/ICCV2025/html/Feng_UrbanLLaVA_A_Multi-modal_Large_Language_Model_for_Urban_Intelligence_ICCV_2025_paper.html",
       "venue": "ICCV",
       "year": 2025,
-      "status": "needs-abstract-review",
-      "existingPaperId": null,
+      "status": "already-in-library",
+      "existingPaperId": "arxiv-2506.23219",
       "discoveredAt": "2026-12-06T15:35:57+00:00",
       "discoveries": [
         {
@@ -12777,7 +12861,13 @@
           "id": "arxiv-2506.23219",
           "similarity": 0.766
         }
-      ]
+      ],
+      "paperId": "arxiv-2506.23219",
+      "review": {
+        "checkedAt": "2026-12-06T17:38:12+00:00",
+        "decision": "verified-existing-title-alias",
+        "reason": "Exact arXiv identifier already exists; preserve original ID and guide and add verified conference-title alias/source."
+      }
     },
     "candidate-52e07386209bdc48": {
       "title": "VLM4D: Towards Spatiotemporal Awareness in Vision Language Models",
@@ -13729,7 +13819,7 @@
       "url": "https://proceedings.mlr.press/v235/huang24h.html",
       "venue": "ICML",
       "year": 2024,
-      "status": "needs-abstract-review",
+      "status": "published",
       "existingPaperId": null,
       "discoveredAt": "2026-12-06T15:36:25+00:00",
       "discoveries": [
@@ -13745,7 +13835,26 @@
       "keywordGroups": [
         "earth-systems"
       ],
-      "possibleExistingMatches": []
+      "possibleExistingMatches": [],
+      "paperId": "arxiv-2401.05932",
+      "arxiv": "2401.05932",
+      "review": {
+        "checkedAt": "2026-12-06T17:38:12+00:00",
+        "decision": "include",
+        "reason": "A pretrained graph weather model becomes a conditional diffusion assimilator; results use simulated sparse ERA5 observations rather than claims of operational sensor deployment.",
+        "sources": [
+          "https://proceedings.mlr.press/v235/huang24h.html",
+          "https://arxiv.org/abs/2401.05932"
+        ],
+        "basis": "Official proceedings and primary abstract, exact-title or explicitly author-verified arXiv alias, non-withdrawal and complete bilingual alphaXiv bodies.",
+        "conferenceTrack": null,
+        "memberships": [
+          {
+            "file": "earth_systems.md",
+            "section": "Data Assimilation and Inverse Modeling"
+          }
+        ]
+      }
     },
     "candidate-595016b78443a070": {
       "title": "MFTN: A Multi-scale Feature Transfer Network Based on IMatchFormer for Hyperspectral Image Super-Resolution",
@@ -15780,7 +15889,7 @@
       "url": "https://aclanthology.org/2024.acl-long.184/",
       "venue": "ACL",
       "year": 2024,
-      "status": "needs-abstract-review",
+      "status": "published",
       "existingPaperId": null,
       "discoveredAt": "2026-12-06T15:36:53+00:00",
       "discoveries": [
@@ -15797,7 +15906,30 @@
         "earth-systems"
       ],
       "possibleExistingMatches": [],
-      "track": "Main conference"
+      "track": "Main conference",
+      "paperId": "arxiv-2310.02031",
+      "arxiv": "2310.02031",
+      "review": {
+        "checkedAt": "2026-12-06T17:38:12+00:00",
+        "decision": "include",
+        "reason": "Ocean-domain language-model adaptation and multi-agent instruction generation extend geoscience foundation-model tooling beyond general chat tasks.",
+        "sources": [
+          "https://aclanthology.org/2024.acl-long.184/",
+          "https://arxiv.org/abs/2310.02031"
+        ],
+        "basis": "Official proceedings and primary abstract, exact-title or explicitly author-verified arXiv alias, non-withdrawal and complete bilingual alphaXiv bodies.",
+        "conferenceTrack": "Main conference",
+        "memberships": [
+          {
+            "file": "large_language_model.md",
+            "section": "Earth System and Ocean Language Models"
+          },
+          {
+            "file": "pretraining.md",
+            "section": "Ocean and Ecological Foundation Models"
+          }
+        ]
+      }
     },
     "candidate-9b2acd2d2c5d63e5": {
       "title": "MapGPT: Map-Guided Prompting with Adaptive Path Planning for Vision-and-Language Navigation",
@@ -17960,7 +18092,7 @@
       "track": "Main conference",
       "venue": "NeurIPS",
       "year": 2023,
-      "status": "needs-abstract-review",
+      "status": "published",
       "existingPaperId": null,
       "discoveredAt": "2026-12-06T15:38:49+00:00",
       "discoveries": [
@@ -17976,7 +18108,26 @@
       "keywordGroups": [
         "maps-and-cities"
       ],
-      "possibleExistingMatches": []
+      "possibleExistingMatches": [],
+      "paperId": "arxiv-2306.01984",
+      "arxiv": "2306.01984",
+      "review": {
+        "checkedAt": "2026-12-06T17:38:12+00:00",
+        "decision": "include",
+        "reason": "A dynamics-informed diffusion process uses time-conditioned interpolation for probabilistic multistep forecasting with an explicit sea-surface-temperature evaluation.",
+        "sources": [
+          "https://proceedings.neurips.cc/paper_files/paper/2023/hash/8df90a1440ce782d1f5607b7a38f2531-Abstract-Conference.html",
+          "https://arxiv.org/abs/2306.01984"
+        ],
+        "basis": "Official proceedings and primary abstract, exact-title or explicitly author-verified arXiv alias, non-withdrawal and complete bilingual alphaXiv bodies.",
+        "conferenceTrack": "Main conference",
+        "memberships": [
+          {
+            "file": "earth_systems.md",
+            "section": "Spatiotemporal Forecasting"
+          }
+        ]
+      }
     },
     "candidate-63cd55881ca027d7": {
       "title": "Equivariant Spatio-Temporal Attentive Graph Networks to Simulate Physical Dynamics",
@@ -18248,7 +18399,7 @@
       "track": "Main conference",
       "venue": "NeurIPS",
       "year": 2023,
-      "status": "needs-abstract-review",
+      "status": "published",
       "existingPaperId": null,
       "discoveredAt": "2026-12-06T15:38:49+00:00",
       "discoveries": [
@@ -18264,7 +18415,26 @@
       "keywordGroups": [
         "earth-systems"
       ],
-      "possibleExistingMatches": []
+      "possibleExistingMatches": [],
+      "paperId": "arxiv-2307.10422",
+      "arxiv": "2307.10422",
+      "review": {
+        "checkedAt": "2026-12-06T17:38:12+00:00",
+        "decision": "include",
+        "reason": "Latent diffusion for Earth-observation precipitation data explicitly represents uncertainty and incorporates domain constraints during sampling.",
+        "sources": [
+          "https://proceedings.neurips.cc/paper_files/paper/2023/hash/f82ba6a6b981fbbecf5f2ee5de7db39c-Abstract-Conference.html",
+          "https://arxiv.org/abs/2307.10422"
+        ],
+        "basis": "Official proceedings and primary abstract, exact-title or explicitly author-verified arXiv alias, non-withdrawal and complete bilingual alphaXiv bodies.",
+        "conferenceTrack": "Main conference",
+        "memberships": [
+          {
+            "file": "earth_systems.md",
+            "section": "Spatiotemporal Forecasting"
+          }
+        ]
+      }
     },
     "candidate-3c165b4a333e730e": {
       "title": "The Graph Pencil Method: Mapping Subgraph Densities to Stochastic Block Models",
@@ -19656,7 +19826,7 @@
       "track": "Main conference",
       "venue": "NeurIPS",
       "year": 2024,
-      "status": "needs-abstract-review",
+      "status": "published",
       "existingPaperId": null,
       "discoveredAt": "2026-12-06T15:39:00+00:00",
       "discoveries": [
@@ -19672,7 +19842,30 @@
       "keywordGroups": [
         "maps-and-cities"
       ],
-      "possibleExistingMatches": []
+      "possibleExistingMatches": [],
+      "paperId": "arxiv-2402.06861",
+      "arxiv": "2402.06861",
+      "review": {
+        "checkedAt": "2026-12-06T17:38:12+00:00",
+        "decision": "include",
+        "reason": "Geospatially infused instructions and iterative tool-assisted trajectory refinement target the construction of urban knowledge graphs.",
+        "sources": [
+          "https://proceedings.neurips.cc/paper_files/paper/2024/hash/decd42d78c42cea59c95c7c3d40d5e0f-Abstract-Conference.html",
+          "https://arxiv.org/abs/2402.06861"
+        ],
+        "basis": "Official proceedings and primary abstract, exact-title or explicitly author-verified arXiv alias, non-withdrawal and complete bilingual alphaXiv bodies.",
+        "conferenceTrack": "Main conference",
+        "memberships": [
+          {
+            "file": "agent.md",
+            "section": "Tool Use and Geospatial Workflows"
+          },
+          {
+            "file": "large_language_model.md",
+            "section": "Geographic Knowledge and Spatial Reasoning"
+          }
+        ]
+      }
     },
     "candidate-686b50a99df023de": {
       "title": "Large Language Models as Urban Residents: An LLM Agent Framework for Personal Mobility Generation",
@@ -20580,7 +20773,7 @@
       "track": "Main conference",
       "venue": "NeurIPS",
       "year": 2025,
-      "status": "needs-abstract-review",
+      "status": "published",
       "existingPaperId": null,
       "discoveredAt": "2026-12-06T15:39:13+00:00",
       "discoveries": [
@@ -20596,7 +20789,30 @@
       "keywordGroups": [
         "geographic-reasoning"
       ],
-      "possibleExistingMatches": []
+      "possibleExistingMatches": [],
+      "paperId": "arxiv-2506.14674",
+      "arxiv": "2506.14674",
+      "review": {
+        "checkedAt": "2026-12-06T17:38:12+00:00",
+        "decision": "include",
+        "reason": "Task-specific reinforcement learning and reasoning-oriented geolocation data connect LVLM visual evidence with interpretable global localization.",
+        "sources": [
+          "https://proceedings.neurips.cc/paper_files/paper/2025/hash/59b6ba30f798d034a739297e3acbf5ae-Abstract-Conference.html",
+          "https://arxiv.org/abs/2506.14674"
+        ],
+        "basis": "Official proceedings and primary abstract, exact-title or explicitly author-verified arXiv alias, non-withdrawal and complete bilingual alphaXiv bodies.",
+        "conferenceTrack": "Main conference",
+        "memberships": [
+          {
+            "file": "geo-localization.md",
+            "section": "Global Visual Geo-Localization"
+          },
+          {
+            "file": "large_language_model.md",
+            "section": "Grounded Reasoning and Reinforcement Learning"
+          }
+        ]
+      }
     },
     "candidate-3bb7aeb2fd1f4cc9": {
       "title": "Align-DA: Align Score-based Atmospheric Data Assimilation with Multiple Preferences",
@@ -29397,7 +29613,7 @@
       "track": "Main conference",
       "venue": "ECCV",
       "year": 2024,
-      "status": "needs-abstract-review",
+      "status": "published",
       "existingPaperId": null,
       "discoveredAt": "2026-12-06T15:58:25+00:00",
       "discoveries": [
@@ -29413,7 +29629,30 @@
       "keywordGroups": [
         "earth-observation"
       ],
-      "possibleExistingMatches": []
+      "possibleExistingMatches": [],
+      "paperId": "arxiv-2407.09920",
+      "arxiv": "2407.09920",
+      "review": {
+        "checkedAt": "2026-12-06T17:38:12+00:00",
+        "decision": "include",
+        "reason": "Task-specific DETR pretraining with mutual feature interaction, contrastive alignment and an auxiliary siamese head addresses transfer to dense remote-sensing object detection.",
+        "sources": [
+          "https://www.ecva.net/papers/eccv_2024/papers_ECCV/html/1812_ECCV_2024_paper.php",
+          "https://arxiv.org/abs/2407.09920"
+        ],
+        "basis": "Official proceedings and primary abstract, exact-title or explicitly author-verified arXiv alias, non-withdrawal and complete bilingual alphaXiv bodies.",
+        "conferenceTrack": "Main conference",
+        "memberships": [
+          {
+            "file": "pretraining.md",
+            "section": "Detection-Specific Pretraining"
+          },
+          {
+            "file": "object_detection.md",
+            "section": "Task-Specific Detection Pretraining"
+          }
+        ]
+      }
     },
     "candidate-0535ccb5fc0fc068": {
       "title": "COHO: Context-Sensitive City-Scale Hierarchical Urban Layout Generation",
@@ -37449,7 +37688,7 @@
       "track": "Main conference",
       "venue": "EMNLP",
       "year": 2024,
-      "status": "needs-abstract-review",
+      "status": "published",
       "existingPaperId": null,
       "discoveredAt": "2026-12-06T15:59:53+00:00",
       "discoveries": [
@@ -37465,7 +37704,26 @@
       "keywordGroups": [
         "geographic-reasoning"
       ],
-      "possibleExistingMatches": []
+      "possibleExistingMatches": [],
+      "paperId": "arxiv-2407.04952",
+      "arxiv": "2407.04952",
+      "review": {
+        "checkedAt": "2026-12-06T17:38:12+00:00",
+        "decision": "include",
+        "reason": "An image-geolocation dialogue benchmark studies location-granularity moderation and VLM adaptation for geographic privacy.",
+        "sources": [
+          "https://aclanthology.org/2024.emnlp-main.957/",
+          "https://arxiv.org/abs/2407.04952"
+        ],
+        "basis": "Official proceedings and primary abstract, exact-title or explicitly author-verified arXiv alias, non-withdrawal and complete bilingual alphaXiv bodies.",
+        "conferenceTrack": "Main conference",
+        "memberships": [
+          {
+            "file": "benchmarks.md",
+            "section": "Geolocation Privacy and Responsible Use"
+          }
+        ]
+      }
     },
     "candidate-5f525c9bcc28f8b0": {
       "title": "ClimRetrieve: A Benchmarking Dataset for Information Retrieval from Corporate Climate Disclosures",
@@ -37545,7 +37803,7 @@
       "track": "Other conference track",
       "venue": "EMNLP",
       "year": 2024,
-      "status": "needs-abstract-review",
+      "status": "published",
       "existingPaperId": null,
       "discoveredAt": "2026-12-06T15:59:53+00:00",
       "discoveries": [
@@ -37561,7 +37819,26 @@
       "keywordGroups": [
         "maps-and-cities"
       ],
-      "possibleExistingMatches": []
+      "possibleExistingMatches": [],
+      "paperId": "arxiv-2402.07204",
+      "arxiv": "2402.07204",
+      "review": {
+        "checkedAt": "2026-12-06T17:38:12+00:00",
+        "decision": "include",
+        "reason": "An explicitly geospatial LLM workflow integrates query decomposition, POI retrieval and spatial optimization; preserved as an EMNLP Industry Track contribution.",
+        "sources": [
+          "https://aclanthology.org/2024.emnlp-industry.104/",
+          "https://arxiv.org/abs/2402.07204"
+        ],
+        "basis": "Official proceedings and primary abstract, exact-title or explicitly author-verified arXiv alias, non-withdrawal and complete bilingual alphaXiv bodies.",
+        "conferenceTrack": "Industry",
+        "memberships": [
+          {
+            "file": "agent.md",
+            "section": "Tool Use and Geospatial Workflows"
+          }
+        ]
+      }
     },
     "candidate-5b16486679dc7d33": {
       "title": "UrbanLLM: Autonomous Urban Activity Planning and Management with Large Language Models",
@@ -37569,7 +37846,7 @@
       "track": "Findings",
       "venue": "EMNLP",
       "year": 2024,
-      "status": "needs-abstract-review",
+      "status": "published",
       "existingPaperId": null,
       "discoveredAt": "2026-12-06T15:59:53+00:00",
       "discoveries": [
@@ -37585,7 +37862,30 @@
       "keywordGroups": [
         "maps-and-cities"
       ],
-      "possibleExistingMatches": []
+      "possibleExistingMatches": [],
+      "paperId": "arxiv-2406.12360",
+      "arxiv": "2406.12360",
+      "review": {
+        "checkedAt": "2026-12-06T17:38:12+00:00",
+        "decision": "include",
+        "reason": "Language-model orchestration of specialist spatiotemporal predictors targets location-based urban planning rather than generic question answering; preserved as Findings of EMNLP.",
+        "sources": [
+          "https://aclanthology.org/2024.findings-emnlp.98/",
+          "https://arxiv.org/abs/2406.12360"
+        ],
+        "basis": "Official proceedings and primary abstract, exact-title or explicitly author-verified arXiv alias, non-withdrawal and complete bilingual alphaXiv bodies.",
+        "conferenceTrack": "Findings",
+        "memberships": [
+          {
+            "file": "agent.md",
+            "section": "Tool Use and Geospatial Workflows"
+          },
+          {
+            "file": "large_language_model.md",
+            "section": "Geographic Knowledge and Spatial Reasoning"
+          }
+        ]
+      }
     },
     "candidate-f3701da35dabcecd": {
       "title": "LinguAlchemy: Fusing Typological and Geographical Elements for Unseen Language Generalization",
@@ -71997,7 +72297,7 @@
       "track": "Official conference downloads; individual track requires review",
       "venue": "NeurIPS",
       "year": 2026,
-      "status": "needs-abstract-review",
+      "status": "published",
       "existingPaperId": null,
       "discoveredAt": "2026-12-06T16:31:58+00:00",
       "discoveries": [
@@ -72013,7 +72313,30 @@
       "keywordGroups": [
         "earth-observation"
       ],
-      "possibleExistingMatches": []
+      "possibleExistingMatches": [],
+      "paperId": "arxiv-2604.20623",
+      "arxiv": "2604.20623",
+      "review": {
+        "checkedAt": "2026-12-06T17:38:12+00:00",
+        "decision": "include",
+        "reason": "Localized change reasoning, image-text embedding screening and retrieval-augmented VLM curation advance beyond binary change masks and image-level captioning.",
+        "sources": [
+          "https://neurips.cc/virtual/2026/poster/139454",
+          "https://arxiv.org/abs/2604.20623"
+        ],
+        "basis": "Official proceedings and primary abstract, exact-title or explicitly author-verified arXiv alias, non-withdrawal and complete bilingual alphaXiv bodies.",
+        "conferenceTrack": "Main conference poster",
+        "memberships": [
+          {
+            "file": "change_detection.md",
+            "section": "Question Answering and Grounding"
+          },
+          {
+            "file": "benchmarks.md",
+            "section": "Vision-Language Understanding and Reasoning"
+          }
+        ]
+      }
     },
     "candidate-cc3e20f38c50f44d": {
       "title": "Scaling Cheap Synthetic Pretraining Improves Indoor Radio-Map Prediction",
@@ -77929,7 +78252,7 @@
       "track": "Main conference accepted list",
       "venue": "ECCV",
       "year": 2026,
-      "status": "needs-abstract-review",
+      "status": "published",
       "existingPaperId": null,
       "discoveredAt": "2026-12-06T16:35:22+00:00",
       "discoveries": [
@@ -77945,7 +78268,30 @@
       "keywordGroups": [
         "earth-observation"
       ],
-      "possibleExistingMatches": []
+      "possibleExistingMatches": [],
+      "paperId": "arxiv-2603.16307",
+      "arxiv": "2603.16307",
+      "review": {
+        "checkedAt": "2026-12-06T17:38:12+00:00",
+        "decision": "include",
+        "reason": "A neuro-symbolic route-planning benchmark joins overhead semantic masks, language constraints, A* reference solutions and hierarchical evaluation rather than only testing image question answering.",
+        "sources": [
+          "https://eccv.ecva.net/virtual/2026/poster/4443",
+          "https://arxiv.org/abs/2603.16307"
+        ],
+        "basis": "Official proceedings and primary abstract, exact-title or explicitly author-verified arXiv alias, non-withdrawal and complete bilingual alphaXiv bodies.",
+        "conferenceTrack": "Main conference accepted list",
+        "memberships": [
+          {
+            "file": "benchmarks.md",
+            "section": "Open-Vocabulary and Agent Evaluation"
+          },
+          {
+            "file": "agent.md",
+            "section": "Embodied Geospatial Navigation"
+          }
+        ]
+      }
     },
     "candidate-6b24163503fa86d9": {
       "title": "OpenEarthAgent: A Unified Framework for Tool-Augmented Geospatial Agents",
@@ -84734,7 +85080,1312 @@
         "maps-and-cities"
       ],
       "trackReview": "Multiple sections in official issue; individual article section must be verified before inclusion."
+    },
+    "candidate-dd31cc213be8242d": {
+      "title": "RDPI: A Refine Diffusion Probability Generation Method for Spatiotemporal Data Imputation",
+      "url": "https://ojs.aaai.org/index.php/AAAI/article/view/33335",
+      "venue": "AAAI",
+      "year": 2025,
+      "status": "needs-abstract-review",
+      "existingPaperId": null,
+      "discoveredAt": "2026-12-06T17:18:39.718Z",
+      "discoveries": [
+        {
+          "source": "official-proceedings-browser",
+          "index": "https://ojs.aaai.org/index.php/AAAI/issue/view/635",
+          "paper": "https://ojs.aaai.org/index.php/AAAI/article/view/33335",
+          "checkedAt": "2026-12-06T17:18:39.718Z",
+          "basis": "Rendered title only. Scope, paper identity and individual track separately reviewed."
+        }
+      ],
+      "keywordGroups": [
+        "maps-and-cities"
+      ],
+      "track": "AAAI Technical Track on Data Mining & Knowledge Management II"
+    },
+    "candidate-a03a312c182f526f": {
+      "title": "GeoMamba: Towards Multi-granular POI Recommendation with Geographical State Space Model",
+      "url": "https://ojs.aaai.org/index.php/AAAI/article/view/33360",
+      "venue": "AAAI",
+      "year": 2025,
+      "status": "needs-abstract-review",
+      "existingPaperId": null,
+      "discoveredAt": "2026-12-06T17:18:39.718Z",
+      "discoveries": [
+        {
+          "source": "official-proceedings-browser",
+          "index": "https://ojs.aaai.org/index.php/AAAI/issue/view/635",
+          "paper": "https://ojs.aaai.org/index.php/AAAI/article/view/33360",
+          "checkedAt": "2026-12-06T17:18:39.718Z",
+          "basis": "Rendered title only. Scope, paper identity and individual track separately reviewed."
+        }
+      ],
+      "keywordGroups": [
+        "geographic-reasoning"
+      ],
+      "track": "AAAI Technical Track on Data Mining & Knowledge Management II"
+    },
+    "candidate-bd40ead5213bbae4": {
+      "title": "Towards Loss-Resilient Image Coding for Unstable Satellite Networks",
+      "url": "https://ojs.aaai.org/index.php/AAAI/article/view/33363",
+      "venue": "AAAI",
+      "year": 2025,
+      "status": "needs-abstract-review",
+      "existingPaperId": null,
+      "discoveredAt": "2026-12-06T17:18:39.718Z",
+      "discoveries": [
+        {
+          "source": "official-proceedings-browser",
+          "index": "https://ojs.aaai.org/index.php/AAAI/issue/view/635",
+          "paper": "https://ojs.aaai.org/index.php/AAAI/article/view/33363",
+          "checkedAt": "2026-12-06T17:18:39.718Z",
+          "basis": "Rendered title only. Scope, paper identity and individual track separately reviewed."
+        }
+      ],
+      "keywordGroups": [
+        "earth-observation"
+      ],
+      "track": "AAAI Technical Track on Data Mining & Knowledge Management II"
+    },
+    "candidate-9d95e2df3b2056e0": {
+      "title": "Integrating Personalized Spatio-Temporal Clustering for Next POI Recommendation",
+      "url": "https://ojs.aaai.org/index.php/AAAI/article/view/33368",
+      "venue": "AAAI",
+      "year": 2025,
+      "status": "needs-abstract-review",
+      "existingPaperId": null,
+      "discoveredAt": "2026-12-06T17:18:39.718Z",
+      "discoveries": [
+        {
+          "source": "official-proceedings-browser",
+          "index": "https://ojs.aaai.org/index.php/AAAI/issue/view/635",
+          "paper": "https://ojs.aaai.org/index.php/AAAI/article/view/33368",
+          "checkedAt": "2026-12-06T17:18:39.718Z",
+          "basis": "Rendered title only. Scope, paper identity and individual track separately reviewed."
+        }
+      ],
+      "keywordGroups": [
+        "maps-and-cities"
+      ],
+      "track": "AAAI Technical Track on Data Mining & Knowledge Management II"
+    },
+    "candidate-4d2fc6a6db1ec97a": {
+      "title": "Cross-Domain Trajectory Association Based on Hierarchical Spatiotemporal Enhanced Attention Hypergraph",
+      "url": "https://ojs.aaai.org/index.php/AAAI/article/view/33402",
+      "venue": "AAAI",
+      "year": 2025,
+      "status": "needs-abstract-review",
+      "existingPaperId": null,
+      "discoveredAt": "2026-12-06T17:18:39.718Z",
+      "discoveries": [
+        {
+          "source": "official-proceedings-browser",
+          "index": "https://ojs.aaai.org/index.php/AAAI/issue/view/635",
+          "paper": "https://ojs.aaai.org/index.php/AAAI/article/view/33402",
+          "checkedAt": "2026-12-06T17:18:39.718Z",
+          "basis": "Rendered title only. Scope, paper identity and individual track separately reviewed."
+        }
+      ],
+      "keywordGroups": [
+        "maps-and-cities"
+      ],
+      "track": "AAAI Technical Track on Data Mining & Knowledge Management II"
+    },
+    "candidate-7abeeb878dc6ef35": {
+      "title": "KITS: Inductive Spatio-Temporal Kriging with Increment Training Strategy",
+      "url": "https://ojs.aaai.org/index.php/AAAI/article/view/33412",
+      "venue": "AAAI",
+      "year": 2025,
+      "status": "needs-abstract-review",
+      "existingPaperId": null,
+      "discoveredAt": "2026-12-06T17:18:39.718Z",
+      "discoveries": [
+        {
+          "source": "official-proceedings-browser",
+          "index": "https://ojs.aaai.org/index.php/AAAI/issue/view/635",
+          "paper": "https://ojs.aaai.org/index.php/AAAI/article/view/33412",
+          "checkedAt": "2026-12-06T17:18:39.718Z",
+          "basis": "Rendered title only. Scope, paper identity and individual track separately reviewed."
+        }
+      ],
+      "keywordGroups": [
+        "maps-and-cities"
+      ],
+      "track": "AAAI Technical Track on Data Mining & Knowledge Management II"
+    },
+    "candidate-cb1395a69d3e1ee4": {
+      "title": "UniTR: A Unified Framework for Joint Representation Learning of Trajectories and Road Networks",
+      "url": "https://ojs.aaai.org/index.php/AAAI/article/view/33457",
+      "venue": "AAAI",
+      "year": 2025,
+      "status": "needs-abstract-review",
+      "existingPaperId": null,
+      "discoveredAt": "2026-12-06T17:18:39.718Z",
+      "discoveries": [
+        {
+          "source": "official-proceedings-browser",
+          "index": "https://ojs.aaai.org/index.php/AAAI/issue/view/635",
+          "paper": "https://ojs.aaai.org/index.php/AAAI/article/view/33457",
+          "checkedAt": "2026-12-06T17:18:39.718Z",
+          "basis": "Rendered title only. Scope, paper identity and individual track separately reviewed."
+        }
+      ],
+      "keywordGroups": [
+        "maps-and-cities"
+      ],
+      "track": "AAAI Technical Track on Data Mining & Knowledge Management II"
+    },
+    "candidate-f20e7c069f9f7e28": {
+      "title": "NaviFormer: A Spatio-Temporal Context-Aware Transformer for Object Navigation",
+      "url": "https://ojs.aaai.org/index.php/AAAI/article/view/33612",
+      "venue": "AAAI",
+      "year": 2025,
+      "status": "needs-abstract-review",
+      "existingPaperId": null,
+      "discoveredAt": "2026-12-06T17:19:33.540Z",
+      "discoveries": [
+        {
+          "source": "official-proceedings-browser",
+          "index": "https://ojs.aaai.org/index.php/AAAI/issue/view/637",
+          "paper": "https://ojs.aaai.org/index.php/AAAI/article/view/33612",
+          "checkedAt": "2026-12-06T17:19:33.540Z",
+          "basis": "Rendered title only. Scope, paper identity and individual track separately reviewed."
+        }
+      ],
+      "keywordGroups": [
+        "maps-and-cities"
+      ],
+      "trackReview": "Multiple sections in official issue; individual article section must be verified before inclusion."
+    },
+    "candidate-be2517af33b0f150": {
+      "title": "MapExpert: Online HD Map Construction with Simple and Efficient Sparse Map Element Expert",
+      "url": "https://ojs.aaai.org/index.php/AAAI/article/view/33616",
+      "venue": "AAAI",
+      "year": 2025,
+      "status": "needs-abstract-review",
+      "existingPaperId": null,
+      "discoveredAt": "2026-12-06T17:19:33.540Z",
+      "discoveries": [
+        {
+          "source": "official-proceedings-browser",
+          "index": "https://ojs.aaai.org/index.php/AAAI/issue/view/637",
+          "paper": "https://ojs.aaai.org/index.php/AAAI/article/view/33616",
+          "checkedAt": "2026-12-06T17:19:33.540Z",
+          "basis": "Rendered title only. Scope, paper identity and individual track separately reviewed."
+        }
+      ],
+      "keywordGroups": [
+        "maps-and-cities"
+      ],
+      "trackReview": "Multiple sections in official issue; individual article section must be verified before inclusion."
+    },
+    "candidate-5f28e8345b3fa9d7": {
+      "title": "Traffic Scenario Logic: A Spatial-Temporal Logic for Modeling and Reasoning of Urban Traffic Scenarios",
+      "url": "https://ojs.aaai.org/index.php/AAAI/article/view/33667",
+      "venue": "AAAI",
+      "year": 2025,
+      "status": "needs-abstract-review",
+      "existingPaperId": null,
+      "discoveredAt": "2026-12-06T17:19:33.540Z",
+      "discoveries": [
+        {
+          "source": "official-proceedings-browser",
+          "index": "https://ojs.aaai.org/index.php/AAAI/issue/view/637",
+          "paper": "https://ojs.aaai.org/index.php/AAAI/article/view/33667",
+          "checkedAt": "2026-12-06T17:19:33.540Z",
+          "basis": "Rendered title only. Scope, paper identity and individual track separately reviewed."
+        }
+      ],
+      "keywordGroups": [
+        "maps-and-cities"
+      ],
+      "trackReview": "Multiple sections in official issue; individual article section must be verified before inclusion."
+    },
+    "candidate-24918d9d7fc4f7a7": {
+      "title": "SemStereo: Semantic-Constrained Stereo Matching Network for Remote Sensing",
+      "url": "https://ojs.aaai.org/index.php/AAAI/article/view/33730",
+      "venue": "AAAI",
+      "year": 2025,
+      "status": "needs-abstract-review",
+      "existingPaperId": null,
+      "discoveredAt": "2026-12-06T17:19:36.587Z",
+      "discoveries": [
+        {
+          "source": "official-proceedings-browser",
+          "index": "https://ojs.aaai.org/index.php/AAAI/issue/view/638",
+          "paper": "https://ojs.aaai.org/index.php/AAAI/article/view/33730",
+          "checkedAt": "2026-12-06T17:19:36.587Z",
+          "basis": "Rendered title only. Scope, paper identity and individual track separately reviewed."
+        }
+      ],
+      "keywordGroups": [
+        "earth-observation"
+      ],
+      "track": "AAAI Technical Track on Machine Learning I"
+    },
+    "candidate-ccbd10b40d8c3e18": {
+      "title": "Structure-Adaptive Multi-View Graph Clustering for Remote Sensing Data",
+      "url": "https://ojs.aaai.org/index.php/AAAI/article/view/33861",
+      "venue": "AAAI",
+      "year": 2025,
+      "status": "needs-abstract-review",
+      "existingPaperId": null,
+      "discoveredAt": "2026-12-06T17:21:52.669Z",
+      "discoveries": [
+        {
+          "source": "official-proceedings-browser",
+          "index": "https://ojs.aaai.org/index.php/AAAI/issue/view/639",
+          "paper": "https://ojs.aaai.org/index.php/AAAI/article/view/33861",
+          "checkedAt": "2026-12-06T17:21:52.669Z",
+          "basis": "Rendered title only. Scope, paper identity and individual track separately reviewed."
+        }
+      ],
+      "keywordGroups": [
+        "earth-observation"
+      ],
+      "track": "AAAI Technical Track on Machine Learning II"
+    },
+    "candidate-103ab3733f184f7f": {
+      "title": "Geolocation Representation from Large Language Models Are Generic Enhancers for Spatio-Temporal Learning",
+      "url": "https://ojs.aaai.org/index.php/AAAI/article/view/33879",
+      "venue": "AAAI",
+      "year": 2025,
+      "status": "needs-abstract-review",
+      "existingPaperId": null,
+      "discoveredAt": "2026-12-06T17:21:52.669Z",
+      "discoveries": [
+        {
+          "source": "official-proceedings-browser",
+          "index": "https://ojs.aaai.org/index.php/AAAI/issue/view/639",
+          "paper": "https://ojs.aaai.org/index.php/AAAI/article/view/33879",
+          "checkedAt": "2026-12-06T17:21:52.669Z",
+          "basis": "Rendered title only. Scope, paper identity and individual track separately reviewed."
+        }
+      ],
+      "keywordGroups": [
+        "geographic-reasoning",
+        "maps-and-cities"
+      ],
+      "track": "AAAI Technical Track on Machine Learning II"
+    },
+    "candidate-f9647d29f1d995c6": {
+      "title": "A Novel Diffusion Model for Pairwise Geoscience Data Generation with Unbalanced Training Dataset",
+      "url": "https://ojs.aaai.org/index.php/AAAI/article/view/35504",
+      "venue": "AAAI",
+      "year": 2025,
+      "status": "needs-abstract-review",
+      "existingPaperId": null,
+      "discoveredAt": "2026-12-06T17:22:52.898Z",
+      "discoveries": [
+        {
+          "source": "official-proceedings-browser",
+          "index": "https://ojs.aaai.org/index.php/AAAI/issue/view/652",
+          "paper": "https://ojs.aaai.org/index.php/AAAI/article/view/35504",
+          "checkedAt": "2026-12-06T17:22:52.898Z",
+          "basis": "Rendered title only. Scope, paper identity and individual track separately reviewed."
+        }
+      ],
+      "keywordGroups": [
+        "earth-systems"
+      ],
+      "track": "AAAI Technical Track on Machine Learning VI"
+    },
+    "candidate-0a1cf61873f67e5d": {
+      "title": "STraj: Self-training for Bridging the Cross-Geography Gap in Trajectory Prediction",
+      "url": "https://ojs.aaai.org/index.php/AAAI/article/view/34432",
+      "venue": "AAAI",
+      "year": 2025,
+      "status": "needs-abstract-review",
+      "existingPaperId": null,
+      "discoveredAt": "2026-12-06T17:22:55.873Z",
+      "discoveries": [
+        {
+          "source": "official-proceedings-browser",
+          "index": "https://ojs.aaai.org/index.php/AAAI/issue/view/644",
+          "paper": "https://ojs.aaai.org/index.php/AAAI/article/view/34432",
+          "checkedAt": "2026-12-06T17:22:55.873Z",
+          "basis": "Rendered title only. Scope, paper identity and individual track separately reviewed."
+        }
+      ],
+      "keywordGroups": [
+        "geographic-reasoning"
+      ],
+      "track": "AAAI Technical Track on Machine Learning VII"
+    },
+    "candidate-d81fecdce4639f02": {
+      "title": "Multi Agent Reinforcement Learning for Sequential Satellite Assignment Problems",
+      "url": "https://ojs.aaai.org/index.php/AAAI/article/view/34852",
+      "venue": "AAAI",
+      "year": 2025,
+      "status": "needs-abstract-review",
+      "existingPaperId": null,
+      "discoveredAt": "2026-12-06T17:29:07.458Z",
+      "discoveries": [
+        {
+          "source": "official-proceedings-browser",
+          "index": "https://ojs.aaai.org/index.php/AAAI/issue/view/648",
+          "paper": "https://ojs.aaai.org/index.php/AAAI/article/view/34852",
+          "checkedAt": "2026-12-06T17:29:07.458Z",
+          "basis": "Rendered title only. Scope, paper identity and individual track separately reviewed."
+        }
+      ],
+      "keywordGroups": [
+        "earth-observation"
+      ],
+      "trackReview": "Multiple sections in official issue; individual article section must be verified before inclusion."
+    },
+    "candidate-c8ed9e1b4f2251fb": {
+      "title": "FoMo: Multi-Modal, Multi-Scale and Multi-Task Remote Sensing Foundation Models for Forest Monitoring",
+      "url": "https://ojs.aaai.org/index.php/AAAI/article/view/35002",
+      "venue": "AAAI",
+      "year": 2025,
+      "status": "already-in-library",
+      "existingPaperId": "arxiv-2312.10114",
+      "discoveredAt": "2026-12-06T17:32:02.293Z",
+      "discoveries": [
+        {
+          "source": "official-proceedings-browser",
+          "index": "https://ojs.aaai.org/index.php/AAAI/issue/view/650",
+          "paper": "https://ojs.aaai.org/index.php/AAAI/article/view/35002",
+          "checkedAt": "2026-12-06T17:32:02.293Z",
+          "basis": "Rendered title only. Scope, paper identity and individual track separately reviewed."
+        }
+      ],
+      "keywordGroups": [
+        "earth-observation"
+      ],
+      "trackReview": "Multiple sections in official issue; individual article section must be verified before inclusion."
+    },
+    "candidate-57c85318a8f0c538": {
+      "title": "PrecipDiff: Leveraging Image Diffusion Models to Enhance Satellite-Based Precipitation Observations",
+      "url": "https://ojs.aaai.org/index.php/AAAI/article/view/35010",
+      "venue": "AAAI",
+      "year": 2025,
+      "status": "needs-abstract-review",
+      "existingPaperId": null,
+      "discoveredAt": "2026-12-06T17:32:02.293Z",
+      "discoveries": [
+        {
+          "source": "official-proceedings-browser",
+          "index": "https://ojs.aaai.org/index.php/AAAI/issue/view/650",
+          "paper": "https://ojs.aaai.org/index.php/AAAI/article/view/35010",
+          "checkedAt": "2026-12-06T17:32:02.293Z",
+          "basis": "Rendered title only. Scope, paper identity and individual track separately reviewed."
+        }
+      ],
+      "keywordGroups": [
+        "earth-observation",
+        "earth-systems"
+      ],
+      "trackReview": "Multiple sections in official issue; individual article section must be verified before inclusion."
+    },
+    "candidate-3be4627d98ea1f76": {
+      "title": "Enhancing Vision-Language Models with Morphological and Taxonomic Knowledge: Towards Coral Recognition for Ocean Health",
+      "url": "https://ojs.aaai.org/index.php/AAAI/article/view/35023",
+      "venue": "AAAI",
+      "year": 2025,
+      "status": "needs-abstract-review",
+      "existingPaperId": null,
+      "discoveredAt": "2026-12-06T17:32:02.293Z",
+      "discoveries": [
+        {
+          "source": "official-proceedings-browser",
+          "index": "https://ojs.aaai.org/index.php/AAAI/issue/view/650",
+          "paper": "https://ojs.aaai.org/index.php/AAAI/article/view/35023",
+          "checkedAt": "2026-12-06T17:32:02.293Z",
+          "basis": "Rendered title only. Scope, paper identity and individual track separately reviewed."
+        }
+      ],
+      "keywordGroups": [
+        "earth-systems"
+      ],
+      "trackReview": "Multiple sections in official issue; individual article section must be verified before inclusion."
+    },
+    "candidate-80a73c0dbb7836cf": {
+      "title": "UrbanVLP: Multi-Granularity Vision-Language Pretraining for Urban Socioeconomic Indicator Prediction",
+      "url": "https://ojs.aaai.org/index.php/AAAI/article/view/35024",
+      "venue": "AAAI",
+      "year": 2025,
+      "status": "needs-abstract-review",
+      "existingPaperId": null,
+      "discoveredAt": "2026-12-06T17:32:02.293Z",
+      "discoveries": [
+        {
+          "source": "official-proceedings-browser",
+          "index": "https://ojs.aaai.org/index.php/AAAI/issue/view/650",
+          "paper": "https://ojs.aaai.org/index.php/AAAI/article/view/35024",
+          "checkedAt": "2026-12-06T17:32:02.293Z",
+          "basis": "Rendered title only. Scope, paper identity and individual track separately reviewed."
+        }
+      ],
+      "keywordGroups": [
+        "maps-and-cities"
+      ],
+      "trackReview": "Multiple sections in official issue; individual article section must be verified before inclusion."
+    },
+    "candidate-7c75f409876249d7": {
+      "title": "MotifGPL: Motif-Enhanced Graph Prototype Learning for Deciphering Urban Social Segregation",
+      "url": "https://ojs.aaai.org/index.php/AAAI/article/view/35026",
+      "venue": "AAAI",
+      "year": 2025,
+      "status": "needs-abstract-review",
+      "existingPaperId": null,
+      "discoveredAt": "2026-12-06T17:32:02.293Z",
+      "discoveries": [
+        {
+          "source": "official-proceedings-browser",
+          "index": "https://ojs.aaai.org/index.php/AAAI/issue/view/650",
+          "paper": "https://ojs.aaai.org/index.php/AAAI/article/view/35026",
+          "checkedAt": "2026-12-06T17:32:02.293Z",
+          "basis": "Rendered title only. Scope, paper identity and individual track separately reviewed."
+        }
+      ],
+      "keywordGroups": [
+        "maps-and-cities"
+      ],
+      "trackReview": "Multiple sections in official issue; individual article section must be verified before inclusion."
+    },
+    "candidate-0708c4d175a22b09": {
+      "title": "Data Augmentation Approaches for Satellite Imagery",
+      "url": "https://ojs.aaai.org/index.php/AAAI/article/view/35028",
+      "venue": "AAAI",
+      "year": 2025,
+      "status": "already-in-library",
+      "existingPaperId": "paper-0708c4d175a22b",
+      "discoveredAt": "2026-12-06T17:32:02.293Z",
+      "discoveries": [
+        {
+          "source": "official-proceedings-browser",
+          "index": "https://ojs.aaai.org/index.php/AAAI/issue/view/650",
+          "paper": "https://ojs.aaai.org/index.php/AAAI/article/view/35028",
+          "checkedAt": "2026-12-06T17:32:02.293Z",
+          "basis": "Rendered title only. Scope, paper identity and individual track separately reviewed."
+        }
+      ],
+      "keywordGroups": [
+        "earth-observation"
+      ],
+      "trackReview": "Multiple sections in official issue; individual article section must be verified before inclusion."
+    },
+    "candidate-a80b7692dfad253a": {
+      "title": "Data-driven Precipitation Nowcasting Using Satellite Imagery",
+      "url": "https://ojs.aaai.org/index.php/AAAI/article/view/35049",
+      "venue": "AAAI",
+      "year": 2025,
+      "status": "needs-abstract-review",
+      "existingPaperId": null,
+      "discoveredAt": "2026-12-06T17:32:02.293Z",
+      "discoveries": [
+        {
+          "source": "official-proceedings-browser",
+          "index": "https://ojs.aaai.org/index.php/AAAI/issue/view/650",
+          "paper": "https://ojs.aaai.org/index.php/AAAI/article/view/35049",
+          "checkedAt": "2026-12-06T17:32:02.293Z",
+          "basis": "Rendered title only. Scope, paper identity and individual track separately reviewed."
+        }
+      ],
+      "keywordGroups": [
+        "earth-observation",
+        "earth-systems"
+      ],
+      "trackReview": "Multiple sections in official issue; individual article section must be verified before inclusion."
+    },
+    "candidate-719ced20ee0d3bfc": {
+      "title": "ml4xcube: Machine Learning Toolkits for Earth System Data Cubes",
+      "url": "https://ojs.aaai.org/index.php/AAAI/article/view/35051",
+      "venue": "AAAI",
+      "year": 2025,
+      "status": "needs-abstract-review",
+      "existingPaperId": null,
+      "discoveredAt": "2026-12-06T17:32:02.293Z",
+      "discoveries": [
+        {
+          "source": "official-proceedings-browser",
+          "index": "https://ojs.aaai.org/index.php/AAAI/issue/view/650",
+          "paper": "https://ojs.aaai.org/index.php/AAAI/article/view/35051",
+          "checkedAt": "2026-12-06T17:32:02.293Z",
+          "basis": "Rendered title only. Scope, paper identity and individual track separately reviewed."
+        }
+      ],
+      "keywordGroups": [
+        "earth-systems"
+      ],
+      "trackReview": "Multiple sections in official issue; individual article section must be verified before inclusion."
+    },
+    "candidate-a07a460c6e8efba3": {
+      "title": "Active Geospatial Search for Efficient Tenant Eviction Outreach",
+      "url": "https://ojs.aaai.org/index.php/AAAI/article/view/35055",
+      "venue": "AAAI",
+      "year": 2025,
+      "status": "needs-abstract-review",
+      "existingPaperId": null,
+      "discoveredAt": "2026-12-06T17:32:02.293Z",
+      "discoveries": [
+        {
+          "source": "official-proceedings-browser",
+          "index": "https://ojs.aaai.org/index.php/AAAI/issue/view/650",
+          "paper": "https://ojs.aaai.org/index.php/AAAI/article/view/35055",
+          "checkedAt": "2026-12-06T17:32:02.293Z",
+          "basis": "Rendered title only. Scope, paper identity and individual track separately reviewed."
+        }
+      ],
+      "keywordGroups": [
+        "geographic-reasoning"
+      ],
+      "trackReview": "Multiple sections in official issue; individual article section must be verified before inclusion."
+    },
+    "candidate-e82908cca7f755eb": {
+      "title": "GIST: Gear Type Identification by Spatiotemporal Trajectory Transformation for Monitoring Fisheries",
+      "url": "https://ojs.aaai.org/index.php/AAAI/article/view/35056",
+      "venue": "AAAI",
+      "year": 2025,
+      "status": "needs-abstract-review",
+      "existingPaperId": null,
+      "discoveredAt": "2026-12-06T17:32:02.293Z",
+      "discoveries": [
+        {
+          "source": "official-proceedings-browser",
+          "index": "https://ojs.aaai.org/index.php/AAAI/issue/view/650",
+          "paper": "https://ojs.aaai.org/index.php/AAAI/article/view/35056",
+          "checkedAt": "2026-12-06T17:32:02.293Z",
+          "basis": "Rendered title only. Scope, paper identity and individual track separately reviewed."
+        }
+      ],
+      "keywordGroups": [
+        "maps-and-cities"
+      ],
+      "trackReview": "Multiple sections in official issue; individual article section must be verified before inclusion."
+    },
+    "candidate-2ff674386637e352": {
+      "title": "FIDLAR: Forecast-Informed Deep Learning Architecture for Flood Mitigation",
+      "url": "https://ojs.aaai.org/index.php/AAAI/article/view/35059",
+      "venue": "AAAI",
+      "year": 2025,
+      "status": "needs-abstract-review",
+      "existingPaperId": null,
+      "discoveredAt": "2026-12-06T17:32:02.293Z",
+      "discoveries": [
+        {
+          "source": "official-proceedings-browser",
+          "index": "https://ojs.aaai.org/index.php/AAAI/issue/view/650",
+          "paper": "https://ojs.aaai.org/index.php/AAAI/article/view/35059",
+          "checkedAt": "2026-12-06T17:32:02.293Z",
+          "basis": "Rendered title only. Scope, paper identity and individual track separately reviewed."
+        }
+      ],
+      "keywordGroups": [
+        "earth-systems"
+      ],
+      "trackReview": "Multiple sections in official issue; individual article section must be verified before inclusion."
+    },
+    "candidate-40f1380b0a5e6f2f": {
+      "title": "Measuring Fine-Grained Urban Air Temperature with Satellite Imagery",
+      "url": "https://ojs.aaai.org/index.php/AAAI/article/view/35061",
+      "venue": "AAAI",
+      "year": 2025,
+      "status": "needs-abstract-review",
+      "existingPaperId": null,
+      "discoveredAt": "2026-12-06T17:32:02.293Z",
+      "discoveries": [
+        {
+          "source": "official-proceedings-browser",
+          "index": "https://ojs.aaai.org/index.php/AAAI/issue/view/650",
+          "paper": "https://ojs.aaai.org/index.php/AAAI/article/view/35061",
+          "checkedAt": "2026-12-06T17:32:02.293Z",
+          "basis": "Rendered title only. Scope, paper identity and individual track separately reviewed."
+        }
+      ],
+      "keywordGroups": [
+        "earth-observation",
+        "maps-and-cities"
+      ],
+      "trackReview": "Multiple sections in official issue; individual article section must be verified before inclusion."
+    },
+    "candidate-d926cee5b2cf4983": {
+      "title": "Large-Scale School Mapping Using Weakly Supervised Deep Learning for Universal School Connectivity",
+      "url": "https://ojs.aaai.org/index.php/AAAI/article/view/35067",
+      "venue": "AAAI",
+      "year": 2025,
+      "status": "needs-abstract-review",
+      "existingPaperId": null,
+      "discoveredAt": "2026-12-06T17:32:02.293Z",
+      "discoveries": [
+        {
+          "source": "official-proceedings-browser",
+          "index": "https://ojs.aaai.org/index.php/AAAI/issue/view/650",
+          "paper": "https://ojs.aaai.org/index.php/AAAI/article/view/35067",
+          "checkedAt": "2026-12-06T17:32:02.293Z",
+          "basis": "Rendered title only. Scope, paper identity and individual track separately reviewed."
+        }
+      ],
+      "keywordGroups": [
+        "maps-and-cities"
+      ],
+      "trackReview": "Multiple sections in official issue; individual article section must be verified before inclusion."
+    },
+    "candidate-f4cef3368632d2a7": {
+      "title": "Integrating Multi-Source Data for Long Sequence Precipitation Forecasting",
+      "url": "https://ojs.aaai.org/index.php/AAAI/article/view/35077",
+      "venue": "AAAI",
+      "year": 2025,
+      "status": "needs-abstract-review",
+      "existingPaperId": null,
+      "discoveredAt": "2026-12-06T17:32:02.293Z",
+      "discoveries": [
+        {
+          "source": "official-proceedings-browser",
+          "index": "https://ojs.aaai.org/index.php/AAAI/issue/view/650",
+          "paper": "https://ojs.aaai.org/index.php/AAAI/article/view/35077",
+          "checkedAt": "2026-12-06T17:32:02.293Z",
+          "basis": "Rendered title only. Scope, paper identity and individual track separately reviewed."
+        }
+      ],
+      "keywordGroups": [
+        "earth-systems"
+      ],
+      "trackReview": "Multiple sections in official issue; individual article section must be verified before inclusion."
+    },
+    "candidate-253790edf20d679b": {
+      "title": "Hotspotter: A Generalizable Pipeline for Automated Detection of Subtle Volcanic Thermal Features in Satellite Images",
+      "url": "https://ojs.aaai.org/index.php/AAAI/article/view/35151",
+      "venue": "AAAI",
+      "year": 2025,
+      "status": "needs-abstract-review",
+      "existingPaperId": null,
+      "discoveredAt": "2026-12-06T17:33:27.399Z",
+      "discoveries": [
+        {
+          "source": "official-proceedings-browser",
+          "index": "https://ojs.aaai.org/index.php/AAAI/issue/view/651",
+          "paper": "https://ojs.aaai.org/index.php/AAAI/article/view/35151",
+          "checkedAt": "2026-12-06T17:33:27.399Z",
+          "basis": "Rendered title only. Scope, paper identity and individual track separately reviewed."
+        }
+      ],
+      "keywordGroups": [
+        "earth-observation"
+      ],
+      "trackReview": "Multiple sections in official issue; individual article section must be verified before inclusion."
+    },
+    "candidate-cbbc744b776bd9d7": {
+      "title": "Mobility Data Representations for Spatiotemporal Tasks",
+      "url": "https://ojs.aaai.org/index.php/AAAI/article/view/35216",
+      "venue": "AAAI",
+      "year": 2025,
+      "status": "needs-abstract-review",
+      "existingPaperId": null,
+      "discoveredAt": "2026-12-06T17:33:27.399Z",
+      "discoveries": [
+        {
+          "source": "official-proceedings-browser",
+          "index": "https://ojs.aaai.org/index.php/AAAI/issue/view/651",
+          "paper": "https://ojs.aaai.org/index.php/AAAI/article/view/35216",
+          "checkedAt": "2026-12-06T17:33:27.399Z",
+          "basis": "Rendered title only. Scope, paper identity and individual track separately reviewed."
+        }
+      ],
+      "keywordGroups": [
+        "maps-and-cities"
+      ],
+      "trackReview": "Multiple sections in official issue; individual article section must be verified before inclusion."
+    },
+    "candidate-21707ae669bf724f": {
+      "title": "Accounting for Spatial Variability with the Histogram of Oriented Gradients Based Masking Improves Performance of Masked Autoencoder over Hyperspectral Satellite Imagery (Student Abstract)",
+      "url": "https://ojs.aaai.org/index.php/AAAI/article/view/35253",
+      "venue": "AAAI",
+      "year": 2025,
+      "status": "needs-abstract-review",
+      "existingPaperId": null,
+      "discoveredAt": "2026-12-06T17:33:27.399Z",
+      "discoveries": [
+        {
+          "source": "official-proceedings-browser",
+          "index": "https://ojs.aaai.org/index.php/AAAI/issue/view/651",
+          "paper": "https://ojs.aaai.org/index.php/AAAI/article/view/35253",
+          "checkedAt": "2026-12-06T17:33:27.399Z",
+          "basis": "Rendered title only. Scope, paper identity and individual track separately reviewed."
+        }
+      ],
+      "keywordGroups": [
+        "earth-observation"
+      ],
+      "trackReview": "Multiple sections in official issue; individual article section must be verified before inclusion.",
+      "track": "AAAI Student Abstract and Poster Program"
+    },
+    "candidate-1774913df2f750f5": {
+      "title": "Efficient Unlearning for Spatio-temporal Graph (Student Abstract)",
+      "url": "https://ojs.aaai.org/index.php/AAAI/article/view/35259",
+      "venue": "AAAI",
+      "year": 2025,
+      "status": "needs-abstract-review",
+      "existingPaperId": null,
+      "discoveredAt": "2026-12-06T17:33:27.399Z",
+      "discoveries": [
+        {
+          "source": "official-proceedings-browser",
+          "index": "https://ojs.aaai.org/index.php/AAAI/issue/view/651",
+          "paper": "https://ojs.aaai.org/index.php/AAAI/article/view/35259",
+          "checkedAt": "2026-12-06T17:33:27.399Z",
+          "basis": "Rendered title only. Scope, paper identity and individual track separately reviewed."
+        }
+      ],
+      "keywordGroups": [
+        "maps-and-cities"
+      ],
+      "trackReview": "Multiple sections in official issue; individual article section must be verified before inclusion.",
+      "track": "AAAI Student Abstract and Poster Program"
+    },
+    "candidate-faaad0a103c3fbb3": {
+      "title": "Successive POI Recommendation via Brain-Inspired Spatiotemporal Aware Representation",
+      "url": "https://ojs.aaai.org/index.php/AAAI/article/view/27813",
+      "venue": "AAAI",
+      "year": 2024,
+      "status": "needs-abstract-review",
+      "existingPaperId": null,
+      "discoveredAt": "2026-12-06T17:34:25.403Z",
+      "discoveries": [
+        {
+          "source": "official-proceedings-browser",
+          "index": "https://ojs.aaai.org/index.php/AAAI/issue/view/576",
+          "paper": "https://ojs.aaai.org/index.php/AAAI/article/view/27813",
+          "checkedAt": "2026-12-06T17:34:25.403Z",
+          "basis": "Rendered title only. Scope, paper identity and individual track separately reviewed."
+        }
+      ],
+      "keywordGroups": [
+        "maps-and-cities"
+      ],
+      "trackReview": "Multiple sections in official issue; individual article section must be verified before inclusion."
+    },
+    "candidate-4a87becdd0d031ab": {
+      "title": "Learning Content-Enhanced Mask Transformer for Domain Generalized Urban-Scene Segmentation",
+      "url": "https://ojs.aaai.org/index.php/AAAI/article/view/27840",
+      "venue": "AAAI",
+      "year": 2024,
+      "status": "needs-abstract-review",
+      "existingPaperId": null,
+      "discoveredAt": "2026-12-06T17:34:28.588Z",
+      "discoveries": [
+        {
+          "source": "official-proceedings-browser",
+          "index": "https://ojs.aaai.org/index.php/AAAI/issue/view/577",
+          "paper": "https://ojs.aaai.org/index.php/AAAI/article/view/27840",
+          "checkedAt": "2026-12-06T17:34:28.588Z",
+          "basis": "Rendered title only. Scope, paper identity and individual track separately reviewed."
+        }
+      ],
+      "keywordGroups": [
+        "maps-and-cities"
+      ],
+      "track": "AAAI Technical Track on Computer Vision I"
+    },
+    "candidate-385fb1c75483a043": {
+      "title": "Learning Multi-Modal Cross-Scale Deformable Transformer Network for Unregistered Hyperspectral Image Super-resolution",
+      "url": "https://ojs.aaai.org/index.php/AAAI/article/view/27923",
+      "venue": "AAAI",
+      "year": 2024,
+      "status": "needs-abstract-review",
+      "existingPaperId": null,
+      "discoveredAt": "2026-12-06T17:34:28.588Z",
+      "discoveries": [
+        {
+          "source": "official-proceedings-browser",
+          "index": "https://ojs.aaai.org/index.php/AAAI/issue/view/577",
+          "paper": "https://ojs.aaai.org/index.php/AAAI/article/view/27923",
+          "checkedAt": "2026-12-06T17:34:28.588Z",
+          "basis": "Rendered title only. Scope, paper identity and individual track separately reviewed."
+        }
+      ],
+      "keywordGroups": [
+        "earth-observation"
+      ],
+      "track": "AAAI Technical Track on Computer Vision I"
+    },
+    "candidate-474a423cd36b06c4": {
+      "title": "FRED: Towards a Full Rotation-Equivariance in Aerial Image Object Detection",
+      "url": "https://ojs.aaai.org/index.php/AAAI/article/view/28069",
+      "venue": "AAAI",
+      "year": 2024,
+      "status": "needs-abstract-review",
+      "existingPaperId": null,
+      "discoveredAt": "2026-12-06T17:34:45.962Z",
+      "discoveries": [
+        {
+          "source": "official-proceedings-browser",
+          "index": "https://ojs.aaai.org/index.php/AAAI/issue/view/579",
+          "paper": "https://ojs.aaai.org/index.php/AAAI/article/view/28069",
+          "checkedAt": "2026-12-06T17:34:45.962Z",
+          "basis": "Rendered title only. Scope, paper identity and individual track separately reviewed."
+        }
+      ],
+      "keywordGroups": [
+        "earth-observation"
+      ],
+      "track": "AAAI Technical Track on Computer Vision III"
+    },
+    "candidate-4aedc9cbf5906263": {
+      "title": "Compact HD Map Construction via Douglas-Peucker Point Transformer",
+      "url": "https://ojs.aaai.org/index.php/AAAI/article/view/28160",
+      "venue": "AAAI",
+      "year": 2024,
+      "status": "needs-abstract-review",
+      "existingPaperId": null,
+      "discoveredAt": "2026-12-06T17:34:45.962Z",
+      "discoveries": [
+        {
+          "source": "official-proceedings-browser",
+          "index": "https://ojs.aaai.org/index.php/AAAI/issue/view/579",
+          "paper": "https://ojs.aaai.org/index.php/AAAI/article/view/28160",
+          "checkedAt": "2026-12-06T17:34:45.962Z",
+          "basis": "Rendered title only. Scope, paper identity and individual track separately reviewed."
+        }
+      ],
+      "keywordGroups": [
+        "maps-and-cities"
+      ],
+      "track": "AAAI Technical Track on Computer Vision III"
+    },
+    "candidate-b8211ba84ed95492": {
+      "title": "Dual-Window Multiscale Transformer for Hyperspectral Snapshot Compressive Imaging",
+      "url": "https://ojs.aaai.org/index.php/AAAI/article/view/28190",
+      "venue": "AAAI",
+      "year": 2024,
+      "status": "needs-abstract-review",
+      "existingPaperId": null,
+      "discoveredAt": "2026-12-06T17:34:45.962Z",
+      "discoveries": [
+        {
+          "source": "official-proceedings-browser",
+          "index": "https://ojs.aaai.org/index.php/AAAI/issue/view/579",
+          "paper": "https://ojs.aaai.org/index.php/AAAI/article/view/28190",
+          "checkedAt": "2026-12-06T17:34:45.962Z",
+          "basis": "Rendered title only. Scope, paper identity and individual track separately reviewed."
+        }
+      ],
+      "keywordGroups": [
+        "earth-observation"
+      ],
+      "track": "AAAI Technical Track on Computer Vision III"
+    },
+    "candidate-aca82f1bc9836963": {
+      "title": "Text2City: One-Stage Text-Driven Urban Layout Regeneration",
+      "url": "https://ojs.aaai.org/index.php/AAAI/article/view/28257",
+      "venue": "AAAI",
+      "year": 2024,
+      "status": "needs-abstract-review",
+      "existingPaperId": null,
+      "discoveredAt": "2026-12-06T17:34:48.810Z",
+      "discoveries": [
+        {
+          "source": "official-proceedings-browser",
+          "index": "https://ojs.aaai.org/index.php/AAAI/issue/view/580",
+          "paper": "https://ojs.aaai.org/index.php/AAAI/article/view/28257",
+          "checkedAt": "2026-12-06T17:34:48.810Z",
+          "basis": "Rendered title only. Scope, paper identity and individual track separately reviewed."
+        }
+      ],
+      "keywordGroups": [
+        "maps-and-cities"
+      ],
+      "track": "AAAI Technical Track on Computer Vision IV"
+    },
+    "candidate-c20b24be3db8bf95": {
+      "title": "S2CycleDiff: Spatial-Spectral-Bilateral Cycle-Diffusion Framework for Hyperspectral Image Super-resolution",
+      "url": "https://ojs.aaai.org/index.php/AAAI/article/view/28262",
+      "venue": "AAAI",
+      "year": 2024,
+      "status": "needs-abstract-review",
+      "existingPaperId": null,
+      "discoveredAt": "2026-12-06T17:34:48.810Z",
+      "discoveries": [
+        {
+          "source": "official-proceedings-browser",
+          "index": "https://ojs.aaai.org/index.php/AAAI/issue/view/580",
+          "paper": "https://ojs.aaai.org/index.php/AAAI/article/view/28262",
+          "checkedAt": "2026-12-06T17:34:48.810Z",
+          "basis": "Rendered title only. Scope, paper identity and individual track separately reviewed."
+        }
+      ],
+      "keywordGroups": [
+        "earth-observation"
+      ],
+      "track": "AAAI Technical Track on Computer Vision IV"
+    },
+    "candidate-49ce2ccfed3df077": {
+      "title": "EarthVQA: Towards Queryable Earth via Relational Reasoning-Based Remote Sensing Visual Question Answering",
+      "url": "https://ojs.aaai.org/index.php/AAAI/article/view/28357",
+      "venue": "AAAI",
+      "year": 2024,
+      "status": "already-in-library",
+      "existingPaperId": "paper-49ce2ccfed3df0",
+      "discoveredAt": "2026-12-06T17:34:52.451Z",
+      "discoveries": [
+        {
+          "source": "official-proceedings-browser",
+          "index": "https://ojs.aaai.org/index.php/AAAI/issue/view/581",
+          "paper": "https://ojs.aaai.org/index.php/AAAI/article/view/28357",
+          "checkedAt": "2026-12-06T17:34:52.451Z",
+          "basis": "Rendered title only. Scope, paper identity and individual track separately reviewed."
+        }
+      ],
+      "keywordGroups": [
+        "earth-observation"
+      ],
+      "track": "AAAI Technical Track on Computer Vision V"
+    },
+    "candidate-fe1b636b9e97ab22": {
+      "title": "Enhancing Hyperspectral Images via Diffusion Model and Group-Autoencoder Super-resolution Network",
+      "url": "https://ojs.aaai.org/index.php/AAAI/article/view/28392",
+      "venue": "AAAI",
+      "year": 2024,
+      "status": "needs-abstract-review",
+      "existingPaperId": null,
+      "discoveredAt": "2026-12-06T17:34:52.451Z",
+      "discoveries": [
+        {
+          "source": "official-proceedings-browser",
+          "index": "https://ojs.aaai.org/index.php/AAAI/issue/view/581",
+          "paper": "https://ojs.aaai.org/index.php/AAAI/article/view/28392",
+          "checkedAt": "2026-12-06T17:34:52.451Z",
+          "basis": "Rendered title only. Scope, paper identity and individual track separately reviewed."
+        }
+      ],
+      "keywordGroups": [
+        "earth-observation"
+      ],
+      "track": "AAAI Technical Track on Computer Vision V"
+    },
+    "candidate-cf39dabe3c69b378": {
+      "title": "SkyScript: A Large and Semantically Diverse Vision-Language Dataset for Remote Sensing",
+      "url": "https://ojs.aaai.org/index.php/AAAI/article/view/28393",
+      "venue": "AAAI",
+      "year": 2024,
+      "status": "already-in-library",
+      "existingPaperId": "arxiv-2312.12856",
+      "discoveredAt": "2026-12-06T17:34:52.451Z",
+      "discoveries": [
+        {
+          "source": "official-proceedings-browser",
+          "index": "https://ojs.aaai.org/index.php/AAAI/issue/view/581",
+          "paper": "https://ojs.aaai.org/index.php/AAAI/article/view/28393",
+          "checkedAt": "2026-12-06T17:34:52.451Z",
+          "basis": "Rendered title only. Scope, paper identity and individual track separately reviewed."
+        }
+      ],
+      "keywordGroups": [
+        "earth-observation"
+      ],
+      "track": "AAAI Technical Track on Computer Vision V"
+    },
+    "candidate-126e0bf35f413204": {
+      "title": "Swift-Mapping: Online Neural Implicit Dense Mapping in Urban Scenes",
+      "url": "https://ojs.aaai.org/index.php/AAAI/article/view/28420",
+      "venue": "AAAI",
+      "year": 2024,
+      "status": "needs-abstract-review",
+      "existingPaperId": null,
+      "discoveredAt": "2026-12-06T17:34:52.451Z",
+      "discoveries": [
+        {
+          "source": "official-proceedings-browser",
+          "index": "https://ojs.aaai.org/index.php/AAAI/issue/view/581",
+          "paper": "https://ojs.aaai.org/index.php/AAAI/article/view/28420",
+          "checkedAt": "2026-12-06T17:34:52.451Z",
+          "basis": "Rendered title only. Scope, paper identity and individual track separately reviewed."
+        }
+      ],
+      "keywordGroups": [
+        "maps-and-cities"
+      ],
+      "track": "AAAI Technical Track on Computer Vision V"
+    },
+    "candidate-9229fb38506bc597": {
+      "title": "Patched Line Segment Learning for Vector Road Mapping",
+      "url": "https://ojs.aaai.org/index.php/AAAI/article/view/28447",
+      "venue": "AAAI",
+      "year": 2024,
+      "status": "needs-abstract-review",
+      "existingPaperId": null,
+      "discoveredAt": "2026-12-06T17:34:52.451Z",
+      "discoveries": [
+        {
+          "source": "official-proceedings-browser",
+          "index": "https://ojs.aaai.org/index.php/AAAI/issue/view/581",
+          "paper": "https://ojs.aaai.org/index.php/AAAI/article/view/28447",
+          "checkedAt": "2026-12-06T17:34:52.451Z",
+          "basis": "Rendered title only. Scope, paper identity and individual track separately reviewed."
+        }
+      ],
+      "keywordGroups": [
+        "maps-and-cities"
+      ],
+      "track": "AAAI Technical Track on Computer Vision V"
+    },
+    "candidate-7641b1af2c2fd280": {
+      "title": "Hyperspectral Image Reconstruction via Combinatorial Embedding of Cross-Channel Spatio-Spectral Clues",
+      "url": "https://ojs.aaai.org/index.php/AAAI/article/view/28478",
+      "venue": "AAAI",
+      "year": 2024,
+      "status": "needs-abstract-review",
+      "existingPaperId": null,
+      "discoveredAt": "2026-12-06T17:36:09.503Z",
+      "discoveries": [
+        {
+          "source": "official-proceedings-browser",
+          "index": "https://ojs.aaai.org/index.php/AAAI/issue/view/582",
+          "paper": "https://ojs.aaai.org/index.php/AAAI/article/view/28478",
+          "checkedAt": "2026-12-06T17:36:09.503Z",
+          "basis": "Rendered title only. Scope, paper identity and individual track separately reviewed."
+        }
+      ],
+      "keywordGroups": [
+        "earth-observation"
+      ],
+      "track": "AAAI Technical Track on Computer Vision VI"
+    },
+    "candidate-8b2e2e39c629ccf4": {
+      "title": "Zero-Shot Aerial Object Detection with Visual Description Regularization",
+      "url": "https://ojs.aaai.org/index.php/AAAI/article/view/28518",
+      "venue": "AAAI",
+      "year": 2024,
+      "status": "needs-abstract-review",
+      "existingPaperId": null,
+      "discoveredAt": "2026-12-06T17:36:09.503Z",
+      "discoveries": [
+        {
+          "source": "official-proceedings-browser",
+          "index": "https://ojs.aaai.org/index.php/AAAI/issue/view/582",
+          "paper": "https://ojs.aaai.org/index.php/AAAI/article/view/28518",
+          "checkedAt": "2026-12-06T17:36:09.503Z",
+          "basis": "Rendered title only. Scope, paper identity and individual track separately reviewed."
+        }
+      ],
+      "keywordGroups": [
+        "earth-observation"
+      ],
+      "track": "AAAI Technical Track on Computer Vision VI"
+    },
+    "candidate-ae30e46836a410ec": {
+      "title": "Aligning Geometric Spatial Layout in Cross-View Geo-Localization via Feature Recombination",
+      "url": "https://ojs.aaai.org/index.php/AAAI/article/view/28554",
+      "venue": "AAAI",
+      "year": 2024,
+      "status": "needs-abstract-review",
+      "existingPaperId": null,
+      "discoveredAt": "2026-12-06T17:36:09.503Z",
+      "discoveries": [
+        {
+          "source": "official-proceedings-browser",
+          "index": "https://ojs.aaai.org/index.php/AAAI/issue/view/582",
+          "paper": "https://ojs.aaai.org/index.php/AAAI/article/view/28554",
+          "checkedAt": "2026-12-06T17:36:09.503Z",
+          "basis": "Rendered title only. Scope, paper identity and individual track separately reviewed."
+        }
+      ],
+      "keywordGroups": [
+        "geographic-reasoning"
+      ],
+      "track": "AAAI Technical Track on Computer Vision VI"
+    },
+    "candidate-82e00814e55e73c8": {
+      "title": "Efficient Representation Learning of Satellite Image Time Series and Their Fusion for Spatiotemporal Applications",
+      "url": "https://ojs.aaai.org/index.php/AAAI/article/view/28686",
+      "venue": "AAAI",
+      "year": 2024,
+      "status": "needs-abstract-review",
+      "existingPaperId": null,
+      "discoveredAt": "2026-12-06T17:36:10.111Z",
+      "discoveries": [
+        {
+          "source": "official-proceedings-browser",
+          "index": "https://ojs.aaai.org/index.php/AAAI/issue/view/583",
+          "paper": "https://ojs.aaai.org/index.php/AAAI/article/view/28686",
+          "checkedAt": "2026-12-06T17:36:10.111Z",
+          "basis": "Rendered title only. Scope, paper identity and individual track separately reviewed."
+        }
+      ],
+      "keywordGroups": [
+        "earth-observation",
+        "maps-and-cities"
+      ],
+      "trackReview": "Multiple sections in official issue; individual article section must be verified before inclusion."
+    },
+    "candidate-5a4f70a2b5935b4a": {
+      "title": "Spatio-Temporal Pivotal Graph Neural Networks for Traffic Flow Forecasting",
+      "url": "https://ojs.aaai.org/index.php/AAAI/article/view/28707",
+      "venue": "AAAI",
+      "year": 2024,
+      "status": "needs-abstract-review",
+      "existingPaperId": null,
+      "discoveredAt": "2026-12-06T17:36:10.111Z",
+      "discoveries": [
+        {
+          "source": "official-proceedings-browser",
+          "index": "https://ojs.aaai.org/index.php/AAAI/issue/view/583",
+          "paper": "https://ojs.aaai.org/index.php/AAAI/article/view/28707",
+          "checkedAt": "2026-12-06T17:36:10.111Z",
+          "basis": "Rendered title only. Scope, paper identity and individual track separately reviewed."
+        }
+      ],
+      "keywordGroups": [
+        "maps-and-cities"
+      ],
+      "trackReview": "Multiple sections in official issue; individual article section must be verified before inclusion."
+    },
+    "candidate-de6d195dde52a758": {
+      "title": "Urban Region Embedding via Multi-View Contrastive Prediction",
+      "url": "https://ojs.aaai.org/index.php/AAAI/article/view/28718",
+      "venue": "AAAI",
+      "year": 2024,
+      "status": "needs-abstract-review",
+      "existingPaperId": null,
+      "discoveredAt": "2026-12-06T17:36:10.111Z",
+      "discoveries": [
+        {
+          "source": "official-proceedings-browser",
+          "index": "https://ojs.aaai.org/index.php/AAAI/issue/view/583",
+          "paper": "https://ojs.aaai.org/index.php/AAAI/article/view/28718",
+          "checkedAt": "2026-12-06T17:36:10.111Z",
+          "basis": "Rendered title only. Scope, paper identity and individual track separately reviewed."
+        }
+      ],
+      "keywordGroups": [
+        "maps-and-cities"
+      ],
+      "trackReview": "Multiple sections in official issue; individual article section must be verified before inclusion."
+    },
+    "candidate-81bd9c2110e3d0b2": {
+      "title": "Deep Homography Estimation for Visual Place Recognition",
+      "url": "https://ojs.aaai.org/index.php/AAAI/article/view/28901",
+      "venue": "AAAI",
+      "year": 2024,
+      "status": "needs-abstract-review",
+      "existingPaperId": null,
+      "discoveredAt": "2026-12-06T17:36:10.733Z",
+      "discoveries": [
+        {
+          "source": "official-proceedings-browser",
+          "index": "https://ojs.aaai.org/index.php/AAAI/issue/view/584",
+          "paper": "https://ojs.aaai.org/index.php/AAAI/article/view/28901",
+          "checkedAt": "2026-12-06T17:36:10.733Z",
+          "basis": "Rendered title only. Scope, paper identity and individual track separately reviewed."
+        }
+      ],
+      "keywordGroups": [
+        "geographic-reasoning"
+      ],
+      "trackReview": "Multiple sections in official issue; individual article section must be verified before inclusion."
+    },
+    "candidate-ee2ad3717686d905": {
+      "title": "DistilVPR: Cross-Modal Knowledge Distillation for Visual Place Recognition",
+      "url": "https://ojs.aaai.org/index.php/AAAI/article/view/28905",
+      "venue": "AAAI",
+      "year": 2024,
+      "status": "needs-abstract-review",
+      "existingPaperId": null,
+      "discoveredAt": "2026-12-06T17:36:10.733Z",
+      "discoveries": [
+        {
+          "source": "official-proceedings-browser",
+          "index": "https://ojs.aaai.org/index.php/AAAI/issue/view/584",
+          "paper": "https://ojs.aaai.org/index.php/AAAI/article/view/28905",
+          "checkedAt": "2026-12-06T17:36:10.733Z",
+          "basis": "Rendered title only. Scope, paper identity and individual track separately reviewed."
+        }
+      ],
+      "keywordGroups": [
+        "geographic-reasoning"
+      ],
+      "trackReview": "Multiple sections in official issue; individual article section must be verified before inclusion."
+    },
+    "candidate-c70e9625dfe7e228": {
+      "title": "Angle Robustness Unmanned Aerial Vehicle Navigation in GNSS-Denied Scenarios",
+      "url": "https://ojs.aaai.org/index.php/AAAI/article/view/28906",
+      "venue": "AAAI",
+      "year": 2024,
+      "status": "needs-abstract-review",
+      "existingPaperId": null,
+      "discoveredAt": "2026-12-06T17:36:10.733Z",
+      "discoveries": [
+        {
+          "source": "official-proceedings-browser",
+          "index": "https://ojs.aaai.org/index.php/AAAI/issue/view/584",
+          "paper": "https://ojs.aaai.org/index.php/AAAI/article/view/28906",
+          "checkedAt": "2026-12-06T17:36:10.733Z",
+          "basis": "Rendered title only. Scope, paper identity and individual track separately reviewed."
+        }
+      ],
+      "keywordGroups": [
+        "earth-observation"
+      ],
+      "trackReview": "Multiple sections in official issue; individual article section must be verified before inclusion."
+    },
+    "candidate-6e04a4aa7946f79e": {
+      "title": "Implications of Distance over Redistricting Maps: Central and Outlier Maps",
+      "url": "https://ojs.aaai.org/index.php/AAAI/article/view/28825",
+      "venue": "AAAI",
+      "year": 2024,
+      "status": "needs-abstract-review",
+      "existingPaperId": null,
+      "discoveredAt": "2026-12-06T17:36:10.733Z",
+      "discoveries": [
+        {
+          "source": "official-proceedings-browser",
+          "index": "https://ojs.aaai.org/index.php/AAAI/issue/view/584",
+          "paper": "https://ojs.aaai.org/index.php/AAAI/article/view/28825",
+          "checkedAt": "2026-12-06T17:36:10.733Z",
+          "basis": "Rendered title only. Scope, paper identity and individual track separately reviewed."
+        }
+      ],
+      "keywordGroups": [
+        "maps-and-cities"
+      ],
+      "trackReview": "Multiple sections in official issue; individual article section must be verified before inclusion."
+    },
+    "candidate-5cc6836acff78a8a": {
+      "title": "RLfOLD: Reinforcement Learning from Online Demonstrations in Urban Autonomous Driving",
+      "url": "https://ojs.aaai.org/index.php/AAAI/article/view/29049",
+      "venue": "AAAI",
+      "year": 2024,
+      "status": "needs-abstract-review",
+      "existingPaperId": null,
+      "discoveredAt": "2026-12-06T17:36:29.134Z",
+      "discoveries": [
+        {
+          "source": "official-proceedings-browser",
+          "index": "https://ojs.aaai.org/index.php/AAAI/issue/view/585",
+          "paper": "https://ojs.aaai.org/index.php/AAAI/article/view/29049",
+          "checkedAt": "2026-12-06T17:36:29.134Z",
+          "basis": "Rendered title only. Scope, paper identity and individual track separately reviewed."
+        }
+      ],
+      "keywordGroups": [
+        "maps-and-cities"
+      ],
+      "track": "AAAI Technical Track on Machine Learning I"
+    },
+    "candidate-1dd92143cc3f3b00": {
+      "title": "Terrain Diffusion Network: Climatic-Aware Terrain Generation with Geological Sketch Guidance",
+      "url": "https://ojs.aaai.org/index.php/AAAI/article/view/29150",
+      "venue": "AAAI",
+      "year": 2024,
+      "status": "needs-abstract-review",
+      "existingPaperId": null,
+      "discoveredAt": "2026-12-06T17:36:32.342Z",
+      "discoveries": [
+        {
+          "source": "official-proceedings-browser",
+          "index": "https://ojs.aaai.org/index.php/AAAI/issue/view/586",
+          "paper": "https://ojs.aaai.org/index.php/AAAI/article/view/29150",
+          "checkedAt": "2026-12-06T17:36:32.342Z",
+          "basis": "Rendered title only. Scope, paper identity and individual track separately reviewed."
+        }
+      ],
+      "keywordGroups": [
+        "maps-and-cities"
+      ],
+      "track": "AAAI Technical Track on Machine Learning II"
     }
   },
-  "updatedAt": "2026-12-06T17:16:47+00:00"
+  "updatedAt": "2026-12-06T17:39:04+00:00"
 }

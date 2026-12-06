@@ -35,6 +35,7 @@ Related model-specific evaluations are also listed under [vision-language models
 - EarthSpatialBench: Benchmarking Spatial Reasoning Capabilities of Multimodal LLMs on Earth Imagery. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2602.15918)]
 - OmniEarth: A Benchmark for Evaluating Vision-Language Models in Geospatial Tasks. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2603.09471)]
 - GeoHeight-Bench: Towards Height-Aware Multimodal Reasoning in Remote Sensing. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2603.25565)]
+- RSRCC: A Remote Sensing Regional Change Comprehension Benchmark Constructed via Retrieval-Augmented Best-of-𝑁 Ranking. NeurIPS'2026. [[Paper](https://www.alphaxiv.org/abs/2604.20623)]
 - SenseBench: A Benchmark for Remote Sensing Low-Level Visual Perception and Description in Large Vision-Language Models. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2605.10576) | [Project](https://github.com/Zhong-Chenchen/SenseBench)]
 - TerraLogic: A Benchmark for Hierarchical Geospatial Reasoning in Earth Observation. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2607.12497) | [Project](https://github.com/Ireliya/TerraLogic)]
 - Benchmarking Answer-Grounding Consistency in Remote Sensing Visual Question Answering. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2610.13636) | [Project](https://github.com/pingggg516/AESP-Evaluation)]
@@ -43,6 +44,7 @@ Related model-specific evaluations are also listed under [vision-language models
 
 ## Open-Vocabulary and Agent Evaluation
 
+- NeSy-Route: A Neural-Symbolic Benchmark for Constrained Route Planning in Remote Sensing. ECCV'2026. [[Paper](https://www.alphaxiv.org/abs/2603.16307)]
 - GeoMMBench and GeoMMAgent: Toward Expert-Level Multimodal Intelligence in Geoscience and Remote Sensing. CVPR'2026. [[Paper](https://www.alphaxiv.org/abs/2604.08896)]
 - EO-Gym: A Multimodal, Interactive Environment for Earth Observation Agents. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2605.01250)]
 - Can LLM Agents Respond to Disasters? Benchmarking Heterogeneous Geospatial Reasoning in Emergency Operations. NeurIPS'2026. [[Paper](https://www.alphaxiv.org/abs/2605.11633) | [Project](https://github.com/Junjue-Wang/DORA)]
@@ -57,3 +59,7 @@ Related model-specific evaluations are also listed under [vision-language models
 - Large Language Models are Geographically Biased. ICML'2024. [[Paper](https://www.alphaxiv.org/abs/2402.02680)]
 - MapEval: A Map-Based Evaluation of Geo-Spatial Reasoning in Foundation Models. ICML'2025. [[Paper](https://www.alphaxiv.org/abs/2501.00316)]
 - GeoBrowse: A Geolocation Benchmark for Agentic Tool Use with Expert-Annotated Reasoning Traces. ECCV'2026. [[Paper](https://www.alphaxiv.org/abs/2604.04017)]
+
+## Geolocation Privacy and Responsible Use
+
+- Granular Privacy Control for Geolocation with Vision Language Models. EMNLP'2024. [[Paper](https://www.alphaxiv.org/abs/2407.04952)]

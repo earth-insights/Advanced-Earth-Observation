@@ -1,0 +1,19 @@
+{
+ "schemaVersion":1,
+ "method":"Normal signed-in alphaXiv paper-page Generate overview controls; no generation API calls or duplicate submissions.",
+ "events":[
+  {"arxiv":"2603.16307","requestedAt":"2026-12-06T17:22:04.261Z"},
+  {"arxiv":"2604.20623","requestedAt":"2026-12-06T17:23:42.994Z"},
+  {"arxiv":"2303.14672","requestedAt":"2026-12-06T17:26:11.487Z"},
+  {"arxiv":"2401.01482","requestedAt":"2026-12-06T17:27:31.665Z"},
+  {"arxiv":"2407.09920","requestedAt":"2026-12-06T17:28:57.840Z"}
+ ],
+ "completionEvidence":[
+  {"arxiv":"2603.16307","checkedAt":"2026-12-06T17:26:24.871Z","language":"zh","fullOverviewVisible":true,"sections":["从指令到路线","难点不只是理解文字","基准，而非部署"]},
+  {"arxiv":"2604.20623","checkedAt":"2026-12-06T17:28:57.880Z","language":"zh","fullOverviewVisible":true,"characters":1694,"sections":["从场景到地点","筛选流程如何缩小问题范围","一致性验证说明了什么","关于这个地点的问题"]},
+  {"arxiv":"2401.01482","checkedAt":"2026-12-06T17:32:01.106Z","language":"zh","fullOverviewVisible":true,"characters":2241,"sections":["地理描述成为训练约束","对比结果说明了什么","方法的局限"]},
+  {"arxiv":"2407.09920","checkedAt":"2026-12-06T17:33:27.476Z","language":"zh","fullOverviewVisible":true,"characters":1984,"sections":["让特征相遇","标注稀缺时有帮助吗？","搭建桥梁，而非抄近路"]}
+ ],
+ "pending":[{"arxiv":"2303.14672","checkedAt":"2026-12-06T17:33:27Z","visibleStatus":"Reading paper and checking sources, 55%","action":"Retain original in-progress task; do not submit again."}],
+ "rateLimitObserved":false
+}

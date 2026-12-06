@@ -92,6 +92,7 @@ See also [surveys](surveys.md), [benchmarks](benchmarks.md), and [Earth observat
 - RemoteCLIP: A Vision Language Foundation Model for Remote Sensing. TGRS'2024. [[Paper](https://www.alphaxiv.org/abs/2306.11029) | [Code](https://github.com/ChenDelong1999/RemoteCLIP)]
 - RS5M and GeoRSCLIP: A Large Scale Vision-Language Dataset and A Vision-Language Foundation Model for Remote Sensing. TGRS'2024. [[Paper](https://www.alphaxiv.org/abs/2306.11300) | [Code](https://github.com/om-ai-lab/RS5M)]
 - SkyScript: A Large and Semantically Diverse Vision-Language Dataset for Remote Sensing. AAAI'2024. [[Paper](https://www.alphaxiv.org/abs/2312.12856) | [Code](https://github.com/wangzhecheng/SkyScript)]
+- Incorporating Geo-Diverse Knowledge into Prompting for Increased Geographical Robustness in Object Recognition. CVPR'2024. [[Paper](https://www.alphaxiv.org/abs/2401.01482)]
 - Mind the Modality Gap: Towards a Remote Sensing Vision-Language Model via Cross-modal Alignment. arXiv'2024. [[Paper](https://www.alphaxiv.org/abs/2402.09816) | [Project](https://github.com/Orion-AI-Lab/MindTheModalityGap)]
 - Contrastive ground-level image and remote sensing pre-training improves representation learning for natural world imagery. ECCV'2024. [[Paper](https://www.alphaxiv.org/abs/2409.19439)]
 - Remote Sensing Vision-Language Foundation Models without Annotations via Ground Remote Alignment. ICLR'2024. [[Paper](https://graft.cs.cornell.edu/static/pdfs/graft_paper.pdf) | [Code](https://github.com/utkarshmall13/GRAFT)]
@@ -165,6 +166,7 @@ See [Earth observation embeddings](embeddings.md) for TESSERA, VLM2GeoVec, Geo-E
 
 ## Ocean and Ecological Foundation Models
 
+- OceanGPT: A Large Language Model for Ocean Science Tasks. ACL'2024. [[Paper](https://www.alphaxiv.org/abs/2310.02031)]
 - WildSAT: Learning Satellite Image Representations from Wildlife Observations. ICCV'2025. [[Paper](https://www.alphaxiv.org/abs/2412.14428)]
 - OceanMAE: A Foundation Model for Ocean Remote Sensing. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2604.08171)]
 - FLORO: A Multimodal Geospatial Foundation Model for Ecological Remote Sensing Across Sensors and Scales. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2605.28174)]
@@ -197,3 +199,7 @@ See [Earth observation embeddings](embeddings.md) for TESSERA, VLM2GeoVec, Geo-E
 
 - ClimaX: A foundation model for weather and climate. ICML'2023. [[Paper](https://www.alphaxiv.org/abs/2301.10343) | [Code](https://github.com/microsoft/ClimaX)]
 - WeatherGFM: Learning a Weather Generalist Foundation Model via In-context Learning. ICLR'2025. [[Paper](https://www.alphaxiv.org/abs/2411.05420) | [Code](https://github.com/xiangyu-mm/WeatherGFM)]
+
+## Detection-Specific Pretraining
+
+- MutDet: Mutually Optimizing Pre-training for Remote Sensing Object Detection. ECCV'2024. [[Paper](https://www.alphaxiv.org/abs/2407.09920)]

@@ -84,3 +84,7 @@
 ## Foundation Models for Spectral Segmentation
 
 - SPEX: A Vision-Language Model for Land Cover Extraction on Spectral Remote Sensing Images. arXiv'2025. [[Paper](https://www.alphaxiv.org/abs/2508.05202) | [Project](https://github.com/MiliLab/SPEX)]
+
+## Temporal Transformer Architectures
+
+- ViTs for SITS: Vision Transformers for Satellite Image Time Series. CVPR'2023. [[Paper](https://www.alphaxiv.org/abs/2301.04944)]

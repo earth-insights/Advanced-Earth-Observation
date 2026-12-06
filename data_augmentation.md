@@ -5,3 +5,7 @@
 ## Geospatial Language Data Generation
 
 - Into the Unknown: Generating Geospatial Descriptions for New Environments. Findings of ACL'2024. [[Paper](https://www.alphaxiv.org/abs/2406.19967)]
+
+## Diffusion-Based Image-Mask Augmentation
+
+- SatSynth: Augmenting Image-Mask Pairs through Diffusion Models for Aerial Semantic Segmentation. CVPR'2024. [[Paper](https://www.alphaxiv.org/abs/2403.16605)]
