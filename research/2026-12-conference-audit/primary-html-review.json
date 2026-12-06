@@ -51703,7 +51703,2894 @@
           "excerptCharacters": 1500
         }
       ]
+    },
+    "2211.02556": {
+      "arxiv": "2211.02556",
+      "candidate": "candidate-6d9336907b40e1b3",
+      "title": "Pangu-Weather: A 3D High-Resolution Model for Fast and Accurate Global Weather Forecast",
+      "source": "https://arxiv.org/html/2211.02556v1",
+      "checkedAt": "2026-12-06T23:28:39+00:00",
+      "downloadedPdf": false,
+      "status": "primary-bibliography-parsed",
+      "resolvedUrl": "https://arxiv.org/html/2211.02556v1",
+      "sourceSha256": "45feef75ba67bcc399a9c83f7ba5a26f9cb186857b7eb463baf4472c2f62467b",
+      "sectionHeadings": [
+        "I Introduction",
+        "II Preliminaries and Insights",
+        "II-A Problem Setting and Notations",
+        "II-B NWP Methods",
+        "II-C AI-based Methods",
+        "II-D Insights",
+        "III Methodology",
+        "III-A Overview",
+        "III-B Data Preparation and the Pre-training Task",
+        "III-C 3D Earth-Specific Transformer",
+        "III-D Hierarchical Temporal Aggregation",
+        "IV Results",
+        "IV-A Deterministic Forecast",
+        "IV-A 1 Upper-air Atmospheric Variables",
+        "IV-A 2 Surface Weather Variables",
+        "IV-A 3 Visualization",
+        "IV-A 4 Diagnostic Studies",
+        "IV-A 5 Computational Costs",
+        "IV-B Results on Extreme Weather Events",
+        "IV-B 1 Overall Tendency in Predictions of Extremes",
+        "IV-B 2 Tracking Tropical Cyclones",
+        "IV-C Ensemble Forecast",
+        "V Conclusions and Future Remarks",
+        "Acknowledgments",
+        "References",
+        "Instructions for reporting errors"
+      ],
+      "bibliographyCount": 58,
+      "parsedBibliographyTitles": 52,
+      "tableCount": 1,
+      "figureCount": 13,
+      "references": [
+        {
+          "title": "The quiet revolution of numerical weather prediction",
+          "year": 2015,
+          "source": "https://arxiv.org/html/2211.02556v1#bib.bib1",
+          "referenceTextSha256": "e6f455c0257916b17f0b09a58669cf872e8f4008eb671ffe15dd1ef826b2fd86"
+        },
+        {
+          "title": "A description of the advanced research wrf version 2",
+          "year": 2005,
+          "source": "https://arxiv.org/html/2211.02556v1#bib.bib2",
+          "referenceTextSha256": "0bfb2356b9a0b3a73e671fa68d04f57a69c3be6b97ef42fe9dc99c2541da1268"
+        },
+        {
+          "title": "The ecmwf ensemble prediction system: Methodology and validation",
+          "year": 1996,
+          "source": "https://arxiv.org/html/2211.02556v1#bib.bib3",
+          "referenceTextSha256": "5845d6cd371174e684a5090c93b4c1e177be5a1c1a46ee62a4d482f140bcd407"
+        },
+        {
+          "title": "Implementation of the semi-lagrangian method in a high-resolution version of the ecmwf forecast model",
+          "year": 1995,
+          "source": "https://arxiv.org/html/2211.02556v1#bib.bib4",
+          "referenceTextSha256": "cdee765187995a4a98b3238f289d2cb4fb5b3a8cf7d0f471801f3338bb4b0375"
+        },
+        {
+          "title": "Representing model uncertainty in weather and climate prediction",
+          "year": 2005,
+          "source": "https://arxiv.org/html/2211.02556v1#bib.bib6",
+          "referenceTextSha256": "4a136aeea04a2b5d413961e01751dddffb3cc6c5d2ac9f9cb881dffd3a2c09ac"
+        },
+        {
+          "title": "Model error in weather and climate forecasting",
+          "year": 2002,
+          "source": "https://arxiv.org/html/2211.02556v1#bib.bib7",
+          "referenceTextSha256": "0e53332b15020afa8e9a6b6764f5d8de4856a3e17fb9b488a2a82152606e67fe"
+        },
+        {
+          "title": "Can deep learning beat numerical weather prediction?",
+          "year": 2021,
+          "source": "https://arxiv.org/html/2211.02556v1#bib.bib8",
+          "referenceTextSha256": "027b4a31292151e1eb9dc81344a3595e9748ecf9d897d035b12b2a4cc4002430"
+        },
+        {
+          "title": "Weather and climate forecasting with neural networks: using general circulation models (gcms) with different complexity as a study ground",
+          "year": 2019,
+          "source": "https://arxiv.org/html/2211.02556v1#bib.bib9",
+          "referenceTextSha256": "323fe77367aa1978dd63ba55f056f2954d34148b3182dbb80d1f9639fcaf9353"
+        },
+        {
+          "title": "Weatherbench: a benchmark data set for data-driven weather forecasting",
+          "year": 2020,
+          "source": "https://arxiv.org/html/2211.02556v1#bib.bib10",
+          "referenceTextSha256": "1c7a78e5b511ba7fd3f2fb62c1cb28ffdbf63a603ce195d1c4253c9358b48f82"
+        },
+        {
+          "title": "Can machines learn to predict weather? using deep learning to predict gridded 500-hpa geopotential height from historical weather data",
+          "year": 2019,
+          "source": "https://arxiv.org/html/2211.02556v1#bib.bib11",
+          "referenceTextSha256": "1dc671a0b0947ed416f253bc88501b4d9bcea5664c2292f4006aa5dfadd882bb"
+        },
+        {
+          "title": "Sub-seasonal forecasting with a large ensemble of deep-learning weather prediction models",
+          "year": 2021,
+          "source": "https://arxiv.org/html/2211.02556v1#bib.bib12",
+          "referenceTextSha256": "e51e88d79bb88e7cf208d226e50376d17b836b1ce6926da4aeddca96c6501e6b"
+        },
+        {
+          "title": "Forecasting global weather with graph neural networks",
+          "year": 2022,
+          "source": "https://arxiv.org/html/2211.02556v1#bib.bib13",
+          "referenceTextSha256": "9ce1a8176cdfa28716a3c7ae81b806ee3b28f644c6fc37595d2482b739454ccc",
+          "arxiv": "2202.07575"
+        },
+        {
+          "title": "Fourcastnet: A global data-driven high-resolution weather model using adaptive fourier neural operators",
+          "year": 2022,
+          "source": "https://arxiv.org/html/2211.02556v1#bib.bib14",
+          "referenceTextSha256": "1d5f12113348226d0443adbfb2c5f15893b7c4e4cfaec01bb34093927673bd34",
+          "arxiv": "2202.11214"
+        },
+        {
+          "title": "Swinvrnn: A data-driven ensemble forecasting model via learned distribution perturbation",
+          "year": 2022,
+          "source": "https://arxiv.org/html/2211.02556v1#bib.bib15",
+          "referenceTextSha256": "9b11d2cea81c8f231f3c28b4c24f5df8d018037cca16fdf09276fa139831a2c0",
+          "arxiv": "2205.13158"
+        },
+        {
+          "title": "The thorpex interactive grand global ensemble",
+          "year": 2010,
+          "source": "https://arxiv.org/html/2211.02556v1#bib.bib16",
+          "referenceTextSha256": "93fe3cdc5b79debbdf6f6b1c04040892557df2f94323576ef8e2f07273bb9896"
+        },
+        {
+          "title": "Momentum contrast for unsupervised visual representation learning",
+          "year": 2020,
+          "source": "https://arxiv.org/html/2211.02556v1#bib.bib17",
+          "referenceTextSha256": "32c63f13cf432e32501d75f75ac081bfce02613d43409df258d4e4a03c9ecbf8"
+        },
+        {
+          "title": "Beit: Bert pre-training of image transformers",
+          "year": 2021,
+          "source": "https://arxiv.org/html/2211.02556v1#bib.bib18",
+          "referenceTextSha256": "ce66cd1ca92015a9baa8ac62235c027c64b87cf3e2039d6c4c98d60725e746bf",
+          "arxiv": "2106.08254"
+        },
+        {
+          "title": "Bert: Pre-training of deep bidirectional transformers for language understanding",
+          "year": 2018,
+          "source": "https://arxiv.org/html/2211.02556v1#bib.bib19",
+          "referenceTextSha256": "9ced18b85cc33b4af9e6ae9f3744d6717fbe689ef8288ffb5e086405bbc07eb5",
+          "arxiv": "1810.04805"
+        },
+        {
+          "title": "Language models are few-shot learners",
+          "year": 1901,
+          "source": "https://arxiv.org/html/2211.02556v1#bib.bib20",
+          "referenceTextSha256": "88f33474241edb6bf827c335845c875d795cea03eae421eb9d2217d5e3c08edd"
+        },
+        {
+          "title": "Learning transferable visual models from natural language supervision",
+          "year": 2021,
+          "source": "https://arxiv.org/html/2211.02556v1#bib.bib21",
+          "referenceTextSha256": "9dfe2d10575c47d8dd998106ac34d95ef91844042d6ca9b6b499462bf5d61c83"
+        },
+        {
+          "title": "Near-surface biases in era5 over the canadian prairies",
+          "year": 2019,
+          "source": "https://arxiv.org/html/2211.02556v1#bib.bib22",
+          "referenceTextSha256": "f40a21d6ffb702b1e457fac3d24638bf0c214fe5a5a0d976d8c4f385685446a0"
+        },
+        {
+          "title": "Evaluation of the era5 reanalysis precipitation dataset over chinese mainland",
+          "year": 2021,
+          "source": "https://arxiv.org/html/2211.02556v1#bib.bib23",
+          "referenceTextSha256": "eb737f705d2418c992a34e4aa6b63019653db9db0bb3443b6bc253e00c7026b1"
+        },
+        {
+          "title": "The era5 global reanalysis",
+          "year": 1999,
+          "source": "https://arxiv.org/html/2211.02556v1#bib.bib24",
+          "referenceTextSha256": "efd88ff3ff807a54cb2c6e155cc8100ee56174361494a57c34643334ab32b63b"
+        },
+        {
+          "title": "The origins of computer weather prediction and climate modeling",
+          "year": 2008,
+          "source": "https://arxiv.org/html/2211.02556v1#bib.bib25",
+          "referenceTextSha256": "6872b0303ab0040acc4adf1657dba182d6b802359e2c735d6afcc3743cd423a4"
+        },
+        {
+          "title": "Breaking the cloud parameterization deadlock",
+          "year": 2003,
+          "source": "https://arxiv.org/html/2211.02556v1#bib.bib28",
+          "referenceTextSha256": "368f024034abac49a3365ad3d260859b1c98482e18c4131f6151e951f5e6ad2b"
+        },
+        {
+          "title": "A fast, flexible, approximate technique for computing radiative transfer in inhomogeneous cloud fields",
+          "year": 2003,
+          "source": "https://arxiv.org/html/2211.02556v1#bib.bib29",
+          "referenceTextSha256": "bda97b244c564c556d47e631ae4fc46a765e30674da713baa3e786a97ce0317f"
+        },
+        {
+          "title": "The cumulus parameterization problem: Past, present, and future",
+          "year": 2004,
+          "source": "https://arxiv.org/html/2211.02556v1#bib.bib30",
+          "referenceTextSha256": "a454d89857a8abb6fbede7cba3d56f4b38a04a8f3c92c1d7073ff53606468787"
+        },
+        {
+          "title": "Non-precipitating cumulus convection and its parameterization",
+          "year": 1973,
+          "source": "https://arxiv.org/html/2211.02556v1#bib.bib31",
+          "referenceTextSha256": "71d5a8dcd0938059aa696f1e5164b463d97df5ed2399a536c143bf911442b200"
+        },
+        {
+          "title": "Further studies of the parameterization of the influence of cumulus convection on large-scale flow",
+          "year": 1974,
+          "source": "https://arxiv.org/html/2211.02556v1#bib.bib32",
+          "referenceTextSha256": "45941ed7b55b3605f717480a264f373ec3e0e1c14bbf583f47fa4082483489b7"
+        },
+        {
+          "title": "High-performance computing in meteorology under a context of an era of graphical processing units",
+          "year": 2022,
+          "source": "https://arxiv.org/html/2211.02556v1#bib.bib33",
+          "referenceTextSha256": "9fccd5cda9aa5336ddf5304a1ac17491c6461c66e24997abacca2ca6798c5794"
+        },
+        {
+          "title": "Data assimilation for numerical weather prediction: a review",
+          "year": 2009,
+          "source": "https://arxiv.org/html/2211.02556v1#bib.bib35",
+          "referenceTextSha256": "a8e891592510bf3effdd712c0cb6f15354038208b72243f47eae5cc6837524f6"
+        },
+        {
+          "title": "Imagenet classification with deep convolutional neural networks",
+          "year": 2012,
+          "source": "https://arxiv.org/html/2211.02556v1#bib.bib37",
+          "referenceTextSha256": "c1a8f38a5bbb32ee07d3f804763cc5511a23cf83d3c38cdc428f9593984582e1"
+        },
+        {
+          "title": "Deep residual learning for image recognition",
+          "year": 2016,
+          "source": "https://arxiv.org/html/2211.02556v1#bib.bib38",
+          "referenceTextSha256": "128fd0a9b0c00f2d2938b7267926135d278f83a7980dda551326226374c50657"
+        },
+        {
+          "title": "Attention is all you need",
+          "year": 2017,
+          "source": "https://arxiv.org/html/2211.02556v1#bib.bib39",
+          "referenceTextSha256": "7b930c94e64014d15a23316b87678664261f8b5d6f3f070ffe0346c334e3a812"
+        },
+        {
+          "title": "An image is worth 16x16 words: Transformers for image recognition at scale",
+          "year": 2010,
+          "source": "https://arxiv.org/html/2211.02556v1#bib.bib40",
+          "referenceTextSha256": "e6e260c26a595cc8ff1e61e30fac553fe17d6e9af1266eb51ab9db373065dd6d",
+          "arxiv": "2010.11929"
+        },
+        {
+          "title": "Swin transformer: Hierarchical vision transformer using shifted windows",
+          "year": 2021,
+          "source": "https://arxiv.org/html/2211.02556v1#bib.bib41",
+          "referenceTextSha256": "8efb0730e5f4e2b444314602ecf4e25295987ac8400b21e70a78a4103b054a9d"
+        },
+        {
+          "title": "Convolutional lstm network: A machine learning approach for precipitation nowcasting",
+          "year": 2015,
+          "source": "https://arxiv.org/html/2211.02556v1#bib.bib42",
+          "referenceTextSha256": "ce93f4cbb21bc9bebd06fd38d5bf9971c6e25edc26bd282262a41d894d6c456d"
+        },
+        {
+          "title": "Deep learning for precipitation nowcasting: A benchmark and a new model",
+          "year": 2017,
+          "source": "https://arxiv.org/html/2211.02556v1#bib.bib43",
+          "referenceTextSha256": "1da07b6981849e0e5b903392e381729706c05c8e2054079b906c8d61cd65c89e"
+        },
+        {
+          "title": "Machine learning for precipitation nowcasting from radar images",
+          "year": 1912,
+          "source": "https://arxiv.org/html/2211.02556v1#bib.bib44",
+          "referenceTextSha256": "f3172a14d866f35002e20c2cb8181821e5e8ea32cf2bf0b1656c9b7e9093162c",
+          "arxiv": "1912.12132"
+        },
+        {
+          "title": "Skilful precipitation nowcasting using deep generative models of radar",
+          "year": 2021,
+          "source": "https://arxiv.org/html/2211.02556v1#bib.bib45",
+          "referenceTextSha256": "e293c193c9b10d67367e80fa5bbc66147c8a49b4fcab7b363bf7d8848fa7fc37"
+        },
+        {
+          "title": "Precipitation nowcasting with satellite imagery",
+          "year": 2019,
+          "source": "https://arxiv.org/html/2211.02556v1#bib.bib46",
+          "referenceTextSha256": "bd15309556f40b27f7f54978e5101ed4ebfb1a983c2e594e4b9b1126be3b90c2"
+        },
+        {
+          "title": "Metnet: A neural weather model for precipitation forecasting",
+          "year": 2003,
+          "source": "https://arxiv.org/html/2211.02556v1#bib.bib47",
+          "referenceTextSha256": "9dead593fce1e8aef89dc5332039fcf3cfecb4e3fa4c33c72986c6567d443f97",
+          "arxiv": "2003.12140"
+        },
+        {
+          "title": "Era5 hourly data on pressure levels from 1979 to present",
+          "year": 1979,
+          "source": "https://arxiv.org/html/2211.02556v1#bib.bib48",
+          "referenceTextSha256": "5a846d463b05f20fad2aaf9be6420fb085c0cd9eafe8848f65ea22df2fd1aab1"
+        },
+        {
+          "title": "Era5 hourly data on single levels from 1979 to present",
+          "year": 1979,
+          "source": "https://arxiv.org/html/2211.02556v1#bib.bib49",
+          "referenceTextSha256": "0cff7007979a684341f9c5d878031eff379f3924247b48d80ece926cc56849cf"
+        },
+        {
+          "title": "Distortions of the rain distribution with warming, with and without self-aggregation",
+          "year": 2021,
+          "source": "https://arxiv.org/html/2211.02556v1#bib.bib51",
+          "referenceTextSha256": "3e03be6c50d781c9e048bc250d41a569b7342e123b419583437689da6682f43c"
+        },
+        {
+          "title": "Intercomparison of four tropical cyclones detection algorithms on era5",
+          "year": 2022,
+          "source": "https://arxiv.org/html/2211.02556v1#bib.bib52",
+          "referenceTextSha256": "92ad124cfe23d1c7830daed2a1a42f57079a738578cc15d9077f108e1bd26286"
+        },
+        {
+          "title": "Comparison of reanalysis data sets to comprehend the evolution of tropical cyclones over north indian ocean",
+          "year": 2020,
+          "source": "https://arxiv.org/html/2211.02556v1#bib.bib53",
+          "referenceTextSha256": "97fa3b0dc6b29a9a566e06e965c7f923dadd9c2b32f7d40eef036df294d180a2"
+        },
+        {
+          "title": "Tropical cyclone activities at ecmwf",
+          "year": 2021,
+          "source": "https://arxiv.org/html/2211.02556v1#bib.bib54",
+          "referenceTextSha256": "351dd9bcdab19c90dcc9af2be40a7d9ac23443ea83e7518f8ae513b4b9bb9829"
+        },
+        {
+          "title": "Newsletter no. 102 - winter 2004/05",
+          "year": 2004,
+          "source": "https://arxiv.org/html/2211.02556v1#bib.bib55",
+          "referenceTextSha256": "2fa50df302bf208c1f994817e0913dc836c4d928fc9ae97a28f27bdab0f6519d"
+        },
+        {
+          "title": "The international best track archive for climate stewardship (ibtracs) unifying tropical cyclone data",
+          "year": 2010,
+          "source": "https://arxiv.org/html/2211.02556v1#bib.bib56",
+          "referenceTextSha256": "6dce25a295a2f49a105a617f034aeb53a940b7ed02c679a64eb73a3601cd40cf"
+        },
+        {
+          "title": "International best track archive for climate stewardship (ibtracs) project, version 4",
+          "year": 2018,
+          "source": "https://arxiv.org/html/2211.02556v1#bib.bib57",
+          "referenceTextSha256": "45a5333f3d45aebf502430a445ead76d884ef524d2577af3cf39c0e69e481f7d"
+        },
+        {
+          "title": "Singular vectors in atmospheric sciences: A review",
+          "year": 2012,
+          "source": "https://arxiv.org/html/2211.02556v1#bib.bib58",
+          "referenceTextSha256": "be73335f33743f5a6412ced6949acda3bb69c7084eee932eb8ca1a6123a186fd"
+        }
+      ],
+      "frontierReferenceCandidates": [
+        {
+          "candidate": "candidate-a0a36a95fa1e6c3b",
+          "title": "Forecasting global weather with graph neural networks",
+          "year": 2022,
+          "arxiv": "2202.07575",
+          "source": "https://arxiv.org/html/2211.02556v1#bib.bib13",
+          "existingPaperId": null
+        },
+        {
+          "candidate": "candidate-0ab29d44a37f5ed4",
+          "title": "Fourcastnet: A global data-driven high-resolution weather model using adaptive fourier neural operators",
+          "year": 2022,
+          "arxiv": "2202.11214",
+          "source": "https://arxiv.org/html/2211.02556v1#bib.bib14",
+          "existingPaperId": "arxiv-2202.11214"
+        },
+        {
+          "candidate": "candidate-7d7e81bb0c417c75",
+          "title": "High-performance computing in meteorology under a context of an era of graphical processing units",
+          "year": 2022,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2211.02556v1#bib.bib33",
+          "existingPaperId": null
+        }
+      ],
+      "reviewedSectionEvidence": []
+    },
+    "2202.11214": {
+      "arxiv": "2202.11214",
+      "candidate": "candidate-0ab29d44a37f5ed4",
+      "title": "FourCastNet: A Global Data-driven High-resolution Weather Model using Adaptive Fourier Neural Operators",
+      "source": "https://arxiv.org/html/2202.11214v1",
+      "checkedAt": "2026-12-06T23:28:44+00:00",
+      "downloadedPdf": false,
+      "status": "primary-bibliography-parsed",
+      "resolvedUrl": "https://arxiv.org/html/2202.11214v1",
+      "sourceSha256": "12c621c9f6e3e70ae2681a92e167396c9843d41fd0ddac22ced0b29fd5cfb608",
+      "sectionHeadings": [
+        "1 Introduction",
+        "2 Training Methods",
+        "2.1 FourCastNet: Model Description",
+        "2.2 Training",
+        "2.3 Precipitation Model",
+        "2.4 Inference",
+        "3 Results",
+        "3.1 Hurricanes",
+        "3.2 Atmospheric Rivers",
+        "3.3 Quantitative Skill of FourCastNet",
+        "3.4 Ensemble Forecasts Using FourCastNet",
+        "3.5 Forecast Skill Over Land For Near-surface Wind Speed",
+        "3.6 Extremes",
+        "4 Computational Cost of FourCastNet",
+        "5 Comparison Against State-of-the-art DL Weather Prediction",
+        "6 Implications, Discussion, and Future Work",
+        "6.1 Implications",
+        "6.2 Discussion",
+        "Acknowledgements",
+        "References",
+        "Appendix A: Model Hyperparameters",
+        "Appendix B: MSLP visualization for Hurricane Michael",
+        "Appendix C: ACC and RMSE definitions",
+        "Appendix D: Additional ACC and RMSE results",
+        "Instructions for reporting errors"
+      ],
+      "bibliographyCount": 38,
+      "parsedBibliographyTitles": 38,
+      "tableCount": 4,
+      "figureCount": 15,
+      "references": [
+        {
+          "title": "The quiet revolution of numerical weather prediction",
+          "year": 2015,
+          "source": "https://arxiv.org/html/2202.11214v1#bib.bib1",
+          "referenceTextSha256": "f02a348ca319f7c86ef587169973d2396afc5cb56d938d6d4b8393183166d8fc"
+        },
+        {
+          "title": "Advances in weather prediction",
+          "year": 2019,
+          "source": "https://arxiv.org/html/2202.11214v1#bib.bib2",
+          "referenceTextSha256": "625b806a0ebde156b6558ff3f573e9b2999d9b78133ed24d3ca23413fa879472"
+        },
+        {
+          "title": "Weather prediction by numerical process ",
+          "year": 2007,
+          "source": "https://arxiv.org/html/2202.11214v1#bib.bib3",
+          "referenceTextSha256": "3ef1bdd87ea62a18f1967d2be75a185ff979500ce0d7390cc51ee793fb426e13"
+        },
+        {
+          "title": "Can deep learning beat numerical weather prediction?",
+          "year": 2021,
+          "source": "https://arxiv.org/html/2202.11214v1#bib.bib4",
+          "referenceTextSha256": "74882d82a4f56e89a54411c28cbdf70f885b71bf5d1a1930550110006abbeee2"
+        },
+        {
+          "title": "Climbing down charney’s ladder: machine learning and the\npost-dennard era of computational climate science",
+          "year": 2021,
+          "source": "https://arxiv.org/html/2202.11214v1#bib.bib5",
+          "referenceTextSha256": "4b6d499748a4ecb2f45ae000747ebcd155a28573d65ec20f58145cad42c25e10"
+        },
+        {
+          "title": "Towards neural Earth system modelling by integrating artificial\nintelligence in Earth system science",
+          "year": 2021,
+          "source": "https://arxiv.org/html/2202.11214v1#bib.bib6",
+          "referenceTextSha256": "fe5e664db329b1f53f3f4ac8cdbe7bd023ef2157d16ecefa3a9ea978dacb1e70"
+        },
+        {
+          "title": "Deep learning and process understanding for data-driven earth system\nscience",
+          "year": 2019,
+          "source": "https://arxiv.org/html/2202.11214v1#bib.bib7",
+          "referenceTextSha256": "fc72d3b4a59a74f96e6fabef38b9592c5bd71978787eda75273655759bb35f38"
+        },
+        {
+          "title": "Predicting weather forecast uncertainty with machine learning",
+          "year": 2018,
+          "source": "https://arxiv.org/html/2202.11214v1#bib.bib8",
+          "referenceTextSha256": "3173844a8ec641439602d2a1ddfdd929b0771a2e4657bec6549048afcafec7c4"
+        },
+        {
+          "title": "Weather and climate forecasting with neural networks: using general\ncirculation models (gcms) with different complexity as a study ground",
+          "year": 2019,
+          "source": "https://arxiv.org/html/2202.11214v1#bib.bib9",
+          "referenceTextSha256": "3c994ffd10e8b1c7a25547362fa37cda8fd04316829ce7a89183bc8ca2f93f20"
+        },
+        {
+          "title": "Analog forecasting of extreme-causing weather patterns using deep\nlearning",
+          "year": 2020,
+          "source": "https://arxiv.org/html/2202.11214v1#bib.bib10",
+          "referenceTextSha256": "3b7092aa358b5cd9c3e63f43715f709a05918d5d2bafaa2fb36e7faf9d132b9c"
+        },
+        {
+          "title": "Can machines learn to predict weather? using deep learning to predict\ngridded 500-hpa geopotential height from historical weather data",
+          "year": 2019,
+          "source": "https://arxiv.org/html/2202.11214v1#bib.bib11",
+          "referenceTextSha256": "9bf6320692a534166a645695809427edac679a2b38cb63ccb9daf8b783ed871b"
+        },
+        {
+          "title": "Improving data-driven global weather prediction using deep\nconvolutional neural networks on a cubed sphere",
+          "year": 2020,
+          "source": "https://arxiv.org/html/2202.11214v1#bib.bib12",
+          "referenceTextSha256": "46b7c6bdbefcc0768d8fb4ed6b2dc0775fb594cf7de50003fb38a3ece3e4601d"
+        },
+        {
+          "title": "Sub-seasonal forecasting with a large ensemble of deep-learning\nweather prediction models",
+          "year": 2021,
+          "source": "https://arxiv.org/html/2202.11214v1#bib.bib13",
+          "referenceTextSha256": "0f9587e721d22502f5906e0f42f70e45a56c8f9e83e163bf11af74a48723fecb",
+          "arxiv": "2102.05107"
+        },
+        {
+          "title": "Weatherbench: a benchmark data set for data-driven weather\nforecasting",
+          "year": 2020,
+          "source": "https://arxiv.org/html/2202.11214v1#bib.bib14",
+          "referenceTextSha256": "c590bdc74e5f3c2d3fce3eb11b151e9238abe033b56fd1195bb75ee228aeff21"
+        },
+        {
+          "title": "Data-driven medium-range weather prediction with a resnet pretrained\non climate simulations: A new model for weatherbench",
+          "year": 2021,
+          "source": "https://arxiv.org/html/2202.11214v1#bib.bib15",
+          "referenceTextSha256": "cd3e1b5a491572805d78f97a6389012f14f1314bd2ba2bc258e41020c7656c66"
+        },
+        {
+          "title": "Purely data-driven medium-range weather forecasting achieves\ncomparable skill to physical models at similar resolution",
+          "year": 2020,
+          "source": "https://arxiv.org/html/2202.11214v1#bib.bib16",
+          "referenceTextSha256": "8ee38af672d7f18289cf54876626d9f7a6beaead9b2a505a942700c5198c60c8",
+          "arxiv": "2008.08626"
+        },
+        {
+          "title": "Towards physically consistent data-driven weather forecasting:\nIntegrating data assimilation with equivariance-preserving spatial\ntransformers in a case study with era5",
+          "year": 2021,
+          "source": "https://arxiv.org/html/2202.11214v1#bib.bib17",
+          "referenceTextSha256": "8d5ea5d11010a15cfbf4261119475895e07ddd8108ce4dfcea089fc50933413c"
+        },
+        {
+          "title": "A machine learning-based global atmospheric forecast model",
+          "year": 2020,
+          "source": "https://arxiv.org/html/2202.11214v1#bib.bib18",
+          "referenceTextSha256": "bff6d7f8ce9d7f3f5f1e3b4bfa9db4ca01f77faeab3e9505b62a527ad197aa58"
+        },
+        {
+          "title": "Opportunities and challenges for machine learning in weather and\nclimate modelling: hard, medium and soft ai",
+          "year": 2021,
+          "source": "https://arxiv.org/html/2202.11214v1#bib.bib19",
+          "referenceTextSha256": "629ef11eac1eca24d9a1867156bbafd025459c7da55ebaf9c4fcabfbacab2058"
+        },
+        {
+          "title": "Deep learning for post-processing ensemble weather forecasts",
+          "year": 2021,
+          "source": "https://arxiv.org/html/2202.11214v1#bib.bib20",
+          "referenceTextSha256": "7a2be03dafd8ae34ddd2de369d914cef488f91af7587fdf9bbccfed802e46393"
+        },
+        {
+          "title": "Data-driven medium-range weather prediction with a resnet pretrained\non climate simulations: A new model for weatherbench",
+          "year": 2021,
+          "source": "https://arxiv.org/html/2202.11214v1#bib.bib21",
+          "referenceTextSha256": "8157e3f9721fbbddaedee5b3cd2357d72c2af41d09eb33c3b5adbc26db267b49"
+        },
+        {
+          "title": "Adaptive Fourier Neural Operators: Efficient token mixers for\ntransformers",
+          "year": 2022,
+          "source": "https://arxiv.org/html/2202.11214v1#bib.bib22",
+          "referenceTextSha256": "770b85824e78904fcc43fed48d16a18fc606cb5dd8db05caed717d5f06fef306"
+        },
+        {
+          "title": "An image is worth 16x16 words: Transformers for image recognition at\nscale",
+          "year": 2021,
+          "source": "https://arxiv.org/html/2202.11214v1#bib.bib23",
+          "referenceTextSha256": "e0a658e4272e996e97e6a72874b596b2b87a0433fd3a0d82aaa83b765d1efaaf"
+        },
+        {
+          "title": "Fourier neural operator for parametric partial differential\nequations",
+          "year": 2021,
+          "source": "https://arxiv.org/html/2202.11214v1#bib.bib24",
+          "referenceTextSha256": "080d30d6c45f1d29a598250555fc2d690a2ed187e970d0200f49c065f1884f5c"
+        },
+        {
+          "title": "The ERA5 global reanalysis",
+          "year": 2020,
+          "source": "https://arxiv.org/html/2202.11214v1#bib.bib25",
+          "referenceTextSha256": "4f42f45982d713348d76b2bb2298336b2e7de2b10b7541b1f3f8c2988a37ad50"
+        },
+        {
+          "title": "The ncep/ncar 40-year reanalysis project",
+          "year": 1996,
+          "source": "https://arxiv.org/html/2202.11214v1#bib.bib26",
+          "referenceTextSha256": "e8a96e3f83205cff700366f9292f79d08ace6797929e62709cbe1e43ae4bcf4b"
+        },
+        {
+          "title": "Atmospheric modeling, data assimilation and predictability ",
+          "year": 2003,
+          "source": "https://arxiv.org/html/2202.11214v1#bib.bib27",
+          "referenceTextSha256": "6e1775a2c4f6062bb164d76ee97d02426aa6717175135ef90678a61263eed6a7"
+        },
+        {
+          "title": "Tropical cyclone report hurricane michael, April",
+          "year": 2019,
+          "source": "https://arxiv.org/html/2202.11214v1#bib.bib28",
+          "referenceTextSha256": "f05d05eff0f907e4332c8584c7457915627328c6a6cfa575f7f03ecc92b94306"
+        },
+        {
+          "title": "The ecmwf ensemble prediction system: Looking back (more than) 25\nyears and projecting forward 25 years",
+          "year": 2019,
+          "source": "https://arxiv.org/html/2202.11214v1#bib.bib29",
+          "referenceTextSha256": "213ac33f1ecd835a3b88491caed73e65a774818e74dbfea6716d5a8f41624d10"
+        },
+        {
+          "title": "The ecmwf scalability programme: Progress and plans ",
+          "year": 2020,
+          "source": "https://arxiv.org/html/2202.11214v1#bib.bib30",
+          "referenceTextSha256": "d7631590b83cb5295459e691281546b4206b80db71bea95f2c5fc94f2b78b5e0"
+        },
+        {
+          "title": "The ensemble kalman filter: Theoretical formulation and practical\nimplementation",
+          "year": 2003,
+          "source": "https://arxiv.org/html/2202.11214v1#bib.bib31",
+          "referenceTextSha256": "2c8acc8ac401eead5677bbbf97931cbe507e5ade3abc40b04d5133a23ebd0877"
+        },
+        {
+          "title": "Distortions of the rain distribution with warming, with and without\nself-aggregation",
+          "year": 2021,
+          "source": "https://arxiv.org/html/2202.11214v1#bib.bib32",
+          "referenceTextSha256": "316c219bce2f901f31ff3b6bd1e48470ad93af77372c2ff54a690464c6df94f1"
+        },
+        {
+          "title": "Deep spatial transformers for autoregressive data-driven forecasting\nof geophysical turbulence",
+          "year": 2020,
+          "source": "https://arxiv.org/html/2202.11214v1#bib.bib33",
+          "referenceTextSha256": "b0124f98068448a3aafbf009e7708d4256dde8b13e19402fc0456a5f55c9c437"
+        },
+        {
+          "title": "Zero: Memory optimizations toward training trillion parameter models",
+          "year": 2020,
+          "source": "https://arxiv.org/html/2202.11214v1#bib.bib34",
+          "referenceTextSha256": "6c10dc9a651df380af87b6d057ce16f9545ac1e30b3d7d695161d11983e958e3"
+        },
+        {
+          "title": "URL https://www.microsoft.com/en-us/research/blog/deepspeed-accelerating-large-scale-model-inference-and-training-via-system-optimizatio/ns-and-compression/ ",
+          "year": 2021,
+          "source": "https://arxiv.org/html/2202.11214v1#bib.bib35",
+          "referenceTextSha256": "ef16c4d1dfd845ca416a5b2acc472f8487a37cc65c23c68851dfdfcd6d9cd041"
+        },
+        {
+          "title": "Physics-informed machine learning: case studies for weather and\nclimate modelling",
+          "year": 2021,
+          "source": "https://arxiv.org/html/2202.11214v1#bib.bib36",
+          "referenceTextSha256": "7fc3412f1f9b94f68a26c465832a6b489eaeffa367534f5d72da32032f601db9"
+        },
+        {
+          "title": "Physics-informed neural operator for learning partial differential\nequations",
+          "year": 2021,
+          "source": "https://arxiv.org/html/2202.11214v1#bib.bib37",
+          "referenceTextSha256": "87dc448f1816a6a62ef3b3b49e2d241594d9671140aa4f0a59ab274969b6287e"
+        },
+        {
+          "title": "A hybrid approach to atmospheric modeling that combines machine\nlearning with a physics-based numerical model",
+          "year": 2021,
+          "source": "https://arxiv.org/html/2202.11214v1#bib.bib38",
+          "referenceTextSha256": "6bf410f7fed9a7e6a82617c4e2898ee1800a73cbbd681101ddde626bde7c824d"
+        }
+      ],
+      "frontierReferenceCandidates": [],
+      "reviewedSectionEvidence": [
+        {
+          "heading": "2 Training Methods",
+          "sha256": "01278651958983cdcc49e5212dc3e8832828b3c08e957bae6f82d45b36fc5649",
+          "excerptCharacters": 1500
+        },
+        {
+          "heading": "3.2 Atmospheric Rivers",
+          "sha256": "e13ea9ad259a29b9c2448039bc3d850a6e0b8d7461f6eee6b7cd2290f87baa75",
+          "excerptCharacters": 1500
+        },
+        {
+          "heading": "3.4 Ensemble Forecasts Using FourCastNet",
+          "sha256": "f3908081617dfb06353e21b76656a2ae45d47be00399d78e370da97ecd205342",
+          "excerptCharacters": 1500
+        }
+      ]
+    },
+    "2304.02948": {
+      "arxiv": "2304.02948",
+      "candidate": "candidate-7b98065c02aacf1a",
+      "title": "FengWu: Pushing the Skillful Global Medium-range Weather Forecast beyond 10 Days Lead",
+      "source": "https://arxiv.org/html/2304.02948v1",
+      "checkedAt": "2026-12-06T23:28:47+00:00",
+      "downloadedPdf": false,
+      "status": "primary-bibliography-parsed",
+      "resolvedUrl": "https://arxiv.org/html/2304.02948v1",
+      "sourceSha256": "a4d9f6fc291d0e1e441cba53c5dc12067cd10661bcf9fbefbfe6e5088245f79a",
+      "sectionHeadings": [
+        "1 Introduction",
+        "2 Preliminary",
+        "2.1 Dataset",
+        "2.2 Problem Formulation",
+        "3 Method",
+        "3.1 Network Architecture",
+        "Modal-Customized Encoder.",
+        "Cross-modal Fuser.",
+        "Modal-Customized Decoder.",
+        "3.2 Uncertainty Loss for Multi-task Optimization",
+        "3.3 Replay Buffer for Long-lead Predictions",
+        "4 Results",
+        "4.1 Evaluation Strategies",
+        "4.2 Quantitative Skill Evaluation",
+        "4.3 Qualitative Prediction Evaluation",
+        "4.4 Effects of the Replay Buffer",
+        "4.5 Computation Cost",
+        "5 Conclusions and Discussions",
+        "Acknowledgements",
+        "References",
+        "Instructions for reporting errors"
+      ],
+      "bibliographyCount": 23,
+      "parsedBibliographyTitles": 21,
+      "tableCount": 0,
+      "figureCount": 7,
+      "references": [
+        {
+          "title": "Increased record-breaking precipitation events under global warming",
+          "year": 2015,
+          "source": "https://arxiv.org/html/2304.02948v1#bib.bib2",
+          "referenceTextSha256": "da9b558f508c71feb3c3499b4c45058accfae5301ed951e1c665ca4fb3d9d2da"
+        },
+        {
+          "title": "Increase of extreme events in a warming world",
+          "year": 2011,
+          "source": "https://arxiv.org/html/2304.02948v1#bib.bib3",
+          "referenceTextSha256": "b51213c48cdf93a6d97b3068baea5c0031595cd3ad49cd8ff44507232a615822"
+        },
+        {
+          "title": "Medium-range forecasting at the ecmwf",
+          "year": 1985,
+          "source": "https://arxiv.org/html/2304.02948v1#bib.bib5",
+          "referenceTextSha256": "9780415b12155d80516040c41c6e6961791772799bbf45d43455d3afb4e7adb9"
+        },
+        {
+          "title": "Weather forecasting with ensemble methods",
+          "year": 2005,
+          "source": "https://arxiv.org/html/2304.02948v1#bib.bib6",
+          "referenceTextSha256": "1d5c931d3f0a72a6c6f00b6a443a9af7d50d8a6bcc7a57b3eea60012993cbba9"
+        },
+        {
+          "title": "Regional real-time numerical weather prediction: Current status and\nfuture potential",
+          "year": 1998,
+          "source": "https://arxiv.org/html/2304.02948v1#bib.bib7",
+          "referenceTextSha256": "8dc4666336908017263eb1225f4484769562b89317befbb82970fec7c4b45b5e"
+        },
+        {
+          "title": "Numerical forecasting with the barotropic model 1",
+          "year": 1955,
+          "source": "https://arxiv.org/html/2304.02948v1#bib.bib8",
+          "referenceTextSha256": "9af388d59241fe4f75cf5d241c1837fbea5eeec5acc2bcc3548d7c6b2e42e397"
+        },
+        {
+          "title": "The origins of computer weather prediction and climate modeling",
+          "year": 2008,
+          "source": "https://arxiv.org/html/2304.02948v1#bib.bib9",
+          "referenceTextSha256": "5dc3bc67309cb27e7d316a251efc993801c19ff05642fa08ac27eff1575f2fd7"
+        },
+        {
+          "title": "The quiet revolution of numerical weather prediction",
+          "year": 2015,
+          "source": "https://arxiv.org/html/2304.02948v1#bib.bib10",
+          "referenceTextSha256": "f02a348ca319f7c86ef587169973d2396afc5cb56d938d6d4b8393183166d8fc"
+        },
+        {
+          "title": "Weatherbench: a benchmark data set for data-driven weather\nforecasting",
+          "year": 2020,
+          "source": "https://arxiv.org/html/2304.02948v1#bib.bib11",
+          "referenceTextSha256": "c590bdc74e5f3c2d3fce3eb11b151e9238abe033b56fd1195bb75ee228aeff21"
+        },
+        {
+          "title": "Deep residual learning for image recognition",
+          "year": 2016,
+          "source": "https://arxiv.org/html/2304.02948v1#bib.bib12",
+          "referenceTextSha256": "6f95f9d15e11958cdf2637719d6469c04e452264ab777dd81d654c3ef5741e59"
+        },
+        {
+          "title": "Swinvrnn: A data-driven ensemble forecasting model via learned\ndistribution perturbation",
+          "year": 2023,
+          "source": "https://arxiv.org/html/2304.02948v1#bib.bib13",
+          "referenceTextSha256": "3f32f2dfeb29589a38afa50d33c578b9789ce81ba40475e15d578a0b75706ed8"
+        },
+        {
+          "title": "Fourcastnet: A global data-driven high-resolution weather model using\nadaptive fourier neural operators",
+          "year": 2022,
+          "source": "https://arxiv.org/html/2304.02948v1#bib.bib14",
+          "referenceTextSha256": "5ba233e14180133e023394cf0e6bd85c890f524d4813c3e13c562fa6fdcdd4db",
+          "arxiv": "2202.11214"
+        },
+        {
+          "title": "An image is worth 16x16 words: Transformers for image recognition at\nscale",
+          "year": 2020,
+          "source": "https://arxiv.org/html/2304.02948v1#bib.bib15",
+          "referenceTextSha256": "cf177fddbe37dbeff7217fd58d85d75cdf2c0b429639f81c2d9021d344fbccdc",
+          "arxiv": "2010.11929"
+        },
+        {
+          "title": "Adaptive fourier neural operators: Efficient token mixers for\ntransformers",
+          "year": 2021,
+          "source": "https://arxiv.org/html/2304.02948v1#bib.bib16",
+          "referenceTextSha256": "0b1e38887ef3151611abb0cab6b73e638765098069098e93ccf18196f3b40a0e",
+          "arxiv": "2111.13587"
+        },
+        {
+          "title": "Pangu-weather: A 3d high-resolution model for fast and accurate\nglobal weather forecast",
+          "year": 2022,
+          "source": "https://arxiv.org/html/2304.02948v1#bib.bib17",
+          "referenceTextSha256": "6a74cdfc69e243c4c0003686a0caeadf483c150565fad890493c43e49a11800c",
+          "arxiv": "2211.02556"
+        },
+        {
+          "title": "Graphcast: Learning skillful medium-range global weather forecasting",
+          "year": 2022,
+          "source": "https://arxiv.org/html/2304.02948v1#bib.bib18",
+          "referenceTextSha256": "22068ec8f92deb6cb5d4790f7ee2de25b095ef0f6a724fad0e5751a99008f65d",
+          "arxiv": "2212.12794"
+        },
+        {
+          "title": "Prioritized experience replay",
+          "year": 2015,
+          "source": "https://arxiv.org/html/2304.02948v1#bib.bib19",
+          "referenceTextSha256": "7abf51825a5f1b153e181eb912e6e803760925a6ed8ec4f945a03f7fde1f1cd6",
+          "arxiv": "1511.05952"
+        },
+        {
+          "title": "The era5 global reanalysis",
+          "year": 2020,
+          "source": "https://arxiv.org/html/2304.02948v1#bib.bib20",
+          "referenceTextSha256": "eb11ef173eb71783388dfbad3b2e0d882bd756119fd63de7a8620c45b6b5b011"
+        },
+        {
+          "title": "Tpu v4: An optically reconfigurable supercomputer for machine\nlearning with hardware support for embeddings",
+          "year": 2023,
+          "source": "https://arxiv.org/html/2304.02948v1#bib.bib21",
+          "referenceTextSha256": "f9a3086d9009901651f4c4368a5861c98268fd5c9514b52fcab2f4f634ff4d49",
+          "arxiv": "2304.01433"
+        },
+        {
+          "title": "Nvidia a100 tensor core gpu: Performance and innovation",
+          "year": 2021,
+          "source": "https://arxiv.org/html/2304.02948v1#bib.bib22",
+          "referenceTextSha256": "eb4f7fdd58ef266db4a06fe9ba0f245070343a1d877d9af7738e8ddf1596bd3b"
+        },
+        {
+          "title": "The ECMWF scalability programme: Progress and plans ",
+          "year": 2020,
+          "source": "https://arxiv.org/html/2304.02948v1#bib.bib23",
+          "referenceTextSha256": "876b1e19a165296af6b4b02b7f7a67de29216849bae222db33b3414810e40e88"
+        }
+      ],
+      "frontierReferenceCandidates": [
+        {
+          "candidate": "candidate-0ab29d44a37f5ed4",
+          "title": "Fourcastnet: A global data-driven high-resolution weather model using\nadaptive fourier neural operators",
+          "year": 2022,
+          "arxiv": "2202.11214",
+          "source": "https://arxiv.org/html/2304.02948v1#bib.bib14",
+          "existingPaperId": "arxiv-2202.11214"
+        },
+        {
+          "candidate": "candidate-6d9336907b40e1b3",
+          "title": "Pangu-weather: A 3d high-resolution model for fast and accurate\nglobal weather forecast",
+          "year": 2022,
+          "arxiv": "2211.02556",
+          "source": "https://arxiv.org/html/2304.02948v1#bib.bib17",
+          "existingPaperId": "arxiv-2211.02556"
+        },
+        {
+          "candidate": "candidate-3a2e9ffca9ce4d02",
+          "title": "Graphcast: Learning skillful medium-range global weather forecasting",
+          "year": 2022,
+          "arxiv": "2212.12794",
+          "source": "https://arxiv.org/html/2304.02948v1#bib.bib18",
+          "existingPaperId": "arxiv-2212.12794"
+        }
+      ],
+      "reviewedSectionEvidence": [
+        {
+          "heading": "2 Preliminary",
+          "sha256": "09fa0a3f4df8663aa54e3463033211ae386405b9980fa59453ed3f1720f92f39",
+          "excerptCharacters": 1500
+        },
+        {
+          "heading": "3.2 Uncertainty Loss for Multi-task Optimization",
+          "sha256": "16c6f08769d7999a7966c3282a7fbba5dcba9b9ae299c33b247bdc8aea5dc402",
+          "excerptCharacters": 1500
+        },
+        {
+          "heading": "4.2 Quantitative Skill Evaluation",
+          "sha256": "b1b526b035c534999d1cb6201231226ad2c6b6a58591f66dbbcf5ff1ee6ef205",
+          "excerptCharacters": 720
+        }
+      ]
+    },
+    "2306.12873": {
+      "arxiv": "2306.12873",
+      "candidate": "candidate-dbfbdb515c4b56f7",
+      "title": "FuXi: A cascade machine learning forecasting system for 15-day global weather forecast",
+      "source": "https://arxiv.org/html/2306.12873v3",
+      "checkedAt": "2026-12-06T23:29:29+00:00",
+      "downloadedPdf": false,
+      "status": "primary-bibliography-parsed",
+      "resolvedUrl": "https://arxiv.org/html/2306.12873v3",
+      "sourceSha256": "1b9156088faa322562c75d0a92c96aa111eea60ec3bc023db235c15db2403d4a",
+      "sectionHeadings": [
+        "1 Introduction",
+        "2 Dataset",
+        "2.1 ERA5",
+        "2.2 HRES-fc0 and ENS-fc0 dataset",
+        "3 Methodology",
+        "3.1 Generating 15-day forecasts using FuXi",
+        "3.2 FuXi model architecture",
+        "3.2.1 Cube embedding",
+        "3.2.2 U-Transformer",
+        "3.3 FuXi model training",
+        "3.3.1 One-step Pre-training",
+        "3.3.2 Fine-tuning cascaded models",
+        "3.4 FuXi ensemble forecast",
+        "3.5 Evaluation method",
+        "4 Results",
+        "4.1 Deterministic forecast metrics comparison",
+        "4.2 Ensemble forecast metrics comparison",
+        "5 Conclusion and Future Work",
+        "Data Availability Statement",
+        "Code Availability Statement",
+        "Acknowledgements",
+        "Competing interests",
+        "Author Contributions",
+        "References",
+        "Appendix",
+        "Appendix A Effectiveness of the cascade model architecture",
+        "Appendix B Skillful forecast lead time comparison",
+        "Instructions for reporting errors"
+      ],
+      "bibliographyCount": 50,
+      "parsedBibliographyTitles": 47,
+      "tableCount": 1,
+      "figureCount": 7,
+      "references": [
+        {
+          "title": "Evaluation of ECMWF forecasts, including the 2021 upgrade",
+          "year": 2021,
+          "source": "https://arxiv.org/html/2306.12873v3#bib.bib1",
+          "referenceTextSha256": "8b061e5374b2574f97354f192ac966a810eeb574cd7021867d96e2add551b148"
+        },
+        {
+          "title": "ECMWF activities for improved hurricane forecasts",
+          "year": 2019,
+          "source": "https://arxiv.org/html/2306.12873v3#bib.bib2",
+          "referenceTextSha256": "fcb6d82b2ac4d79c77499ca2c327264c3375b0d5902d33fe46ce79141d1da997"
+        },
+        {
+          "title": "Recent progress and outlook for the ECMWF integrated forecasting system",
+          "year": 2023,
+          "source": "https://arxiv.org/html/2306.12873v3#bib.bib3",
+          "referenceTextSha256": "89ab4a2bcd956579f1d38252d23135f605eb333fabf3f5b4d83663fccae0a928"
+        },
+        {
+          "title": "Can deep learning beat numerical weather prediction",
+          "year": 2021,
+          "source": "https://arxiv.org/html/2306.12873v3#bib.bib4",
+          "referenceTextSha256": "f1f3d3dc45152acdb8e4d86418f92a083f6183e3e28c4f77981fec2c427dbc19"
+        },
+        {
+          "title": "Weatherbench: a benchmark data set for data-driven weather forecasting",
+          "year": 2020,
+          "source": "https://arxiv.org/html/2306.12873v3#bib.bib5",
+          "referenceTextSha256": "6ddba7f01ebeb7446cdafb7668d336f353e0abdbc680927ff9648bfbf1a57d76"
+        },
+        {
+          "title": "Weatherbench probability: A benchmark dataset for probabilistic medium-range weather forecasting along with deep learning baseline models",
+          "year": 2022,
+          "source": "https://arxiv.org/html/2306.12873v3#bib.bib6",
+          "referenceTextSha256": "6204c1ad2dc976ebf18cbd50b18170f2180c96c27b7e395ba98553396b70ed6f",
+          "arxiv": "2205.00865"
+        },
+        {
+          "title": "The era5 global reanalysis",
+          "year": 1999,
+          "source": "https://arxiv.org/html/2306.12873v3#bib.bib7",
+          "referenceTextSha256": "652ba1f20270a345f22eef0bacaedc8de9b1d77ba9ae7158948ea9f0fd0c606c"
+        },
+        {
+          "title": "Data-driven medium-range weather prediction with a resnet pretrained on climate simulations: A new model for weatherbench",
+          "year": 2020,
+          "source": "https://arxiv.org/html/2306.12873v3#bib.bib8",
+          "referenceTextSha256": "b979c8d10bd61b8dd8b73ba011e9904d91598598611598ab1608f598beda8f30"
+        },
+        {
+          "title": "Improving data-driven global weather prediction using deep convolutional neural networks on a cubed sphere",
+          "year": 2020,
+          "source": "https://arxiv.org/html/2306.12873v3#bib.bib9",
+          "referenceTextSha256": "e4cbeabf27e11a3cb508ec19d0a087abef354ac2efee42163282ec231b140083"
+        },
+        {
+          "title": "SwinVRNN: A data-driven ensemble forecasting model via learned distribution perturbation",
+          "year": 2022,
+          "source": "https://arxiv.org/html/2306.12873v3#bib.bib10",
+          "referenceTextSha256": "61bd618bbb6aace5b3b08526724e8a6d4db75ebad411d6e3309a3485348e2e41"
+        },
+        {
+          "title": "Deep residual learning for image recognition",
+          "year": 2016,
+          "source": "https://arxiv.org/html/2306.12873v3#bib.bib11",
+          "referenceTextSha256": "e43a1e87015f3a9951ca680d30856e757aa9a91c91897e72938d19cc172dfdc6"
+        },
+        {
+          "title": "Fourcastnet: A global data-driven high-resolution weather model using adaptive fourier neural operators",
+          "year": 2022,
+          "source": "https://arxiv.org/html/2306.12873v3#bib.bib12",
+          "referenceTextSha256": "e7e77873403e8522ed690f3fb4b5a014084a5d94e7811ba89a5ff9a2e7078fd1",
+          "arxiv": "2202.11214"
+        },
+        {
+          "title": "Adaptive Fourier Neural Operators: Efficient Token Mixers for Transformers",
+          "year": 2022,
+          "source": "https://arxiv.org/html/2306.12873v3#bib.bib13",
+          "referenceTextSha256": "0afbb8adeede7750d26076f9ae99bdca0e3c3f4953a5b55aba96aa8da65c5f20",
+          "arxiv": "2111.13587"
+        },
+        {
+          "title": "An image is worth 16x16 words: Transformers for image recognition at scale",
+          "year": 2021,
+          "source": "https://arxiv.org/html/2306.12873v3#bib.bib14",
+          "referenceTextSha256": "29581dd428e7c99611c43bc23983c036fa1d9370d7fb9be9820dfc06bc80a1ab"
+        },
+        {
+          "title": "SwinRDM: Integrate SwinRNN with Diffusion Model Towards High-Resolution and High-Quality Weather Forecasting",
+          "year": 2023,
+          "source": "https://arxiv.org/html/2306.12873v3#bib.bib15",
+          "referenceTextSha256": "e13208a0d256790349a1f6578306119f96602db913aa5d576fc9e24d02f78417"
+        },
+        {
+          "title": "Accurate medium-range global weather forecasting with 3d neural networks",
+          "year": 2023,
+          "source": "https://arxiv.org/html/2306.12873v3#bib.bib16",
+          "referenceTextSha256": "91f10b1c9f2fb30c23e89672761ff72ef749a7a18746004ae3ce3e1d0e58bab7"
+        },
+        {
+          "title": "GraphCast: Learning skillful medium-range global weather forecasting",
+          "year": 2022,
+          "source": "https://arxiv.org/html/2306.12873v3#bib.bib17",
+          "referenceTextSha256": "934a9597ff95d46b292d0a236b6973df0be90e3f7238b5396607616a7f92eddf",
+          "arxiv": "2212.12794"
+        },
+        {
+          "title": "Challenges and design choices for global weather and climate models based on machine learning",
+          "year": 2018,
+          "source": "https://arxiv.org/html/2306.12873v3#bib.bib18",
+          "referenceTextSha256": "32f8092b0121779aa81fa072350f506f4819e1fa55b2ebf07adb8e4532e2b3a0"
+        },
+        {
+          "title": "FengWu: Pushing the Skillful Global Medium-range Weather Forecast beyond 10 Days Lead",
+          "year": 2023,
+          "source": "https://arxiv.org/html/2306.12873v3#bib.bib19",
+          "referenceTextSha256": "2f3d44f8b92df0db54db14a1f3a2573c8b4e78a0c654ca600d619dd53ba40a99",
+          "arxiv": "2304.02948"
+        },
+        {
+          "title": "Cascaded diffusion models for high fidelity image generation",
+          "year": 2022,
+          "source": "https://arxiv.org/html/2306.12873v3#bib.bib20",
+          "referenceTextSha256": "5d5bca3c3187396e24aedd0ba93ef324466c420b8639922f7ab0d3ff4d6c00f3"
+        },
+        {
+          "title": "A convolutional neural network cascade for face detection",
+          "year": 2015,
+          "source": "https://arxiv.org/html/2306.12873v3#bib.bib21",
+          "referenceTextSha256": "2fbb20a99fc2f58b971865df192c89072e8d9e20b51fcd08a7f74b1eccc70da3"
+        },
+        {
+          "title": "Videomae: Masked autoencoders are data-efficient learners for self-supervised video pre-training",
+          "year": 2022,
+          "source": "https://arxiv.org/html/2306.12873v3#bib.bib22",
+          "referenceTextSha256": "c00304e4636d6a45a81d27b4d5414f0c94a20d0f1e8b1b0d7b06ed30ab288c70"
+        },
+        {
+          "title": "Swin transformer: Hierarchical vision transformer using shifted windows",
+          "year": 2021,
+          "source": "https://arxiv.org/html/2306.12873v3#bib.bib24",
+          "referenceTextSha256": "a1321637bd5e70f33f9261ddd9818be3317060ab95dfbb1761ce5409b27c81e2"
+        },
+        {
+          "title": "Swin transformer v2: Scaling up capacity and resolution",
+          "year": 2022,
+          "source": "https://arxiv.org/html/2306.12873v3#bib.bib25",
+          "referenceTextSha256": "4335d4a78d316d0b1408252ed3b601afc2c1c24db411e0e35a71fb6ffa15d7fa"
+        },
+        {
+          "title": "U-net: Convolutional networks for biomedical image segmentation",
+          "year": 2015,
+          "source": "https://arxiv.org/html/2306.12873v3#bib.bib26",
+          "referenceTextSha256": "025dcbdd4c2cb598af8f0856d0eb750b5fc3dc0a6f30b99e941d9e818d96785f"
+        },
+        {
+          "title": "Deep residual learning for image recognition",
+          "year": 2016,
+          "source": "https://arxiv.org/html/2306.12873v3#bib.bib27",
+          "referenceTextSha256": "feb8fc94e2b0bafe92b014751db2a5e3598445b06936c0a64480874e6ff0706a"
+        },
+        {
+          "title": "Sigmoid-weighted linear units for neural network function approximation in reinforcement learning",
+          "year": 2018,
+          "source": "https://arxiv.org/html/2306.12873v3#bib.bib29",
+          "referenceTextSha256": "ff7bbaf707709b4d2c615dc526194091993f18173abe76fc05d8048c786d001f"
+        },
+        {
+          "title": "Searching for Activation Functions",
+          "year": 2017,
+          "source": "https://arxiv.org/html/2306.12873v3#bib.bib30",
+          "referenceTextSha256": "a1917940639ea00d298b30b97d1687efdbe874ae4ba090a90ac677ffadcdeab2",
+          "arxiv": "1710.05941"
+        },
+        {
+          "title": "Deconvolutional networks",
+          "year": 2010,
+          "source": "https://arxiv.org/html/2306.12873v3#bib.bib31",
+          "referenceTextSha256": "85b91a66bf7a8b2a4402a04cdbf4e6444bbefc2f98dc98c1c3d21ad34a95980a"
+        },
+        {
+          "title": "Automatic differentiation in pytorch",
+          "year": 2017,
+          "source": "https://arxiv.org/html/2306.12873v3#bib.bib32",
+          "referenceTextSha256": "3ecf40e1eaf759db6d9e55bf658f39b3f14681f4b79009dc94c0822379ff2519"
+        },
+        {
+          "title": "Adam: A Method for Stochastic Optimization",
+          "year": 2017,
+          "source": "https://arxiv.org/html/2306.12873v3#bib.bib33",
+          "referenceTextSha256": "fd685fddd542b7b62495ea5ee4fe82e33847002ae841d45a6e586ee77cb33d04",
+          "arxiv": "1412.6980"
+        },
+        {
+          "title": "Decoupled Weight Decay Regularization",
+          "year": 2017,
+          "source": "https://arxiv.org/html/2306.12873v3#bib.bib34",
+          "referenceTextSha256": "f4f747759f9a7a8f5c4d648a1205190852013f4d608192f873e4cda6fc97894a",
+          "arxiv": "1711.05101"
+        },
+        {
+          "title": "Fractalnet: Ultra-deep neural networks without residuals",
+          "year": 2017,
+          "source": "https://arxiv.org/html/2306.12873v3#bib.bib35",
+          "referenceTextSha256": "ae2a5ac9d7e7901ea22b74a135ae07345d5ae819ec4c05c3352b25c5cbeb9e52"
+        },
+        {
+          "title": "PyTorch FSDP: Experiences on Scaling Fully Sharded Data Parallel",
+          "year": 2023,
+          "source": "https://arxiv.org/html/2306.12873v3#bib.bib36",
+          "referenceTextSha256": "962eeb98bc1f4ef0df66229d9ceb2d5767bbce51b7005e81de98d64b4e82f195",
+          "arxiv": "2304.11277"
+        },
+        {
+          "title": "Training Deep Nets with Sublinear Memory Cost",
+          "year": 2016,
+          "source": "https://arxiv.org/html/2306.12873v3#bib.bib37",
+          "referenceTextSha256": "7314b14eab1ad7146f21a0b25f016d81f33ad97485a282730d702d82d8af7684",
+          "arxiv": "1604.06174"
+        },
+        {
+          "title": "Deterministic Nonperiodic Flow",
+          "year": 1963,
+          "source": "https://arxiv.org/html/2306.12873v3#bib.bib38",
+          "referenceTextSha256": "eaa054261fddd86a175a24c53dd90eb862d51f96ca8aa0e65d5d1c851fe810b8"
+        },
+        {
+          "title": "Stochastic representation of model uncertainties in the ECMWF ensemble prediction system",
+          "year": 1999,
+          "source": "https://arxiv.org/html/2306.12873v3#bib.bib39",
+          "referenceTextSha256": "58da67c21ff5c2828a10b20d813ceb45cc6fc18467864972f484816d067b6a71"
+        },
+        {
+          "title": "Dropout as a bayesian approximation: Representing model uncertainty in deep learning",
+          "year": 2016,
+          "source": "https://arxiv.org/html/2306.12873v3#bib.bib41",
+          "referenceTextSha256": "776c8b67f824668fedcb3079a7a6e0892fe8c40520c0926b262367bfe7627e61"
+        },
+        {
+          "title": "Decomposition of the continuous ranked probability score for ensemble prediction systems",
+          "year": 2000,
+          "source": "https://arxiv.org/html/2306.12873v3#bib.bib42",
+          "referenceTextSha256": "b423e2f090ea55ebf7e90b63385913c27b486e985ee07f483a5367897742ca48"
+        },
+        {
+          "title": "Probabilistic wind speed forecasting using ensembles and bayesian model averaging",
+          "year": 2010,
+          "source": "https://arxiv.org/html/2306.12873v3#bib.bib43",
+          "referenceTextSha256": "97110792802a9d5a9eee03ffde2ae698a85136c1027d3517354194ce82d3a920"
+        },
+        {
+          "title": "Statistical Methods in the Atmospheric Sciences vol. 100, 3rd edn",
+          "year": 2011,
+          "source": "https://arxiv.org/html/2306.12873v3#bib.bib44",
+          "referenceTextSha256": "f0e897676b5d5ec9b85b6a53379e3814df9434a14809e2c06d48faaaac533ac0"
+        },
+        {
+          "title": "Why should ensemble spread match the rmse of the ensemble mean",
+          "year": 2014,
+          "source": "https://arxiv.org/html/2306.12873v3#bib.bib45",
+          "referenceTextSha256": "0954f5dda87b099a35a9c0cc7cdff2d62d87a8ee1fb1cc540b4215addee3b26c"
+        },
+        {
+          "title": "Flow-dependent versus flow-independent initial perturbations for ensemble prediction",
+          "year": 2009,
+          "source": "https://arxiv.org/html/2306.12873v3#bib.bib46",
+          "referenceTextSha256": "bd06e9482b9419d2cc46fa7d3e2521e5b131e041e60d587e2921d6726b837783"
+        },
+        {
+          "title": "A multivariate balanced initial ensemble generation approach for an atmospheric general circulation model",
+          "year": 2021,
+          "source": "https://arxiv.org/html/2306.12873v3#bib.bib47",
+          "referenceTextSha256": "172861c21ab6704b635f09cdac6511acdd2a6c1745dde75b8c1990bcad91554f"
+        },
+        {
+          "title": "Subseasonal to seasonal prediction project: bridging the gap between weather and climate",
+          "year": 2018,
+          "source": "https://arxiv.org/html/2306.12873v3#bib.bib48",
+          "referenceTextSha256": "dead226009448f1ce58e1605e57238a83b4dec76dd9d7e4f19bfbb7aa9f2955f"
+        },
+        {
+          "title": "Subseasonal to seasonal prediction of weather to climate with application to tropical cyclones",
+          "year": 2018,
+          "source": "https://arxiv.org/html/2306.12873v3#bib.bib49",
+          "referenceTextSha256": "6f644bbc205a1cde3d1279c4b2d91602adf629a69baeb106675febab0d7a5b31"
+        },
+        {
+          "title": "Fuxi: A cascade machine learning forecasting system for 15-day global weather forecast (Version 1.0) [Dataset] [Software]. Zenodo",
+          "year": 2023,
+          "source": "https://arxiv.org/html/2306.12873v3#bib.bib50",
+          "referenceTextSha256": "a9e5f03313ce672b02aeb5a4c0c96f03877efeab7c186e04b17249b47fcb3849"
+        }
+      ],
+      "frontierReferenceCandidates": [
+        {
+          "candidate": "candidate-4addfe01f655a08e",
+          "title": "Weatherbench probability: A benchmark dataset for probabilistic medium-range weather forecasting along with deep learning baseline models",
+          "year": 2022,
+          "arxiv": "2205.00865",
+          "source": "https://arxiv.org/html/2306.12873v3#bib.bib6",
+          "existingPaperId": null
+        },
+        {
+          "candidate": "candidate-0ab29d44a37f5ed4",
+          "title": "Fourcastnet: A global data-driven high-resolution weather model using adaptive fourier neural operators",
+          "year": 2022,
+          "arxiv": "2202.11214",
+          "source": "https://arxiv.org/html/2306.12873v3#bib.bib12",
+          "existingPaperId": "arxiv-2202.11214"
+        },
+        {
+          "candidate": "candidate-f6c230652870d596",
+          "title": "SwinRDM: Integrate SwinRNN with Diffusion Model Towards High-Resolution and High-Quality Weather Forecasting",
+          "year": 2023,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2306.12873v3#bib.bib15",
+          "existingPaperId": "arxiv-2306.03110"
+        },
+        {
+          "candidate": "candidate-6008513e7b5222ac",
+          "title": "Accurate medium-range global weather forecasting with 3d neural networks",
+          "year": 2023,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2306.12873v3#bib.bib16",
+          "existingPaperId": null
+        },
+        {
+          "candidate": "candidate-3a2e9ffca9ce4d02",
+          "title": "GraphCast: Learning skillful medium-range global weather forecasting",
+          "year": 2022,
+          "arxiv": "2212.12794",
+          "source": "https://arxiv.org/html/2306.12873v3#bib.bib17",
+          "existingPaperId": "arxiv-2212.12794"
+        },
+        {
+          "candidate": "candidate-7b98065c02aacf1a",
+          "title": "FengWu: Pushing the Skillful Global Medium-range Weather Forecast beyond 10 Days Lead",
+          "year": 2023,
+          "arxiv": "2304.02948",
+          "source": "https://arxiv.org/html/2306.12873v3#bib.bib19",
+          "existingPaperId": "arxiv-2304.02948"
+        },
+        {
+          "candidate": "candidate-d64cf06bf263a65a",
+          "title": "Fuxi: A cascade machine learning forecasting system for 15-day global weather forecast (Version 1.0) [Dataset] [Software]. Zenodo",
+          "year": 2023,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2306.12873v3#bib.bib50",
+          "existingPaperId": null
+        }
+      ],
+      "reviewedSectionEvidence": [
+        {
+          "heading": "2 Dataset",
+          "sha256": "5f5c5cd8379c61205a9847b5ff4cc384d00d6dc9256ee082cc8bc75505cb816a",
+          "excerptCharacters": 1500
+        },
+        {
+          "heading": "3.2 FuXi model architecture",
+          "sha256": "5091d87b779b79ce3d37d0b275c2d3dda5edf903c70e74c41b7d48671b6abd89",
+          "excerptCharacters": 1500
+        },
+        {
+          "heading": "3.3.2 Fine-tuning cascaded models",
+          "sha256": "cff7fdb2b7c3141c9e16746150967c499ba634212cdf9d7979490c01d682af14",
+          "excerptCharacters": 1500
+        },
+        {
+          "heading": "3.4 FuXi ensemble forecast",
+          "sha256": "c399186f76c4de92b8bb8f2ca7e26e07af49c448b59bad9cc8cf805cc851fd47",
+          "excerptCharacters": 963
+        },
+        {
+          "heading": "4.2 Ensemble forecast metrics comparison",
+          "sha256": "f9e8ad7fe48715908a681f287ee7c53f76f0024f23b49a6947d12225239f9995",
+          "excerptCharacters": 1500
+        }
+      ]
+    },
+    "2212.12794": {
+      "arxiv": "2212.12794",
+      "candidate": "candidate-3a2e9ffca9ce4d02",
+      "title": "GraphCast: Learning skillful medium-range global weather forecasting",
+      "source": "https://arxiv.org/html/2212.12794v2",
+      "checkedAt": "2026-12-06T23:28:54+00:00",
+      "downloadedPdf": false,
+      "status": "primary-bibliography-parsed",
+      "resolvedUrl": "https://arxiv.org/html/2212.12794v2",
+      "sourceSha256": "93606ef98d150fc0336ad5a47e4ab3d40afff214449f6638eb14fab4293e07c1",
+      "sectionHeadings": [
+        "Introduction",
+        "GraphCast",
+        "Verification methods",
+        "Forecast verification results",
+        "Severe event forecasting results",
+        "Tropical cyclone tracks",
+        "Atmospheric rivers",
+        "Extreme heat and cold",
+        "Effect of training data recency",
+        "Conclusions",
+        "Data and Materials Availability",
+        "Acknowledgments",
+        "References",
+        "Supplementary materials",
+        "1 Datasets",
+        "1.1 ERA5",
+        "1.2 HRES",
+        "1.3 Tropical cyclone datasets",
+        "2 Notation and problem statement",
+        "2.1 Time notation",
+        "2.2 General forecasting problem statement",
+        "2.3 Modeling ECMWF weather data",
+        "3 GraphCast model",
+        "3.1 Generating a forecast",
+        "3.2 Architecture overview",
+        "3.3 GraphCast’s graph",
+        "3.4 Encoder",
+        "3.5 Processor",
+        "3.6 Decoder",
+        "3.7 Normalization and network parameterization",
+        "4 Training details",
+        "4.1 Training split",
+        "4.2 Training objective",
+        "4.3 Training on autoregressive objective",
+        "4.4 Optimization",
+        "4.5 Curriculum training schedule",
+        "4.6 Reducing memory footprint",
+        "4.7 Training time",
+        "4.8 Software and hardware stack",
+        "5 Verification methods",
+        "5.1 Training, validation, and test splits",
+        "5.2 Comparing GraphCast to HRES",
+        "5.2.1 Choice of ground truth datasets",
+        "5.2.2 Ensuring equal lookahead in assimilation windows",
+        "5.2.3 Alignment of initialization and validity times-of-day",
+        "5.2.4 Evaluation period",
+        "5.3 Evaluation metrics",
+        "5.4 Statistical methodology",
+        "5.4.1 Significance tests for difference in means",
+        "5.4.2 Forecast alignment",
+        "5.4.3 Confidence intervals for RMSEs",
+        "5.4.4 Confidence intervals for RMSE skill scores",
+        "6 Comparison with previous machine learning baselines",
+        "7 Additional forecast verification results",
+        "7.1 Detailed results for additional variables",
+        "7.1.1 RMSE and ACC",
+        "7.1.2 Detailed significance test results for RMSE comparisons",
+        "7.1.3 Effect of data recency on GraphCast",
+        "7.2 Disaggregated results",
+        "7.2.1 RMSE by region",
+        "7.2.2 RMSE skill score by latitude and pressure level",
+        "7.2.3 Biases by latitude and longitude",
+        "7.2.4 RMSE skill score by latitude and longitude",
+        "7.2.5 RMSE skill score by surface elevation",
+        "7.3 GraphCast ablations",
+        "7.3.1 Multi-mesh ablation",
+        "7.3.2 Effect of autoregressive training",
+        "7.4 Optimal blurring",
+        "7.4.1 Effect on the comparison of skill between GraphCast and HRES",
+        "7.4.2 Filtering methodology",
+        "7.4.3 Transfer functions of the optimal filters",
+        "7.4.4 Relationship between autoregressive training horizon and blurring",
+        "7.5 Spectral analysis",
+        "7.5.1 Spectral decomposition of mean squared error",
+        "7.5.2 RMSE as a function of horizontal resolution",
+        "7.5.3 Spectra of predictions and targets",
+        "8 Additional severe event forecasting results",
+        "8.1 Tropical cyclone track forecasting",
+        "8.1.1 Evaluation protocol",
+        "8.1.2 Statistical methodology",
+        "8.1.3 Results",
+        "8.1.4 Tracker details",
+        "8.2 Atmospheric rivers",
+        "8.3 Extreme heat and cold",
+        "9 Forecast visualizations",
+        "References",
+        "Instructions for reporting errors"
+      ],
+      "bibliographyCount": 85,
+      "parsedBibliographyTitles": 80,
+      "tableCount": 5,
+      "figureCount": 53,
+      "references": [
+        {
+          "title": "Relational inductive biases, deep learning, and graph networks",
+          "year": 2018,
+          "source": "https://arxiv.org/html/2212.12794v2#bib.bib1",
+          "referenceTextSha256": "6c7d0d2500250bcc50a640484a7cc28ea8baca0c823f86172c1ab88ca6494f38",
+          "arxiv": "1806.01261"
+        },
+        {
+          "title": "The quiet revolution of numerical weather prediction",
+          "year": 2015,
+          "source": "https://arxiv.org/html/2212.12794v2#bib.bib2",
+          "referenceTextSha256": "80f16e95cc750380e50e409d38bcea898674e84ec488a16897c96ffbb31733c1"
+        },
+        {
+          "title": "100 years of progress in forecasting and NWP applications",
+          "year": 2019,
+          "source": "https://arxiv.org/html/2212.12794v2#bib.bib3",
+          "referenceTextSha256": "fdfcaf620313078ced87fe5bbb8ec9fcb78660dc4189ce3a983d23e024766e4f"
+        },
+        {
+          "title": "Pangu-Weather: A 3D high-resolution model for fast and accurate\nglobal weather forecast",
+          "year": 2022,
+          "source": "https://arxiv.org/html/2212.12794v2#bib.bib4",
+          "referenceTextSha256": "4cb9ea5c1114c11fd813d8cc01fef1ef00be8fc331f00a28b37f6107c83817e8",
+          "arxiv": "2211.02556"
+        },
+        {
+          "title": "The THORPEX interactive grand global ensemble",
+          "year": 2010,
+          "source": "https://arxiv.org/html/2212.12794v2#bib.bib5",
+          "referenceTextSha256": "4668c38ab08cfbb6a89c03aaedee46d6c409fe4bdb8ace5588f8b70599dbbff1"
+        },
+        {
+          "title": "Improving atmospheric river forecasts with machine learning",
+          "year": 2019,
+          "source": "https://arxiv.org/html/2212.12794v2#bib.bib6",
+          "referenceTextSha256": "a26caadcd75a90832f3910083c0e87933f964015605eb092048a0981f9772efc"
+        },
+        {
+          "title": "Atmospheric rivers drive flood damages in the western United\nStates",
+          "year": 2019,
+          "source": "https://arxiv.org/html/2212.12794v2#bib.bib7",
+          "referenceTextSha256": "075fa90a9a191b9806bfd4d23bb0eaa1643cff31dca565ce020f2594dd6e3617"
+        },
+        {
+          "title": "Deep learning for twelve hour precipitation forecasts",
+          "year": 2022,
+          "source": "https://arxiv.org/html/2212.12794v2#bib.bib8",
+          "referenceTextSha256": "16d9fe50bf668476c38295bad7e3a423b1abfaf0d41de233e1fcecd31a2e61dd"
+        },
+        {
+          "title": "Evaluation of ECMWF forecasts, including the 2018 upgrade ",
+          "year": 2018,
+          "source": "https://arxiv.org/html/2212.12794v2#bib.bib9",
+          "referenceTextSha256": "a35d05a3ef6089821ff0669f66eb72c2267dadbce749c91aa203f9f5fa3d2f9c"
+        },
+        {
+          "title": "The ERA5 global reanalysis",
+          "year": 1999,
+          "source": "https://arxiv.org/html/2212.12794v2#bib.bib10",
+          "referenceTextSha256": "38b1e88efcb789956c04a0d35e5aa72c709655adf2a16ce19d43fae0c24ecacd"
+        },
+        {
+          "title": "Forecasting global weather with graph neural networks",
+          "year": 2022,
+          "source": "https://arxiv.org/html/2212.12794v2#bib.bib11",
+          "referenceTextSha256": "a69ca7047d9e4499332a2899f523ea36ce04ce5f4fd342bf7ab7aa6fa87cb3f2",
+          "arxiv": "2202.07575"
+        },
+        {
+          "title": "International best track archive for climate stewardship (IBTrACS)\nproject, version 4",
+          "year": 2018,
+          "source": "https://arxiv.org/html/2212.12794v2#bib.bib12",
+          "referenceTextSha256": "e10d7064c165df5aa726142c27baab196ceedac8274b8cba7b541a3731f73afc"
+        },
+        {
+          "title": "The international best track archive for climate stewardship\n(IBTrACS) unifying tropical cyclone data",
+          "year": 2010,
+          "source": "https://arxiv.org/html/2212.12794v2#bib.bib13",
+          "referenceTextSha256": "5d15558a24606238b3046dc30fbd7783569ceebd00d9a45036ba76780c0a5305"
+        },
+        {
+          "title": "FourCastNet: Accelerating global high-resolution weather\nforecasting using adaptive fourier neural operators",
+          "year": 2022,
+          "source": "https://arxiv.org/html/2212.12794v2#bib.bib14",
+          "referenceTextSha256": "34a7e0868fef2b5b4aa0af5795854548d772383d1c53ea3ff3f2124950b2b310",
+          "arxiv": "2208.05419"
+        },
+        {
+          "title": "An evaluation of ERA5 precipitation for climate monitoring",
+          "year": 2022,
+          "source": "https://arxiv.org/html/2212.12794v2#bib.bib15",
+          "referenceTextSha256": "0b6b4972ba8c8450de8cebef1411630042091389002ca5f3f67d9759f1172b89"
+        },
+        {
+          "title": "Global extreme heat forecasting using neural weather models",
+          "year": 2022,
+          "source": "https://arxiv.org/html/2212.12794v2#bib.bib16",
+          "referenceTextSha256": "bfdc11d0889466cacdd2492e2803fa55b8c98bc9be809326e82e97a5cba01727"
+        },
+        {
+          "title": "MARS user documentation",
+          "year": 2022,
+          "source": "https://arxiv.org/html/2212.12794v2#bib.bib17",
+          "referenceTextSha256": "35f84de919306a6cefde2481385b33030bf5054cd1ea6095cd47c204821248d6"
+        },
+        {
+          "title": "Verification of extreme weather events: Discrete predictands ",
+          "year": 2014,
+          "source": "https://arxiv.org/html/2212.12794v2#bib.bib19",
+          "referenceTextSha256": "890e305b80bf3cffa77a33ffc269ed89af24c0f57aa7b81f83fdecaeb02d3ee7"
+        },
+        {
+          "title": "Tropical cyclone activities at ECMWF",
+          "year": 2021,
+          "source": "https://arxiv.org/html/2212.12794v2#bib.bib20",
+          "referenceTextSha256": "899c4534aa2fe2d5bdeb10d7cf8516d9ce0d8c98db1d39544076e08270480f3a"
+        },
+        {
+          "title": "Forecast accuracy matters for hurricane damage",
+          "year": 2020,
+          "source": "https://arxiv.org/html/2212.12794v2#bib.bib21",
+          "referenceTextSha256": "f941ef087f4eeda1d3baf2b4353ecfb42303b4e1603db32727bd50736c5fed45"
+        },
+        {
+          "title": "Physical processes associated with heavy flooding rainfall in\nNashville, Tennessee, and vicinity during 1–2 May 2010: The role of an\natmospheric river and mesoscale convective systems",
+          "year": 2010,
+          "source": "https://arxiv.org/html/2212.12794v2#bib.bib22",
+          "referenceTextSha256": "c90f0a8b023ac635e561f8473daff39f7dfb745c77115d4f1b67d8e96778653b"
+        },
+        {
+          "title": "Meteorological characteristics and overland precipitation impacts of\natmospheric rivers affecting the West Coast of North America based on\neight years of ssm/i satellite observations",
+          "year": 2008,
+          "source": "https://arxiv.org/html/2212.12794v2#bib.bib23",
+          "referenceTextSha256": "262beb5941f7440ceaa483868543e67465a43e8a433271245048cf8ce2d4a23b"
+        },
+        {
+          "title": "ClimaX: A foundation model for weather and climate",
+          "year": 2023,
+          "source": "https://arxiv.org/html/2212.12794v2#bib.bib24",
+          "referenceTextSha256": "8bfd0c94ff023aa4190dd8f34a1f53128834a04a8e047947b4fe9c75f36ac414",
+          "arxiv": "2301.10343"
+        },
+        {
+          "title": "Fourcastnet: A global data-driven high-resolution weather model using\nadaptive fourier neural operators",
+          "year": 2022,
+          "source": "https://arxiv.org/html/2212.12794v2#bib.bib25",
+          "referenceTextSha256": "63541d812c6fcb40a4f249a3caa6d02120734c66ebeac09379c69bfb1a5dd728",
+          "arxiv": "2202.11214"
+        },
+        {
+          "title": "Learning mesh-based simulation with graph networks",
+          "year": 2021,
+          "source": "https://arxiv.org/html/2212.12794v2#bib.bib26",
+          "referenceTextSha256": "4c340ac780758bdc1d7bebe892d4a48cc978545789a64d7d0ad72e6e0cdc1acc"
+        },
+        {
+          "title": "WeatherBench: a benchmark data set for data-driven weather\nforecasting",
+          "year": 2020,
+          "source": "https://arxiv.org/html/2212.12794v2#bib.bib27",
+          "referenceTextSha256": "0b7de5735524a22eaa875536c860b3040cf64116a587ea79f7f021141630a564"
+        },
+        {
+          "title": "Data-driven medium-range weather prediction with a resnet pretrained\non climate simulations: A new model for weatherbench",
+          "year": 2021,
+          "source": "https://arxiv.org/html/2212.12794v2#bib.bib28",
+          "referenceTextSha256": "c03cc6ecbc2931d29914ab7dc628671fd62fe823ad43902c600e5da15f84c842"
+        },
+        {
+          "title": "Skilful precipitation nowcasting using deep generative models of\nradar",
+          "year": 2021,
+          "source": "https://arxiv.org/html/2212.12794v2#bib.bib29",
+          "referenceTextSha256": "57e90f916f93faa8f1edea2dc8769ab64e07a1aef2b98fe15a442699bfe14476"
+        },
+        {
+          "title": "The precision-recall plot is more informative than the ROC plot\nwhen evaluating binary classifiers on imbalanced datasets",
+          "year": 2015,
+          "source": "https://arxiv.org/html/2212.12794v2#bib.bib30",
+          "referenceTextSha256": "2c00479ef441a58cd721e60dacf3c5720bcb8d663d90d8e83b0fbf452319d0ff"
+        },
+        {
+          "title": "Learning to simulate complex physics with graph networks",
+          "year": 2020,
+          "source": "https://arxiv.org/html/2212.12794v2#bib.bib31",
+          "referenceTextSha256": "70413a4708c57f722ae1cdd4ed73a68fdcbafc4c2f614595c719e31e7e08960b"
+        },
+        {
+          "title": "Deep learning for precipitation nowcasting: A benchmark and a new\nmodel",
+          "year": 2017,
+          "source": "https://arxiv.org/html/2212.12794v2#bib.bib32",
+          "referenceTextSha256": "0d771f81174b445f402e00df321fb31ac10599fc44aa3ec42a81bff734999e0d"
+        },
+        {
+          "title": "Metnet: A neural weather model for precipitation forecasting",
+          "year": 2003,
+          "source": "https://arxiv.org/html/2212.12794v2#bib.bib33",
+          "referenceTextSha256": "d15c1740b3a4c1dd3dde7f520b4c2955ec2d16b871f10b02a17fc40d3df72a74",
+          "arxiv": "2003.12140"
+        },
+        {
+          "title": "The TIGGE project and its achievements",
+          "year": 2016,
+          "source": "https://arxiv.org/html/2212.12794v2#bib.bib34",
+          "referenceTextSha256": "964d8b2338c916d5122cb37d76de65800920a408d01f6d7cb9ad42a4c5aa7671"
+        },
+        {
+          "title": "Can machines learn to predict weather? Using deep learning to\npredict gridded 500-hPa geopotential height from historical weather data",
+          "year": 2019,
+          "source": "https://arxiv.org/html/2212.12794v2#bib.bib35",
+          "referenceTextSha256": "fe872aa51425a6061440ea3a62355981510123214ae598e3c0b696eade79d9d0"
+        },
+        {
+          "title": "Improving data-driven global weather prediction using deep\nconvolutional neural networks on a cubed sphere",
+          "year": 2020,
+          "source": "https://arxiv.org/html/2212.12794v2#bib.bib36",
+          "referenceTextSha256": "f2829f61ac2b501675bcc5129321e95fdff30982d4ec0f9fffb8fb8af435d964"
+        },
+        {
+          "title": "Graph element networks: adaptive, structured computation and memory",
+          "year": 2019,
+          "source": "https://arxiv.org/html/2212.12794v2#biba.bib1",
+          "referenceTextSha256": "a809cd27cc2d2e3ecfa3d55db0bdbfa8f9ff1bba3a331de16274fd4c35d0443a"
+        },
+        {
+          "title": "Learning rigid dynamics with face interaction graph networks",
+          "year": 2022,
+          "source": "https://arxiv.org/html/2212.12794v2#biba.bib2",
+          "referenceTextSha256": "c5e479e009ba3e69c74a07c2fa32d30867c8df9ed9e8e2df9427cf1de129d166",
+          "arxiv": "2212.03574"
+        },
+        {
+          "title": "The DeepMind JAX Ecosystem",
+          "year": 2020,
+          "source": "https://arxiv.org/html/2212.12794v2#biba.bib4",
+          "referenceTextSha256": "de76540dfa688662fffb1dee25516cb10881f1e7dc2c0130da042362e453ad25"
+        },
+        {
+          "title": "Interaction networks for learning about objects, relations and\nphysics",
+          "year": 2016,
+          "source": "https://arxiv.org/html/2212.12794v2#biba.bib5",
+          "referenceTextSha256": "f3e532455f394281ea5d2975babf65887a7ce91aa81071f73002ea7297cfa94d"
+        },
+        {
+          "title": "Relational inductive biases, deep learning, and graph networks",
+          "year": 2018,
+          "source": "https://arxiv.org/html/2212.12794v2#biba.bib6",
+          "referenceTextSha256": "544bc74b52caf932865913e3087f271bfa18ace1ed93163a659fee8c88946a20",
+          "arxiv": "1806.01261"
+        },
+        {
+          "title": "Pangu-Weather: A 3D high-resolution model for fast and accurate\nglobal weather forecast",
+          "year": 2022,
+          "source": "https://arxiv.org/html/2212.12794v2#biba.bib7",
+          "referenceTextSha256": "8de512490db54660aef3fdb60f0f7ed4a9526bf74c5607666d9025f691abf390",
+          "arxiv": "2211.02556"
+        },
+        {
+          "title": "The THORPEX interactive grand global ensemble",
+          "year": 2010,
+          "source": "https://arxiv.org/html/2212.12794v2#biba.bib8",
+          "referenceTextSha256": "0ff1933f99b371227fd7c9545907ee0dbc584295ec98c53438d76889c4a78b18"
+        },
+        {
+          "title": "JAX: composable transformations of Python+NumPy programs",
+          "year": 2018,
+          "source": "https://arxiv.org/html/2212.12794v2#biba.bib9",
+          "referenceTextSha256": "a00b22dd4267067c2593902de6a54f231a6dbf763be304c8dd8c3eb633c58112"
+        },
+        {
+          "title": "Improving atmospheric river forecasts with machine learning",
+          "year": 2019,
+          "source": "https://arxiv.org/html/2212.12794v2#biba.bib10",
+          "referenceTextSha256": "39f60b3ad41a7233db96f7bcbd5b904af3ddee93e939c646ce64d5ea1be6fca3"
+        },
+        {
+          "title": "Training deep nets with sublinear memory cost",
+          "year": 2016,
+          "source": "https://arxiv.org/html/2212.12794v2#biba.bib11",
+          "referenceTextSha256": "032fda162b73f0b90ea24286c83251425851f7340a3f3007ef8fdef33ed54cef",
+          "arxiv": "1604.06174"
+        },
+        {
+          "title": "Understanding filtering on the sphere: Experiences from\nfiltering GRACE data ",
+          "year": 2015,
+          "source": "https://arxiv.org/html/2212.12794v2#biba.bib12",
+          "referenceTextSha256": "dc10e50d2a479d3cc9c94abe512c484959ff9fcd7a80827ec3c820716fc290bf"
+        },
+        {
+          "title": "Computing fourier transforms and convolutions on the 2-sphere",
+          "year": 1994,
+          "source": "https://arxiv.org/html/2212.12794v2#biba.bib13",
+          "referenceTextSha256": "21c968a068401b9a9ea97ab7e1d6c1212250cb770b8d1baafdf7fea4539f0a41"
+        },
+        {
+          "title": "IFS documentation CY41R2 - part III: Dynamics and numerical\nprocedures",
+          "year": 2016,
+          "source": "https://arxiv.org/html/2212.12794v2#biba.bib14",
+          "referenceTextSha256": "d46544e55697245691dd463217c7c5422370cc3642748c6a455ec976211eef4d"
+        },
+        {
+          "title": "Multiscale meshgraphnets",
+          "year": 2022,
+          "source": "https://arxiv.org/html/2212.12794v2#biba.bib15",
+          "referenceTextSha256": "772d4b90457f9c59fd525a66d8fd46f710931e480009f86137f45027784bebb8",
+          "arxiv": "2210.00612"
+        },
+        {
+          "title": "Significance of changes in medium-range forecast scores",
+          "year": 2016,
+          "source": "https://arxiv.org/html/2212.12794v2#biba.bib16",
+          "referenceTextSha256": "d5285f815500b9b052da04541d6108a44413d76a660de4093b803fd7d73f2100"
+        },
+        {
+          "title": "Jraph: A library for graph neural networks in JAX",
+          "year": 2020,
+          "source": "https://arxiv.org/html/2212.12794v2#biba.bib17",
+          "referenceTextSha256": "bb7762910ddbf638ed12be46bfc8f210c9dd5511a9492613c004b34af217113b"
+        },
+        {
+          "title": "Evaluation of ECMWF forecasts, including the 2018 upgrade",
+          "year": 2018,
+          "source": "https://arxiv.org/html/2212.12794v2#biba.bib18",
+          "referenceTextSha256": "02cda657f5ffcd689aeaf422db37bc7a3808637b591df01e6b7eb06f2ccf9558"
+        },
+        {
+          "title": "Evaluation of ECMWF forecasts, including the 2020 upgrade",
+          "year": 2020,
+          "source": "https://arxiv.org/html/2212.12794v2#biba.bib19",
+          "referenceTextSha256": "e6d224e6f49de207736eff353bb2d96d24bc07a43abc4d9a82a060d68443e00b"
+        },
+        {
+          "title": "Evaluation of ECMWF forecasts, including the 2021 upgrade",
+          "year": 2021,
+          "source": "https://arxiv.org/html/2212.12794v2#biba.bib20",
+          "referenceTextSha256": "4a17b1fd393c70badae0853ee31e7031422f30b9f758236078fde92fde92b9bc"
+        },
+        {
+          "title": "Evaluation of ECMWF forecasts, including the 2021 upgrade",
+          "year": 2021,
+          "source": "https://arxiv.org/html/2212.12794v2#biba.bib21",
+          "referenceTextSha256": "298f85d69cd9ca291b6466ba85ae1e1a45eca69f944a790e806d02e5aeaf8700"
+        },
+        {
+          "title": "Evaluation of ECMWF forecasts, including the 2019 upgrade",
+          "year": 2019,
+          "source": "https://arxiv.org/html/2212.12794v2#biba.bib22",
+          "referenceTextSha256": "2e97a46b96c9711845abe3645011c5916a96de2235ceba1631aab79e895093f1"
+        },
+        {
+          "title": "The ERA5 global reanalysis",
+          "year": 1999,
+          "source": "https://arxiv.org/html/2212.12794v2#biba.bib24",
+          "referenceTextSha256": "8726ba537234edb0461a559aa4614ba823b9e61e86b1d524335cbefbb24f5f91"
+        },
+        {
+          "title": "xarray: N-D labeled arrays and datasets in Python",
+          "year": 2017,
+          "source": "https://arxiv.org/html/2212.12794v2#biba.bib25",
+          "referenceTextSha256": "5f9afa382368b868bd4f0f7b3624ee11846b3a9b29c0fa5d03c0bdb7ae7f917a"
+        },
+        {
+          "title": "Forecasting global weather with graph neural networks",
+          "year": 2022,
+          "source": "https://arxiv.org/html/2212.12794v2#biba.bib26",
+          "referenceTextSha256": "a3cb3186e1162e27ae6cc8856b6e2ebdaeedc6d560617e3f0cae577215030772",
+          "arxiv": "2202.07575"
+        },
+        {
+          "title": "Adam: A method for stochastic optimization",
+          "year": 2014,
+          "source": "https://arxiv.org/html/2212.12794v2#biba.bib27",
+          "referenceTextSha256": "9a7c8018db4dd0ae734722ef8b5ca4ac459eb06f3846ab9d06407d90ffe1a8c3",
+          "arxiv": "1412.6980"
+        },
+        {
+          "title": "International best track archive for climate stewardship (IBTrACS)\nproject, version 4",
+          "year": 2018,
+          "source": "https://arxiv.org/html/2212.12794v2#biba.bib28",
+          "referenceTextSha256": "cd9e39609c777314f76fcd07b6eb8f730234b90d40501b93c20d810fa53e77a4"
+        },
+        {
+          "title": "The international best track archive for climate stewardship\n(IBTrACS) unifying tropical cyclone data",
+          "year": 2010,
+          "source": "https://arxiv.org/html/2212.12794v2#biba.bib29",
+          "referenceTextSha256": "1e6d24b909c6aaea3c2f5cb054797e22944c3e51d00543506785c90611bcc1a9"
+        },
+        {
+          "title": "A technique for combining global tropical cyclone best track data",
+          "year": 2010,
+          "source": "https://arxiv.org/html/2212.12794v2#biba.bib30",
+          "referenceTextSha256": "2d0c47027913a6dc5625f3aa40a621b2c5a2724011419f20cc53ec46bb4c175c"
+        },
+        {
+          "title": "Toward a homogenous global tropical cyclone best-track dataset",
+          "year": 2010,
+          "source": "https://arxiv.org/html/2212.12794v2#biba.bib31",
+          "referenceTextSha256": "faa09782fe1fa20cbf0dfe6912006a6d662e964a4ca322d8c1a9314de2b39154"
+        },
+        {
+          "title": "Global extreme heat forecasting using neural weather models",
+          "year": 2022,
+          "source": "https://arxiv.org/html/2212.12794v2#biba.bib32",
+          "referenceTextSha256": "64edb79ef6e33e17dd73d59ad81a964ab603aac25916b44b1890b4d5f32321da"
+        },
+        {
+          "title": "Decoupled weight decay regularization",
+          "year": 2017,
+          "source": "https://arxiv.org/html/2212.12794v2#biba.bib33",
+          "referenceTextSha256": "503016bc47f190607e903ed27ea149c4220fd98f8737d9167a5fcb050161d435",
+          "arxiv": "1711.05101"
+        },
+        {
+          "title": "Verification of extreme weather events: Discrete predictands ",
+          "year": 2014,
+          "source": "https://arxiv.org/html/2212.12794v2#biba.bib35",
+          "referenceTextSha256": "46b7b9a297a9488cbff5160923faa48b17314128a9a3be51902a9b766c012b66"
+        },
+        {
+          "title": "Physical processes associated with heavy flooding rainfall in\nNashville, Tennessee, and vicinity during 1–2 May 2010: The role of an\natmospheric river and mesoscale convective systems",
+          "year": 2010,
+          "source": "https://arxiv.org/html/2212.12794v2#biba.bib37",
+          "referenceTextSha256": "4cbcbeb7397d8ee612242bdadd852dc7b6a1c32dd66dea473005270e2e7b4abd"
+        },
+        {
+          "title": "Meteorological characteristics and overland precipitation impacts of\natmospheric rivers affecting the West Coast of North America based on\neight years of ssm/i satellite observations",
+          "year": 2008,
+          "source": "https://arxiv.org/html/2212.12794v2#biba.bib38",
+          "referenceTextSha256": "07a50b7521beed52c07233c22b518b00377b33e050c00afc8a2d277714e917c6"
+        },
+        {
+          "title": "Learning mesh-based simulation with graph networks",
+          "year": 2021,
+          "source": "https://arxiv.org/html/2212.12794v2#biba.bib39",
+          "referenceTextSha256": "c2bd4a3d6e1100ee72ea87b5da620f48f31bfb7022a0dcea8ad66e25e00df140"
+        },
+        {
+          "title": "Searching for activation functions",
+          "year": 2017,
+          "source": "https://arxiv.org/html/2212.12794v2#biba.bib40",
+          "referenceTextSha256": "0d851b9357988bacb07af9575632457c923d9474dd346e0d87a82224ac90e7f1",
+          "arxiv": "1710.05941"
+        },
+        {
+          "title": "WeatherBench: a benchmark data set for data-driven weather\nforecasting",
+          "year": 2020,
+          "source": "https://arxiv.org/html/2212.12794v2#biba.bib41",
+          "referenceTextSha256": "b0918b90484f8a86c4f09b18254b64943639fb2ce0cac980254dc51df8941545"
+        },
+        {
+          "title": "The precision-recall plot is more informative than the ROC plot\nwhen evaluating binary classifiers on imbalanced datasets",
+          "year": 2015,
+          "source": "https://arxiv.org/html/2212.12794v2#biba.bib42",
+          "referenceTextSha256": "770f3f4fbabee5383199405beef69388da1396280550e2a1980de2cf398ae30f"
+        },
+        {
+          "title": "Learning to simulate complex physics with graph networks",
+          "year": 2020,
+          "source": "https://arxiv.org/html/2212.12794v2#biba.bib43",
+          "referenceTextSha256": "62a54628ec88786145bfe349bc884bb464570e2928e6aa6c3c6e1e4b498a09ab"
+        },
+        {
+          "title": "Behavior of tropopause height and atmospheric temperature in models,\nreanalyses, and observations: Decadal changes",
+          "year": 2003,
+          "source": "https://arxiv.org/html/2212.12794v2#biba.bib44",
+          "referenceTextSha256": "8de7ca60140b0ac9f0bacd44cd64f636df5555f01d982c99c2343a46de5d88fd"
+        },
+        {
+          "title": "The TIGGE project and its achievements",
+          "year": 2016,
+          "source": "https://arxiv.org/html/2212.12794v2#biba.bib45",
+          "referenceTextSha256": "33d3c68c5e995dd7d03cd0211e540fbf5ef853798a7fa151af133f63b4036443"
+        },
+        {
+          "title": "The TIGGE project and its achievements",
+          "year": 2016,
+          "source": "https://arxiv.org/html/2212.12794v2#biba.bib46",
+          "referenceTextSha256": "a415c6c055c0e7258ead12b1d7f6be71620bfb738366f22cc94d3db9ad3059da"
+        },
+        {
+          "title": "The Saffir-Simpson hurricane wind scale",
+          "year": 2010,
+          "source": "https://arxiv.org/html/2212.12794v2#biba.bib47",
+          "referenceTextSha256": "7340fbd156d46d6ebd85fa9da950fe205272e2e6eb965f1f8af07b65b18dc78c"
+        },
+        {
+          "title": "Attention is all you need",
+          "year": 2017,
+          "source": "https://arxiv.org/html/2212.12794v2#biba.bib48",
+          "referenceTextSha256": "632e962d257c53e3ff0fe7b89debb867d81adbd9f3d4b197c9a424f3949bdafc"
+        },
+        {
+          "title": "Graph attention networks",
+          "year": 2017,
+          "source": "https://arxiv.org/html/2212.12794v2#biba.bib49",
+          "referenceTextSha256": "0e43dd4fbbf78f1ae49ae65e17e2151262be17a090351e6154d3f54f1708d1f3",
+          "arxiv": "1710.10903"
+        }
+      ],
+      "frontierReferenceCandidates": [
+        {
+          "candidate": "candidate-6d9336907b40e1b3",
+          "title": "Pangu-Weather: A 3D high-resolution model for fast and accurate\nglobal weather forecast",
+          "year": 2022,
+          "arxiv": "2211.02556",
+          "source": "https://arxiv.org/html/2212.12794v2#bib.bib4",
+          "existingPaperId": "arxiv-2211.02556"
+        },
+        {
+          "candidate": "candidate-e55ed75b14669a0c",
+          "title": "Deep learning for twelve hour precipitation forecasts",
+          "year": 2022,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2212.12794v2#bib.bib8",
+          "existingPaperId": null
+        },
+        {
+          "candidate": "candidate-a0a36a95fa1e6c3b",
+          "title": "Forecasting global weather with graph neural networks",
+          "year": 2022,
+          "arxiv": "2202.07575",
+          "source": "https://arxiv.org/html/2212.12794v2#bib.bib11",
+          "existingPaperId": null
+        },
+        {
+          "candidate": "candidate-794534b87fdf4eb8",
+          "title": "FourCastNet: Accelerating global high-resolution weather\nforecasting using adaptive fourier neural operators",
+          "year": 2022,
+          "arxiv": "2208.05419",
+          "source": "https://arxiv.org/html/2212.12794v2#bib.bib14",
+          "existingPaperId": null
+        },
+        {
+          "candidate": "candidate-71dc4b89adebd59f",
+          "title": "An evaluation of ERA5 precipitation for climate monitoring",
+          "year": 2022,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2212.12794v2#bib.bib15",
+          "existingPaperId": null
+        },
+        {
+          "candidate": "candidate-a36781973368e3cd",
+          "title": "Global extreme heat forecasting using neural weather models",
+          "year": 2022,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2212.12794v2#bib.bib16",
+          "existingPaperId": null
+        },
+        {
+          "candidate": "candidate-6466c81deba105e7",
+          "title": "ClimaX: A foundation model for weather and climate",
+          "year": 2023,
+          "arxiv": "2301.10343",
+          "source": "https://arxiv.org/html/2212.12794v2#bib.bib24",
+          "existingPaperId": "arxiv-2301.10343"
+        },
+        {
+          "candidate": "candidate-0ab29d44a37f5ed4",
+          "title": "Fourcastnet: A global data-driven high-resolution weather model using\nadaptive fourier neural operators",
+          "year": 2022,
+          "arxiv": "2202.11214",
+          "source": "https://arxiv.org/html/2212.12794v2#bib.bib25",
+          "existingPaperId": "arxiv-2202.11214"
+        },
+        {
+          "candidate": "candidate-6d9336907b40e1b3",
+          "title": "Pangu-Weather: A 3D high-resolution model for fast and accurate\nglobal weather forecast",
+          "year": 2022,
+          "arxiv": "2211.02556",
+          "source": "https://arxiv.org/html/2212.12794v2#biba.bib7",
+          "existingPaperId": "arxiv-2211.02556"
+        },
+        {
+          "candidate": "candidate-a0a36a95fa1e6c3b",
+          "title": "Forecasting global weather with graph neural networks",
+          "year": 2022,
+          "arxiv": "2202.07575",
+          "source": "https://arxiv.org/html/2212.12794v2#biba.bib26",
+          "existingPaperId": null
+        },
+        {
+          "candidate": "candidate-a36781973368e3cd",
+          "title": "Global extreme heat forecasting using neural weather models",
+          "year": 2022,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2212.12794v2#biba.bib32",
+          "existingPaperId": null
+        }
+      ],
+      "reviewedSectionEvidence": [
+        {
+          "heading": "2 Notation and problem statement",
+          "sha256": "ae706b6871493e95dce423dbcee3cdcc29c49261cacc445a2085f4ad8422c674",
+          "excerptCharacters": 1500
+        },
+        {
+          "heading": "3.2 Architecture overview",
+          "sha256": "78e9884020108dab7fcffab2d9147bcb23b81a51cc701758c3b7075a6b8960f9",
+          "excerptCharacters": 1500
+        },
+        {
+          "heading": "3.4 Encoder",
+          "sha256": "eb8320350372d1a6015f4c6cef15f9149cb475f95fb07b40e53201c7c9160258",
+          "excerptCharacters": 1323
+        },
+        {
+          "heading": "4.2 Training objective",
+          "sha256": "a9ff81f712e03e2b460e3341fab1f0b648505b2cfc65351ad353fdac8a5f01ea",
+          "excerptCharacters": 1500
+        },
+        {
+          "heading": "5.4.2 Forecast alignment",
+          "sha256": "fb7900604d42f7bc38c09e659f8eb2629ce5885bdc2c483f585275796a552e06",
+          "excerptCharacters": 1500
+        },
+        {
+          "heading": "7.3.2 Effect of autoregressive training",
+          "sha256": "d099c041d85e7c525c994d2a2204d74ab62d72b5cccf7356563bfe39b7966b75",
+          "excerptCharacters": 1296
+        },
+        {
+          "heading": "7.4.2 Filtering methodology",
+          "sha256": "d1cb48d6fa0faefe97fe5925518612ac99f2e29364abf608e6648599bd19580c",
+          "excerptCharacters": 1500
+        }
+      ]
+    },
+    "2301.02560": {
+      "arxiv": "2301.02560",
+      "candidate": "candidate-accd7526a0685f58",
+      "title": "GeoDE: a Geographically Diverse Evaluation Dataset for Object Recognition",
+      "source": "https://arxiv.org/html/2301.02560v4",
+      "checkedAt": "2026-12-06T23:28:59+00:00",
+      "downloadedPdf": false,
+      "status": "primary-bibliography-parsed",
+      "resolvedUrl": "https://arxiv.org/html/2301.02560v4",
+      "sourceSha256": "97a85ce16133397f66148673583a097f24ebc32a012ba40c810674f83ee7313e",
+      "sectionHeadings": [
+        "1 Introduction",
+        "2 Related Work",
+        "3 Collecting GeoDE",
+        "4 Lessons learned from collecting GeoDE",
+        "5 Comparing GeoDE to current datasets",
+        "6 GeoDE as an evaluation dataset",
+        "7 Impact of training with GeoDE",
+        "7.1 Training a model with GeoDE",
+        "7.2 Cost-vs-Diversity tradeoffs",
+        "8 Conclusion",
+        "References",
+        "Appendix",
+        "Appendix A Datasheet for GeoDE",
+        "MOTIVATION",
+        "COMPOSITION",
+        "COLLECTION",
+        "PREPROCESSING / CLEANING / LABELING",
+        "USES",
+        "DISTRIBUTION",
+        "MAINTENANCE",
+        "Appendix B Selecting object categories for GeoDE",
+        "Appendix C Comparison with ImageNet",
+        "C.1 Comparison to ImageNet",
+        "C.2 Comparison with DollarStreet",
+        "Appendix D More results using GeoDE as an evaluation dataset",
+        "Appendix E More results when training with GeoDE",
+        "E.1 Results from incrementally adding additional regions",
+        "E.2 Results from finetuning a ResNet50 model",
+        "E.3 Performance on individual countries",
+        "Appendix F More details about the dataset",
+        "Instructions for reporting errors"
+      ],
+      "bibliographyCount": 43,
+      "parsedBibliographyTitles": 40,
+      "tableCount": 8,
+      "figureCount": 28,
+      "references": [
+        {
+          "title": "Pass: An imagenet replacement for self-supervised pretraining without\nhumans",
+          "year": 2021,
+          "source": "https://arxiv.org/html/2301.02560v4#bib.bib2",
+          "referenceTextSha256": "c749d630f49834e5f54bfd3c01da37287bda26f2c0130ecc2b8df75acd43b0db"
+        },
+        {
+          "title": "Large image datasets: A pyrrhic win for computer vision?",
+          "year": 2021,
+          "source": "https://arxiv.org/html/2301.02560v4#bib.bib3",
+          "referenceTextSha256": "6e513e38d6cb6c8187323563c1a664a69f95aed966523da59c9400fc9b539336"
+        },
+        {
+          "title": "Gender shades: Intersectional accuracy disparities in commercial\ngender classification",
+          "year": 2018,
+          "source": "https://arxiv.org/html/2301.02560v4#bib.bib4",
+          "referenceTextSha256": "133ed6766a3c8a256e38a7fbe1ebe6fb92ce783708eb3acd31349fa2226cfe3e"
+        },
+        {
+          "title": "Unsupervised learning of visual features by contrasting cluster\nassignments",
+          "year": 2020,
+          "source": "https://arxiv.org/html/2301.02560v4#bib.bib5",
+          "referenceTextSha256": "95ff8645fcbdbddc98cfaf55ff573e9cb69b53279eaf8f63d02987e28cc1aa22"
+        },
+        {
+          "title": "Scaling egocentric vision: The epic-kitchens dataset",
+          "year": 2018,
+          "source": "https://arxiv.org/html/2301.02560v4#bib.bib6",
+          "referenceTextSha256": "ec393ace699bef3aff97ff075cb3ea2664056d58803748cb9407ac46fa334810"
+        },
+        {
+          "title": "Does object recognition work for everyone?",
+          "year": 2019,
+          "source": "https://arxiv.org/html/2301.02560v4#bib.bib7",
+          "referenceTextSha256": "8bf73020c51db872c76b9af0b267eb6ebc5fa5d47d4d218753c744c434c28f01"
+        },
+        {
+          "title": "ImageNet: A Large-Scale Hierarchical Image Database",
+          "year": 2009,
+          "source": "https://arxiv.org/html/2301.02560v4#bib.bib8",
+          "referenceTextSha256": "93ab3e6d8602348fc3a0fea7035191e4a317e42a768afe3d6331f6e6af27c56e"
+        },
+        {
+          "title": "Palm-e: An embodied multimodal language model",
+          "year": 2023,
+          "source": "https://arxiv.org/html/2301.02560v4#bib.bib9",
+          "referenceTextSha256": "fd2068b1cc73b7cca15398e9af410ed5b49be28159215881393473dc8641744c",
+          "arxiv": "2303.03378"
+        },
+        {
+          "title": "Adaptive methods for real-world domain generalization",
+          "year": 2021,
+          "source": "https://arxiv.org/html/2301.02560v4#bib.bib10",
+          "referenceTextSha256": "9ee59ca9154bcdf506e1291dbe76e8d61adf76dccc2037866e9e7fc4ae94a7a3"
+        },
+        {
+          "title": "Auditing ImageNet: Towards a model-driven framework for annotating\ndemographic attributes of large-scale image datasets",
+          "year": 1905,
+          "source": "https://arxiv.org/html/2301.02560v4#bib.bib11",
+          "referenceTextSha256": "2ac69b7ed0341f5fa57d2d97842d812898387a171e4ddda6ea910d8552522503",
+          "arxiv": "1905.01347"
+        },
+        {
+          "title": "The pascal visual object classes (voc) challenge",
+          "year": 2010,
+          "source": "https://arxiv.org/html/2301.02560v4#bib.bib12",
+          "referenceTextSha256": "b99494ddd3fb7c02ed532edf893b456958d311e1cdee1f2e3cb9349023fd223c"
+        },
+        {
+          "title": "Learning generative visual models from few training examples: An\nincremental bayesian approach tested on 101 object categories",
+          "year": 2004,
+          "source": "https://arxiv.org/html/2301.02560v4#bib.bib13",
+          "referenceTextSha256": "4c7e63244ca02a2c545c018bded9b2f2920f080f060b22e9a9ccf62e68ad3c4f"
+        },
+        {
+          "title": "Datasheets for datasets",
+          "year": 2021,
+          "source": "https://arxiv.org/html/2301.02560v4#bib.bib14",
+          "referenceTextSha256": "a70173309036f84d1f52c4194def7bea33df45648ac67882df4167900c2793c7"
+        },
+        {
+          "title": "Ego4d: Around the world in 3, 000 hours of egocentric video",
+          "year": 2021,
+          "source": "https://arxiv.org/html/2301.02560v4#bib.bib15",
+          "referenceTextSha256": "6fa80a8112575908fb13a1a4b3321f2cea73441b5b2b994840c2b223e0ade23c"
+        },
+        {
+          "title": "Caltech-256 object category dataset",
+          "year": 2007,
+          "source": "https://arxiv.org/html/2301.02560v4#bib.bib16",
+          "referenceTextSha256": "7d68aec28edaa22929298a72980d5fdf7d244f79039467f93c530383ddaff2e0"
+        },
+        {
+          "title": "Deep residual learning for image recognition",
+          "year": 2016,
+          "source": "https://arxiv.org/html/2301.02560v4#bib.bib17",
+          "referenceTextSha256": "cdaa505370dc8ed824fc24a6d92640c6ce284d11359dc9394d2bc013c1428289"
+        },
+        {
+          "title": "Identity mappings in deep residual networks",
+          "year": 2016,
+          "source": "https://arxiv.org/html/2301.02560v4#bib.bib18",
+          "referenceTextSha256": "e85988023d2331117e75d22f9910cf8fa5c32c8830e8f1271e07b7543cb6334d"
+        },
+        {
+          "title": "Lessons from archives: strategies for collecting sociocultural data\nin machine learning",
+          "year": 2020,
+          "source": "https://arxiv.org/html/2301.02560v4#bib.bib19",
+          "referenceTextSha256": "258ef4bdab5200c047b39ee7cfd848f53dfac22895cae0620c6f89cb09fb89d8"
+        },
+        {
+          "title": "The open images dataset v4: Unified image classification, object\ndetection, and visual relationship detection at scale",
+          "year": 2020,
+          "source": "https://arxiv.org/html/2301.02560v4#bib.bib20",
+          "referenceTextSha256": "4e8c05b28d017135be29b5b607f90fd30f98aed86e1a045801ecc6b6926e7630"
+        },
+        {
+          "title": "Wordnet: a lexical database for english",
+          "year": 1995,
+          "source": "https://arxiv.org/html/2301.02560v4#bib.bib21",
+          "referenceTextSha256": "ca72ccb66d2faf4c1a9a3ea41a8b59c38875f0ba2e6b11e6d17a809f42851694"
+        },
+        {
+          "title": "Algorithms of Oppression: How Search Engines Reinforce Racism ",
+          "year": 2018,
+          "source": "https://arxiv.org/html/2301.02560v4#bib.bib22",
+          "referenceTextSha256": "3b4ed1b9fbc1a02fce0ac39b53ead47d10182760ac22ba175d345b8f56be2104"
+        },
+        {
+          "title": "Scikit-learn: Machine learning in Python",
+          "year": 2011,
+          "source": "https://arxiv.org/html/2301.02560v4#bib.bib25",
+          "referenceTextSha256": "94ed746c491318d5fa0b4e8ce51ddc05d6db1adefc1aab2bd8fa7a4eb2a23006"
+        },
+        {
+          "title": "Learning transferable visual models from natural language\nsupervision",
+          "year": 2021,
+          "source": "https://arxiv.org/html/2301.02560v4#bib.bib26",
+          "referenceTextSha256": "5ef095a773887be740327bccea186ed6e90d95b2350af5813714a741bc40a41c"
+        },
+        {
+          "title": "The dollar street dataset: Images representing the geographic and\nsocioeconomic diversity of the world",
+          "year": 2022,
+          "source": "https://arxiv.org/html/2301.02560v4#bib.bib27",
+          "referenceTextSha256": "5a8ef05ca27eb9c00695807569e2571fcc314acddb72ce9ea9a1cd312eb48fa2"
+        },
+        {
+          "title": "Imagenet large scale visual recognition challenge",
+          "year": 2015,
+          "source": "https://arxiv.org/html/2301.02560v4#bib.bib28",
+          "referenceTextSha256": "78694bf0c83e38d1dd715ec77c866a5f26fa9e4b0ce21320f63f3a24944b0120"
+        },
+        {
+          "title": "No classification without representation: Assessing geodiversity\nissues in open data sets for the developing world",
+          "year": 2017,
+          "source": "https://arxiv.org/html/2301.02560v4#bib.bib29",
+          "referenceTextSha256": "4b082d668785efb9670f62e5d343cd498b0da1809d898b2e352d182616af97e4"
+        },
+        {
+          "title": "Hollywood in homes: Crowdsourcing data collection for activity\nunderstanding",
+          "year": 2016,
+          "source": "https://arxiv.org/html/2301.02560v4#bib.bib30",
+          "referenceTextSha256": "7df3ecad5d04f3d763ee7b743a5ab2ebd72a2b30d7be3b49561ca166731a7be0"
+        },
+        {
+          "title": "Convnets and imagenet beyond accuracy: Understanding mistakes and\nuncovering biases",
+          "year": 2018,
+          "source": "https://arxiv.org/html/2301.02560v4#bib.bib31",
+          "referenceTextSha256": "3b114a975b7ab1a32be0630acde058228266819d7cf365dc20e543d79d9a8040"
+        },
+        {
+          "title": "Energy and policy considerations for deep learning in nlp",
+          "year": 2019,
+          "source": "https://arxiv.org/html/2301.02560v4#bib.bib32",
+          "referenceTextSha256": "dc55a750775babf9ce38dc091bec7ea5c40e8be3aafbba6beb3928f055296ac7"
+        },
+        {
+          "title": "Yfcc100m: The new data in multimedia research",
+          "year": 2016,
+          "source": "https://arxiv.org/html/2301.02560v4#bib.bib33",
+          "referenceTextSha256": "d8aaf91fa7a7c536ed27105a1ffd262c86cb3500523fd6299c638b423a546261"
+        },
+        {
+          "title": "Unbiased look at dataset bias",
+          "year": 2011,
+          "source": "https://arxiv.org/html/2301.02560v4#bib.bib34",
+          "referenceTextSha256": "77e0d2155845085d8797513704c7e6571ed6b27b4d6d05e0d74a0d226352ced6"
+        },
+        {
+          "title": "Llama: Open and efficient foundation language models",
+          "year": 2023,
+          "source": "https://arxiv.org/html/2301.02560v4#bib.bib35",
+          "referenceTextSha256": "016d4f6afc389dfe1286e229ef4aa62c36e1b089a2003da23d3cf1134e1ba0a9",
+          "arxiv": "2302.13971"
+        },
+        {
+          "title": "Visualizing data using t-sne",
+          "year": 2008,
+          "source": "https://arxiv.org/html/2301.02560v4#bib.bib36",
+          "referenceTextSha256": "891777b45f8beb96cf6d8fadbdb6abcce190802ccbd046f1568627b6b771623e"
+        },
+        {
+          "title": "REVISE: A tool for measuring and mitigating bias in visual\ndatasets",
+          "year": 2022,
+          "source": "https://arxiv.org/html/2301.02560v4#bib.bib37",
+          "referenceTextSha256": "3d14929b60a02e78bfbf38f8cebe0946e5aef5449986ceb70ddb7f0cf5487fb3"
+        },
+        {
+          "title": "REVISE: A tool for measuring and mitigating bias in visual\ndatasets",
+          "year": 2020,
+          "source": "https://arxiv.org/html/2301.02560v4#bib.bib38",
+          "referenceTextSha256": "3741ace0638f8f3096b75c21172e31d410e9f1c020cf8f3069c09b49ad6a7721"
+        },
+        {
+          "title": "Towards fairer datasets: Filtering and balancing the distribution of\nthe people subtree in the imagenet hierarchy",
+          "year": 2020,
+          "source": "https://arxiv.org/html/2301.02560v4#bib.bib39",
+          "referenceTextSha256": "0a4e6a39c1c040ee3218fc675611b78dd26dce808b1e264637af1258382ca475"
+        },
+        {
+          "title": "Towards fairer datasets: Filtering and balancing the distribution of\nthe people subtree in the imagenet hierarchy",
+          "year": 2020,
+          "source": "https://arxiv.org/html/2301.02560v4#bib.bib40",
+          "referenceTextSha256": "3ff8fd960794967d845061781787b764ef2824a6169f04fb1cc9cc38c3bd4914"
+        },
+        {
+          "title": "A study of face obfuscation in imagenet",
+          "year": 2021,
+          "source": "https://arxiv.org/html/2301.02560v4#bib.bib41",
+          "referenceTextSha256": "089759ab0078ddd91e9c9c978dd76ed72f3ddc3c56ddf7f4a6d9a42bdb1a571a"
+        },
+        {
+          "title": "A study of face obfuscation in imagenet",
+          "year": 2022,
+          "source": "https://arxiv.org/html/2301.02560v4#bib.bib42",
+          "referenceTextSha256": "315ad0004ffba9c3da0c8961203f49dda2a7559c31085d16082dbff3045e5591"
+        },
+        {
+          "title": "Men also like shopping: Reducing gender bias amplification using\ncorpus-level constraints",
+          "year": 2017,
+          "source": "https://arxiv.org/html/2301.02560v4#bib.bib43",
+          "referenceTextSha256": "3c39a5d4a59b99dc554759e822809c4bdf0a169816e0ba7de98c8de541aaab99"
+        }
+      ],
+      "frontierReferenceCandidates": [
+        {
+          "candidate": "candidate-8318bae7c4aa0ae8",
+          "title": "The dollar street dataset: Images representing the geographic and\nsocioeconomic diversity of the world",
+          "year": 2022,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2301.02560v4#bib.bib27",
+          "existingPaperId": null
+        }
+      ],
+      "reviewedSectionEvidence": [
+        {
+          "heading": "2 Related Work",
+          "sha256": "daf70e026306811960b3d27899bb94db277633fd9e8e3903625dc5a414e93212",
+          "excerptCharacters": 1500
+        }
+      ]
+    },
+    "2311.00936": {
+      "arxiv": "2311.00936",
+      "candidate": "candidate-b9d75e8f868c6ef2",
+      "title": "SatBird: Bird Species Distribution Modeling with Remote Sensing and Citizen Science Data",
+      "source": "https://arxiv.org/html/2311.00936v1",
+      "checkedAt": "2026-12-06T23:29:02+00:00",
+      "downloadedPdf": false,
+      "status": "primary-bibliography-parsed",
+      "resolvedUrl": "https://arxiv.org/html/2311.00936v1",
+      "sourceSha256": "54ae9fbf3e2fb5f95bb70c0eae86b9fd580c7ac27c454c700b0d3a3393b51d99",
+      "sectionHeadings": [
+        "1 Introduction",
+        "2 Task definition",
+        "3 Related Work",
+        "4 SatBird Dataset",
+        "4.1 Bird species data",
+        "4.2 Environmental data",
+        "4.3 Satellite data",
+        "4.4 eBird range maps",
+        "4.5 Aligning data",
+        "4.6 Dataset splits",
+        "5 Benchmarking",
+        "5.1 Models",
+        "Mean encounter rates:",
+        "Environmental baseline:",
+        "MOSAIKS [ 55 ] :",
+        "SATLAS pretrained transformer [ 7 ] :",
+        "SatMAE [ 15 ] :",
+        "ResNet-18 [ 27 ] :",
+        "5.2 Including geographical information",
+        "5.3 Evaluation metrics",
+        "6 Experiments",
+        "6.1 Experimental details",
+        "6.2 Results & discussion",
+        "7 Conclusion",
+        "Acknowledgments and Disclosure of Funding",
+        "References",
+        "Appendix A Further Dataset Description",
+        "A.1 Number of species per hotspot",
+        "A.2 Dataset splits",
+        "A.3 Environmental variables",
+        "A.4 Distribution of the targets",
+        "A.5 Dataset format",
+        "A.6 Where to find the dataset",
+        "Appendix B Experiments",
+        "B.1 Hyperparameter search: learning rate",
+        "B.2 Initializing with pre-trained weights on a remote sensing dataset",
+        "B.3 Comparing different loss functions",
+        "B.4 Could the model be better at predicting only one bird instead of the whole distribution?",
+        "B.5 Incorporating location information",
+        "Appendix C Further Analysis on Satbird-USA-summer results",
+        "C.1 Validation set results",
+        "C.2 Analysis of results",
+        "Appendix D Results on Kenya dataset",
+        "Transfer learning:",
+        "Weighted Loss:",
+        "Appendix E Prediction samples",
+        "Appendix F Authors’ statement",
+        "Appendix G Licenses",
+        "Instructions for reporting errors"
+      ],
+      "bibliographyCount": 63,
+      "parsedBibliographyTitles": 59,
+      "tableCount": 14,
+      "figureCount": 25,
+      "references": [
+        {
+          "title": "American Birding Association checklist: Birds of the continental United States and Canada ",
+          "year": 2022,
+          "source": "https://arxiv.org/html/2311.00936v1#bib.bib1",
+          "referenceTextSha256": "fb2fc47c85ff018e72f84c453f2b3d78734d1a592bfb747aeaabe73591558f0d"
+        },
+        {
+          "title": "Combining bioacoustics and occupancy modelling for improved monitoring of rare breeding bird populations",
+          "year": 2020,
+          "source": "https://arxiv.org/html/2311.00936v1#bib.bib2",
+          "referenceTextSha256": "816e873baf904d9c4b1c0e80ea5afc456a8587d0d9d4174514aa8a30d9256491"
+        },
+        {
+          "title": "Classification of land use/land cover using artificial intelligence (ann-rf)",
+          "year": 2023,
+          "source": "https://arxiv.org/html/2311.00936v1#bib.bib3",
+          "referenceTextSha256": "e4b3c99fe4372d767200db2e286a6507ee9a0284c8c89aca23581ab148c6dd03"
+        },
+        {
+          "title": "Effects of input data sources on species distribution model predictions across species with different distributional ranges",
+          "year": 2022,
+          "source": "https://arxiv.org/html/2311.00936v1#bib.bib4",
+          "referenceTextSha256": "69f03d9a2210926c5ed2da0d8295dcecad5d0479635738ba278abf6531586468"
+        },
+        {
+          "title": "Review article: Thirty years of analysing and modelling avian habitat relationships using satellite imagery data: a review",
+          "year": 2005,
+          "source": "https://arxiv.org/html/2311.00936v1#bib.bib5",
+          "referenceTextSha256": "725e3ed4cc8bcf3d21d3e624777e6da9cdaad82f8ffe55c1bbed2217edeb68d0"
+        },
+        {
+          "title": "Avibase - the world bird database",
+          "year": 2023,
+          "source": "https://arxiv.org/html/2311.00936v1#bib.bib6",
+          "referenceTextSha256": "576ad95e300a918ec86ffcb952819395218d87669c4e8d1b6ebcb275b5ed54ca"
+        },
+        {
+          "title": "Satlas: A large-scale, multi-task dataset for remote sensing image understanding",
+          "year": 2022,
+          "source": "https://arxiv.org/html/2311.00936v1#bib.bib7",
+          "referenceTextSha256": "63ff216263e5530642d767aa173e7ef389d14e30f7583c504b10d9f47443ea92"
+        },
+        {
+          "title": "Species distribution modeling for machine learning practitioners: A review",
+          "year": 2021,
+          "source": "https://arxiv.org/html/2311.00936v1#bib.bib8",
+          "referenceTextSha256": "da6e668181378158fb54f09260a4203d8bed5d10fcbfd3eb861322863f2ed43b"
+        },
+        {
+          "title": "Patterns of contribution to citizen science biodiversity projects increase understanding of volunteers’ recording behaviour",
+          "year": 2016,
+          "source": "https://arxiv.org/html/2311.00936v1#bib.bib9",
+          "referenceTextSha256": "3a5364fd5f238722538d950bd59f2c10a1c05db119a97b9a426f0448eb9dbada"
+        },
+        {
+          "title": "Large-bodied birds are over-represented in unstructured citizen science data",
+          "year": 2021,
+          "source": "https://arxiv.org/html/2311.00936v1#bib.bib10",
+          "referenceTextSha256": "ea79bb690c87b070b3048fada41911e67d11f12177e3fef42a47dd39245189b2"
+        },
+        {
+          "title": "SRTM - CGIAR-CSI SRTM 90m Digital Elevation Database",
+          "year": null,
+          "source": "https://arxiv.org/html/2311.00936v1#bib.bib11",
+          "referenceTextSha256": "e4c2b6c84214945ed54b91e30e9676c305c3643aae444788a8c7184d49f453e1"
+        },
+        {
+          "title": "The combination of genomic offset and niche modelling provides insights into climate change-driven vulnerability",
+          "year": 2022,
+          "source": "https://arxiv.org/html/2311.00936v1#bib.bib12",
+          "referenceTextSha256": "17d273dc5a3a9ae25edd111d0df9a6194c7d39112e16f843ec803b695139b522"
+        },
+        {
+          "title": "Functional map of the world",
+          "year": 2018,
+          "source": "https://arxiv.org/html/2311.00936v1#bib.bib13",
+          "referenceTextSha256": "3307e20a9f6940e59f103012e5a476c7c42e0d70733121f0b61acbc69ff2afed"
+        },
+        {
+          "title": "The geolifeclef 2020 dataset",
+          "year": 2020,
+          "source": "https://arxiv.org/html/2311.00936v1#bib.bib14",
+          "referenceTextSha256": "b7077fceedf128eee21cc8190a692d8ccdb40cac5d4152bbd60d0b14fcad3037",
+          "arxiv": "2004.04192"
+        },
+        {
+          "title": "Satmae: Pre-training transformers for temporal and multi-spectral satellite imagery",
+          "year": 2023,
+          "source": "https://arxiv.org/html/2311.00936v1#bib.bib15",
+          "referenceTextSha256": "0ab721fc972f3f19b80483452a35d5a5ea8c31d81c75902af92c90b83ef55f25"
+        },
+        {
+          "title": "The Opportunities and Challenges of Citizen Science as a Tool for Ecological Research ",
+          "year": 2012,
+          "source": "https://arxiv.org/html/2311.00936v1#bib.bib16",
+          "referenceTextSha256": "d7ea489ea6dd80b216bec953180a5a5b9e8811ee8eb713413b3913ceb038ad13"
+        },
+        {
+          "title": "ArcGIS Living Atlas of the World - land cover",
+          "year": null,
+          "source": "https://arxiv.org/html/2311.00936v1#bib.bib18",
+          "referenceTextSha256": "f161105735b0c47af8d20f90c746312eaabaf5d4344d9c0ccb0159a3c59b2f6d"
+        },
+        {
+          "title": "A density-based algorithm for discovering clusters in large spatial databases with noise",
+          "year": 1996,
+          "source": "https://arxiv.org/html/2311.00936v1#bib.bib19",
+          "referenceTextSha256": "232c0089acfba3f4fd89be50153e1ac982f9d90ff20cb53dd9fdfebbae82941a"
+        },
+        {
+          "title": "Worldclim 1.4 (historical climate conditions)",
+          "year": 2005,
+          "source": "https://arxiv.org/html/2311.00936v1#bib.bib20",
+          "referenceTextSha256": "b19b63c46830abc4816fa3dfce9aa6ae9fb03f952c3857dc3927d9b1b7bd8d76"
+        },
+        {
+          "title": "Habitat heterogeneity captured by 30-m resolution satellite image texture predicts bird richness across the united states",
+          "year": 2020,
+          "source": "https://arxiv.org/html/2311.00936v1#bib.bib21",
+          "referenceTextSha256": "8334dce0fec5b1c5dbd0fd1c940c30e02f1613adf60a4ca7071f767ef42e81ef"
+        },
+        {
+          "title": "Trends and gaps in the use of citizen science derived data as input for species distribution models: A quantitative review",
+          "year": 2021,
+          "source": "https://arxiv.org/html/2311.00936v1#bib.bib22",
+          "referenceTextSha256": "d43b6cf6c6102ec357d25c9fa81586a1ba4d6e50bbc44e4b1afe143c94ae8af4"
+        },
+        {
+          "title": "Worldclim 2: new 1-km spatial resolution climate surfaces for global land areas",
+          "year": 2017,
+          "source": "https://arxiv.org/html/2311.00936v1#bib.bib23",
+          "referenceTextSha256": "8750d9c47af44c1796cd85f06c3a497d121c3e84b46c53a7dd76a49cc475f536"
+        },
+        {
+          "title": "ebird status and trends, data version: 2021, cornell lab of ornithology, ithaca, new york",
+          "year": 2021,
+          "source": "https://arxiv.org/html/2311.00936v1#bib.bib24",
+          "referenceTextSha256": "86a4d7805dae58fa0e9937adf0e0aa06ae9a7907c02840c5cb78166658782c18"
+        },
+        {
+          "title": "Advantages and disadvantages of acoustic monitoring of birds–realistic scenarios for automated bioacoustic monitoring in a densely populated region",
+          "year": 2008,
+          "source": "https://arxiv.org/html/2311.00936v1#bib.bib25",
+          "referenceTextSha256": "c2f9cfee8b603098c255cd18682104c270e3e8d7aaa4bf4e2110fe4e1aa00f1a"
+        },
+        {
+          "title": "Deep residual learning for image recognition",
+          "year": 2016,
+          "source": "https://arxiv.org/html/2311.00936v1#bib.bib27",
+          "referenceTextSha256": "f10ac163b63936f99536740adca959ec9cb5e6a5adac56a388f4fcd9bc3be234"
+        },
+        {
+          "title": "Eurosat: A novel dataset and deep learning benchmark for land use and land cover classification",
+          "year": 2019,
+          "source": "https://arxiv.org/html/2311.00936v1#bib.bib28",
+          "referenceTextSha256": "6f88990a0c815b84e890046349094f8e4f5a2ac3eb07a3c29375b400a362bca2"
+        },
+        {
+          "title": "Duck nest detection through remote sensing",
+          "year": 2020,
+          "source": "https://arxiv.org/html/2311.00936v1#bib.bib29",
+          "referenceTextSha256": "070103c64a94f59a4d0009da5bce3d45a9fcb13557a7531704d6a005247cd4da"
+        },
+        {
+          "title": "Soilgrids250m: Global gridded soil information based on machine learning",
+          "year": 2017,
+          "source": "https://arxiv.org/html/2311.00936v1#bib.bib30",
+          "referenceTextSha256": "281d34bce90e2b0f88826c85e7d0630eefe3b18f1e56de998bb48af82aebee2f"
+        },
+        {
+          "title": "Linking the influence and dependence of people on biodiversity across scales",
+          "year": 2017,
+          "source": "https://arxiv.org/html/2311.00936v1#bib.bib32",
+          "referenceTextSha256": "a7061a277cfb22e8fb9b492bcca97c00f68a3958e8016364f5024e6be82ac4bc"
+        },
+        {
+          "title": "Usefulness of bioclimatic models for studying climate change and invasive species",
+          "year": 2008,
+          "source": "https://arxiv.org/html/2311.00936v1#bib.bib33",
+          "referenceTextSha256": "982471403d713927640dc4e74ee0c96584d37206c6d44647cd490d497b9e73cf"
+        },
+        {
+          "title": "Estimates of observer expertise improve species distributions from citizen science data",
+          "year": 2018,
+          "source": "https://arxiv.org/html/2311.00936v1#bib.bib34",
+          "referenceTextSha256": "a207ee5f2151772a9cffc97ecbca6a29e91581e49e6529e0c44ba0ab0d17617b"
+        },
+        {
+          "title": "Predicting west nile virus transmission in north american bird communities using phylogenetic mixed effects models and ebird citizen science data",
+          "year": 2019,
+          "source": "https://arxiv.org/html/2311.00936v1#bib.bib35",
+          "referenceTextSha256": "72d607cb939bdc854449dd914588e64d0e060c23bf62e84d1733f8e1c26eca35"
+        },
+        {
+          "title": "eBird: A human/computer learning network for biodiversity conservation and research",
+          "year": 2013,
+          "source": "https://arxiv.org/html/2311.00936v1#bib.bib36",
+          "referenceTextSha256": "6a65f96547e2612764fcdadbad6b7db23a67356cbf12c4b80da8ff3ffd854d31"
+        },
+        {
+          "title": "Adam: A method for stochastic optimization",
+          "year": 2014,
+          "source": "https://arxiv.org/html/2311.00936v1#bib.bib37",
+          "referenceTextSha256": "6079cde57d3262ce4447cb89f13c0fe2f61084bf4e4189cf320e5ad958b2eb0c",
+          "arxiv": "1412.6980"
+        },
+        {
+          "title": "Deep hurdle networks for zero-inflated multi-target regression: Application to multiple species abundance estimation",
+          "year": 2020,
+          "source": "https://arxiv.org/html/2311.00936v1#bib.bib38",
+          "referenceTextSha256": "e5f5297e017af7d83fccbc9deda163d676e3bac3feaad96ec639603c466f0b25"
+        },
+        {
+          "title": "Focal loss for dense object detection",
+          "year": 2018,
+          "source": "https://arxiv.org/html/2311.00936v1#bib.bib39",
+          "referenceTextSha256": "4844ea215efb3664e659e56f087161bab6286c91a9231278e39ce881dbab3a2e"
+        },
+        {
+          "title": "Swin transformer v2: Scaling up capacity and resolution",
+          "year": 2022,
+          "source": "https://arxiv.org/html/2311.00936v1#bib.bib40",
+          "referenceTextSha256": "4b9176ea77941ab1cacc46508d74468d60ed278f5e10a92c3d1c5176efaf316d"
+        },
+        {
+          "title": "Overview of GeoLifeCLEF 2022: Predicting species presence from multi-modal remote sensing, bioclimatic and pedologic data",
+          "year": 2022,
+          "source": "https://arxiv.org/html/2311.00936v1#bib.bib41",
+          "referenceTextSha256": "6915157c2b3f26e2474bb8da050af96cc31b6ba2e740775bc657b85cb8857b8e"
+        },
+        {
+          "title": "Presence-only geographical priors for fine-grained image classification",
+          "year": 2019,
+          "source": "https://arxiv.org/html/2311.00936v1#bib.bib42",
+          "referenceTextSha256": "a278747899b4ac8e341f7e6f3b607f953b3c9e13b03947e097743358de0f0f60"
+        },
+        {
+          "title": "Species abundance distributions: pattern or process?",
+          "year": 2005,
+          "source": "https://arxiv.org/html/2311.00936v1#bib.bib43",
+          "referenceTextSha256": "389bffe5b8d6817e1cd377361a36bde8119b576f026e57303b4113b1e302fc97"
+        },
+        {
+          "title": "Seasonal contrast: Unsupervised pre-training from uncurated remote sensing data",
+          "year": 2021,
+          "source": "https://arxiv.org/html/2311.00936v1#bib.bib44",
+          "referenceTextSha256": "f0d61ba13f48df2d6eece9e523f629d0562ab7f987cf06ec199316bc5801f117"
+        },
+        {
+          "title": "Pathways linking biodiversity to human health: A conceptual framework",
+          "year": 2021,
+          "source": "https://arxiv.org/html/2311.00936v1#bib.bib45",
+          "referenceTextSha256": "b70abc2309ea85a3bce3044766e2eed0da38e9fc744079268217eb8260c49561"
+        },
+        {
+          "title": "Projecting shifts in thermal habitat for 686 species on the north american continental shelf",
+          "year": 2018,
+          "source": "https://arxiv.org/html/2311.00936v1#bib.bib46",
+          "referenceTextSha256": "1a62a55f7d5ad746fd782e42140b5085022569a88ee7a0b2b3764196c0f24302"
+        },
+        {
+          "title": "Applications and limitations of museum data for conservation and ecology, with particular attention to species distribution models",
+          "year": 2010,
+          "source": "https://arxiv.org/html/2311.00936v1#bib.bib47",
+          "referenceTextSha256": "0deea04a92b5358fd32d00345a3c69c94ac5dcb5ba5c42dc0f89a54a69bbbd22"
+        },
+        {
+          "title": "Automatic differentiation in pytorch",
+          "year": 2017,
+          "source": "https://arxiv.org/html/2311.00936v1#bib.bib49",
+          "referenceTextSha256": "ba9ef08f052431669f836de5bad88f1d3c5602abb20db808a734a19a8254e141"
+        },
+        {
+          "title": "A brief tutorial on Maxent",
+          "year": 2005,
+          "source": "https://arxiv.org/html/2311.00936v1#bib.bib50",
+          "referenceTextSha256": "e4c178b47d7187162162d35ba17bad927ed29d6bc09d4a0a6f1d1dde8f4c6a87"
+        },
+        {
+          "title": "ebutterfly: Leveraging massive online citizen science for butterfly conservation",
+          "year": 2017,
+          "source": "https://arxiv.org/html/2311.00936v1#bib.bib51",
+          "referenceTextSha256": "d88d02ec2673d1c70b67c983651225bbcb301228ea9a5f854e8b3a3d216f6d80"
+        },
+        {
+          "title": "A general purpose neural architecture for geospatial systems",
+          "year": 2022,
+          "source": "https://arxiv.org/html/2311.00936v1#bib.bib52",
+          "referenceTextSha256": "2ad238385cf11747600d438fbce443930517ab2d0f2f10ca40b7c2197d0432eb"
+        },
+        {
+          "title": "Scale-mae: A scale-aware masked autoencoder for multiscale geospatial representation learning",
+          "year": 2023,
+          "source": "https://arxiv.org/html/2311.00936v1#bib.bib53",
+          "referenceTextSha256": "576fa0f0110ddba2fb68427c3e91dc2596e0a2c7d5c78e6ce1aa4390d3e676c3"
+        },
+        {
+          "title": "Cross-validation strategies for data with temporal, spatial, hierarchical, or phylogenetic structure",
+          "year": 2017,
+          "source": "https://arxiv.org/html/2311.00936v1#bib.bib54",
+          "referenceTextSha256": "3918812c7d2fb2bc9bf6338f60ff6075a380f7d0fae094da7ce3bbd414776bab"
+        },
+        {
+          "title": "A generalizable and accessible approach to machine learning with global satellite imagery",
+          "year": 2021,
+          "source": "https://arxiv.org/html/2311.00936v1#bib.bib55",
+          "referenceTextSha256": "47edaaef1a8d5ef4337b7c7c65be09521124d4614ac09dc6b06083320c5b0ae1"
+        },
+        {
+          "title": "Large biodiversity datasets conform to benford’s law: Implications for assessing sampling heterogeneity",
+          "year": 2023,
+          "source": "https://arxiv.org/html/2311.00936v1#bib.bib56",
+          "referenceTextSha256": "bda00e0921be5b76ca486a5866e1175c6d32ae412cccd7fcdc61dd286fd9b3c4"
+        },
+        {
+          "title": "Explaining abundance–occupancy relationships in specialists and generalists: a case study on aquatic macroinvertebrates in standing waters",
+          "year": 2010,
+          "source": "https://arxiv.org/html/2311.00936v1#bib.bib57",
+          "referenceTextSha256": "1a8744217a5a354a59ae40f5f6297e0fcb2d7fddc4d17b322f8d009a6aaa5941"
+        },
+        {
+          "title": "Acoustic telemetry validates a citizen science approach for monitoring sharks on coral reefs",
+          "year": 2014,
+          "source": "https://arxiv.org/html/2311.00936v1#bib.bib58",
+          "referenceTextSha256": "0e8d352070b3a2a92d33632dd0d05310913b73cbc7f3c223d302045f0c96fbe9"
+        },
+        {
+          "title": "Using ebird data to model population change of migratory bird species",
+          "year": 2017,
+          "source": "https://arxiv.org/html/2311.00936v1#bib.bib59",
+          "referenceTextSha256": "995fa36871a6c82bd0c7a38689ee82e213ac25959ddb4cc2835e6efc70989447"
+        },
+        {
+          "title": "Universal ecological patterns in college basketball communities",
+          "year": 2011,
+          "source": "https://arxiv.org/html/2311.00936v1#bib.bib60",
+          "referenceTextSha256": "6783677d2f40003736f72a8c3007a2c16bbf3222997952c192e22c27e9abf3cb"
+        },
+        {
+          "title": "A remote sensing derived data set of 100 million individual tree crowns for the national ecological observatory network",
+          "year": 2021,
+          "source": "https://arxiv.org/html/2311.00936v1#bib.bib61",
+          "referenceTextSha256": "e7af39564b37a92603563ca7ebfb8b068a25839e18d066c221658919a8c94c02"
+        },
+        {
+          "title": "Extended agriculture-vision: An extension of a large aerial image dataset for agricultural pattern analysis",
+          "year": 2023,
+          "source": "https://arxiv.org/html/2311.00936v1#bib.bib62",
+          "referenceTextSha256": "36b869ee4f8ad23ac123a023a8047b0d82abd1ad5627c8bb97dda3507fee9303",
+          "arxiv": "2303.02460"
+        },
+        {
+          "title": "Automatic counting of large mammals from very high resolution panchromatic satellite imagery",
+          "year": 2017,
+          "source": "https://arxiv.org/html/2311.00936v1#bib.bib63",
+          "referenceTextSha256": "90da5b31c88c5bc6cc410edd2f9f3b7dd4d468dc2e6f40fc447fc278eebf50bd"
+        }
+      ],
+      "frontierReferenceCandidates": [
+        {
+          "candidate": "candidate-5fd29dda83ac73ee",
+          "title": "Classification of land use/land cover using artificial intelligence (ann-rf)",
+          "year": 2023,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2311.00936v1#bib.bib3",
+          "existingPaperId": null
+        },
+        {
+          "candidate": "candidate-e79a08fdf14dd594",
+          "title": "Satlas: A large-scale, multi-task dataset for remote sensing image understanding",
+          "year": 2022,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2311.00936v1#bib.bib7",
+          "existingPaperId": null
+        },
+        {
+          "candidate": "candidate-f68c3a28b502a4c3",
+          "title": "The combination of genomic offset and niche modelling provides insights into climate change-driven vulnerability",
+          "year": 2022,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2311.00936v1#bib.bib12",
+          "existingPaperId": null
+        },
+        {
+          "candidate": "candidate-6f3864255c75e69a",
+          "title": "Satmae: Pre-training transformers for temporal and multi-spectral satellite imagery",
+          "year": 2023,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2311.00936v1#bib.bib15",
+          "existingPaperId": "arxiv-2207.08051"
+        },
+        {
+          "candidate": "candidate-67a29a26d90d674a",
+          "title": "Overview of GeoLifeCLEF 2022: Predicting species presence from multi-modal remote sensing, bioclimatic and pedologic data",
+          "year": 2022,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2311.00936v1#bib.bib41",
+          "existingPaperId": null
+        },
+        {
+          "candidate": "candidate-37892ec9f8eaa9a8",
+          "title": "A general purpose neural architecture for geospatial systems",
+          "year": 2022,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2311.00936v1#bib.bib52",
+          "existingPaperId": null
+        },
+        {
+          "candidate": "candidate-8950ccd4c4ed4985",
+          "title": "Scale-mae: A scale-aware masked autoencoder for multiscale geospatial representation learning",
+          "year": 2023,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2311.00936v1#bib.bib53",
+          "existingPaperId": "arxiv-2212.14532"
+        },
+        {
+          "candidate": "candidate-587f1674e3a0a480",
+          "title": "Extended agriculture-vision: An extension of a large aerial image dataset for agricultural pattern analysis",
+          "year": 2023,
+          "arxiv": "2303.02460",
+          "source": "https://arxiv.org/html/2311.00936v1#bib.bib62",
+          "existingPaperId": null
+        }
+      ],
+      "reviewedSectionEvidence": [
+        {
+          "heading": "2 Task definition",
+          "sha256": "568ee218ac0144eff305552912f75a7e9a8b8304b4f57c2bcf4d6358544a5584",
+          "excerptCharacters": 1500
+        },
+        {
+          "heading": "3 Related Work",
+          "sha256": "ebab07ab7eeacf5eca6948298586a74dc283fe98b162f7a4ee56f36790bde987",
+          "excerptCharacters": 1500
+        },
+        {
+          "heading": "4.2 Environmental data",
+          "sha256": "daa690d9ebab35979564848f0239cc63600deef546c135fb6b4489029e70e0ea",
+          "excerptCharacters": 953
+        },
+        {
+          "heading": "6 Experiments",
+          "sha256": "2b47fc114b2e0433ecd05150e7f8f039e647e9c7725b4d6e338d253ed76772bc",
+          "excerptCharacters": 1500
+        },
+        {
+          "heading": "6.1 Experimental details",
+          "sha256": "2b47fc114b2e0433ecd05150e7f8f039e647e9c7725b4d6e338d253ed76772bc",
+          "excerptCharacters": 1500
+        },
+        {
+          "heading": "Appendix B Experiments",
+          "sha256": "0f7cbf78974bceff20ca5a3c322d1050c2b6175d4439d42f2be4b01c78e3ea83",
+          "excerptCharacters": 1500
+        }
+      ]
     }
   },
-  "updatedAt": "2026-12-06T22:53:57+00:00"
+  "updatedAt": "2026-12-06T23:29:29+00:00"
 }

@@ -22575,6 +22575,346 @@
           "label": "Code"
         }
       ]
+    },
+    "arxiv-2211.02556": {
+      "title": "Pangu-Weather: A 3D High-Resolution Model for Fast and Accurate Global Weather Forecast",
+      "arxiv": "2211.02556",
+      "arxivVersion": 1,
+      "year": 2022,
+      "venue": "arXiv",
+      "conferenceName": "arXiv",
+      "authors": [
+        "Kaifeng Bi",
+        "Lingxi Xie",
+        "Hengheng Zhang",
+        "Xin Chen",
+        "Xiaotao Gu",
+        "Qi Tian"
+      ],
+      "published": "2022-11-03T17:19:43Z",
+      "publicationDate": "2022-11",
+      "doi": "",
+      "abstract": "In this paper, we present Pangu-Weather, a deep learning based system for fast and accurate global weather forecast. For this purpose, we establish a data-driven environment by downloading $43$ years of hourly global weather data from the 5th generation of ECMWF reanalysis (ERA5) data and train a few deep neural networks with about $256$ million parameters in total. The spatial resolution of forecast is $0.25^\\circ\\times0.25^\\circ$, comparable to the ECMWF Integrated Forecast Systems (IFS). More importantly, for the first time, an AI-based method outperforms state-of-the-art numerical weather prediction (NWP) methods in terms of accuracy (latitude-weighted RMSE and ACC) of all factors (e.g., geopotential, specific humidity, wind speed, temperature, etc.) and in all time ranges (from one hour to one week). There are two key strategies to improve the prediction accuracy: (i) designing a 3D Earth Specific Transformer (3DEST) architecture that formulates the height (pressure level) information into cubic data, and (ii) applying a hierarchical temporal aggregation algorithm to alleviate cumulative forecast errors. In deterministic forecast, Pangu-Weather shows great advantages for short to medium-range forecast (i.e., forecast time ranges from one hour to one week). Pangu-Weather supports a wide range of downstream forecast scenarios, including extreme weather forecast (e.g., tropical cyclone tracking) and large-member ensemble forecast in real-time. Pangu-Weather not only ends the debate on whether AI-based methods can surpass conventional NWP methods, but also reveals novel directions for improving deep learning weather forecast systems.",
+      "abstractSource": "arXiv metadata (CC0)",
+      "metadataSource": "https://arxiv.org/abs/2211.02556",
+      "venueSource": "https://arxiv.org/abs/2211.02556",
+      "authorSource": "https://arxiv.org/abs/2211.02556",
+      "identityUrls": [
+        "https://arxiv.org/abs/2211.02556",
+        "https://arxiv.org/abs/2211.02556",
+        "https://www.alphaxiv.org/abs/2211.02556"
+      ],
+      "verifiedAt": "2026-12-06",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2211.02556",
+      "alphaXivVerifiedAt": "2026-12-06",
+      "officialPublicationDate": "2022-11-03"
+    },
+    "arxiv-2202.11214": {
+      "title": "FourCastNet: A Global Data-driven High-resolution Weather Model using Adaptive Fourier Neural Operators",
+      "arxiv": "2202.11214",
+      "arxivVersion": 1,
+      "year": 2022,
+      "venue": "arXiv",
+      "conferenceName": "arXiv",
+      "authors": [
+        "Jaideep Pathak",
+        "Shashank Subramanian",
+        "Peter Harrington",
+        "Sanjeev Raja",
+        "Ashesh Chattopadhyay",
+        "Morteza Mardani",
+        "Thorsten Kurth",
+        "David Hall",
+        "Zongyi Li",
+        "Kamyar Azizzadenesheli",
+        "Pedram Hassanzadeh",
+        "Karthik Kashinath",
+        "Animashree Anandkumar"
+      ],
+      "published": "2022-02-22T22:19:35Z",
+      "publicationDate": "2022-02",
+      "doi": "",
+      "abstract": "FourCastNet, short for Fourier Forecasting Neural Network, is a global data-driven weather forecasting model that provides accurate short to medium-range global predictions at $0.25^{\\circ}$ resolution. FourCastNet accurately forecasts high-resolution, fast-timescale variables such as the surface wind speed, precipitation, and atmospheric water vapor. It has important implications for planning wind energy resources, predicting extreme weather events such as tropical cyclones, extra-tropical cyclones, and atmospheric rivers. FourCastNet matches the forecasting accuracy of the ECMWF Integrated Forecasting System (IFS), a state-of-the-art Numerical Weather Prediction (NWP) model, at short lead times for large-scale variables, while outperforming IFS for variables with complex fine-scale structure, including precipitation. FourCastNet generates a week-long forecast in less than 2 seconds, orders of magnitude faster than IFS. The speed of FourCastNet enables the creation of rapid and inexpensive large-ensemble forecasts with thousands of ensemble-members for improving probabilistic forecasting. We discuss how data-driven deep learning models such as FourCastNet are a valuable addition to the meteorology toolkit to aid and augment NWP models.",
+      "abstractSource": "arXiv metadata (CC0)",
+      "metadataSource": "https://arxiv.org/abs/2202.11214",
+      "venueSource": "https://arxiv.org/abs/2202.11214",
+      "authorSource": "https://arxiv.org/abs/2202.11214",
+      "identityUrls": [
+        "https://arxiv.org/abs/2202.11214",
+        "https://arxiv.org/abs/2202.11214",
+        "https://www.alphaxiv.org/abs/2202.11214"
+      ],
+      "verifiedAt": "2026-12-06",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2202.11214",
+      "alphaXivVerifiedAt": "2026-12-06",
+      "officialPublicationDate": "2022-02-22"
+    },
+    "arxiv-2304.02948": {
+      "title": "FengWu: Pushing the Skillful Global Medium-range Weather Forecast beyond 10 Days Lead",
+      "arxiv": "2304.02948",
+      "arxivVersion": 1,
+      "year": 2023,
+      "venue": "arXiv",
+      "conferenceName": "arXiv",
+      "authors": [
+        "Kang Chen",
+        "Tao Han",
+        "Junchao Gong",
+        "Lei Bai",
+        "Fenghua Ling",
+        "Jing-Jia Luo",
+        "Xi Chen",
+        "Leiming Ma",
+        "Tianning Zhang",
+        "Rui Su",
+        "Yuanzheng Ci",
+        "Bin Li",
+        "Xiaokang Yang",
+        "Wanli Ouyang"
+      ],
+      "published": "2023-04-06T09:16:39Z",
+      "publicationDate": "2023-04",
+      "doi": "10.1038/s43247-025-02502-y",
+      "abstract": "We present FengWu, an advanced data-driven global medium-range weather forecast system based on Artificial Intelligence (AI). Different from existing data-driven weather forecast methods, FengWu solves the medium-range forecast problem from a multi-modal and multi-task perspective. Specifically, a deep learning architecture equipped with model-specific encoder-decoders and cross-modal fusion Transformer is elaborately designed, which is learned under the supervision of an uncertainty loss to balance the optimization of different predictors in a region-adaptive manner. Besides this, a replay buffer mechanism is introduced to improve medium-range forecast performance. With 39-year data training based on the ERA5 reanalysis, FengWu is able to accurately reproduce the atmospheric dynamics and predict the future land and atmosphere states at 37 vertical levels on a 0.25° latitude-longitude resolution. Hindcasts of 6-hourly weather in 2018 based on ERA5 demonstrate that FengWu performs better than GraphCast in predicting 80\\% of the 880 reported predictands, e.g., reducing the root mean square error (RMSE) of 10-day lead global z500 prediction from 733 to 651 $m^{2}/s^2$. In addition, the inference cost of each iteration is merely 600ms on NVIDIA Tesla A100 hardware. The results suggest that FengWu can significantly improve the forecast skill and extend the skillful global medium-range weather forecast out to 10.75 days lead (with ACC of z500 > 0.6) for the first time.",
+      "abstractSource": "arXiv metadata (CC0)",
+      "metadataSource": "https://arxiv.org/abs/2304.02948",
+      "venueSource": "https://arxiv.org/abs/2304.02948",
+      "authorSource": "https://arxiv.org/abs/2304.02948",
+      "identityUrls": [
+        "https://arxiv.org/abs/2304.02948",
+        "https://arxiv.org/abs/2304.02948",
+        "https://www.alphaxiv.org/abs/2304.02948"
+      ],
+      "verifiedAt": "2026-12-06",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2304.02948",
+      "alphaXivVerifiedAt": "2026-12-06",
+      "officialPublicationDate": "2023-04-06"
+    },
+    "arxiv-2306.12873": {
+      "title": "FuXi: A cascade machine learning forecasting system for 15-day global weather forecast",
+      "arxiv": "2306.12873",
+      "arxivVersion": 3,
+      "year": 2023,
+      "venue": "arXiv",
+      "conferenceName": "arXiv",
+      "authors": [
+        "Lei Chen",
+        "Xiaohui Zhong",
+        "Feng Zhang",
+        "Yuan Cheng",
+        "Yinghui Xu",
+        "Yuan Qi",
+        "Hao Li"
+      ],
+      "published": "2023-06-22T13:34:26Z",
+      "publicationDate": "2023-06",
+      "doi": "",
+      "abstract": "Over the past few years, due to the rapid development of machine learning (ML) models for weather forecasting, state-of-the-art ML models have shown superior performance compared to the European Centre for Medium-Range Weather Forecasts (ECMWF)'s high-resolution forecast (HRES) in 10-day forecasts at a spatial resolution of 0.25 degree. However, the challenge remains to perform comparably to the ECMWF ensemble mean (EM) in 15-day forecasts. Previous studies have demonstrated the importance of mitigating the accumulation of forecast errors for effective long-term forecasts. Despite numerous efforts to reduce accumulation errors, including autoregressive multi-time step loss, using a single model is found to be insufficient to achieve optimal performance in both short and long lead times. Therefore, we present FuXi, a cascaded ML weather forecasting system that provides 15-day global forecasts with a temporal resolution of 6 hours and a spatial resolution of 0.25 degree. FuXi is developed using 39 years of the ECMWF ERA5 reanalysis dataset. The performance evaluation, based on latitude-weighted root mean square error (RMSE) and anomaly correlation coefficient (ACC), demonstrates that FuXi has comparable forecast performance to ECMWF EM in 15-day forecasts, making FuXi the first ML-based weather forecasting system to accomplish this achievement.",
+      "abstractSource": "arXiv metadata (CC0)",
+      "metadataSource": "https://arxiv.org/abs/2306.12873",
+      "venueSource": "https://arxiv.org/abs/2306.12873",
+      "authorSource": "https://arxiv.org/abs/2306.12873",
+      "identityUrls": [
+        "https://arxiv.org/abs/2306.12873",
+        "https://arxiv.org/abs/2306.12873",
+        "https://www.alphaxiv.org/abs/2306.12873"
+      ],
+      "verifiedAt": "2026-12-06",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2306.12873",
+      "alphaXivVerifiedAt": "2026-12-06",
+      "officialPublicationDate": "2023-06-22"
+    },
+    "arxiv-2212.12794": {
+      "title": "GraphCast: Learning skillful medium-range global weather forecasting",
+      "arxiv": "2212.12794",
+      "arxivVersion": 2,
+      "year": 2022,
+      "venue": "arXiv",
+      "conferenceName": "arXiv",
+      "authors": [
+        "Remi Lam",
+        "Alvaro Sanchez-Gonzalez",
+        "Matthew Willson",
+        "Peter Wirnsberger",
+        "Meire Fortunato",
+        "Ferran Alet",
+        "Suman Ravuri",
+        "Timo Ewalds",
+        "Zach Eaton-Rosen",
+        "Weihua Hu",
+        "Alexander Merose",
+        "Stephan Hoyer",
+        "George Holland",
+        "Oriol Vinyals",
+        "Jacklynn Stott",
+        "Alexander Pritzel",
+        "Shakir Mohamed",
+        "Peter Battaglia"
+      ],
+      "published": "2022-12-24T18:15:39Z",
+      "publicationDate": "2022-12",
+      "doi": "",
+      "abstract": "Global medium-range weather forecasting is critical to decision-making across many social and economic domains. Traditional numerical weather prediction uses increased compute resources to improve forecast accuracy, but cannot directly use historical weather data to improve the underlying model. We introduce a machine learning-based method called \"GraphCast\", which can be trained directly from reanalysis data. It predicts hundreds of weather variables, over 10 days at 0.25 degree resolution globally, in under one minute. We show that GraphCast significantly outperforms the most accurate operational deterministic systems on 90% of 1380 verification targets, and its forecasts support better severe event prediction, including tropical cyclones, atmospheric rivers, and extreme temperatures. GraphCast is a key advance in accurate and efficient weather forecasting, and helps realize the promise of machine learning for modeling complex dynamical systems.",
+      "abstractSource": "arXiv metadata (CC0)",
+      "metadataSource": "https://arxiv.org/abs/2212.12794",
+      "venueSource": "https://arxiv.org/abs/2212.12794",
+      "authorSource": "https://arxiv.org/abs/2212.12794",
+      "identityUrls": [
+        "https://arxiv.org/abs/2212.12794",
+        "https://arxiv.org/abs/2212.12794",
+        "https://www.alphaxiv.org/abs/2212.12794"
+      ],
+      "verifiedAt": "2026-12-06",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2212.12794",
+      "alphaXivVerifiedAt": "2026-12-06",
+      "officialPublicationDate": "2022-12-24",
+      "projectLinkProvenance": [
+        {
+          "url": "https://github.com/deepmind/graphcast",
+          "status": 200,
+          "source": "https://arxiv.org/html/2212.12794v2",
+          "checkedAt": "2026-12-06T23:25:14+00:00"
+        }
+      ]
+    },
+    "arxiv-2301.02560": {
+      "title": "GeoDE: a Geographically Diverse Evaluation Dataset for Object Recognition",
+      "arxiv": "2301.02560",
+      "arxivVersion": 4,
+      "year": 2023,
+      "venue": "NeurIPS",
+      "conferenceName": "NeurIPS",
+      "authors": [
+        "Vikram V. Ramaswamy",
+        "Sing Yu Lin",
+        "Dora Zhao",
+        "Aaron Adcock",
+        "Laurens van der Maaten",
+        "Deepti Ghadiyaram",
+        "Olga Russakovsky"
+      ],
+      "published": "2023-01-05T18:21:50Z",
+      "publicationDate": "2023-12",
+      "doi": "10.52202/075280-2888",
+      "abstract": "Current dataset collection methods typically scrape large amounts of data from the web. While this technique is extremely scalable, data collected in this way tends to reinforce stereotypical biases, can contain personally identifiable information, and typically originates from Europe and North America. In this work, we rethink the dataset collection paradigm and introduce GeoDE, a geographically diverse dataset with 61,940 images from 40 classes and 6 world regions, with no personally identifiable information, collected by soliciting images from people around the world. We analyse GeoDE to understand differences in images collected in this manner compared to web-scraping. We demonstrate its use as both an evaluation and training dataset, allowing us to highlight and begin to mitigate the shortcomings in current models, despite GeoDE's relatively small size. We release the full dataset and code at https://geodiverse-data-collection.cs.princeton.edu",
+      "abstractSource": "arXiv metadata (CC0)",
+      "metadataSource": "https://arxiv.org/abs/2301.02560",
+      "venueSource": "https://proceedings.neurips.cc/paper_files/paper/2023/hash/d08b6801f24dda81199079a3371d77f9-Abstract-Datasets_and_Benchmarks.html",
+      "authorSource": "https://proceedings.neurips.cc/paper_files/paper/2023/hash/d08b6801f24dda81199079a3371d77f9-Abstract-Datasets_and_Benchmarks.html",
+      "identityUrls": [
+        "https://proceedings.neurips.cc/paper_files/paper/2023/hash/d08b6801f24dda81199079a3371d77f9-Abstract-Datasets_and_Benchmarks.html",
+        "https://arxiv.org/abs/2301.02560",
+        "https://www.alphaxiv.org/abs/2301.02560"
+      ],
+      "verifiedAt": "2026-12-06",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2301.02560",
+      "alphaXivVerifiedAt": "2026-12-06",
+      "conferenceTrack": "Datasets and Benchmarks",
+      "officialPublicationDate": "2023-12-15",
+      "pages": "66127-66137",
+      "authorVersionProvenance": {
+        "conferenceAuthors": [
+          "Vikram V. Ramaswamy",
+          "Sing Yu Lin",
+          "Dora Zhao",
+          "Aaron Adcock",
+          "Laurens van der Maaten",
+          "Deepti Ghadiyaram",
+          "Olga Russakovsky"
+        ],
+        "conferenceSource": "https://proceedings.neurips.cc/paper_files/paper/2023/hash/d08b6801f24dda81199079a3371d77f9-Abstract-Datasets_and_Benchmarks.html",
+        "arxivAuthors": [
+          "Vikram V. Ramaswamy",
+          "Sing Yu Lin",
+          "Dora Zhao",
+          "Aaron B. Adcock",
+          "Laurens van der Maaten",
+          "Deepti Ghadiyaram",
+          "Olga Russakovsky"
+        ],
+        "arxivSource": "http://arxiv.org/abs/2301.02560v4",
+        "note": "Official bibliography retained; source-version and orthographic differences remain explicit."
+      }
+    },
+    "arxiv-2311.00936": {
+      "title": "SatBird: a Dataset for Bird Species Distribution Modeling using Remote Sensing and Citizen Science Data",
+      "arxiv": "2311.00936",
+      "arxivVersion": 1,
+      "year": 2023,
+      "venue": "NeurIPS",
+      "conferenceName": "NeurIPS",
+      "authors": [
+        "Mélisande Teng",
+        "Amna Elmustafa",
+        "Benjamin Akera",
+        "Yoshua Bengio",
+        "Hager Radi",
+        "Hugo Larochelle",
+        "David Rolnick"
+      ],
+      "published": "2023-11-02T02:00:27Z",
+      "publicationDate": "2023-12",
+      "doi": "10.52202/075280-3317",
+      "abstract": "Biodiversity is declining at an unprecedented rate, impacting ecosystem services necessary to ensure food, water, and human health and well-being. Understanding the distribution of species and their habitats is crucial for conservation policy planning. However, traditional methods in ecology for species distribution models (SDMs) generally focus either on narrow sets of species or narrow geographical areas and there remain significant knowledge gaps about the distribution of species. A major reason for this is the limited availability of data traditionally used, due to the prohibitive amount of effort and expertise required for traditional field monitoring. The wide availability of remote sensing data and the growing adoption of citizen science tools to collect species observations data at low cost offer an opportunity for improving biodiversity monitoring and enabling the modelling of complex ecosystems. We introduce a novel task for mapping bird species to their habitats by predicting species encounter rates from satellite images, and present SatBird, a satellite dataset of locations in the USA with labels derived from presence-absence observation data from the citizen science database eBird, considering summer (breeding) and winter seasons. We also provide a dataset in Kenya representing low-data regimes. We additionally provide environmental data and species range maps for each location. We benchmark a set of baselines on our dataset, including SOTA models for remote sensing tasks. SatBird opens up possibilities for scalably modelling properties of ecosystems worldwide.",
+      "abstractSource": "arXiv metadata (CC0)",
+      "metadataSource": "https://arxiv.org/abs/2311.00936",
+      "venueSource": "https://proceedings.neurips.cc/paper_files/paper/2023/hash/ef7653bbc4655305efb89a32362e332a-Abstract-Datasets_and_Benchmarks.html",
+      "authorSource": "https://proceedings.neurips.cc/paper_files/paper/2023/hash/ef7653bbc4655305efb89a32362e332a-Abstract-Datasets_and_Benchmarks.html",
+      "identityUrls": [
+        "https://proceedings.neurips.cc/paper_files/paper/2023/hash/ef7653bbc4655305efb89a32362e332a-Abstract-Datasets_and_Benchmarks.html",
+        "https://arxiv.org/abs/2311.00936",
+        "https://www.alphaxiv.org/abs/2311.00936"
+      ],
+      "verifiedAt": "2026-12-06",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2311.00936",
+      "alphaXivVerifiedAt": "2026-12-06",
+      "conferenceTrack": "Datasets and Benchmarks",
+      "officialPublicationDate": "2023-12-15",
+      "pages": "75925-75950",
+      "aliases": [
+        "SatBird: Bird Species Distribution Modeling with Remote Sensing and Citizen Science Data"
+      ],
+      "identityAliasReview": {
+        "decision": "verified-title-alias",
+        "officialTitle": "SatBird: a Dataset for Bird Species Distribution Modeling using Remote Sensing and Citizen Science Data",
+        "arxivTitle": "SatBird: Bird Species Distribution Modeling with Remote Sensing and Citizen Science Data",
+        "basis": "Same ordered author identity, dataset/task and setup across official NeurIPS proceedings and arXiv. Official Hager Radi string is expanded as Hager Radi Abdelwahed on arXiv; both source versions retained. SatBird title wording revised.",
+        "sources": [
+          "https://proceedings.neurips.cc/paper_files/paper/2023/hash/ef7653bbc4655305efb89a32362e332a-Abstract-Datasets_and_Benchmarks.html",
+          "http://arxiv.org/abs/2311.00936v1"
+        ]
+      },
+      "authorVersionProvenance": {
+        "conferenceAuthors": [
+          "Mélisande Teng",
+          "Amna Elmustafa",
+          "Benjamin Akera",
+          "Yoshua Bengio",
+          "Hager Radi",
+          "Hugo Larochelle",
+          "David Rolnick"
+        ],
+        "conferenceSource": "https://proceedings.neurips.cc/paper_files/paper/2023/hash/ef7653bbc4655305efb89a32362e332a-Abstract-Datasets_and_Benchmarks.html",
+        "arxivAuthors": [
+          "Mélisande Teng",
+          "Amna Elmustafa",
+          "Benjamin Akera",
+          "Yoshua Bengio",
+          "Hager Radi Abdelwahed",
+          "Hugo Larochelle",
+          "David Rolnick"
+        ],
+        "arxivSource": "http://arxiv.org/abs/2311.00936v1",
+        "note": "Official bibliography retained; source-version and orthographic differences remain explicit."
+      },
+      "projectLinkProvenance": [
+        {
+          "url": "https://github.com/RolnickLab/SatBird",
+          "status": 200,
+          "source": "https://arxiv.org/html/2311.00936v1",
+          "checkedAt": "2026-12-06T23:25:35+00:00"
+        }
+      ]
     }
   }
 }

@@ -91,3 +91,15 @@
 ## Spatiotemporal Socioeconomic Inference
 
 - Time Series of Satellite Imagery Improve Deep Learning Estimates of Neighborhood-Level Poverty in Africa. IJCAI'2023. [[Paper](https://ijcai.org/proceedings/2023/684) | [Code](https://github.com/AIandGlobalDevelopmentLab/temporal-eo-wealth)]
+
+## Global Data-Driven Weather Forecasting
+
+- FourCastNet: A Global Data-driven High-resolution Weather Model using Adaptive Fourier Neural Operators. arXiv'2022. [[Paper](https://www.alphaxiv.org/abs/2202.11214)]
+- Pangu-Weather: A 3D High-Resolution Model for Fast and Accurate Global Weather Forecast. arXiv'2022. [[Paper](https://www.alphaxiv.org/abs/2211.02556)]
+- GraphCast: Learning skillful medium-range global weather forecasting. arXiv'2022. [[Paper](https://www.alphaxiv.org/abs/2212.12794) | [Code](https://github.com/deepmind/graphcast)]
+- FengWu: Pushing the Skillful Global Medium-range Weather Forecast beyond 10 Days Lead. arXiv'2023. [[Paper](https://www.alphaxiv.org/abs/2304.02948)]
+- FuXi: A cascade machine learning forecasting system for 15-day global weather forecast. arXiv'2023. [[Paper](https://www.alphaxiv.org/abs/2306.12873)]
+
+## Biodiversity and Species Distribution Modeling
+
+- SatBird: a Dataset for Bird Species Distribution Modeling using Remote Sensing and Citizen Science Data. NeurIPS'2023. [[Paper](https://www.alphaxiv.org/abs/2311.00936) | [Code](https://github.com/RolnickLab/SatBird)]

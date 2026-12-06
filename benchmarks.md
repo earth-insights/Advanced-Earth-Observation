@@ -62,6 +62,7 @@ Related model-specific evaluations are also listed under [vision-language models
 
 ## Geographic Knowledge and Bias Evaluation
 
+- GeoDE: a Geographically Diverse Evaluation Dataset for Object Recognition. NeurIPS'2023. [[Paper](https://www.alphaxiv.org/abs/2301.02560)]
 - Inspecting the Geographical Representativeness of Images from Text-to-Image Models. ICCV'2023. [[Paper](https://www.alphaxiv.org/abs/2305.11080)]
 - Geographical Erasure in Language Generation. Findings of EMNLP'2023. [[Paper](https://www.alphaxiv.org/abs/2310.14777)]
 - DIG In: Evaluating Disparities in Image Generations with Indicators for Geographic Diversity. ICLR'2024. [[Paper](https://www.alphaxiv.org/abs/2308.06198) | [Code](https://github.com/facebookresearch/DIG-In)]

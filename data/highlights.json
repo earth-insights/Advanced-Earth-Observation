@@ -1,43 +1,54 @@
 {
   "updatedAt": "2026-12-06",
-  "batch": "conference-backfill-label-efficient-and-environmental-inference",
+  "batch": "citation-frontier-global-weather-geographic-diversity-and-biodiversity",
   "addedPaperIds": [
-    "paper-7f9b39349418ef",
-    "paper-fb338ca0d5e76f",
-    "paper-af29143cdc21fa",
-    "paper-1e79dfd5cf0e16"
+    "arxiv-2211.02556",
+    "arxiv-2202.11214",
+    "arxiv-2304.02948",
+    "arxiv-2306.12873",
+    "arxiv-2212.12794",
+    "arxiv-2301.02560",
+    "arxiv-2311.00936"
   ],
   "papers": [
     {
-      "id": "paper-7f9b39349418ef",
-      "label": "Label-efficient UAV video",
+      "id": "arxiv-2311.00936",
+      "label": "Satellite representations for biodiversity",
       "reason": {
-        "en": "Collaborative RGB–thermal supervision and prototype memory learn from sparsely labeled video.",
-        "zh": "结合 RGB–thermal 协作监督与 prototype memory，利用稀疏标注视频。"
+        "en": "Bird encounter-rate prediction connects satellite imagery, environmental context and citizen science.",
+        "zh": "以鸟类 encounter rates 连接卫星影像、环境信息与 citizen science。"
       }
     },
     {
-      "id": "paper-fb338ca0d5e76f",
-      "label": "Metadata-conditioned water quality",
+      "id": "arxiv-2301.02560",
+      "label": "Geographic diversity in visual evaluation",
       "reason": {
-        "en": "A compressed hypernetwork generates lake-specific predictors from metadata and task embeddings.",
-        "zh": "通过压缩 hypernetwork，将湖泊 metadata 与 task embedding 转成专属预测器。"
+        "en": "Region-balanced collection tests the geographic reach of image representations.",
+        "zh": "通过地区均衡采集，检验视觉表示的地理覆盖与差异。"
       }
     },
     {
-      "id": "paper-af29143cdc21fa",
-      "label": "Sparse-observation height reconstruction",
+      "id": "arxiv-2212.12794",
+      "label": "Weather dynamics on a multiscale graph",
       "reason": {
-        "en": "Confidence-guided recurrence and closed-form correction connect imagery with sparse height measurements.",
-        "zh": "以 confidence 引导迭代和闭式纠正，连接影像与稀疏高度观测。"
+        "en": "Graph message passing models global atmospheric evolution at medium-range lead times.",
+        "zh": "以 multiscale graph message passing 学习全球大气的中期演化。"
       }
     },
     {
-      "id": "paper-1e79dfd5cf0e16",
-      "label": "Temporal socioeconomic inference",
+      "id": "arxiv-2202.11214",
+      "label": "Global weather with neural operators",
       "reason": {
-        "en": "Image sequences improve historical asset-wealth estimation across area, country and time splits.",
-        "zh": "利用影像序列改善历史资产财富估计，并分别检验地区、国家与时间泛化。"
+        "en": "Adaptive Fourier operators connect high-resolution forecasts with fast ensemble generation.",
+        "zh": "以 adaptive Fourier operators 连接高分辨率预报和快速 ensemble 生成。"
+      }
+    },
+    {
+      "id": "arxiv-2306.12873",
+      "label": "Cascaded long-lead forecasting",
+      "reason": {
+        "en": "Lead-range-specific models reduce the burden of one model across a fifteen-day rollout.",
+        "zh": "以不同 lead range 的专用模型完成15天 rollout。"
       }
     }
   ]
