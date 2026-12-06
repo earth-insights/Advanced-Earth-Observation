@@ -48,3 +48,12 @@
 ## Hyperspectral Environmental Detection
 
 - MethaneMapper: Spectral Absorption Aware Hyperspectral Transformer for Methane Detection. CVPR'2023. [[Paper](https://www.alphaxiv.org/abs/2304.02767)]
+
+## Multiview and Semi-Supervised Aerial Detection
+
+- Multiview Aerial Visual RECognition (MAVREC): Can Multi-view Improve Aerial Visual Perception?. CVPR'2024. [[Paper](https://www.alphaxiv.org/abs/2312.04548)]
+
+## Context-Aware Detection Backbones
+
+- Large Selective Kernel Network for Remote Sensing Object Detection. ICCV'2023. [[Paper](https://www.alphaxiv.org/abs/2303.09030)]
+- Poly Kernel Inception Network for Remote Sensing Detection. CVPR'2024. [[Paper](https://www.alphaxiv.org/abs/2403.06258)]

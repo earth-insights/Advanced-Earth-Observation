@@ -14,3 +14,7 @@
 ## Vegetation Dynamics Forecasting
 
 - Multi-modal Learning for Geospatial Vegetation Forecasting. CVPR'2024. [[Paper](https://www.alphaxiv.org/abs/2303.16198)]
+
+## Multimodal Crop Yield Forecasting
+
+- MMST-ViT: Climate Change-aware Crop Yield Prediction via Multi-Modal Spatial-Temporal Vision Transformer. ICCV'2023. [[Paper](https://www.alphaxiv.org/abs/2309.09067)]

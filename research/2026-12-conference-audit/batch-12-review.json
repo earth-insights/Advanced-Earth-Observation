@@ -157,7 +157,37 @@
     "bytes": 0
   },
   "independentMainPapers": 5,
-  "temporaryFulltextCleanup": "pending public validation",
+  "temporaryFulltextCleanup": {
+    "checkedAt": "2026-12-06T20:31:59+00:00",
+    "files": 22,
+    "bytes": 28578034,
+    "mainPdfs": 5,
+    "scope": "Only exact temporary files for five official main papers, extracted text, task previews and duplicate staged method figures; published guide JSON and webp assets retained.",
+    "removed": [
+      "unmatched-fulltext\\candidate-0f2bed39fd4c580d\\main.pdf",
+      "unmatched-fulltext\\candidate-0f2bed39fd4c580d\\main-text.txt",
+      "unmatched-fulltext\\candidate-0f2bed39fd4c580d\\preview-page-4.png",
+      "unmatched-fulltext\\candidate-0f2bed39fd4c580d\\method.webp",
+      "unmatched-fulltext\\candidate-348195845b1b678b\\main.pdf",
+      "unmatched-fulltext\\candidate-348195845b1b678b\\main-text.txt",
+      "unmatched-fulltext\\candidate-348195845b1b678b\\preview-page-3.png",
+      "unmatched-fulltext\\candidate-348195845b1b678b\\method.webp",
+      "unmatched-fulltext\\candidate-fc48f6ab066b359b\\main.pdf",
+      "unmatched-fulltext\\candidate-fc48f6ab066b359b\\main-text.txt",
+      "unmatched-fulltext\\candidate-fc48f6ab066b359b\\preview-page-3.png",
+      "unmatched-fulltext\\candidate-fc48f6ab066b359b\\method.webp",
+      "unmatched-fulltext\\candidate-248010cb27a7e20c\\main.pdf",
+      "unmatched-fulltext\\candidate-248010cb27a7e20c\\main-text.txt",
+      "unmatched-fulltext\\candidate-248010cb27a7e20c\\preview-page-4.png",
+      "unmatched-fulltext\\candidate-248010cb27a7e20c\\method.webp",
+      "unmatched-fulltext\\candidate-2b6bd2281a3af143\\main.pdf",
+      "unmatched-fulltext\\candidate-2b6bd2281a3af143\\main-text.txt",
+      "unmatched-fulltext\\candidate-2b6bd2281a3af143\\preview-page-4.png",
+      "unmatched-fulltext\\candidate-2b6bd2281a3af143\\method.webp",
+      "batch12-contact.png",
+      "batch12-figure-crops.png"
+    ]
+  },
   "explicitBibliographyEdges": 50,
   "validation": {
     "testsPassed": 50,
@@ -169,5 +199,45 @@
     },
     "diffCheck": "passed",
     "localBrowserQa": "SkySense-VITA EN and ZH complete bodies and toggle inspected; no horizontal overflow. New absolute-URL method images await deployment; all five extracted method crops inspected separately."
+  },
+  "publicationVerification": {
+    "checkedAt": "2026-12-06T20:30:04.860444+00:00",
+    "sha": "1559127ec8a9522185cd7241766c1871d3474552",
+    "papers": 656,
+    "alphaXivGuides": 624,
+    "newGuidesVerified": 5,
+    "publicCatalogMatchesLocal": true,
+    "responseCacheFiles": 0,
+    "pagesRun": 47697826705,
+    "pagesConclusion": "success",
+    "exactShaVerified": true,
+    "methodFigures": [
+      {
+        "paperId": "paper-0f2bed39fd4c58",
+        "assetSha256": "99c45405a05c52a10bbe94ddcb806b831d8055504f9bae91f7e75dc012f31ec1",
+        "publicAssetMatchesLocal": true
+      },
+      {
+        "paperId": "paper-348195845b1b67",
+        "assetSha256": "1fe52aec01fc1d2fd5aabf56404c8be650122f1f5c064300bc98f94cf6630430",
+        "publicAssetMatchesLocal": true
+      },
+      {
+        "paperId": "paper-fc48f6ab066b35",
+        "assetSha256": "ca9e79b4f8e2bb08720ae9f86b4b995968964675990b49b8a5a36c8eff4bc605",
+        "publicAssetMatchesLocal": true
+      },
+      {
+        "paperId": "paper-248010cb27a7e2",
+        "assetSha256": "49eb9736e0fa6c49b650869e61c810795939659ac74b7bdcf7bd57399680a0c1",
+        "publicAssetMatchesLocal": true
+      },
+      {
+        "paperId": "paper-2b6bd2281a3af1",
+        "assetSha256": "f1f9e6945c9db58008245f35046556d8e32c12272ef197586e24db921e7ef337",
+        "publicAssetMatchesLocal": true
+      }
+    ],
+    "publicBrowserQa": "SkySense-VITA Chinese and English toggle, complete source body, loaded uncropped method figure and absence of horizontal overflow inspected. MaRS loaded method figure, Chinese body, source attribution and table/prose distinction inspected."
   }
 }

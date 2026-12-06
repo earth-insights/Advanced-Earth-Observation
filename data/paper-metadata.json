@@ -19139,6 +19139,866 @@
         "https://openaccess.thecvf.com/content/CVPR2022/html/Yang_Sparse_and_Complete_Latent_Organization_for_Geospatial_Semantic_Segmentation_CVPR_2022_paper.html"
       ],
       "verifiedAt": "2026-12-06"
+    },
+    "arxiv-2112.09081": {
+      "title": "CrossLoc: Scalable Aerial Localization Assisted by Multimodal Synthetic Data",
+      "arxiv": "2112.09081",
+      "arxivVersion": 5,
+      "year": 2022,
+      "venue": "CVPR",
+      "conferenceName": "CVPR",
+      "authors": [
+        "Qi Yan",
+        "Jianhao Zheng",
+        "Simon Reding",
+        "Shanci Li",
+        "Iordan Doytchinov"
+      ],
+      "published": "2021-12-16T18:05:48Z",
+      "publicationDate": "2022",
+      "doi": "",
+      "abstract": "We present a visual localization system that learns to estimate camera poses in the real world with the help of synthetic data. Despite significant progress in recent years, most learning-based approaches to visual localization target at a single domain and require a dense database of geo-tagged images to function well. To mitigate the data scarcity issue and improve the scalability of the neural localization models, we introduce TOPO-DataGen, a versatile synthetic data generation tool that traverses smoothly between the real and virtual world, hinged on the geographic camera viewpoint. New large-scale sim-to-real benchmark datasets are proposed to showcase and evaluate the utility of the said synthetic data. Our experiments reveal that synthetic data generically enhances the neural network performance on real data. Furthermore, we introduce CrossLoc, a cross-modal visual representation learning approach to pose estimation that makes full use of the scene coordinate ground truth via self-supervision. Without any extra data, CrossLoc significantly outperforms the state-of-the-art methods and achieves substantially higher real-data sample efficiency. Our code and datasets are all available at https://crossloc.github.io/.",
+      "abstractSource": "arXiv metadata (CC0)",
+      "metadataSource": "https://arxiv.org/abs/2112.09081",
+      "venueSource": "https://openaccess.thecvf.com/content/CVPR2022/html/Yan_CrossLoc_Scalable_Aerial_Localization_Assisted_by_Multimodal_Synthetic_Data_CVPR_2022_paper.html",
+      "authorSource": "https://openaccess.thecvf.com/content/CVPR2022/html/Yan_CrossLoc_Scalable_Aerial_Localization_Assisted_by_Multimodal_Synthetic_Data_CVPR_2022_paper.html",
+      "identityUrls": [
+        "https://openaccess.thecvf.com/content/CVPR2022/html/Yan_CrossLoc_Scalable_Aerial_Localization_Assisted_by_Multimodal_Synthetic_Data_CVPR_2022_paper.html",
+        "https://arxiv.org/abs/2112.09081",
+        "https://www.alphaxiv.org/abs/2112.09081"
+      ],
+      "verifiedAt": "2026-12-06",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2112.09081",
+      "alphaXivVerifiedAt": "2026-12-06",
+      "officialAuthorStrings": [
+        "Yan, Qi",
+        "Zheng, Jianhao",
+        "Reding, Simon",
+        "Li, Shanci",
+        "Doytchinov, Iordan"
+      ]
+    },
+    "arxiv-2304.00844": {
+      "title": "Spectral Enhanced Rectangle Transformer for Hyperspectral Image Denoising",
+      "arxiv": "2304.00844",
+      "arxivVersion": 1,
+      "year": 2023,
+      "venue": "CVPR",
+      "conferenceName": "CVPR",
+      "authors": [
+        "Miaoyu Li",
+        "Ji Liu",
+        "Ying Fu",
+        "Yulun Zhang",
+        "Dejing Dou"
+      ],
+      "published": "2023-04-03T09:42:13Z",
+      "publicationDate": "2023",
+      "doi": "",
+      "abstract": "Denoising is a crucial step for hyperspectral image (HSI) applications. Though witnessing the great power of deep learning, existing HSI denoising methods suffer from limitations in capturing the non-local self-similarity. Transformers have shown potential in capturing long-range dependencies, but few attempts have been made with specifically designed Transformer to model the spatial and spectral correlation in HSIs. In this paper, we address these issues by proposing a spectral enhanced rectangle Transformer, driving it to explore the non-local spatial similarity and global spectral low-rank property of HSIs. For the former, we exploit the rectangle self-attention horizontally and vertically to capture the non-local similarity in the spatial domain. For the latter, we design a spectral enhancement module that is capable of extracting global underlying low-rank property of spatial-spectral cubes to suppress noise, while enabling the interactions among non-overlapping spatial rectangles. Extensive experiments have been conducted on both synthetic noisy HSIs and real noisy HSIs, showing the effectiveness of our proposed method in terms of both objective metric and subjective visual quality. The code is available at https://github.com/MyuLi/SERT.",
+      "abstractSource": "arXiv metadata (CC0)",
+      "metadataSource": "https://arxiv.org/abs/2304.00844",
+      "venueSource": "https://openaccess.thecvf.com/content/CVPR2023/html/Li_Spectral_Enhanced_Rectangle_Transformer_for_Hyperspectral_Image_Denoising_CVPR_2023_paper.html",
+      "authorSource": "https://openaccess.thecvf.com/content/CVPR2023/html/Li_Spectral_Enhanced_Rectangle_Transformer_for_Hyperspectral_Image_Denoising_CVPR_2023_paper.html",
+      "identityUrls": [
+        "https://openaccess.thecvf.com/content/CVPR2023/html/Li_Spectral_Enhanced_Rectangle_Transformer_for_Hyperspectral_Image_Denoising_CVPR_2023_paper.html",
+        "https://arxiv.org/abs/2304.00844",
+        "https://www.alphaxiv.org/abs/2304.00844"
+      ],
+      "verifiedAt": "2026-12-06",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2304.00844",
+      "alphaXivVerifiedAt": "2026-12-06",
+      "officialAuthorStrings": [
+        "Li, Miaoyu",
+        "Liu, Ji",
+        "Fu, Ying",
+        "Zhang, Yulun",
+        "Dou, Dejing"
+      ]
+    },
+    "arxiv-2312.12470": {
+      "title": "Rotated Multi-Scale Interaction Network for Referring Remote Sensing Image Segmentation",
+      "arxiv": "2312.12470",
+      "arxivVersion": 3,
+      "year": 2024,
+      "venue": "CVPR",
+      "conferenceName": "CVPR",
+      "authors": [
+        "Sihan Liu",
+        "Yiwei Ma",
+        "Xiaoqing Zhang",
+        "Haowei Wang",
+        "Jiayi Ji",
+        "Xiaoshuai Sun",
+        "Rongrong Ji"
+      ],
+      "published": "2023-12-19T08:14:14Z",
+      "publicationDate": "2024",
+      "doi": "",
+      "abstract": "Referring Remote Sensing Image Segmentation (RRSIS) is a new challenge that combines computer vision and natural language processing, delineating specific regions in aerial images as described by textual queries. Traditional Referring Image Segmentation (RIS) approaches have been impeded by the complex spatial scales and orientations found in aerial imagery, leading to suboptimal segmentation results. To address these challenges, we introduce the Rotated Multi-Scale Interaction Network (RMSIN), an innovative approach designed for the unique demands of RRSIS. RMSIN incorporates an Intra-scale Interaction Module (IIM) to effectively address the fine-grained detail required at multiple scales and a Cross-scale Interaction Module (CIM) for integrating these details coherently across the network. Furthermore, RMSIN employs an Adaptive Rotated Convolution (ARC) to account for the diverse orientations of objects, a novel contribution that significantly enhances segmentation accuracy. To assess the efficacy of RMSIN, we have curated an expansive dataset comprising 17,402 image-caption-mask triplets, which is unparalleled in terms of scale and variety. This dataset not only presents the model with a wide range of spatial and rotational scenarios but also establishes a stringent benchmark for the RRSIS task, ensuring a rigorous evaluation of performance. Our experimental evaluations demonstrate the exceptional performance of RMSIN, surpassing existing state-of-the-art models by a significant margin. All datasets and code are made available at https://github.com/Lsan2401/RMSIN.",
+      "abstractSource": "arXiv metadata (CC0)",
+      "metadataSource": "https://arxiv.org/abs/2312.12470",
+      "venueSource": "https://openaccess.thecvf.com/content/CVPR2024/html/Liu_Rotated_Multi-Scale_Interaction_Network_for_Referring_Remote_Sensing_Image_Segmentation_CVPR_2024_paper.html",
+      "authorSource": "https://openaccess.thecvf.com/content/CVPR2024/html/Liu_Rotated_Multi-Scale_Interaction_Network_for_Referring_Remote_Sensing_Image_Segmentation_CVPR_2024_paper.html",
+      "identityUrls": [
+        "https://openaccess.thecvf.com/content/CVPR2024/html/Liu_Rotated_Multi-Scale_Interaction_Network_for_Referring_Remote_Sensing_Image_Segmentation_CVPR_2024_paper.html",
+        "https://arxiv.org/abs/2312.12470",
+        "https://www.alphaxiv.org/abs/2312.12470"
+      ],
+      "verifiedAt": "2026-12-06",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2312.12470",
+      "alphaXivVerifiedAt": "2026-12-06",
+      "officialAuthorStrings": [
+        "Liu, Sihan",
+        "Ma, Yiwei",
+        "Zhang, Xiaoqing",
+        "Wang, Haowei",
+        "Ji, Jiayi",
+        "Sun, Xiaoshuai",
+        "Ji, Rongrong"
+      ]
+    },
+    "arxiv-2312.04548": {
+      "title": "Multiview Aerial Visual RECognition (MAVREC): Can Multi-view Improve Aerial Visual Perception?",
+      "arxiv": "2312.04548",
+      "arxivVersion": 1,
+      "year": 2024,
+      "venue": "CVPR",
+      "conferenceName": "CVPR",
+      "authors": [
+        "Aritra Dutta",
+        "Srijan Das",
+        "Jacob Nielsen",
+        "Rajatsubhra Chakraborty",
+        "Mubarak Shah"
+      ],
+      "published": "2023-12-07T18:59:14Z",
+      "publicationDate": "2024",
+      "doi": "",
+      "abstract": "Despite the commercial abundance of UAVs, aerial data acquisition remains challenging, and the existing Asia and North America-centric open-source UAV datasets are small-scale or low-resolution and lack diversity in scene contextuality. Additionally, the color content of the scenes, solar-zenith angle, and population density of different geographies influence the data diversity. These two factors conjointly render suboptimal aerial-visual perception of the deep neural network (DNN) models trained primarily on the ground-view data, including the open-world foundational models. To pave the way for a transformative era of aerial detection, we present Multiview Aerial Visual RECognition or MAVREC, a video dataset where we record synchronized scenes from different perspectives -- ground camera and drone-mounted camera. MAVREC consists of around 2.5 hours of industry-standard 2.7K resolution video sequences, more than 0.5 million frames, and 1.1 million annotated bounding boxes. This makes MAVREC the largest ground and aerial-view dataset, and the fourth largest among all drone-based datasets across all modalities and tasks. Through our extensive benchmarking on MAVREC, we recognize that augmenting object detectors with ground-view images from the corresponding geographical location is a superior pre-training strategy for aerial detection. Building on this strategy, we benchmark MAVREC with a curriculum-based semi-supervised object detection approach that leverages labeled (ground and aerial) and unlabeled (only aerial) images to enhance the aerial detection. We publicly release the MAVREC dataset: https://mavrec.github.io.",
+      "abstractSource": "arXiv metadata (CC0)",
+      "metadataSource": "https://arxiv.org/abs/2312.04548",
+      "venueSource": "https://openaccess.thecvf.com/content/CVPR2024/html/Dutta_Multiview_Aerial_Visual_RECognition_MAVREC_Can_Multi-view_Improve_Aerial_Visual_CVPR_2024_paper.html",
+      "authorSource": "https://openaccess.thecvf.com/content/CVPR2024/html/Dutta_Multiview_Aerial_Visual_RECognition_MAVREC_Can_Multi-view_Improve_Aerial_Visual_CVPR_2024_paper.html",
+      "identityUrls": [
+        "https://openaccess.thecvf.com/content/CVPR2024/html/Dutta_Multiview_Aerial_Visual_RECognition_MAVREC_Can_Multi-view_Improve_Aerial_Visual_CVPR_2024_paper.html",
+        "https://arxiv.org/abs/2312.04548",
+        "https://www.alphaxiv.org/abs/2312.04548"
+      ],
+      "verifiedAt": "2026-12-06",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2312.04548",
+      "alphaXivVerifiedAt": "2026-12-06",
+      "officialAuthorStrings": [
+        "Dutta, Aritra",
+        "Das, Srijan",
+        "Nielsen, Jacob",
+        "Chakraborty, Rajatsubhra",
+        "Shah, Mubarak"
+      ]
+    },
+    "arxiv-2403.06258": {
+      "title": "Poly Kernel Inception Network for Remote Sensing Detection",
+      "arxiv": "2403.06258",
+      "arxivVersion": 2,
+      "year": 2024,
+      "venue": "CVPR",
+      "conferenceName": "CVPR",
+      "authors": [
+        "Xinhao Cai",
+        "Qiuxia Lai",
+        "Yuwei Wang",
+        "Wenguan Wang",
+        "Zeren Sun",
+        "Yazhou Yao"
+      ],
+      "published": "2024-03-10T16:56:44Z",
+      "publicationDate": "2024",
+      "doi": "",
+      "abstract": "Object detection in remote sensing images (RSIs) often suffers from several increasing challenges, including the large variation in object scales and the diverse-ranging context. Prior methods tried to address these challenges by expanding the spatial receptive field of the backbone, either through large-kernel convolution or dilated convolution. However, the former typically introduces considerable background noise, while the latter risks generating overly sparse feature representations. In this paper, we introduce the Poly Kernel Inception Network (PKINet) to handle the above challenges. PKINet employs multi-scale convolution kernels without dilation to extract object features of varying scales and capture local context. In addition, a Context Anchor Attention (CAA) module is introduced in parallel to capture long-range contextual information. These two components work jointly to advance the performance of PKINet on four challenging remote sensing detection benchmarks, namely DOTA-v1.0, DOTA-v1.5, HRSC2016, and DIOR-R.",
+      "abstractSource": "arXiv metadata (CC0)",
+      "metadataSource": "https://arxiv.org/abs/2403.06258",
+      "venueSource": "https://openaccess.thecvf.com/content/CVPR2024/html/Cai_Poly_Kernel_Inception_Network_for_Remote_Sensing_Detection_CVPR_2024_paper.html",
+      "authorSource": "https://openaccess.thecvf.com/content/CVPR2024/html/Cai_Poly_Kernel_Inception_Network_for_Remote_Sensing_Detection_CVPR_2024_paper.html",
+      "identityUrls": [
+        "https://openaccess.thecvf.com/content/CVPR2024/html/Cai_Poly_Kernel_Inception_Network_for_Remote_Sensing_Detection_CVPR_2024_paper.html",
+        "https://arxiv.org/abs/2403.06258",
+        "https://www.alphaxiv.org/abs/2403.06258"
+      ],
+      "verifiedAt": "2026-12-06",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2403.06258",
+      "alphaXivVerifiedAt": "2026-12-06",
+      "officialAuthorStrings": [
+        "Cai, Xinhao",
+        "Lai, Qiuxia",
+        "Wang, Yuwei",
+        "Wang, Wenguan",
+        "Sun, Zeren",
+        "Yao, Yazhou"
+      ]
+    },
+    "arxiv-2303.09030": {
+      "title": "Large Selective Kernel Network for Remote Sensing Object Detection",
+      "arxiv": "2303.09030",
+      "arxivVersion": 2,
+      "year": 2023,
+      "venue": "ICCV",
+      "conferenceName": "ICCV",
+      "authors": [
+        "Yuxuan Li",
+        "Qibin Hou",
+        "Zhaohui Zheng",
+        "Ming-Ming Cheng",
+        "Jian Yang",
+        "Xiang Li"
+      ],
+      "published": "2023-03-16T02:00:37Z",
+      "publicationDate": "2023",
+      "doi": "",
+      "abstract": "Recent research on remote sensing object detection has largely focused on improving the representation of oriented bounding boxes but has overlooked the unique prior knowledge presented in remote sensing scenarios. Such prior knowledge can be useful because tiny remote sensing objects may be mistakenly detected without referencing a sufficiently long-range context, and the long-range context required by different types of objects can vary. In this paper, we take these priors into account and propose the Large Selective Kernel Network (LSKNet). LSKNet can dynamically adjust its large spatial receptive field to better model the ranging context of various objects in remote sensing scenarios. To the best of our knowledge, this is the first time that large and selective kernel mechanisms have been explored in the field of remote sensing object detection. Without bells and whistles, LSKNet sets new state-of-the-art scores on standard benchmarks, i.e., HRSC2016 (98.46\\% mAP), DOTA-v1.0 (81.85\\% mAP) and FAIR1M-v1.0 (47.87\\% mAP). Based on a similar technique, we rank 2nd place in 2022 the Greater Bay Area International Algorithm Competition. Code is available at https://github.com/zcablii/Large-Selective-Kernel-Network.",
+      "abstractSource": "arXiv metadata (CC0)",
+      "metadataSource": "https://arxiv.org/abs/2303.09030",
+      "venueSource": "https://openaccess.thecvf.com/content/ICCV2023/html/Li_Large_Selective_Kernel_Network_for_Remote_Sensing_Object_Detection_ICCV_2023_paper.html",
+      "authorSource": "https://openaccess.thecvf.com/content/ICCV2023/html/Li_Large_Selective_Kernel_Network_for_Remote_Sensing_Object_Detection_ICCV_2023_paper.html",
+      "identityUrls": [
+        "https://openaccess.thecvf.com/content/ICCV2023/html/Li_Large_Selective_Kernel_Network_for_Remote_Sensing_Object_Detection_ICCV_2023_paper.html",
+        "https://arxiv.org/abs/2303.09030",
+        "https://www.alphaxiv.org/abs/2303.09030"
+      ],
+      "verifiedAt": "2026-12-06",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2303.09030",
+      "alphaXivVerifiedAt": "2026-12-06",
+      "officialAuthorStrings": [
+        "Li, Yuxuan",
+        "Hou, Qibin",
+        "Zheng, Zhaohui",
+        "Cheng, Ming-Ming",
+        "Yang, Jian",
+        "Li, Xiang"
+      ]
+    },
+    "arxiv-2309.09067": {
+      "title": "MMST-ViT: Climate Change-aware Crop Yield Prediction via Multi-Modal Spatial-Temporal Vision Transformer",
+      "arxiv": "2309.09067",
+      "arxivVersion": 2,
+      "year": 2023,
+      "venue": "ICCV",
+      "conferenceName": "ICCV",
+      "authors": [
+        "Fudong Lin",
+        "Summer Crawford",
+        "Kaleb Guillot",
+        "Yihe Zhang",
+        "Yan Chen",
+        "Xu Yuan",
+        "Li Chen",
+        "Shelby Williams",
+        "Robert Minvielle",
+        "Xiangming Xiao",
+        "Drew Gholson",
+        "Nicolas Ashwell",
+        "Tri Setiyono",
+        "Brenda Tubana",
+        "Lu Peng",
+        "Magdy Bayoumi",
+        "Nian-Feng Tzeng"
+      ],
+      "published": "2023-09-16T18:22:20Z",
+      "publicationDate": "2023",
+      "doi": "",
+      "abstract": "Precise crop yield prediction provides valuable information for agricultural planning and decision-making processes. However, timely predicting crop yields remains challenging as crop growth is sensitive to growing season weather variation and climate change. In this work, we develop a deep learning-based solution, namely Multi-Modal Spatial-Temporal Vision Transformer (MMST-ViT), for predicting crop yields at the county level across the United States, by considering the effects of short-term meteorological variations during the growing season and the long-term climate change on crops. Specifically, our MMST-ViT consists of a Multi-Modal Transformer, a Spatial Transformer, and a Temporal Transformer. The Multi-Modal Transformer leverages both visual remote sensing data and short-term meteorological data for modeling the effect of growing season weather variations on crop growth. The Spatial Transformer learns the high-resolution spatial dependency among counties for accurate agricultural tracking. The Temporal Transformer captures the long-range temporal dependency for learning the impact of long-term climate change on crops. Meanwhile, we also devise a novel multi-modal contrastive learning technique to pre-train our model without extensive human supervision. Hence, our MMST-ViT captures the impacts of both short-term weather variations and long-term climate change on crops by leveraging both satellite images and meteorological data. We have conducted extensive experiments on over 200 counties in the United States, with the experimental results exhibiting that our MMST-ViT outperforms its counterparts under three performance metrics of interest.",
+      "abstractSource": "arXiv metadata (CC0)",
+      "metadataSource": "https://arxiv.org/abs/2309.09067",
+      "venueSource": "https://openaccess.thecvf.com/content/ICCV2023/html/Lin_MMST-ViT_Climate_Change-aware_Crop_Yield_Prediction_via_Multi-Modal_Spatial-Temporal_Vision_ICCV_2023_paper.html",
+      "authorSource": "https://openaccess.thecvf.com/content/ICCV2023/html/Lin_MMST-ViT_Climate_Change-aware_Crop_Yield_Prediction_via_Multi-Modal_Spatial-Temporal_Vision_ICCV_2023_paper.html",
+      "identityUrls": [
+        "https://openaccess.thecvf.com/content/ICCV2023/html/Lin_MMST-ViT_Climate_Change-aware_Crop_Yield_Prediction_via_Multi-Modal_Spatial-Temporal_Vision_ICCV_2023_paper.html",
+        "https://arxiv.org/abs/2309.09067",
+        "https://www.alphaxiv.org/abs/2309.09067"
+      ],
+      "verifiedAt": "2026-12-06",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2309.09067",
+      "alphaXivVerifiedAt": "2026-12-06",
+      "officialAuthorStrings": [
+        "Lin, Fudong",
+        "Crawford, Summer",
+        "Guillot, Kaleb",
+        "Zhang, Yihe",
+        "Chen, Yan",
+        "Yuan, Xu",
+        "Chen, Li",
+        "Williams, Shelby",
+        "Minvielle, Robert",
+        "Xiao, Xiangming",
+        "Gholson, Drew",
+        "Ashwell, Nicolas",
+        "Setiyono, Tri",
+        "Tubana, Brenda",
+        "Peng, Lu",
+        "Bayoumi, Magdy",
+        "Tzeng, Nian-Feng"
+      ]
+    },
+    "arxiv-2310.02932": {
+      "title": "Assessing Large Language Models on Climate Information",
+      "arxiv": "2310.02932",
+      "arxivVersion": 2,
+      "year": 2024,
+      "venue": "ICML",
+      "conferenceName": "ICML",
+      "authors": [
+        "Jannis Bulian",
+        "Mike S. Schäfer",
+        "Afra Amini",
+        "Heidi Lam",
+        "Massimiliano Ciaramita",
+        "Ben Gaiarin",
+        "Michelle Chen Huebscher",
+        "Christian Buck",
+        "Niels G. Mede",
+        "Markus Leippold",
+        "Nadine Strauss"
+      ],
+      "published": "2023-10-04T16:09:48Z",
+      "publicationDate": "2024-07",
+      "doi": "",
+      "abstract": "As Large Language Models (LLMs) rise in popularity, it is necessary to assess their capability in critically relevant domains. We present a comprehensive evaluation framework, grounded in science communication research, to assess LLM responses to questions about climate change. Our framework emphasizes both presentational and epistemological adequacy, offering a fine-grained analysis of LLM generations spanning 8 dimensions and 30 issues. Our evaluation task is a real-world example of a growing number of challenging problems where AI can complement and lift human performance. We introduce a novel protocol for scalable oversight that relies on AI Assistance and raters with relevant education. We evaluate several recent LLMs on a set of diverse climate questions. Our results point to a significant gap between surface and epistemological qualities of LLMs in the realm of climate communication.",
+      "abstractSource": "arXiv metadata (CC0)",
+      "metadataSource": "https://arxiv.org/abs/2310.02932",
+      "venueSource": "https://proceedings.mlr.press/v235/bulian24a.html",
+      "authorSource": "https://proceedings.mlr.press/v235/bulian24a.html",
+      "identityUrls": [
+        "https://proceedings.mlr.press/v235/bulian24a.html",
+        "https://arxiv.org/abs/2310.02932",
+        "https://www.alphaxiv.org/abs/2310.02932"
+      ],
+      "verifiedAt": "2026-12-06",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2310.02932",
+      "alphaXivVerifiedAt": "2026-12-06",
+      "officialPublicationDate": "2024-07-08",
+      "authorVersionProvenance": {
+        "conferenceAuthors": [
+          "Jannis Bulian",
+          "Mike S. Schäfer",
+          "Afra Amini",
+          "Heidi Lam",
+          "Massimiliano Ciaramita",
+          "Ben Gaiarin",
+          "Michelle Chen Huebscher",
+          "Christian Buck",
+          "Niels G. Mede",
+          "Markus Leippold",
+          "Nadine Strauss"
+        ],
+        "conferenceSource": "https://proceedings.mlr.press/v235/bulian24a.html",
+        "arxivAuthors": [
+          "Jannis Bulian",
+          "Mike S. Schäfer",
+          "Afra Amini",
+          "Heidi Lam",
+          "Massimiliano Ciaramita",
+          "Ben Gaiarin",
+          "Michelle Chen Hübscher",
+          "Christian Buck",
+          "Niels G. Mede",
+          "Markus Leippold",
+          "Nadine Strauß"
+        ],
+        "arxivSource": "http://arxiv.org/abs/2310.02932v2",
+        "note": "Official bibliography retained; source-version and orthographic differences remain explicit."
+      }
+    },
+    "arxiv-2401.14657": {
+      "title": "Validating Climate Models with Spherical Convolutional Wasserstein Distance",
+      "arxiv": "2401.14657",
+      "arxivVersion": 1,
+      "year": 2024,
+      "venue": "NeurIPS",
+      "conferenceName": "NeurIPS",
+      "authors": [
+        "Robert C. Garrett",
+        "Trevor Harris",
+        "Zhuo Wang",
+        "Bo Li"
+      ],
+      "published": "2024-01-26T05:35:50Z",
+      "publicationDate": "2024",
+      "doi": "",
+      "abstract": "The validation of global climate models is crucial to ensure the accuracy and efficacy of model output. We introduce the spherical convolutional Wasserstein distance to more comprehensively measure differences between climate models and reanalysis data. This new similarity measure accounts for spatial variability using convolutional projections and quantifies local differences in the distribution of climate variables. We apply this method to evaluate the historical model outputs of the Coupled Model Intercomparison Project (CMIP) members by comparing them to observational and reanalysis data products. Additionally, we investigate the progression from CMIP phase 5 to phase 6 and find modest improvements in the phase 6 models regarding their ability to produce realistic climatologies.",
+      "abstractSource": "arXiv metadata (CC0)",
+      "metadataSource": "https://arxiv.org/abs/2401.14657",
+      "venueSource": "https://proceedings.neurips.cc/paper_files/paper/2024/hash/6cac74e7bb50d1f21626800f5b49a869-Abstract-Conference.html",
+      "authorSource": "https://proceedings.neurips.cc/paper_files/paper/2024/hash/6cac74e7bb50d1f21626800f5b49a869-Abstract-Conference.html",
+      "identityUrls": [
+        "https://proceedings.neurips.cc/paper_files/paper/2024/hash/6cac74e7bb50d1f21626800f5b49a869-Abstract-Conference.html",
+        "https://arxiv.org/abs/2401.14657",
+        "https://www.alphaxiv.org/abs/2401.14657"
+      ],
+      "verifiedAt": "2026-12-06",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2401.14657",
+      "alphaXivVerifiedAt": "2026-12-06",
+      "conferenceTrack": "Main conference",
+      "officialAuthorStrings": [
+        "Garrett, Robert C.",
+        "Harris, Trevor",
+        "Wang, Zhuo",
+        "Li, Bo"
+      ],
+      "authorVersionProvenance": {
+        "conferenceAuthors": [
+          "Robert C. Garrett",
+          "Trevor Harris",
+          "Zhuo Wang",
+          "Bo Li"
+        ],
+        "conferenceSource": "https://proceedings.neurips.cc/paper_files/paper/2024/hash/6cac74e7bb50d1f21626800f5b49a869-Abstract-Conference.html",
+        "arxivAuthors": [
+          "Robert C. Garrett",
+          "Trevor Harris",
+          "Bo Li",
+          "Zhuo Wang"
+        ],
+        "arxivSource": "http://arxiv.org/abs/2401.14657v1",
+        "note": "Official bibliography retained; source-version and orthographic differences remain explicit."
+      }
+    },
+    "arxiv-2404.15174": {
+      "title": "Fourier-enhanced Implicit Neural Fusion Network for Multispectral and Hyperspectral Image Fusion",
+      "arxiv": "2404.15174",
+      "arxivVersion": 1,
+      "year": 2024,
+      "venue": "NeurIPS",
+      "conferenceName": "NeurIPS",
+      "authors": [
+        "Yu-Jie Liang",
+        "Zihan Cao",
+        "Shangqi Deng",
+        "Hong-Xia Dou",
+        "Liang-Jian Deng"
+      ],
+      "published": "2024-04-23T16:14:20Z",
+      "publicationDate": "2024",
+      "doi": "",
+      "abstract": "Recently, implicit neural representations (INR) have made significant strides in various vision-related domains, providing a novel solution for Multispectral and Hyperspectral Image Fusion (MHIF) tasks. However, INR is prone to losing high-frequency information and is confined to the lack of global perceptual capabilities. To address these issues, this paper introduces a Fourier-enhanced Implicit Neural Fusion Network (FeINFN) specifically designed for MHIF task, targeting the following phenomena: The Fourier amplitudes of the HR-HSI latent code and LR-HSI are remarkably similar; however, their phases exhibit different patterns. In FeINFN, we innovatively propose a spatial and frequency implicit fusion function (Spa-Fre IFF), helping INR capture high-frequency information and expanding the receptive field. Besides, a new decoder employing a complex Gabor wavelet activation function, called Spatial-Frequency Interactive Decoder (SFID), is invented to enhance the interaction of INR features. Especially, we further theoretically prove that the Gabor wavelet activation possesses a time-frequency tightness property that favors learning the optimal bandwidths in the decoder. Experiments on two benchmark MHIF datasets verify the state-of-the-art (SOTA) performance of the proposed method, both visually and quantitatively. Also, ablation studies demonstrate the mentioned contributions. The code will be available on Anonymous GitHub (https://anonymous.4open.science/r/FeINFN-15C9/) after possible acceptance.",
+      "abstractSource": "arXiv metadata (CC0)",
+      "metadataSource": "https://arxiv.org/abs/2404.15174",
+      "venueSource": "https://proceedings.neurips.cc/paper_files/paper/2024/hash/74088c68894b99383c12399c9c637be9-Abstract-Conference.html",
+      "authorSource": "https://proceedings.neurips.cc/paper_files/paper/2024/hash/74088c68894b99383c12399c9c637be9-Abstract-Conference.html",
+      "identityUrls": [
+        "https://proceedings.neurips.cc/paper_files/paper/2024/hash/74088c68894b99383c12399c9c637be9-Abstract-Conference.html",
+        "https://arxiv.org/abs/2404.15174",
+        "https://www.alphaxiv.org/abs/2404.15174"
+      ],
+      "verifiedAt": "2026-12-06",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2404.15174",
+      "alphaXivVerifiedAt": "2026-12-06",
+      "conferenceTrack": "Main conference",
+      "officialAuthorStrings": [
+        "Liang, Yu-Jie",
+        "Cao, Zihan",
+        "Deng, Shangqi",
+        "Dou, Hong-Xia",
+        "Deng, Liang-Jian"
+      ],
+      "authorVersionProvenance": {
+        "conferenceAuthors": [
+          "Yu-Jie Liang",
+          "Zihan Cao",
+          "Shangqi Deng",
+          "Hong-Xia Dou",
+          "Liang-Jian Deng"
+        ],
+        "conferenceSource": "https://proceedings.neurips.cc/paper_files/paper/2024/hash/74088c68894b99383c12399c9c637be9-Abstract-Conference.html",
+        "arxivAuthors": [
+          "Yu-Jie Liang",
+          "Zihan Cao",
+          "Liang-Jian Deng",
+          "Xiao Wu"
+        ],
+        "arxivSource": "http://arxiv.org/abs/2404.15174v1",
+        "note": "Official bibliography retained; source-version and orthographic differences remain explicit."
+      }
+    },
+    "arxiv-2410.12269": {
+      "title": "LoD-Loc: Aerial Visual Localization using LoD 3D Map with Neural Wireframe Alignment",
+      "arxiv": "2410.12269",
+      "arxivVersion": 1,
+      "year": 2024,
+      "venue": "NeurIPS",
+      "conferenceName": "NeurIPS",
+      "authors": [
+        "Juelin Zhu",
+        "Shen Yan",
+        "Long Wang",
+        "Shengyue Zhang",
+        "Yu Liu",
+        "Maojun Zhang"
+      ],
+      "published": "2024-10-16T06:09:27Z",
+      "publicationDate": "2024",
+      "doi": "",
+      "abstract": "We propose a new method named LoD-Loc for visual localization in the air. Unlike existing localization algorithms, LoD-Loc does not rely on complex 3D representations and can estimate the pose of an Unmanned Aerial Vehicle (UAV) using a Level-of-Detail (LoD) 3D map. LoD-Loc mainly achieves this goal by aligning the wireframe derived from the LoD projected model with that predicted by the neural network. Specifically, given a coarse pose provided by the UAV sensor, LoD-Loc hierarchically builds a cost volume for uniformly sampled pose hypotheses to describe pose probability distribution and select a pose with maximum probability. Each cost within this volume measures the degree of line alignment between projected and predicted wireframes. LoD-Loc also devises a 6-DoF pose optimization algorithm to refine the previous result with a differentiable Gaussian-Newton method. As no public dataset exists for the studied problem, we collect two datasets with map levels of LoD3.0 and LoD2.0, along with real RGB queries and ground-truth pose annotations. We benchmark our method and demonstrate that LoD-Loc achieves excellent performance, even surpassing current state-of-the-art methods that use textured 3D models for localization. The code and dataset are available at https://victorzoo.github.io/LoD-Loc.github.io/.",
+      "abstractSource": "arXiv metadata (CC0)",
+      "metadataSource": "https://arxiv.org/abs/2410.12269",
+      "venueSource": "https://proceedings.neurips.cc/paper_files/paper/2024/hash/d78ece6613953f46501b958b7bb4582f-Abstract-Conference.html",
+      "authorSource": "https://proceedings.neurips.cc/paper_files/paper/2024/hash/d78ece6613953f46501b958b7bb4582f-Abstract-Conference.html",
+      "identityUrls": [
+        "https://proceedings.neurips.cc/paper_files/paper/2024/hash/d78ece6613953f46501b958b7bb4582f-Abstract-Conference.html",
+        "https://arxiv.org/abs/2410.12269",
+        "https://www.alphaxiv.org/abs/2410.12269"
+      ],
+      "verifiedAt": "2026-12-06",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2410.12269",
+      "alphaXivVerifiedAt": "2026-12-06",
+      "conferenceTrack": "Main conference",
+      "officialAuthorStrings": [
+        "Zhu, Juelin",
+        "Yan, Shen",
+        "Wang, Long",
+        "Zhang, Shengyue",
+        "Liu, Yu",
+        "Zhang, Maojun"
+      ]
+    },
+    "arxiv-2404.10024": {
+      "title": "ClimODE: Climate and Weather Forecasting with Physics-informed Neural ODEs",
+      "arxiv": "2404.10024",
+      "arxivVersion": 1,
+      "year": 2024,
+      "venue": "ICLR",
+      "conferenceName": "ICLR",
+      "authors": [
+        "Yogesh Verma",
+        "Markus Heinonen",
+        "Vikas Garg"
+      ],
+      "published": "2024-04-15T06:38:21Z",
+      "publicationDate": "2024",
+      "doi": "",
+      "abstract": "Climate and weather prediction traditionally relies on complex numerical simulations of atmospheric physics. Deep learning approaches, such as transformers, have recently challenged the simulation paradigm with complex network forecasts. However, they often act as data-driven black-box models that neglect the underlying physics and lack uncertainty quantification. We address these limitations with ClimODE, a spatiotemporal continuous-time process that implements a key principle of advection from statistical mechanics, namely, weather changes due to a spatial movement of quantities over time. ClimODE models precise weather evolution with value-conserving dynamics, learning global weather transport as a neural flow, which also enables estimating the uncertainty in predictions. Our approach outperforms existing data-driven methods in global and regional forecasting with an order of magnitude smaller parameterization, establishing a new state of the art.",
+      "abstractSource": "arXiv metadata (CC0)",
+      "metadataSource": "https://arxiv.org/abs/2404.10024",
+      "venueSource": "https://iclr.cc/virtual/2024/poster/17438",
+      "authorSource": "https://iclr.cc/virtual/2024/poster/17438",
+      "identityUrls": [
+        "https://iclr.cc/virtual/2024/poster/17438",
+        "https://arxiv.org/abs/2404.10024",
+        "https://www.alphaxiv.org/abs/2404.10024"
+      ],
+      "verifiedAt": "2026-12-06",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2404.10024",
+      "alphaXivVerifiedAt": "2026-12-06",
+      "conferenceTrack": "Main conference",
+      "officialStatus": "2024 Poster",
+      "presentationType": "Poster"
+    },
+    "arxiv-2208.05424": {
+      "title": "Hard-Constrained Deep Learning for Climate Downscaling",
+      "arxiv": "2208.05424",
+      "arxivVersion": 9,
+      "year": 2024,
+      "venue": "ICLR",
+      "conferenceName": "ICLR",
+      "authors": [
+        "Paula Harder",
+        "Alex Hernandez-Garcia",
+        "Venkatesh Ramesh",
+        "Qidong Yang",
+        "Prasanna Sattigeri",
+        "Daniela Szwarcman",
+        "Campbell Watson",
+        "David Rolnick"
+      ],
+      "published": "2022-08-08T16:54:01Z",
+      "publicationDate": "2024",
+      "doi": "",
+      "abstract": "The availability of reliable, high-resolution climate and weather data is important to inform long-term decisions on climate adaptation and mitigation and to guide rapid responses to extreme events. Forecasting models are limited by computational costs and, therefore, often generate coarse-resolution predictions. Statistical downscaling, including super-resolution methods from deep learning, can provide an efficient method of upsampling low-resolution data. However, despite achieving visually compelling results in some cases, such models frequently violate conservation laws when predicting physical variables. In order to conserve physical quantities, here we introduce methods that guarantee statistical constraints are satisfied by a deep learning downscaling model, while also improving their performance according to traditional metrics. We compare different constraining approaches and demonstrate their applicability across different neural architectures as well as a variety of climate and weather data sets. Besides enabling faster and more accurate climate predictions through downscaling, we also show that our novel methodologies can improve super-resolution for satellite data and natural images data sets.",
+      "abstractSource": "arXiv metadata (CC0)",
+      "metadataSource": "https://arxiv.org/abs/2208.05424",
+      "venueSource": "https://iclr.cc/virtual/2024/poster/20665",
+      "authorSource": "https://iclr.cc/virtual/2024/poster/20665",
+      "identityUrls": [
+        "https://iclr.cc/virtual/2024/poster/20665",
+        "https://arxiv.org/abs/2208.05424",
+        "https://www.alphaxiv.org/abs/2208.05424"
+      ],
+      "verifiedAt": "2026-12-06",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2208.05424",
+      "alphaXivVerifiedAt": "2026-12-06",
+      "conferenceTrack": "Main conference",
+      "officialStatus": "2024 Poster",
+      "presentationType": "Poster"
+    },
+    "arxiv-2405.09789": {
+      "title": "LeMeViT: Efficient Vision Transformer with Learnable Meta Tokens for Remote Sensing Image Interpretation",
+      "arxiv": "2405.09789",
+      "arxivVersion": 1,
+      "year": 2024,
+      "venue": "IJCAI",
+      "conferenceName": "IJCAI",
+      "authors": [
+        "Wentao Jiang",
+        "Jing Zhang",
+        "Di Wang",
+        "Qiming Zhang",
+        "Zengmao Wang",
+        "Bo Du"
+      ],
+      "published": "2024-05-16T03:26:06Z",
+      "publicationDate": "2024",
+      "doi": "10.24963/ijcai.2024/103",
+      "abstract": "Due to spatial redundancy in remote sensing images, sparse tokens containing rich information are usually involved in self-attention (SA) to reduce the overall token numbers within the calculation, avoiding the high computational cost issue in Vision Transformers. However, such methods usually obtain sparse tokens by hand-crafted or parallel-unfriendly designs, posing a challenge to reach a better balance between efficiency and performance. Different from them, this paper proposes to use learnable meta tokens to formulate sparse tokens, which effectively learn key information meanwhile improving the inference speed. Technically, the meta tokens are first initialized from image tokens via cross-attention. Then, we propose Dual Cross-Attention (DCA) to promote information exchange between image tokens and meta tokens, where they serve as query and key (value) tokens alternatively in a dual-branch structure, significantly reducing the computational complexity compared to self-attention. By employing DCA in the early stages with dense visual tokens, we obtain the hierarchical architecture LeMeViT with various sizes. Experimental results in classification and dense prediction tasks show that LeMeViT has a significant $1.7 \\times$ speedup, fewer parameters, and competitive performance compared to the baseline models, and achieves a better trade-off between efficiency and performance.",
+      "abstractSource": "arXiv metadata (CC0)",
+      "metadataSource": "https://arxiv.org/abs/2405.09789",
+      "venueSource": "https://ijcai.org/proceedings/2024/103",
+      "authorSource": "https://ijcai.org/proceedings/2024/103",
+      "identityUrls": [
+        "https://ijcai.org/proceedings/2024/103",
+        "https://arxiv.org/abs/2405.09789",
+        "https://www.alphaxiv.org/abs/2405.09789"
+      ],
+      "verifiedAt": "2026-12-06",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2405.09789",
+      "alphaXivVerifiedAt": "2026-12-06",
+      "conferenceTrack": "Main Track",
+      "officialPublicationDate": "2024",
+      "pages": "929-937"
+    },
+    "arxiv-2310.05517": {
+      "title": "WeatherGNN: Exploiting Meteo- and Spatial-Dependencies for Local Numerical Weather Prediction Bias-Correction",
+      "arxiv": "2310.05517",
+      "arxivVersion": 2,
+      "year": 2024,
+      "venue": "IJCAI",
+      "conferenceName": "IJCAI",
+      "authors": [
+        "Binqing Wu",
+        "Weiqi Chen",
+        "Wengwei Wang",
+        "Bingqing Peng",
+        "Liang Sun",
+        "Ling Chen"
+      ],
+      "published": "2023-10-09T08:33:19Z",
+      "publicationDate": "2024",
+      "doi": "10.24963/ijcai.2024/269",
+      "abstract": "Due to insufficient local area information, numerical weather prediction (NWP) may yield biases for specific areas. Previous studies correct biases mainly by employing handcrafted features or applying data-driven methods intuitively, overlooking the complicated dependencies between weather factors and between areas. To address this issue, we propose WeatherGNN, a local NWP bias-correction method that utilizes Graph Neural Networks (GNNs) to exploit meteorological dependencies and spatial dependencies under the guidance of domain knowledge. Specifically, we introduce a factor GNN to capture area-specific meteorological dependencies adaptively based on spatial heterogeneity and a fast hierarchical GNN to capture dynamic spatial dependencies efficiently guided by Tobler's first and second laws of geography. Our experimental results on two real-world datasets demonstrate that WeatherGNN achieves the state-of-the-art performance, outperforming the best baseline with an average of 4.75 \\% on RMSE.",
+      "abstractSource": "arXiv metadata (CC0)",
+      "metadataSource": "https://arxiv.org/abs/2310.05517",
+      "venueSource": "https://ijcai.org/proceedings/2024/269",
+      "authorSource": "https://ijcai.org/proceedings/2024/269",
+      "identityUrls": [
+        "https://ijcai.org/proceedings/2024/269",
+        "https://arxiv.org/abs/2310.05517",
+        "https://www.alphaxiv.org/abs/2310.05517"
+      ],
+      "verifiedAt": "2026-12-06",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2310.05517",
+      "alphaXivVerifiedAt": "2026-12-06",
+      "conferenceTrack": "Main Track",
+      "officialPublicationDate": "2024",
+      "pages": "2433-2441"
+    },
+    "arxiv-2401.09466": {
+      "title": "Self-Supervised Vision for Climate Downscaling",
+      "arxiv": "2401.09466",
+      "arxivVersion": 1,
+      "year": 2024,
+      "venue": "IJCAI AI for Good",
+      "conferenceName": "IJCAI",
+      "authors": [
+        "Karandeep Singh",
+        "Chaeyoon Jeong",
+        "Naufal Shidqi",
+        "Sungwon Park",
+        "Arjun Nellikkattil",
+        "Elke Zeller",
+        "Meeyoung Cha"
+      ],
+      "published": "2024-01-09T10:20:49Z",
+      "publicationDate": "2024",
+      "doi": "10.24963/ijcai.2024/825",
+      "abstract": "Climate change is one of the most critical challenges that our planet is facing today. Rising global temperatures are already bringing noticeable changes to Earth's weather and climate patterns with an increased frequency of unpredictable and extreme weather events. Future projections for climate change research are based on Earth System Models (ESMs), the computer models that simulate the Earth's climate system. ESMs provide a framework to integrate various physical systems, but their output is bound by the enormous computational resources required for running and archiving higher-resolution simulations. For a given resource budget, the ESMs are generally run on a coarser grid, followed by a computationally lighter $downscaling$ process to obtain a finer-resolution output. In this work, we present a deep-learning model for downscaling ESM simulation data that does not require high-resolution ground truth data for model optimization. This is realized by leveraging salient data distribution patterns and the hidden dependencies between weather variables for an $\\textit{individual}$ data point at $\\textit{runtime}$. Extensive evaluation with $2$x, $3$x, and $4$x scaling factors demonstrates that the proposed model consistently obtains superior performance over that of various baselines. The improved downscaling performance and no dependence on high-resolution ground truth data make the proposed method a valuable tool for climate research and mark it as a promising direction for future research.",
+      "abstractSource": "arXiv metadata (CC0)",
+      "metadataSource": "https://arxiv.org/abs/2401.09466",
+      "venueSource": "https://ijcai.org/proceedings/2024/825",
+      "authorSource": "https://ijcai.org/proceedings/2024/825",
+      "identityUrls": [
+        "https://ijcai.org/proceedings/2024/825",
+        "https://arxiv.org/abs/2401.09466",
+        "https://www.alphaxiv.org/abs/2401.09466"
+      ],
+      "verifiedAt": "2026-12-06",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2401.09466",
+      "alphaXivVerifiedAt": "2026-12-06",
+      "conferenceTrack": "AI for Good",
+      "officialPublicationDate": "2024",
+      "pages": "7456-7464"
+    },
+    "arxiv-2312.02819": {
+      "title": "Probabilistic Weather Forecasting with Deterministic Guidance-based Diffusion Model",
+      "arxiv": "2312.02819",
+      "arxivVersion": 1,
+      "year": 2024,
+      "venue": "ECCV",
+      "conferenceName": "ECCV",
+      "authors": [
+        "Donggeun Yoon",
+        "Minseok Seo",
+        "Doyi Kim",
+        "Yeji Choi",
+        "Donghyeon Cho"
+      ],
+      "published": "2023-12-05T15:03:15Z",
+      "publicationDate": "2024",
+      "doi": "",
+      "abstract": "Weather forecasting requires not only accuracy but also the ability to perform probabilistic prediction. However, deterministic weather forecasting methods do not support probabilistic predictions, and conversely, probabilistic models tend to be less accurate. To address these challenges, in this paper, we introduce the \\textbf{\\textit{D}}eterministic \\textbf{\\textit{G}}uidance \\textbf{\\textit{D}}iffusion \\textbf{\\textit{M}}odel (DGDM) for probabilistic weather forecasting, integrating benefits of both deterministic and probabilistic approaches. During the forward process, both the deterministic and probabilistic models are trained end-to-end. In the reverse process, weather forecasting leverages the predicted result from the deterministic model, using as an intermediate starting point for the probabilistic model. By fusing deterministic models with probabilistic models in this manner, DGDM is capable of providing accurate forecasts while also offering probabilistic predictions. To evaluate DGDM, we assess it on the global weather forecasting dataset (WeatherBench) and the common video frame prediction benchmark (Moving MNIST). We also introduce and evaluate the Pacific Northwest Windstorm (PNW)-Typhoon weather satellite dataset to verify the effectiveness of DGDM in high-resolution regional forecasting. As a result of our experiments, DGDM achieves state-of-the-art results not only in global forecasting but also in regional forecasting. The code is available at: \\url{https://github.com/DongGeun-Yoon/DGDM}.",
+      "abstractSource": "arXiv metadata (CC0)",
+      "metadataSource": "https://arxiv.org/abs/2312.02819",
+      "venueSource": "https://www.ecva.net/papers/eccv_2024/papers_ECCV/html/4326_ECCV_2024_paper.php",
+      "authorSource": "https://www.ecva.net/papers/eccv_2024/papers_ECCV/html/4326_ECCV_2024_paper.php",
+      "identityUrls": [
+        "https://www.ecva.net/papers/eccv_2024/papers_ECCV/html/4326_ECCV_2024_paper.php",
+        "https://arxiv.org/abs/2312.02819",
+        "https://www.alphaxiv.org/abs/2312.02819"
+      ],
+      "verifiedAt": "2026-12-06",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2312.02819",
+      "alphaXivVerifiedAt": "2026-12-06",
+      "conferenceTrack": "Main conference",
+      "aliases": [
+        "Deterministic Guidance Diffusion Model for Probabilistic Weather Forecasting"
+      ],
+      "identityAliasReview": {
+        "checkedAt": "2026-12-06T20:40:28+00:00",
+        "decision": "verified-title-alias",
+        "officialTitle": "Probabilistic Weather Forecasting with Deterministic Guidance-based Diffusion Model",
+        "preprintTitle": "Deterministic Guidance Diffusion Model for Probabilistic Weather Forecasting",
+        "basis": "All five authors match in order; same DGDM method, deterministic/probabilistic branches, truncated diffusion, PNW-Typhoon and WeatherBench benchmarks.",
+        "officialSource": "https://www.ecva.net/papers/eccv_2024/papers_ECCV/html/4326_ECCV_2024_paper.php",
+        "preprintSource": "http://arxiv.org/abs/2312.02819v1"
+      }
+    },
+    "arxiv-2407.16269": {
+      "title": "HyTAS: A Hyperspectral Image Transformer Architecture Search Benchmark and Analysis",
+      "arxiv": "2407.16269",
+      "arxivVersion": 1,
+      "year": 2024,
+      "venue": "ECCV",
+      "conferenceName": "ECCV",
+      "authors": [
+        "Fangqin Zhou",
+        "Mert Kilickaya",
+        "Joaquin Vanschoren",
+        "Ran Piao"
+      ],
+      "published": "2024-07-23T08:18:43Z",
+      "publicationDate": "2024",
+      "doi": "",
+      "abstract": "Hyperspectral Imaging (HSI) plays an increasingly critical role in precise vision tasks within remote sensing, capturing a wide spectrum of visual data. Transformer architectures have significantly enhanced HSI task performance, while advancements in Transformer Architecture Search (TAS) have improved model discovery. To harness these advancements for HSI classification, we make the following contributions: i) We propose HyTAS, the first benchmark on transformer architecture search for Hyperspectral imaging, ii) We comprehensively evaluate 12 different methods to identify the optimal transformer over 5 different datasets, iii) We perform an extensive factor analysis on the Hyperspectral transformer search performance, greatly motivating future research in this direction. All benchmark materials are available at HyTAS.",
+      "abstractSource": "arXiv metadata (CC0)",
+      "metadataSource": "https://arxiv.org/abs/2407.16269",
+      "venueSource": "https://www.ecva.net/papers/eccv_2024/papers_ECCV/html/4703_ECCV_2024_paper.php",
+      "authorSource": "https://www.ecva.net/papers/eccv_2024/papers_ECCV/html/4703_ECCV_2024_paper.php",
+      "identityUrls": [
+        "https://www.ecva.net/papers/eccv_2024/papers_ECCV/html/4703_ECCV_2024_paper.php",
+        "https://arxiv.org/abs/2407.16269",
+        "https://www.alphaxiv.org/abs/2407.16269"
+      ],
+      "verifiedAt": "2026-12-06",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2407.16269",
+      "alphaXivVerifiedAt": "2026-12-06",
+      "conferenceTrack": "Main conference"
+    },
+    "arxiv-2407.02422": {
+      "title": "Close, But Not There: Boosting Geographic Distance Sensitivity in Visual Place Recognition",
+      "arxiv": "2407.02422",
+      "arxivVersion": 1,
+      "year": 2024,
+      "venue": "ECCV",
+      "conferenceName": "ECCV",
+      "authors": [
+        "Sergio Izquierdo",
+        "Javier Civera"
+      ],
+      "published": "2024-07-02T16:49:01Z",
+      "publicationDate": "2024",
+      "doi": "",
+      "abstract": "Visual Place Recognition (VPR) plays a critical role in many localization and mapping pipelines. It consists of retrieving the closest sample to a query image, in a certain embedding space, from a database of geotagged references. The image embedding is learned to effectively describe a place despite variations in visual appearance, viewpoint, and geometric changes. In this work, we formulate how limitations in the Geographic Distance Sensitivity of current VPR embeddings result in a high probability of incorrectly sorting the top-k retrievals, negatively impacting the recall. In order to address this issue in single-stage VPR, we propose a novel mining strategy, CliqueMining, that selects positive and negative examples by sampling cliques from a graph of visually similar images. Our approach boosts the sensitivity of VPR embeddings at small distance ranges, significantly improving the state of the art on relevant benchmarks. In particular, we raise recall@1 from 75% to 82% in MSLS Challenge, and from 76% to 90% in Nordland. Models and code are available at https://github.com/serizba/cliquemining.",
+      "abstractSource": "arXiv metadata (CC0)",
+      "metadataSource": "https://arxiv.org/abs/2407.02422",
+      "venueSource": "https://www.ecva.net/papers/eccv_2024/papers_ECCV/html/9275_ECCV_2024_paper.php",
+      "authorSource": "https://www.ecva.net/papers/eccv_2024/papers_ECCV/html/9275_ECCV_2024_paper.php",
+      "identityUrls": [
+        "https://www.ecva.net/papers/eccv_2024/papers_ECCV/html/9275_ECCV_2024_paper.php",
+        "https://arxiv.org/abs/2407.02422",
+        "https://www.alphaxiv.org/abs/2407.02422"
+      ],
+      "verifiedAt": "2026-12-06",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2407.02422",
+      "alphaXivVerifiedAt": "2026-12-06",
+      "conferenceTrack": "Main conference"
+    },
+    "arxiv-2312.06719": {
+      "title": "SkyScenes: A Synthetic Dataset for Aerial Scene Understanding",
+      "arxiv": "2312.06719",
+      "arxivVersion": 2,
+      "year": 2024,
+      "venue": "ECCV",
+      "conferenceName": "ECCV",
+      "authors": [
+        "Sahil S Khose",
+        "Anisha Pal",
+        "Aayushi Agarwal",
+        "Deepanshi",
+        "Judy Hoffman",
+        "Prithvijit Chattopadhyay"
+      ],
+      "published": "2023-12-11T02:25:30Z",
+      "publicationDate": "2024",
+      "doi": "",
+      "abstract": "Real-world aerial scene understanding is limited by a lack of datasets that contain densely annotated images curated under a diverse set of conditions. Due to inherent challenges in obtaining such images in controlled real-world settings, we present SkyScenes, a synthetic dataset of densely annotated aerial images captured from Unmanned Aerial Vehicle (UAV) perspectives. We carefully curate SkyScenes images from CARLA to comprehensively capture diversity across layouts (urban and rural maps), weather conditions, times of day, pitch angles and altitudes with corresponding semantic, instance and depth annotations. Through our experiments using SkyScenes, we show that (1) models trained on SkyScenes generalize well to different real-world scenarios, (2) augmenting training on real images with SkyScenes data can improve real-world performance, (3) controlled variations in SkyScenes can offer insights into how models respond to changes in viewpoint conditions (height and pitch), weather and time of day, and (4) incorporating additional sensor modalities (depth) can improve aerial scene understanding. Our dataset and associated generation code are publicly available at: https://hoffman-group.github.io/SkyScenes/",
+      "abstractSource": "arXiv metadata (CC0)",
+      "metadataSource": "https://arxiv.org/abs/2312.06719",
+      "venueSource": "https://www.ecva.net/papers/eccv_2024/papers_ECCV/html/10113_ECCV_2024_paper.php",
+      "authorSource": "https://www.ecva.net/papers/eccv_2024/papers_ECCV/html/10113_ECCV_2024_paper.php",
+      "identityUrls": [
+        "https://www.ecva.net/papers/eccv_2024/papers_ECCV/html/10113_ECCV_2024_paper.php",
+        "https://arxiv.org/abs/2312.06719",
+        "https://www.alphaxiv.org/abs/2312.06719"
+      ],
+      "verifiedAt": "2026-12-06",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2312.06719",
+      "alphaXivVerifiedAt": "2026-12-06",
+      "conferenceTrack": "Main conference",
+      "officialAuthorStrings": [
+        "Sahil S Khose",
+        "Anisha Pal",
+        "Aayushi Agarwal",
+        ". Deepanshi",
+        "Judy Hoffman",
+        "Prithvijit Chattopadhyay"
+      ],
+      "authorVersionProvenance": {
+        "conferenceAuthors": [
+          "Sahil S Khose",
+          "Anisha Pal",
+          "Aayushi Agarwal",
+          "Deepanshi",
+          "Judy Hoffman",
+          "Prithvijit Chattopadhyay"
+        ],
+        "conferenceSource": "https://www.ecva.net/papers/eccv_2024/papers_ECCV/html/10113_ECCV_2024_paper.php",
+        "arxivAuthors": [
+          "Sahil Khose",
+          "Anisha Pal",
+          "Aayushi Agarwal",
+          "Deepanshi",
+          "Judy Hoffman",
+          "Prithvijit Chattopadhyay"
+        ],
+        "arxivSource": "http://arxiv.org/abs/2312.06719v2",
+        "note": "Official bibliography retained; source-version and orthographic differences remain explicit."
+      }
     }
   }
 }

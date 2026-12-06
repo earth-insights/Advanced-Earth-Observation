@@ -1,52 +1,75 @@
 {
   "updatedAt": "2026-12-06",
-  "batch": "conference-backfill-multimodal-in-context-and-spectral-generation",
+  "batch": "conference-backfill-context-geometry-and-climate",
   "addedPaperIds": [
-    "paper-0f2bed39fd4c58",
-    "paper-348195845b1b67",
-    "paper-fc48f6ab066b35",
-    "paper-248010cb27a7e2",
-    "paper-2b6bd2281a3af1"
+    "arxiv-2112.09081",
+    "arxiv-2304.00844",
+    "arxiv-2312.12470",
+    "arxiv-2312.04548",
+    "arxiv-2403.06258",
+    "arxiv-2303.09030",
+    "arxiv-2309.09067",
+    "arxiv-2310.02932",
+    "arxiv-2401.14657",
+    "arxiv-2404.15174",
+    "arxiv-2410.12269",
+    "arxiv-2404.10024",
+    "arxiv-2208.05424",
+    "arxiv-2405.09789",
+    "arxiv-2310.05517",
+    "arxiv-2401.09466",
+    "arxiv-2312.02819",
+    "arxiv-2407.16269",
+    "arxiv-2407.02422",
+    "arxiv-2312.06719"
   ],
   "papers": [
     {
-      "id": "paper-fc48f6ab066b35",
-      "label": "Multimodal in-context segmentation",
+      "id": "arxiv-2312.12470",
+      "label": "Language-guided segmentation",
       "reason": {
-        "en": "Optical/SAR segmentation connects visual, text and fused prompts through decoupled prediction.",
-        "zh": "通过解耦预测，支持 optical/SAR 的 visual、text 与 fused prompt 分割。"
+        "en": "Rotated multi-scale fusion grounds textual queries in aerial masks.",
+        "zh": "通过 rotated multi-scale fusion，将文本查询定位为航拍分割掩膜。"
       }
     },
     {
-      "id": "paper-248010cb27a7e2",
-      "label": "Very-high-resolution pretraining",
+      "id": "arxiv-2404.10024",
+      "label": "Continuous-time weather modeling",
       "reason": {
-        "en": "Cross-granularity contrast and meta-modality attention connect VHR optical and SAR representations.",
-        "zh": "以 cross-granularity contrast 与 meta-modality attention 学习 VHR optical–SAR 表示。"
+        "en": "Physics-informed neural transport models weather evolution and uncertainty.",
+        "zh": "通过 physics-informed neural transport 建模天气演化及其不确定性。"
       }
     },
     {
-      "id": "paper-0f2bed39fd4c58",
-      "label": "Spectrally constrained diffusion",
+      "id": "arxiv-2410.12269",
+      "label": "Aerial localization with city maps",
       "reason": {
-        "en": "Test-pair guidance and a neural spectral bridge adapt RGB diffusion to hyperspectral pansharpening.",
-        "zh": "以测试样本引导与神经光谱映射，将 RGB diffusion 接入高光谱 pansharpening。"
+        "en": "Learned wireframe alignment matches aerial views with lightweight LoD geometry.",
+        "zh": "以 learned wireframe alignment 将航拍视角与轻量 LoD 城市几何对齐。"
       }
     },
     {
-      "id": "paper-348195845b1b67",
-      "label": "Diffusion through unmixing",
+      "id": "arxiv-2403.06258",
+      "label": "Adaptive spatial context",
       "reason": {
-        "en": "Abundance-space generation connects a pretrained image prior with self-supervised hyperspectral restoration.",
-        "zh": "通过 abundance-space 生成，将预训练图像先验与 self-supervised 高光谱恢复连接。"
+        "en": "Poly-kernel features and context-anchor attention support scale-varying aerial detection.",
+        "zh": "通过 poly-kernel features 与 context-anchor attention 支持多尺度航拍检测。"
       }
     },
     {
-      "id": "paper-2b6bd2281a3af1",
-      "label": "Prototype geometry for dense prediction",
+      "id": "arxiv-2309.09067",
+      "label": "Multimodal crop forecasting",
       "reason": {
-        "en": "Foreground/background prototype memories organize contrastive learning for overhead-image segmentation.",
-        "zh": "以 foreground/background prototype memories 组织遥感 dense segmentation 的 contrastive learning。"
+        "en": "Satellite images and meteorology connect through contrastive and spatial-temporal learning.",
+        "zh": "以 contrastive learning 与时空建模连接卫星影像和气象数据，预测作物产量。"
+      }
+    },
+    {
+      "id": "arxiv-2407.16269",
+      "label": "Hyperspectral architecture search",
+      "reason": {
+        "en": "A dedicated benchmark measures how search strategies discover hyperspectral transformers.",
+        "zh": "通过专门基准评估不同 search 策略发现 hyperspectral transformer 的能力。"
       }
     }
   ]

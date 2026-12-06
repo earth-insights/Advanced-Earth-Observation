@@ -13,8 +13,10 @@
 - DYffusion: A Dynamics-informed Diffusion Model for Spatiotemporal Forecasting. NeurIPS'2023. [[Paper](https://www.alphaxiv.org/abs/2306.01984)]
 - PreDiff: Precipitation Nowcasting with Latent Diffusion Models. NeurIPS'2023. [[Paper](https://www.alphaxiv.org/abs/2307.10422)]
 - Multi-modal Learning for Geospatial Vegetation Forecasting. CVPR'2024. [[Paper](https://www.alphaxiv.org/abs/2303.16198)]
+- WeatherGNN: Exploiting Meteo- and Spatial-Dependencies for Local Numerical Weather Prediction Bias-Correction. IJCAI'2024. [[Paper](https://www.alphaxiv.org/abs/2310.05517)]
 - Scaling transformer neural networks for skillful and reliable medium-range weather forecasting. NeurIPS'2024. [[Paper](https://www.alphaxiv.org/abs/2312.03876)]
 - Earthfarseer: Versatile Spatio-Temporal Dynamical Systems Modeling in One Model. AAAI'2024. [[Paper](https://www.alphaxiv.org/abs/2312.08403)]
+- ClimODE: Climate and Weather Forecasting with Physics-informed Neural ODEs. ICLR'2024. [[Paper](https://www.alphaxiv.org/abs/2404.10024)]
 - OneForecast: A Universal Framework for Global and Regional Weather Forecasting. ICML'2025. [[Paper](https://www.alphaxiv.org/abs/2502.00338)]
 
 ## Data Assimilation and Inverse Modeling
@@ -26,6 +28,7 @@
 ## Probabilistic Weather and Climate Modeling
 
 - SwinRDM: Integrate SwinRNN with Diffusion Model towards High-Resolution and High-Quality Weather Forecasting. AAAI'2023. [[Paper](https://www.alphaxiv.org/abs/2306.03110)]
+- Probabilistic Weather Forecasting with Deterministic Guidance-based Diffusion Model. ECCV'2024. [[Paper](https://www.alphaxiv.org/abs/2312.02819)]
 - Probabilistic Weather Forecasting with Hierarchical Graph Neural Networks. NeurIPS'2024. [[Paper](https://www.alphaxiv.org/abs/2406.04759)]
 - Probabilistic Emulation of a Global Climate Model with Spherical DYffusion. NeurIPS'2024. [[Paper](https://www.alphaxiv.org/abs/2406.14798)]
 - CoDiCast: Conditional Diffusion Model for Global Weather Forecasting with Uncertainty Quantification. IJCAI AI and Social Good'2025. [[Paper](https://www.alphaxiv.org/abs/2409.05975)]
@@ -51,4 +54,11 @@
 
 ## Climate Science Data and Evaluation
 
+- Assessing Large Language Models on Climate Information. ICML'2024. [[Paper](https://www.alphaxiv.org/abs/2310.02932)]
+- Validating Climate Models with Spherical Convolutional Wasserstein Distance. NeurIPS'2024. [[Paper](https://www.alphaxiv.org/abs/2401.14657)]
 - MMClima: A Framework for Multimodal Climate Science Data and Evaluation. ICML Poster'2026. [[Paper](https://www.alphaxiv.org/abs/2606.10194)]
+
+## Climate Downscaling
+
+- Hard-Constrained Deep Learning for Climate Downscaling. ICLR'2024. [[Paper](https://www.alphaxiv.org/abs/2208.05424)]
+- Self-Supervised Vision for Climate Downscaling. IJCAI AI for Good'2024. [[Paper](https://www.alphaxiv.org/abs/2401.09466)]

@@ -106,3 +106,7 @@
 ## Contrastive and Prototype-Based Segmentation
 
 - Sparse and Complete Latent Organization for Geospatial Semantic Segmentation. CVPR'2022. [[Paper](https://openaccess.thecvf.com/content/CVPR2022/html/Yang_Sparse_and_Complete_Latent_Organization_for_Geospatial_Semantic_Segmentation_CVPR_2022_paper.html)]
+
+## Language-Guided Multi-Scale Segmentation
+
+- Rotated Multi-Scale Interaction Network for Referring Remote Sensing Image Segmentation. CVPR'2024. [[Paper](https://www.alphaxiv.org/abs/2312.12470)]

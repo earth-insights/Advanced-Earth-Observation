@@ -12,3 +12,7 @@
 ## Satellite Image Time Series
 
 - ViTs for SITS: Vision Transformers for Satellite Image Time Series. CVPR'2023. [[Paper](https://www.alphaxiv.org/abs/2301.04944)]
+
+## Efficient Vision Architectures
+
+- LeMeViT: Efficient Vision Transformer with Learnable Meta Tokens for Remote Sensing Image Interpretation. IJCAI'2024. [[Paper](https://www.alphaxiv.org/abs/2405.09789)]

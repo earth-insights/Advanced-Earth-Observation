@@ -84,3 +84,7 @@ Related model-specific evaluations are also listed under [vision-language models
 
 - On the Generalization of Representation Uncertainty in Earth Observation. ICCV'2025. [[Paper](https://www.alphaxiv.org/abs/2503.07082)]
 - Benchmarking Object Detectors under Real-World Distribution Shifts in Satellite Imagery. CVPR'2025. [[Paper](https://www.alphaxiv.org/abs/2503.19202)]
+
+## Efficient Architecture Search
+
+- HyTAS: A Hyperspectral Image Transformer Architecture Search Benchmark and Analysis. ECCV'2024. [[Paper](https://www.alphaxiv.org/abs/2407.16269)]

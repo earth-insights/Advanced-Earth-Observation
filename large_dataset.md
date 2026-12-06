@@ -31,3 +31,11 @@
 ## Temporal and Change Monitoring
 
 - DynamicEarthNet: Daily Multi-Spectral Satellite Dataset for Semantic Change Segmentation. CVPR'2022. [[Paper](https://www.alphaxiv.org/abs/2203.12560)]
+
+## Multiview Aerial Perception
+
+- Multiview Aerial Visual RECognition (MAVREC): Can Multi-view Improve Aerial Visual Perception?. CVPR'2024. [[Paper](https://www.alphaxiv.org/abs/2312.04548)]
+
+## Synthetic-to-Real Aerial Understanding
+
+- SkyScenes: A Synthetic Dataset for Aerial Scene Understanding. ECCV'2024. [[Paper](https://www.alphaxiv.org/abs/2312.06719)]
