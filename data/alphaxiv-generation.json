@@ -312,8 +312,12 @@
       "observation": "queued-or-generating-after-request",
       "followUp": "Verify full English and Chinese bodies; import only complete results",
       "latestUiCheck": {
-        "checkedAt": "2026-12-06T08:18:43+00:00",
-        "state": "waiting-retry"
+        "checkedAt": "2026-12-06T08:33:38+00:00",
+        "state": "full-chinese-body-verified"
+      },
+      "latestImportCheck": {
+        "checkedAt": "2026-12-06T08:34:14+00:00",
+        "state": "bilingual-imported"
       }
     },
     "arxiv-2607.27278": {
@@ -419,9 +423,12 @@
       "observation": "queued-or-generating-after-request",
       "followUp": "Verify full English and Chinese bodies; import only complete results",
       "latestUiCheck": {
-        "checkedAt": "2026-12-06T08:26:32+00:00",
-        "state": "request-accepted",
-        "notice": "已请求 AI 概述。"
+        "checkedAt": "2026-12-06T08:29:31+00:00",
+        "state": "full-chinese-body-verified"
+      },
+      "latestImportCheck": {
+        "checkedAt": "2026-12-06T08:30:11+00:00",
+        "state": "bilingual-imported"
       }
     },
     "paper-a910fd72280e99": {
@@ -1834,8 +1841,8 @@
   },
   "retryPass": {
     "startedAt": "2026-12-06T08:07:29+00:00",
-    "checkedAt": "2026-12-06T08:26:32+00:00",
-    "fullChineseBodiesVerified": 25,
+    "checkedAt": "2026-12-06T08:34:14+00:00",
+    "fullChineseBodiesVerified": 27,
     "rateLimit": {
       "observedAt": "2026-12-06T08:21:08+00:00",
       "arxiv": "2103.16607",
@@ -1861,13 +1868,19 @@
       }
     ],
     "uniquePapersAttempted": 27,
-    "bilingualImportedInPass": 25,
-    "importedTotal": 347,
-    "verifiedIdentifierBacklogRemaining": 159,
+    "bilingualImportedInPass": 27,
+    "importedTotal": 349,
+    "verifiedIdentifierBacklogRemaining": 157,
     "recoveryCheck": {
       "checkedAt": "2026-12-06T08:26:32+00:00",
       "arxiv": "2103.16607",
-      "result": "Single normal request accepted after five-minute cooldown; other requests remain spaced"
-    }
+      "result": "Single normal request accepted after five-minute cooldown; other requests remain spaced",
+      "nextSpacedRequest": {
+        "checkedAt": "2026-12-06T08:28:29+00:00",
+        "arxiv": "2605.01250",
+        "result": "Accepted after an interval of 114 seconds; full English and Chinese bodies subsequently verified and imported"
+      }
+    },
+    "unfinishedGenerationTabs": 0
   }
 }
