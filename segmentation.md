@@ -16,20 +16,41 @@
 - SegEarth-OV3: Exploring SAM 3 for Open-Vocabulary Semantic Segmentation in Remote Sensing Images. arXiv'2025. [[Paper](https://arxiv.org/abs/2512.08730) | [Code](https://github.com/earth-insights/SegEarth-OV-3/tree/main)]
 - Reducing semantic ambiguity in open-vocabulary remote sensing image segmentation via knowledge graph-enhanced class representations. ISPRS P&RS'2026. [[Paper](https://www.sciencedirect.com/science/article/pii/S0924271625004666) | [Code](https://github.com/HuangWBill/KG-OVRSeg)]
 - Few-Shot Open-Vocabulary Remote Sensing Segmentation via Textual Inversion. arXiv'2026. [[Paper](https://arxiv.org/abs/2607.25563)]
+- AdaSeg: Image-Adaptive Configuration for Open-Vocabulary Remote Sensing Semantic Segmentation. arXiv'2026. [[Paper](https://arxiv.org/abs/2611.37175)]
+- PhraseSAM: Phrase Selection and Class Correction for Open-Vocabulary Remote Sensing Segmentation. arXiv'2026. [[Paper](https://arxiv.org/abs/2611.36989)]
+- HS-OVSeg: Multi-Granularity Open-Vocabulary Semantic Segmentation in Remote Sensing via Heterogeneous Supervision. arXiv'2026. [[Paper](https://arxiv.org/abs/2611.32518)]
+- ROSE-SAM3: Response-Oriented Prompt Selection for Open-Vocabulary Remote Sensing Segmentation. arXiv'2026. [[Paper](https://arxiv.org/abs/2611.28112) | [Project](https://github.com/YanghuiSong/ROSE-SAM3)]
+- Puzzle: One Pass Is Not Enough for Open-Vocabulary Remote Sensing Segmentation. arXiv'2026. [[Paper](https://arxiv.org/abs/2611.19146)]
+- SatOV: Restoring Spatial Priors for Training-Free Open-Vocabulary Segmentation in Remote Sensing Imagery. arXiv'2026. [[Paper](https://arxiv.org/abs/2609.22834)]
+- Standalone DINOv3 for Training-Free Open-Vocabulary Semantic Segmentation in Remote Sensing. arXiv'2026. [[Paper](https://arxiv.org/abs/2608.03023)]
+- DINO Soars: DINOv3 for Open-Vocabulary Semantic Segmentation of Remote Sensing Imagery. arXiv'2026. [[Paper](https://arxiv.org/abs/2605.03175) | [Project](https://github.com/rfaulk/DINO_Soars)]
+- Decouple and Rectify: Semantics-Preserving Structural Enhancement for Open-Vocabulary Remote Sensing Segmentation. arXiv'2026. [[Paper](https://arxiv.org/abs/2604.02010)]
+- ConInfer: Context-Aware Inference for Training-Free Open-Vocabulary Remote Sensing Segmentation. arXiv'2026. [[Paper](https://arxiv.org/abs/2603.29271) | [Project](https://github.com/Dog-Yang/ConInfer)]
+- MM-OVSeg:Multimodal Optical-SAR Fusion for Open-Vocabulary Segmentation in Remote Sensing. arXiv'2026. [[Paper](https://arxiv.org/abs/2603.17528) | [Project](https://github.com/Jimmyxichen/MM-OVSeg)]
+- UniGeoSeg: Towards Unified Open-World Segmentation for Geospatial Scenes. arXiv'2025. [[Paper](https://arxiv.org/abs/2511.23332) | [Project](https://github.com/MiliLab/UniGeoSeg)]
+- Text2Seg: Remote Sensing Image Semantic Segmentation via Text-Guided Visual Foundation Models. arXiv'2023. [[Paper](https://arxiv.org/abs/2304.10597) | [Project](https://github.com/zhangjielu321/Text2Seg)]
 
 ## Reasoning Segmentation
 
 - SegEarth-R1: Geospatial Pixel Reasoning via Large Language Model. arXiv'2025. [[Paper](https://arxiv.org/abs/2504.09644) | [Code](https://github.com/earth-insights/SegEarth-R1)]
-- LISAt: Language-Instructed Segmentation Assistant for Satellite Imagery. arXiv'2025. [[Paper](https://arxiv.org/abs/2505.02829)] | [[Code](https://github.com/lisat-bair/LISAt_code)]]
+- LISAt: Language-Instructed Segmentation Assistant for Satellite Imagery. arXiv'2025. [[Paper](https://arxiv.org/abs/2505.02829) | [Code](https://github.com/lisat-bair/LISAt_code)]
 - RemoteReasoner: Towards Unifying Geospatial Reasoning Workflow. arXiv'2025. [[Paper](https://arxiv.org/abs/2507.19280)]
 - Geo-R1: Improving Few-Shot Geospatial Referring Expression Understanding with Reinforcement Fine-Tuning. arXiv'2025. [[Paper](https://arxiv.org/abs/2509.21976) | [Code](https://geo-r1.github.io/)]
 - SegEarth-R2: Towards Comprehensive Language-guided Segmentation for Remote Sensing Images. CVPR'2026. [[Paper](https://arxiv.org/abs/2512.20013) | [Code](https://github.com/earth-insights/SegEarth-R2)]
 - Urban Socio-Semantic Segmentation with Vision-Language Reasoning. ICLR'2026. [[Paper](https://arxiv.org/abs/2601.10477) | [Code](https://github.com/AMAP-ML/SocioReasoner)]
 - GeoSeg: Training-Free Reasoning-Driven Segmentation in Remote Sensing Imagery. arXiv'2026. [[Paper](https://arxiv.org/abs/2603.03983)]
+- FFSeg: Freeze-and-Fuse for Remote Sensing Reasoning Segmentation. arXiv'2026. [[Paper](https://arxiv.org/abs/2612.03399) | [Project](https://github.com/zhangyifan25/FFSeg)]
+- GeoScope: What to Mask and What to Merge in Remote Sensing Reasoning Segmentation. arXiv'2026. [[Paper](https://arxiv.org/abs/2611.35590) | [Project](https://github.com/YeeCharm/GeoScope)]
+- RSReasoner: Reformulating and Auditing Geospatial Reasoning Segmentation. arXiv'2026. [[Paper](https://arxiv.org/abs/2611.32536) | [Project](https://github.com/Ricardo-XZ/RSReasoner)]
+- GeoReason: Bridging Logical Reasoning and Spatial Fidelity in Remote Sensing Segmentation. arXiv'2026. [[Paper](https://arxiv.org/abs/2610.23416) | [Project](https://github.com/Fanc0126/GeoReason)]
+- FIRM: Fine-Grained Intra-Token Representation of Masks for Remote Sensing Reasoning Segmentation. arXiv'2026. [[Paper](https://arxiv.org/abs/2608.13980)]
+- Geospatial-Reasoning-Driven Vocabulary-Agnostic Remote Sensing Semantic Segmentation. arXiv'2026. [[Paper](https://arxiv.org/abs/2602.08206)]
+- Bridging Semantics and Geometry: A Decoupled LVLM-SAM Framework for Reasoning Segmentation in Optical Remote Sensing. arXiv'2025. [[Paper](https://arxiv.org/abs/2512.19302)]
+- GRASP: Geospatial pixel Reasoning viA Structured Policy learning. arXiv'2025. [[Paper](https://arxiv.org/abs/2508.17102)]
 
 ## LLM/VLM-based Referring Expression Segmentation
 
-- RSUniVLM: A Unified Vision Language Model for Remote Sensing via Granularity-oriented Mixture of Experts. arXiv'2024. [[Paper](https://arxiv.org/abs/2412.05679) | [Code](https://github.com/xuliu-cyber/RSUniVLM)]]
+- RSUniVLM: A Unified Vision Language Model for Remote Sensing via Granularity-oriented Mixture of Experts. arXiv'2024. [[Paper](https://arxiv.org/abs/2412.05679) | [Code](https://github.com/xuliu-cyber/RSUniVLM)]
 - GeoGround: A Unified Large Vision-Language Model. for Remote Sensing Visual Grounding. arXiv'2024. [[Paper](http://arxiv.org/abs/2411.11904) | [Code](https://github.com/zytx121/GeoGround)]
 - GeoPix: Multi-Modal Large Language Model for Pixel-level Image Understanding in Remote Sensing. arXiv'2025. [[Paper](https://arxiv.org/abs/2501.06828) | [Code](https://github.com/Norman-Ou/GeoPix)]
 - Falcon: A Remote Sensing Vision-Language Foundation Model. arXiv'2025. [[Paper](https://arxiv.org/abs/2503.11070) | [Code](https://github.com/TianHuiLab/Falcon)]
@@ -50,3 +71,15 @@
 ## Parameter-efficient Fine-tuning
 
 - SpectralX: Parameter-efficient Domain Generalization for Spectral Remote Sensing Foundation Models. arXiv'2025. [[Paper](https://arxiv.org/abs/2508.01731) | [Code](https://github.com/YuxiangZhang-BIT/SpectralX)]
+
+## Foundation Models for Referring and Instance Segmentation
+
+- ViRefSAM: Visual Reference-Guided Segment Anything Model for Remote Sensing Segmentation. arXiv'2025. [[Paper](https://arxiv.org/abs/2507.02294)]
+- RS2-SAM2: Customized SAM2 for Referring Remote Sensing Image Segmentation. arXiv'2025. [[Paper](https://arxiv.org/abs/2503.07266)]
+- RSRefSeg: Referring Remote Sensing Image Segmentation with Foundation Models. arXiv'2025. [[Paper](https://arxiv.org/abs/2501.06809) | [Project](https://github.com/KyanChen/RSRefSeg)]
+- GeoSAM: Fine-tuning SAM with Multi-Modal Prompts for Mobility Infrastructure Segmentation. arXiv'2023. [[Paper](https://arxiv.org/abs/2311.11319) | [Project](https://github.com/rafiibnsultan/GeoSAM)]
+- RSPrompter: Learning to Prompt for Remote Sensing Instance Segmentation based on Visual Foundation Model. arXiv'2023. [[Paper](https://arxiv.org/abs/2306.16269)]
+
+## Foundation Models for Spectral Segmentation
+
+- SPEX: A Vision-Language Model for Land Cover Extraction on Spectral Remote Sensing Images. arXiv'2025. [[Paper](https://arxiv.org/abs/2508.05202) | [Project](https://github.com/MiliLab/SPEX)]

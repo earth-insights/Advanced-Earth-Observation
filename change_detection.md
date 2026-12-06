@@ -36,7 +36,24 @@
 - SegEarth-OV3: Exploring SAM 3 for Open-Vocabulary Semantic Segmentation in Remote Sensing Images. arXiv'2025. [[Paper](https://arxiv.org/abs/2512.08730) | [Code](https://github.com/earth-insights/SegEarth-OV-3)]
 - ReA-OVCD: Reliability-Aware Open-Vocabulary Change Detection via Semantic and Spatial Refinement. arXiv'2026. [[Paper](https://arxiv.org/abs/2606.20032) | [Code](https://github.com/Funny0101/ReA-OVCD)]
 - Look Back Before You Change: Exploring Multimodal LLM Feedback for Training-free Open-Vocabulary Change Detection. arXiv'2026. [[Paper](https://arxiv.org/abs/2611.38701)]
+- OpenDPR: Open-Vocabulary Change Detection via Vision-Centric Diffusion-Guided Prototype Retrieval for Remote Sensing Imagery. arXiv'2026. [[Paper](https://arxiv.org/abs/2603.27645) | [Project](https://github.com/guoqi2002/OpenDPR)]
+- Semantic-CD: Remote Sensing Image Semantic Change Detection towards Open-vocabulary Setting. arXiv'2025. [[Paper](https://arxiv.org/abs/2501.06808)]
 
 ## Question Answering and Grounding
 
 - Show Me What and Where has Changed? Question Answering and Grounding for Remote Sensing Change Detection. arXiv'2024. [[Paper](https://arxiv.org/abs/2410.23828) | [Code](https://github.com/like413/VisTA)]
+
+## Foundation Models for Change Detection
+
+- RSBuilding: Towards General Remote Sensing Image Building Extraction and Change Detection with Foundation Model. arXiv'2024. [[Paper](https://arxiv.org/abs/2403.07564)]
+- Segment Any Change. arXiv'2024. [[Paper](https://arxiv.org/abs/2402.01188) | [Project](https://github.com/Z-Zheng/pytorch-change-models)]
+- Time Travelling Pixels: Bitemporal Features Integration with Foundation Model for Remote Sensing Image Change Detection. arXiv'2023. [[Paper](https://arxiv.org/abs/2312.16202)]
+
+## Language-Guided Change Understanding
+
+- Referring Change Detection in Remote Sensing Imagery. arXiv'2025. [[Paper](https://arxiv.org/abs/2512.11719) | [Project](https://yilmazkorkmaz1.github.io/RCD/)]
+- BTCChat: Advancing Remote Sensing Bi-temporal Change Captioning with Multimodal Large Language Model. arXiv'2025. [[Paper](https://arxiv.org/abs/2509.05895) | [Project](https://github.com/IntelliSensing/BTCChat)]
+- CCExpert: Advancing MLLM Capability in Remote Sensing Change Captioning with Difference-Aware Integration and a Foundational Dataset. arXiv'2024. [[Paper](https://arxiv.org/abs/2411.11360) | [Project](https://github.com/Meize0729/CCExpert)]
+- CDChat: A Large Multimodal Model for Remote Sensing Change Description. arXiv'2024. [[Paper](https://arxiv.org/abs/2409.16261)]
+- ChangeChat: An Interactive Model for Remote Sensing Change Analysis via Multimodal Instruction Tuning. arXiv'2024. [[Paper](https://arxiv.org/abs/2409.08582) | [Project](https://github.com/hanlinwu/ChangeChat)]
+- Semantic-CC: Boosting Remote Sensing Image Change Captioning via Foundational Knowledge and Semantic Guidance. arXiv'2024. [[Paper](https://arxiv.org/abs/2407.14032)]

@@ -17,6 +17,11 @@
 - Object Fidelity Diffusion for Remote Sensing Image Generation. arXiv'2025. [[Paper](https://arxiv.org/abs/2508.10801) | [Code](https://github.com/VisionXLab/OF-Diff)]
 - Remote Sensing-Oriented World Model. arXiv'2025. [[Paper](https://arxiv.org/abs/2509.17808)]
 - OSMGen: Highly Controllable Generation of Satellite Images from Structured Data. NeurIPS'2025 UrbanAI Workshop. [[Paper](https://arxiv.org/abs/2511.00345) | [Code](https://github.com/amir-zsh/OSMGen)]
+- ControlEarth: Controllable Ultra-High-Resolution Image Generation for Earth Observation. arXiv'2026. [[Paper](https://arxiv.org/abs/2612.06315) | [Project](https://conquer997.github.io/ControlEarth/)]
+- GeoGrain: Granularity-Aware Layout-to-Image Generation for Small Objects in Remote Sensing Imagery. arXiv'2026. [[Paper](https://arxiv.org/abs/2611.38211) | [Project](https://kaist-viclab.github.io/GeoGrain_site/)]
+- GeoCore-9B: Towards Geo-Aware Generative Foundation Models in Earth Observation. NeurIPS'2026. [[Paper](https://arxiv.org/abs/2608.01896) | [Project](https://kaist-viclab.github.io/GeoCore-9B_site/)]
+- TerraDiT: Point-Conditioned Diffusion Transformer for Satellite Image Synthesis. arXiv'2026. [[Paper](https://arxiv.org/abs/2603.02172) | [Project](https://github.com/mvrl/TerraDiT)]
+- RSDiff: Remote Sensing Image Generation from Text Using Diffusion Model. arXiv'2023. [[Paper](https://arxiv.org/abs/2309.02455)]
 
 ## Hyperspectral Image Generation
 
@@ -26,3 +31,17 @@
 
 - 3D City Generation from A Single Satellite Image with Cascaded Latent Diffusion. ICCV'2025. [[Paper](https://arxiv.org/abs/2507.04403)]
 - EarthCrafter: Scalable 3D Earth Generation via Dual-Sparse Latent Diffusion. arXiv'2025. [[Paper](https://arxiv.org/abs/2507.16535) | [Code](https://whiteinblue.github.io/earthcrafter/)]
+
+## World Models and Any-Modal Generation
+
+- EAGLE: Evidence-Aware Generative LatEnts for Any-Modal Earth Observation. arXiv'2026. [[Paper](https://arxiv.org/abs/2611.39279) | [Project](https://buddhi19.github.io/EAGLE/)]
+- WeatherDreamer: Learning a World Model from Multimodal Earth Observations. arXiv'2026. [[Paper](https://arxiv.org/abs/2611.18393)]
+- OmniRSI: Taming Latent Diffusion for Unified Multimodal Remote Sensing Image Generation. arXiv'2026. [[Paper](https://arxiv.org/abs/2610.15414) | [Project](https://github.com/MiliLab/OmniRSI)]
+- EO-WM: A Physically Informed World Model for Probabilistic Earth Observation Forecasting. arXiv'2026. [[Paper](https://arxiv.org/abs/2606.27277) | [Project](https://github.com/hku-sail/EO-WM)]
+- MetaEarth-MM: Unified Multimodal Remote Sensing Image Generation with Scene-centered Joint Modeling. arXiv'2026. [[Paper](https://arxiv.org/abs/2605.20090) | [Project](https://github.com/YZPioneer/MetaEarth-MM)]
+- DiffObs: Generative Diffusion for Global Forecasting of Satellite Observations. ICLRW'2024. [[Paper](https://arxiv.org/abs/2404.06517)]
+
+## Cross-Sensor Generation
+
+- HuiYanEarth-SAR: A Foundation Model for High-Fidelity and Low-Cost Global Remote Sensing Imagery Generation. arXiv'2026. [[Paper](https://arxiv.org/abs/2604.11444)]
+- SAR-to-RGB Translation with Latent Diffusion for Earth Observation. arXiv'2025. [[Paper](https://arxiv.org/abs/2504.11154)]

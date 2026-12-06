@@ -1,0 +1,26 @@
+# Earth Observation Embeddings
+
+Reusable satellite embeddings, aligned multimodal representations, and studies of interpretation and transfer.
+
+## Global Satellite Embeddings
+
+- TESSERA: Temporal Embeddings of Surface Spectra for Earth Representation and Analysis. arXiv'2025. [[Paper](https://arxiv.org/abs/2506.20380) | [Code](https://github.com/ucam-eo)]
+- OlmoEarth v1.3: Embeddings. arXiv'2026. [[Paper](https://arxiv.org/abs/2610.32294)]
+- TESSERA v2: Scaling Pixel-wise Earth Foundation Models. arXiv'2026. [[Paper](https://arxiv.org/abs/2607.03949) | [Project](https://github.com/ucam-eo/tessera)]
+- Any Model, Any Place, Any Time: Get Remote Sensing Foundation Model Embeddings On Demand. arXiv'2026. [[Paper](https://arxiv.org/abs/2602.23678) | [Project](https://github.com/cybergis/rs-embed)]
+- AlphaEarth Foundations: An embedding field model for accurate and efficient global mapping from sparse label data. arXiv'2025. [[Paper](https://arxiv.org/abs/2507.22291)]
+- Global and Dense Embeddings of Earth: Major TOM Floating in the Latent Space. arXiv'2024. [[Paper](https://arxiv.org/abs/2412.05600)]
+
+## Aligned and Multimodal Embeddings
+
+- VLM2GeoVec: Toward Universal Multimodal Embeddings for Remote Sensing. arXiv'2025. [[Paper](https://arxiv.org/abs/2512.11490)]
+- Geo-Embed: Towards Unified Multimodal Embeddings for Urban Understanding. arXiv'2026. [[Paper](https://arxiv.org/abs/2608.03826)]
+- Towards Consistent Geospatial Representations: Aligning One Encoder to Many Foundation Models. arXiv'2026. [[Paper](https://arxiv.org/abs/2610.28313)]
+
+## Interpretability and Transfer
+
+- How, Not What: Attributing Downstream Predictions to Named Concepts in Geospatial Foundation Model Embeddings. arXiv'2026. [[Paper](https://arxiv.org/abs/2612.03331)]
+- Decomposing Earth Embeddings with Sparse Autoencoders. arXiv'2026. [[Paper](https://arxiv.org/abs/2611.11398) | [Project](https://github.com/EarthyScience/geosae)]
+- When local gains fail to transfer: Frozen Earth-observation embeddings across wildfires. arXiv'2026. [[Paper](https://arxiv.org/abs/2609.34602)]
+- Earth Embeddings Reveal Diverse Urban Signals from Space. arXiv'2026. [[Paper](https://arxiv.org/abs/2604.03456)]
+- From Pixels to Patches: Pooling Strategies for Earth Embeddings. arXiv'2026. [[Paper](https://arxiv.org/abs/2603.02080)]

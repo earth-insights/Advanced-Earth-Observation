@@ -1,5 +1,7 @@
 # Advanced Pretraining
 
+See also [surveys](surveys.md), [benchmarks](benchmarks.md), and [Earth observation embeddings](embeddings.md).
+
 ## Semi- / Supervised Learning
 
 - SatlasPretrain: A Large-Scale Dataset for Remote Sensing Image Understanding. ICCV'2023. [[Paper](https://arxiv.org/abs/2211.15660) | [Code](https://github.com/allenai/satlas)]
@@ -32,7 +34,6 @@
 - CGEarthEye: A High-Resolution Remote Sensing Vision Foundation Model Based on the Jilin-1 Satellite Constellation. arXiv'2025. [[Paper](https://arxiv.org/abs/2507.00356)]
 - DINOv3. arXiv'2025. [[Paper](https://arxiv.org/abs/2508.10104) | [Code](https://github.com/facebookresearch/dinov3)]
 - SatDINO: A Deep Dive into Self-Supervised Pretraining for Remote Sensing. arXiv'2025. [[Paper](https://arxiv.org/abs/2508.21402) | [Code](https://github.com/strakaj/SatDINO)]
-- TESSERA: Temporal Embeddings of Surface Spectra for Earth Representation and Analysis. arXiv'2025. [[Paper](https://arxiv.org/abs/2506.20380) | [Code](https://github.com/ucam-eo)]
 
 ## Masked Image Modeling
 
@@ -77,6 +78,12 @@
 - StefaLand: An Efficient Geoscience Foundation Model That Improves Dynamic Land-Surface Predictions. arXiv'2025. [[Paper](https://arxiv.org/abs/2509.17942)]
 - GeoLink: Empowering Remote Sensing Foundation Model with OpenStreetMap Data. NeurIPS'2025. [[Paper](https://arxiv.org/abs/2509.26016) | [Code](https://github.com/bailubin/GeoLink_NeurIPS2025)]
 - OlmoEarth: StableLatentImageModeling for Multimodal Earth Observation. 2025. [[Page](https://pjreddie.com/) | [Paper](https://www.pjreddie.com/static/papers/OlmoEarth.pdf) | [Code](https://github.com/allenai/olmoearth_pretrain)]
+- Clay v1.5: An Open Sensor-Agnostic Earth Observation Foundation Model. arXiv'2026. [[Paper](https://arxiv.org/abs/2611.35966) | [Project](https://github.com/Clay-foundation/clay-v1.5-paper)]
+- FlexiMo: A Flexible Remote Sensing Foundation Model. arXiv'2025. [[Paper](https://arxiv.org/abs/2503.23844)]
+- SatVision-TOA: A Geospatial Foundation Model for Coarse-Resolution All-Sky Remote Sensing Imagery. arXiv'2024. [[Paper](https://arxiv.org/abs/2411.17000)]
+- A$^{2}$-MAE: A spatial-temporal-spectral unified remote sensing pre-training method based on anchor-aware masked autoencoder. arXiv'2024. [[Paper](https://arxiv.org/abs/2406.08079)]
+- Feature Guided Masked Autoencoder for Self-supervised Learning in Remote Sensing. arXiv'2023. [[Paper](https://arxiv.org/abs/2310.18653)]
+- CtxMIM: Context-Enhanced Masked Image Modeling for Remote Sensing Image Understanding. arXiv'2023. [[Paper](https://arxiv.org/abs/2310.00022)]
 
 ## Image-Text Contrastive Learning
 
@@ -90,7 +97,7 @@
 - DOFA-CLIP: Multimodal Vision-Language Foundation Models for Earth Observation. arXiv'2025. [[Paper](https://arxiv.org/abs/2503.06312) | [Code](https://github.com/xiong-zhitong/DOFA-CLIP)]
 - A Recipe for Improving Remote Sensing VLM Zero Shot Generalization. arXiv'2025. [[Paper](https://arxiv.org/abs/2503.08722)]
 - LRSCLIP: A Vision-Language Foundation Model for Aligning Remote Sensing Image with Longer Text. arXiv'2025. [[Paper](https://arxiv.org/abs/2503.19311)]
-- Annotation-Free Open-Vocabulary Segmentation for Remote-Sensing Images. arXiv'2025. [[Paper](arxiv.org/abs/2508.18067) | [Code](https://github.com/earth-insights/SegEarth-OV-2)]
+- Annotation-Free Open-Vocabulary Segmentation for Remote-Sensing Images. arXiv'2025. [[Paper](https://arxiv.org/abs/2508.18067) | [Code](https://github.com/earth-insights/SegEarth-OV-2)]
 - Enhancing Remote Sensing Vision-Language Models Through MLLM and LLM-Based High-Quality Image-Text Dataset Generation. arXiv'2025. [[Paper](https://arxiv.org/abs/2507.16716) | [Code](https://github.com/YiguoHe/HQRS-210K-and-HQRS-CLIP)]
 - SAR-TEXT: A Large-Scale SAR Image-Text Dataset Built with SAR-Narrator and A Progressive Learning Strategy for Downstream Tasks. arXiv'2025. [[Paper](https://arxiv.org/abs/2507.18743) | [Code](https://github.com/YiguoHe/SAR-TEXT)]
 - TimeSenCLIP: A Vision-Language Model for Remote Sensing Using Single-Pixel Time Series. arXiv'2025. [[Paper](https://arxiv.org/abs/2508.11919) | [Code](https://github.com/pallavijain-pj/TimeSenCLIP)]
@@ -98,18 +105,23 @@
 - Beyond the Visible: Multispectral Vision-Language Learning for Earth Observation. ECML PKDD'2025. [[Paper](https://arxiv.org/pdf/2503.15969) | [Code](https://github.com/IBM/MS-CLIP)]
 - Beyond AlphaEarth: Toward Human-Centered Spatial Representation via POI-Guided Contrastive Learning. arXiv'2025. [[Paper](https://arxiv.org/abs/2510.09894) | [Code](https://github.com/inwind0212/AETHER)]
 - SARVLM: A Vision Language Foundation Model for Semantic Understanding and Target Recognition in SAR Imagery. arXiv'2025. [[Paper](https://arxiv.org/abs/2510.22665)]
-- RSTeller: Scaling up visual language modeling in remote sensing with rich linguistic semantics from openly available data and large language models. ISPRS P&PS'2026. [[Paper](https://www.sciencedirect.com/science/article/pii/S0924271625004058) | [Code](https://github.com/CAESAR-Radi/SARCLIP)]
-- VLM2GeoVec: Toward Universal Multimodal Embeddings for Remote Sensing. arXiv'2025. [[Paper](https://arxiv.org/abs/2512.11490)]
-- SARCLIP: a multimodal foundation framework for SAR imagery via contrastive language-image pre-training. ISPRS P&PS'2026. [[Paper](https://arxiv.org/pdf/2408.14744) | [Code](https://github.com/SlytherinGe/RSTeller)]
+- RSTeller: Scaling up visual language modeling in remote sensing with rich linguistic semantics from openly available data and large language models. ISPRS P&RS'2025. [[Paper](https://doi.org/10.1016/j.isprsjprs.2025.05.002) | [Code](https://github.com/SlytherinGe/RSTeller)]
+- SARCLIP: a multimodal foundation framework for SAR imagery via contrastive language-image pre-training. ISPRS P&RS'2026. [[Paper](https://doi.org/10.1016/j.isprsjprs.2025.10.017) | [Code](https://github.com/CAESAR-Radi/SARCLIP)]
+- AlignJEPA: Predictive Vision-Language Alignment for Remote Sensing Foundation Models. arXiv'2026. [[Paper](https://arxiv.org/abs/2608.15456)]
+- A Vision-Language Framework for Multispectral Scene Representation Using Language-Grounded Features. arXiv'2025. [[Paper](https://arxiv.org/abs/2501.10144)]
+- FLAVARS: A Multimodal Foundational Language and Vision Alignment Model for Remote Sensing. arXiv'2025. [[Paper](https://arxiv.org/abs/2501.08490)]
+- Contrastive ground-level image and remote sensing pre-training improves representation learning for natural world imagery. ECCV'2024. [[Paper](https://arxiv.org/abs/2409.19439)]
+- Mind the Modality Gap: Towards a Remote Sensing Vision-Language Model via Cross-modal Alignment. arXiv'2024. [[Paper](https://arxiv.org/abs/2402.09816) | [Project](https://github.com/Orion-AI-Lab/MindTheModalityGap)]
+- S-CLIP: Semi-supervised Vision-Language Learning using Few Specialist Captions. NeurIPS'2023. [[Paper](https://arxiv.org/abs/2305.14095)]
 
 ## Multimodal Embeddings
 
-- Geo-Embed: Towards Unified Multimodal Embeddings for Urban Understanding. arXiv'2026. [[Paper](https://arxiv.org/abs/2608.03826)]
+See [Earth observation embeddings](embeddings.md) for TESSERA, VLM2GeoVec, Geo-Embed, global embedding products, and transfer studies.
 
 ## Vision-Location Contrastive Learning
 
 - CSP: Self-Supervised Contrastive Spatial Pre-Training for Geospatial-Visual Representations. ICML'2023. [[Paper](https://arxiv.org/abs/2305.01118) | [Code](https://gengchenmai.github.io/csp-website)]
-- GeoCLIP: Clip-Inspired Alignment between Locations and Images for Effective Worldwide Geo-localization. NeurIPS'2023. [[Paper]() | [Code]()]
+- GeoCLIP: Clip-Inspired Alignment between Locations and Images for Effective Worldwide Geo-localization. NeurIPS'2023. [[Paper](https://arxiv.org/abs/2309.16020) | [Code](https://github.com/VicenteVivan/geo-clip)]
 - SatCLIP: Global, General-Purpose Location Embeddings with Satellite Imagery. AAAI'2025. [[Paper](https://arxiv.org/abs/2311.17179) | [Code](https://github.com/microsoft/satclip)]
 - RANGE: Retrieval Augmented Neural Fields for Multi-Resolution Geo-Embeddings. CVPR'2025. [[Paper](https://arxiv.org/pdf/2502.19781)]
 - GAIR: Improving Multimodal Geo-Foundation Model with Geo-Aligned Implicit Representations. arXiv'2025. [[Paper](https://arxiv.org/abs/2503.16683)]
@@ -123,3 +135,56 @@
 
 - Can Generative Geospatial Diffusion Models Excel as Discriminative Geospatial Foundation Models? arXiv'2025. [[Paper](https://arxiv.org/abs/2503.07890)]
 
+## Temporal and Predictive Representation Learning
+
+- T-JEPA: A Temporal Joint-Embedding Predictive Architecture for Learning Better Remote Sensing Representations. arXiv'2026. [[Paper](https://arxiv.org/abs/2610.05731)]
+- A satellite foundation model for improved wealth monitoring. arXiv'2026. [[Paper](https://arxiv.org/abs/2604.23166)]
+- TerraFlow: Multimodal, Multitemporal Representation Learning for Earth Observation. arXiv'2026. [[Paper](https://arxiv.org/abs/2603.12762)]
+- TiMo: Spatiotemporal Foundation Model for Satellite Image Time Series. arXiv'2025. [[Paper](https://arxiv.org/abs/2505.08723) | [Project](https://github.com/MiliLab/TiMo)]
+- Paving the way toward foundation models for irregular and unaligned Satellite Image Time Series. arXiv'2024. [[Paper](https://arxiv.org/abs/2407.08448)]
+- EarthPT: a time series foundation model for Earth Observation. arXiv'2023. [[Paper](https://arxiv.org/abs/2309.07207) | [Project](https://github.com/aspiaspace/EarthPT)]
+- Lightweight, Pre-trained Transformers for Remote Sensing Timeseries. arXiv'2023. [[Paper](https://arxiv.org/abs/2304.14065)]
+
+## Multisensor and Domain-General Foundation Models
+
+- HeteroMix: A Metadata-Conditioned Mixture-of-Experts Foundation Model for Heterogeneous Earth Observation. arXiv'2026. [[Paper](https://arxiv.org/abs/2612.03257) | [Project](https://github.com/jinsun1999/HeteroMix)]
+- HighFM: Towards a Foundation Model for Learning Representations from High-Frequency Earth Observation Data. arXiv'2026. [[Paper](https://arxiv.org/abs/2604.04306)]
+- THOR: A Versatile Foundation Model for Earth Observation Climate and Society Applications. arXiv'2026. [[Paper](https://arxiv.org/abs/2601.16011)]
+- RAMEN: Resolution-Adjustable Multimodal Encoder for Earth Observation. CVPR'2026. [[Paper](https://arxiv.org/abs/2512.05025) | [Project](https://github.com/nicolashoudre/RAMEN)]
+- CSMoE: An Efficient Remote Sensing Foundation Model with Soft Mixture-of-Experts. arXiv'2025. [[Paper](https://arxiv.org/abs/2509.14104)]
+- TerraFM: A Scalable Foundation Model for Unified Multisensor Earth Observation. arXiv'2025. [[Paper](https://arxiv.org/abs/2506.06281) | [Project](https://github.com/mbzuai-oryx/TerraFM)]
+- RingMoE: Mixture-of-Modality-Experts Multi-Modal Foundation Models for Universal Remote Sensing Image Interpretation. arXiv'2025. [[Paper](https://arxiv.org/abs/2504.03166)]
+- DynamicVis: Dynamic Visual Perception for Efficient Remote Sensing Foundation Models. arXiv'2025. [[Paper](https://arxiv.org/abs/2503.16426)]
+- SatMamba: Development of Foundation Models for Remote Sensing Imagery Using State Space Models. arXiv'2025. [[Paper](https://arxiv.org/abs/2502.00435)]
+- CrossEarth: Geospatial Vision Foundation Model for Domain Generalizable Remote Sensing Semantic Segmentation. arXiv'2024. [[Paper](https://arxiv.org/abs/2410.22629) | [Project](https://github.com/VisionXLab/CrossEarth)]
+- RingMo-Aerial: An Aerial Remote Sensing Foundation Model With Affine Transformation Contrastive Learning. arXiv'2024. [[Paper](https://arxiv.org/abs/2409.13366)]
+- RS-DFM: A Remote Sensing Distributed Foundation Model for Diverse Downstream Tasks. arXiv'2024. [[Paper](https://arxiv.org/abs/2406.07032)]
+
+## Ocean and Ecological Foundation Models
+
+- FLORO: A Multimodal Geospatial Foundation Model for Ecological Remote Sensing Across Sensors and Scales. arXiv'2026. [[Paper](https://arxiv.org/abs/2605.28174)]
+- OceanMAE: A Foundation Model for Ocean Remote Sensing. arXiv'2026. [[Paper](https://arxiv.org/abs/2604.08171)]
+
+## Efficient Adaptation and Distillation
+
+- Pale Blue Dot on a Dime: Compute-Efficient Foundation Model Pretraining for Remote Sensing. arXiv'2026. [[Paper](https://arxiv.org/abs/2612.03025)]
+- Reuse, Don't Retrain: Efficient, Modality-Versatile Geospatial Foundation Models through Feature Distillation. arXiv'2026. [[Paper](https://arxiv.org/abs/2610.32566)]
+- Fine-tune Smarter, Not Harder: Parameter-Efficient Fine-Tuning for Geospatial Foundation Models. arXiv'2025. [[Paper](https://arxiv.org/abs/2504.17397) | [Project](https://github.com/IBM/peft-geofm)]
+- Parameter-Efficient Adaptation of Geospatial Foundation Models through Embedding Deflection. ICCV'2025. [[Paper](https://arxiv.org/abs/2503.09493)]
+- Neural Embedding Compression For Efficient Multi-Task Earth Observation Modelling. IGARSS'2024. [[Paper](https://arxiv.org/abs/2403.17886)]
+
+## SAR and Hyperspectral Foundation Models
+
+- SARVIA: Fast-Adapting the Strong SAR Foundation Models That Are Already in Your MLLMs. arXiv'2026. [[Paper](https://arxiv.org/abs/2611.22273) | [Project](https://github.com/zcablii/SARVIA)]
+- XuanJian-DINOSAR: A SAR Foundation Model Based on Global and Local Semantic Consistency. arXiv'2026. [[Paper](https://arxiv.org/abs/2611.06105)]
+- SAREO-FM: Decoupled Semantic Supervision for SAR-EO Foundation Models. arXiv'2026. [[Paper](https://arxiv.org/abs/2610.09317) | [Project](https://kaist-viclab.github.io/SAREO-FM_site/)]
+- HyperSAM: A Promptable Foundation Model for Hyperspectral Remote Sensing. arXiv'2026. [[Paper](https://arxiv.org/abs/2609.37340)]
+- SARATR-X-v2: Scale-Aware Structural Pre-Training for SAR Foundation Models. arXiv'2026. [[Paper](https://arxiv.org/abs/2607.23238)]
+- HyperFM: An Efficient Hyperspectral Foundation Model with Spectral Grouping. arXiv'2026. [[Paper](https://arxiv.org/abs/2604.21127) | [Project](https://github.com/umbc-sanjaylab/HyperFM)]
+- CrossEarth-SAR: A SAR-Centric and Billion-Scale Geospatial Foundation Model for Domain Generalizable Semantic Segmentation. arXiv'2026. [[Paper](https://arxiv.org/abs/2603.12008)]
+- SIGMAE: A Spectral-Index-Guided Foundation Model for Multispectral Remote Sensing. arXiv'2026. [[Paper](https://arxiv.org/abs/2603.07463) | [Project](https://github.com/zxk688/SIGMAE)]
+- A Complex-valued SAR Foundation Model Based on Physically Inspired Representation Learning. arXiv'2025. [[Paper](https://arxiv.org/abs/2504.11999)]
+- Towards Scalable Foundation Model for Multi-modal and Hyperspectral Geospatial Data. arXiv'2025. [[Paper](https://arxiv.org/abs/2503.12843)]
+- SAR-W-MixMAE: SAR Foundation Model Training Using Backscatter Power Weighting. arXiv'2025. [[Paper](https://arxiv.org/abs/2503.01181)]
+- SpectralEarth: Training Hyperspectral Foundation Models at Scale. arXiv'2024. [[Paper](https://arxiv.org/abs/2408.08447)]
+- SARATR-X: Toward Building A Foundation Model for SAR Target Recognition. arXiv'2024. [[Paper](https://arxiv.org/abs/2405.09365) | [Project](https://github.com/waterdisappear/SARATR-X)]

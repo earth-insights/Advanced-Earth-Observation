@@ -14,9 +14,21 @@
 
 ## LLM-based Detection / Grounding
 
-- RSUniVLM: A Unified Vision Language Model for Remote Sensing via Granularity-oriented Mixture of Experts. arXiv'2024. [[Paper](https://arxiv.org/abs/2412.05679) | [Code](https://github.com/xuliu-cyber/RSUniVLM)]]
+- RSUniVLM: A Unified Vision Language Model for Remote Sensing via Granularity-oriented Mixture of Experts. arXiv'2024. [[Paper](https://arxiv.org/abs/2412.05679) | [Code](https://github.com/xuliu-cyber/RSUniVLM)]
 - GeoGround: A Unified Large Vision-Language Model. for Remote Sensing Visual Grounding. arXiv'2024. [[Paper](http://arxiv.org/abs/2411.11904) | [Code](https://github.com/zytx121/GeoGround)]
 - Falcon: A Remote Sensing Vision-Language Foundation Model. arXiv'2025. [[Paper](https://arxiv.org/abs/2503.11070) | [Code](https://github.com/TianHuiLab/Falcon)]
 - EarthMind: Towards Multi-Granular and Multi-Sensor Earth Observation with Large Multimodal Models. arXiv'2025. [[Paper](https://arxiv.org/abs/2506.01667) | [Code](https://github.com/shuyansy/EarthMind)]
 - RemoteSAM: Towards Segment Anything for Earth Observation. ACMMM'2025. [[Paper](https://arxiv.org/abs/2505.18022) | [Code](https://github.com/1e12Leon/RemoteSAM)]
 - GeoMag: A Vision-Language Model for Pixel-level Fine-Grained Remote Sensing Image Parsing. arXiv'2025. [[Paper](https://arxiv.org/abs/2507.05887)]
+
+## Open-World and Multimodal Detection
+
+- SetOPD: From Few Visual Exemplars to Multimodal Candidate Sets for Remote-Sensing Open-Prompt Detection. arXiv'2026. [[Paper](https://arxiv.org/abs/2609.32529)]
+- Hyperbolic Geometry for Open-World Object Detection in Remote Sensing Imagery. arXiv'2026. [[Paper](https://arxiv.org/abs/2609.09626)]
+- Beyond Open Vocabulary: Multimodal Prompting for Object Detection in Remote Sensing Images. arXiv'2026. [[Paper](https://arxiv.org/abs/2602.01954)]
+
+## Language-Guided Grounding and Counting
+
+- A Unified Framework and Dataset for Oriented Object Visual Grounding in Remote Sensing. arXiv'2026. [[Paper](https://arxiv.org/abs/2609.28230) | [Project](https://github.com/wokaikaixinxin/ai4rs)]
+- RS-OVC: Open-Vocabulary Counting for Remote-Sensing Data. arXiv'2026. [[Paper](https://arxiv.org/abs/2604.08704)]
+- RSGround-R1: Rethinking Remote Sensing Visual Grounding through Spatial Reasoning. arXiv'2026. [[Paper](https://arxiv.org/abs/2601.21634)]
