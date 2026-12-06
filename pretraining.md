@@ -63,13 +63,13 @@ See also [surveys](surveys.md), [benchmarks](benchmarks.md), and [Earth observat
 - OReole-FM: successes and challenges toward billion-parameter foundation models for high-resolution satellite imagery. SIGSPATIAL'2024. [[Paper](https://www.alphaxiv.org/abs/2410.19965)]
 - SatVision-TOA: A Geospatial Foundation Model for Coarse-Resolution All-Sky Remote Sensing Imagery. arXiv'2024. [[Paper](https://www.alphaxiv.org/abs/2411.17000)]
 - Prithvi-EO-2.0: A Versatile Multi-Temporal Foundation Model for Earth Observation Applications. arXiv'2024. [[Paper](https://www.alphaxiv.org/abs/2412.02732) | [Code](https://github.com/NASA-IMPACT/Prithvi-EO-2.0)]
-- AnySat: An Earth Observation Model for Any Resolutions, Scales, and Modalities. arXiv'2024. [[Paper](https://www.alphaxiv.org/abs/2412.14123) | [Code](https://github.com/gastruc/AnySat)]
 - S2MAE: A Spatial-Spectral Pretraining Foundation Model for Spectral Remote Sensing Data. CVPR'2024. [[Paper](https://openaccess.thecvf.com/content/CVPR2024/papers/Li_S2MAE_A_Spatial-Spectral_Pretraining_Foundation_Model_for_Spectral_Remote_Sensing_CVPR_2024_paper.pdf)]
 - Predicting Gradient is Better: Exploring Self-Supervised Learning for SAR ATR with a Joint-Embedding Predictive Architecture. ISPRS JP&RS'2024. [[Paper](https://www.sciencedirect.com/science/article/pii/S0924271624003514) | [Code](https://github.com/waterdisappear/SAR-JEPA)]
 - FoMo: Multi-Modal, Multi-Scale and Multi-Task Remote Sensing Foundation Models for Forest Monitoring. AAAI'2025. [[Paper](https://www.alphaxiv.org/abs/2312.10114) | [Code](https://github.com/RolnickLab/FoMo-Bench)]
 - HyperSIGMA: Hyperspectral Intelligence Comprehension Foundation Model. TPAMI'2025. [[Paper](https://www.alphaxiv.org/abs/2406.11519) | [Code](https://github.com/WHU-Sigma/HyperSIGMA)]
 - Harnessing Massive Satellite Imagery with Efficient Masked Image Modeling. ICCV'2025. [[Paper](https://www.alphaxiv.org/abs/2406.11933) | [Code](https://github.com/MiliLab/SelectiveMAE)]
 - RS-vHeat: Heat Conduction Guided Efficient Remote Sensing Foundation Model. ICCV'2025. [[Paper](https://www.alphaxiv.org/abs/2411.17984)]
+- AnySat: One Earth Observation Model for Many Resolutions, Scales, and Modalities. CVPR'2025. [[Paper](https://www.alphaxiv.org/abs/2412.14123) | [Code](https://github.com/gastruc/AnySat)]
 - Galileo: Learning Global & Local Features of Many Remote Sensing Modalities. arXiv'2025. [[Paper](https://www.alphaxiv.org/abs/2502.09356) | [Code](https://github.com/nasaharvest/galileo)]
 - RoMA: Scaling up Mamba-based Foundation Models for Remote Sensing. NeurlPS'2025. [[Paper](https://www.alphaxiv.org/abs/2503.10392) | [Code](https://github.com/MiliLab/RoMA)]
 - Towards Privacy-preserved Pre-training of Remote Sensing Foundation Models with Federated Mutual-guidance Learning. ICCV'2025. [[Paper](https://www.alphaxiv.org/abs/2503.11051)]
@@ -205,3 +205,7 @@ See [Earth observation embeddings](embeddings.md) for TESSERA, VLM2GeoVec, Geo-E
 ## Detection-Specific Pretraining
 
 - MutDet: Mutually Optimizing Pre-training for Remote Sensing Object Detection. ECCV'2024. [[Paper](https://www.alphaxiv.org/abs/2407.09920)]
+
+## Urban Spatiotemporal Foundation Models
+
+- Diffusion Transformers as Open-World Spatiotemporal Foundation Models. NeurIPS'2025. [[Paper](https://www.alphaxiv.org/abs/2411.12164)]

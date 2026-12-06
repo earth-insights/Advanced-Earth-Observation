@@ -58,6 +58,7 @@ See also [agent evaluation](benchmarks.md#open-vocabulary-and-agent-evaluation).
 
 ## Embodied Geospatial Navigation
 
+- VELMA: Verbalization Embodiment of LLM Agents for Vision and Language Navigation in Street View. AAAI'2024. [[Paper](https://www.alphaxiv.org/abs/2307.06082)]
 - GOMAA-Geo: GOal Modality Agnostic Active Geo-localization. NeurIPS'2024. [[Paper](https://www.alphaxiv.org/abs/2406.01917)]
 - NeSy-Route: A Neural-Symbolic Benchmark for Constrained Route Planning in Remote Sensing. ECCV'2026. [[Paper](https://www.alphaxiv.org/abs/2603.16307)]
 - SatNav: A Scalable Benchmark for Long-Horizon UAV Vision-Language Navigation from Satellite Imagery. NeurIPS'2026. [[Paper](https://www.alphaxiv.org/abs/2609.31507)]

@@ -2923,15 +2923,15 @@
       "alphaXivVerifiedAt": "2026-12-06"
     },
     "arxiv-2412.14123": {
-      "title": "AnySat: An Earth Observation Model for Any Resolutions, Scales, and Modalities",
+      "title": "AnySat: One Earth Observation Model for Many Resolutions, Scales, and Modalities",
       "arxiv": "2412.14123",
-      "arxivVersion": null,
-      "year": 2024,
-      "venue": "arXiv",
+      "arxivVersion": 3,
+      "year": 2025,
+      "venue": "CVPR",
       "authors": [
         "Guillaume Astruc",
         "Nicolas Gonthier",
-        "Clement Mallet",
+        "Clément Mallet",
         "Loic Landrieu"
       ],
       "published": "2024-12-18T18:11:53Z",
@@ -2940,11 +2940,29 @@
       "abstractSource": "arXiv metadata (CC0)",
       "metadataSource": "https://arxiv.org/abs/2412.14123",
       "identityUrls": [
-        "https://www.alphaxiv.org/abs/2412.14123"
+        "https://www.alphaxiv.org/abs/2412.14123",
+        "https://openaccess.thecvf.com/content/CVPR2025/html/Astruc_AnySat_One_Earth_Observation_Model_for_Many_Resolutions_Scales_and_CVPR_2025_paper.html",
+        "https://arxiv.org/abs/2412.14123"
       ],
       "verifiedAt": "2026-12-06",
       "alphaXivUrl": "https://www.alphaxiv.org/abs/2412.14123",
-      "alphaXivVerifiedAt": "2026-12-06"
+      "alphaXivVerifiedAt": "2026-12-06",
+      "venueSource": "https://openaccess.thecvf.com/content/CVPR2025/html/Astruc_AnySat_One_Earth_Observation_Model_for_Many_Resolutions_Scales_and_CVPR_2025_paper.html",
+      "authorSource": "https://openaccess.thecvf.com/content/CVPR2025/html/Astruc_AnySat_One_Earth_Observation_Model_for_Many_Resolutions_Scales_and_CVPR_2025_paper.html",
+      "publicationDate": "2025",
+      "aliases": [
+        "AnySat: An Earth Observation Model for Any Resolutions, Scales, and Modalities"
+      ],
+      "identityAliasReview": {
+        "checkedAt": "2026-12-06T18:22:33+00:00",
+        "decision": "verified-title-alias",
+        "basis": "Exact arXiv ID, official CVPR title and same four authors in order after accent normalization. Stable ID and full existing guide retained.",
+        "sources": [
+          "https://www.alphaxiv.org/abs/2412.14123",
+          "https://openaccess.thecvf.com/content/CVPR2025/html/Astruc_AnySat_One_Earth_Observation_Model_for_Many_Resolutions_Scales_and_CVPR_2025_paper.html",
+          "https://arxiv.org/abs/2412.14123"
+        ]
+      }
     },
     "paper-a4f1888dda5c1d": {
       "title": "S2MAE: A Spatial-Spectral Pretraining Foundation Model for Spectral Remote Sensing Data",
@@ -16371,6 +16389,515 @@
         "https://proceedings.mlr.press/v267/goktepe25a.html"
       ],
       "verifiedAt": "2026-12-06"
+    },
+    "arxiv-2303.16198": {
+      "title": "Multi-modal Learning for Geospatial Vegetation Forecasting",
+      "arxiv": "2303.16198",
+      "arxivVersion": 2,
+      "year": 2024,
+      "venue": "CVPR",
+      "authors": [
+        "Vitus Benson",
+        "Claire Robin",
+        "Christian Requena-Mesa",
+        "Lazaro Alonso",
+        "Nuno Carvalhais",
+        "José Cortés",
+        "Zhihan Gao",
+        "Nora Linscheid",
+        "Mélanie Weynants",
+        "Markus Reichstein"
+      ],
+      "published": "2023-03-28T17:59:05Z",
+      "publicationDate": "2024",
+      "doi": "",
+      "abstract": "The innovative application of precise geospatial vegetation forecasting holds immense potential across diverse sectors, including agriculture, forestry, humanitarian aid, and carbon accounting. To leverage the vast availability of satellite imagery for this task, various works have applied deep neural networks for predicting multispectral images in photorealistic quality. However, the important area of vegetation dynamics has not been thoroughly explored. Our study breaks new ground by introducing GreenEarthNet, the first dataset specifically designed for high-resolution vegetation forecasting, and Contextformer, a novel deep learning approach for predicting vegetation greenness from Sentinel 2 satellite images with fine resolution across Europe. Our multi-modal transformer model Contextformer leverages spatial context through a vision backbone and predicts the temporal dynamics on local context patches incorporating meteorological time series in a parameter-efficient manner. The GreenEarthNet dataset features a learned cloud mask and an appropriate evaluation scheme for vegetation modeling. It also maintains compatibility with the existing satellite imagery forecasting dataset EarthNet2021, enabling cross-dataset model comparisons. Our extensive qualitative and quantitative analyses reveal that our methods outperform a broad range of baseline techniques. This includes surpassing previous state-of-the-art models on EarthNet2021, as well as adapted models from time series forecasting and video prediction. To the best of our knowledge, this work presents the first models for continental-scale vegetation modeling at fine resolution able to capture anomalies beyond the seasonal cycle, thereby paving the way for predicting vegetation health and behaviour in response to climate variability and extremes.",
+      "abstractSource": "arXiv metadata (CC0)",
+      "metadataSource": "https://arxiv.org/abs/2303.16198",
+      "venueSource": "https://openaccess.thecvf.com/content/CVPR2024/html/Benson_Multi-modal_Learning_for_Geospatial_Vegetation_Forecasting_CVPR_2024_paper.html",
+      "authorSource": "https://openaccess.thecvf.com/content/CVPR2024/html/Benson_Multi-modal_Learning_for_Geospatial_Vegetation_Forecasting_CVPR_2024_paper.html",
+      "identityUrls": [
+        "https://openaccess.thecvf.com/content/CVPR2024/html/Benson_Multi-modal_Learning_for_Geospatial_Vegetation_Forecasting_CVPR_2024_paper.html",
+        "https://arxiv.org/abs/2303.16198",
+        "https://www.alphaxiv.org/abs/2303.16198"
+      ],
+      "verifiedAt": "2026-12-06",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2303.16198",
+      "alphaXivVerifiedAt": "2026-12-06"
+    },
+    "arxiv-2502.00338": {
+      "title": "OneForecast: A Universal Framework for Global and Regional Weather Forecasting",
+      "arxiv": "2502.00338",
+      "arxivVersion": 4,
+      "year": 2025,
+      "venue": "ICML",
+      "authors": [
+        "Yuan Gao",
+        "Hao Wu",
+        "Ruiqi Shu",
+        "Huanshuo Dong",
+        "Fan Xu",
+        "Rui Ray Chen",
+        "Yibo Yan",
+        "Qingsong Wen",
+        "Xuming Hu",
+        "Kun Wang",
+        "Jiahao Wu",
+        "Li Qing",
+        "Hui Xiong",
+        "Xiaomeng Huang"
+      ],
+      "published": "2025-02-01T06:49:16Z",
+      "publicationDate": "2025",
+      "doi": "",
+      "abstract": "Accurate weather forecasts are important for disaster prevention, agricultural planning, etc. Traditional numerical weather prediction (NWP) methods offer physically interpretable high-accuracy predictions but are computationally expensive and fail to fully leverage rapidly growing historical data. In recent years, deep learning models have made significant progress in weather forecasting, but challenges remain, such as balancing global and regional high-resolution forecasts, excessive smoothing in extreme event predictions, and insufficient dynamic system modeling. To address these issues, this paper proposes a global-regional nested weather forecasting framework (OneForecast) based on graph neural networks. By combining a dynamic system perspective with multi-grid theory, we construct a multi-scale graph structure and densify the target region to capture local high-frequency features. We introduce an adaptive messaging mechanism, using dynamic gating units to deeply integrate node and edge features for more accurate extreme event forecasting. For high-resolution regional forecasts, we propose a neural nested grid method to mitigate boundary information loss. Experimental results show that OneForecast performs excellently across global to regional scales and short-term to long-term forecasts, especially in extreme event predictions. Codes link https://github.com/YuanGao-YG/OneForecast.",
+      "abstractSource": "arXiv metadata (CC0)",
+      "metadataSource": "https://arxiv.org/abs/2502.00338",
+      "venueSource": "https://proceedings.mlr.press/v267/gao25r.html",
+      "authorSource": "https://proceedings.mlr.press/v267/gao25r.html",
+      "identityUrls": [
+        "https://proceedings.mlr.press/v267/gao25r.html",
+        "https://arxiv.org/abs/2502.00338",
+        "https://www.alphaxiv.org/abs/2502.00338"
+      ],
+      "verifiedAt": "2026-12-06",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2502.00338",
+      "alphaXivVerifiedAt": "2026-12-06",
+      "authorVersionProvenance": {
+        "conferenceAuthors": [
+          "Yuan Gao",
+          "Hao Wu",
+          "Ruiqi Shu",
+          "Huanshuo Dong",
+          "Fan Xu",
+          "Rui Ray Chen",
+          "Yibo Yan",
+          "Qingsong Wen",
+          "Xuming Hu",
+          "Kun Wang",
+          "Jiahao Wu",
+          "Li Qing",
+          "Hui Xiong",
+          "Xiaomeng Huang"
+        ],
+        "conferenceSource": "https://proceedings.mlr.press/v267/gao25r.html",
+        "arxivAuthors": [
+          "Yuan Gao",
+          "Hao Wu",
+          "Ruiqi Shu",
+          "Huanshuo Dong",
+          "Fan Xu",
+          "Rui Ray Chen",
+          "Yibo Yan",
+          "Qingsong Wen",
+          "Xuming Hu",
+          "Kun Wang",
+          "Jiahao Wu",
+          "Qing Li",
+          "Hui Xiong",
+          "Xiaomeng Huang"
+        ],
+        "arxivSource": "http://arxiv.org/abs/2502.00338v4",
+        "note": "Conference bibliographic author presentation retained; arXiv version difference recorded explicitly."
+      }
+    },
+    "arxiv-2406.04759": {
+      "title": "Probabilistic Weather Forecasting with Hierarchical Graph Neural Networks",
+      "arxiv": "2406.04759",
+      "arxivVersion": 2,
+      "year": 2024,
+      "venue": "NeurIPS",
+      "authors": [
+        "Joel Oskarsson",
+        "Tomas Landelius",
+        "Marc P. Deisenroth",
+        "Fredrik Lindsten"
+      ],
+      "published": "2024-06-07T09:01:25Z",
+      "publicationDate": "2024",
+      "doi": "",
+      "abstract": "In recent years, machine learning has established itself as a powerful tool for high-resolution weather forecasting. While most current machine learning models focus on deterministic forecasts, accurately capturing the uncertainty in the chaotic weather system calls for probabilistic modeling. We propose a probabilistic weather forecasting model called Graph-EFM, combining a flexible latent-variable formulation with the successful graph-based forecasting framework. The use of a hierarchical graph construction allows for efficient sampling of spatially coherent forecasts. Requiring only a single forward pass per time step, Graph-EFM allows for fast generation of arbitrarily large ensembles. We experiment with the model on both global and limited area forecasting. Ensemble forecasts from Graph-EFM achieve equivalent or lower errors than comparable deterministic models, with the added benefit of accurately capturing forecast uncertainty.",
+      "abstractSource": "arXiv metadata (CC0)",
+      "metadataSource": "https://arxiv.org/abs/2406.04759",
+      "venueSource": "https://proceedings.neurips.cc/paper_files/paper/2024/hash/492592890311679d7f71559148358973-Abstract-Conference.html",
+      "authorSource": "https://proceedings.neurips.cc/paper_files/paper/2024/hash/492592890311679d7f71559148358973-Abstract-Conference.html",
+      "identityUrls": [
+        "https://proceedings.neurips.cc/paper_files/paper/2024/hash/492592890311679d7f71559148358973-Abstract-Conference.html",
+        "https://arxiv.org/abs/2406.04759",
+        "https://www.alphaxiv.org/abs/2406.04759"
+      ],
+      "verifiedAt": "2026-12-06",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2406.04759",
+      "alphaXivVerifiedAt": "2026-12-06",
+      "conferenceTrack": "Main conference",
+      "authorVersionProvenance": {
+        "conferenceAuthors": [
+          "Joel Oskarsson",
+          "Tomas Landelius",
+          "Marc P. Deisenroth",
+          "Fredrik Lindsten"
+        ],
+        "conferenceSource": "https://proceedings.neurips.cc/paper_files/paper/2024/hash/492592890311679d7f71559148358973-Abstract-Conference.html",
+        "arxivAuthors": [
+          "Joel Oskarsson",
+          "Tomas Landelius",
+          "Marc Peter Deisenroth",
+          "Fredrik Lindsten"
+        ],
+        "arxivSource": "http://arxiv.org/abs/2406.04759v2",
+        "note": "Conference bibliographic author presentation retained; arXiv version difference recorded explicitly."
+      }
+    },
+    "arxiv-2312.03876": {
+      "title": "Scaling transformer neural networks for skillful and reliable medium-range weather forecasting",
+      "arxiv": "2312.03876",
+      "arxivVersion": 2,
+      "year": 2024,
+      "venue": "NeurIPS",
+      "authors": [
+        "Tung Nguyen",
+        "Rohan Shah",
+        "Hritik Bansal",
+        "Troy Arcomano",
+        "Romit Maulik",
+        "Veerabhadra Kotamarthi",
+        "Ian Foster",
+        "Sandeep Madireddy",
+        "Aditya Grover"
+      ],
+      "published": "2023-12-06T19:46:06Z",
+      "publicationDate": "2024",
+      "doi": "",
+      "abstract": "Weather forecasting is a fundamental problem for anticipating and mitigating the impacts of climate change. Recently, data-driven approaches for weather forecasting based on deep learning have shown great promise, achieving accuracies that are competitive with operational systems. However, those methods often employ complex, customized architectures without sufficient ablation analysis, making it difficult to understand what truly contributes to their success. Here we introduce Stormer, a simple transformer model that achieves state-of-the-art performance on weather forecasting with minimal changes to the standard transformer backbone. We identify the key components of Stormer through careful empirical analyses, including weather-specific embedding, randomized dynamics forecast, and pressure-weighted loss. At the core of Stormer is a randomized forecasting objective that trains the model to forecast the weather dynamics over varying time intervals. During inference, this allows us to produce multiple forecasts for a target lead time and combine them to obtain better forecast accuracy. On WeatherBench 2, Stormer performs competitively at short to medium-range forecasts and outperforms current methods beyond 7 days, while requiring orders-of-magnitude less training data and compute. Additionally, we demonstrate Stormer's favorable scaling properties, showing consistent improvements in forecast accuracy with increases in model size and training tokens. Code and checkpoints are available at https://github.com/tung-nd/stormer.",
+      "abstractSource": "arXiv metadata (CC0)",
+      "metadataSource": "https://arxiv.org/abs/2312.03876",
+      "venueSource": "https://proceedings.neurips.cc/paper_files/paper/2024/hash/7f19b99e63762d20e9df91144056f1ee-Abstract-Conference.html",
+      "authorSource": "https://proceedings.neurips.cc/paper_files/paper/2024/hash/7f19b99e63762d20e9df91144056f1ee-Abstract-Conference.html",
+      "identityUrls": [
+        "https://proceedings.neurips.cc/paper_files/paper/2024/hash/7f19b99e63762d20e9df91144056f1ee-Abstract-Conference.html",
+        "https://arxiv.org/abs/2312.03876",
+        "https://www.alphaxiv.org/abs/2312.03876"
+      ],
+      "verifiedAt": "2026-12-06",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2312.03876",
+      "alphaXivVerifiedAt": "2026-12-06",
+      "conferenceTrack": "Main conference"
+    },
+    "arxiv-2406.14798": {
+      "title": "Probabilistic Emulation of a Global Climate Model with Spherical DYffusion",
+      "arxiv": "2406.14798",
+      "arxivVersion": 2,
+      "year": 2024,
+      "venue": "NeurIPS",
+      "authors": [
+        "Salva Rühling Cachay",
+        "Brian Henn",
+        "Oliver Watt-Meyer",
+        "Christopher S. Bretherton",
+        "Rose Yu"
+      ],
+      "published": "2024-06-21T00:16:55Z",
+      "publicationDate": "2024",
+      "doi": "",
+      "abstract": "Data-driven deep learning models are transforming global weather forecasting. It is an open question if this success can extend to climate modeling, where the complexity of the data and long inference rollouts pose significant challenges. Here, we present the first conditional generative model that produces accurate and physically consistent global climate ensemble simulations by emulating a coarse version of the United States' primary operational global forecast model, FV3GFS. Our model integrates the dynamics-informed diffusion framework (DYffusion) with the Spherical Fourier Neural Operator (SFNO) architecture, enabling stable 100-year simulations at 6-hourly timesteps while maintaining low computational overhead compared to single-step deterministic baselines. The model achieves near gold-standard performance for climate model emulation, outperforming existing approaches and demonstrating promising ensemble skill. This work represents a significant advance towards efficient, data-driven climate simulations that can enhance our understanding of the climate system and inform adaptation strategies.",
+      "abstractSource": "arXiv metadata (CC0)",
+      "metadataSource": "https://arxiv.org/abs/2406.14798",
+      "venueSource": "https://proceedings.neurips.cc/paper_files/paper/2024/hash/e6a11b618402617342f38f5b49430937-Abstract-Conference.html",
+      "authorSource": "https://proceedings.neurips.cc/paper_files/paper/2024/hash/e6a11b618402617342f38f5b49430937-Abstract-Conference.html",
+      "identityUrls": [
+        "https://proceedings.neurips.cc/paper_files/paper/2024/hash/e6a11b618402617342f38f5b49430937-Abstract-Conference.html",
+        "https://arxiv.org/abs/2406.14798",
+        "https://www.alphaxiv.org/abs/2406.14798"
+      ],
+      "verifiedAt": "2026-12-06",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2406.14798",
+      "alphaXivVerifiedAt": "2026-12-06",
+      "conferenceTrack": "Main conference",
+      "aliases": [
+        "Probablistic Emulation of a Global Climate Model with Spherical DYffusion"
+      ],
+      "identityAliasReview": {
+        "checkedAt": "2026-12-06T18:15:02+00:00",
+        "decision": "verified-title-alias",
+        "authorOrderExactAfterSurnameNormalization": true,
+        "officialTitle": "Probablistic Emulation of a Global Climate Model with Spherical DYffusion",
+        "arxivTitle": "Probabilistic Emulation of a Global Climate Model with Spherical DYffusion",
+        "basis": "Official title contains Probablistic typo; full distinctive remaining title, five authors in exact order, method and official code repository match arXiv.",
+        "sources": [
+          "https://proceedings.neurips.cc/paper_files/paper/2024/hash/e6a11b618402617342f38f5b49430937-Abstract-Conference.html",
+          "http://arxiv.org/abs/2406.14798v2",
+          "https://github.com/Rose-STL-Lab/spherical-dyffusion"
+        ]
+      }
+    },
+    "arxiv-2411.12164": {
+      "title": "Diffusion Transformers as Open-World Spatiotemporal Foundation Models",
+      "arxiv": "2411.12164",
+      "arxivVersion": 2,
+      "year": 2025,
+      "venue": "NeurIPS",
+      "authors": [
+        "Yuan Yuan",
+        "Chonghua Han",
+        "Jingtao Ding",
+        "Guozhen Zhang",
+        "Depeng Jin",
+        "Yong Li"
+      ],
+      "published": "2024-11-19T02:01:07Z",
+      "publicationDate": "2025",
+      "doi": "",
+      "abstract": "The urban environment is characterized by complex spatio-temporal dynamics arising from diverse human activities and interactions. Effectively modeling these dynamics is essential for understanding and optimizing urban systems. In this work, we introduce UrbanDiT, a foundation model for open-world urban spatio-temporal learning that successfully scales up diffusion transformers in this field. UrbanDiT pioneers a unified model that integrates diverse data sources and types while learning universal spatio-temporal patterns across different cities and scenarios. This allows the model to unify both multi-data and multi-task learning, and effectively support a wide range of spatio-temporal applications. Its key innovation lies in the elaborated prompt learning framework, which adaptively generates both data-driven and task-specific prompts, guiding the model to deliver superior performance across various urban applications. UrbanDiT offers three advantages: 1) It unifies diverse data types, such as grid-based and graph-based data, into a sequential format; 2) With task-specific prompts, it supports a wide range of tasks, including bi-directional spatio-temporal prediction, temporal interpolation, spatial extrapolation, and spatio-temporal imputation; and 3) It generalizes effectively to open-world scenarios, with its powerful zero-shot capabilities outperforming nearly all baselines with training data. UrbanDiT sets up a new benchmark for foundation models in the urban spatio-temporal domain. Code and datasets are publicly available at https://github.com/tsinghua-fib-lab/UrbanDiT.",
+      "abstractSource": "arXiv metadata (CC0)",
+      "metadataSource": "https://arxiv.org/abs/2411.12164",
+      "venueSource": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/2bda52aca6d214904eceffbce50f2e8c-Abstract-Conference.html",
+      "authorSource": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/2bda52aca6d214904eceffbce50f2e8c-Abstract-Conference.html",
+      "identityUrls": [
+        "https://proceedings.neurips.cc/paper_files/paper/2025/hash/2bda52aca6d214904eceffbce50f2e8c-Abstract-Conference.html",
+        "https://arxiv.org/abs/2411.12164",
+        "https://www.alphaxiv.org/abs/2411.12164"
+      ],
+      "verifiedAt": "2026-12-06",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2411.12164",
+      "alphaXivVerifiedAt": "2026-12-06",
+      "conferenceTrack": "Main conference"
+    },
+    "arxiv-2306.03110": {
+      "title": "SwinRDM: Integrate SwinRNN with Diffusion Model towards High-Resolution and High-Quality Weather Forecasting",
+      "arxiv": "2306.03110",
+      "arxivVersion": 1,
+      "year": 2023,
+      "venue": "AAAI",
+      "authors": [
+        "Lei Chen",
+        "Fei Du",
+        "Yuan Hu",
+        "Zhibin Wang",
+        "Fan Wang"
+      ],
+      "published": "2023-06-05T05:11:03Z",
+      "publicationDate": "2023-06-26",
+      "doi": "10.1609/aaai.v37i1.25105",
+      "abstract": "Data-driven medium-range weather forecasting has attracted much attention in recent years. However, the forecasting accuracy at high resolution is unsatisfactory currently. Pursuing high-resolution and high-quality weather forecasting, we develop a data-driven model SwinRDM which integrates an improved version of SwinRNN with a diffusion model. SwinRDM performs predictions at 0.25-degree resolution and achieves superior forecasting accuracy to IFS (Integrated Forecast System), the state-of-the-art operational NWP model, on representative atmospheric variables including 500 hPa geopotential (Z500), 850 hPa temperature (T850), 2-m temperature (T2M), and total precipitation (TP), at lead times of up to 5 days. We propose to leverage a two-step strategy to achieve high-resolution predictions at 0.25-degree considering the trade-off between computation memory and forecasting accuracy. Recurrent predictions for future atmospheric fields are firstly performed at 1.40625-degree resolution, and then a diffusion-based super-resolution model is leveraged to recover the high spatial resolution and finer-scale atmospheric details. SwinRDM pushes forward the performance and potential of data-driven models for a large margin towards operational applications.",
+      "abstractSource": "arXiv metadata (CC0)",
+      "metadataSource": "https://arxiv.org/abs/2306.03110",
+      "venueSource": "https://ojs.aaai.org/index.php/AAAI/article/view/25105",
+      "authorSource": "https://ojs.aaai.org/index.php/AAAI/article/view/25105",
+      "identityUrls": [
+        "https://ojs.aaai.org/index.php/AAAI/article/view/25105",
+        "https://arxiv.org/abs/2306.03110",
+        "https://www.alphaxiv.org/abs/2306.03110"
+      ],
+      "verifiedAt": "2026-12-06",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2306.03110",
+      "alphaXivVerifiedAt": "2026-12-06",
+      "conferenceTrack": "AAAI Technical Track on Computer Vision I",
+      "authorVersionProvenance": {
+        "conferenceAuthors": [
+          "Lei Chen",
+          "Fei Du",
+          "Yuan Hu",
+          "Zhibin Wang",
+          "Fan Wang"
+        ],
+        "conferenceSource": "https://ojs.aaai.org/index.php/AAAI/article/view/25105",
+        "arxivAuthors": [
+          "Lei Chen",
+          "Fei Du",
+          "Yuan Hu",
+          "Fan Wang",
+          "Zhibin Wang"
+        ],
+        "arxivSource": "http://arxiv.org/abs/2306.03110v1",
+        "note": "Conference bibliographic author presentation retained; arXiv version difference recorded explicitly."
+      }
+    },
+    "arxiv-2312.08403": {
+      "title": "Earthfarseer: Versatile Spatio-Temporal Dynamical Systems Modeling in One Model",
+      "arxiv": "2312.08403",
+      "arxivVersion": 3,
+      "year": 2024,
+      "venue": "AAAI",
+      "authors": [
+        "Hao Wu",
+        "Yuxuan Liang",
+        "Wei Xiong",
+        "Zhengyang Zhou",
+        "Wei Huang",
+        "Shilong Wang",
+        "Kun Wang"
+      ],
+      "published": "2023-12-13T07:20:24Z",
+      "publicationDate": "2024-03-24",
+      "doi": "10.1609/aaai.v38i14.29521",
+      "abstract": "Efficiently modeling spatio-temporal (ST) physical processes and observations presents a challenging problem for the deep learning community. Many recent studies have concentrated on meticulously reconciling various advantages, leading to designed models that are neither simple nor practical. To address this issue, this paper presents a systematic study on existing shortcomings faced by off-the-shelf models, including lack of local fidelity, poor prediction performance over long time-steps,low scalability, and inefficiency. To systematically address the aforementioned problems, we propose an EarthFarseer, a concise framework that combines parallel local convolutions and global Fourier-based transformer architectures, enabling dynamically capture the local-global spatial interactions and dependencies. EarthFarseer also incorporates a multi-scale fully convolutional and Fourier architectures to efficiently and effectively capture the temporal evolution. Our proposal demonstrates strong adaptability across various tasks and datasets, with fast convergence and better local fidelity in long time-steps predictions. Extensive experiments and visualizations over eight human society physical and natural physical datasets demonstrates the state-of-the-art performance of EarthFarseer. We release our code at https://github.com/easylearningscores/EarthFarseer.",
+      "abstractSource": "arXiv metadata (CC0)",
+      "metadataSource": "https://arxiv.org/abs/2312.08403",
+      "venueSource": "https://ojs.aaai.org/index.php/AAAI/article/view/29521",
+      "authorSource": "https://ojs.aaai.org/index.php/AAAI/article/view/29521",
+      "identityUrls": [
+        "https://ojs.aaai.org/index.php/AAAI/article/view/29521",
+        "https://arxiv.org/abs/2312.08403",
+        "https://www.alphaxiv.org/abs/2312.08403"
+      ],
+      "verifiedAt": "2026-12-06",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2312.08403",
+      "alphaXivVerifiedAt": "2026-12-06",
+      "conferenceTrack": "AAAI Technical Track on Machine Learning V",
+      "aliases": [
+        "Earthfarsser: Versatile Spatio-Temporal Dynamical Systems Modeling in One Model"
+      ],
+      "identityAliasReview": {
+        "checkedAt": "2026-12-06T18:15:02+00:00",
+        "decision": "verified-title-alias",
+        "authorOrderExactAfterSurnameNormalization": true,
+        "officialTitle": "Earthfarsser: Versatile Spatio-Temporal Dynamical Systems Modeling in One Model",
+        "arxivTitle": "Earthfarseer: Versatile Spatio-Temporal Dynamical Systems Modeling in One Model",
+        "basis": "Author repository explicitly links arXiv 2312.08403 and provides matching AAAI title/DOI BibTeX; seven authors exactly match in order.",
+        "sources": [
+          "https://ojs.aaai.org/index.php/AAAI/article/view/29521",
+          "http://arxiv.org/abs/2312.08403v3",
+          "https://github.com/Alexander-wu/EarthFarseer"
+        ]
+      }
+    },
+    "arxiv-2209.12316": {
+      "title": "Weather2vec: Representation Learning for Causal Inference with Non-local Confounding in Air Pollution and Climate Studies",
+      "arxiv": "2209.12316",
+      "arxivVersion": 2,
+      "year": 2023,
+      "venue": "AAAI",
+      "authors": [
+        "Mauricio Tec",
+        "James G. Scott",
+        "Corwin M. Zigler"
+      ],
+      "published": "2022-09-25T20:40:19Z",
+      "publicationDate": "2023-06-26",
+      "doi": "10.1609/aaai.v37i12.26696",
+      "abstract": "Estimating the causal effects of a spatially-varying intervention on a spatially-varying outcome may be subject to non-local confounding (NLC), a phenomenon that can bias estimates when the treatments and outcomes of a given unit are dictated in part by the covariates of other nearby units. In particular, NLC is a challenge for evaluating the effects of environmental policies and climate events on health-related outcomes such as air pollution exposure. This paper first formalizes NLC using the potential outcomes framework, providing a comparison with the related phenomenon of causal interference. Then, it proposes a broadly applicable framework, termed \"weather2vec\", that uses the theory of balancing scores to learn representations of non-local information into a scalar or vector defined for each observational unit, which is subsequently used to adjust for confounding in conjunction with causal inference methods. The framework is evaluated in a simulation study and two case studies on air pollution where the weather is an (inherently regional) known confounder.",
+      "abstractSource": "arXiv metadata (CC0)",
+      "metadataSource": "https://arxiv.org/abs/2209.12316",
+      "venueSource": "https://ojs.aaai.org/index.php/AAAI/article/view/26696",
+      "authorSource": "https://ojs.aaai.org/index.php/AAAI/article/view/26696",
+      "identityUrls": [
+        "https://ojs.aaai.org/index.php/AAAI/article/view/26696",
+        "https://arxiv.org/abs/2209.12316",
+        "https://www.alphaxiv.org/abs/2209.12316"
+      ],
+      "verifiedAt": "2026-12-06",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2209.12316",
+      "alphaXivVerifiedAt": "2026-12-06",
+      "conferenceTrack": "AAAI Special Track on AI for Social Impact",
+      "authorVersionProvenance": {
+        "conferenceAuthors": [
+          "Mauricio Tec",
+          "James G. Scott",
+          "Corwin M. Zigler"
+        ],
+        "conferenceSource": "https://ojs.aaai.org/index.php/AAAI/article/view/26696",
+        "arxivAuthors": [
+          "Mauricio Tec",
+          "James Scott",
+          "Corwin Zigler"
+        ],
+        "arxivSource": "http://arxiv.org/abs/2209.12316v2",
+        "note": "Conference bibliographic author presentation retained; arXiv version difference recorded explicitly."
+      }
+    },
+    "arxiv-2307.06082": {
+      "title": "VELMA: Verbalization Embodiment of LLM Agents for Vision and Language Navigation in Street View",
+      "arxiv": "2307.06082",
+      "arxivVersion": 2,
+      "year": 2024,
+      "venue": "AAAI",
+      "authors": [
+        "Raphael Schumann",
+        "Wanrong Zhu",
+        "Weixi Feng",
+        "Tsu-Jui Fu",
+        "Stefan Riezler",
+        "William Yang Wang"
+      ],
+      "published": "2023-07-12T11:08:24Z",
+      "publicationDate": "2024-03-24",
+      "doi": "10.1609/aaai.v38i17.29858",
+      "abstract": "Incremental decision making in real-world environments is one of the most challenging tasks in embodied artificial intelligence. One particularly demanding scenario is Vision and Language Navigation~(VLN) which requires visual and natural language understanding as well as spatial and temporal reasoning capabilities. The embodied agent needs to ground its understanding of navigation instructions in observations of a real-world environment like Street View. Despite the impressive results of LLMs in other research areas, it is an ongoing problem of how to best connect them with an interactive visual environment. In this work, we propose VELMA, an embodied LLM agent that uses a verbalization of the trajectory and of visual environment observations as contextual prompt for the next action. Visual information is verbalized by a pipeline that extracts landmarks from the human written navigation instructions and uses CLIP to determine their visibility in the current panorama view. We show that VELMA is able to successfully follow navigation instructions in Street View with only two in-context examples. We further finetune the LLM agent on a few thousand examples and achieve 25%-30% relative improvement in task completion over the previous state-of-the-art for two datasets.",
+      "abstractSource": "arXiv metadata (CC0)",
+      "metadataSource": "https://arxiv.org/abs/2307.06082",
+      "venueSource": "https://ojs.aaai.org/index.php/AAAI/article/view/29858",
+      "authorSource": "https://ojs.aaai.org/index.php/AAAI/article/view/29858",
+      "identityUrls": [
+        "https://ojs.aaai.org/index.php/AAAI/article/view/29858",
+        "https://arxiv.org/abs/2307.06082",
+        "https://www.alphaxiv.org/abs/2307.06082"
+      ],
+      "verifiedAt": "2026-12-06",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2307.06082",
+      "alphaXivVerifiedAt": "2026-12-06",
+      "conferenceTrack": "AAAI Technical Track on Natural Language Processing II"
+    },
+    "arxiv-2401.01107": {
+      "title": "CityPulse: Fine-Grained Assessment of Urban Change with Street View Time Series",
+      "arxiv": "2401.01107",
+      "arxivVersion": 2,
+      "year": 2024,
+      "venue": "AAAI",
+      "authors": [
+        "Tianyuan Huang",
+        "Zejia Wu",
+        "Jiajun Wu",
+        "Jackelyn Hwang",
+        "Ram Rajagopal"
+      ],
+      "published": "2024-01-02T08:57:09Z",
+      "publicationDate": "2024-03-24",
+      "doi": "10.1609/aaai.v38i20.30216",
+      "abstract": "Urban transformations have profound societal impact on both individuals and communities at large. Accurately assessing these shifts is essential for understanding their underlying causes and ensuring sustainable urban planning. Traditional measurements often encounter constraints in spatial and temporal granularity, failing to capture real-time physical changes. While street view imagery, capturing the heartbeat of urban spaces from a pedestrian point of view, can add as a high-definition, up-to-date, and on-the-ground visual proxy of urban change. We curate the largest street view time series dataset to date, and propose an end-to-end change detection model to effectively capture physical alterations in the built environment at scale. We demonstrate the effectiveness of our proposed method by benchmark comparisons with previous literature and implementing it at the city-wide level. Our approach has the potential to supplement existing dataset and serve as a fine-grained and accurate assessment of urban change.",
+      "abstractSource": "arXiv metadata (CC0)",
+      "metadataSource": "https://arxiv.org/abs/2401.01107",
+      "venueSource": "https://ojs.aaai.org/index.php/AAAI/article/view/30216",
+      "authorSource": "https://ojs.aaai.org/index.php/AAAI/article/view/30216",
+      "identityUrls": [
+        "https://ojs.aaai.org/index.php/AAAI/article/view/30216",
+        "https://arxiv.org/abs/2401.01107",
+        "https://www.alphaxiv.org/abs/2401.01107"
+      ],
+      "verifiedAt": "2026-12-06",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2401.01107",
+      "alphaXivVerifiedAt": "2026-12-06",
+      "conferenceTrack": "AAAI Technical Track on AI for Social Impact Track"
+    },
+    "arxiv-2401.08083": {
+      "title": "UV-SAM: Adapting Segment Anything Model for Urban Village Identification",
+      "arxiv": "2401.08083",
+      "arxivVersion": 2,
+      "year": 2024,
+      "venue": "AAAI",
+      "authors": [
+        "Xin Zhang",
+        "Yu Liu",
+        "Yuming Lin",
+        "Qingmin Liao",
+        "Yong Li"
+      ],
+      "published": "2024-01-16T03:21:42Z",
+      "publicationDate": "2024-03-24",
+      "doi": "10.1609/aaai.v38i20.30260",
+      "abstract": "Urban villages, defined as informal residential areas in or around urban centers, are characterized by inadequate infrastructures and poor living conditions, closely related to the Sustainable Development Goals (SDGs) on poverty, adequate housing, and sustainable cities. Traditionally, governments heavily depend on field survey methods to monitor the urban villages, which however are time-consuming, labor-intensive, and possibly delayed. Thanks to widely available and timely updated satellite images, recent studies develop computer vision techniques to detect urban villages efficiently. However, existing studies either focus on simple urban village image classification or fail to provide accurate boundary information. To accurately identify urban village boundaries from satellite images, we harness the power of the vision foundation model and adapt the Segment Anything Model (SAM) to urban village segmentation, named UV-SAM. Specifically, UV-SAM first leverages a small-sized semantic segmentation model to produce mixed prompts for urban villages, including mask, bounding box, and image representations, which are then fed into SAM for fine-grained boundary identification. Extensive experimental results on two datasets in China demonstrate that UV-SAM outperforms existing baselines, and identification results over multiple years show that both the number and area of urban villages are decreasing over time, providing deeper insights into the development trends of urban villages and sheds light on the vision foundation models for sustainable cities. The dataset and codes of this study are available at https://github.com/tsinghua-fib-lab/UV-SAM.",
+      "abstractSource": "arXiv metadata (CC0)",
+      "metadataSource": "https://arxiv.org/abs/2401.08083",
+      "venueSource": "https://ojs.aaai.org/index.php/AAAI/article/view/30260",
+      "authorSource": "https://ojs.aaai.org/index.php/AAAI/article/view/30260",
+      "identityUrls": [
+        "https://ojs.aaai.org/index.php/AAAI/article/view/30260",
+        "https://arxiv.org/abs/2401.08083",
+        "https://www.alphaxiv.org/abs/2401.08083"
+      ],
+      "verifiedAt": "2026-12-06",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2401.08083",
+      "alphaXivVerifiedAt": "2026-12-06",
+      "conferenceTrack": "AAAI Technical Track on AI for Social Impact Track"
     }
   }
 }

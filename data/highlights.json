@@ -1,34 +1,67 @@
 {
   "updatedAt": "2026-12-06",
-  "batch": "conference-backfill-robust-representations-and-climate-synthesis",
+  "batch": "conference-backfill-spatiotemporal-and-spatial-representations",
   "addedPaperIds": [
-    "arxiv-2303.14672",
-    "paper-7882eaa5d6df04",
-    "paper-5cf2d0656bea57"
+    "arxiv-2303.16198",
+    "arxiv-2502.00338",
+    "arxiv-2406.04759",
+    "arxiv-2312.03876",
+    "arxiv-2406.14798",
+    "arxiv-2411.12164",
+    "arxiv-2306.03110",
+    "arxiv-2312.08403",
+    "arxiv-2209.12316",
+    "arxiv-2307.06082",
+    "arxiv-2401.01107",
+    "arxiv-2401.08083"
   ],
   "papers": [
     {
-      "id": "paper-7882eaa5d6df04",
-      "label": "Robust multisensor representations",
+      "id": "arxiv-2303.16198",
+      "label": "Vegetation dynamics",
       "reason": {
-        "en": "Temporal distribution alignment and latent reconstruction prepare satellite representations for incomplete observations.",
-        "zh": "通过时间分布对齐与 latent reconstruction，研究不完整卫星观测下的表征鲁棒性。"
+        "en": "Multimodal forecasting targets vegetation greenness and anomalies rather than plausible future images.",
+        "zh": "结合卫星、气象和地形预测植被动态与异常。"
       }
     },
     {
-      "id": "paper-5cf2d0656bea57",
-      "label": "Climate-conditioned landscape generation",
+      "id": "arxiv-2411.12164",
+      "label": "Urban spatiotemporal diffusion",
       "reason": {
-        "en": "Combines climate records, satellite images and diffusion models for controlled geospatial synthesis.",
-        "zh": "将气候记录、卫星影像与 diffusion model 结合，探索可控地理图像生成。"
+        "en": "Diffusion transformers share graph/grid urban measurements and masked prediction tasks.",
+        "zh": "通过 diffusion transformer 统一城市网格、图数据与多种时空任务。"
       }
     },
     {
-      "id": "arxiv-2303.14672",
-      "label": "Satellite-to-ground neural geometry",
+      "id": "arxiv-2406.04759",
+      "label": "Probabilistic graph weather models",
       "reason": {
-        "en": "Learns a renderable volumetric density from paired satellite and ground images.",
-        "zh": "从卫星与地面图像对中学习可进行渲染的体密度表示。"
+        "en": "Hierarchical graph latent variables produce coherent weather ensembles efficiently.",
+        "zh": "以分层图和 latent variable 高效生成空间连贯的天气集合预报。"
+      }
+    },
+    {
+      "id": "arxiv-2307.06082",
+      "label": "Street-view language navigation",
+      "reason": {
+        "en": "Connects language decisions to visible landmarks and navigation history in Street View.",
+        "zh": "将语言决策与街景地标、导航历史关联。"
+      }
+    },
+    {
+      "id": "arxiv-2401.08083",
+      "label": "Foundation models for urban mapping",
+      "reason": {
+        "en": "Mixed specialist prompts adapt a frozen SAM to satellite urban-village boundaries.",
+        "zh": "利用专用模型混合提示，将冻结的 SAM 适配到卫星城中村边界识别。"
+      }
+    },
+    {
+      "id": "arxiv-2209.12316",
+      "label": "Spatial causal representations",
+      "reason": {
+        "en": "Learns compact non-local weather representations for causal adjustment.",
+        "zh": "为因果调整学习非局地气象混杂的紧凑表征。"
       }
     }
   ]

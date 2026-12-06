@@ -88,3 +88,7 @@
 ## Temporal Transformer Architectures
 
 - ViTs for SITS: Vision Transformers for Satellite Image Time Series. CVPR'2023. [[Paper](https://www.alphaxiv.org/abs/2301.04944)]
+
+## Foundation Models for Urban Mapping
+
+- UV-SAM: Adapting Segment Anything Model for Urban Village Identification. AAAI'2024. [[Paper](https://www.alphaxiv.org/abs/2401.08083)]

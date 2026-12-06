@@ -1,0 +1,260 @@
+{
+  "checkedAt": "2026-12-06T18:22:33+00:00",
+  "papers": [
+    {
+      "candidate": "candidate-1108d47075e34018",
+      "paperId": "arxiv-2303.16198",
+      "title": "Multi-modal Learning for Geospatial Vegetation Forecasting",
+      "checkedAt": "2026-12-06T18:22:33+00:00",
+      "decision": "include",
+      "reason": "Sentinel-2, meteorology and terrain are combined in Contextformer; GreenEarthNet evaluates vegetation anomalies and temporal distribution shift, not merely photorealistic future images.",
+      "sources": [
+        "https://openaccess.thecvf.com/content/CVPR2024/html/Benson_Multi-modal_Learning_for_Geospatial_Vegetation_Forecasting_CVPR_2024_paper.html",
+        "https://arxiv.org/abs/2303.16198"
+      ],
+      "basis": "Official conference record, primary abstract/method review, exact arXiv identity or verified spelling alias, non-withdrawal, complete source EN/ZH overview bodies.",
+      "conferenceTrack": null,
+      "memberships": [
+        {
+          "file": "agriculture.md",
+          "section": "Vegetation Dynamics Forecasting"
+        },
+        {
+          "file": "earth_systems.md",
+          "section": "Spatiotemporal Forecasting"
+        }
+      ]
+    },
+    {
+      "candidate": "candidate-6907f2c604869ba5",
+      "paperId": "arxiv-2502.00338",
+      "title": "OneForecast: A Universal Framework for Global and Regional Weather Forecasting",
+      "checkedAt": "2026-12-06T18:22:33+00:00",
+      "decision": "include",
+      "reason": "Multi-grid graph message passing and neural nested boundaries unify global and regional weather prediction; primary methods, results and references reviewed.",
+      "sources": [
+        "https://proceedings.mlr.press/v267/gao25r.html",
+        "https://arxiv.org/abs/2502.00338"
+      ],
+      "basis": "Official conference record, primary abstract/method review, exact arXiv identity or verified spelling alias, non-withdrawal, complete source EN/ZH overview bodies.",
+      "conferenceTrack": null,
+      "memberships": [
+        {
+          "file": "earth_systems.md",
+          "section": "Spatiotemporal Forecasting"
+        }
+      ]
+    },
+    {
+      "candidate": "candidate-c08b28fa653832a9",
+      "paperId": "arxiv-2406.04759",
+      "title": "Probabilistic Weather Forecasting with Hierarchical Graph Neural Networks",
+      "checkedAt": "2026-12-06T18:22:33+00:00",
+      "decision": "include",
+      "reason": "Hierarchical graph latent variables efficiently sample spatially coherent global and limited-area weather ensembles.",
+      "sources": [
+        "https://proceedings.neurips.cc/paper_files/paper/2024/hash/492592890311679d7f71559148358973-Abstract-Conference.html",
+        "https://arxiv.org/abs/2406.04759"
+      ],
+      "basis": "Official conference record, primary abstract/method review, exact arXiv identity or verified spelling alias, non-withdrawal, complete source EN/ZH overview bodies.",
+      "conferenceTrack": "Main conference",
+      "memberships": [
+        {
+          "file": "earth_systems.md",
+          "section": "Probabilistic Weather and Climate Modeling"
+        }
+      ]
+    },
+    {
+      "candidate": "candidate-b379ab453705df81",
+      "paperId": "arxiv-2312.03876",
+      "title": "Scaling transformer neural networks for skillful and reliable medium-range weather forecasting",
+      "checkedAt": "2026-12-06T18:22:33+00:00",
+      "decision": "include",
+      "reason": "Stormer isolates weather embeddings, randomized dynamics objectives and pressure weighting, with scaling and ablation evidence for weather-specific transformer training.",
+      "sources": [
+        "https://proceedings.neurips.cc/paper_files/paper/2024/hash/7f19b99e63762d20e9df91144056f1ee-Abstract-Conference.html",
+        "https://arxiv.org/abs/2312.03876"
+      ],
+      "basis": "Official conference record, primary abstract/method review, exact arXiv identity or verified spelling alias, non-withdrawal, complete source EN/ZH overview bodies.",
+      "conferenceTrack": "Main conference",
+      "memberships": [
+        {
+          "file": "earth_systems.md",
+          "section": "Spatiotemporal Forecasting"
+        }
+      ]
+    },
+    {
+      "candidate": "candidate-38e273c31520777b",
+      "paperId": "arxiv-2406.14798",
+      "title": "Probabilistic Emulation of a Global Climate Model with Spherical DYffusion",
+      "checkedAt": "2026-12-06T18:22:33+00:00",
+      "decision": "include",
+      "reason": "Spherical Fourier neural operators combined with dynamics-informed diffusion target long climate-emulation rollouts, distinct from short-range deterministic weather accuracy.",
+      "sources": [
+        "https://proceedings.neurips.cc/paper_files/paper/2024/hash/e6a11b618402617342f38f5b49430937-Abstract-Conference.html",
+        "https://arxiv.org/abs/2406.14798"
+      ],
+      "basis": "Official conference record, primary abstract/method review, exact arXiv identity or verified spelling alias, non-withdrawal, complete source EN/ZH overview bodies.",
+      "conferenceTrack": "Main conference",
+      "memberships": [
+        {
+          "file": "earth_systems.md",
+          "section": "Probabilistic Weather and Climate Modeling"
+        }
+      ]
+    },
+    {
+      "candidate": "candidate-b39079e8135efea5",
+      "paperId": "arxiv-2411.12164",
+      "title": "Diffusion Transformers as Open-World Spatiotemporal Foundation Models",
+      "checkedAt": "2026-12-06T18:22:33+00:00",
+      "decision": "include",
+      "reason": "UrbanDiT uses diffusion transformers, task masks and data/task prompts across graph/grid urban measurements; cross-data tasks and held-out transfer, not an LLM model.",
+      "sources": [
+        "https://proceedings.neurips.cc/paper_files/paper/2025/hash/2bda52aca6d214904eceffbce50f2e8c-Abstract-Conference.html",
+        "https://arxiv.org/abs/2411.12164"
+      ],
+      "basis": "Official conference record, primary abstract/method review, exact arXiv identity or verified spelling alias, non-withdrawal, complete source EN/ZH overview bodies.",
+      "conferenceTrack": "Main conference",
+      "memberships": [
+        {
+          "file": "pretraining.md",
+          "section": "Urban Spatiotemporal Foundation Models"
+        }
+      ]
+    },
+    {
+      "candidate": "candidate-f6c230652870d596",
+      "paperId": "arxiv-2306.03110",
+      "title": "SwinRDM: Integrate SwinRNN with Diffusion Model towards High-Resolution and High-Quality Weather Forecasting",
+      "checkedAt": "2026-12-06T18:22:33+00:00",
+      "decision": "include",
+      "reason": "SwinRDM decouples recurrent low-resolution weather dynamics from diffusion-based high-resolution reconstruction.",
+      "sources": [
+        "https://ojs.aaai.org/index.php/AAAI/article/view/25105",
+        "https://arxiv.org/abs/2306.03110"
+      ],
+      "basis": "Official conference record, primary abstract/method review, exact arXiv identity or verified spelling alias, non-withdrawal, complete source EN/ZH overview bodies.",
+      "conferenceTrack": "AAAI Technical Track on Computer Vision I",
+      "memberships": [
+        {
+          "file": "earth_systems.md",
+          "section": "Probabilistic Weather and Climate Modeling"
+        }
+      ]
+    },
+    {
+      "candidate": "candidate-9f1ddce8ec971c89",
+      "paperId": "arxiv-2312.08403",
+      "title": "Earthfarseer: Versatile Spatio-Temporal Dynamical Systems Modeling in One Model",
+      "checkedAt": "2026-12-06T18:22:33+00:00",
+      "decision": "include",
+      "reason": "Primary main-text Table 1 and experiment sections verify actual SEVIR storm and RainNet precipitation tasks alongside TaxiBJ+ and generic dynamics. Parallel local convolution/global Fourier modules and temporal evolution are the methodological contribution; not included merely for Earth in the title.",
+      "sources": [
+        "https://ojs.aaai.org/index.php/AAAI/article/view/29521",
+        "https://arxiv.org/abs/2312.08403"
+      ],
+      "basis": "Official conference record, primary abstract/method review, exact arXiv identity or verified spelling alias, non-withdrawal, complete source EN/ZH overview bodies.",
+      "conferenceTrack": "AAAI Technical Track on Machine Learning V",
+      "memberships": [
+        {
+          "file": "earth_systems.md",
+          "section": "Spatiotemporal Forecasting"
+        }
+      ]
+    },
+    {
+      "candidate": "candidate-14396be05a345278",
+      "paperId": "arxiv-2209.12316",
+      "title": "Weather2vec: Representation Learning for Causal Inference with Non-local Confounding in Air Pollution and Climate Studies",
+      "checkedAt": "2026-12-06T18:22:33+00:00",
+      "decision": "include",
+      "reason": "Weather2vec learns balancing representations of non-local gridded weather confounding for spatial causal adjustment; this is not a general weather foundation model.",
+      "sources": [
+        "https://ojs.aaai.org/index.php/AAAI/article/view/26696",
+        "https://arxiv.org/abs/2209.12316"
+      ],
+      "basis": "Official conference record, primary abstract/method review, exact arXiv identity or verified spelling alias, non-withdrawal, complete source EN/ZH overview bodies.",
+      "conferenceTrack": "AAAI Special Track on AI for Social Impact",
+      "memberships": [
+        {
+          "file": "earth_systems.md",
+          "section": "Causal Geospatial Representation Learning"
+        }
+      ]
+    },
+    {
+      "candidate": "candidate-a2389b52b896fb31",
+      "paperId": "arxiv-2307.06082",
+      "title": "VELMA: Verbalization Embodiment of LLM Agents for Vision and Language Navigation in Street View",
+      "checkedAt": "2026-12-06T18:22:33+00:00",
+      "decision": "include",
+      "reason": "VELMA grounds LLM navigation actions in real Street View through CLIP-based landmark visibility and trajectory verbalization; in-context and fine-tuned settings distinguished.",
+      "sources": [
+        "https://ojs.aaai.org/index.php/AAAI/article/view/29858",
+        "https://arxiv.org/abs/2307.06082"
+      ],
+      "basis": "Official conference record, primary abstract/method review, exact arXiv identity or verified spelling alias, non-withdrawal, complete source EN/ZH overview bodies.",
+      "conferenceTrack": "AAAI Technical Track on Natural Language Processing II",
+      "memberships": [
+        {
+          "file": "agent.md",
+          "section": "Embodied Geospatial Navigation"
+        }
+      ]
+    },
+    {
+      "candidate": "candidate-e69e6231b6ba7a15",
+      "paperId": "arxiv-2401.01107",
+      "title": "CityPulse: Fine-Grained Assessment of Urban Change with Street View Time Series",
+      "checkedAt": "2026-12-06T18:22:33+00:00",
+      "decision": "include",
+      "reason": "Street-view time-series benchmark and temporal contrastive change model extend geospatial change representation beyond isolated image pairs; official AI for Social Impact track retained.",
+      "sources": [
+        "https://ojs.aaai.org/index.php/AAAI/article/view/30216",
+        "https://arxiv.org/abs/2401.01107"
+      ],
+      "basis": "Official conference record, primary abstract/method review, exact arXiv identity or verified spelling alias, non-withdrawal, complete source EN/ZH overview bodies.",
+      "conferenceTrack": "AAAI Technical Track on AI for Social Impact Track",
+      "memberships": [
+        {
+          "file": "change_detection.md",
+          "section": "Street-View and Urban Change"
+        }
+      ]
+    },
+    {
+      "candidate": "candidate-d7f11d00486da9f9",
+      "paperId": "arxiv-2401.08083",
+      "title": "UV-SAM: Adapting Segment Anything Model for Urban Village Identification",
+      "checkedAt": "2026-12-06T18:22:33+00:00",
+      "decision": "include",
+      "reason": "SAM remains frozen while learned specialist mask, box and image prompts adapt it to satellite urban-village boundaries; official AI for Social Impact track retained.",
+      "sources": [
+        "https://ojs.aaai.org/index.php/AAAI/article/view/30260",
+        "https://arxiv.org/abs/2401.08083"
+      ],
+      "basis": "Official conference record, primary abstract/method review, exact arXiv identity or verified spelling alias, non-withdrawal, complete source EN/ZH overview bodies.",
+      "conferenceTrack": "AAAI Technical Track on AI for Social Impact Track",
+      "memberships": [
+        {
+          "file": "segmentation.md",
+          "section": "Foundation Models for Urban Mapping"
+        }
+      ]
+    },
+    {
+      "candidate": "candidate-387b92644ac2f3c7",
+      "paperId": "arxiv-2412.14123",
+      "decision": "existing-conference-metadata-corrected",
+      "source": "https://openaccess.thecvf.com/content/CVPR2025/html/Astruc_AnySat_One_Earth_Observation_Model_for_Many_Resolutions_Scales_and_CVPR_2025_paper.html"
+    }
+  ],
+  "cacheCleanup": {
+    "files": 24,
+    "bytes": 272295
+  },
+  "downloadedPdfs": 0
+}

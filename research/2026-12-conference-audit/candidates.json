@@ -1924,6 +1924,16 @@
           "paper": "https://openaccess.thecvf.com/content/CVPR2023/html/Tan_Temporal_Attention_Unit_Towards_Efficient_Spatiotemporal_Predictive_Learning_CVPR_2023_paper.html",
           "checkedAt": "2026-12-06T15:34:33+00:00",
           "basis": "title-screen"
+        },
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-b39079e8135efea5",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2411.12164v2#bib.bib38",
+          "checkedAt": "2026-12-06T18:13:49+00:00",
+          "edge": "2411.12164->bibliography-a3bfb9e54a59a7d0",
+          "basis": "Explicit bibliography title; not a related-paper recommendation."
         }
       ],
       "keywordGroups": [
@@ -4140,7 +4150,7 @@
       "url": "https://openaccess.thecvf.com/content/CVPR2024/html/Benson_Multi-modal_Learning_for_Geospatial_Vegetation_Forecasting_CVPR_2024_paper.html",
       "venue": "CVPR",
       "year": 2024,
-      "status": "needs-abstract-review",
+      "status": "published",
       "existingPaperId": null,
       "discoveredAt": "2026-12-06T15:34:48+00:00",
       "discoveries": [
@@ -4156,7 +4166,30 @@
       "keywordGroups": [
         "geographic-reasoning"
       ],
-      "possibleExistingMatches": []
+      "possibleExistingMatches": [],
+      "paperId": "arxiv-2303.16198",
+      "arxiv": "2303.16198",
+      "review": {
+        "checkedAt": "2026-12-06T18:22:33+00:00",
+        "decision": "include",
+        "reason": "Sentinel-2, meteorology and terrain are combined in Contextformer; GreenEarthNet evaluates vegetation anomalies and temporal distribution shift, not merely photorealistic future images.",
+        "sources": [
+          "https://openaccess.thecvf.com/content/CVPR2024/html/Benson_Multi-modal_Learning_for_Geospatial_Vegetation_Forecasting_CVPR_2024_paper.html",
+          "https://arxiv.org/abs/2303.16198"
+        ],
+        "basis": "Official conference record, primary abstract/method review, exact arXiv identity or verified spelling alias, non-withdrawal, complete source EN/ZH overview bodies.",
+        "conferenceTrack": null,
+        "memberships": [
+          {
+            "file": "agriculture.md",
+            "section": "Vegetation Dynamics Forecasting"
+          },
+          {
+            "file": "earth_systems.md",
+            "section": "Spatiotemporal Forecasting"
+          }
+        ]
+      }
     },
     "candidate-e5f2d589f41cbba3": {
       "title": "Deep Video Inverse Tone Mapping Based on Temporal Clues",
@@ -6186,8 +6219,8 @@
       "url": "https://openaccess.thecvf.com/content/CVPR2025/html/Astruc_AnySat_One_Earth_Observation_Model_for_Many_Resolutions_Scales_and_CVPR_2025_paper.html",
       "venue": "CVPR",
       "year": 2025,
-      "status": "needs-abstract-review",
-      "existingPaperId": null,
+      "status": "already-in-library",
+      "existingPaperId": "arxiv-2412.14123",
       "discoveredAt": "2026-12-06T15:35:06+00:00",
       "discoveries": [
         {
@@ -6217,7 +6250,13 @@
           "similarity": 0.97
         }
       ],
-      "openalexId": "https://openalex.org/W4413146067"
+      "openalexId": "https://openalex.org/W4413146067",
+      "paperId": "arxiv-2412.14123",
+      "review": {
+        "checkedAt": "2026-12-06T18:22:33+00:00",
+        "decision": "verified-existing-title-alias",
+        "reason": "Existing stable arXiv ID; upgraded official CVPR2025 title/venue and preserved all guide content."
+      }
     },
     "candidate-75b563d7c2e84fe7": {
       "title": "Cross-View Completion Models are Zero-shot Correspondence Estimators",
@@ -9569,6 +9608,16 @@
           "edge": "W4414847475->W4390874379",
           "checkedAt": "2026-12-06T16:14:19+00:00",
           "api": "https://api.openalex.org/works/W4414847475"
+        },
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-1108d47075e34018",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2303.16198v2#bib.bib62",
+          "checkedAt": "2026-12-06T18:13:52+00:00",
+          "edge": "2303.16198->W4390874379",
+          "basis": "Explicit bibliography title; not a related-paper recommendation."
         }
       ],
       "keywordGroups": [
@@ -9869,6 +9918,16 @@
           "paper": "https://openaccess.thecvf.com/content/ICCV2023/html/Lin_MMST-ViT_Climate_Change-aware_Crop_Yield_Prediction_via_Multi-Modal_Spatial-Temporal_Vision_ICCV_2023_paper.html",
           "checkedAt": "2026-12-06T15:35:29+00:00",
           "basis": "title-screen"
+        },
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-1108d47075e34018",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2303.16198v2#bib.bib43",
+          "checkedAt": "2026-12-06T18:13:52+00:00",
+          "edge": "2303.16198->bibliography-2706b044d3967052",
+          "basis": "Explicit bibliography title; not a related-paper recommendation."
         }
       ],
       "keywordGroups": [
@@ -9915,6 +9974,16 @@
           "paper": "https://openaccess.thecvf.com/content/ICCV2023/html/Mendieta_Towards_Geospatial_Foundation_Models_via_Continual_Pretraining_ICCV_2023_paper.html",
           "checkedAt": "2026-12-06T15:35:29+00:00",
           "basis": "title-screen"
+        },
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-1108d47075e34018",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2303.16198v2#bib.bib50",
+          "checkedAt": "2026-12-06T18:13:52+00:00",
+          "edge": "2303.16198->bibliography-73859ed930f74224",
+          "basis": "Explicit bibliography title; not a related-paper recommendation."
         }
       ],
       "keywordGroups": [
@@ -13589,6 +13658,36 @@
           "paper": "https://proceedings.mlr.press/v202/nguyen23a.html",
           "checkedAt": "2026-12-06T15:36:20+00:00",
           "basis": "title-screen"
+        },
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-c08b28fa653832a9",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2406.04759v2#bib.bib33",
+          "checkedAt": "2026-12-06T18:13:41+00:00",
+          "edge": "2406.04759->bibliography-6466c81deba105e7",
+          "basis": "Explicit bibliography title; not a related-paper recommendation."
+        },
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-b379ab453705df81",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2312.03876v2#bib.bibx32",
+          "checkedAt": "2026-12-06T18:13:46+00:00",
+          "edge": "2312.03876->bibliography-6466c81deba105e7",
+          "basis": "Explicit bibliography title; not a related-paper recommendation."
+        },
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-1108d47075e34018",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2303.16198v2#bib.bib55",
+          "checkedAt": "2026-12-06T18:13:52+00:00",
+          "edge": "2303.16198->bibliography-6466c81deba105e7",
+          "basis": "Explicit bibliography title; not a related-paper recommendation."
         }
       ],
       "keywordGroups": [
@@ -13831,6 +13930,16 @@
           "paper": "https://proceedings.mlr.press/v235/gong24a.html",
           "checkedAt": "2026-12-06T15:36:25+00:00",
           "basis": "title-screen"
+        },
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-6907f2c604869ba5",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2502.00338v4#bib.bib18",
+          "checkedAt": "2026-12-06T18:12:27+00:00",
+          "edge": "2502.00338->2402.04290",
+          "basis": "Explicit bibliography title; not a related-paper recommendation."
         }
       ],
       "keywordGroups": [
@@ -14736,7 +14845,7 @@
       "url": "https://proceedings.mlr.press/v267/gao25r.html",
       "venue": "ICML",
       "year": 2025,
-      "status": "needs-abstract-review",
+      "status": "published",
       "existingPaperId": null,
       "discoveredAt": "2026-12-06T15:36:31+00:00",
       "discoveries": [
@@ -14752,7 +14861,26 @@
       "keywordGroups": [
         "earth-systems"
       ],
-      "possibleExistingMatches": []
+      "possibleExistingMatches": [],
+      "paperId": "arxiv-2502.00338",
+      "arxiv": "2502.00338",
+      "review": {
+        "checkedAt": "2026-12-06T18:22:33+00:00",
+        "decision": "include",
+        "reason": "Multi-grid graph message passing and neural nested boundaries unify global and regional weather prediction; primary methods, results and references reviewed.",
+        "sources": [
+          "https://proceedings.mlr.press/v267/gao25r.html",
+          "https://arxiv.org/abs/2502.00338"
+        ],
+        "basis": "Official conference record, primary abstract/method review, exact arXiv identity or verified spelling alias, non-withdrawal, complete source EN/ZH overview bodies.",
+        "conferenceTrack": null,
+        "memberships": [
+          {
+            "file": "earth_systems.md",
+            "section": "Spatiotemporal Forecasting"
+          }
+        ]
+      }
     },
     "candidate-c0213d3c2cdb4a4f": {
       "title": "Learning Condensed Graph via Differentiable Atom Mapping for Reaction Yield Prediction",
@@ -16953,6 +17081,16 @@
           "edge": "W4405627510->W7133201458",
           "checkedAt": "2026-12-06T16:53:11+00:00",
           "api": "https://api.openalex.org/works/W4405627510"
+        },
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-1108d47075e34018",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2303.16198v2#bib.bib13",
+          "checkedAt": "2026-12-06T18:13:52+00:00",
+          "edge": "2303.16198->W7133201458",
+          "basis": "Explicit bibliography title; not a related-paper recommendation."
         }
       ],
       "keywordGroups": [
@@ -17481,6 +17619,16 @@
           "paper": "https://proceedings.neurips.cc/paper_files/paper/2022/hash/a2affd71d15e8fedffe18d0219f4837a-Abstract-Conference.html",
           "checkedAt": "2026-12-06T15:38:41+00:00",
           "basis": "title-screen"
+        },
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-1108d47075e34018",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2303.16198v2#bib.bib23",
+          "checkedAt": "2026-12-06T18:13:52+00:00",
+          "edge": "2303.16198->bibliography-b815e2aecddbb601",
+          "basis": "Explicit bibliography title; not a related-paper recommendation."
         }
       ],
       "keywordGroups": [
@@ -18891,7 +19039,7 @@
       "track": "Main conference",
       "venue": "NeurIPS",
       "year": 2024,
-      "status": "needs-abstract-review",
+      "status": "published",
       "existingPaperId": null,
       "discoveredAt": "2026-12-06T15:39:00+00:00",
       "discoveries": [
@@ -18902,12 +19050,51 @@
           "paper": "https://proceedings.neurips.cc/paper_files/paper/2024/hash/492592890311679d7f71559148358973-Abstract-Conference.html",
           "checkedAt": "2026-12-06T15:39:00+00:00",
           "basis": "title-screen"
+        },
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-6907f2c604869ba5",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2502.00338v4#bib.bib34",
+          "checkedAt": "2026-12-06T18:12:27+00:00",
+          "edge": "2502.00338->2406.04759",
+          "basis": "Explicit bibliography title; not a related-paper recommendation."
+        },
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-b379ab453705df81",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2312.03876v2#bib.bibx33",
+          "checkedAt": "2026-12-06T18:13:46+00:00",
+          "edge": "2312.03876->2406.04759",
+          "basis": "Explicit bibliography title; not a related-paper recommendation."
         }
       ],
       "keywordGroups": [
         "earth-systems"
       ],
-      "possibleExistingMatches": []
+      "possibleExistingMatches": [],
+      "paperId": "arxiv-2406.04759",
+      "arxiv": "2406.04759",
+      "review": {
+        "checkedAt": "2026-12-06T18:22:33+00:00",
+        "decision": "include",
+        "reason": "Hierarchical graph latent variables efficiently sample spatially coherent global and limited-area weather ensembles.",
+        "sources": [
+          "https://proceedings.neurips.cc/paper_files/paper/2024/hash/492592890311679d7f71559148358973-Abstract-Conference.html",
+          "https://arxiv.org/abs/2406.04759"
+        ],
+        "basis": "Official conference record, primary abstract/method review, exact arXiv identity or verified spelling alias, non-withdrawal, complete source EN/ZH overview bodies.",
+        "conferenceTrack": "Main conference",
+        "memberships": [
+          {
+            "file": "earth_systems.md",
+            "section": "Probabilistic Weather and Climate Modeling"
+          }
+        ]
+      }
     },
     "candidate-9ad286a49a191062": {
       "title": "Temporally Consistent Atmospheric Turbulence Mitigation with Neural Representations",
@@ -19204,7 +19391,7 @@
       "track": "Main conference",
       "venue": "NeurIPS",
       "year": 2024,
-      "status": "needs-abstract-review",
+      "status": "published",
       "existingPaperId": null,
       "discoveredAt": "2026-12-06T15:39:00+00:00",
       "discoveries": [
@@ -19215,12 +19402,41 @@
           "paper": "https://proceedings.neurips.cc/paper_files/paper/2024/hash/7f19b99e63762d20e9df91144056f1ee-Abstract-Conference.html",
           "checkedAt": "2026-12-06T15:39:00+00:00",
           "basis": "title-screen"
+        },
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-c08b28fa653832a9",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2406.04759v2#bib.bib34",
+          "checkedAt": "2026-12-06T18:13:41+00:00",
+          "edge": "2406.04759->2312.03876",
+          "basis": "Explicit bibliography title; not a related-paper recommendation."
         }
       ],
       "keywordGroups": [
         "earth-systems"
       ],
-      "possibleExistingMatches": []
+      "possibleExistingMatches": [],
+      "paperId": "arxiv-2312.03876",
+      "arxiv": "2312.03876",
+      "review": {
+        "checkedAt": "2026-12-06T18:22:33+00:00",
+        "decision": "include",
+        "reason": "Stormer isolates weather embeddings, randomized dynamics objectives and pressure weighting, with scaling and ablation evidence for weather-specific transformer training.",
+        "sources": [
+          "https://proceedings.neurips.cc/paper_files/paper/2024/hash/7f19b99e63762d20e9df91144056f1ee-Abstract-Conference.html",
+          "https://arxiv.org/abs/2312.03876"
+        ],
+        "basis": "Official conference record, primary abstract/method review, exact arXiv identity or verified spelling alias, non-withdrawal, complete source EN/ZH overview bodies.",
+        "conferenceTrack": "Main conference",
+        "memberships": [
+          {
+            "file": "earth_systems.md",
+            "section": "Spatiotemporal Forecasting"
+          }
+        ]
+      }
     },
     "candidate-fa98fefda23d14ce": {
       "title": "P$^2$C$^2$Net: PDE-Preserved Coarse Correction Network for efficient prediction of spatiotemporal dynamics",
@@ -19937,7 +20153,7 @@
       "track": "Main conference",
       "venue": "NeurIPS",
       "year": 2024,
-      "status": "needs-abstract-review",
+      "status": "published",
       "existingPaperId": null,
       "discoveredAt": "2026-12-06T15:39:00+00:00",
       "discoveries": [
@@ -19953,7 +20169,26 @@
       "keywordGroups": [
         "earth-systems"
       ],
-      "possibleExistingMatches": []
+      "possibleExistingMatches": [],
+      "paperId": "arxiv-2406.14798",
+      "arxiv": "2406.14798",
+      "review": {
+        "checkedAt": "2026-12-06T18:22:33+00:00",
+        "decision": "include",
+        "reason": "Spherical Fourier neural operators combined with dynamics-informed diffusion target long climate-emulation rollouts, distinct from short-range deterministic weather accuracy.",
+        "sources": [
+          "https://proceedings.neurips.cc/paper_files/paper/2024/hash/e6a11b618402617342f38f5b49430937-Abstract-Conference.html",
+          "https://arxiv.org/abs/2406.14798"
+        ],
+        "basis": "Official conference record, primary abstract/method review, exact arXiv identity or verified spelling alias, non-withdrawal, complete source EN/ZH overview bodies.",
+        "conferenceTrack": "Main conference",
+        "memberships": [
+          {
+            "file": "earth_systems.md",
+            "section": "Probabilistic Weather and Climate Modeling"
+          }
+        ]
+      }
     },
     "candidate-b97a9d828f8b2951": {
       "title": "DistrictNet: Decision-aware learning for geographical districting",
@@ -20380,7 +20615,7 @@
       "track": "Main conference",
       "venue": "NeurIPS",
       "year": 2025,
-      "status": "needs-abstract-review",
+      "status": "published",
       "existingPaperId": null,
       "discoveredAt": "2026-12-06T15:39:13+00:00",
       "discoveries": [
@@ -20396,7 +20631,26 @@
       "keywordGroups": [
         "maps-and-cities"
       ],
-      "possibleExistingMatches": []
+      "possibleExistingMatches": [],
+      "paperId": "arxiv-2411.12164",
+      "arxiv": "2411.12164",
+      "review": {
+        "checkedAt": "2026-12-06T18:22:33+00:00",
+        "decision": "include",
+        "reason": "UrbanDiT uses diffusion transformers, task masks and data/task prompts across graph/grid urban measurements; cross-data tasks and held-out transfer, not an LLM model.",
+        "sources": [
+          "https://proceedings.neurips.cc/paper_files/paper/2025/hash/2bda52aca6d214904eceffbce50f2e8c-Abstract-Conference.html",
+          "https://arxiv.org/abs/2411.12164"
+        ],
+        "basis": "Official conference record, primary abstract/method review, exact arXiv identity or verified spelling alias, non-withdrawal, complete source EN/ZH overview bodies.",
+        "conferenceTrack": "Main conference",
+        "memberships": [
+          {
+            "file": "pretraining.md",
+            "section": "Urban Spatiotemporal Foundation Models"
+          }
+        ]
+      }
     },
     "candidate-849395f1cccee885": {
       "title": "FuXi-Ocean: A Global Ocean Forecasting System with Sub-Daily Resolution",
@@ -31304,6 +31558,16 @@
           "paper": "https://iclr.cc/virtual/2024/poster/18659",
           "checkedAt": "2026-12-06T15:58:51+00:00",
           "basis": "title-screen"
+        },
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-b39079e8135efea5",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2411.12164v2#bib.bib53",
+          "checkedAt": "2026-12-06T18:13:49+00:00",
+          "edge": "2411.12164->bibliography-6ab6d309e6ca339a",
+          "basis": "Explicit bibliography title; not a related-paper recommendation."
         }
       ],
       "keywordGroups": [
@@ -44446,6 +44710,16 @@
           "paper": "https://www.ecva.net/papers/eccv_2024/papers_ECCV/html/9270_ECCV_2024_paper.php",
           "checkedAt": "2026-12-06T16:02:21+00:00",
           "basis": "title-screen"
+        },
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-6907f2c604869ba5",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2502.00338v4#bib.bib25",
+          "checkedAt": "2026-12-06T18:12:27+00:00",
+          "edge": "2502.00338->bibliography-3c116981a0bb52c9",
+          "basis": "Explicit bibliography title; not a related-paper recommendation."
         }
       ],
       "keywordGroups": [
@@ -60781,6 +61055,17 @@
           "url": "https://export.arxiv.org/api/query?search_query=%28%28ti%3A%22remote+sensing%22+OR+abs%3A%22remote+sensing%22+OR+ti%3A%22Earth+observation%22+OR+abs%3A%22Earth+observation%22+OR+ti%3Asatellite%29+AND+%28all%3A%22foundation+model%22+OR+all%3A%22large+language+model%22+OR+all%3A%22vision+language%22+OR+all%3Aagent+OR+all%3A%22open+vocabulary%22+OR+all%3Adiffusion+OR+all%3Aembedding%29%29+AND+submittedDate%3A%5B202201010000+TO+202612062359%5D&start=75&max_results=75&sortBy=submittedDate&sortOrder=descending",
           "checkedAt": "2026-12-06T16:27:43+00:00",
           "basis": "title/abstract-aware query; relevance not yet reviewed"
+        },
+        {
+          "source": "Google Scholar normal browser cited-by",
+          "seed": "SpectralGPT: Spectral remote sensing foundation model",
+          "seedCitationCluster": "11844459546479019649",
+          "direction": "cited-by",
+          "depth": 1,
+          "index": "https://scholar.google.com/scholar?start=40&hl=en&scisbd=1&as_sdt=2005&sciodt=0,5&cites=11844459546479019649&scipsc=",
+          "paper": "https://arxiv.org/abs/2611.13612",
+          "checkedAt": "2026-12-06T18:08:16+00:00",
+          "basis": "Observed on actual cited-by page 5; bibliographic identity and frontier inclusion require primary review."
         }
       ],
       "keywordGroups": [],
@@ -80724,6 +81009,16 @@
           "edge": "W7123354967->W4385567282",
           "checkedAt": "2026-12-06T16:57:54+00:00",
           "api": "https://api.openalex.org/works?filter=cites%3AW4385567282%2Cfrom_publication_date%3A2022-01-01%2Cto_publication_date%3A2026-12-06&per-page=100&sort=publication_date%3Adesc&cursor=%2A"
+        },
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-b39079e8135efea5",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2411.12164v2#bib.bib11",
+          "checkedAt": "2026-12-06T18:13:49+00:00",
+          "edge": "2411.12164->W7123354967",
+          "basis": "Explicit bibliography title; not a related-paper recommendation."
         }
       ],
       "keywordGroups": [
@@ -81130,6 +81425,26 @@
           "edge": "W4412825678->W4385567282",
           "checkedAt": "2026-12-06T16:57:54+00:00",
           "api": "https://api.openalex.org/works?filter=cites%3AW4385567282%2Cfrom_publication_date%3A2022-01-01%2Cto_publication_date%3A2026-12-06&per-page=100&sort=publication_date%3Adesc&cursor=%2A"
+        },
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-b39079e8135efea5",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2411.12164v2#bib.bib12",
+          "checkedAt": "2026-12-06T18:13:49+00:00",
+          "edge": "2411.12164->W4412825678",
+          "basis": "Explicit bibliography title; not a related-paper recommendation."
+        },
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-b39079e8135efea5",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2411.12164v2#bib.bib13",
+          "checkedAt": "2026-12-06T18:13:49+00:00",
+          "edge": "2411.12164->W4412825678",
+          "basis": "Explicit bibliography title; not a related-paper recommendation."
         }
       ],
       "keywordGroups": [
@@ -86454,14 +86769,20 @@
       "keywordGroups": [
         "earth-observation"
       ],
-      "track": "AAAI Technical Track on Machine Learning IV"
+      "track": "AAAI Technical Track on Machine Learning IV",
+      "abstractReview": {
+        "checkedAt": "2026-12-06T18:08:16+00:00",
+        "source": "https://ojs.aaai.org/index.php/AAAI/article/view/29391",
+        "scopeNote": "Shared-specific diffusion autoencoder and masked local diffusion support arbitrary missing remote-sensing modalities in a single classifier. No exact-title arXiv record returned yet.",
+        "state": "frontier-relevant-pending-identity-or-guide"
+      }
     },
     "candidate-9f1ddce8ec971c89": {
       "title": "Earthfarsser: Versatile Spatio-Temporal Dynamical Systems Modeling in One Model",
       "url": "https://ojs.aaai.org/index.php/AAAI/article/view/29521",
       "venue": "AAAI",
       "year": 2024,
-      "status": "needs-abstract-review",
+      "status": "published",
       "existingPaperId": null,
       "discoveredAt": "2026-12-06T17:40:09.289Z",
       "discoveries": [
@@ -86471,19 +86792,54 @@
           "paper": "https://ojs.aaai.org/index.php/AAAI/article/view/29521",
           "checkedAt": "2026-12-06T17:40:09.289Z",
           "basis": "Rendered title only. Scope, paper identity and individual track separately reviewed."
+        },
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-6907f2c604869ba5",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2502.00338v4#bib.bib46",
+          "checkedAt": "2026-12-06T18:13:37+00:00",
+          "edge": "2502.00338->bibliography-9f1ddce8ec971c89",
+          "basis": "Explicit bibliography title; not a related-paper recommendation."
         }
       ],
       "keywordGroups": [
         "maps-and-cities"
       ],
-      "track": "AAAI Technical Track on Machine Learning V"
+      "track": "AAAI Technical Track on Machine Learning V",
+      "abstractReview": {
+        "checkedAt": "2026-12-06T18:08:16+00:00",
+        "source": "https://ojs.aaai.org/index.php/AAAI/article/view/29521",
+        "scopeNote": "Local convolutions and global Fourier transformer for physical spatiotemporal dynamics; official title spells Earthfarsser whereas abstract and code use EarthFarseer. Identity alias must be verified before import.",
+        "state": "frontier-relevant-pending-identity-or-guide"
+      },
+      "paperId": "arxiv-2312.08403",
+      "arxiv": "2312.08403",
+      "review": {
+        "checkedAt": "2026-12-06T18:22:33+00:00",
+        "decision": "include",
+        "reason": "Primary main-text Table 1 and experiment sections verify actual SEVIR storm and RainNet precipitation tasks alongside TaxiBJ+ and generic dynamics. Parallel local convolution/global Fourier modules and temporal evolution are the methodological contribution; not included merely for Earth in the title.",
+        "sources": [
+          "https://ojs.aaai.org/index.php/AAAI/article/view/29521",
+          "https://arxiv.org/abs/2312.08403"
+        ],
+        "basis": "Official conference record, primary abstract/method review, exact arXiv identity or verified spelling alias, non-withdrawal, complete source EN/ZH overview bodies.",
+        "conferenceTrack": "AAAI Technical Track on Machine Learning V",
+        "memberships": [
+          {
+            "file": "earth_systems.md",
+            "section": "Spatiotemporal Forecasting"
+          }
+        ]
+      }
     },
     "candidate-a2389b52b896fb31": {
       "title": "VELMA: Verbalization Embodiment of LLM Agents for Vision and Language Navigation in Street View",
       "url": "https://ojs.aaai.org/index.php/AAAI/article/view/29858",
       "venue": "AAAI",
       "year": 2024,
-      "status": "needs-abstract-review",
+      "status": "published",
       "existingPaperId": null,
       "discoveredAt": "2026-12-06T17:40:40.148Z",
       "discoveries": [
@@ -86498,7 +86854,32 @@
       "keywordGroups": [
         "geographic-reasoning"
       ],
-      "track": "AAAI Technical Track on Natural Language Processing II"
+      "track": "AAAI Technical Track on Natural Language Processing II",
+      "abstractReview": {
+        "checkedAt": "2026-12-06T18:08:16+00:00",
+        "source": "https://ojs.aaai.org/index.php/AAAI/article/view/29858",
+        "scopeNote": "LLM navigation agent in real Street View with CLIP-based landmark visibility verbalization; two in-context examples and supervised fine-tuning are distinct settings.",
+        "state": "frontier-relevant-pending-identity-or-guide"
+      },
+      "paperId": "arxiv-2307.06082",
+      "arxiv": "2307.06082",
+      "review": {
+        "checkedAt": "2026-12-06T18:22:33+00:00",
+        "decision": "include",
+        "reason": "VELMA grounds LLM navigation actions in real Street View through CLIP-based landmark visibility and trajectory verbalization; in-context and fine-tuned settings distinguished.",
+        "sources": [
+          "https://ojs.aaai.org/index.php/AAAI/article/view/29858",
+          "https://arxiv.org/abs/2307.06082"
+        ],
+        "basis": "Official conference record, primary abstract/method review, exact arXiv identity or verified spelling alias, non-withdrawal, complete source EN/ZH overview bodies.",
+        "conferenceTrack": "AAAI Technical Track on Natural Language Processing II",
+        "memberships": [
+          {
+            "file": "agent.md",
+            "section": "Embodied Geospatial Navigation"
+          }
+        ]
+      }
     },
     "candidate-ace674fe2da4675e": {
       "title": "Self-Supervised Likelihood Estimation with Energy Guidance for Anomaly Segmentation in Urban Scenes",
@@ -86571,7 +86952,7 @@
       "url": "https://ojs.aaai.org/index.php/AAAI/article/view/30216",
       "venue": "AAAI",
       "year": 2024,
-      "status": "needs-abstract-review",
+      "status": "published",
       "existingPaperId": null,
       "discoveredAt": "2026-12-06T17:41:17.104Z",
       "discoveries": [
@@ -86587,7 +86968,33 @@
         "geographic-reasoning",
         "maps-and-cities"
       ],
-      "trackReview": "Multiple sections in official issue; individual article section must be verified before inclusion."
+      "trackReview": "Multiple sections in official issue; individual article section must be verified before inclusion.",
+      "track": "AAAI Technical Track on AI for Social Impact Track",
+      "abstractReview": {
+        "checkedAt": "2026-12-06T18:08:16+00:00",
+        "source": "https://ojs.aaai.org/index.php/AAAI/article/view/30216",
+        "scopeNote": "Street-view time-series dataset and end-to-end physical urban change detection; complements overhead change understanding.",
+        "state": "frontier-relevant-pending-identity-or-guide"
+      },
+      "paperId": "arxiv-2401.01107",
+      "arxiv": "2401.01107",
+      "review": {
+        "checkedAt": "2026-12-06T18:22:33+00:00",
+        "decision": "include",
+        "reason": "Street-view time-series benchmark and temporal contrastive change model extend geospatial change representation beyond isolated image pairs; official AI for Social Impact track retained.",
+        "sources": [
+          "https://ojs.aaai.org/index.php/AAAI/article/view/30216",
+          "https://arxiv.org/abs/2401.01107"
+        ],
+        "basis": "Official conference record, primary abstract/method review, exact arXiv identity or verified spelling alias, non-withdrawal, complete source EN/ZH overview bodies.",
+        "conferenceTrack": "AAAI Technical Track on AI for Social Impact Track",
+        "memberships": [
+          {
+            "file": "change_detection.md",
+            "section": "Street-View and Urban Change"
+          }
+        ]
+      }
     },
     "candidate-4555009d779bef88": {
       "title": "iTrendRNN: An Interpretable Trend-Aware RNN for Meteorological Spatiotemporal Prediction",
@@ -86729,7 +87136,7 @@
       "url": "https://ojs.aaai.org/index.php/AAAI/article/view/30260",
       "venue": "AAAI",
       "year": 2024,
-      "status": "needs-abstract-review",
+      "status": "published",
       "existingPaperId": null,
       "discoveredAt": "2026-12-06T17:41:17.104Z",
       "discoveries": [
@@ -86744,7 +87151,33 @@
       "keywordGroups": [
         "maps-and-cities"
       ],
-      "trackReview": "Multiple sections in official issue; individual article section must be verified before inclusion."
+      "trackReview": "Multiple sections in official issue; individual article section must be verified before inclusion.",
+      "track": "AAAI Technical Track on AI for Social Impact Track",
+      "abstractReview": {
+        "checkedAt": "2026-12-06T18:08:16+00:00",
+        "source": "https://ojs.aaai.org/index.php/AAAI/article/view/30260",
+        "scopeNote": "Mixed mask, bounding-box and image prompts adapt SAM to satellite urban-village boundaries on two Chinese datasets; scope is a specific foundation-model adaptation.",
+        "state": "frontier-relevant-pending-identity-or-guide"
+      },
+      "paperId": "arxiv-2401.08083",
+      "arxiv": "2401.08083",
+      "review": {
+        "checkedAt": "2026-12-06T18:22:33+00:00",
+        "decision": "include",
+        "reason": "SAM remains frozen while learned specialist mask, box and image prompts adapt it to satellite urban-village boundaries; official AI for Social Impact track retained.",
+        "sources": [
+          "https://ojs.aaai.org/index.php/AAAI/article/view/30260",
+          "https://arxiv.org/abs/2401.08083"
+        ],
+        "basis": "Official conference record, primary abstract/method review, exact arXiv identity or verified spelling alias, non-withdrawal, complete source EN/ZH overview bodies.",
+        "conferenceTrack": "AAAI Technical Track on AI for Social Impact Track",
+        "memberships": [
+          {
+            "file": "segmentation.md",
+            "section": "Foundation Models for Urban Mapping"
+          }
+        ]
+      }
     },
     "candidate-a5fbc1ee916ee46d": {
       "title": "Flood Insights: Integrating Remote and Social Sensing Data for Flood Exposure, Damage, and Urgent Needs Mapping",
@@ -86908,7 +87341,7 @@
       "url": "https://ojs.aaai.org/index.php/AAAI/article/view/25105",
       "venue": "AAAI",
       "year": 2023,
-      "status": "needs-abstract-review",
+      "status": "published",
       "existingPaperId": null,
       "discoveredAt": "2026-12-06T17:53:58.069Z",
       "discoveries": [
@@ -86918,12 +87351,48 @@
           "paper": "https://ojs.aaai.org/index.php/AAAI/article/view/25105",
           "checkedAt": "2026-12-06T17:53:58.069Z",
           "basis": "Rendered title only. Scope, paper identity and individual track separately reviewed."
+        },
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-c08b28fa653832a9",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2406.04759v2#bib.bib9",
+          "checkedAt": "2026-12-06T18:13:41+00:00",
+          "edge": "2406.04759->bibliography-f6c230652870d596",
+          "basis": "Explicit bibliography title; not a related-paper recommendation."
         }
       ],
       "keywordGroups": [
         "earth-systems"
       ],
-      "trackReview": "Multiple sections in official issue; individual article section must be verified before inclusion."
+      "trackReview": "Multiple sections in official issue; individual article section must be verified before inclusion.",
+      "track": "AAAI Technical Track on Computer Vision I",
+      "abstractReview": {
+        "checkedAt": "2026-12-06T18:08:16+00:00",
+        "source": "https://ojs.aaai.org/index.php/AAAI/article/view/25105",
+        "scopeNote": "Two-stage recurrent forecasting at 1.40625 degrees and diffusion super-resolution to 0.25 degrees; method-relevant weather generation, not a routine detector application.",
+        "state": "frontier-relevant-pending-identity-or-guide"
+      },
+      "paperId": "arxiv-2306.03110",
+      "arxiv": "2306.03110",
+      "review": {
+        "checkedAt": "2026-12-06T18:22:33+00:00",
+        "decision": "include",
+        "reason": "SwinRDM decouples recurrent low-resolution weather dynamics from diffusion-based high-resolution reconstruction.",
+        "sources": [
+          "https://ojs.aaai.org/index.php/AAAI/article/view/25105",
+          "https://arxiv.org/abs/2306.03110"
+        ],
+        "basis": "Official conference record, primary abstract/method review, exact arXiv identity or verified spelling alias, non-withdrawal, complete source EN/ZH overview bodies.",
+        "conferenceTrack": "AAAI Technical Track on Computer Vision I",
+        "memberships": [
+          {
+            "file": "earth_systems.md",
+            "section": "Probabilistic Weather and Climate Modeling"
+          }
+        ]
+      }
     },
     "candidate-a8481a3ca3cd1531": {
       "title": "Spatial-Spectral Transformer for Hyperspectral Image Denoising",
@@ -87281,7 +87750,7 @@
       "url": "https://ojs.aaai.org/index.php/AAAI/article/view/26696",
       "venue": "AAAI",
       "year": 2023,
-      "status": "needs-abstract-review",
+      "status": "published",
       "existingPaperId": null,
       "discoveredAt": "2026-12-06T17:55:03.091Z",
       "discoveries": [
@@ -87296,7 +87765,33 @@
       "keywordGroups": [
         "earth-systems"
       ],
-      "trackReview": "Multiple sections in official issue; individual article section must be verified before inclusion."
+      "trackReview": "Multiple sections in official issue; individual article section must be verified before inclusion.",
+      "track": "AAAI Special Track on AI for Social Impact",
+      "abstractReview": {
+        "checkedAt": "2026-12-06T18:08:16+00:00",
+        "source": "https://ojs.aaai.org/index.php/AAAI/article/view/26696",
+        "scopeNote": "Representation balancing of non-local weather confounding for spatial causal inference; simulation and two air-pollution case studies. Relevant geospatial representation method, not a general weather foundation model.",
+        "state": "frontier-relevant-pending-identity-or-guide"
+      },
+      "paperId": "arxiv-2209.12316",
+      "arxiv": "2209.12316",
+      "review": {
+        "checkedAt": "2026-12-06T18:22:33+00:00",
+        "decision": "include",
+        "reason": "Weather2vec learns balancing representations of non-local gridded weather confounding for spatial causal adjustment; this is not a general weather foundation model.",
+        "sources": [
+          "https://ojs.aaai.org/index.php/AAAI/article/view/26696",
+          "https://arxiv.org/abs/2209.12316"
+        ],
+        "basis": "Official conference record, primary abstract/method review, exact arXiv identity or verified spelling alias, non-withdrawal, complete source EN/ZH overview bodies.",
+        "conferenceTrack": "AAAI Special Track on AI for Social Impact",
+        "memberships": [
+          {
+            "file": "earth_systems.md",
+            "section": "Causal Geospatial Representation Learning"
+          }
+        ]
+      }
     },
     "candidate-57eff68c5205c315": {
       "title": "Auto-CM: Unsupervised Deep Learning for Satellite Imagery Composition and Cloud Masking Using Spatio-Temporal Dynamics",
@@ -87831,7 +88326,1691 @@
         "earth-observation"
       ],
       "trackReview": "Multiple sections in official issue; individual article section must be verified before inclusion."
+    },
+    "candidate-52c1f3adf23f7b99": {
+      "title": "CroCoMAE: Cross-modal self-supervised collaborative representation learning for SAR-optical remote sensing data",
+      "url": "https://arxiv.org/abs/2611.14124",
+      "year": 2026,
+      "venue": "arXiv",
+      "status": "needs-abstract-review",
+      "existingPaperId": null,
+      "discoveredAt": "2026-12-06T18:08:16+00:00",
+      "discoveries": [
+        {
+          "source": "Google Scholar normal browser cited-by",
+          "seed": "SpectralGPT: Spectral remote sensing foundation model",
+          "seedCitationCluster": "11844459546479019649",
+          "direction": "cited-by",
+          "depth": 1,
+          "index": "https://scholar.google.com/scholar?start=40&hl=en&scisbd=1&as_sdt=2005&sciodt=0,5&cites=11844459546479019649&scipsc=",
+          "paper": "https://arxiv.org/abs/2611.14124",
+          "checkedAt": "2026-12-06T18:08:16+00:00",
+          "basis": "Observed on actual cited-by page 5; bibliographic identity and frontier inclusion require primary review."
+        }
+      ],
+      "keywordGroups": [
+        "earth-observation"
+      ]
+    },
+    "candidate-b56baea79f7d0cf7": {
+      "title": "From Spatial-Guidance to Spectral-Correlation: A Token-Aware Transformer for Hyperspectral Remote Sensing Image Generation",
+      "url": "https://ieeexplore.ieee.org/abstract/document/11783074/",
+      "year": 2026,
+      "venue": "TGRS",
+      "status": "needs-abstract-review",
+      "existingPaperId": null,
+      "discoveredAt": "2026-12-06T18:08:16+00:00",
+      "discoveries": [
+        {
+          "source": "Google Scholar normal browser cited-by",
+          "seed": "SpectralGPT: Spectral remote sensing foundation model",
+          "seedCitationCluster": "11844459546479019649",
+          "direction": "cited-by",
+          "depth": 1,
+          "index": "https://scholar.google.com/scholar?start=40&hl=en&scisbd=1&as_sdt=2005&sciodt=0,5&cites=11844459546479019649&scipsc=",
+          "paper": "https://ieeexplore.ieee.org/abstract/document/11783074/",
+          "checkedAt": "2026-12-06T18:08:16+00:00",
+          "basis": "Observed on actual cited-by page 5; bibliographic identity and frontier inclusion require primary review."
+        }
+      ],
+      "keywordGroups": [
+        "earth-observation"
+      ]
+    },
+    "candidate-eaa3c6291fcad9f2": {
+      "title": "Multiscale wave-turbulence dynamics in the atmosphere and ocean",
+      "url": "https://arxiv.org/html/2502.00338v4#bib.bib1",
+      "venue": "Reference citation; venue unverified",
+      "year": 2023,
+      "status": "needs-abstract-review",
+      "existingPaperId": null,
+      "discoveredAt": "2026-12-06T18:12:27+00:00",
+      "discoveries": [
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-6907f2c604869ba5",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2502.00338v4#bib.bib1",
+          "checkedAt": "2026-12-06T18:12:27+00:00",
+          "edge": "2502.00338->bibliography-eaa3c6291fcad9f2",
+          "basis": "Explicit bibliography title; not a related-paper recommendation."
+        }
+      ],
+      "keywordGroups": [
+        "earth-systems"
+      ]
+    },
+    "candidate-6008513e7b5222ac": {
+      "title": "Accurate medium-range global weather forecasting with 3d neural networks",
+      "url": "https://arxiv.org/html/2502.00338v4#bib.bib5",
+      "venue": "Reference citation; venue unverified",
+      "year": 2023,
+      "status": "needs-abstract-review",
+      "existingPaperId": null,
+      "discoveredAt": "2026-12-06T18:12:27+00:00",
+      "discoveries": [
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-6907f2c604869ba5",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2502.00338v4#bib.bib5",
+          "checkedAt": "2026-12-06T18:12:27+00:00",
+          "edge": "2502.00338->bibliography-6008513e7b5222ac",
+          "basis": "Explicit bibliography title; not a related-paper recommendation."
+        },
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-c08b28fa653832a9",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2406.04759v2#bib.bib4",
+          "checkedAt": "2026-12-06T18:13:41+00:00",
+          "edge": "2406.04759->bibliography-6008513e7b5222ac",
+          "basis": "Explicit bibliography title; not a related-paper recommendation."
+        },
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-b379ab453705df81",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2312.03876v2#bib.bibx3",
+          "checkedAt": "2026-12-06T18:13:46+00:00",
+          "edge": "2312.03876->bibliography-6008513e7b5222ac",
+          "basis": "Explicit bibliography title; not a related-paper recommendation."
+        },
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-1108d47075e34018",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2303.16198v2#bib.bib12",
+          "checkedAt": "2026-12-06T18:13:52+00:00",
+          "edge": "2303.16198->bibliography-6008513e7b5222ac",
+          "basis": "Explicit bibliography title; not a related-paper recommendation."
+        }
+      ],
+      "keywordGroups": [
+        "earth-systems"
+      ]
+    },
+    "candidate-b9c7109c5b3592d9": {
+      "title": "Spatio-temporal coarse-graining decomposition of the global ocean geostrophic kinetic energy",
+      "url": "https://arxiv.org/html/2502.00338v4#bib.bib10",
+      "venue": "Reference citation; venue unverified",
+      "year": 2023,
+      "status": "needs-abstract-review",
+      "existingPaperId": null,
+      "discoveredAt": "2026-12-06T18:12:27+00:00",
+      "discoveries": [
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-6907f2c604869ba5",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2502.00338v4#bib.bib10",
+          "checkedAt": "2026-12-06T18:12:27+00:00",
+          "edge": "2502.00338->bibliography-b9c7109c5b3592d9",
+          "basis": "Explicit bibliography title; not a related-paper recommendation."
+        }
+      ],
+      "keywordGroups": [
+        "earth-systems",
+        "maps-and-cities"
+      ]
+    },
+    "candidate-e55ed75b14669a0c": {
+      "title": "Deep learning for twelve hour precipitation forecasts",
+      "url": "https://arxiv.org/html/2502.00338v4#bib.bib15",
+      "venue": "Reference citation; venue unverified",
+      "year": 2022,
+      "status": "needs-abstract-review",
+      "existingPaperId": null,
+      "discoveredAt": "2026-12-06T18:12:27+00:00",
+      "discoveries": [
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-6907f2c604869ba5",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2502.00338v4#bib.bib15",
+          "checkedAt": "2026-12-06T18:12:27+00:00",
+          "edge": "2502.00338->bibliography-e55ed75b14669a0c",
+          "basis": "Explicit bibliography title; not a related-paper recommendation."
+        },
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-b379ab453705df81",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2312.03876v2#bib.bibx12",
+          "checkedAt": "2026-12-06T18:13:46+00:00",
+          "edge": "2312.03876->bibliography-e55ed75b14669a0c",
+          "basis": "Explicit bibliography title; not a related-paper recommendation."
+        }
+      ],
+      "keywordGroups": [
+        "earth-systems"
+      ]
+    },
+    "candidate-16a5960eebc6577d": {
+      "title": "Neural general circulation models for weather and climate",
+      "url": "https://arxiv.org/html/2502.00338v4#bib.bib26",
+      "venue": "Reference citation; venue unverified",
+      "year": 2024,
+      "status": "needs-abstract-review",
+      "existingPaperId": null,
+      "discoveredAt": "2026-12-06T18:12:27+00:00",
+      "discoveries": [
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-6907f2c604869ba5",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2502.00338v4#bib.bib26",
+          "checkedAt": "2026-12-06T18:12:27+00:00",
+          "edge": "2502.00338->bibliography-16a5960eebc6577d",
+          "basis": "Explicit bibliography title; not a related-paper recommendation."
+        },
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-c08b28fa653832a9",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2406.04759v2#bib.bib22",
+          "checkedAt": "2026-12-06T18:13:41+00:00",
+          "edge": "2406.04759->bibliography-16a5960eebc6577d",
+          "basis": "Explicit bibliography title; not a related-paper recommendation."
+        },
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-b379ab453705df81",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2312.03876v2#bib.bibx25",
+          "checkedAt": "2026-12-06T18:13:46+00:00",
+          "edge": "2312.03876->bibliography-16a5960eebc6577d",
+          "basis": "Explicit bibliography title; not a related-paper recommendation."
+        }
+      ],
+      "keywordGroups": [
+        "earth-systems"
+      ]
+    },
+    "candidate-55c4fec84926b3a9": {
+      "title": "Learning skillful medium-range global weather forecasting",
+      "url": "https://arxiv.org/html/2502.00338v4#bib.bib27",
+      "venue": "Reference citation; venue unverified",
+      "year": 2023,
+      "status": "needs-abstract-review",
+      "existingPaperId": null,
+      "discoveredAt": "2026-12-06T18:12:27+00:00",
+      "discoveries": [
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-6907f2c604869ba5",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2502.00338v4#bib.bib27",
+          "checkedAt": "2026-12-06T18:12:27+00:00",
+          "edge": "2502.00338->bibliography-55c4fec84926b3a9",
+          "basis": "Explicit bibliography title; not a related-paper recommendation."
+        },
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-c08b28fa653832a9",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2406.04759v2#bib.bib23",
+          "checkedAt": "2026-12-06T18:13:41+00:00",
+          "edge": "2406.04759->bibliography-55c4fec84926b3a9",
+          "basis": "Explicit bibliography title; not a related-paper recommendation."
+        },
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-b379ab453705df81",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2312.03876v2#bib.bibx26",
+          "checkedAt": "2026-12-06T18:13:46+00:00",
+          "edge": "2312.03876->bibliography-55c4fec84926b3a9",
+          "basis": "Explicit bibliography title; not a related-paper recommendation."
+        },
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-1108d47075e34018",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2303.16198v2#bib.bib38",
+          "checkedAt": "2026-12-06T18:13:52+00:00",
+          "edge": "2303.16198->bibliography-55c4fec84926b3a9",
+          "basis": "Explicit bibliography title; not a related-paper recommendation."
+        }
+      ],
+      "keywordGroups": [
+        "earth-systems"
+      ]
+    },
+    "candidate-d4fda8fc03b6d666": {
+      "title": "Generative emulation of weather forecast ensembles with diffusion models",
+      "url": "https://arxiv.org/html/2502.00338v4#bib.bib28",
+      "venue": "Reference citation; venue unverified",
+      "year": 2024,
+      "status": "needs-abstract-review",
+      "existingPaperId": null,
+      "discoveredAt": "2026-12-06T18:12:27+00:00",
+      "discoveries": [
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-6907f2c604869ba5",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2502.00338v4#bib.bib28",
+          "checkedAt": "2026-12-06T18:12:27+00:00",
+          "edge": "2502.00338->bibliography-d4fda8fc03b6d666",
+          "basis": "Explicit bibliography title; not a related-paper recommendation."
+        },
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-c08b28fa653832a9",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2406.04759v2#bib.bib27",
+          "checkedAt": "2026-12-06T18:13:41+00:00",
+          "edge": "2406.04759->bibliography-d4fda8fc03b6d666",
+          "basis": "Explicit bibliography title; not a related-paper recommendation."
+        }
+      ],
+      "keywordGroups": [
+        "earth-systems"
+      ]
+    },
+    "candidate-56fe31e6d8d4cd3c": {
+      "title": "Generative residual diffusion modeling for km-scale atmospheric downscaling",
+      "url": "https://arxiv.org/html/2502.00338v4#bib.bib31",
+      "venue": "Reference citation; venue unverified",
+      "year": 2023,
+      "status": "needs-abstract-review",
+      "existingPaperId": null,
+      "discoveredAt": "2026-12-06T18:12:27+00:00",
+      "discoveries": [
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-6907f2c604869ba5",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2502.00338v4#bib.bib31",
+          "checkedAt": "2026-12-06T18:12:27+00:00",
+          "edge": "2502.00338->bibliography-56fe31e6d8d4cd3c",
+          "basis": "Explicit bibliography title; not a related-paper recommendation."
+        }
+      ],
+      "keywordGroups": [
+        "earth-systems"
+      ]
+    },
+    "candidate-0ab29d44a37f5ed4": {
+      "title": "Fourcastnet: A global data-driven high-resolution weather model using adaptive fourier neural operators",
+      "url": "https://arxiv.org/abs/2202.11214",
+      "venue": "Reference citation; venue unverified",
+      "year": 2022,
+      "status": "needs-abstract-review",
+      "existingPaperId": null,
+      "discoveredAt": "2026-12-06T18:12:27+00:00",
+      "discoveries": [
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-6907f2c604869ba5",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2502.00338v4#bib.bib35",
+          "checkedAt": "2026-12-06T18:12:27+00:00",
+          "edge": "2502.00338->2202.11214",
+          "basis": "Explicit bibliography title; not a related-paper recommendation."
+        },
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-c08b28fa653832a9",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2406.04759v2#bib.bib37",
+          "checkedAt": "2026-12-06T18:13:41+00:00",
+          "edge": "2406.04759->2202.11214",
+          "basis": "Explicit bibliography title; not a related-paper recommendation."
+        },
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-b379ab453705df81",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2312.03876v2#bib.bibx35",
+          "checkedAt": "2026-12-06T18:13:46+00:00",
+          "edge": "2312.03876->2202.11214",
+          "basis": "Explicit bibliography title; not a related-paper recommendation."
+        },
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-1108d47075e34018",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2303.16198v2#bib.bib57",
+          "checkedAt": "2026-12-06T18:13:52+00:00",
+          "edge": "2303.16198->2202.11214",
+          "basis": "Explicit bibliography title; not a related-paper recommendation."
+        }
+      ],
+      "keywordGroups": [
+        "earth-systems"
+      ]
+    },
+    "candidate-80c83d68fe099db6": {
+      "title": "Gencast: Diffusion-based ensemble forecasting for medium-range weather",
+      "url": "https://arxiv.org/abs/2312.15796",
+      "venue": "Reference citation; venue unverified",
+      "year": 2023,
+      "status": "needs-abstract-review",
+      "existingPaperId": null,
+      "discoveredAt": "2026-12-06T18:12:27+00:00",
+      "discoveries": [
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-6907f2c604869ba5",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2502.00338v4#bib.bib38",
+          "checkedAt": "2026-12-06T18:12:27+00:00",
+          "edge": "2502.00338->2312.15796",
+          "basis": "Explicit bibliography title; not a related-paper recommendation."
+        },
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-c08b28fa653832a9",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2406.04759v2#bib.bib39",
+          "checkedAt": "2026-12-06T18:13:41+00:00",
+          "edge": "2406.04759->2312.15796",
+          "basis": "Explicit bibliography title; not a related-paper recommendation."
+        },
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-b379ab453705df81",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2312.03876v2#bib.bibx37",
+          "checkedAt": "2026-12-06T18:13:46+00:00",
+          "edge": "2312.03876->2312.15796",
+          "basis": "Explicit bibliography title; not a related-paper recommendation."
+        }
+      ],
+      "keywordGroups": [
+        "earth-systems"
+      ]
+    },
+    "candidate-1d278bd1c21371a6": {
+      "title": "Weatherbench 2: A benchmark for the next generation of data-driven global weather models",
+      "url": "https://arxiv.org/html/2502.00338v4#bib.bib39",
+      "venue": "Reference citation; venue unverified",
+      "year": 2024,
+      "status": "needs-abstract-review",
+      "existingPaperId": null,
+      "discoveredAt": "2026-12-06T18:12:27+00:00",
+      "discoveries": [
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-6907f2c604869ba5",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2502.00338v4#bib.bib39",
+          "checkedAt": "2026-12-06T18:12:27+00:00",
+          "edge": "2502.00338->bibliography-1d278bd1c21371a6",
+          "basis": "Explicit bibliography title; not a related-paper recommendation."
+        },
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-c08b28fa653832a9",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2406.04759v2#bib.bib40",
+          "checkedAt": "2026-12-06T18:13:41+00:00",
+          "edge": "2406.04759->bibliography-1d278bd1c21371a6",
+          "basis": "Explicit bibliography title; not a related-paper recommendation."
+        },
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-b379ab453705df81",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2312.03876v2#bib.bibx40",
+          "checkedAt": "2026-12-06T18:13:46+00:00",
+          "edge": "2312.03876->bibliography-1d278bd1c21371a6",
+          "basis": "Explicit bibliography title; not a related-paper recommendation."
+        }
+      ],
+      "keywordGroups": [
+        "earth-systems"
+      ]
+    },
+    "candidate-f6e0ebfa7a4ce871": {
+      "title": "Predrnn: A recurrent neural network for spatiotemporal predictive learning",
+      "url": "https://arxiv.org/html/2502.00338v4#bib.bib44",
+      "venue": "Reference citation; venue unverified",
+      "year": 2022,
+      "status": "needs-abstract-review",
+      "existingPaperId": null,
+      "discoveredAt": "2026-12-06T18:12:27+00:00",
+      "discoveries": [
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-6907f2c604869ba5",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2502.00338v4#bib.bib44",
+          "checkedAt": "2026-12-06T18:12:27+00:00",
+          "edge": "2502.00338->bibliography-f6e0ebfa7a4ce871",
+          "basis": "Explicit bibliography title; not a related-paper recommendation."
+        },
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-1108d47075e34018",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2303.16198v2#bib.bib85",
+          "checkedAt": "2026-12-06T18:13:52+00:00",
+          "edge": "2303.16198->bibliography-f6e0ebfa7a4ce871",
+          "basis": "Explicit bibliography title; not a related-paper recommendation."
+        }
+      ],
+      "keywordGroups": [
+        "maps-and-cities"
+      ]
+    },
+    "candidate-2e8b017590c74a4c": {
+      "title": "Skilful nowcasting of extreme precipitation with nowcastnet",
+      "url": "https://arxiv.org/html/2502.00338v4#bib.bib52",
+      "venue": "Reference citation; venue unverified",
+      "year": 2023,
+      "status": "needs-abstract-review",
+      "existingPaperId": null,
+      "discoveredAt": "2026-12-06T18:12:27+00:00",
+      "discoveries": [
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-6907f2c604869ba5",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2502.00338v4#bib.bib52",
+          "checkedAt": "2026-12-06T18:12:27+00:00",
+          "edge": "2502.00338->bibliography-2e8b017590c74a4c",
+          "basis": "Explicit bibliography title; not a related-paper recommendation."
+        }
+      ],
+      "keywordGroups": [
+        "earth-systems"
+      ]
+    },
+    "candidate-7b98065c02aacf1a": {
+      "title": "Fengwu: Pushing the skillful global medium-range weather forecast beyond 10 days lead",
+      "url": "https://arxiv.org/abs/2304.02948",
+      "venue": "Reference citation; venue unverified",
+      "year": 2023,
+      "status": "needs-abstract-review",
+      "existingPaperId": null,
+      "discoveredAt": "2026-12-06T18:13:37+00:00",
+      "discoveries": [
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-6907f2c604869ba5",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2502.00338v4#bib.bib11",
+          "checkedAt": "2026-12-06T18:13:37+00:00",
+          "edge": "2502.00338->2304.02948",
+          "basis": "Explicit bibliography title; not a related-paper recommendation."
+        },
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-c08b28fa653832a9",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2406.04759v2#bib.bib8",
+          "checkedAt": "2026-12-06T18:13:41+00:00",
+          "edge": "2406.04759->2304.02948",
+          "basis": "Explicit bibliography title; not a related-paper recommendation."
+        },
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-b379ab453705df81",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2312.03876v2#bib.bibx5",
+          "checkedAt": "2026-12-06T18:13:46+00:00",
+          "edge": "2312.03876->2304.02948",
+          "basis": "Explicit bibliography title; not a related-paper recommendation."
+        }
+      ],
+      "keywordGroups": [
+        "earth-systems"
+      ]
+    },
+    "candidate-dbfbdb515c4b56f7": {
+      "title": "Fuxi: A cascade machine learning forecasting system for 15-day global weather forecast",
+      "url": "https://arxiv.org/html/2502.00338v4#bib.bib12",
+      "venue": "Reference citation; venue unverified",
+      "year": 2023,
+      "status": "needs-abstract-review",
+      "existingPaperId": null,
+      "discoveredAt": "2026-12-06T18:13:37+00:00",
+      "discoveries": [
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-6907f2c604869ba5",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2502.00338v4#bib.bib12",
+          "checkedAt": "2026-12-06T18:13:37+00:00",
+          "edge": "2502.00338->bibliography-dbfbdb515c4b56f7",
+          "basis": "Explicit bibliography title; not a related-paper recommendation."
+        },
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-c08b28fa653832a9",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2406.04759v2#bib.bib10",
+          "checkedAt": "2026-12-06T18:13:41+00:00",
+          "edge": "2406.04759->bibliography-dbfbdb515c4b56f7",
+          "basis": "Explicit bibliography title; not a related-paper recommendation."
+        },
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-b379ab453705df81",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2312.03876v2#bib.bibx6",
+          "checkedAt": "2026-12-06T18:13:46+00:00",
+          "edge": "2312.03876->bibliography-dbfbdb515c4b56f7",
+          "basis": "Explicit bibliography title; not a related-paper recommendation."
+        },
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-b379ab453705df81",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2312.03876v2#bib.bibx7",
+          "checkedAt": "2026-12-06T18:13:46+00:00",
+          "edge": "2312.03876->bibliography-dbfbdb515c4b56f7",
+          "basis": "Explicit bibliography title; not a related-paper recommendation."
+        }
+      ],
+      "keywordGroups": [
+        "earth-systems"
+      ]
+    },
+    "candidate-a1fc6168808b678a": {
+      "title": "Pastnet: Introducing physical inductive biases for spatio-temporal video prediction",
+      "url": "https://arxiv.org/html/2502.00338v4#bib.bib48",
+      "venue": "Reference citation; venue unverified",
+      "year": 2024,
+      "status": "needs-abstract-review",
+      "existingPaperId": null,
+      "discoveredAt": "2026-12-06T18:13:37+00:00",
+      "discoveries": [
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-6907f2c604869ba5",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2502.00338v4#bib.bib48",
+          "checkedAt": "2026-12-06T18:13:37+00:00",
+          "edge": "2502.00338->bibliography-a1fc6168808b678a",
+          "basis": "Explicit bibliography title; not a related-paper recommendation."
+        }
+      ],
+      "keywordGroups": [
+        "maps-and-cities"
+      ]
+    },
+    "candidate-ad000c7185ce27ed": {
+      "title": "Definition of extreme weather events (subchapter 1.1)",
+      "url": "https://arxiv.org/html/2406.04759v2#bib.bib1",
+      "venue": "Reference citation; venue unverified",
+      "year": 2023,
+      "status": "needs-abstract-review",
+      "existingPaperId": null,
+      "discoveredAt": "2026-12-06T18:13:41+00:00",
+      "discoveries": [
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-c08b28fa653832a9",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2406.04759v2#bib.bib1",
+          "checkedAt": "2026-12-06T18:13:41+00:00",
+          "edge": "2406.04759->bibliography-ad000c7185ce27ed",
+          "basis": "Explicit bibliography title; not a related-paper recommendation."
+        }
+      ],
+      "keywordGroups": [
+        "earth-systems"
+      ]
+    },
+    "candidate-2bd3df3829c6b712": {
+      "title": "Uncertainty quantification for data-driven weather models",
+      "url": "https://arxiv.org/abs/2403.13458",
+      "venue": "Reference citation; venue unverified",
+      "year": 2024,
+      "status": "needs-abstract-review",
+      "existingPaperId": null,
+      "discoveredAt": "2026-12-06T18:13:41+00:00",
+      "discoveries": [
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-c08b28fa653832a9",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2406.04759v2#bib.bib6",
+          "checkedAt": "2026-12-06T18:13:41+00:00",
+          "edge": "2406.04759->2403.13458",
+          "basis": "Explicit bibliography title; not a related-paper recommendation."
+        }
+      ],
+      "keywordGroups": [
+        "earth-systems"
+      ]
+    },
+    "candidate-86178ccc08d9c459": {
+      "title": "The second met office unified model–JULES regional atmosphere and land configuration, RAL2",
+      "url": "https://arxiv.org/html/2406.04759v2#bib.bib7",
+      "venue": "Reference citation; venue unverified",
+      "year": 2023,
+      "status": "needs-abstract-review",
+      "existingPaperId": null,
+      "discoveredAt": "2026-12-06T18:13:41+00:00",
+      "discoveries": [
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-c08b28fa653832a9",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2406.04759v2#bib.bib7",
+          "checkedAt": "2026-12-06T18:13:41+00:00",
+          "edge": "2406.04759->bibliography-86178ccc08d9c459",
+          "basis": "Explicit bibliography title; not a related-paper recommendation."
+        }
+      ],
+      "keywordGroups": [
+        "earth-systems"
+      ]
+    },
+    "candidate-057e898ab9933643": {
+      "title": "Calibration of large neural weather models",
+      "url": "https://arxiv.org/html/2406.04759v2#bib.bib16",
+      "venue": "Reference citation; venue unverified",
+      "year": 2022,
+      "status": "needs-abstract-review",
+      "existingPaperId": null,
+      "discoveredAt": "2026-12-06T18:13:41+00:00",
+      "discoveries": [
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-c08b28fa653832a9",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2406.04759v2#bib.bib16",
+          "checkedAt": "2026-12-06T18:13:41+00:00",
+          "edge": "2406.04759->bibliography-057e898ab9933643",
+          "basis": "Explicit bibliography title; not a related-paper recommendation."
+        }
+      ],
+      "keywordGroups": [
+        "earth-systems"
+      ]
+    },
+    "candidate-a0a36a95fa1e6c3b": {
+      "title": "Forecasting global weather with graph neural networks",
+      "url": "https://arxiv.org/abs/2202.07575",
+      "venue": "Reference citation; venue unverified",
+      "year": 2022,
+      "status": "needs-abstract-review",
+      "existingPaperId": null,
+      "discoveredAt": "2026-12-06T18:13:41+00:00",
+      "discoveries": [
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-c08b28fa653832a9",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2406.04759v2#bib.bib20",
+          "checkedAt": "2026-12-06T18:13:41+00:00",
+          "edge": "2406.04759->2202.07575",
+          "basis": "Explicit bibliography title; not a related-paper recommendation."
+        },
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-b379ab453705df81",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2312.03876v2#bib.bibx22",
+          "checkedAt": "2026-12-06T18:13:46+00:00",
+          "edge": "2312.03876->2202.07575",
+          "basis": "Explicit bibliography title; not a related-paper recommendation."
+        }
+      ],
+      "keywordGroups": [
+        "earth-systems"
+      ]
+    },
+    "candidate-b953e313dca04a23": {
+      "title": "AtmoRep: A stochastic model of atmosphere dynamics using large scale representation learning",
+      "url": "https://arxiv.org/abs/2308.13280",
+      "venue": "Reference citation; venue unverified",
+      "year": 2023,
+      "status": "needs-abstract-review",
+      "existingPaperId": null,
+      "discoveredAt": "2026-12-06T18:13:41+00:00",
+      "discoveries": [
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-c08b28fa653832a9",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2406.04759v2#bib.bib25",
+          "checkedAt": "2026-12-06T18:13:41+00:00",
+          "edge": "2406.04759->2308.13280",
+          "basis": "Explicit bibliography title; not a related-paper recommendation."
+        }
+      ],
+      "keywordGroups": [
+        "earth-systems"
+      ]
+    },
+    "candidate-e5473be8902793e5": {
+      "title": "Residual diffusion modeling for km-scale atmospheric downscaling",
+      "url": "https://arxiv.org/abs/2309.15214",
+      "venue": "Reference citation; venue unverified",
+      "year": 2023,
+      "status": "needs-abstract-review",
+      "existingPaperId": null,
+      "discoveredAt": "2026-12-06T18:13:41+00:00",
+      "discoveries": [
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-c08b28fa653832a9",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2406.04759v2#bib.bib31",
+          "checkedAt": "2026-12-06T18:13:41+00:00",
+          "edge": "2406.04759->2309.15214",
+          "basis": "Explicit bibliography title; not a related-paper recommendation."
+        }
+      ],
+      "keywordGroups": [
+        "earth-systems"
+      ]
+    },
+    "candidate-02fc9015d9fe0eb0": {
+      "title": "Graph-based neural weather prediction for limited area modeling",
+      "url": "https://arxiv.org/html/2406.04759v2#bib.bib35",
+      "venue": "Reference citation; venue unverified",
+      "year": 2023,
+      "status": "needs-abstract-review",
+      "existingPaperId": null,
+      "discoveredAt": "2026-12-06T18:13:41+00:00",
+      "discoveries": [
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-c08b28fa653832a9",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2406.04759v2#bib.bib35",
+          "checkedAt": "2026-12-06T18:13:41+00:00",
+          "edge": "2406.04759->bibliography-02fc9015d9fe0eb0",
+          "basis": "Explicit bibliography title; not a related-paper recommendation."
+        }
+      ],
+      "keywordGroups": [
+        "earth-systems"
+      ]
+    },
+    "candidate-158c4072625fd6d4": {
+      "title": "ClimODE: Climate forecasting with physics-informed neural ODEs",
+      "url": "https://arxiv.org/html/2406.04759v2#bib.bib50",
+      "venue": "Reference citation; venue unverified",
+      "year": 2024,
+      "status": "needs-abstract-review",
+      "existingPaperId": null,
+      "discoveredAt": "2026-12-06T18:13:41+00:00",
+      "discoveries": [
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-c08b28fa653832a9",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2406.04759v2#bib.bib50",
+          "checkedAt": "2026-12-06T18:13:41+00:00",
+          "edge": "2406.04759->bibliography-158c4072625fd6d4",
+          "basis": "Explicit bibliography title; not a related-paper recommendation."
+        }
+      ],
+      "keywordGroups": [
+        "earth-systems"
+      ]
+    },
+    "candidate-6b2c2cacb6abf411": {
+      "title": "The rise of data-driven weather forecasting: A first statistical assessment of machine learning-based weather forecasts in an operational-like context",
+      "url": "https://arxiv.org/html/2406.04759v2#biba.bib2",
+      "venue": "Reference citation; venue unverified",
+      "year": 2024,
+      "status": "needs-abstract-review",
+      "existingPaperId": null,
+      "discoveredAt": "2026-12-06T18:13:41+00:00",
+      "discoveries": [
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-c08b28fa653832a9",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2406.04759v2#biba.bib2",
+          "checkedAt": "2026-12-06T18:13:41+00:00",
+          "edge": "2406.04759->bibliography-6b2c2cacb6abf411",
+          "basis": "Explicit bibliography title; not a related-paper recommendation."
+        }
+      ],
+      "keywordGroups": [
+        "earth-systems"
+      ]
+    },
+    "candidate-b68d4e11156fa212": {
+      "title": "Do AI models produce better weather forecasts than physics-based models? a quantitative evaluation case study of storm ciarán",
+      "url": "https://arxiv.org/html/2406.04759v2#biba.bib3",
+      "venue": "Reference citation; venue unverified",
+      "year": 2024,
+      "status": "needs-abstract-review",
+      "existingPaperId": null,
+      "discoveredAt": "2026-12-06T18:13:41+00:00",
+      "discoveries": [
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-c08b28fa653832a9",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2406.04759v2#biba.bib3",
+          "checkedAt": "2026-12-06T18:13:41+00:00",
+          "edge": "2406.04759->bibliography-b68d4e11156fa212",
+          "basis": "Explicit bibliography title; not a related-paper recommendation."
+        }
+      ],
+      "keywordGroups": [
+        "earth-systems"
+      ]
+    },
+    "candidate-dc247f03cd898e66": {
+      "title": "IPCC, 2023: Climate change 2023: Synthesis report. contribution of working groups I, II and III to the sixth assessment report of the intergovernmental panel on climate change",
+      "url": "https://arxiv.org/html/2406.04759v2#biba.bib4",
+      "venue": "Reference citation; venue unverified",
+      "year": 2023,
+      "status": "needs-abstract-review",
+      "existingPaperId": null,
+      "discoveredAt": "2026-12-06T18:13:41+00:00",
+      "discoveries": [
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-c08b28fa653832a9",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2406.04759v2#biba.bib4",
+          "checkedAt": "2026-12-06T18:13:41+00:00",
+          "edge": "2406.04759->bibliography-dc247f03cd898e66",
+          "basis": "Explicit bibliography title; not a related-paper recommendation."
+        }
+      ],
+      "keywordGroups": [
+        "earth-systems"
+      ]
+    },
+    "candidate-ba794fc6ccd87c17": {
+      "title": "This is the economic cost of extreme weather",
+      "url": "https://arxiv.org/html/2406.04759v2#biba.bib10",
+      "venue": "Reference citation; venue unverified",
+      "year": 2023,
+      "status": "needs-abstract-review",
+      "existingPaperId": null,
+      "discoveredAt": "2026-12-06T18:13:41+00:00",
+      "discoveries": [
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-c08b28fa653832a9",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2406.04759v2#biba.bib10",
+          "checkedAt": "2026-12-06T18:13:41+00:00",
+          "edge": "2406.04759->bibliography-ba794fc6ccd87c17",
+          "basis": "Explicit bibliography title; not a related-paper recommendation."
+        }
+      ],
+      "keywordGroups": [
+        "earth-systems"
+      ]
+    },
+    "candidate-762cacf93fad5497": {
+      "title": "Bidirectional spatial-temporal adaptive transformer for urban traffic flow forecasting",
+      "url": "https://arxiv.org/html/2411.12164v2#bib.bib7",
+      "venue": "Reference citation; venue unverified",
+      "year": 2022,
+      "status": "needs-abstract-review",
+      "existingPaperId": null,
+      "discoveredAt": "2026-12-06T18:13:49+00:00",
+      "discoveries": [
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-b39079e8135efea5",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2411.12164v2#bib.bib7",
+          "checkedAt": "2026-12-06T18:13:49+00:00",
+          "edge": "2411.12164->bibliography-762cacf93fad5497",
+          "basis": "Explicit bibliography title; not a related-paper recommendation."
+        }
+      ],
+      "keywordGroups": [
+        "maps-and-cities"
+      ]
+    },
+    "candidate-682de5ed0db89b33": {
+      "title": "Towards unifying diffusion models for probabilistic spatio-temporal graph learning",
+      "url": "https://arxiv.org/abs/2310.17360",
+      "venue": "Reference citation; venue unverified",
+      "year": 2023,
+      "status": "needs-abstract-review",
+      "existingPaperId": null,
+      "discoveredAt": "2026-12-06T18:13:49+00:00",
+      "discoveries": [
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-b39079e8135efea5",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2411.12164v2#bib.bib18",
+          "checkedAt": "2026-12-06T18:13:49+00:00",
+          "edge": "2411.12164->2310.17360",
+          "basis": "Explicit bibliography title; not a related-paper recommendation."
+        }
+      ],
+      "keywordGroups": [
+        "maps-and-cities"
+      ]
+    },
+    "candidate-8a25fe54b384a091": {
+      "title": "Urbangpt: Spatio-temporal large language models, 2024",
+      "url": "https://arxiv.org/html/2411.12164v2#bib.bib23",
+      "venue": "Reference citation; venue unverified",
+      "year": 2024,
+      "status": "needs-abstract-review",
+      "existingPaperId": null,
+      "discoveredAt": "2026-12-06T18:13:49+00:00",
+      "discoveries": [
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-b39079e8135efea5",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2411.12164v2#bib.bib23",
+          "checkedAt": "2026-12-06T18:13:49+00:00",
+          "edge": "2411.12164->bibliography-8a25fe54b384a091",
+          "basis": "Explicit bibliography title; not a related-paper recommendation."
+        }
+      ],
+      "keywordGroups": [
+        "maps-and-cities"
+      ]
+    },
+    "candidate-3022d161474e0a4c": {
+      "title": "Imputeformer: Low rankness-induced transformers for generalizable spatiotemporal imputation",
+      "url": "https://arxiv.org/html/2411.12164v2#bib.bib31",
+      "venue": "Reference citation; venue unverified",
+      "year": 2024,
+      "status": "needs-abstract-review",
+      "existingPaperId": null,
+      "discoveredAt": "2026-12-06T18:13:49+00:00",
+      "discoveries": [
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-b39079e8135efea5",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2411.12164v2#bib.bib31",
+          "checkedAt": "2026-12-06T18:13:49+00:00",
+          "edge": "2411.12164->bibliography-3022d161474e0a4c",
+          "basis": "Explicit bibliography title; not a related-paper recommendation."
+        }
+      ],
+      "keywordGroups": [
+        "maps-and-cities"
+      ]
+    },
+    "candidate-e3626c185c8b66cd": {
+      "title": "Openstl: A comprehensive benchmark of spatio-temporal predictive learning",
+      "url": "https://arxiv.org/html/2411.12164v2#bib.bib39",
+      "venue": "Reference citation; venue unverified",
+      "year": 2023,
+      "status": "needs-abstract-review",
+      "existingPaperId": null,
+      "discoveredAt": "2026-12-06T18:13:49+00:00",
+      "discoveries": [
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-b39079e8135efea5",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2411.12164v2#bib.bib39",
+          "checkedAt": "2026-12-06T18:13:49+00:00",
+          "edge": "2411.12164->bibliography-e3626c185c8b66cd",
+          "basis": "Explicit bibliography title; not a related-paper recommendation."
+        }
+      ],
+      "keywordGroups": [
+        "maps-and-cities"
+      ]
+    },
+    "candidate-ccf67165ed2d16ca": {
+      "title": "Diffstg: Probabilistic spatio-temporal graph forecasting with denoising diffusion models",
+      "url": "https://arxiv.org/html/2411.12164v2#bib.bib45",
+      "venue": "Reference citation; venue unverified",
+      "year": 2023,
+      "status": "needs-abstract-review",
+      "existingPaperId": null,
+      "discoveredAt": "2026-12-06T18:13:49+00:00",
+      "discoveries": [
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-b39079e8135efea5",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2411.12164v2#bib.bib45",
+          "checkedAt": "2026-12-06T18:13:49+00:00",
+          "edge": "2411.12164->bibliography-ccf67165ed2d16ca",
+          "basis": "Explicit bibliography title; not a related-paper recommendation."
+        }
+      ],
+      "keywordGroups": [
+        "maps-and-cities"
+      ]
+    },
+    "candidate-5b848e1f86aa82e9": {
+      "title": "A survey on diffusion models for time series and spatio-temporal data",
+      "url": "https://arxiv.org/abs/2404.18886",
+      "venue": "Reference citation; venue unverified",
+      "year": 2024,
+      "status": "needs-abstract-review",
+      "existingPaperId": null,
+      "discoveredAt": "2026-12-06T18:13:49+00:00",
+      "discoveries": [
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-b39079e8135efea5",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2411.12164v2#bib.bib49",
+          "checkedAt": "2026-12-06T18:13:49+00:00",
+          "edge": "2411.12164->2404.18886",
+          "basis": "Explicit bibliography title; not a related-paper recommendation."
+        }
+      ],
+      "keywordGroups": [
+        "maps-and-cities"
+      ]
+    },
+    "candidate-0cba98ff5e1944e7": {
+      "title": "Unist: a prompt-empowered universal model for urban spatio-temporal prediction",
+      "url": "https://arxiv.org/html/2411.12164v2#bib.bib51",
+      "venue": "Reference citation; venue unverified",
+      "year": 2024,
+      "status": "needs-abstract-review",
+      "existingPaperId": null,
+      "discoveredAt": "2026-12-06T18:13:49+00:00",
+      "discoveries": [
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-b39079e8135efea5",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2411.12164v2#bib.bib51",
+          "checkedAt": "2026-12-06T18:13:49+00:00",
+          "edge": "2411.12164->bibliography-0cba98ff5e1944e7",
+          "basis": "Explicit bibliography title; not a related-paper recommendation."
+        }
+      ],
+      "keywordGroups": [
+        "maps-and-cities"
+      ]
+    },
+    "candidate-d39f44bfdd61c82b": {
+      "title": "Spatio-temporal diffusion point processes",
+      "url": "https://arxiv.org/html/2411.12164v2#bib.bib52",
+      "venue": "Reference citation; venue unverified",
+      "year": 2023,
+      "status": "needs-abstract-review",
+      "existingPaperId": null,
+      "discoveredAt": "2026-12-06T18:13:49+00:00",
+      "discoveries": [
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-b39079e8135efea5",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2411.12164v2#bib.bib52",
+          "checkedAt": "2026-12-06T18:13:49+00:00",
+          "edge": "2411.12164->bibliography-d39f44bfdd61c82b",
+          "basis": "Explicit bibliography title; not a related-paper recommendation."
+        }
+      ],
+      "keywordGroups": [
+        "maps-and-cities"
+      ]
+    },
+    "candidate-d02d0fe7f1a16a1c": {
+      "title": "Mask-and contrast-enhanced spatio-temporal learning for urban flow prediction",
+      "url": "https://arxiv.org/html/2411.12164v2#bib.bib56",
+      "venue": "Reference citation; venue unverified",
+      "year": 2023,
+      "status": "needs-abstract-review",
+      "existingPaperId": null,
+      "discoveredAt": "2026-12-06T18:13:49+00:00",
+      "discoveries": [
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-b39079e8135efea5",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2411.12164v2#bib.bib56",
+          "checkedAt": "2026-12-06T18:13:49+00:00",
+          "edge": "2411.12164->bibliography-d02d0fe7f1a16a1c",
+          "basis": "Explicit bibliography title; not a related-paper recommendation."
+        }
+      ],
+      "keywordGroups": [
+        "maps-and-cities"
+      ]
+    },
+    "candidate-8c58b09beadba3e3": {
+      "title": "Promptst: Prompt-enhanced spatio-temporal multi-attribute prediction",
+      "url": "https://arxiv.org/html/2411.12164v2#bib.bib57",
+      "venue": "Reference citation; venue unverified",
+      "year": 2023,
+      "status": "needs-abstract-review",
+      "existingPaperId": null,
+      "discoveredAt": "2026-12-06T18:13:49+00:00",
+      "discoveries": [
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-b39079e8135efea5",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2411.12164v2#bib.bib57",
+          "checkedAt": "2026-12-06T18:13:49+00:00",
+          "edge": "2411.12164->bibliography-8c58b09beadba3e3",
+          "basis": "Explicit bibliography title; not a related-paper recommendation."
+        }
+      ],
+      "keywordGroups": [
+        "maps-and-cities"
+      ]
+    },
+    "candidate-6e4aa5758d983f15": {
+      "title": "St-gsp: Spatial-temporal global semantic representation learning for urban flow prediction",
+      "url": "https://arxiv.org/html/2411.12164v2#bib.bib58",
+      "venue": "Reference citation; venue unverified",
+      "year": 2022,
+      "status": "needs-abstract-review",
+      "existingPaperId": null,
+      "discoveredAt": "2026-12-06T18:13:49+00:00",
+      "discoveries": [
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-b39079e8135efea5",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2411.12164v2#bib.bib58",
+          "checkedAt": "2026-12-06T18:13:49+00:00",
+          "edge": "2411.12164->bibliography-6e4aa5758d983f15",
+          "basis": "Explicit bibliography title; not a related-paper recommendation."
+        }
+      ],
+      "keywordGroups": [
+        "maps-and-cities"
+      ]
+    },
+    "candidate-3688997dccd2a7e5": {
+      "title": "Evaluation of daily precipitation analyses in e-obs (v19. 0e) and era5 by comparison to regional high-resolution datasets in european regions",
+      "url": "https://arxiv.org/html/2303.16198v2#bib.bib7",
+      "venue": "Reference citation; venue unverified",
+      "year": 2022,
+      "status": "needs-abstract-review",
+      "existingPaperId": null,
+      "discoveredAt": "2026-12-06T18:13:52+00:00",
+      "discoveries": [
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-1108d47075e34018",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2303.16198v2#bib.bib7",
+          "checkedAt": "2026-12-06T18:13:52+00:00",
+          "edge": "2303.16198->bibliography-3688997dccd2a7e5",
+          "basis": "Explicit bibliography title; not a related-paper recommendation."
+        }
+      ],
+      "keywordGroups": [
+        "earth-systems"
+      ]
+    },
+    "candidate-db5381e586ed919a": {
+      "title": "Code and pre-trained model weights for benson et. al., CVPR (2024) - multi-modal learning for geospatial vegetation forecasting",
+      "url": "https://arxiv.org/html/2303.16198v2#bib.bib11",
+      "venue": "Reference citation; venue unverified",
+      "year": 2024,
+      "status": "needs-abstract-review",
+      "existingPaperId": null,
+      "discoveredAt": "2026-12-06T18:13:52+00:00",
+      "discoveries": [
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-1108d47075e34018",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2303.16198v2#bib.bib11",
+          "checkedAt": "2026-12-06T18:13:52+00:00",
+          "edge": "2303.16198->bibliography-db5381e586ed919a",
+          "basis": "Explicit bibliography title; not a related-paper recommendation."
+        }
+      ],
+      "keywordGroups": [
+        "geographic-reasoning"
+      ]
+    },
+    "candidate-cf1b197da1e5e7b7": {
+      "title": "Understanding the Role of Weather Data for Earth Surface Forecasting Using a ConvLSTM-Based Model",
+      "url": "https://arxiv.org/html/2303.16198v2#bib.bib18",
+      "venue": "Reference citation; venue unverified",
+      "year": 2022,
+      "status": "needs-abstract-review",
+      "existingPaperId": null,
+      "discoveredAt": "2026-12-06T18:13:52+00:00",
+      "discoveries": [
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-1108d47075e34018",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2303.16198v2#bib.bib18",
+          "checkedAt": "2026-12-06T18:13:52+00:00",
+          "edge": "2303.16198->bibliography-cf1b197da1e5e7b7",
+          "basis": "Explicit bibliography title; not a related-paper recommendation."
+        }
+      ],
+      "keywordGroups": [
+        "earth-systems"
+      ]
+    },
+    "candidate-afda90ce495465ac": {
+      "title": "Forecasting vegetation indices from spatio-temporal remotely sensed data using deep learning-based approaches: A systematic literature review",
+      "url": "https://arxiv.org/html/2303.16198v2#bib.bib22",
+      "venue": "Reference citation; venue unverified",
+      "year": 2022,
+      "status": "needs-abstract-review",
+      "existingPaperId": null,
+      "discoveredAt": "2026-12-06T18:13:52+00:00",
+      "discoveries": [
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-1108d47075e34018",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2303.16198v2#bib.bib22",
+          "checkedAt": "2026-12-06T18:13:52+00:00",
+          "edge": "2303.16198->bibliography-afda90ce495465ac",
+          "basis": "Explicit bibliography title; not a related-paper recommendation."
+        }
+      ],
+      "keywordGroups": [
+        "maps-and-cities"
+      ]
+    },
+    "candidate-1ab3005f63083013": {
+      "title": "Enhanced prediction of vegetation responses to extreme drought using deep learning and earth observation data",
+      "url": "https://arxiv.org/html/2303.16198v2#bib.bib35",
+      "venue": "Reference citation; venue unverified",
+      "year": 2024,
+      "status": "needs-abstract-review",
+      "existingPaperId": null,
+      "discoveredAt": "2026-12-06T18:13:52+00:00",
+      "discoveries": [
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-1108d47075e34018",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2303.16198v2#bib.bib35",
+          "checkedAt": "2026-12-06T18:13:52+00:00",
+          "edge": "2303.16198->bibliography-1ab3005f63083013",
+          "basis": "Explicit bibliography title; not a related-paper recommendation."
+        }
+      ],
+      "keywordGroups": [
+        "earth-observation"
+      ]
+    },
+    "candidate-1d5a254e0918868d": {
+      "title": "Wildfire Danger Prediction and Understanding With Deep Learning",
+      "url": "https://arxiv.org/html/2303.16198v2#bib.bib36",
+      "venue": "Reference citation; venue unverified",
+      "year": 2022,
+      "status": "needs-abstract-review",
+      "existingPaperId": null,
+      "discoveredAt": "2026-12-06T18:13:52+00:00",
+      "discoveries": [
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-1108d47075e34018",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2303.16198v2#bib.bib36",
+          "checkedAt": "2026-12-06T18:13:52+00:00",
+          "edge": "2303.16198->bibliography-1d5a254e0918868d",
+          "basis": "Explicit bibliography title; not a related-paper recommendation."
+        }
+      ],
+      "keywordGroups": [
+        "earth-systems"
+      ]
+    },
+    "candidate-26330324900b08b5": {
+      "title": "Deep learning in multimodal remote sensing data fusion: A comprehensive review",
+      "url": "https://arxiv.org/html/2303.16198v2#bib.bib42",
+      "venue": "Reference citation; venue unverified",
+      "year": 2022,
+      "status": "needs-abstract-review",
+      "existingPaperId": null,
+      "discoveredAt": "2026-12-06T18:13:52+00:00",
+      "discoveries": [
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-1108d47075e34018",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2303.16198v2#bib.bib42",
+          "checkedAt": "2026-12-06T18:13:52+00:00",
+          "edge": "2303.16198->bibliography-26330324900b08b5",
+          "basis": "Explicit bibliography title; not a related-paper recommendation."
+        }
+      ],
+      "keywordGroups": [
+        "earth-observation"
+      ]
+    },
+    "candidate-d63ab8ae34d6d726": {
+      "title": "Data Cubes for Earth System Research: Challenges Ahead",
+      "url": "https://arxiv.org/html/2303.16198v2#bib.bib44",
+      "venue": "Reference citation; venue unverified",
+      "year": 2023,
+      "status": "needs-abstract-review",
+      "existingPaperId": null,
+      "discoveredAt": "2026-12-06T18:13:52+00:00",
+      "discoveries": [
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-1108d47075e34018",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2303.16198v2#bib.bib44",
+          "checkedAt": "2026-12-06T18:13:52+00:00",
+          "edge": "2303.16198->bibliography-d63ab8ae34d6d726",
+          "basis": "Explicit bibliography title; not a related-paper recommendation."
+        }
+      ],
+      "keywordGroups": [
+        "earth-systems"
+      ]
+    },
+    "candidate-332678feb61715ac": {
+      "title": "A crossmodal multiscale fusion network for semantic segmentation of remote sensing data",
+      "url": "https://arxiv.org/html/2303.16198v2#bib.bib47",
+      "venue": "Reference citation; venue unverified",
+      "year": 2022,
+      "status": "needs-abstract-review",
+      "existingPaperId": null,
+      "discoveredAt": "2026-12-06T18:13:52+00:00",
+      "discoveries": [
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-1108d47075e34018",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2303.16198v2#bib.bib47",
+          "checkedAt": "2026-12-06T18:13:52+00:00",
+          "edge": "2303.16198->bibliography-332678feb61715ac",
+          "basis": "Explicit bibliography title; not a related-paper recommendation."
+        }
+      ],
+      "keywordGroups": [
+        "earth-observation"
+      ]
+    },
+    "candidate-bcdbd78d3dc2ee28": {
+      "title": "Learning extreme vegetation response to climate forcing: A comparison of recurrent neural network architectures",
+      "url": "https://arxiv.org/html/2303.16198v2#bib.bib49",
+      "venue": "Reference citation; venue unverified",
+      "year": 2023,
+      "status": "needs-abstract-review",
+      "existingPaperId": null,
+      "discoveredAt": "2026-12-06T18:13:52+00:00",
+      "discoveries": [
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-1108d47075e34018",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2303.16198v2#bib.bib49",
+          "checkedAt": "2026-12-06T18:13:52+00:00",
+          "edge": "2303.16198->bibliography-bcdbd78d3dc2ee28",
+          "basis": "Explicit bibliography title; not a related-paper recommendation."
+        }
+      ],
+      "keywordGroups": [
+        "earth-systems"
+      ]
+    },
+    "candidate-c5107cc3179df276": {
+      "title": "Focal-TSMP: Deep learning for vegetation health prediction and agricultural drought assessment from a regional climate simulation",
+      "url": "https://arxiv.org/html/2303.16198v2#bib.bib69",
+      "venue": "Reference citation; venue unverified",
+      "year": 2023,
+      "status": "needs-abstract-review",
+      "existingPaperId": null,
+      "discoveredAt": "2026-12-06T18:13:52+00:00",
+      "discoveries": [
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-1108d47075e34018",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2303.16198v2#bib.bib69",
+          "checkedAt": "2026-12-06T18:13:52+00:00",
+          "edge": "2303.16198->bibliography-c5107cc3179df276",
+          "basis": "Explicit bibliography title; not a related-paper recommendation."
+        }
+      ],
+      "keywordGroups": [
+        "earth-systems"
+      ]
+    },
+    "candidate-de6be20f697952d1": {
+      "title": "EarthPT: A foundation model for Earth Observation",
+      "url": "https://arxiv.org/html/2303.16198v2#bib.bib72",
+      "venue": "Reference citation; venue unverified",
+      "year": 2023,
+      "status": "needs-abstract-review",
+      "existingPaperId": null,
+      "discoveredAt": "2026-12-06T18:13:52+00:00",
+      "discoveries": [
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-1108d47075e34018",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2303.16198v2#bib.bib72",
+          "checkedAt": "2026-12-06T18:13:52+00:00",
+          "edge": "2303.16198->bibliography-de6be20f697952d1",
+          "basis": "Explicit bibliography title; not a related-paper recommendation."
+        }
+      ],
+      "keywordGroups": [
+        "earth-observation"
+      ]
+    },
+    "candidate-0b6aa64ca6a04392": {
+      "title": "SimVP: Towards Simple yet Powerful Spatiotemporal Predictive Learning",
+      "url": "https://arxiv.org/html/2303.16198v2#bib.bib77",
+      "venue": "Reference citation; venue unverified",
+      "year": 2023,
+      "status": "needs-abstract-review",
+      "existingPaperId": null,
+      "discoveredAt": "2026-12-06T18:13:52+00:00",
+      "discoveries": [
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-1108d47075e34018",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2303.16198v2#bib.bib77",
+          "checkedAt": "2026-12-06T18:13:52+00:00",
+          "edge": "2303.16198->bibliography-0b6aa64ca6a04392",
+          "basis": "Explicit bibliography title; not a related-paper recommendation."
+        }
+      ],
+      "keywordGroups": [
+        "maps-and-cities"
+      ]
+    },
+    "candidate-f4c33d9818b1feb2": {
+      "title": "Lightweight, Pre-trained Transformers for Remote Sensing Timeseries",
+      "url": "https://arxiv.org/html/2303.16198v2#bib.bib79",
+      "venue": "Reference citation; venue unverified",
+      "year": 2023,
+      "status": "already-in-library",
+      "existingPaperId": "arxiv-2304.14065",
+      "discoveredAt": "2026-12-06T18:13:52+00:00",
+      "discoveries": [
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-1108d47075e34018",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2303.16198v2#bib.bib79",
+          "checkedAt": "2026-12-06T18:13:52+00:00",
+          "edge": "2303.16198->bibliography-f4c33d9818b1feb2",
+          "basis": "Explicit bibliography title; not a related-paper recommendation."
+        }
+      ],
+      "keywordGroups": [
+        "earth-observation"
+      ]
+    },
+    "candidate-f82d2793c0032282": {
+      "title": "EarthNets: Empowering AI in Earth Observation",
+      "url": "https://arxiv.org/html/2303.16198v2#bib.bib91",
+      "venue": "Reference citation; venue unverified",
+      "year": 2022,
+      "status": "needs-abstract-review",
+      "existingPaperId": null,
+      "discoveredAt": "2026-12-06T18:13:52+00:00",
+      "discoveries": [
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-1108d47075e34018",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2303.16198v2#bib.bib91",
+          "checkedAt": "2026-12-06T18:13:52+00:00",
+          "edge": "2303.16198->bibliography-f82d2793c0032282",
+          "basis": "Explicit bibliography title; not a related-paper recommendation."
+        }
+      ],
+      "keywordGroups": [
+        "earth-observation"
+      ]
+    },
+    "candidate-82d9dcd8f52c7e82": {
+      "title": "Deep Residual Network with Multi-Image Attention for Imputing Under Clouds in Satellite Imagery",
+      "url": "https://arxiv.org/html/2303.16198v2#bib.bib93",
+      "venue": "Reference citation; venue unverified",
+      "year": 2022,
+      "status": "needs-abstract-review",
+      "existingPaperId": null,
+      "discoveredAt": "2026-12-06T18:13:52+00:00",
+      "discoveries": [
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-1108d47075e34018",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2303.16198v2#bib.bib93",
+          "checkedAt": "2026-12-06T18:13:52+00:00",
+          "edge": "2303.16198->bibliography-82d9dcd8f52c7e82",
+          "basis": "Explicit bibliography title; not a related-paper recommendation."
+        }
+      ],
+      "keywordGroups": [
+        "earth-observation"
+      ]
+    },
+    "candidate-6cb8f907236659f8": {
+      "title": "RingMo-Sense: Remote Sensing Foundation Model for Spatiotemporal Prediction via Spatiotemporal Evolution Disentangling",
+      "url": "https://arxiv.org/html/2303.16198v2#bib.bib94",
+      "venue": "Reference citation; venue unverified",
+      "year": 2023,
+      "status": "needs-abstract-review",
+      "existingPaperId": null,
+      "discoveredAt": "2026-12-06T18:13:52+00:00",
+      "discoveries": [
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-1108d47075e34018",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2303.16198v2#bib.bib94",
+          "checkedAt": "2026-12-06T18:13:52+00:00",
+          "edge": "2303.16198->bibliography-6cb8f907236659f8",
+          "basis": "Explicit bibliography title; not a related-paper recommendation."
+        }
+      ],
+      "keywordGroups": [
+        "earth-observation",
+        "maps-and-cities"
+      ]
     }
   },
-  "updatedAt": "2026-12-06T17:57:35+00:00"
+  "updatedAt": "2026-12-06T18:22:33+00:00"
 }

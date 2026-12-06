@@ -114,44 +114,42 @@
     "No completed claim before tests, strict build, exact-SHA Pages success and public content verification."
   ],
   "nextActions": [
-    "Verify seventh-batch exact-SHA Pages deployment and all three complete bilingual public pages; used temporary full text already deleted after successful strict build.",
-    "AAAI 2022–2026 discovered official issues now fully title-scanned and persisted (121 issues, 14918 titles); continue selected abstract and track screening, and missing other-venue coverage.",
-    "Read remaining unmatched publisher papers and use honest independent longform guides after actual alphaXiv identity searches.",
-    "Continue primary backward-reference checks and Scholar cited-by pages; preserve OpenAlex continuation cursors after HTTP 401."
+    "Verify eighth-batch tests, strict build, exact-SHA Pages workflow, public catalog and all twelve bilingual static pages.",
+    "Review remaining unmatched official publisher main papers and write independently attributed full guides after real alphaXiv searches.",
+    "Continue cited-by Scholar page start=50 and actual primary bibliography frontiers, prioritizing unscreened methods across venues and research themes.",
+    "Resolve explicit FengWu-4DVar version linkage before merging eight-author conference and six-author arXiv records."
   ],
   "lastBatch": {
-    "checkedAt": "2026-12-06T17:51:20+00:00",
+    "checkedAt": "2026-12-06T18:22:33+00:00",
     "addedPaperIds": [
-      "arxiv-2303.14672",
-      "paper-7882eaa5d6df04",
-      "paper-5cf2d0656bea57"
+      "arxiv-2303.16198",
+      "arxiv-2502.00338",
+      "arxiv-2406.04759",
+      "arxiv-2312.03876",
+      "arxiv-2406.14798",
+      "arxiv-2411.12164",
+      "arxiv-2306.03110",
+      "arxiv-2312.08403",
+      "arxiv-2209.12316",
+      "arxiv-2307.06082",
+      "arxiv-2401.01107",
+      "arxiv-2401.08083"
     ],
-    "papersAfter": 584,
+    "papersAfter": 596,
     "publicationVerification": "pending",
-    "independentLongformPapers": [
-      "paper-7882eaa5d6df04",
-      "paper-5cf2d0656bea57"
-    ],
-    "validation": {
-      "tests": 48,
-      "testsState": "passed",
-      "papers": 584,
-      "memberships": 640,
-      "topics": 21,
-      "buildWarnings": 0,
-      "diffCheck": "passed",
-      "localBrowserQa": "RobSense dynamically lazy-loaded full body; Chinese toggle, result table, honest official-paper source and absence of horizontal overflow verified; dark layout visually inspected."
-    }
+    "existingMetadataCorrected": [
+      "arxiv-2412.14123"
+    ]
   },
-  "lastUpdatedAt": "2026-12-06T17:58:13+00:00",
+  "lastUpdatedAt": "2026-12-06T18:22:33+00:00",
   "coverageSummary": {
     "checkedAt": "2026-12-06T17:16:47+00:00",
     "officialTitleIndexesScanned": 43,
     "parsedTitleCount": 116761,
-    "candidateCount": 3165,
-    "coverageLevel": "Official title screening; six abstract-aware arXiv result pages; AAAI 2026 archive entrances scanned plus 2025 partial issues; citation expansions including a depth-2 SpaBERT expansion; three visible Scholar cited-by pages. Abstract review remains incomplete.",
-    "aaaiIssuesScanned": 59,
-    "aaaiTitlesScanned": 6276
+    "candidateCount": 3287,
+    "coverageLevel": "43 official title indexes plus 121 AAAI issues scanned; primary abstract review and citation frontiers remain incomplete.",
+    "aaaiIssuesScanned": 121,
+    "aaaiTitlesScanned": 14918
   },
   "completedBatches": [
     {
@@ -419,6 +417,45 @@
       "deduplicatedExistingPaperIds": [
         "arxiv-2506.23219"
       ]
+    },
+    {
+      "checkedAt": "2026-12-06T17:51:20+00:00",
+      "addedPaperIds": [
+        "arxiv-2303.14672",
+        "paper-7882eaa5d6df04",
+        "paper-5cf2d0656bea57"
+      ],
+      "papersAfter": 584,
+      "publicationVerification": {
+        "state": "verified",
+        "receipt": {
+          "checkedAt": "2026-12-06T18:01:00.446627+00:00",
+          "sha": "fb0550b8957e8b95158bb73b7a9895878c976bc3",
+          "papers": 584,
+          "alphaXivGuides": 564,
+          "newGuidesVerified": 3,
+          "publicCatalogMatchesLocal": true,
+          "responseCacheFiles": 0
+        },
+        "workflowRun": 47682359902,
+        "workflowConclusion": "success",
+        "completeStaticHtmlMatchesLocal": true,
+        "browserQa": "RobSense EN toggle and EcoMapper full Chinese result table rendered with honest source attribution, zero horizontal overflow; Sat2Density full Chinese figures and alphaXiv attribution verified."
+      },
+      "independentLongformPapers": [
+        "paper-7882eaa5d6df04",
+        "paper-5cf2d0656bea57"
+      ],
+      "validation": {
+        "tests": 48,
+        "testsState": "passed",
+        "papers": 584,
+        "memberships": 640,
+        "topics": 21,
+        "buildWarnings": 0,
+        "diffCheck": "passed",
+        "localBrowserQa": "RobSense dynamically lazy-loaded full body; Chinese toggle, result table, honest official-paper source and absence of horizontal overflow verified; dark layout visually inspected."
+      }
     }
   ],
   "sourceAccessNotes": {
