@@ -45,3 +45,7 @@
 
 - SAR-to-RGB Translation with Latent Diffusion for Earth Observation. arXiv'2025. [[Paper](https://www.alphaxiv.org/abs/2504.11154)]
 - HuiYanEarth-SAR: A Foundation Model for High-Fidelity and Low-Cost Global Remote Sensing Imagery Generation. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2604.11444)]
+
+## Geographic Generative Models
+
+- Around the World in 80 Timesteps: A Generative Approach to Global Visual Geolocation. CVPR'2025. [[Paper](https://www.alphaxiv.org/abs/2412.06781)]

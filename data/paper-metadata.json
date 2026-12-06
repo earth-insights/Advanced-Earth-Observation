@@ -14476,6 +14476,122 @@
           "kind": "publisher_html"
         }
       ]
+    },
+    "arxiv-2204.00097": {
+      "title": "TransGeo: Transformer Is All You Need for Cross-View Image Geo-Localization",
+      "arxiv": "2204.00097",
+      "arxivVersion": 1,
+      "year": 2022,
+      "venue": "CVPR",
+      "authors": [
+        "Sijie Zhu",
+        "Mubarak Shah",
+        "Chen Chen"
+      ],
+      "published": "2022-03-31T21:19:41Z",
+      "publicationDate": "2022",
+      "doi": "",
+      "abstract": "The dominant CNN-based methods for cross-view image geo-localization rely on polar transform and fail to model global correlation. We propose a pure transformer-based approach (TransGeo) to address these limitations from a different perspective. TransGeo takes full advantage of the strengths of transformer related to global information modeling and explicit position information encoding. We further leverage the flexibility of transformer input and propose an attention-guided non-uniform cropping method, so that uninformative image patches are removed with negligible drop on performance to reduce computation cost. The saved computation can be reallocated to increase resolution only for informative patches, resulting in performance improvement with no additional computation cost. This \"attend and zoom-in\" strategy is highly similar to human behavior when observing images. Remarkably, TransGeo achieves state-of-the-art results on both urban and rural datasets, with significantly less computation cost than CNN-based methods. It does not rely on polar transform and infers faster than CNN-based methods. Code is available at https://github.com/Jeff-Zilence/TransGeo2022.",
+      "abstractSource": "arXiv metadata (CC0)",
+      "metadataSource": "https://arxiv.org/abs/2204.00097",
+      "venueSource": "https://openaccess.thecvf.com/content/CVPR2022/html/Zhu_TransGeo_Transformer_Is_All_You_Need_for_Cross-View_Image_Geo-Localization_CVPR_2022_paper.html",
+      "identityUrls": [
+        "https://openaccess.thecvf.com/content/CVPR2022/html/Zhu_TransGeo_Transformer_Is_All_You_Need_for_Cross-View_Image_Geo-Localization_CVPR_2022_paper.html",
+        "https://arxiv.org/abs/2204.00097",
+        "https://www.alphaxiv.org/abs/2204.00097"
+      ],
+      "verifiedAt": "2026-12-06",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2204.00097",
+      "alphaXivVerifiedAt": "2026-12-06"
+    },
+    "arxiv-2412.06781": {
+      "title": "Around the World in 80 Timesteps: A Generative Approach to Global Visual Geolocation",
+      "arxiv": "2412.06781",
+      "arxivVersion": 1,
+      "year": 2025,
+      "venue": "CVPR",
+      "authors": [
+        "Nicolas Dufour",
+        "Vicky Kalogeiton",
+        "David Picard",
+        "Loic Landrieu"
+      ],
+      "published": "2024-12-09T18:59:04Z",
+      "publicationDate": "2025",
+      "doi": "",
+      "abstract": "Global visual geolocation predicts where an image was captured on Earth. Since images vary in how precisely they can be localized, this task inherently involves a significant degree of ambiguity. However, existing approaches are deterministic and overlook this aspect. In this paper, we aim to close the gap between traditional geolocalization and modern generative methods. We propose the first generative geolocation approach based on diffusion and Riemannian flow matching, where the denoising process operates directly on the Earth's surface. Our model achieves state-of-the-art performance on three visual geolocation benchmarks: OpenStreetView-5M, YFCC-100M, and iNat21. In addition, we introduce the task of probabilistic visual geolocation, where the model predicts a probability distribution over all possible locations instead of a single point. We introduce new metrics and baselines for this task, demonstrating the advantages of our diffusion-based approach. Codes and models will be made available.",
+      "abstractSource": "arXiv metadata (CC0)",
+      "metadataSource": "https://arxiv.org/abs/2412.06781",
+      "venueSource": "https://openaccess.thecvf.com/content/CVPR2025/html/Dufour_Around_the_World_in_80_Timesteps_A_Generative_Approach_to_CVPR_2025_paper.html",
+      "identityUrls": [
+        "https://openaccess.thecvf.com/content/CVPR2025/html/Dufour_Around_the_World_in_80_Timesteps_A_Generative_Approach_to_CVPR_2025_paper.html",
+        "https://arxiv.org/abs/2412.06781",
+        "https://www.alphaxiv.org/abs/2412.06781"
+      ],
+      "verifiedAt": "2026-12-06",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2412.06781",
+      "alphaXivVerifiedAt": "2026-12-06",
+      "authorSource": "https://openaccess.thecvf.com/content/CVPR2025/html/Dufour_Around_the_World_in_80_Timesteps_A_Generative_Approach_to_CVPR_2025_paper.html"
+    },
+    "arxiv-2301.10343": {
+      "title": "ClimaX: A foundation model for weather and climate",
+      "arxiv": "2301.10343",
+      "arxivVersion": 5,
+      "year": 2023,
+      "venue": "ICML",
+      "authors": [
+        "Tung Nguyen",
+        "Johannes Brandstetter",
+        "Ashish Kapoor",
+        "Jayesh K. Gupta",
+        "Aditya Grover"
+      ],
+      "published": "2023-01-24T23:19:01Z",
+      "publicationDate": "2023",
+      "doi": "",
+      "abstract": "Most state-of-the-art approaches for weather and climate modeling are based on physics-informed numerical models of the atmosphere. These approaches aim to model the non-linear dynamics and complex interactions between multiple variables, which are challenging to approximate. Additionally, many such numerical models are computationally intensive, especially when modeling the atmospheric phenomenon at a fine-grained spatial and temporal resolution. Recent data-driven approaches based on machine learning instead aim to directly solve a downstream forecasting or projection task by learning a data-driven functional mapping using deep neural networks. However, these networks are trained using curated and homogeneous climate datasets for specific spatiotemporal tasks, and thus lack the generality of numerical models. We develop and demonstrate ClimaX, a flexible and generalizable deep learning model for weather and climate science that can be trained using heterogeneous datasets spanning different variables, spatio-temporal coverage, and physical groundings. ClimaX extends the Transformer architecture with novel encoding and aggregation blocks that allow effective use of available compute while maintaining general utility. ClimaX is pre-trained with a self-supervised learning objective on climate datasets derived from CMIP6. The pre-trained ClimaX can then be fine-tuned to address a breadth of climate and weather tasks, including those that involve atmospheric variables and spatio-temporal scales unseen during pretraining. Compared to existing data-driven baselines, we show that this generality in ClimaX results in superior performance on benchmarks for weather forecasting and climate projections, even when pretrained at lower resolutions and compute budgets. The source code is available at https://github.com/microsoft/ClimaX.",
+      "abstractSource": "arXiv metadata (CC0)",
+      "metadataSource": "https://arxiv.org/abs/2301.10343",
+      "venueSource": "https://proceedings.mlr.press/v202/nguyen23a.html",
+      "identityUrls": [
+        "https://proceedings.mlr.press/v202/nguyen23a.html",
+        "https://arxiv.org/abs/2301.10343",
+        "https://www.alphaxiv.org/abs/2301.10343"
+      ],
+      "verifiedAt": "2026-12-06",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2301.10343",
+      "alphaXivVerifiedAt": "2026-12-06"
+    },
+    "arxiv-2207.05833": {
+      "title": "Earthformer: Exploring Space-Time Transformers for Earth System Forecasting",
+      "arxiv": "2207.05833",
+      "arxivVersion": 2,
+      "year": 2022,
+      "venue": "NeurIPS",
+      "authors": [
+        "Zhihan Gao",
+        "Xingjian Shi",
+        "Hao Wang",
+        "Yi Zhu",
+        "Yuyang Wang",
+        "Mu Li",
+        "Dit-Yan Yeung"
+      ],
+      "published": "2022-07-12T20:52:26Z",
+      "publicationDate": "2022",
+      "doi": "",
+      "abstract": "Conventionally, Earth system (e.g., weather and climate) forecasting relies on numerical simulation with complex physical models and are hence both expensive in computation and demanding on domain expertise. With the explosive growth of the spatiotemporal Earth observation data in the past decade, data-driven models that apply Deep Learning (DL) are demonstrating impressive potential for various Earth system forecasting tasks. The Transformer as an emerging DL architecture, despite its broad success in other domains, has limited adoption in this area. In this paper, we propose Earthformer, a space-time Transformer for Earth system forecasting. Earthformer is based on a generic, flexible and efficient space-time attention block, named Cuboid Attention. The idea is to decompose the data into cuboids and apply cuboid-level self-attention in parallel. These cuboids are further connected with a collection of global vectors. We conduct experiments on the MovingMNIST dataset and a newly proposed chaotic N-body MNIST dataset to verify the effectiveness of cuboid attention and figure out the best design of Earthformer. Experiments on two real-world benchmarks about precipitation nowcasting and El Nino/Southern Oscillation (ENSO) forecasting show Earthformer achieves state-of-the-art performance. Code is available: https://github.com/amazon-science/earth-forecasting-transformer .",
+      "abstractSource": "arXiv metadata (CC0)",
+      "metadataSource": "https://arxiv.org/abs/2207.05833",
+      "venueSource": "https://proceedings.neurips.cc/paper_files/paper/2022/hash/a2affd71d15e8fedffe18d0219f4837a-Abstract-Conference.html",
+      "identityUrls": [
+        "https://proceedings.neurips.cc/paper_files/paper/2022/hash/a2affd71d15e8fedffe18d0219f4837a-Abstract-Conference.html",
+        "https://arxiv.org/abs/2207.05833",
+        "https://www.alphaxiv.org/abs/2207.05833"
+      ],
+      "verifiedAt": "2026-12-06",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2207.05833",
+      "alphaXivVerifiedAt": "2026-12-06"
     }
   }
 }

@@ -188,3 +188,7 @@ See [Earth observation embeddings](embeddings.md) for TESSERA, VLM2GeoVec, Geo-E
 - SAREO-FM: Decoupled Semantic Supervision for SAR-EO Foundation Models. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2610.09317) | [Project](https://kaist-viclab.github.io/SAREO-FM_site/)]
 - XuanJian-DINOSAR: A SAR Foundation Model Based on Global and Local Semantic Consistency. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2611.06105)]
 - SARVIA: Fast-Adapting the Strong SAR Foundation Models That Are Already in Your MLLMs. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2611.22273) | [Project](https://github.com/zcablii/SARVIA)]
+
+## Earth System Foundation Models
+
+- ClimaX: A foundation model for weather and climate. ICML'2023. [[Paper](https://www.alphaxiv.org/abs/2301.10343) | [Code](https://github.com/microsoft/ClimaX)]

@@ -12,9 +12,9 @@ We prioritize research that directly advances remote sensing and Earth observati
 
 ## Research Atlas
 
-Explore the collection through 20 research themes, full-text search, year and code filters, and an optional reading list stored in your browser. Every paper has a permanent page, a sourced abstract or original research brief, independent AI reading notes in English and Chinese, and a copyable BibTeX citation. Papers appear from oldest to newest by default.
+Explore the collection through 21 research themes, full-text search, year and code filters, and an optional reading list stored in your browser. Every paper has a permanent page, a sourced abstract or original research brief, English and Chinese reading guides, and a copyable BibTeX citation. Papers appear from oldest to newest by default.
 
-中英文导读按研究问题、核心方法和研究价值组织，保留 Transformer、Agent、VLM 等技术术语。每篇均标注依据和论文入口；有可核验 alphaXiv 页面时提供对应链接。
+已有 alphaXiv 完整概述的论文保留其英文原文与对应中文版本，并注明转载来源。尚未匹配到 alphaXiv 的论文采用单独标注的独立导读；每篇均保留依据和论文入口。
 
 The Markdown topic files remain the editorial source of truth. See [website maintenance](docs/WEBSITE.md) for the data format, provenance policy, local preview, and automatic deployment.
 
@@ -40,6 +40,7 @@ The Markdown topic files remain the editorial source of truth. See [website main
 - [Video Perception](video_perception.md)
 - [Agriculture and Forestry](agriculture.md)
 - [Data Augmentation](data_augmentation.md)
+- [Earth System Modeling](earth_systems.md)
 
 ## Contributing
 

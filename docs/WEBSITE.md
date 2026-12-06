@@ -36,6 +36,12 @@ No account credentials are stored in the site.
 
 ## Add or update a paper
 
+The resumable 2022–2026 conference/backward-and-forward-citation expansion is
+tracked in [`research/2026-12-conference-audit/`](../research/2026-12-conference-audit/).
+Its coverage matrix distinguishes title scanning from completed abstract and
+citation review; candidate hits are not automatically added to the library.
+The temporary expansion schedule is separate from weekly maintenance.
+
 1. Verify the paper's identity and relevance to the repository scope. Add it to
    the appropriate Markdown section in chronological order. Retain memberships
    in more than one topic when useful.
