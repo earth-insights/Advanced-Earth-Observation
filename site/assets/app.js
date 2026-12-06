@@ -23,14 +23,20 @@
     highlightsTitle:'A few papers to start with.', highlightsDescription:'latest papers',
     globeLabel:'Interactive Earth. Drag or use left and right arrow keys to rotate.',
     alphaXivAttribution:'Reproduced from', guideLoading:'Loading the overview…',
-    guideLoadError:'The overview could not be loaded. Read it on alphaXiv.'
+    guideLoadError:'The overview could not be loaded. Read it on alphaXiv.',
+    visitorTitle:'Visitors', visitorStats:'View statistics',
+    visitorMap:'Visitor locations and page views', visitorLoading:'Loading visitor map…',
+    visitorUnavailable:'Open the visitor map on MapMyVisitors.'
   });
   Object.assign(i18n.zh, {
     highlightsNav:'更新精选', updateLabel:'本次更新精选',
     highlightsTitle:'从这几篇开始探索。', highlightsDescription:'最新论文',
     globeLabel:'交互地球。拖动鼠标或使用左右方向键旋转。',
     alphaXivAttribution:'转载自', guideLoading:'正在加载导读…',
-    guideLoadError:'导读暂时加载失败，可前往 alphaXiv 阅读。'
+    guideLoadError:'导读暂时加载失败，可前往 alphaXiv 阅读。',
+    visitorTitle:'访客足迹', visitorStats:'查看统计',
+    visitorMap:'访客地域分布与访问量', visitorLoading:'正在加载访客地图…',
+    visitorUnavailable:'前往 MapMyVisitors 查看访客地图。'
   });
   const t = key => i18n[lang][key] ?? key;
   const topicName = topic => lang === 'zh' ? topic.nameZh : topic.name;
@@ -220,6 +226,38 @@
   $('#dialog-close')?.addEventListener('click',()=>$('#paper-dialog').close());$('#paper-dialog')?.addEventListener('close',()=>{if(dialogOpener?.isConnected)dialogOpener.focus({preventScroll:true});else $$('[data-open]').find(el=>el.dataset.open===activePaper?.id)?.focus({preventScroll:true});});$('#paper-dialog')?.addEventListener('click',event=>{if(event.target===$('#paper-dialog')){const box=event.target.getBoundingClientRect();if(event.clientX<box.left||event.clientX>box.right||event.clientY<box.top||event.clientY>box.bottom)event.target.close();}});
   $('#mobile-topics-toggle')?.addEventListener('click',event=>{const expanded=$('.sidebar').classList.toggle('expanded');event.currentTarget.setAttribute('aria-expanded',expanded);event.currentTarget.setAttribute('aria-label',t(expanded?'collapseTopics':'expandTopics'));});
   function reset(){Object.assign(state,{query:'',topic:'',section:'',year:'',code:false,saved:false,page:1});$('#search').value='';$('#year-filter').value='';$('#code-filter').checked=false;fillSections();render();}
+  function prepareVisitorMap(){
+    const widget={
+      dashboard:'https://mapmyvisitors.com/web/1c9vz',
+      script:'https://mapmyvisitors.com/map.js?cl=35566f&w=a&t=tt&d=JvW27hn2jj69n0NTqoOE4M9mTcyMks1vmqacIVHwJ7g&co=0f1b2c&cmo=8aede8&cmn=f0bc75&ct=9caec0'
+    };
+    if(!widget.script||document.querySelector('#visitor-map-section'))return;
+    const footer=document.querySelector('body > footer');if(!footer)return;
+    const section=document.createElement('section');
+    section.id='visitor-map-section';section.className='visitor-section';
+    section.setAttribute('aria-labelledby','visitor-title');
+    section.innerHTML=`<div class="visitor-heading"><h2 id="visitor-title" data-i18n="visitorTitle">${esc(t('visitorTitle'))}</h2><a class="visitor-stats-link" href="${widget.dashboard}" target="_blank" rel="noopener noreferrer"><span data-i18n="visitorStats">${esc(t('visitorStats'))}</span><span aria-hidden="true">↗</span></a></div><div class="visitor-map-panel"><div id="visitor-map-widget" class="visitor-map-widget" role="group" data-i18n-aria="visitorMap" aria-label="${esc(t('visitorMap'))}"></div><a class="visitor-map-status" href="${widget.dashboard}" target="_blank" rel="noopener noreferrer"><span data-i18n="visitorLoading">${esc(t('visitorLoading'))}</span><span aria-hidden="true">↗</span></a><a class="visitor-provider" href="${widget.dashboard}" target="_blank" rel="noopener noreferrer">MapMyVisitors</a></div>`;
+    footer.before(section);
+    const status=section.querySelector('.visitor-map-status');
+    const unavailable=()=>{status.hidden=false;status.querySelector('span').dataset.i18n='visitorUnavailable';status.querySelector('span').textContent=t('visitorUnavailable');};
+    // Local previews must not add visits to the public site's statistics.
+    if(location.origin!=='https://earth-insights.github.io'||!location.pathname.startsWith('/Advanced-Earth-Observation/')||navigator.doNotTrack==='1'){unavailable();return;}
+    const mount=section.querySelector('#visitor-map-widget');
+    const observer=new MutationObserver(()=>{
+      const map=mount.querySelector('.mapmyvisitors-map');
+      const counter=mount.querySelector('.mapmyvisitors-visitors');
+      if(map&&counter?.textContent.trim()){
+        status.hidden=true;clearTimeout(timeout);observer.disconnect();
+        const link=mount.querySelector('#mapmyvisitors-widget');
+        if(link){link.href=widget.dashboard;link.target='_blank';link.rel='noopener noreferrer';}
+      }
+    });
+    observer.observe(mount,{childList:true,characterData:true,subtree:true});
+    const timeout=setTimeout(()=>{observer.disconnect();unavailable();},45000);
+    const script=document.createElement('script');script.id='mapmyvisitors';
+    script.src=widget.script;script.async=true;script.addEventListener('error',()=>{clearTimeout(timeout);observer.disconnect();unavailable();},{once:true});mount.append(script);
+  }
+  prepareVisitorMap();
   prepareStandalone();
   translateUI();
   if(!$('#paper-grid'))return;

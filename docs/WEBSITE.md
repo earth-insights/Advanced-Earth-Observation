@@ -1,8 +1,20 @@
 # Research Atlas maintenance
 
 The atlas is a static, searchable, bilingual view of this repository. There is no
-backend, paid API, analytics script, or build-time network dependency. The site
-uses the existing Markdown topics as its editorial source of truth.
+backend, paid API, or build-time network dependency. The site uses the existing
+Markdown topics as its editorial source of truth. Visitor statistics are provided
+separately by the site's MapMyVisitors widget.
+
+## Visitor statistics
+
+The footer visitor map uses the official MapMyVisitors script configured in
+`prepareVisitorMap()` in `site/assets/app.js`. Its background, land, markers, and
+text colors match the atlas palette. The linked statistics dashboard is
+https://mapmyvisitors.com/web/1c9vz. The same widget runs on the homepage and
+individual paper pages. Only the deployed site loads the tracking script;
+local previews and browsers with Do Not Track enabled show the dashboard link
+instead. A loading failure also leaves a direct statistics link available.
+No account credentials are stored in the site.
 
 ## Source files
 
