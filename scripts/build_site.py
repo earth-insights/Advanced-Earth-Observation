@@ -45,7 +45,7 @@ def bibtex(p):
 def shell(title, description, content, base, canonical):
     return f'''<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="{esc(description[:280])}"><meta name="theme-color" content="#f7f8f2">
+<meta name="description" content="{esc(description[:280])}"><meta name="theme-color" content="#080f1d">
 <meta name="app-base" content="{base}"><link rel="canonical" href="{esc(canonical)}">
 <meta property="og:title" content="{esc(title)}"><meta property="og:description" content="{esc(description[:280])}">
 <title>{esc(title)} · Earth Observation Research Atlas</title><link rel="icon" href="{base}assets/mark.svg" type="image/svg+xml">

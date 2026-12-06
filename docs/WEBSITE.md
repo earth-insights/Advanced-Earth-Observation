@@ -11,6 +11,8 @@ uses the existing Markdown topics as its editorial source of truth.
 - `data/paper-metadata.json`: stable paper IDs, author metadata, sourced
   abstracts or original briefs, provenance, and verified alphaXiv links.
 - `data/guides/<paper-id>.json`: independent English and Chinese AI reading notes.
+- `data/highlights.json`: the latest repository update, its complete added-paper ID
+  snapshot, and 4–8 representative papers with short source-grounded reasons.
 - `site/`: accessible, responsive HTML, CSS, JavaScript, and local SVG artwork.
 - `scripts/sync_catalog.py`: parse topic entries, preserve all memberships,
   merge records, validate sources and bilingual coverage, and sort papers.
@@ -41,7 +43,16 @@ uses the existing Markdown topics as its editorial source of truth.
    matching paper metadata, not merely an HTTP 200 error shell. Record
    `alphaXivVerifiedAt`. Keep the original paper link when the page cannot be
    confirmed. An abstract page is not evidence that an AI overview exists.
-6. Run the tests and strict build below, then review the changed pages. Push to
+6. After an update that adds papers, refresh `data/highlights.json`: set the
+   repository update date and a stable batch label, record all new stable IDs in
+   `addedPaperIds`, and choose 4–8 of these as `papers`. Give each pick a short
+   `label` and specific `reason.en` / `reason.zh` based on its source. Cover
+   distinct methods, tasks, or evaluation questions. These are representative
+   additions, not a ranking by publication date. Do not turn example keywords
+   from a search request into fixed homepage priorities. Keep the previous
+   selection when a maintenance pass adds no papers. The strict build rejects
+   unknown IDs, duplicates, out-of-batch picks, future dates, and missing copy.
+7. Run the tests and strict build below, then review the changed pages. Push to
    `main` to publish. A missing guide or source fails the build visibly.
 
 ```json
@@ -112,3 +123,25 @@ only `_site/`. No GitHub token, research cache, downloaded PDFs, or private file
 are part of the site artifact. The public address is:
 
 `https://earth-insights.github.io/Advanced-Earth-Observation/`
+
+## Observatory interface
+
+The homepage uses a dark navy and cyan palette. The complete topic navigation
+represents the full collection; the hero does not privilege individual research
+keywords. Highlights have an explicit repository-update date, separate from each
+paper's publication year. Their click targets use the same notes and permanent
+paper pages as the main library.
+
+`site/assets/globe.js` projects Natural Earth land geometry onto a rotating
+orthographic globe with Canvas 2D, without a third-party graphics library.
+`site/assets/land.json` is a rounded-coordinate derivative of the public-domain
+Natural Earth 1:110m land data. The globe supports pointer dragging, arrow keys,
+and an explicit pause/resume button. It starts still for reduced-motion users,
+suspends rendering offscreen and in background tabs, caps the pixel ratio at two,
+and draws at approximately 24 fps. Geometry fetch failure leaves a usable globe
+grid and does not affect the library. All animations respect reduced motion;
+explicitly resuming rotation still allows a user to opt into the globe motion.
+
+When reviewing interface changes, also check highlight links and translations,
+real continent movement, pause/resume, dragging, offscreen suspension,
+reduced-motion behavior, keyboard focus, hover feedback, and small-screen cards.

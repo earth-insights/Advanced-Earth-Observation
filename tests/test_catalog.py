@@ -216,6 +216,42 @@ class StrictCatalogFixtureTests(unittest.TestCase):
         self.assertEqual(catalog["papers"][0]["publicationDate"], "2024-01")
 
 
+class HighlightsTests(unittest.TestCase):
+    def selection(self):
+        ids = ["paper-" + str(i) for i in range(5)]
+        return {"updatedAt": "2026-12-06", "batch": "backfill", "addedPaperIds": ids,
+                "papers": [{"id": pid, "label": pid, "reason": {"en": "Source-grounded reason.", "zh": "依据来源的推荐理由。"}} for pid in ids[:4]]}
+
+    def load(self, selection):
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            (root / "data").mkdir()
+            (root / "data/highlights.json").write_text(json.dumps(selection), encoding="utf-8")
+            with patch.object(sync_catalog, "ROOT", root):
+                return sync_catalog.load_highlights({"paper-" + str(i) for i in range(5)})
+
+    def test_valid_selection_records_update_not_publication_date(self):
+        selection = self.selection()
+        self.assertEqual(self.load(selection), selection)
+
+    def test_invalid_highlights_fail_before_publication(self):
+        for defect in ("duplicate", "out-of-batch", "unknown", "blank-translation", "future"):
+            with self.subTest(defect=defect):
+                selection = self.selection()
+                if defect == "duplicate":
+                    selection["papers"][1]["id"] = selection["papers"][0]["id"]
+                elif defect == "out-of-batch":
+                    selection["addedPaperIds"].remove("paper-0")
+                elif defect == "unknown":
+                    selection["addedPaperIds"].append("unknown-paper")
+                elif defect == "blank-translation":
+                    selection["papers"][0]["reason"]["zh"] = " "
+                else:
+                    selection["updatedAt"] = "2999-01-01"
+                with self.assertRaises(ValueError):
+                    self.load(selection)
+
+
 class RepositoryAndStaticSiteTests(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
@@ -291,6 +327,17 @@ class RepositoryAndStaticSiteTests(unittest.TestCase):
         for topic in self.catalog["topics"]:
             subset = [p for p in papers if topic["id"] in p["topics"]]
             self.assertEqual(subset, sorted(subset, key=expected))
+
+    def test_highlights_preserve_batch_membership_and_cover_multiple_topics(self):
+        selection = self.catalog["highlights"]
+        papers = {p["id"]: p for p in self.catalog["papers"]}
+        ids = [pick["id"] for pick in selection["papers"]]
+        self.assertEqual(len(ids), len(set(ids)))
+        self.assertTrue(set(ids) <= set(selection["addedPaperIds"]) <= set(papers))
+        self.assertGreaterEqual(len({papers[pid]["topics"][0] for pid in ids}), 4)
+        self.assertLessEqual(selection["updatedAt"], self.catalog["updatedAt"])
+        emitted = json.loads((self.output / "data/catalog.json").read_text(encoding="utf-8"))
+        self.assertEqual(emitted["highlights"], selection)
 
     def test_build_has_one_detail_page_per_paper_and_complete_index(self):
         expected = {p["id"] for p in self.catalog["papers"]}

@@ -36,6 +36,30 @@ def chrono(paper):
     return (paper["year"], paper.get("arxiv") or "9999.99999", paper.get("sourceOrder", 0))
 
 
+def load_highlights(paper_ids):
+    """Validate an editorial selection against its recorded repository update."""
+    path = ROOT / "data/highlights.json"
+    if not path.exists():
+        return None
+    selection = read_json(path)
+    if date.fromisoformat(selection["updatedAt"]) > datetime.now(timezone.utc).date():
+        raise ValueError("Future highlights update date")
+    if not isinstance(selection.get("batch"), str) or not selection["batch"].strip():
+        raise ValueError("Missing highlights batch")
+    added = selection.get("addedPaperIds", [])
+    if not added or len(added) != len(set(added)) or not set(added) <= set(paper_ids):
+        raise ValueError("Invalid highlights batch paper IDs")
+    picks = selection.get("papers", [])
+    ids = [pick["id"] for pick in picks]
+    if not 4 <= len(ids) <= 8 or len(ids) != len(set(ids)) or not set(ids) <= set(added):
+        raise ValueError("Highlights must select 4–8 unique papers from the update batch")
+    for pick in picks:
+        for value in [pick.get("label"), *(pick.get("reason", {}).get(lang) for lang in ("en", "zh"))]:
+            if not isinstance(value, str) or not value.strip():
+                raise ValueError("Missing bilingual highlights copy")
+    return selection
+
+
 def make_catalog(allow_incomplete=False):
     metadata_doc = read_json(ROOT / "data/paper-metadata.json")
     metadata = metadata_doc["papers"]
@@ -125,7 +149,7 @@ def make_catalog(allow_incomplete=False):
         raise ValueError("Catalog validation failed:\n" + "\n".join(errors[:45]))
     return {"schemaVersion": 1, "repository": "https://github.com/earth-insights/Advanced-Earth-Observation",
             "updatedAt": metadata_doc["updatedAt"], "entryCount": row_count, "topics": topics,
-            "papers": sorted(papers.values(), key=chrono)}, errors
+            "papers": sorted(papers.values(), key=chrono), "highlights": load_highlights(papers)}, errors
 
 
 if __name__ == "__main__":
