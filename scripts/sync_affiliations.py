@@ -31,7 +31,7 @@ def clean_affiliation(node):
     value = re.sub(r'\s+', ' ', value).strip(' ,;:†‡*')
     value = re.sub(r'https?://\S+|\S+@\S+', '', value).strip(' ,;:')
     value = value.replace('Φ \\Phi', 'Φ').replace('\\addr', '').replace('\\dagger','').strip(' †‡')
-    value = re.sub(r'^\[[\d.]+(?:em|pt|ex)\]\s*|\s+and is$', '', value)
+    value = re.sub(r'\[[\d.]+\s*(?:em|pt|ex|mm|cm|in)\]|\s+and is$', '', value).strip()
     # Keep only the actual affiliation, not appended project/contact prose.
     value = re.split(r'(?i)(?:project (?:page|website)|corresponding(?: and senior)? author|equal contribution|\b(?:e-?mail)\b)', value)[0].strip(' .;,')
     value = re.sub(r'\b(?:organization|city|postcode|country|addressline)\s*=\s*', '', value)
