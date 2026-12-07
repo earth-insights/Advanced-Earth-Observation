@@ -1,0 +1,2169 @@
+{
+  "schemaVersion": 1,
+  "papers": {
+    "2503.12006": {
+      "arxiv": "2503.12006",
+      "candidate": "candidate-92bb821c41896514",
+      "title": "ROS-SAM: High-Quality Interactive Segmentation for Remote Sensing Moving Object",
+      "source": "https://arxiv.org/html/2503.12006v1",
+      "checkedAt": "2026-12-07T03:22:31+00:00",
+      "downloadedPdf": false,
+      "status": "primary-bibliography-parsed",
+      "sourceSha256": "0300891673f19290f588f534f4fd77c990c2ea482ab02ebfc4480293461d3db0",
+      "bibliographyCount": 71,
+      "parsedBibliographyTitles": 70,
+      "references": [
+        {
+          "title": "Satlaspretrain: A large-scale dataset for remote sensing image\nunderstanding",
+          "year": 2023,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2503.12006v1#bib.bib1",
+          "edge": "pair-ad6234d83efdc2065bcf9824",
+          "referenceTextSha256": "9a735c0d9249d1d5100fb6b3c168f700649cba51621ca118d6f2885c1a7e71de"
+        },
+        {
+          "title": "A billion-scale foundation model for remote sensing images",
+          "year": 2024,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2503.12006v1#bib.bib2",
+          "edge": "pair-38d3137aa74e4c70b37a9151",
+          "referenceTextSha256": "fceb4d2c969f5a9d7f4aa07866a95ab4ff30c5faf2d28d8ecf5d80fecae05a31"
+        },
+        {
+          "title": "Sam-adapter: Adapting segment anything in underperformed scenes",
+          "year": 2023,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2503.12006v1#bib.bib3",
+          "edge": "pair-b06bcc9941ebd34ebe55cd29",
+          "referenceTextSha256": "770183fb09cce57191553d8ffd2e8c61d411dc25073b0260a0d77318d5804b98"
+        },
+        {
+          "title": "Sam2-adapter: Evaluating & adapting segment anything 2 in downstream\ntasks: Camouflage, shadow, medical image segmentation, and more",
+          "year": null,
+          "arxiv": "2408.04579",
+          "source": "https://arxiv.org/html/2503.12006v1#bib.bib4",
+          "edge": "pair-f9d0631c6af8a9ce3ae2455c",
+          "referenceTextSha256": "76541f7edae1862f817ae8b1ba0d64c214d759a03c7d3c8739351263ee67fb09"
+        },
+        {
+          "title": "Single object tracking in satellite videos: A correlation\nfilter-based dual-flow tracker",
+          "year": 2022,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2503.12006v1#bib.bib5",
+          "edge": "pair-df142e04c8e45592e63f6be0",
+          "referenceTextSha256": "ea94520ab84391efaadca8e5aaed73ced2b1b2e27015e16a0bf128e28fd3f559"
+        },
+        {
+          "title": "Satellite video single object tracking: A systematic review and an\noriented object tracking benchmark",
+          "year": null,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2503.12006v1#bib.bib6",
+          "edge": "pair-7b97752c4250ec132d6bad65",
+          "referenceTextSha256": "94bbc0a39514f4d9340cc16674c64ac66da84d4a4bd7a732211bc79efc78fdfc"
+        },
+        {
+          "title": "Sam-guided masked token prediction for 3d scene understanding",
+          "year": null,
+          "arxiv": "2410.12158",
+          "source": "https://arxiv.org/html/2503.12006v1#bib.bib7",
+          "edge": "pair-be2083596477525825b0cbda",
+          "referenceTextSha256": "436846d77884ac918726aa019f061862de5df5a46caeb7d85051d57037551a77"
+        },
+        {
+          "title": "Boundary iou: Improving object-centric image segmentation evaluation",
+          "year": 2021,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2503.12006v1#bib.bib8",
+          "edge": "pair-0754f2591f003008a25e85e5",
+          "referenceTextSha256": "d758ca101ef8c51f2d984ff945e0d3927b8c17fca495bada154a5c85478f8cea"
+        },
+        {
+          "title": "An image is worth 16x16 words: Transformers for image recognition at\nscale",
+          "year": 2021,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2503.12006v1#bib.bib9",
+          "edge": "pair-539937ac38d528021d7565a2",
+          "referenceTextSha256": "0b1f5ccc5e0abad367552874f351fcd92f5959f5d5f369568a65dd93a2c0afd8"
+        },
+        {
+          "title": "Learning better video query with sam for video instance segmentation",
+          "year": 2024,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2503.12006v1#bib.bib10",
+          "edge": "pair-41d523368d40481cbdde0d10",
+          "referenceTextSha256": "d36f6e829f399d72fa5ec54e19ec56056ca396265bfcc70b7b4dca470b10678c"
+        },
+        {
+          "title": "Simple copy-paste is a strong data augmentation method for instance\nsegmentation",
+          "year": 2021,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2503.12006v1#bib.bib11",
+          "edge": "pair-f0c9740d6d5ee72bf2493f3d",
+          "referenceTextSha256": "d423cf07c3f026db5c8d68a8f8cce849cdfb55cbf6f81488b9c480e28613f354"
+        },
+        {
+          "title": "3dsam-adapter: Holistic adaptation of sam from 2d to 3d for\npromptable tumor segmentation",
+          "year": 2024,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2503.12006v1#bib.bib12",
+          "edge": "pair-c208ea1a4c03e46c29fe56a7",
+          "referenceTextSha256": "55968dd47d1ef25996d860b44782d47c4111edd38c98b3f9eb993520ebd34083"
+        },
+        {
+          "title": "Multi-object tracking in satellite videos with graph-based multitask\nmodeling",
+          "year": 2022,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2503.12006v1#bib.bib13",
+          "edge": "pair-6b4c18b3954a4408b06e08a8",
+          "referenceTextSha256": "e1ced1612119d59cb43a6c4907cd489d7652ee502ab14960ab2516fdef7efb23"
+        },
+        {
+          "title": "LoRA: Low-rank adaptation of large language models",
+          "year": 2022,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2503.12006v1#bib.bib14",
+          "edge": "pair-d87d583466c55f5b734b6f62",
+          "referenceTextSha256": "4a6617e4690c478e461d58e39692580ad34ef7afec5f3b2836ddc1f820ea2abb"
+        },
+        {
+          "title": "How to efficiently adapt large segmentation model (sam) to medical\nimages",
+          "year": 2023,
+          "arxiv": "2306.13731",
+          "source": "https://arxiv.org/html/2503.12006v1#bib.bib15",
+          "edge": "pair-f48dc4bfb2e752d267ffbb2d",
+          "referenceTextSha256": "640977f8f68e5afddb4d4f226954d2582213b43eb41cd17892cabfc6c29d7e26"
+        },
+        {
+          "title": "Segment anything model for medical images?",
+          "year": 2024,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2503.12006v1#bib.bib16",
+          "edge": "pair-e44db86d65dde782168ab54b",
+          "referenceTextSha256": "e8039cb5bb6262f79a25c29ab96e94a8e2e5c961d47263135fd0408273a5ef23"
+        },
+        {
+          "title": "Structural and statistical texture knowledge distillation for\nsemantic segmentation",
+          "year": 2022,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2503.12006v1#bib.bib17",
+          "edge": "pair-cb33208c63de936521dad367",
+          "referenceTextSha256": "9de7fca50586b55190e5be8f3958461ec43a9e07a58e965c999c8510a1790a0a"
+        },
+        {
+          "title": "New generation deep learning for video object detection: A survey",
+          "year": 2022,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2503.12006v1#bib.bib18",
+          "edge": "pair-0a1061c4c7338afea942258b",
+          "referenceTextSha256": "f8bceff042839073d8e6257c080a6a2d0867da354174c53a9d38d3a7d29f9de3"
+        },
+        {
+          "title": "Transformer meets remote sensing video detection and tracking: A\ncomprehensive survey",
+          "year": 2023,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2503.12006v1#bib.bib19",
+          "edge": "pair-73d2f2e4c0cc1daa37bb0234",
+          "referenceTextSha256": "d8b8b4cf8f24a6c0a2ff4ba7dacb1e05b681a024fd37f771cf3239651361bed1"
+        },
+        {
+          "title": "Generalized sam: Efficient fine-tuning of sam for variable input\nimage sizes",
+          "year": 2024,
+          "arxiv": "2408.12406",
+          "source": "https://arxiv.org/html/2503.12006v1#bib.bib20",
+          "edge": "pair-7c98a3408a31c867069aa306",
+          "referenceTextSha256": "b15ab1959c7ee2524d6bb52d1e7d09ff502d55ca9885c42e91deccdfad89225b"
+        },
+        {
+          "title": "Segment anything in high quality",
+          "year": 2023,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2503.12006v1#bib.bib21",
+          "edge": "pair-a9c300b7d36bdd98742ac905",
+          "referenceTextSha256": "042446a45863bbea567beaa5ce9c5d1497ec9599e40a9c2be433cc2e2d45b704"
+        },
+        {
+          "title": "Cad: Memory efficient convolutional adapter for segment anything",
+          "year": 2024,
+          "arxiv": "2409.15889",
+          "source": "https://arxiv.org/html/2503.12006v1#bib.bib22",
+          "edge": "pair-0011044b409bff14d86d76c8",
+          "referenceTextSha256": "02062874204b0c01cb4d966360aa5b3293dd89db49acc64e037dc7d6c402e781"
+        },
+        {
+          "title": "Recent advances in intelligent processing of satellite video:\nChallenges, methods, and applications",
+          "year": null,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2503.12006v1#bib.bib24",
+          "edge": "pair-54f27379286e1a6198835647",
+          "referenceTextSha256": "c40eda3e226ae7333f2e454fd4eb07980300af6499e9d5616e745533f9e2d871"
+        },
+        {
+          "title": "A multitask benchmark dataset for satellite video: Object detection,\ntracking, and segmentation",
+          "year": null,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2503.12006v1#bib.bib25",
+          "edge": "pair-8439de3f27a98530f2047bdd",
+          "referenceTextSha256": "0a6905d69ad25673ee0d7e168402ab32fd7c2d2161ec96bdf8aee29da20c5c4b"
+        },
+        {
+          "title": "Deep learning-based object tracking in satellite videos: A\ncomprehensive survey with a new dataset",
+          "year": 2022,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2503.12006v1#bib.bib26",
+          "edge": "pair-1ecc77b8b147b822c2d2d3c7",
+          "referenceTextSha256": "c813654836dfdbfbab7d178fc10a0c9515ca9102a7a74cee7b946225629ee40f"
+        },
+        {
+          "title": "Matcher: Segment anything with one shot using all-purpose feature\nmatching",
+          "year": 2024,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2503.12006v1#bib.bib27",
+          "edge": "pair-828c426d5b8743f51b120089",
+          "referenceTextSha256": "1bff095a7b88e588a559b8a167ae6248a6d4945047a8b092e77e1f65eb34816e"
+        },
+        {
+          "title": "Multi-lora fine-tuned segment anything model for urban man-made\nobject extraction",
+          "year": 2024,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2503.12006v1#bib.bib28",
+          "edge": "pair-e3077c00286005ff792a8a74",
+          "referenceTextSha256": "144a8a72e3cba945479e639e5fb33b0106b19fd4ed667ca27a546b6a1f7aade9"
+        },
+        {
+          "title": "Can sam boost video super-resolution?",
+          "year": 2023,
+          "arxiv": "2305.06524",
+          "source": "https://arxiv.org/html/2503.12006v1#bib.bib29",
+          "edge": "pair-6900dd22e28ddba6c7e99775",
+          "referenceTextSha256": "f2c5899dba9fbbd1f60da164aad008d569cbeee0833945db153a28ab697b0cbe"
+        },
+        {
+          "title": "Sam-rsis: Progressively adapting sam with box prompting to remote\nsensing image instance segmentation",
+          "year": 2024,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2503.12006v1#bib.bib30",
+          "edge": "pair-a2742279f4efce750c74b7e9",
+          "referenceTextSha256": "fcfe223f01fef5d9435ae9cc94dff2a78202f917cf904b6a2c637c0190d22743"
+        },
+        {
+          "title": "Segment anything in medical images",
+          "year": null,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2503.12006v1#bib.bib31",
+          "edge": "pair-62acdb6ee3dc3fb621d379a9",
+          "referenceTextSha256": "0815ecf5fb3b89fdb9cbff2285f18765c18a7aa37d26c158b5db728a8b192c42"
+        },
+        {
+          "title": "Sam-assisted remote sensing imagery semantic segmentation with object\nand boundary constraints",
+          "year": null,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2503.12006v1#bib.bib32",
+          "edge": "pair-737d6686c8553c03273f4902",
+          "referenceTextSha256": "f8149c6aa35b3532d2c238e36d8d9c7a07594ffb30073947822b1f3621fd27c9"
+        },
+        {
+          "title": "Seasonal contrast: Unsupervised pre-training from uncurated remote\nsensing data",
+          "year": 2021,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2503.12006v1#bib.bib33",
+          "edge": "pair-657393a6d0fc4e8bd57a0ed0",
+          "referenceTextSha256": "b4cd327dab8596c2d7a88238c93cf6a40852e038a46eff49603c64107ff1dd30"
+        },
+        {
+          "title": "Segment anything model for medical image analysis: An experimental\nstudy",
+          "year": 2023,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2503.12006v1#bib.bib34",
+          "edge": "pair-7c002155d4d1e7a7934194f8",
+          "referenceTextSha256": "aa92b1c0389b1b87acfffef4f200de2a87e8f473cc71a7871f59b911387b9cc7"
+        },
+        {
+          "title": "Av-sam: Segment anything model meets audio-visual localization and\nsegmentation",
+          "year": 2023,
+          "arxiv": "2305.01836",
+          "source": "https://arxiv.org/html/2503.12006v1#bib.bib35",
+          "edge": "pair-2d188c726dfc01274ddf2245",
+          "referenceTextSha256": "4b10e982bece19f27c5bc6958b95a5e2cf46ac53e5253739d8d2db83f60071e5"
+        },
+        {
+          "title": "The segment anything model (sam) for remote sensing applications:\nFrom zero to one shot",
+          "year": 2023,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2503.12006v1#bib.bib36",
+          "edge": "pair-a135b942823858b074606f83",
+          "referenceTextSha256": "ac71b160c66b78fec8aa4503dc7f3dc42e5075a82b41a6f9e801c56db91d7717"
+        },
+        {
+          "title": "Sam 2: Segment anything in images and videos",
+          "year": 2024,
+          "arxiv": "2408.00714",
+          "source": "https://arxiv.org/html/2503.12006v1#bib.bib37",
+          "edge": "pair-01b885d477b610de1a004bf3",
+          "referenceTextSha256": "a78f9505cf9953ae5b34fcccb3e21c8ae772adf3cb7fb1eef96bf683cf7811c8"
+        },
+        {
+          "title": "Pasiam: Predicting attention inspired siamese network, for\nspace-borne satellite video tracking",
+          "year": 2019,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2503.12006v1#bib.bib38",
+          "edge": "pair-c2152b149193ac4c12a340e9",
+          "referenceTextSha256": "db58f5033a8299f71d8ab9d023a5d703adfc047239687d3cc8dcd5c562a68e5a"
+        },
+        {
+          "title": "Can we track targets from space? a hybrid kernel correlation filter\ntracker for satellite video",
+          "year": null,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2503.12006v1#bib.bib39",
+          "edge": "pair-1a2701f2c4a080847329818f",
+          "referenceTextSha256": "8b64f7356445a65e0f495aa2904292512c1ebd1aa3d5d94d4c3dcebbfe490b63"
+        },
+        {
+          "title": "Tracking objects from satellite videos: A velocity feature based\ncorrelation filter",
+          "year": null,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2503.12006v1#bib.bib40",
+          "edge": "pair-1ada40a1875ab28f56875b9a",
+          "referenceTextSha256": "7de8c857fd0e962d930adcac5321be6f9d35abe85efd4c4cd77a47b0cdba4dce"
+        },
+        {
+          "title": "Fastsam3d: An efficient segment anything model for 3d volumetric\nmedical images",
+          "year": 2024,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2503.12006v1#bib.bib41",
+          "edge": "pair-266bc0237c7fb1862a2a79f1",
+          "referenceTextSha256": "f5df5c441b4bce4d16f817c3b82293d89d38ab632e7239016bd65c0308d699d2"
+        },
+        {
+          "title": "A joint siamese attention-aware network for vehicle object tracking\nin satellite videos",
+          "year": 2022,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2503.12006v1#bib.bib42",
+          "edge": "pair-3131697158abb9fd4de668c6",
+          "referenceTextSha256": "442603546ab0341b00f228be04666a63eb9b566ae125887c6c2e8dbcbb42f7df"
+        },
+        {
+          "title": "Hq-isnet: High-quality instance segmentation for remote sensing\nimagery",
+          "year": 2020,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2503.12006v1#bib.bib43",
+          "edge": "pair-c54ecf84c56efdb96192beb7",
+          "referenceTextSha256": "f47a74d0de8c2d3aff577a2b7eb7f51ba2a687c97557ee564aeaabf1632da767"
+        },
+        {
+          "title": "On efficient variants of segment anything model: A survey",
+          "year": 2024,
+          "arxiv": "2410.04960",
+          "source": "https://arxiv.org/html/2503.12006v1#bib.bib44",
+          "edge": "pair-3c53e2e87fdb2cd8b1f35011",
+          "referenceTextSha256": "1e3ad979f27d6efc6454051fcad00de95451d848838b114660be1d9d2e3b07bf"
+        },
+        {
+          "title": "Self-supervised remote sensing feature learning: Learning paradigms,\nchallenges, and future works",
+          "year": 2023,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2503.12006v1#bib.bib45",
+          "edge": "pair-9cac05d3595f08146361d4f2",
+          "referenceTextSha256": "f8a3e13b85c9befe53e3ab4ec62c96e3bbdba0e56f22a31a2817690ebd3a9b41"
+        },
+        {
+          "title": "An empirical study of remote sensing pretraining",
+          "year": 2023,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2503.12006v1#bib.bib46",
+          "edge": "pair-be0f6e3f45e51d8dff4ab7fd",
+          "referenceTextSha256": "efc54aa5f1a9c5807e162eb0042bec6e00af7cebc50d6f80fa76bedddb7c2e40"
+        },
+        {
+          "title": "Task-aware low-rank adaptation of segment anything model",
+          "year": 2024,
+          "arxiv": "2403.10971",
+          "source": "https://arxiv.org/html/2503.12006v1#bib.bib47",
+          "edge": "pair-6809736eb4f612e518a8a080",
+          "referenceTextSha256": "619a3a9c31dc83822451aa611a824c36b4b6a33a4fb52b619733237b6354383f"
+        },
+        {
+          "title": "isaid: A large-scale dataset for instance segmentation in aerial\nimages",
+          "year": 2019,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2503.12006v1#bib.bib48",
+          "edge": "pair-06fc202c36f6bb85cf154973",
+          "referenceTextSha256": "f2eb22fa0162fbadc675c6081f6885e816726d4393b8a74e56ccf88cd9846f66"
+        },
+        {
+          "title": "Medical sam adapter: Adapting segment anything model for medical\nimage segmentation",
+          "year": 2023,
+          "arxiv": "2304.12620",
+          "source": "https://arxiv.org/html/2503.12006v1#bib.bib49",
+          "edge": "pair-2e31ae4c0ba3cc5852fbe030",
+          "referenceTextSha256": "9aac53bd5eb0468e27ca453c05ca124e20181a61b88ce810c09e546882ada881"
+        },
+        {
+          "title": "Segment anything with multiple modalities",
+          "year": 2024,
+          "arxiv": "2408.09085",
+          "source": "https://arxiv.org/html/2503.12006v1#bib.bib50",
+          "edge": "pair-b13b259705f50654de516e6a",
+          "referenceTextSha256": "1b7c132d03092eb4d4abe629f7f02356be15aa67f4238613a1822573f5b45c3f"
+        },
+        {
+          "title": "Pa-sam: Prompt adapter sam for high-quality image segmentation",
+          "year": 2024,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2503.12006v1#bib.bib51",
+          "edge": "pair-3f56bbae37a85335b0b1d6f6",
+          "referenceTextSha256": "6116719f00ce56d6cebffa10f555d0ade5733b8385fe194d755553843c7e29f8"
+        },
+        {
+          "title": "Sam2-unet: Segment anything 2 makes strong encoder for natural and\nmedical image segmentation",
+          "year": 2024,
+          "arxiv": "2408.08870",
+          "source": "https://arxiv.org/html/2503.12006v1#bib.bib52",
+          "edge": "pair-c95249cfb25c82876435a316",
+          "referenceTextSha256": "3d799fa93b87393a7bd645e542524ee5591fa60faae064812d0964073dd1e436"
+        },
+        {
+          "title": "Embodiedsam: Online segment any 3d thing in real time",
+          "year": 2024,
+          "arxiv": "2408.11811",
+          "source": "https://arxiv.org/html/2503.12006v1#bib.bib53",
+          "edge": "pair-ca1dae5b54ce5a68c890233e",
+          "referenceTextSha256": "ba9c2e3b421580d84e70edb76d7f10dfb84dfe47cac56ebb4e0678fee54cd506"
+        },
+        {
+          "title": "Rotation adaptive correlation filter for moving object tracking in\nsatellite videos",
+          "year": 2021,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2503.12006v1#bib.bib54",
+          "edge": "pair-b303b7c81cdde2cc7a95a2ae",
+          "referenceTextSha256": "12dff2fc26c1e0618f3c856aa64105a300245146f9e52719bdef2836817bbd0e"
+        },
+        {
+          "title": "Ringmo-sam: A foundation model for segment anything in multimodal\nremote-sensing images",
+          "year": 2023,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2503.12006v1#bib.bib55",
+          "edge": "pair-1d363919f78cee2c966b70b6",
+          "referenceTextSha256": "bbf1ab143eb81a65dd4d3d14b9b9fb706bc56d469bb9319e118c84dcffc9b99f"
+        },
+        {
+          "title": "Track anything: Segment anything meets videos",
+          "year": null,
+          "arxiv": "2304.11968",
+          "source": "https://arxiv.org/html/2503.12006v1#bib.bib56",
+          "edge": "pair-f2f7021533f9697f2aeaad96",
+          "referenceTextSha256": "458a1e889193cdf807f953ee62fcd868b009fcbf493354070ddcf63f2fcde746"
+        },
+        {
+          "title": "Siammdm: an adaptive fusion network with dynamic template for\nreal-time satellite video single object tracking",
+          "year": null,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2503.12006v1#bib.bib57",
+          "edge": "pair-ef980c5115e35f3ef1f00812",
+          "referenceTextSha256": "9d54521e1255f7a60581432b0e7ef9c3990c33ef699b527d615ee1e278d98d14"
+        },
+        {
+          "title": "High-order relation learning transformer for satellite video object\ntracking",
+          "year": 2024,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2503.12006v1#bib.bib58",
+          "edge": "pair-fdf3eea04f4909eb65c55f72",
+          "referenceTextSha256": "33e079d4b60a86c986f3b2d747cffcbc35e51ddee9a4cf337db63b61875e7622"
+        },
+        {
+          "title": "Sam-based instance segmentation models for the automation of\nstructural damage detection",
+          "year": 2024,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2503.12006v1#bib.bib59",
+          "edge": "pair-d73b8ed41a973e72b865b320",
+          "referenceTextSha256": "4428927835acc9ebc80d68bb8c9d99f77ffa0b5f21f56da62c7a3b41339a44b0"
+        },
+        {
+          "title": "Detecting and tracking small and dense moving objects in satellite\nvideos: A benchmark",
+          "year": 2022,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2503.12006v1#bib.bib60",
+          "edge": "pair-75f10a06ca13780364a96d02",
+          "referenceTextSha256": "297a53acf085af8c4c20073283f197a9b373ca38255806443ca2bd0da1e6f0cd"
+        },
+        {
+          "title": "Sai3d: Segment any instance in 3d scenes",
+          "year": 2024,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2503.12006v1#bib.bib61",
+          "edge": "pair-6080e94badd53d2ab399a2c6",
+          "referenceTextSha256": "564522d0a17db5cca7f3bb385196507f0bee73aa53519d3d02108930bfdbc9ba"
+        },
+        {
+          "title": "Attack-sam: Towards attacking segment anything model with adversarial\nexamples",
+          "year": null,
+          "arxiv": "2305.00866",
+          "source": "https://arxiv.org/html/2503.12006v1#bib.bib62",
+          "edge": "pair-dfb20268189e586276907d1e",
+          "referenceTextSha256": "8f7572806a5da9f0751160f877eec7263671309c6ed3d9cafe02681dccb86461"
+        },
+        {
+          "title": "Mblt: Learning motion and background for vehicle tracking in\nsatellite videos",
+          "year": 2022,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2503.12006v1#bib.bib63",
+          "edge": "pair-a4d57d9eac9804b5e9dc34ad",
+          "referenceTextSha256": "9cdc7d9b88e3addddfd974961338873747ed69d670c64be594eef9df24c88873"
+        },
+        {
+          "title": "Adaptive multi-scale transformer tracker for satellite videos",
+          "year": 2024,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2503.12006v1#bib.bib64",
+          "edge": "pair-4b88fd6b5bee4135aa718f17",
+          "referenceTextSha256": "fa82157b166edab426032c0ecc629e511fd421aa83ad3a0702c34ab32e5bfc71"
+        },
+        {
+          "title": "Uvosam: A mask-free paradigm for unsupervised video object\nsegmentation via segment anything model",
+          "year": null,
+          "arxiv": "2305.12659",
+          "source": "https://arxiv.org/html/2503.12006v1#bib.bib65",
+          "edge": "pair-2a5b3301132a5443e8002dcf",
+          "referenceTextSha256": "3250e610b0e3eecdd649590f902edd0ab95952e2a1bff16c30a1f05eac03adc8"
+        },
+        {
+          "title": "Satsot: A benchmark dataset for satellite video single object\ntracking",
+          "year": 2022,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2503.12006v1#bib.bib66",
+          "edge": "pair-9a5f3ef0d86cb03a6e508bfa",
+          "referenceTextSha256": "a1bbf927970c34095721b572fbff651f2fa536de940b725df5f4feccf3d0dd82"
+        },
+        {
+          "title": "Tuning a sam-based model with multi-cognitive visual adapter to\nremote sensing instance segmentation",
+          "year": 2024,
+          "arxiv": "2408.08576",
+          "source": "https://arxiv.org/html/2503.12006v1#bib.bib67",
+          "edge": "pair-5d5ad2d36977a797291145a0",
+          "referenceTextSha256": "7b68c181347b0297cbc9e16e8f359fe2c8e57f093c14058d2eda767acba7002d"
+        },
+        {
+          "title": "Convolution meets lora: Parameter efficient finetuning for segment\nanything model",
+          "year": 2024,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2503.12006v1#bib.bib68",
+          "edge": "pair-fe835e171e179388ad0efa53",
+          "referenceTextSha256": "6d125919e9f2348fcb9e0052a731c06f8a1e999431fece9f9ea8974c3c928e33"
+        },
+        {
+          "title": "A survey on deep learning technique for video segmentation",
+          "year": 2023,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2503.12006v1#bib.bib69",
+          "edge": "pair-b030ead927872672062f4c90",
+          "referenceTextSha256": "7019d69deedb04e5985294c49bc99c853e952496ef28b432af2ae52dd85367cd"
+        },
+        {
+          "title": "Medical sam 2: Segment medical images as video via segment anything\nmodel 2",
+          "year": 2024,
+          "arxiv": "2408.00874",
+          "source": "https://arxiv.org/html/2503.12006v1#bib.bib70",
+          "edge": "pair-003c632b8839dae5c169faca",
+          "referenceTextSha256": "500bfa7e67fbb143876ec7ec5c500438a4e5af6864c3797203f58ba810cae1e8"
+        },
+        {
+          "title": "Learning statistical texture for semantic segmentation",
+          "year": 2021,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2503.12006v1#bib.bib71",
+          "edge": "pair-7de683e14e422b0f9b577d0d",
+          "referenceTextSha256": "5f4ba89533f66be2a96a9291c8838e893850fcf496e034b4b4f5a06816ffcf15"
+        }
+      ],
+      "frontierReferenceCandidates": [
+        {
+          "title": "Satlaspretrain: A large-scale dataset for remote sensing image\nunderstanding",
+          "year": 2023,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2503.12006v1#bib.bib1",
+          "edge": "pair-ad6234d83efdc2065bcf9824",
+          "referenceTextSha256": "9a735c0d9249d1d5100fb6b3c168f700649cba51621ca118d6f2885c1a7e71de",
+          "candidate": "candidate-79e6a015d0b207f1",
+          "existingPaperId": "arxiv-2211.15660"
+        },
+        {
+          "title": "A billion-scale foundation model for remote sensing images",
+          "year": 2024,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2503.12006v1#bib.bib2",
+          "edge": "pair-38d3137aa74e4c70b37a9151",
+          "referenceTextSha256": "fceb4d2c969f5a9d7f4aa07866a95ab4ff30c5faf2d28d8ecf5d80fecae05a31",
+          "candidate": "candidate-f8f64651a0b0cc28",
+          "existingPaperId": "arxiv-2304.05215"
+        },
+        {
+          "title": "Single object tracking in satellite videos: A correlation\nfilter-based dual-flow tracker",
+          "year": 2022,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2503.12006v1#bib.bib5",
+          "edge": "pair-df142e04c8e45592e63f6be0",
+          "referenceTextSha256": "ea94520ab84391efaadca8e5aaed73ced2b1b2e27015e16a0bf128e28fd3f559",
+          "candidate": "candidate-2cfc57dcddd76542",
+          "existingPaperId": null
+        },
+        {
+          "title": "Multi-object tracking in satellite videos with graph-based multitask\nmodeling",
+          "year": 2022,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2503.12006v1#bib.bib13",
+          "edge": "pair-6b4c18b3954a4408b06e08a8",
+          "referenceTextSha256": "e1ced1612119d59cb43a6c4907cd489d7652ee502ab14960ab2516fdef7efb23",
+          "candidate": "candidate-c4ccbdca86043474",
+          "existingPaperId": null
+        },
+        {
+          "title": "Transformer meets remote sensing video detection and tracking: A\ncomprehensive survey",
+          "year": 2023,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2503.12006v1#bib.bib19",
+          "edge": "pair-73d2f2e4c0cc1daa37bb0234",
+          "referenceTextSha256": "d8b8b4cf8f24a6c0a2ff4ba7dacb1e05b681a024fd37f771cf3239651361bed1",
+          "candidate": "candidate-df4347a77f1ce5cc",
+          "existingPaperId": null
+        },
+        {
+          "title": "Deep learning-based object tracking in satellite videos: A\ncomprehensive survey with a new dataset",
+          "year": 2022,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2503.12006v1#bib.bib26",
+          "edge": "pair-1ecc77b8b147b822c2d2d3c7",
+          "referenceTextSha256": "c813654836dfdbfbab7d178fc10a0c9515ca9102a7a74cee7b946225629ee40f",
+          "candidate": "candidate-ff5ec7d58640f74c",
+          "existingPaperId": null
+        },
+        {
+          "title": "Multi-lora fine-tuned segment anything model for urban man-made\nobject extraction",
+          "year": 2024,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2503.12006v1#bib.bib28",
+          "edge": "pair-e3077c00286005ff792a8a74",
+          "referenceTextSha256": "144a8a72e3cba945479e639e5fb33b0106b19fd4ed667ca27a546b6a1f7aade9",
+          "candidate": "candidate-2e1d4046fc9323ee",
+          "existingPaperId": null
+        },
+        {
+          "title": "The segment anything model (sam) for remote sensing applications:\nFrom zero to one shot",
+          "year": 2023,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2503.12006v1#bib.bib36",
+          "edge": "pair-a135b942823858b074606f83",
+          "referenceTextSha256": "ac71b160c66b78fec8aa4503dc7f3dc42e5075a82b41a6f9e801c56db91d7717",
+          "candidate": "candidate-019690d34e46ff75",
+          "existingPaperId": null
+        },
+        {
+          "title": "A joint siamese attention-aware network for vehicle object tracking\nin satellite videos",
+          "year": 2022,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2503.12006v1#bib.bib42",
+          "edge": "pair-3131697158abb9fd4de668c6",
+          "referenceTextSha256": "442603546ab0341b00f228be04666a63eb9b566ae125887c6c2e8dbcbb42f7df",
+          "candidate": "candidate-f218487ae6d28fa7",
+          "existingPaperId": null
+        },
+        {
+          "title": "Self-supervised remote sensing feature learning: Learning paradigms,\nchallenges, and future works",
+          "year": 2023,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2503.12006v1#bib.bib45",
+          "edge": "pair-9cac05d3595f08146361d4f2",
+          "referenceTextSha256": "f8a3e13b85c9befe53e3ab4ec62c96e3bbdba0e56f22a31a2817690ebd3a9b41",
+          "candidate": "candidate-a579933431b086d3",
+          "existingPaperId": null
+        },
+        {
+          "title": "An empirical study of remote sensing pretraining",
+          "year": 2023,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2503.12006v1#bib.bib46",
+          "edge": "pair-be0f6e3f45e51d8dff4ab7fd",
+          "referenceTextSha256": "efc54aa5f1a9c5807e162eb0042bec6e00af7cebc50d6f80fa76bedddb7c2e40",
+          "candidate": "candidate-52495d0ac9d33402",
+          "existingPaperId": null
+        },
+        {
+          "title": "Ringmo-sam: A foundation model for segment anything in multimodal\nremote-sensing images",
+          "year": 2023,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2503.12006v1#bib.bib55",
+          "edge": "pair-1d363919f78cee2c966b70b6",
+          "referenceTextSha256": "bbf1ab143eb81a65dd4d3d14b9b9fb706bc56d469bb9319e118c84dcffc9b99f",
+          "candidate": "candidate-366f02a37ad7e11c",
+          "existingPaperId": null
+        },
+        {
+          "title": "High-order relation learning transformer for satellite video object\ntracking",
+          "year": 2024,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2503.12006v1#bib.bib58",
+          "edge": "pair-fdf3eea04f4909eb65c55f72",
+          "referenceTextSha256": "33e079d4b60a86c986f3b2d747cffcbc35e51ddee9a4cf337db63b61875e7622",
+          "candidate": "candidate-9cd8b40f9cadabc7",
+          "existingPaperId": null
+        },
+        {
+          "title": "Detecting and tracking small and dense moving objects in satellite\nvideos: A benchmark",
+          "year": 2022,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2503.12006v1#bib.bib60",
+          "edge": "pair-75f10a06ca13780364a96d02",
+          "referenceTextSha256": "297a53acf085af8c4c20073283f197a9b373ca38255806443ca2bd0da1e6f0cd",
+          "candidate": "candidate-0dd83a93e5c80ec1",
+          "existingPaperId": null
+        },
+        {
+          "title": "Mblt: Learning motion and background for vehicle tracking in\nsatellite videos",
+          "year": 2022,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2503.12006v1#bib.bib63",
+          "edge": "pair-a4d57d9eac9804b5e9dc34ad",
+          "referenceTextSha256": "9cdc7d9b88e3addddfd974961338873747ed69d670c64be594eef9df24c88873",
+          "candidate": "candidate-812c0bc31143eb7c",
+          "existingPaperId": null
+        },
+        {
+          "title": "Adaptive multi-scale transformer tracker for satellite videos",
+          "year": 2024,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2503.12006v1#bib.bib64",
+          "edge": "pair-4b88fd6b5bee4135aa718f17",
+          "referenceTextSha256": "fa82157b166edab426032c0ecc629e511fd421aa83ad3a0702c34ab32e5bfc71",
+          "candidate": "candidate-322878a2885f3a40",
+          "existingPaperId": null
+        },
+        {
+          "title": "Satsot: A benchmark dataset for satellite video single object\ntracking",
+          "year": 2022,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2503.12006v1#bib.bib66",
+          "edge": "pair-9a5f3ef0d86cb03a6e508bfa",
+          "referenceTextSha256": "a1bbf927970c34095721b572fbff651f2fa536de940b725df5f4feccf3d0dd82",
+          "candidate": "candidate-594327e3cda53c74",
+          "existingPaperId": null
+        },
+        {
+          "title": "Tuning a sam-based model with multi-cognitive visual adapter to\nremote sensing instance segmentation",
+          "year": 2024,
+          "arxiv": "2408.08576",
+          "source": "https://arxiv.org/html/2503.12006v1#bib.bib67",
+          "edge": "pair-5d5ad2d36977a797291145a0",
+          "referenceTextSha256": "7b68c181347b0297cbc9e16e8f359fe2c8e57f093c14058d2eda767acba7002d",
+          "candidate": "candidate-61f656b5367ff371",
+          "existingPaperId": null
+        }
+      ],
+      "reviewedSectionEvidence": [
+        {
+          "heading": "2 Related Work",
+          "characters": 3289,
+          "sha256": "ab9670bfa0996a3c7bac033f9f6c6c8a88088a0a7583a01e54d71efde6799679"
+        },
+        {
+          "heading": "3 The Proposed Method",
+          "characters": 7699,
+          "sha256": "e66371695cec75c3de7f7801d454ecbe6e5266369942118345b3d0f73bfb50f2"
+        },
+        {
+          "heading": "4 Experiments",
+          "characters": 8364,
+          "sha256": "769a2fff579c357d7bdb398c1ded52438bd09d761946d137f3896fcbeb6a6c5f"
+        },
+        {
+          "heading": "4.1 Experimental Setup",
+          "characters": 1110,
+          "sha256": "42ed5109c8a8509488af325e3ab583e61159f4fcaf8c319b807fbbc196a71855"
+        },
+        {
+          "heading": "4.2 Ablation Experiments",
+          "characters": 4944,
+          "sha256": "bc3eef2cc0b47ffb27ad016ac4abf1767eb399b5fd3043a93859802a03f8f0a8"
+        },
+        {
+          "heading": "4.3 Comparison with Other Methods",
+          "characters": 1139,
+          "sha256": "915123ab71e790557077b41bc29cdef88376516eecb1508b140bb2caad9f1b0b"
+        },
+        {
+          "heading": "4.4 Experiment Results on Other Datasets",
+          "characters": 1168,
+          "sha256": "3d425c26f7005f96f3439b2561811305cd8ae1681810b8d5c38923a35b5c27db"
+        },
+        {
+          "heading": "4.4.1 Segmentation results on static image dataset",
+          "characters": 381,
+          "sha256": "6ff55af4cb69ca0632adb1fa3fa57884c007023ebaa8533c1b2a1bb45c43f8d2"
+        },
+        {
+          "heading": "7 Visualization of experimental results",
+          "characters": 861,
+          "sha256": "d3dd911f4a8abaabc6c9dae9cdc37ed7db872ae7724c9cf6756b636069dee9aa"
+        }
+      ],
+      "tableEvidence": [
+        {
+          "characters": 178,
+          "sha256": "cd81d9a9acc94bec9b161067311b01dcad43698d1690f210683dff968ad3535e"
+        },
+        {
+          "characters": 377,
+          "sha256": "4854182dc17df116b499664d727b6ed9ddc95a499cac274777e94e13abeeec66"
+        }
+      ]
+    },
+    "2503.09131": {
+      "arxiv": "2503.09131",
+      "candidate": "candidate-8971fbdd3cf0d140",
+      "title": "MP-HSIR: A Multi-Prompt Framework for Universal Hyperspectral Image Restoration",
+      "source": "https://arxiv.org/html/2503.09131v3",
+      "checkedAt": "2026-12-07T03:22:34+00:00",
+      "downloadedPdf": false,
+      "status": "primary-bibliography-parsed",
+      "sourceSha256": "930752d211f51c9dee3ac0a5a5582106c2c63d208f028f8ae9b7c7fc7520ef1a",
+      "bibliographyCount": 81,
+      "parsedBibliographyTitles": 80,
+      "references": [
+        {
+          "title": "Multimodal prompt perceiver: Empower adaptiveness generalizability and fidelity for all-in-one image restoration",
+          "year": 2024,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2503.09131v3#bib.bib1",
+          "edge": "pair-643aa2c2ca29549d0c9fd500",
+          "referenceTextSha256": "19ba76cebd3bfe5f54bb8b813f322cef674be4e0cbb0ce35cb53315efbb67e40"
+        },
+        {
+          "title": "The role of environmental context in mapping invasive plants with hyperspectral image data",
+          "year": 2008,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2503.09131v3#bib.bib2",
+          "edge": "pair-61e590fcc615ebc28e29d025",
+          "referenceTextSha256": "e6fb696de52438b9304b4a624012df8628a61d9849ef7b2964a184b2667f9a71"
+        },
+        {
+          "title": "Sparse recovery of hyperspectral signal from natural rgb images",
+          "year": 2016,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2503.09131v3#bib.bib3",
+          "edge": "pair-138d021b05ec50b896b2a2fc",
+          "referenceTextSha256": "cc95f74f11930cfad3b96616fe007389ea9b1b71839e982f16ca74a80961429e"
+        },
+        {
+          "title": "Ntire 2022 spectral recovery challenge and data set",
+          "year": 2022,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2503.09131v3#bib.bib4",
+          "edge": "pair-8320b7c1d008fd3b88bf610d",
+          "referenceTextSha256": "1989ead84ac2ea3d61883f09d39a43860fb683fce7a2c5cc0554875c88fed9b8"
+        },
+        {
+          "title": "220-band aviris hyperspectral image data set: June 12, 1992 indian pine test site 3",
+          "year": 1947,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2503.09131v3#bib.bib5",
+          "edge": "pair-b36d3caa57d7a907ecb695ea",
+          "referenceTextSha256": "b13edaf60d8fa067d7a65b4f296e0d84b89b26ddcce20e3ae13b87c42c9c3494"
+        },
+        {
+          "title": "A trainable spectral-spatial sparse coding model for hyperspectral image restoration",
+          "year": 2021,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2503.09131v3#bib.bib6",
+          "edge": "pair-bdfbbd711ed8c25f8aee1e52",
+          "referenceTextSha256": "6937c7673309bdd48b9fbdf96d1c135bfe6df07854975342499edb8971843ea1"
+        },
+        {
+          "title": "Hair: Hypernetworks-based all-in-one image restoration",
+          "year": 2024,
+          "arxiv": "2408.08091",
+          "source": "https://arxiv.org/html/2503.09131v3#bib.bib7",
+          "edge": "pair-ff02fa666f9982daab6311dc",
+          "referenceTextSha256": "54d331130edfbb42922fbc974ae74761c70eb463b1eff8b3cc41ff47e13de3b1"
+        },
+        {
+          "title": "Simple baselines for image restoration",
+          "year": 2022,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2503.09131v3#bib.bib8",
+          "edge": "pair-bbbacb02da3e7b221bd2fc9a",
+          "referenceTextSha256": "adff33ed15a246835280c7877c474a7c3da4c383b67ac8673d408131a17e6fdc"
+        },
+        {
+          "title": "Hyperspectral compressive snapshot reconstruction via coupled low-rank subspace representation and self-supervised deep network",
+          "year": null,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2503.09131v3#bib.bib9",
+          "edge": "pair-47edef414d4036c8888d4be8",
+          "referenceTextSha256": "5b408573f0116b3ca6762956848fb89969df3e09e7dc1ff4d2715686bc61041a"
+        },
+        {
+          "title": "Flex-dld: Deep low-rank decomposition model with flexible priors for hyperspectral image denoising and restoration",
+          "year": null,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2503.09131v3#bib.bib10",
+          "edge": "pair-e32894e50f3fd7a7d9e46a5f",
+          "referenceTextSha256": "ebea83c5c75182705b7ab6d0d3fb61e823ef1191ae82128636914f8e70c0036c"
+        },
+        {
+          "title": "Fast fourier convolution",
+          "year": 2020,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2503.09131v3#bib.bib11",
+          "edge": "pair-e02dde7a8ac56686599bad80",
+          "referenceTextSha256": "7b79ebe3dabb1dde4e0101d54a9ae87668744cce540250d7875f0fe909f85f66"
+        },
+        {
+          "title": "Instructir: High-quality image restoration following human instructions",
+          "year": 2024,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2503.09131v3#bib.bib12",
+          "edge": "pair-1cefb9a156dae6d34c0aae91",
+          "referenceTextSha256": "c5007b20bc71eee16796ff453fed678ef9462fa2ce8799b7a01ebe0e0089529f"
+        },
+        {
+          "title": "Eo-1/hyperion hyperspectral imager design, development, characterization, and calibration",
+          "year": 2001,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2503.09131v3#bib.bib13",
+          "edge": "pair-755e37648b66aa61692816a5",
+          "referenceTextSha256": "f992595016d9fd3d18952070d89d53332d292497725795240d7c8f0c770ece4e"
+        },
+        {
+          "title": "Efficient multi-scale network with learnable discrete wavelet transform for blind motion deblurring",
+          "year": 2024,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2503.09131v3#bib.bib14",
+          "edge": "pair-b397d6dd923409f89d985f99",
+          "referenceTextSha256": "1b2709ac56c54f2688d9f688ebe24a24b41664fe62bbf7559b183062c6a97d14"
+        },
+        {
+          "title": "Advances in hyperspectral image and signal processing: A comprehensive overview of the state of the art",
+          "year": 2017,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2503.09131v3#bib.bib15",
+          "edge": "pair-7f5da00807f9151f6217fdd5",
+          "referenceTextSha256": "06ea8f85b47fd964b28c72200bf9047d9bbb19da018315c9dd2ed4d6602ddd35"
+        },
+        {
+          "title": "Mambair: A simple baseline for image restoration with state-space model",
+          "year": null,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2503.09131v3#bib.bib16",
+          "edge": "pair-cfd878d1668a52db687de066",
+          "referenceTextSha256": "7e9fa9387790f077267f8e30becfea9c693612747ccf3de880d0a9161f9b626b"
+        },
+        {
+          "title": "Rsdehazenet: Dehazing network with channel refinement for multispectral remote sensing images",
+          "year": 2020,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2503.09131v3#bib.bib17",
+          "edge": "pair-0ce1a7f82743d461e160b44a",
+          "referenceTextSha256": "2fa255409aea047c9b5b064edb0e0900b5c3517b92aed713f0ee46e139ff4c37"
+        },
+        {
+          "title": "Scanet: Self-paced semi-curricular attention network for non-homogeneous image dehazing",
+          "year": 2023,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2503.09131v3#bib.bib18",
+          "edge": "pair-bc00bc27e27a9f41ede1f15e",
+          "referenceTextSha256": "9b5b6d63ce38a9c6dd6cee5449a28e13c214dd10b3a8cf9a62eb4a277ff87822"
+        },
+        {
+          "title": "Onerestore: A universal restoration framework for composite degradation",
+          "year": null,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2503.09131v3#bib.bib19",
+          "edge": "pair-1bb1d026242d285724f76cc2",
+          "referenceTextSha256": "d9a0b8fc1c17179f20ba379147c015d0ab018efe0823a8c90269760c86a03710"
+        },
+        {
+          "title": "Identity mappings in deep residual networks",
+          "year": 2016,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2503.09131v3#bib.bib20",
+          "edge": "pair-f535393e0ca7e0c776f5ed24",
+          "referenceTextSha256": "2632041268da041c52a88801b990bd901032f73a7d3c5d33e0dbf0b2f434ecff"
+        },
+        {
+          "title": "Non-local meets global: An integrated paradigm for hyperspectral denoising",
+          "year": 2019,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2503.09131v3#bib.bib21",
+          "edge": "pair-7066297a2baa1beb4a61c562",
+          "referenceTextSha256": "27b256a8413659a5ced49ddb193bc59facde007827a3fb6528c0ca5374c0b380"
+        },
+        {
+          "title": "Urban structure type characterization using hyperspectral remote sensing and height information",
+          "year": 2012,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2503.09131v3#bib.bib22",
+          "edge": "pair-269a1ffde7e93ff5c25f15f4",
+          "referenceTextSha256": "fc2f09ec6fd97edc839fe2c48e852447dd9e39b3a7905750a64d5b14963f9782"
+        },
+        {
+          "title": "Exploring the spectral prior for hyperspectral image super-resolution",
+          "year": 2024,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2503.09131v3#bib.bib23",
+          "edge": "pair-6446e4267eab2bbc687920b8",
+          "referenceTextSha256": "fe371aea901634831e668cb749cdd28e0a3fb8023e6aa3484f4b65275101aa09"
+        },
+        {
+          "title": "A comparative study of spatial approaches for urban mapping using hyperspectral rosis images over pavia city, northern italy",
+          "year": 2009,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2503.09131v3#bib.bib24",
+          "edge": "pair-1773a234753aaf88ab9c4d5b",
+          "referenceTextSha256": "aaa25c1bec9471c20e021b7f8dc55323f0dd4885e74a5c5e4434fb25ffde6a82"
+        },
+        {
+          "title": "Apex-the hyperspectral esa airborne prism experiment",
+          "year": 2008,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2503.09131v3#bib.bib25",
+          "edge": "pair-0ccc0077ca868d97e8216654",
+          "referenceTextSha256": "6343b245f1e87080af171829c5b85e8f417f6c00b38057559d51adc06530599c"
+        },
+        {
+          "title": "A survey on all-in-one image restoration: Taxonomy, evaluation and future trends",
+          "year": 2024,
+          "arxiv": "2410.15067",
+          "source": "https://arxiv.org/html/2503.09131v3#bib.bib26",
+          "edge": "pair-2f418197911c557ff03df77e",
+          "referenceTextSha256": "f1560767f47d8a88682cb0caee24fca991fc9c8d8dc8615f81e951601bfcfbb3"
+        },
+        {
+          "title": "Efficient frequency domain-based transformers for high-quality image deblurring",
+          "year": 2023,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2503.09131v3#bib.bib27",
+          "edge": "pair-8cd6c26d162db9dd5cc12838",
+          "referenceTextSha256": "4a85cccb00b49c087f6e92931198b9c4a9f7492f4a1a70908bbc26b8c4c32c69"
+        },
+        {
+          "title": "Hyper-restormer: A general hyperspectral image restoration transformer for remote sensing imaging",
+          "year": null,
+          "arxiv": "2312.07016",
+          "source": "https://arxiv.org/html/2503.09131v3#bib.bib28",
+          "edge": "pair-bbe4c3f19ad8c8d5b777faf8",
+          "referenceTextSha256": "af46197783c46f636b1b0e54b8ca921805b3b8f480638da884ddbe9b31241216"
+        },
+        {
+          "title": "Hybrid spectral denoising transformer with guided attention",
+          "year": null,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2503.09131v3#bib.bib29",
+          "edge": "pair-1b17624a740603f846c01d63",
+          "referenceTextSha256": "71a87f2811d1e46aecee965c6e9f2a7d98c7b55f85c3e34ff915be96cca25a6a"
+        },
+        {
+          "title": "Prompthsi: Universal hyperspectral image restoration framework for composite degradation",
+          "year": 2024,
+          "arxiv": "2411.15922",
+          "source": "https://arxiv.org/html/2503.09131v3#bib.bib30",
+          "edge": "pair-63cb12966eb4abc45f2e7902",
+          "referenceTextSha256": "4e2ffd77efce60ef839867ca28caf5eaf496d48518b59987cfd0cde91ed6e995"
+        },
+        {
+          "title": "Prompt learning in computer vision: a survey",
+          "year": 2024,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2503.09131v3#bib.bib31",
+          "edge": "pair-0a42db0a4966616b3a00e274",
+          "referenceTextSha256": "77d0627d65c56ccabfd0edce1a7a2eeb63ade6bb908c369f5bd2a9ebf0914e1d"
+        },
+        {
+          "title": "All-in-one image restoration for unknown corruption",
+          "year": 2022,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2503.09131v3#bib.bib32",
+          "edge": "pair-70252c3be1d390ad1eb221d3",
+          "referenceTextSha256": "a53b5cb69b9f8ddce5a7f2c6c12e2fb0423ac37708a402b1e32337471667c593"
+        },
+        {
+          "title": "Spatial-spectral transformer for hyperspectral image denoising",
+          "year": null,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2503.09131v3#bib.bib33",
+          "edge": "pair-41fb246c50e51594346ed55e",
+          "referenceTextSha256": "33028afbe8e824e112aafbd65ea0840558ee7243216e503e34f4ed3ad9cc6d13"
+        },
+        {
+          "title": "Spectral enhanced rectangle transformer for hyperspectral image denoising",
+          "year": null,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2503.09131v3#bib.bib34",
+          "edge": "pair-14ce36210a401f8c1505c2ed",
+          "referenceTextSha256": "765563fa9e08ea4ab622e9340c680e868676bb17cf104d2757067832c59692f9"
+        },
+        {
+          "title": "Latent diffusion enhanced rectangle transformer for hyperspectral image restoration",
+          "year": 2024,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2503.09131v3#bib.bib35",
+          "edge": "pair-d686d90e2297ea8f43b50018",
+          "referenceTextSha256": "1a2fd192db09e9e2e1f5c26efbb36a527bea085577920348f26195ddc0c82898"
+        },
+        {
+          "title": "Prompt-in-prompt learning for universal image restoration",
+          "year": null,
+          "arxiv": "2312.05038",
+          "source": "https://arxiv.org/html/2503.09131v3#bib.bib36",
+          "edge": "pair-a9998d3aa662a5dad2f0bae1",
+          "referenceTextSha256": "71489d4abbfdb37a44fca9107b498d7d768b1632e2b6aefc2359fb29a424a6b3"
+        },
+        {
+          "title": "Swinir: Image restoration using swin transformer",
+          "year": 2021,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2503.09131v3#bib.bib37",
+          "edge": "pair-62bc19f73a9c37dd6160b3c4",
+          "referenceTextSha256": "81f83a78c1fc87127fe706f79f8ff66dc58e188be1281fc69b7c3a68e0faf456"
+        },
+        {
+          "title": "Hyperspectral image restoration by tensor fibered rank constrained optimization and plug-and-play regularization",
+          "year": null,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2503.09131v3#bib.bib39",
+          "edge": "pair-6800d2528dd8467cf082da02",
+          "referenceTextSha256": "2d94cf62f17255e1d3a99df7b34fe3587e9be84f52c220bc286743bec253649c"
+        },
+        {
+          "title": "Swin transformer: Hierarchical vision transformer using shifted windows",
+          "year": null,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2503.09131v3#bib.bib40",
+          "edge": "pair-c9f5d1dc90f296aea1bd3f61",
+          "referenceTextSha256": "e2d2cf7686c42ba24ed103ca2e430c82590054263990a27e1c58e0d42b7730cd"
+        },
+        {
+          "title": "Sgdr: Stochastic gradient descent with warm restarts",
+          "year": 2016,
+          "arxiv": "1608.03983",
+          "source": "https://arxiv.org/html/2503.09131v3#bib.bib41",
+          "edge": "pair-daa2e19653f6b3a1734e42b1",
+          "referenceTextSha256": "a8853afb5a115f5b97a7fa76b9e0167cc9af9d0af03fa04a3986d5e231283864"
+        },
+        {
+          "title": "Recent advances of hyperspectral imaging technology and applications in agriculture",
+          "year": 2020,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2503.09131v3#bib.bib42",
+          "edge": "pair-1c63f757b28fa4c68f2edae9",
+          "referenceTextSha256": "5e001d99194ea232f25cde0fe68d16fe0d9a65e2df1a41b908fa61f430baf91c"
+        },
+        {
+          "title": "Prompt distribution learning",
+          "year": 2022,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2503.09131v3#bib.bib43",
+          "edge": "pair-407adf09452cbdfe788395eb",
+          "referenceTextSha256": "5ab58a9aecaff7191c7913c6247f95d8c3ddf9e87960ec6d8e6b2640d80a17fa"
+        },
+        {
+          "title": "Photo-realistic image restoration in the wild with controlled vision-language models",
+          "year": 2024,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2503.09131v3#bib.bib44",
+          "edge": "pair-3457b480b9a3a1018d1df4e4",
+          "referenceTextSha256": "8d128a78613456bc0704b5442cf3cfca752e7aa8e4c5956c6f6ed1567b47fdc9"
+        },
+        {
+          "title": "A spectral grouping-based deep learning model for haze removal of hyperspectral images",
+          "year": 2022,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2503.09131v3#bib.bib45",
+          "edge": "pair-0379057552beec6f023b916f",
+          "referenceTextSha256": "6825d8382e151a8d76b84fef7506962cdea53273eb6b7ae1d1cfff5aa5bf455c"
+        },
+        {
+          "title": "Nonlocal transform-domain filter for volumetric data denoising and reconstruction",
+          "year": 2012,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2503.09131v3#bib.bib46",
+          "edge": "pair-a7ccb144fd9dd48eaff992ef",
+          "referenceTextSha256": "065a7d84b6f5bafd5d8e8f369f5e362dee0c5c949fb9e8a661eff8ee81bd162e"
+        },
+        {
+          "title": "Loformer: Local frequency transformer for image deblurring",
+          "year": 2024,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2503.09131v3#bib.bib47",
+          "edge": "pair-cd029071b68776f7e5e0ce93",
+          "referenceTextSha256": "f35294c079844938c613ed14ae079f50b81aa6344080ef4704cad7cd032c314f"
+        },
+        {
+          "title": "Dds2m: Self-supervised denoising diffusion spatio-spectral model for hyperspectral image restoration",
+          "year": 2023,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2503.09131v3#bib.bib48",
+          "edge": "pair-338d1e81af3aefdaa233d529",
+          "referenceTextSha256": "99870e3251ac53242b2a723694c30a264f8bf414e27971f4d4873d91c7c8f7f4"
+        },
+        {
+          "title": "Berlin-urban-gradient dataset 2009: An enmap preparatory flight campaign",
+          "year": 2016,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2503.09131v3#bib.bib49",
+          "edge": "pair-19c50437ee92e62f8e75d8e3",
+          "referenceTextSha256": "1e7bbcd07421f42597abd6a7bc1eab479fbd60b8b17636bf3b387d317241e918"
+        },
+        {
+          "title": "Hir-diff: Unsupervised hyperspectral image restoration via improved diffusion models",
+          "year": 2024,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2503.09131v3#bib.bib50",
+          "edge": "pair-f6406e2cc41448223df49e26",
+          "referenceTextSha256": "4332fdda921791e24ba941462c17e7cc50fc25f5b60c736eb8719f1a8f29afc6"
+        },
+        {
+          "title": "Commercial tree species discrimination using airborne aisa eagle hyperspectral imagery and partial least squares discriminant analysis (pls-da) in kwazulu–natal, south africa",
+          "year": 2013,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2503.09131v3#bib.bib51",
+          "edge": "pair-41f5dd7000871b777f0aa4a1",
+          "referenceTextSha256": "df4908df554f471cbf01267ab4e3119bb1a9941081e0af8cf780a190b25b2695"
+        },
+        {
+          "title": "Promptir: Prompting for all-in-one image restoration",
+          "year": 2023,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2503.09131v3#bib.bib52",
+          "edge": "pair-2bc58e2813120787361e71e7",
+          "referenceTextSha256": "725b1303862871258332b8e0982406d4adf5aa7815bf0bdcd0fb1c4b96a56fa2"
+        },
+        {
+          "title": "Spire: Semantic prompt-driven image restoration",
+          "year": 2024,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2503.09131v3#bib.bib53",
+          "edge": "pair-e221c9f01bc636c5c21a8ebf",
+          "referenceTextSha256": "211799479ab5c6b57637f88278ad83b25f600772a444963f8e5e4b2a6147056e"
+        },
+        {
+          "title": "Mb-taylorformer: Multi-branch efficient transformer expanded by taylor formula for image dehazing",
+          "year": 2023,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2503.09131v3#bib.bib54",
+          "edge": "pair-af4eb6e9596fcaaed743e665",
+          "referenceTextSha256": "a2b146e1526d7d7b7223adb1ad9a6625ab696745b03503b84a0f5fd268b585d7"
+        },
+        {
+          "title": "Learning transferable visual models from natural language supervision",
+          "year": 2021,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2503.09131v3#bib.bib55",
+          "edge": "pair-8a8508ce729fe28090acdb59",
+          "referenceTextSha256": "4c3dfa5b00a13bf820c10e0d238245f84846d8952e5d4f73ca5258ee43ab7133"
+        },
+        {
+          "title": "Extraction of spectral information from hyperspectral data and application of hyperspectral imaging for food and agricultural products",
+          "year": 2017,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2503.09131v3#bib.bib56",
+          "edge": "pair-9b923d259b7803050fb7ce06",
+          "referenceTextSha256": "572e87b25bc758266465d538936ae1156b1ed76f86c5598978e72209fdef7c6e"
+        },
+        {
+          "title": "Admm-hfnet: A matrix decomposition-based deep approach for hyperspectral image fusion",
+          "year": 2021,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2503.09131v3#bib.bib57",
+          "edge": "pair-13e98ade8d008de813e19f00",
+          "referenceTextSha256": "5c20203ade01ec1120d90b1c908320cd455b99d1a75616161e853c34ae41ac72"
+        },
+        {
+          "title": "Stripformer: Strip transformer for fast image deblurring",
+          "year": 2022,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2503.09131v3#bib.bib58",
+          "edge": "pair-07853fdca3c5673057e7c477",
+          "referenceTextSha256": "8af5a78dea9400b8057bda6c8e874d985ebc38c98ed0929598c4d3bc9c926f90"
+        },
+        {
+          "title": "Tailings reservoir disaster and environmental monitoring using the uav-ground hyperspectral joint observation and processing: a case of study in xinjiang, the belt and road",
+          "year": 2019,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2503.09131v3#bib.bib59",
+          "edge": "pair-4e596c7c355fbea8a424fb59",
+          "referenceTextSha256": "fe8aaa75f19500bb1cdc12ca45a0ca0315270420452e3c5b0cc1eaf4f797fa3f"
+        },
+        {
+          "title": "Multi-scale attention network for single image super-resolution",
+          "year": 2024,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2503.09131v3#bib.bib60",
+          "edge": "pair-18b6b1e8774bc29a4c331c88",
+          "referenceTextSha256": "5230e13b2a15c554964b9355090f1ee654807a0cfe3f78134e23bcb213dc3b8e"
+        },
+        {
+          "title": "Image quality assessment: from error visibility to structural similarity",
+          "year": 2004,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2503.09131v3#bib.bib61",
+          "edge": "pair-28bdee0397d68244866a5187",
+          "referenceTextSha256": "52a9e7fc578aa6ca1acf3d14c8741c1e64ca5a45caf07733ac6e8af00926c8b9"
+        },
+        {
+          "title": "Hyperspectral imagery for environmental urban planning",
+          "year": 2018,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2503.09131v3#bib.bib62",
+          "edge": "pair-3cd51f305a3efc7dd63b97cb",
+          "referenceTextSha256": "1b960d575bf5d9e44b196310c90b51683c96ef68936ba704ff5f94e05642c76d"
+        },
+        {
+          "title": "3-d quasi-recurrent neural network for hyperspectral image denoising",
+          "year": 2020,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2503.09131v3#bib.bib63",
+          "edge": "pair-07f303c18d67b5d237b24bf5",
+          "referenceTextSha256": "b03d31989e2e322ad5915fa9e12e7917ec5a07a8a39f7f5887da0fab51cf18cf"
+        },
+        {
+          "title": "Hsr-diff: Hyperspectral image super-resolution via conditional diffusion models",
+          "year": 2023,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2503.09131v3#bib.bib64",
+          "edge": "pair-a1776d157683cc6462a80fc6",
+          "referenceTextSha256": "361e10d331e1721d445bc59378b1173d56eaf94c69beeab6905e2fb73fa3d162"
+        },
+        {
+          "title": "Harmony in diversity: Improving all-in-one image restoration via multi-task collaboration",
+          "year": 2024,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2503.09131v3#bib.bib65",
+          "edge": "pair-63da9194c86549b56bad03eb",
+          "referenceTextSha256": "af0e4cba14a6ae47db0b2137b3bbd9cc9b229787e2a4be9b565ce6e9faf84d16"
+        },
+        {
+          "title": "Convolutional recurrent neural networks for hyperspectral data classification",
+          "year": 2017,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2503.09131v3#bib.bib66",
+          "edge": "pair-77a2cccff15073bd13291ad4",
+          "referenceTextSha256": "0990408803b449c78a771f5d6b46498982a6fce49d23627e20b58e2a67e52d08"
+        },
+        {
+          "title": "Region-aware sequence-to-sequence learning for hyperspectral denoising",
+          "year": 2024,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2503.09131v3#bib.bib67",
+          "edge": "pair-e9e107a4db7784fbee8625eb",
+          "referenceTextSha256": "40fa26334a9c6ccbe51277166cba3d61de71a7729a31c49a7453ce102f51d057"
+        },
+        {
+          "title": "Adaptive rank and structured sparsity corrections for hyperspectral image restoration",
+          "year": 2021,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2503.09131v3#bib.bib68",
+          "edge": "pair-e778afadb9b4626c4bd79824",
+          "referenceTextSha256": "52a4244a100be771043056d8df7bf411dbdae1e2b3dfa47821c7748af3f1875c"
+        },
+        {
+          "title": "Aacnet: Asymmetric attention convolution network for hyperspectral image dehazing",
+          "year": 2023,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2503.09131v3#bib.bib69",
+          "edge": "pair-d7fd6205b8e4ba6152bb2f31",
+          "referenceTextSha256": "f74fedc3583046b7a606ac00482d2cd7d21dd946d3d095a65be19ee5dcfa3f00"
+        },
+        {
+          "title": "Deep sparse representation based image restoration with denoising prior",
+          "year": 2022,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2503.09131v3#bib.bib70",
+          "edge": "pair-0933f5ae599b1c5efc77a847",
+          "referenceTextSha256": "0468c4e634b7991ce2281180cf105b624997c0a4b529faaa0c7fca8b8bccbeee"
+        },
+        {
+          "title": "No-reference hyperspectral image quality assessment via quality-sensitive features learning",
+          "year": 2017,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2503.09131v3#bib.bib71",
+          "edge": "pair-3fa1a5f3bb11e7da3180a8aa",
+          "referenceTextSha256": "9b5de2bd6b085f94bd7b4863bdf7d1ff7f19da0a468fb9fed68adcf2c92b9ac5"
+        },
+        {
+          "title": "Aerial hyperspectral remote sensing classification dataset of xiongan new area (matiwan village)",
+          "year": 2020,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2503.09131v3#bib.bib72",
+          "edge": "pair-cba7791c7ef3141f7a2127c7",
+          "referenceTextSha256": "05a439e6b93b333022885f9f87c550a94ebfc7ec73f0318d7d0ffba40bca683b"
+        },
+        {
+          "title": "Airborne hyperspectral data over chikusei",
+          "year": 2016,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2503.09131v3#bib.bib73",
+          "edge": "pair-847651259cbdb4328598e7d9",
+          "referenceTextSha256": "5e8140f455633be978ee5fa9cf89858ef68f73214ee8a6a9875732c431eb8076"
+        },
+        {
+          "title": "Dstrans: Dual-stream transformer for hyperspectral image restoration",
+          "year": 2023,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2503.09131v3#bib.bib74",
+          "edge": "pair-0b01807d8209da009e0ba792",
+          "referenceTextSha256": "ee413d1765f1f2a2cad7b27733fc00aba9a9402f7819874618a14235fecf1ff5"
+        },
+        {
+          "title": "Hyperspectral image denoising employing a spatial–spectral deep residual convolutional neural network",
+          "year": 2018,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2503.09131v3#bib.bib75",
+          "edge": "pair-e875ff442f863e9f85021813",
+          "referenceTextSha256": "48b3c8cbf7e671315deb752370295e8fa8f94504f4a439a261506c3455f73dc8"
+        },
+        {
+          "title": "Restormer: Efficient transformer for high-resolution image restoration",
+          "year": 2022,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2503.09131v3#bib.bib76",
+          "edge": "pair-5582f2b83cb6d81fc9dbfe1e",
+          "referenceTextSha256": "183d50427de1e1891b41f56171a4c264b7839121b2b2d6bb73892b91137cdf16"
+        },
+        {
+          "title": "Hyperspectral image restoration using low-rank matrix recovery",
+          "year": 2013,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2503.09131v3#bib.bib77",
+          "edge": "pair-24252aef748b507ff0027972",
+          "referenceTextSha256": "bd06f88a31f11f402622f90da80bf7b4670081cb6d4a2a691cedecfb460377ef"
+        },
+        {
+          "title": "Essaformer: Efficient transformer for hyperspectral image super-resolution",
+          "year": 2023,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2503.09131v3#bib.bib78",
+          "edge": "pair-ff2420eb254657778b144960",
+          "referenceTextSha256": "3fc8b811ef6f144fd3f4cb25307b9a283602cc75f93dad74b221659d82882d07"
+        },
+        {
+          "title": "Depth information assisted collaborative mutual promotion network for single image dehazing",
+          "year": 2024,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2503.09131v3#bib.bib79",
+          "edge": "pair-76959c7917a33fec82c2a3b7",
+          "referenceTextSha256": "7ba0df49b7e2de20cc2b713801f88a0845259f6e38c3c1dce9286fa6f718e476"
+        },
+        {
+          "title": "Srformer: Permuted self-attention for single image super-resolution",
+          "year": 2023,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2503.09131v3#bib.bib80",
+          "edge": "pair-5d3ce9af561da2bfb225c2ee",
+          "referenceTextSha256": "f725ab1b3a61bcce05c0f708bcd88f63897c8499b3de86e7fdb6b3543eab8966"
+        },
+        {
+          "title": "Hyperspectral unmixing: ground truth labeling, datasets, benchmark performances and survey",
+          "year": 2017,
+          "arxiv": "1708.05125",
+          "source": "https://arxiv.org/html/2503.09131v3#bib.bib81",
+          "edge": "pair-8c608856c9f36cf4804dac19",
+          "referenceTextSha256": "de9015ef78a4dfee26be68d0bcbb6a4824fd2d82729febdb6530fdb68200ebad"
+        }
+      ],
+      "frontierReferenceCandidates": [
+        {
+          "title": "Exploring the spectral prior for hyperspectral image super-resolution",
+          "year": 2024,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2503.09131v3#bib.bib23",
+          "edge": "pair-6446e4267eab2bbc687920b8",
+          "referenceTextSha256": "fe371aea901634831e668cb749cdd28e0a3fb8023e6aa3484f4b65275101aa09",
+          "candidate": "candidate-093170bf828de30a",
+          "existingPaperId": null
+        },
+        {
+          "title": "Prompthsi: Universal hyperspectral image restoration framework for composite degradation",
+          "year": 2024,
+          "arxiv": "2411.15922",
+          "source": "https://arxiv.org/html/2503.09131v3#bib.bib30",
+          "edge": "pair-63cb12966eb4abc45f2e7902",
+          "referenceTextSha256": "4e2ffd77efce60ef839867ca28caf5eaf496d48518b59987cfd0cde91ed6e995",
+          "candidate": "candidate-3a412ea28dbdbd8e",
+          "existingPaperId": "arxiv-2411.15922"
+        },
+        {
+          "title": "Latent diffusion enhanced rectangle transformer for hyperspectral image restoration",
+          "year": 2024,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2503.09131v3#bib.bib35",
+          "edge": "pair-d686d90e2297ea8f43b50018",
+          "referenceTextSha256": "1a2fd192db09e9e2e1f5c26efbb36a527bea085577920348f26195ddc0c82898",
+          "candidate": "candidate-6e341c6d668ce1f4",
+          "existingPaperId": null
+        },
+        {
+          "title": "A spectral grouping-based deep learning model for haze removal of hyperspectral images",
+          "year": 2022,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2503.09131v3#bib.bib45",
+          "edge": "pair-0379057552beec6f023b916f",
+          "referenceTextSha256": "6825d8382e151a8d76b84fef7506962cdea53273eb6b7ae1d1cfff5aa5bf455c",
+          "candidate": "candidate-6b1609d972191ed9",
+          "existingPaperId": null
+        },
+        {
+          "title": "Dds2m: Self-supervised denoising diffusion spatio-spectral model for hyperspectral image restoration",
+          "year": 2023,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2503.09131v3#bib.bib48",
+          "edge": "pair-338d1e81af3aefdaa233d529",
+          "referenceTextSha256": "99870e3251ac53242b2a723694c30a264f8bf414e27971f4d4873d91c7c8f7f4",
+          "candidate": "candidate-608280c0c25caa0d",
+          "existingPaperId": "arxiv-2303.06682"
+        },
+        {
+          "title": "Hir-diff: Unsupervised hyperspectral image restoration via improved diffusion models",
+          "year": 2024,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2503.09131v3#bib.bib50",
+          "edge": "pair-f6406e2cc41448223df49e26",
+          "referenceTextSha256": "4332fdda921791e24ba941462c17e7cc50fc25f5b60c736eb8719f1a8f29afc6",
+          "candidate": "candidate-c47d26fc1c3cd9e6",
+          "existingPaperId": "arxiv-2402.15865"
+        },
+        {
+          "title": "Hsr-diff: Hyperspectral image super-resolution via conditional diffusion models",
+          "year": 2023,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2503.09131v3#bib.bib64",
+          "edge": "pair-a1776d157683cc6462a80fc6",
+          "referenceTextSha256": "361e10d331e1721d445bc59378b1173d56eaf94c69beeab6905e2fb73fa3d162",
+          "candidate": "candidate-864c3be52be191ec",
+          "existingPaperId": "arxiv-2306.12085"
+        },
+        {
+          "title": "Region-aware sequence-to-sequence learning for hyperspectral denoising",
+          "year": 2024,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2503.09131v3#bib.bib67",
+          "edge": "pair-e9e107a4db7784fbee8625eb",
+          "referenceTextSha256": "40fa26334a9c6ccbe51277166cba3d61de71a7729a31c49a7453ce102f51d057",
+          "candidate": "candidate-0f3275e792444997",
+          "existingPaperId": "paper-0f3275e7924449"
+        },
+        {
+          "title": "Aacnet: Asymmetric attention convolution network for hyperspectral image dehazing",
+          "year": 2023,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2503.09131v3#bib.bib69",
+          "edge": "pair-d7fd6205b8e4ba6152bb2f31",
+          "referenceTextSha256": "f74fedc3583046b7a606ac00482d2cd7d21dd946d3d095a65be19ee5dcfa3f00",
+          "candidate": "candidate-e08d94b9a4bdc304",
+          "existingPaperId": null
+        },
+        {
+          "title": "Dstrans: Dual-stream transformer for hyperspectral image restoration",
+          "year": 2023,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2503.09131v3#bib.bib74",
+          "edge": "pair-0b01807d8209da009e0ba792",
+          "referenceTextSha256": "ee413d1765f1f2a2cad7b27733fc00aba9a9402f7819874618a14235fecf1ff5",
+          "candidate": "candidate-46959a4f8ddc5cb0",
+          "existingPaperId": null
+        },
+        {
+          "title": "Essaformer: Efficient transformer for hyperspectral image super-resolution",
+          "year": 2023,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2503.09131v3#bib.bib78",
+          "edge": "pair-ff2420eb254657778b144960",
+          "referenceTextSha256": "3fc8b811ef6f144fd3f4cb25307b9a283602cc75f93dad74b221659d82882d07",
+          "candidate": "candidate-dbec781fe22adcf3",
+          "existingPaperId": null
+        }
+      ],
+      "reviewedSectionEvidence": [
+        {
+          "heading": "2 Related Work",
+          "characters": 2955,
+          "sha256": "dda9583b6096a7b8c4b5826ab79d3a98f6fd0be47ccffcfd8dcbcb75a05da934"
+        },
+        {
+          "heading": "3 Method",
+          "characters": 9075,
+          "sha256": "d5b962d189d3d0b0db66367385a2d417919da17215be26abbd2c691ad788f368"
+        },
+        {
+          "heading": "4 Experiments",
+          "characters": 7650,
+          "sha256": "3408fbb1c6cfa66805a50e47e13e5653c1b9a101f40bc44ea6333339f8fbc3c6"
+        },
+        {
+          "heading": "4.1 Experimental setup",
+          "characters": 4068,
+          "sha256": "c6d4ac8e4f316234fa2428b0b946b993c9b62b8e78a57b32f91c1b0a5ca03c74"
+        },
+        {
+          "heading": "4.2 Comparison with state-of-the-art methods",
+          "characters": 2164,
+          "sha256": "2a9e8bbe7e73fe11c5978e16633b894e1c2a0e0dd681005f023867a7bfd5941f"
+        },
+        {
+          "heading": "H Detailed Experimental Setup",
+          "characters": 3143,
+          "sha256": "b71c9b70feb14446fd4c01fd5d781840af30c0289061221af4b816623dcae909"
+        },
+        {
+          "heading": "I Visualization Results of Prompts",
+          "characters": 662,
+          "sha256": "fb81bef3bbff3fce9769042144ec13395d7a53f3fe121bc17df21da5bdf77786"
+        },
+        {
+          "heading": "J More Experimental Results",
+          "characters": 3205,
+          "sha256": "78ffed5ca6d2833434916c256d2873d245d9057bf57a8a9bbdf86ea6ac534205"
+        },
+        {
+          "heading": "J.1 More Quantitative Results",
+          "characters": 717,
+          "sha256": "b36186923d19407385f8cca15bf836cece189df4073e3ed61481cd30380af952"
+        },
+        {
+          "heading": "J.3 More results of Ablation Study",
+          "characters": 374,
+          "sha256": "9e9f63b02c32ee4d294953e68cad9e82ce3fee9aa950fe2b30ddac95b3effbda"
+        },
+        {
+          "heading": "J.4 Controllable Results",
+          "characters": 856,
+          "sha256": "ee683ee847308e40215f8002afe6162ee118c63435969bef44f2e61738e00a0d"
+        },
+        {
+          "heading": "J.5 More Visual Results",
+          "characters": 328,
+          "sha256": "16faeb59be38b6d333fcda88749affce1a17a5b3329308b7fa69939ae53947cc"
+        }
+      ],
+      "tableEvidence": [
+        {
+          "characters": 5125,
+          "sha256": "dd85a2ff971d43d2398380cab7d48619fb6536578bbc0a9102801fe0bdeff326"
+        },
+        {
+          "characters": 992,
+          "sha256": "a9c3eb1e56f06bd8869d5e21bd02e51dfd9c2e5490e990e5ef3bd436245bb0d7"
+        }
+      ]
+    },
+    "2504.07836": {
+      "arxiv": "2504.07836",
+      "candidate": "candidate-5897a12baf9cdda1",
+      "title": "AerialVG: A Challenging Benchmark for Aerial Visual Grounding by Exploring Positional Relations",
+      "source": "https://arxiv.org/html/2504.07836v4",
+      "checkedAt": "2026-12-07T03:22:38+00:00",
+      "downloadedPdf": false,
+      "status": "primary-bibliography-parsed",
+      "sourceSha256": "b658c026c42535bbdb6d7df6e127ca8ef8adc8255345d3b753ac4c34c93a803b",
+      "bibliographyCount": 56,
+      "parsedBibliographyTitles": 55,
+      "references": [
+        {
+          "title": "Past, present, and future of simultaneous localization and mapping: Toward the robust-perception age",
+          "year": 2016,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2504.07836v4#bib.bib1",
+          "edge": "pair-a64504c9784e6f12fb84e720",
+          "referenceTextSha256": "0f15f29601c2575d545eddf5bfb998d0e01da1e61517cabb513dcb458990d8de"
+        },
+        {
+          "title": "Spatialvlm: Endowing vision-language models with spatial reasoning capabilities",
+          "year": null,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2504.07836v4#bib.bib2",
+          "edge": "pair-3e46ef9f78fc50562e300736",
+          "referenceTextSha256": "4e36498caa71292c8f63471ebc6d51f88bc06de02bb320e35e6e99ed04982556"
+        },
+        {
+          "title": "Freegaussian: Guidance-free controllable 3d gaussian splats with flow derivatives",
+          "year": null,
+          "arxiv": "2410.22070",
+          "source": "https://arxiv.org/html/2504.07836v4#bib.bib3",
+          "edge": "pair-e1b9e64d1fd8c7e49fafc5f7",
+          "referenceTextSha256": "240354a55e4709737e27734253eb21a0be452200acc1c7451558f410d23f0032"
+        },
+        {
+          "title": "Spatialrgpt: Grounded spatial reasoning in vision-language models",
+          "year": 2025,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2504.07836v4#bib.bib4",
+          "edge": "pair-a2fc7d6dbfbb078f9af04093",
+          "referenceTextSha256": "414fe5c5afefa036179ab0072e35cda2ba33cbbc5dcb2aa47f23c9987bb69223"
+        },
+        {
+          "title": "Simvg: A simple framework for visual grounding with decoupled multi-modal fusion",
+          "year": 2024,
+          "arxiv": "2409.17531",
+          "source": "https://arxiv.org/html/2504.07836v4#bib.bib5",
+          "edge": "pair-12a0bb0027448d390a538363",
+          "referenceTextSha256": "c1f3a4663d7e900a2fd9000fa703df3b15bffb636f47cbce4bf5786dd5df6373"
+        },
+        {
+          "title": "Instructblip: Towards general-purpose vision-language models with instruction tuning",
+          "year": 2023,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2504.07836v4#bib.bib6",
+          "edge": "pair-60a4c7b85d2c361a1ae0561a",
+          "referenceTextSha256": "5352af24f7d626a05d86db579c5035649c25862375f5f9f1db98766af056f9f1"
+        },
+        {
+          "title": "Dynamic detr: End-to-end object detection with dynamic attention",
+          "year": 2021,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2504.07836v4#bib.bib7",
+          "edge": "pair-5e69c7a2cb54b0538bd146a3",
+          "referenceTextSha256": "873b8905d349119a5c699a07471d4aaa3d3a12ca8849f086ff0f57ba944366ce"
+        },
+        {
+          "title": "Transvg: End-to-end visual grounding with transformers",
+          "year": 2022,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2504.07836v4#bib.bib8",
+          "edge": "pair-06e7897f4e3e0327e84f77b9",
+          "referenceTextSha256": "638feed64c5836c38974b059d4f00e290d41c5400aff1953c15d9b81edd83d43"
+        },
+        {
+          "title": "Bert: Pre-training of deep bidirectional transformers for language understanding",
+          "year": 2019,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2504.07836v4#bib.bib9",
+          "edge": "pair-a55cf7d2523be8fccddc7460",
+          "referenceTextSha256": "1135aaeaf5bf7bc231229263117d7c2cb19f2b6789032b57749ed1ed5db38147"
+        },
+        {
+          "title": "Vision-language transformer and query generation for referring segmentation",
+          "year": 2021,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2504.07836v4#bib.bib10",
+          "edge": "pair-30dea7a4014736cede8203b6",
+          "referenceTextSha256": "942e4a1029865ca2cbdf161ff53fc44b98f41145ad92ea3286333709e8ca070f"
+        },
+        {
+          "title": "Simultaneous localization and mapping: part i",
+          "year": 2006,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2504.07836v4#bib.bib11",
+          "edge": "pair-c39e873be59901b41d2da559",
+          "referenceTextSha256": "784aec6e26c2f87627917828954b37d2f4e990444bb9a198e6fa46b141d33717"
+        },
+        {
+          "title": "Deep ordinal regression network for monocular depth estimation",
+          "year": 2018,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2504.07836v4#bib.bib12",
+          "edge": "pair-4e1de2ca65bb5990186f5279",
+          "referenceTextSha256": "9b419e3d0a1e7feb1f8895f3c5d467fd737cb10b786e033f5420e93d5be191de"
+        },
+        {
+          "title": "Multimodal compact bilinear pooling for visual question answering and visual grounding",
+          "year": 2016,
+          "arxiv": "1606.01847",
+          "source": "https://arxiv.org/html/2504.07836v4#bib.bib13",
+          "edge": "pair-cecdc0cc5ae4deac48ea8505",
+          "referenceTextSha256": "5f161ae1407b1ffb48a7d8fc5310740403edcc818d988cbd81953a81fa391c48"
+        },
+        {
+          "title": "Openfly: A versatile toolchain and large-scale benchmark for aerial vision-language navigation",
+          "year": 2025,
+          "arxiv": "2502.18041",
+          "source": "https://arxiv.org/html/2504.07836v4#bib.bib14",
+          "edge": "pair-e28543d64f31234019a86eca",
+          "referenceTextSha256": "97a80ea128b4be588b0c05b7ba06598fc66c2028a648d07351e00b270efec402"
+        },
+        {
+          "title": "Navigating to objects in the real world",
+          "year": 2023,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2504.07836v4#bib.bib15",
+          "edge": "pair-fd7a20d44e8282c431f44c68",
+          "referenceTextSha256": "a76baea0589171706371ad8db18bec5c0b3c069821270c205fee081763bc56ca"
+        },
+        {
+          "title": "Iqa: Visual question answering in interactive environments",
+          "year": 2018,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2504.07836v4#bib.bib16",
+          "edge": "pair-8eef9fed80865d5dee165cb5",
+          "referenceTextSha256": "c2136b74a1070e29632c0b5129cf89aeb29942de47a8d35bf3c52fa6a8fb374f"
+        },
+        {
+          "title": "Viewrefer: Grasp the multi-view knowledge for 3d visual grounding with gpt and prototype guidance",
+          "year": null,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2504.07836v4#bib.bib17",
+          "edge": "pair-be07a46f1a000ec6a986e20d",
+          "referenceTextSha256": "0aa5bf15f9c1a4f3e52b0d44f08851e27ff98ec50dd4034769728deec33268c4"
+        },
+        {
+          "title": "Point-bind & point-llm: Aligning point cloud with multi-modality for 3d understanding, generation, and instruction following",
+          "year": null,
+          "arxiv": "2309.00615",
+          "source": "https://arxiv.org/html/2504.07836v4#bib.bib18",
+          "edge": "pair-90716798b1a114b74169f837",
+          "referenceTextSha256": "c6591fc9cb9d6ddcbfa1c7e83d590112b79dddf8af0f0fd1cdd20e1f6834e767"
+        },
+        {
+          "title": "Scene graph reasoning for visual question answering",
+          "year": 2020,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2504.07836v4#bib.bib19",
+          "edge": "pair-7715e91c3d64a4f3c879b3d5",
+          "referenceTextSha256": "52adcc88de185bbd74d9053a20586bc61adb564edf9f7390baa1a7b095957456"
+        },
+        {
+          "title": "3d concept learning and reasoning from multi-view images",
+          "year": null,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2504.07836v4#bib.bib20",
+          "edge": "pair-26d6c0a9f210d24da37a9adc",
+          "referenceTextSha256": "192821b4175dd684cb75d6db4f9f0b9d5e1df813aa98d6c9191ef97e2ba6d27d"
+        },
+        {
+          "title": "3d-llm: Injecting the 3d world into large language models",
+          "year": null,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2504.07836v4#bib.bib21",
+          "edge": "pair-80adcbf4bc0c1c8cb0bbd9c9",
+          "referenceTextSha256": "104538befe709efe0f1c04d3780de0491671c0dcc4432eb7ee537fc39579800d"
+        },
+        {
+          "title": "Language-guided progressive attention for visual grounding in remote sensing images",
+          "year": 2024,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2504.07836v4#bib.bib22",
+          "edge": "pair-f1bd662195ae5db15aa92421",
+          "referenceTextSha256": "74ab843a23a85561378632ab3cf2e521d4c83ef6d883ca3faebef419f3013015"
+        },
+        {
+          "title": "Visualbert: A simple and performant baseline for vision and language",
+          "year": 2019,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2504.07836v4#bib.bib23",
+          "edge": "pair-c968f896b150d1705a01f479",
+          "referenceTextSha256": "0146fbd6423c59ef7f1088de37fd1e7317fddeb59aa2e8843197771fc2e0fd53"
+        },
+        {
+          "title": "Visual instruction tuning",
+          "year": null,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2504.07836v4#bib.bib24",
+          "edge": "pair-7014bce76848562b89c44dcc",
+          "referenceTextSha256": "0f1ad5db36cb9c75a98edf343316f7ba477e34fde17faf5b43df84b217ce521e"
+        },
+        {
+          "title": "Grounding dino: Marrying dino with grounded pre-training for open-set object detection",
+          "year": null,
+          "arxiv": "2303.05499",
+          "source": "https://arxiv.org/html/2504.07836v4#bib.bib25",
+          "edge": "pair-abf7639731d2ccfcba22f6a9",
+          "referenceTextSha256": "74f02310ae709a75827401af7a650495383ed68db1f42b861861df4b75a76f9b"
+        },
+        {
+          "title": "Aerialvln: Vision-and-language navigation for uavs",
+          "year": null,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2504.07836v4#bib.bib26",
+          "edge": "pair-fc8dde0872ee73b9d521fc39",
+          "referenceTextSha256": "26c9fe172cd9a6452854b5ea5a1b199b4c329fca74a2da3a53aa31a5cea541d9"
+        },
+        {
+          "title": "Ssd: Single shot multibox detector",
+          "year": 2016,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2504.07836v4#bib.bib27",
+          "edge": "pair-cc74caea47a9ac6031a4202d",
+          "referenceTextSha256": "7cad54a26e7109abd65a74c4accf2803b6af9249c87e18a6e4c050195146eae1"
+        },
+        {
+          "title": "Learning cross-modal context graph for visual grounding",
+          "year": 2020,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2504.07836v4#bib.bib28",
+          "edge": "pair-be950f7f6bd9f13a04cbbba4",
+          "referenceTextSha256": "91538ab892c757a951471b6d21b8ea848e6209ebd0222fcab123ed400231cb7f"
+        },
+        {
+          "title": "Swin transformer: Hierarchical vision transformer using shifted windows",
+          "year": 2021,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2504.07836v4#bib.bib29",
+          "edge": "pair-f1336356d4825a969d1b6cf4",
+          "referenceTextSha256": "6ff9a9b47def4613334fc7e087c5a8118f6ab6db3a765a7be25f2242cdda22f8"
+        },
+        {
+          "title": "Generation and comprehension of unambiguous object descriptions",
+          "year": 2016,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2504.07836v4#bib.bib30",
+          "edge": "pair-3d57ec803fda4c2f006d4e24",
+          "referenceTextSha256": "704501a7ea4ce3edb4dff7e3a0a53371856009ecea68d0bd1ff572e3830fd087"
+        },
+        {
+          "title": "Modeling context between objects for referring expression understanding",
+          "year": 2016,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2504.07836v4#bib.bib31",
+          "edge": "pair-c34fa43e8b0257a6316891bc",
+          "referenceTextSha256": "6f9d31f2df37dc0f8164e77519e5bc6d0ae83c0d522f9e195376c21fcce5de30"
+        },
+        {
+          "title": "Fast rolling shutter correction in the wild",
+          "year": 2023,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2504.07836v4#bib.bib33",
+          "edge": "pair-c5c86306cfc200eb24056919",
+          "referenceTextSha256": "350e736b7dc8107c65dcd31734f1de7afed7aec2baa54b31393ff7d5ca301e96"
+        },
+        {
+          "title": "Livescene: Language embedding interactive radiance fields for physical scene rendering and control",
+          "year": null,
+          "arxiv": "2406.16038",
+          "source": "https://arxiv.org/html/2504.07836v4#bib.bib34",
+          "edge": "pair-076cbe8bf61c5171f3c2b551",
+          "referenceTextSha256": "5754a90bf79d0a8019a06e02a5cca210bea7350ccfea0b144b6e8cebd8649156"
+        },
+        {
+          "title": "Livescene: Language embedding interactive radiance fields for physical scene control and rendering",
+          "year": null,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2504.07836v4#bib.bib35",
+          "edge": "pair-b6a7a234749a77aefa50dcf4",
+          "referenceTextSha256": "5de0799d79dd41e1a8fcf0f6c36eb58b3665c397b6e55b0bce7f4d5f10f16e97"
+        },
+        {
+          "title": "Implicit event-rgbd neural slam",
+          "year": null,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2504.07836v4#bib.bib36",
+          "edge": "pair-886f8a1e7470fe4817f7430c",
+          "referenceTextSha256": "a64c8c74c2aff95c58a1a8f99a04f35216229a204080a479ddfccfe6a7cee0ed"
+        },
+        {
+          "title": "Spatialvla: Exploring spatial representations for visual-language-action model",
+          "year": 2025,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2504.07836v4#bib.bib37",
+          "edge": "pair-c9ae602933fdf6254f311831",
+          "referenceTextSha256": "212bebd0593581e505e6df66422ed62cd47e566991537d2b267bdfadc2549a52"
+        },
+        {
+          "title": "You only look once: Unified, real-time object detection",
+          "year": 2016,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2504.07836v4#bib.bib38",
+          "edge": "pair-e63c3f44644a29c7829a8e4d",
+          "referenceTextSha256": "d945ccbd482c9d0686b6d9f218a51b867b7e6f59d6eb67089a8542ee912124e1"
+        },
+        {
+          "title": "Faster r-cnn: Towards real-time object detection with region proposal networks",
+          "year": 2016,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2504.07836v4#bib.bib39",
+          "edge": "pair-49b5f5be2df2d0e30c933010",
+          "referenceTextSha256": "0d6e035cf06a21a4184140aefe59318e7cdd15c40eace9124bf34a5e05aac994"
+        },
+        {
+          "title": "Detection of spine curve and vertebral level on ultrasound images using detr",
+          "year": 2022,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2504.07836v4#bib.bib40",
+          "edge": "pair-a7af0f7e99744714a830ba88",
+          "referenceTextSha256": "4ef6d2ccbdfc853c0492fc71ad11e99432f47160144a9bd012852cbdc5f0ca4d"
+        },
+        {
+          "title": "Point-peft: Parameter-efficient fine-tuning for 3d pre-trained models",
+          "year": null,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2504.07836v4#bib.bib41",
+          "edge": "pair-c07f2f88c890145b7003e793",
+          "referenceTextSha256": "914b27c5ffac0b158144b02d7b875f4ded5d6472264a9ad5be6723d7ac6be1b7"
+        },
+        {
+          "title": "Any2point: Empowering any-modality large models for efficient 3d understanding",
+          "year": null,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2504.07836v4#bib.bib42",
+          "edge": "pair-3dd4af0e82baa87a42c6423f",
+          "referenceTextSha256": "a13fcb288f74e096edf67eec338f84c2c8cf8a42a2427451583c808e28e0c413"
+        },
+        {
+          "title": "Exploring the potential of encoder-free architectures in 3d lmms",
+          "year": 2025,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2504.07836v4#bib.bib43",
+          "edge": "pair-45cc1877c3446a3e9c37f430",
+          "referenceTextSha256": "a7f4dc085b58f547edb31a369dc8a114deb9f057d6a967d40a67b76c1e40374f"
+        },
+        {
+          "title": "Learning 3d semantic scene graphs from 3d indoor reconstructions",
+          "year": 2020,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2504.07836v4#bib.bib44",
+          "edge": "pair-509d49a7681711c1ac0dd474",
+          "referenceTextSha256": "f9796f78e45d86a3be97adb5a9190b70efb364fd718bf603b764f889344a489f"
+        },
+        {
+          "title": "Learning two-branch neural networks for image-text matching tasks",
+          "year": 2018,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2504.07836v4#bib.bib45",
+          "edge": "pair-d1aa1ef37dc0d68281faee0c",
+          "referenceTextSha256": "7491c8a32845840bc8fb0f2b75d79967d3cb4e30da0e11f6ec610a6962b2b12d"
+        },
+        {
+          "title": "Florence-2: Advancing a unified representation for a variety of vision tasks",
+          "year": 2023,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2504.07836v4#bib.bib46",
+          "edge": "pair-bdb2db9c75da16e3473b2fe1",
+          "referenceTextSha256": "a81382c494b6bcf3a15748aef6677fe0eccba6e1763515db63f2707c5f8fd30a"
+        },
+        {
+          "title": "mplug-2: A modularized multi-modal foundation model across text, image and video",
+          "year": 2023,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2504.07836v4#bib.bib47",
+          "edge": "pair-1185dab84aad07a0d34dd921",
+          "referenceTextSha256": "2474b0bdaf09e79b6ff1ead4575fb76673b2be2d6753aa5905547973e2799bd9"
+        },
+        {
+          "title": "Pointllm: Empowering large language models to understand point clouds",
+          "year": 2024,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2504.07836v4#bib.bib48",
+          "edge": "pair-98861cb3505943e14a5fa5e1",
+          "referenceTextSha256": "26d9321644e75a3516b5adc4ff0f5927e5c29687da845933ee28905b3cb701bb"
+        },
+        {
+          "title": "Universal instance perception as object discovery and retrieval",
+          "year": 2023,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2504.07836v4#bib.bib49",
+          "edge": "pair-bd9b614d7a3800419c0b990f",
+          "referenceTextSha256": "c50f45d6cc1cdda1748be98e611c9d5f98fbe746439c3d4cf0226d507b64d9ab"
+        },
+        {
+          "title": "Visual programming for zero-shot open-vocabulary 3d visual grounding",
+          "year": 2024,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2504.07836v4#bib.bib50",
+          "edge": "pair-d11a6dccd5e35e9b00707d45",
+          "referenceTextSha256": "01e6ac31bb827f08b27d0e77eada6fdc777b1215f8e70aa39c5917e309977382"
+        },
+        {
+          "title": "X 2 -vlm: All-in-one pre-trained model for vision-language tasks",
+          "year": 2023,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2504.07836v4#bib.bib51",
+          "edge": "pair-eefce09cca5f560330e8b69e",
+          "referenceTextSha256": "bbc0a2e67bdada1f479b2ca34f4edd302efa0c26284877849624a5e1f6d6819c"
+        },
+        {
+          "title": "Glipv2: Unifying localization and vision-language understanding",
+          "year": 2022,
+          "arxiv": "2206.05836",
+          "source": "https://arxiv.org/html/2504.07836v4#bib.bib52",
+          "edge": "pair-c14e681d59564320dcec842a",
+          "referenceTextSha256": "f71773ef68e08e4868e454b44f1177c15b218b7096b9d237d36af8195feda82d"
+        },
+        {
+          "title": "Monodetr: Depth-guided transformer for monocular 3d object detection",
+          "year": 2023,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2504.07836v4#bib.bib53",
+          "edge": "pair-081f2d14cfec35af18df1af6",
+          "referenceTextSha256": "cc363fec633450eab11456e82b14877837fa0ac35aa1b0f7bdd411f21c8bc3b4"
+        },
+        {
+          "title": "Tracevla: Visual trace prompting enhances spatial-temporal awareness for generalist robotic policies",
+          "year": 2024,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2504.07836v4#bib.bib54",
+          "edge": "pair-f56cb5ba91d84e0f54003178",
+          "referenceTextSha256": "7220452e3044bb78611dab5b4fafb8ee760b0eaaacc139dd685dae17edf9559c"
+        },
+        {
+          "title": "Vision-language navigation with self-supervised auxiliary reasoning tasks",
+          "year": 2020,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2504.07836v4#bib.bib55",
+          "edge": "pair-4c63377cdf2b2f32dc846273",
+          "referenceTextSha256": "99163270f90acc1885cba848c96cdc8649e529b2bc78ebdb6d3fd5a4a6749597"
+        },
+        {
+          "title": "Detection and tracking meet drones challenge",
+          "year": 2021,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2504.07836v4#bib.bib56",
+          "edge": "pair-36bc3b6505cdc28d393306a8",
+          "referenceTextSha256": "7df3810b0c77553b6a14702d3603f9e39ee0cf766085c2087c405309c4d500a5"
+        }
+      ],
+      "frontierReferenceCandidates": [
+        {
+          "title": "Openfly: A versatile toolchain and large-scale benchmark for aerial vision-language navigation",
+          "year": 2025,
+          "arxiv": "2502.18041",
+          "source": "https://arxiv.org/html/2504.07836v4#bib.bib14",
+          "edge": "pair-e28543d64f31234019a86eca",
+          "referenceTextSha256": "97a80ea128b4be588b0c05b7ba06598fc66c2028a648d07351e00b270efec402",
+          "candidate": "candidate-459b4dc6156b1b6f",
+          "existingPaperId": null
+        },
+        {
+          "title": "Language-guided progressive attention for visual grounding in remote sensing images",
+          "year": 2024,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2504.07836v4#bib.bib22",
+          "edge": "pair-f1bd662195ae5db15aa92421",
+          "referenceTextSha256": "74ab843a23a85561378632ab3cf2e521d4c83ef6d883ca3faebef419f3013015",
+          "candidate": "candidate-a7d253d7aa6cd8db",
+          "existingPaperId": null
+        }
+      ],
+      "reviewedSectionEvidence": [
+        {
+          "heading": "2 Related Work",
+          "characters": 3876,
+          "sha256": "c0dafe3e24e1183c3bb2a0e523125573006e091719a566f6a31b4a5fcf94245e"
+        },
+        {
+          "heading": "4 Method",
+          "characters": 6949,
+          "sha256": "f3daea53f4f6e450cc36065fb04b837ffc6e26800f5f38f2854227c14ae39e5f"
+        },
+        {
+          "heading": "5 Experiment",
+          "characters": 6507,
+          "sha256": "1ae10bee6530f6f3410d2963baffb1c9f3a27971d594919f16f57b5a9b6f6450"
+        },
+        {
+          "heading": "5.3 Results",
+          "characters": 2491,
+          "sha256": "78a89d6eeb40e1dc5ef9e2d936476ab2c26ec3bf1363c2092764556e0e579843"
+        },
+        {
+          "heading": "5.5 Qualitative Results",
+          "characters": 606,
+          "sha256": "54d44a09ca30b4c3dbaf08e5c79ee3dcc16d4158649ff9959ee143ca8e2fb004"
+        }
+      ],
+      "tableEvidence": [
+        {
+          "characters": 306,
+          "sha256": "a453faa302c65f10f24913fbf17ff2078c9c2b2c0f28233216dcbb630506de45"
+        },
+        {
+          "characters": 521,
+          "sha256": "fac8761f1fb634b3f39c1303a126945bae57e81219a8994e901ccf604ecd36ca"
+        }
+      ]
+    }
+  }
+}

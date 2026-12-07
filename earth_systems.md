@@ -26,6 +26,7 @@
 ## Data Assimilation and Inverse Modeling
 
 - Gaussian processes at the Helm(holtz): A more fluid model for ocean currents. ICML'2023. [[Paper](https://www.alphaxiv.org/abs/2302.10364)]
+- OceanBench: The Sea Surface Height Edition. NeurIPS'2023. [[Paper](https://www.alphaxiv.org/abs/2309.15599) | [Code](https://github.com/jejjohnson/oceanbench) | [Code](https://github.com/quentinf00/oceanbench-data-registry)]
 - DiffDA: a Diffusion model for weather-scale Data Assimilation. ICML'2024. [[Paper](https://www.alphaxiv.org/abs/2401.05932)]
 - PrecipDiff: Leveraging Image Diffusion Models to Enhance Satellite-Based Precipitation Observations. AAAI AI for Social Impact'2025. [[Paper](https://www.alphaxiv.org/abs/2501.07447)]
 - DAWP: A framework for global observation forecasting via Data Assimilation and Weather Prediction in satellite observation space. NeurIPS'2025. [[Paper](https://www.alphaxiv.org/abs/2510.15978)]
@@ -62,8 +63,11 @@
 ## Climate Science Data and Evaluation
 
 - ClimSim: A large multi-scale dataset for hybrid physics-ML climate emulation. NeurIPS'2023. [[Paper](https://www.alphaxiv.org/abs/2306.08754v4) | [Project](https://leap-stc.github.io/ClimSim)]
+- ClimateLearn: Benchmarking Machine Learning for Weather and Climate Modeling. NeurIPS'2023. [[Paper](https://www.alphaxiv.org/abs/2307.01909) | [Code](https://github.com/aditya-grover/climate-learn)]
+- ClimateSet: A Large-Scale Climate Model Dataset for Machine Learning. NeurIPS'2023. [[Paper](https://www.alphaxiv.org/abs/2311.03721) | [Project](https://climateset.github.io)]
 - Assessing Large Language Models on Climate Information. ICML'2024. [[Paper](https://www.alphaxiv.org/abs/2310.02932)]
 - Validating Climate Models with Spherical Convolutional Wasserstein Distance. NeurIPS'2024. [[Paper](https://www.alphaxiv.org/abs/2401.14657)]
+- ChaosBench: A Multi-Channel, Physics-Based Benchmark for Subseasonal-to-Seasonal Climate Prediction. NeurIPS'2024. [[Paper](https://www.alphaxiv.org/abs/2402.00712) | [Project](https://leap-stc.github.io/ChaosBench) | [Code](https://github.com/leap-stc/ChaosBench)]
 - CLLMate: A Multimodal Benchmark for Weather and Climate Events Forecasting. EMNLP'2025. [[Paper](https://www.alphaxiv.org/abs/2409.19058)]
 - AtmosSci-Bench: Evaluating the Recent Advance of Large Language Model for Atmospheric Science. NeurIPS'2025. [[Paper](https://www.alphaxiv.org/abs/2502.01159) | [Code](https://github.com/Relaxed-System-Lab/AtmosSci-Bench)]
 - MFogHub: Bridging Multi-Regional and Multi-Satellite Data for Global Marine Fog Detection and Forecasting. CVPR'2025. [[Paper](https://www.alphaxiv.org/abs/2505.10281)]
@@ -71,6 +75,7 @@
 
 ## Climate Downscaling
 
+- ClimateLearn: Benchmarking Machine Learning for Weather and Climate Modeling. NeurIPS'2023. [[Paper](https://www.alphaxiv.org/abs/2307.01909) | [Code](https://github.com/aditya-grover/climate-learn)]
 - Hard-Constrained Deep Learning for Climate Downscaling. ICLR'2024. [[Paper](https://www.alphaxiv.org/abs/2208.05424)]
 - Self-Supervised Vision for Climate Downscaling. IJCAI AI for Good'2024. [[Paper](https://www.alphaxiv.org/abs/2401.09466)]
 - Satellite Observations Guided Diffusion Model for Accurate Meteorological States at Arbitrary Resolution. CVPR'2025. [[Paper](https://www.alphaxiv.org/abs/2502.07814)]

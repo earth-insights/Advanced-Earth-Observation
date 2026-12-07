@@ -27012,6 +27012,626 @@
           "source": "https://arxiv.org/html/2406.18151v2"
         }
       ]
+    },
+    "arxiv-2311.03721": {
+      "title": "ClimateSet: A Large-Scale Climate Model Dataset for Machine Learning",
+      "arxiv": "2311.03721",
+      "arxivVersion": 1,
+      "year": 2023,
+      "venue": "NeurIPS",
+      "conferenceName": "NeurIPS",
+      "authors": [
+        "Julia Kaltenborn",
+        "Charlotte Lange",
+        "Venkatesh Ramesh",
+        "Philippe Brouillard",
+        "Yaniv Gurwicz",
+        "Chandni Nagda",
+        "Jakob Runge",
+        "Peer Nowack",
+        "David Rolnick"
+      ],
+      "published": "2023-11-07T04:55:36Z",
+      "publicationDate": "2023-12",
+      "doi": "10.52202/075280-0952",
+      "abstract": "Climate models have been key for assessing the impact of climate change and simulating future climate scenarios. The machine learning (ML) community has taken an increased interest in supporting climate scientists' efforts on various tasks such as climate model emulation, downscaling, and prediction tasks. Many of those tasks have been addressed on datasets created with single climate models. However, both the climate science and ML communities have suggested that to address those tasks at scale, we need large, consistent, and ML-ready climate model datasets. Here, we introduce ClimateSet, a dataset containing the inputs and outputs of 36 climate models from the Input4MIPs and CMIP6 archives. In addition, we provide a modular dataset pipeline for retrieving and preprocessing additional climate models and scenarios. We showcase the potential of our dataset by using it as a benchmark for ML-based climate model emulation. We gain new insights about the performance and generalization capabilities of the different ML models by analyzing their performance across different climate models. Furthermore, the dataset can be used to train an ML emulator on several climate models instead of just one. Such a \"super emulator\" can quickly project new climate change scenarios, complementing existing scenarios already provided to policymakers. We believe ClimateSet will create the basis needed for the ML community to tackle climate-related tasks at scale.",
+      "abstractSource": "arXiv metadata (CC0)",
+      "metadataSource": "https://arxiv.org/abs/2311.03721",
+      "venueSource": "https://proceedings.neurips.cc/paper_files/paper/2023/hash/44a6769fe6c695f8dfb347c649f7c9f0-Abstract-Datasets_and_Benchmarks.html",
+      "authorSource": "https://proceedings.neurips.cc/paper_files/paper/2023/hash/44a6769fe6c695f8dfb347c649f7c9f0-Abstract-Datasets_and_Benchmarks.html",
+      "identityUrls": [
+        "https://proceedings.neurips.cc/paper_files/paper/2023/hash/44a6769fe6c695f8dfb347c649f7c9f0-Abstract-Datasets_and_Benchmarks.html",
+        "https://arxiv.org/abs/2311.03721",
+        "https://www.alphaxiv.org/abs/2311.03721"
+      ],
+      "verifiedAt": "2026-12-07",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2311.03721",
+      "alphaXivVerifiedAt": "2026-12-07",
+      "publicationType": "conference-paper",
+      "conferenceTrack": "Datasets and Benchmarks",
+      "officialDateProvenance": {
+        "raw": "2023-12-15",
+        "normalized": "2023-12-15",
+        "source": "https://proceedings.neurips.cc/paper_files/paper/2023/hash/44a6769fe6c695f8dfb347c649f7c9f0-Abstract-Datasets_and_Benchmarks.html",
+        "conferenceYear": 2023
+      },
+      "officialPublicationDate": "2023-12-15",
+      "officialStatus": "Published NeurIPS Datasets and Benchmarks paper",
+      "pages": "21757-21792",
+      "authorIdentityReview": {
+        "officialSource": "https://proceedings.neurips.cc/paper_files/paper/2023/hash/44a6769fe6c695f8dfb347c649f7c9f0-Abstract-Datasets_and_Benchmarks.html",
+        "arxivSource": "https://arxiv.org/abs/2311.03721",
+        "differences": [
+          {
+            "position": 2,
+            "official": "Charlotte Lange",
+            "arxiv": "Charlotte E. E. Lange"
+          }
+        ],
+        "note": "Exact distinctive paper title and same ordered author list with source-specific initials, short-name or transliteration strings. Both bibliographic versions retained; no personal-name-change inference."
+      },
+      "proceedingsVolume": "36",
+      "officialAuthorStrings": [
+        "Kaltenborn, Julia",
+        "Lange, Charlotte",
+        "Ramesh, Venkatesh",
+        "Brouillard, Philippe",
+        "Gurwicz, Yaniv",
+        "Nagda, Chandni",
+        "Runge, Jakob",
+        "Nowack, Peer",
+        "Rolnick, David"
+      ],
+      "authorVersionProvenance": {
+        "conferenceAuthors": [
+          "Julia Kaltenborn",
+          "Charlotte Lange",
+          "Venkatesh Ramesh",
+          "Philippe Brouillard",
+          "Yaniv Gurwicz",
+          "Chandni Nagda",
+          "Jakob Runge",
+          "Peer Nowack",
+          "David Rolnick"
+        ],
+        "conferenceSource": "https://proceedings.neurips.cc/paper_files/paper/2023/hash/44a6769fe6c695f8dfb347c649f7c9f0-Abstract-Datasets_and_Benchmarks.html",
+        "arxivAuthors": [
+          "Julia Kaltenborn",
+          "Charlotte E. E. Lange",
+          "Venkatesh Ramesh",
+          "Philippe Brouillard",
+          "Yaniv Gurwicz",
+          "Chandni Nagda",
+          "Jakob Runge",
+          "Peer Nowack",
+          "David Rolnick"
+        ],
+        "arxivSource": "http://arxiv.org/abs/2311.03721v1",
+        "note": "Official bibliography retained; source-version and orthographic differences remain explicit."
+      },
+      "projectLinkProvenance": [
+        {
+          "url": "https://climateset.github.io",
+          "resolvedUrl": "https://climateset.github.io/",
+          "status": 200,
+          "title": "ClimateSet | ClimateSet - A Dataset of Climate Models for Machine Learners",
+          "checkedAt": "2026-12-07T03:08:07.874013+00:00",
+          "source": "https://arxiv.org/html/2311.03721v1"
+        }
+      ]
+    },
+    "arxiv-2307.01909": {
+      "title": "ClimateLearn: Benchmarking Machine Learning for Weather and Climate Modeling",
+      "arxiv": "2307.01909",
+      "arxivVersion": 1,
+      "year": 2023,
+      "venue": "NeurIPS",
+      "conferenceName": "NeurIPS",
+      "authors": [
+        "Tung Nguyen",
+        "Jason Jewik",
+        "Hritik Bansal",
+        "Prakhar Sharma",
+        "Aditya Grover"
+      ],
+      "published": "2023-07-04T20:36:01Z",
+      "publicationDate": "2023-12",
+      "doi": "10.52202/075280-3279",
+      "abstract": "Modeling weather and climate is an essential endeavor to understand the near- and long-term impacts of climate change, as well as inform technology and policymaking for adaptation and mitigation efforts. In recent years, there has been a surging interest in applying data-driven methods based on machine learning for solving core problems such as weather forecasting and climate downscaling. Despite promising results, much of this progress has been impaired due to the lack of large-scale, open-source efforts for reproducibility, resulting in the use of inconsistent or underspecified datasets, training setups, and evaluations by both domain scientists and artificial intelligence researchers. We introduce ClimateLearn, an open-source PyTorch library that vastly simplifies the training and evaluation of machine learning models for data-driven climate science. ClimateLearn consists of holistic pipelines for dataset processing (e.g., ERA5, CMIP6, PRISM), implementation of state-of-the-art deep learning models (e.g., Transformers, ResNets), and quantitative and qualitative evaluation for standard weather and climate modeling tasks. We supplement these functionalities with extensive documentation, contribution guides, and quickstart tutorials to expand access and promote community growth. We have also performed comprehensive forecasting and downscaling experiments to showcase the capabilities and key features of our library. To our knowledge, ClimateLearn is the first large-scale, open-source effort for bridging research in weather and climate modeling with modern machine learning systems. Our library is available publicly at https://github.com/aditya-grover/climate-learn.",
+      "abstractSource": "arXiv metadata (CC0)",
+      "metadataSource": "https://arxiv.org/abs/2307.01909",
+      "venueSource": "https://proceedings.neurips.cc/paper_files/paper/2023/hash/ed73c36e771881b232ef35fa3a1dec14-Abstract-Datasets_and_Benchmarks.html",
+      "authorSource": "https://proceedings.neurips.cc/paper_files/paper/2023/hash/ed73c36e771881b232ef35fa3a1dec14-Abstract-Datasets_and_Benchmarks.html",
+      "identityUrls": [
+        "https://proceedings.neurips.cc/paper_files/paper/2023/hash/ed73c36e771881b232ef35fa3a1dec14-Abstract-Datasets_and_Benchmarks.html",
+        "https://arxiv.org/abs/2307.01909",
+        "https://www.alphaxiv.org/abs/2307.01909"
+      ],
+      "verifiedAt": "2026-12-07",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2307.01909",
+      "alphaXivVerifiedAt": "2026-12-07",
+      "publicationType": "conference-paper",
+      "conferenceTrack": "Datasets and Benchmarks",
+      "officialDateProvenance": {
+        "raw": "2023-12-15",
+        "normalized": "2023-12-15",
+        "source": "https://proceedings.neurips.cc/paper_files/paper/2023/hash/ed73c36e771881b232ef35fa3a1dec14-Abstract-Datasets_and_Benchmarks.html",
+        "conferenceYear": 2023
+      },
+      "officialPublicationDate": "2023-12-15",
+      "officialStatus": "Published NeurIPS Datasets and Benchmarks paper",
+      "pages": "75009-75025",
+      "proceedingsVolume": "36",
+      "officialAuthorStrings": [
+        "Nguyen, Tung",
+        "Jewik, Jason",
+        "Bansal, Hritik",
+        "Sharma, Prakhar",
+        "Grover, Aditya"
+      ],
+      "projectLinkProvenance": [
+        {
+          "url": "https://github.com/aditya-grover/climate-learn",
+          "resolvedUrl": "https://github.com/aditya-grover/climate-learn",
+          "status": 200,
+          "title": "GitHub - aditya-grover/climate-learn: Source code for ClimateLearn · GitHub",
+          "checkedAt": "2026-12-07T03:08:09.975756+00:00",
+          "source": "https://arxiv.org/html/2307.01909v1"
+        }
+      ]
+    },
+    "arxiv-2402.00712": {
+      "title": "ChaosBench: A Multi-Channel, Physics-Based Benchmark for Subseasonal-to-Seasonal Climate Prediction",
+      "arxiv": "2402.00712",
+      "arxivVersion": 5,
+      "year": 2024,
+      "venue": "NeurIPS",
+      "conferenceName": "NeurIPS",
+      "authors": [
+        "Juan Nathaniel",
+        "Yongquan Qu",
+        "Tung Nguyen",
+        "Sungduk Yu",
+        "Julius Busecke",
+        "Aditya Grover",
+        "Pierre Gentine"
+      ],
+      "published": "2024-02-01T16:07:12Z",
+      "publicationDate": "2024-12",
+      "doi": "10.52202/079017-1386",
+      "abstract": "Accurate prediction of climate in the subseasonal-to-seasonal scale is crucial for disaster preparedness and robust decision making amidst climate change. Yet, forecasting beyond the weather timescale is challenging because it deals with problems other than initial condition, including boundary interaction, butterfly effect, and our inherent lack of physical understanding. At present, existing benchmarks tend to have shorter forecasting range of up-to 15 days, do not include a wide range of operational baselines, and lack physics-based constraints for explainability. Thus, we propose ChaosBench, a challenging benchmark to extend the predictability range of data-driven weather emulators to S2S timescale. First, ChaosBench is comprised of variables beyond the typical surface-atmospheric ERA5 to also include ocean, ice, and land reanalysis products that span over 45 years to allow for full Earth system emulation that respects boundary conditions. We also propose physics-based, in addition to deterministic and probabilistic metrics, to ensure a physically-consistent ensemble that accounts for butterfly effect. Furthermore, we evaluate on a diverse set of physics-based forecasts from four national weather agencies as baselines to our data-driven counterpart such as ViT/ClimaX, PanguWeather, GraphCast, and FourCastNetV2. Overall, we find methods originally developed for weather-scale applications fail on S2S task: their performance simply collapse to an unskilled climatology. Nonetheless, we outline and demonstrate several strategies that can extend the predictability range of existing weather emulators, including the use of ensembles, robust control of error propagation, and the use of physics-informed models. Our benchmark, datasets, and instructions are available at https://leap-stc.github.io/ChaosBench.",
+      "abstractSource": "arXiv metadata (CC0)",
+      "metadataSource": "https://arxiv.org/abs/2402.00712",
+      "venueSource": "https://proceedings.neurips.cc/paper_files/paper/2024/hash/4d3684dd7926754b48bc6cd99a840232-Abstract-Datasets_and_Benchmarks_Track.html",
+      "authorSource": "https://proceedings.neurips.cc/paper_files/paper/2024/hash/4d3684dd7926754b48bc6cd99a840232-Abstract-Datasets_and_Benchmarks_Track.html",
+      "identityUrls": [
+        "https://proceedings.neurips.cc/paper_files/paper/2024/hash/4d3684dd7926754b48bc6cd99a840232-Abstract-Datasets_and_Benchmarks_Track.html",
+        "https://arxiv.org/abs/2402.00712",
+        "https://www.alphaxiv.org/abs/2402.00712"
+      ],
+      "verifiedAt": "2026-12-07",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2402.00712",
+      "alphaXivVerifiedAt": "2026-12-07",
+      "publicationType": "conference-paper",
+      "conferenceTrack": "Datasets and Benchmarks",
+      "officialDateProvenance": {
+        "raw": "2024-12-16",
+        "normalized": "2024-12-16",
+        "source": "https://proceedings.neurips.cc/paper_files/paper/2024/hash/4d3684dd7926754b48bc6cd99a840232-Abstract-Datasets_and_Benchmarks_Track.html",
+        "conferenceYear": 2024
+      },
+      "officialPublicationDate": "2024-12-16",
+      "officialStatus": "Published NeurIPS Datasets and Benchmarks paper",
+      "pages": "43715-43729",
+      "proceedingsVolume": "37",
+      "officialAuthorStrings": [
+        "Nathaniel, Juan",
+        "Qu, Yongquan",
+        "Nguyen, Tung",
+        "Yu, Sungduk",
+        "Busecke, Julius",
+        "Grover, Aditya",
+        "Gentine, Pierre"
+      ],
+      "projectLinkProvenance": [
+        {
+          "url": "https://leap-stc.github.io/ChaosBench",
+          "resolvedUrl": "https://leap-stc.github.io/ChaosBench/",
+          "status": 200,
+          "title": "",
+          "checkedAt": "2026-12-07T03:08:11.743782+00:00",
+          "source": "https://arxiv.org/html/2402.00712v5"
+        },
+        {
+          "url": "https://github.com/leap-stc/ChaosBench",
+          "resolvedUrl": "https://github.com/leap-stc/ChaosBench",
+          "status": 200,
+          "title": "GitHub - leap-stc/ChaosBench · GitHub",
+          "checkedAt": "2026-12-07T03:08:12.699290+00:00",
+          "source": "https://arxiv.org/html/2402.00712v5"
+        }
+      ]
+    },
+    "arxiv-2410.23278": {
+      "title": "OpenSatMap: A Fine-grained High-resolution Satellite Dataset for Large-scale Map Construction",
+      "arxiv": "2410.23278",
+      "arxivVersion": 1,
+      "year": 2024,
+      "venue": "NeurIPS",
+      "conferenceName": "NeurIPS",
+      "authors": [
+        "Hongbo Zhao",
+        "Lue Fan",
+        "Yuntao Chen",
+        "Haochen Wang",
+        "Yuran Yang",
+        "Xiaojuan Jin",
+        "Yixin Zhang",
+        "Gaofeng Meng",
+        "Zhaoxiang Zhang"
+      ],
+      "published": "2024-10-30T17:56:02Z",
+      "publicationDate": "2024-12",
+      "doi": "10.52202/079017-1889",
+      "abstract": "In this paper, we propose OpenSatMap, a fine-grained, high-resolution satellite dataset for large-scale map construction. Map construction is one of the foundations of the transportation industry, such as navigation and autonomous driving. Extracting road structures from satellite images is an efficient way to construct large-scale maps. However, existing satellite datasets provide only coarse semantic-level labels with a relatively low resolution (up to level 19), impeding the advancement of this field. In contrast, the proposed OpenSatMap (1) has fine-grained instance-level annotations; (2) consists of high-resolution images (level 20); (3) is currently the largest one of its kind; (4) collects data with high diversity. Moreover, OpenSatMap covers and aligns with the popular nuScenes dataset and Argoverse 2 dataset to potentially advance autonomous driving technologies. By publishing and maintaining the dataset, we provide a high-quality benchmark for satellite-based map construction and downstream tasks like autonomous driving.",
+      "abstractSource": "arXiv metadata (CC0)",
+      "metadataSource": "https://arxiv.org/abs/2410.23278",
+      "venueSource": "https://proceedings.neurips.cc/paper_files/paper/2024/hash/6cc6c2be42c838827d2f1d12baa05539-Abstract-Datasets_and_Benchmarks_Track.html",
+      "authorSource": "https://proceedings.neurips.cc/paper_files/paper/2024/hash/6cc6c2be42c838827d2f1d12baa05539-Abstract-Datasets_and_Benchmarks_Track.html",
+      "identityUrls": [
+        "https://proceedings.neurips.cc/paper_files/paper/2024/hash/6cc6c2be42c838827d2f1d12baa05539-Abstract-Datasets_and_Benchmarks_Track.html",
+        "https://arxiv.org/abs/2410.23278",
+        "https://www.alphaxiv.org/abs/2410.23278"
+      ],
+      "verifiedAt": "2026-12-07",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2410.23278",
+      "alphaXivVerifiedAt": "2026-12-07",
+      "publicationType": "conference-paper",
+      "conferenceTrack": "Datasets and Benchmarks",
+      "officialDateProvenance": {
+        "raw": "2024-12-16",
+        "normalized": "2024-12-16",
+        "source": "https://proceedings.neurips.cc/paper_files/paper/2024/hash/6cc6c2be42c838827d2f1d12baa05539-Abstract-Datasets_and_Benchmarks_Track.html",
+        "conferenceYear": 2024
+      },
+      "officialPublicationDate": "2024-12-16",
+      "officialStatus": "Published NeurIPS Datasets and Benchmarks paper",
+      "pages": "59216-59235",
+      "proceedingsVolume": "37",
+      "officialAuthorStrings": [
+        "Zhao, Hongbo",
+        "Fan, Lue",
+        "Chen, Yuntao",
+        "Wang, Haochen",
+        "Yang, Yuran",
+        "Jin, Xiaojuan",
+        "Zhang, Yixin",
+        "Meng, Gaofeng",
+        "Zhang, Zhaoxiang"
+      ],
+      "authorVersionProvenance": {
+        "conferenceAuthors": [
+          "Hongbo Zhao",
+          "Lue Fan",
+          "Yuntao Chen",
+          "Haochen Wang",
+          "Yuran Yang",
+          "Xiaojuan Jin",
+          "Yixin Zhang",
+          "Gaofeng Meng",
+          "Zhaoxiang Zhang"
+        ],
+        "conferenceSource": "https://proceedings.neurips.cc/paper_files/paper/2024/hash/6cc6c2be42c838827d2f1d12baa05539-Abstract-Datasets_and_Benchmarks_Track.html",
+        "arxivAuthors": [
+          "Hongbo Zhao",
+          "Lue Fan",
+          "Yuntao Chen",
+          "Haochen Wang",
+          "yuran Yang",
+          "Xiaojuan Jin",
+          "Yixin Zhang",
+          "Gaofeng Meng",
+          "Zhaoxiang Zhang"
+        ],
+        "arxivSource": "http://arxiv.org/abs/2410.23278v1",
+        "note": "Official bibliography retained; source-version and orthographic differences remain explicit."
+      },
+      "projectLinkProvenance": [
+        {
+          "url": "https://opensatmap.github.io",
+          "resolvedUrl": "https://opensatmap.github.io/",
+          "status": 200,
+          "title": "OpenSatMap",
+          "checkedAt": "2026-12-07T03:08:14.185182+00:00",
+          "source": "https://arxiv.org/html/2410.23278v1"
+        }
+      ]
+    },
+    "arxiv-2406.04230": {
+      "title": "M3LEO: A Multi-Modal, Multi-Label Earth Observation Dataset Integrating Interferometric SAR and Multispectral Data",
+      "arxiv": "2406.04230",
+      "arxivVersion": 2,
+      "year": 2024,
+      "venue": "NeurIPS",
+      "conferenceName": "NeurIPS",
+      "authors": [
+        "Matt Allen",
+        "Francisco Dorr",
+        "Joseph A. Gallego-Mejia",
+        "Laura Martínez-Ferrer",
+        "Anna Jungbluth",
+        "Freddie Kalaitzis",
+        "Raúl Ramos-Pollán"
+      ],
+      "published": "2024-06-06T16:30:41Z",
+      "publicationDate": "2024-12",
+      "doi": "10.52202/079017-3324",
+      "abstract": "Satellite-based remote sensing has revolutionised the way we address global challenges. Huge quantities of Earth Observation (EO) data are generated by satellite sensors daily, but processing these large datasets for use in ML pipelines is technically and computationally challenging. While some preprocessed Earth observation datasets exist, their content is often limited to optical or near-optical wavelength data, which is ineffective at night or in adverse weather conditions. Synthetic Aperture Radar (SAR), an active sensing technique based on microwave length radiation, offers a viable alternative. However, the application of machine learning to SAR has been limited due to a lack of ML-ready data and pipelines, particularly for the full diversity of SAR data, including polarimetry, coherence and interferometry. In this work, we introduce M3LEO, a multi-modal, multi-label Earth observation dataset that includes polarimetric, interferometric, and coherence SAR data derived from Sentinel-1, alongside multispectral Sentinel-2 imagery and auxiliary data describing terrain properties such as land use. M3LEO spans approximately 17M 4x4 km data chips from six diverse geographic regions. The dataset is complemented by a flexible PyTorch Lightning framework configured using Hydra to accommodate its use across diverse ML applications in Earth observation. We provide tools to process any dataset available on popular platforms such as Google Earth Engine for seamless integration with our framework. We show that the distribution shift in self-supervised embeddings is substantial across geographic regions, even when controlling for terrain properties. Data: huggingface.co/M3LEO, Code: github.com/spaceml-org/M3LEO.",
+      "abstractSource": "arXiv metadata (CC0)",
+      "metadataSource": "https://arxiv.org/abs/2406.04230",
+      "venueSource": "https://proceedings.neurips.cc/paper_files/paper/2024/hash/bd194b579f60879e04ca9ce8a4ea5da1-Abstract-Datasets_and_Benchmarks_Track.html",
+      "authorSource": "https://proceedings.neurips.cc/paper_files/paper/2024/hash/bd194b579f60879e04ca9ce8a4ea5da1-Abstract-Datasets_and_Benchmarks_Track.html",
+      "identityUrls": [
+        "https://proceedings.neurips.cc/paper_files/paper/2024/hash/bd194b579f60879e04ca9ce8a4ea5da1-Abstract-Datasets_and_Benchmarks_Track.html",
+        "https://arxiv.org/abs/2406.04230",
+        "https://www.alphaxiv.org/abs/2406.04230"
+      ],
+      "verifiedAt": "2026-12-07",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2406.04230",
+      "alphaXivVerifiedAt": "2026-12-07",
+      "publicationType": "conference-paper",
+      "conferenceTrack": "Datasets and Benchmarks",
+      "officialDateProvenance": {
+        "raw": "2024-12-16",
+        "normalized": "2024-12-16",
+        "source": "https://proceedings.neurips.cc/paper_files/paper/2024/hash/bd194b579f60879e04ca9ce8a4ea5da1-Abstract-Datasets_and_Benchmarks_Track.html",
+        "conferenceYear": 2024
+      },
+      "officialPublicationDate": "2024-12-16",
+      "officialStatus": "Published NeurIPS Datasets and Benchmarks paper",
+      "pages": "104694-104723",
+      "authorIdentityReview": {
+        "officialSource": "https://proceedings.neurips.cc/paper_files/paper/2024/hash/bd194b579f60879e04ca9ce8a4ea5da1-Abstract-Datasets_and_Benchmarks_Track.html",
+        "arxivSource": "https://arxiv.org/abs/2406.04230",
+        "differences": [
+          {
+            "position": 1,
+            "official": "Matt Allen",
+            "arxiv": "Matthew J Allen"
+          },
+          {
+            "position": 3,
+            "official": "Joseph A. Gallego-Mejia",
+            "arxiv": "Joseph Alejandro Gallego Mejia"
+          }
+        ],
+        "note": "Exact distinctive paper title and same ordered author list with source-specific initials, short-name or transliteration strings. Both bibliographic versions retained; no personal-name-change inference."
+      },
+      "proceedingsVolume": "37",
+      "officialAuthorStrings": [
+        "Allen, Matt",
+        "Dorr, Francisco",
+        "Gallego-Mejia, Joseph A.",
+        "Martínez-Ferrer, Laura",
+        "Jungbluth, Anna",
+        "Kalaitzis, Freddie",
+        "Ramos-Pollán, Raúl"
+      ],
+      "authorVersionProvenance": {
+        "conferenceAuthors": [
+          "Matt Allen",
+          "Francisco Dorr",
+          "Joseph A. Gallego-Mejia",
+          "Laura Martínez-Ferrer",
+          "Anna Jungbluth",
+          "Freddie Kalaitzis",
+          "Raúl Ramos-Pollán"
+        ],
+        "conferenceSource": "https://proceedings.neurips.cc/paper_files/paper/2024/hash/bd194b579f60879e04ca9ce8a4ea5da1-Abstract-Datasets_and_Benchmarks_Track.html",
+        "arxivAuthors": [
+          "Matthew J Allen",
+          "Francisco Dorr",
+          "Joseph Alejandro Gallego Mejia",
+          "Laura Martínez-Ferrer",
+          "Anna Jungbluth",
+          "Freddie Kalaitzis",
+          "Raúl Ramos-Pollán"
+        ],
+        "arxivSource": "http://arxiv.org/abs/2406.04230v2",
+        "note": "Official bibliography retained; source-version and orthographic differences remain explicit."
+      },
+      "projectLinkProvenance": [
+        {
+          "url": "https://github.com/spaceml-org/M3LEO",
+          "resolvedUrl": "https://github.com/spaceml-org/M3LEO",
+          "status": 200,
+          "title": "GitHub - spaceml-org/M3LEO · GitHub",
+          "checkedAt": "2026-12-07T03:08:15.237321+00:00",
+          "source": "https://arxiv.org/html/2406.04230v2"
+        }
+      ]
+    },
+    "arxiv-2410.23891": {
+      "title": "AllClear: A Comprehensive Dataset and Benchmark for Cloud Removal in Satellite Imagery",
+      "arxiv": "2410.23891",
+      "arxivVersion": 1,
+      "year": 2024,
+      "venue": "NeurIPS",
+      "conferenceName": "NeurIPS",
+      "authors": [
+        "Hangyu Zhou",
+        "Chia-Hsiang Kao",
+        "Cheng Perng Phoo",
+        "Utkarsh Mall",
+        "Bharath Hariharan",
+        "Kavita Bala"
+      ],
+      "published": "2024-10-31T12:52:52Z",
+      "publicationDate": "2024-12",
+      "doi": "10.52202/079017-1696",
+      "abstract": "Clouds in satellite imagery pose a significant challenge for downstream applications. A major challenge in current cloud removal research is the absence of a comprehensive benchmark and a sufficiently large and diverse training dataset. To address this problem, we introduce the largest public dataset -- $\\textit{AllClear}$ for cloud removal, featuring 23,742 globally distributed regions of interest (ROIs) with diverse land-use patterns, comprising 4 million images in total. Each ROI includes complete temporal captures from the year 2022, with (1) multi-spectral optical imagery from Sentinel-2 and Landsat 8/9, (2) synthetic aperture radar (SAR) imagery from Sentinel-1, and (3) auxiliary remote sensing products such as cloud masks and land cover maps. We validate the effectiveness of our dataset by benchmarking performance, demonstrating the scaling law -- the PSNR rises from $28.47$ to $33.87$ with $30\\times$ more data, and conducting ablation studies on the temporal length and the importance of individual modalities. This dataset aims to provide comprehensive coverage of the Earth's surface and promote better cloud removal results.",
+      "abstractSource": "arXiv metadata (CC0)",
+      "metadataSource": "https://arxiv.org/abs/2410.23891",
+      "venueSource": "https://proceedings.neurips.cc/paper_files/paper/2024/hash/60095e1d7ebb292dbba93c4d8f7b2463-Abstract-Datasets_and_Benchmarks_Track.html",
+      "authorSource": "https://proceedings.neurips.cc/paper_files/paper/2024/hash/60095e1d7ebb292dbba93c4d8f7b2463-Abstract-Datasets_and_Benchmarks_Track.html",
+      "identityUrls": [
+        "https://proceedings.neurips.cc/paper_files/paper/2024/hash/60095e1d7ebb292dbba93c4d8f7b2463-Abstract-Datasets_and_Benchmarks_Track.html",
+        "https://arxiv.org/abs/2410.23891",
+        "https://www.alphaxiv.org/abs/2410.23891"
+      ],
+      "verifiedAt": "2026-12-07",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2410.23891",
+      "alphaXivVerifiedAt": "2026-12-07",
+      "publicationType": "conference-paper",
+      "conferenceTrack": "Datasets and Benchmarks",
+      "officialDateProvenance": {
+        "raw": "2024-12-16",
+        "normalized": "2024-12-16",
+        "source": "https://proceedings.neurips.cc/paper_files/paper/2024/hash/60095e1d7ebb292dbba93c4d8f7b2463-Abstract-Datasets_and_Benchmarks_Track.html",
+        "conferenceYear": 2024
+      },
+      "officialPublicationDate": "2024-12-16",
+      "officialStatus": "Published NeurIPS Datasets and Benchmarks paper",
+      "pages": "53571-53597",
+      "proceedingsVolume": "37",
+      "officialAuthorStrings": [
+        "Zhou, Hangyu",
+        "Kao, Chia-Hsiang",
+        "Phoo, Cheng Perng",
+        "Mall, Utkarsh",
+        "Hariharan, Bharath",
+        "Bala, Kavita"
+      ],
+      "projectLinkProvenance": [
+        {
+          "url": "https://allclear.cs.cornell.edu",
+          "resolvedUrl": "https://allclear.cs.cornell.edu/",
+          "status": 200,
+          "title": "AllClear Dataset and Benchmark",
+          "checkedAt": "2026-12-07T03:08:16.444959+00:00",
+          "source": "https://arxiv.org/html/2410.23891v1"
+        },
+        {
+          "url": "https://github.com/Zhou-Hangyu/allclear",
+          "resolvedUrl": "https://github.com/Zhou-Hangyu/allclear",
+          "status": 200,
+          "title": "GitHub - Zhou-Hangyu/allclear · GitHub",
+          "checkedAt": "2026-12-07T03:08:17.485862+00:00",
+          "source": "https://arxiv.org/html/2410.23891v1"
+        }
+      ]
+    },
+    "arxiv-2309.15599": {
+      "title": "OceanBench: The Sea Surface Height Edition",
+      "arxiv": "2309.15599",
+      "arxivVersion": 1,
+      "year": 2023,
+      "venue": "NeurIPS",
+      "conferenceName": "NeurIPS",
+      "authors": [
+        "J. Emmanuel Johnson",
+        "Quentin Febvre",
+        "Anastasiia Gorbunova",
+        "Sam Metref",
+        "Maxime Ballarotta",
+        "Julien Le Sommer",
+        "ronan fablet"
+      ],
+      "published": "2023-09-27T12:00:40Z",
+      "publicationDate": "2023-12",
+      "doi": "10.52202/075280-3422",
+      "abstract": "The ocean profoundly influences human activities and plays a critical role in climate regulation. Our understanding has improved over the last decades with the advent of satellite remote sensing data, allowing us to capture essential quantities over the globe, e.g., sea surface height (SSH). However, ocean satellite data presents challenges for information extraction due to their sparsity and irregular sampling, signal complexity, and noise. Machine learning (ML) techniques have demonstrated their capabilities in dealing with large-scale, complex signals. Therefore we see an opportunity for ML models to harness the information contained in ocean satellite data. However, data representation and relevant evaluation metrics can be the defining factors when determining the success of applied ML. The processing steps from the raw observation data to a ML-ready state and from model outputs to interpretable quantities require domain expertise, which can be a significant barrier to entry for ML researchers. OceanBench is a unifying framework that provides standardized processing steps that comply with domain-expert standards. It provides plug-and-play data and pre-configured pipelines for ML researchers to benchmark their models and a transparent configurable framework for researchers to customize and extend the pipeline for their tasks. In this work, we demonstrate the OceanBench framework through a first edition dedicated to SSH interpolation challenges. We provide datasets and ML-ready benchmarking pipelines for the long-standing problem of interpolating observations from simulated ocean satellite data, multi-modal and multi-sensor fusion issues, and transfer-learning to real ocean satellite observations. The OceanBench framework is available at github.com/jejjohnson/oceanbench and the dataset registry is available at github.com/quentinf00/oceanbench-data-registry.",
+      "abstractSource": "arXiv metadata (CC0)",
+      "metadataSource": "https://arxiv.org/abs/2309.15599",
+      "venueSource": "https://proceedings.neurips.cc/paper_files/paper/2023/hash/f6ccbf94fa57c2ae372ece91b537574d-Abstract-Datasets_and_Benchmarks.html",
+      "authorSource": "https://proceedings.neurips.cc/paper_files/paper/2023/hash/f6ccbf94fa57c2ae372ece91b537574d-Abstract-Datasets_and_Benchmarks.html",
+      "identityUrls": [
+        "https://proceedings.neurips.cc/paper_files/paper/2023/hash/f6ccbf94fa57c2ae372ece91b537574d-Abstract-Datasets_and_Benchmarks.html",
+        "https://arxiv.org/abs/2309.15599",
+        "https://www.alphaxiv.org/abs/2309.15599"
+      ],
+      "verifiedAt": "2026-12-07",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2309.15599",
+      "alphaXivVerifiedAt": "2026-12-07",
+      "publicationType": "conference-paper",
+      "conferenceTrack": "Datasets and Benchmarks",
+      "officialDateProvenance": {
+        "raw": "2023-12-15",
+        "normalized": "2023-12-15",
+        "source": "https://proceedings.neurips.cc/paper_files/paper/2023/hash/f6ccbf94fa57c2ae372ece91b537574d-Abstract-Datasets_and_Benchmarks.html",
+        "conferenceYear": 2023
+      },
+      "officialPublicationDate": "2023-12-15",
+      "officialStatus": "Published NeurIPS Datasets and Benchmarks paper",
+      "pages": "78275-78295",
+      "authorIdentityReview": {
+        "officialSource": "https://proceedings.neurips.cc/paper_files/paper/2023/hash/f6ccbf94fa57c2ae372ece91b537574d-Abstract-Datasets_and_Benchmarks.html",
+        "arxivSource": "https://arxiv.org/abs/2309.15599",
+        "differences": [
+          {
+            "position": 3,
+            "official": "Anastasiia Gorbunova",
+            "arxiv": "Anastasia Gorbunova"
+          },
+          {
+            "position": 4,
+            "official": "Sam Metref",
+            "arxiv": "Sammy Metref"
+          }
+        ],
+        "note": "Exact distinctive paper title and same ordered author list with source-specific initials, short-name or transliteration strings. Both bibliographic versions retained; no personal-name-change inference."
+      },
+      "proceedingsVolume": "36",
+      "officialAuthorStrings": [
+        "Johnson, J. Emmanuel",
+        "Febvre, Quentin",
+        "Gorbunova, Anastasiia",
+        "Metref, Sam",
+        "Ballarotta, Maxime",
+        "Le Sommer, Julien",
+        "fablet, ronan"
+      ],
+      "authorVersionProvenance": {
+        "conferenceAuthors": [
+          "J. Emmanuel Johnson",
+          "Quentin Febvre",
+          "Anastasiia Gorbunova",
+          "Sam Metref",
+          "Maxime Ballarotta",
+          "Julien Le Sommer",
+          "ronan fablet"
+        ],
+        "conferenceSource": "https://proceedings.neurips.cc/paper_files/paper/2023/hash/f6ccbf94fa57c2ae372ece91b537574d-Abstract-Datasets_and_Benchmarks.html",
+        "arxivAuthors": [
+          "J. Emmanuel Johnson",
+          "Quentin Febvre",
+          "Anastasia Gorbunova",
+          "Sammy Metref",
+          "Maxime Ballarotta",
+          "Julien Le Sommer",
+          "Ronan Fablet"
+        ],
+        "arxivSource": "http://arxiv.org/abs/2309.15599v1",
+        "note": "Official bibliography retained; source-version and orthographic differences remain explicit."
+      },
+      "projectLinkProvenance": [
+        {
+          "url": "https://github.com/jejjohnson/oceanbench",
+          "resolvedUrl": "https://github.com/jejjohnson/oceanbench",
+          "status": 200,
+          "title": "GitHub - jejjohnson/oceanbench: OceanBench - SSH edition · GitHub",
+          "checkedAt": "2026-12-07T03:08:18.702860+00:00",
+          "source": "https://arxiv.org/html/2309.15599v1"
+        },
+        {
+          "url": "https://github.com/quentinf00/oceanbench-data-registry",
+          "resolvedUrl": "https://github.com/quentinf00/oceanbench-data-registry",
+          "status": 200,
+          "title": "GitHub - quentinf00/oceanbench-data-registry: Data registry for the ocean bench project · GitHub",
+          "checkedAt": "2026-12-07T03:08:19.794844+00:00",
+          "source": "https://arxiv.org/html/2309.15599v1"
+        }
+      ]
     }
   }
 }

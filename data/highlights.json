@@ -1,65 +1,68 @@
 {
   "updatedAt": "2026-12-07",
-  "batch": "neurips-benchmarks-physical-reasoning-and-temporal-geospatial-data",
+  "batch": "neurips-earth-system-and-multimodal-data-benchmarks",
   "addedPaperIds": [
-    "arxiv-2311.04245",
-    "arxiv-2306.17624",
-    "arxiv-2405.13063",
-    "arxiv-2608.06150",
     "arxiv-2306.08754",
     "arxiv-2502.01159",
     "arxiv-2509.01907",
     "arxiv-2505.21962",
     "arxiv-2507.16228",
-    "arxiv-2406.18151"
+    "arxiv-2406.18151",
+    "arxiv-2311.03721",
+    "arxiv-2307.01909",
+    "arxiv-2402.00712",
+    "arxiv-2410.23278",
+    "arxiv-2406.04230",
+    "arxiv-2410.23891",
+    "arxiv-2309.15599"
   ],
   "papers": [
     {
-      "id": "arxiv-2306.08754",
-      "label": "Learn unresolved climate physics",
+      "id": "arxiv-2311.03721",
+      "label": "Emulate multiple climate models",
       "reason": {
-        "en": "ClimSim supplies paired multiscale simulation data for hybrid physics-ML emulation.",
-        "zh": "ClimSim 提供多尺度模拟配对数据，支持物理与 ML 混合仿真。"
+        "en": "ClimateSet tests shared emulators across 36 climate models and emissions scenarios.",
+        "zh": "ClimateSet 支持跨 36 个气候模型和排放情景的共享仿真研究。"
       }
     },
     {
-      "id": "arxiv-2505.21962",
-      "label": "Seek evidence in aerial video",
+      "id": "arxiv-2402.00712",
+      "label": "Forecast beyond the weather horizon",
       "reason": {
-        "en": "A2Seek couples structured reasoning and reinforcement learning with region seeking.",
-        "zh": "A2Seek 将结构化推理、强化学习与空中视频区域检索相结合。"
+        "en": "ChaosBench probes long-range Earth-system predictions with physical and probabilistic diagnostics.",
+        "zh": "ChaosBench 以物理和概率指标检验更长时效的地球系统预测。"
       }
     },
     {
-      "id": "arxiv-2406.18151",
-      "label": "Transfer synthetic scenes to real regions",
+      "id": "arxiv-2410.23278",
+      "label": "Connect satellite imagery to road maps",
       "reason": {
-        "en": "SynRS3D supports joint height and semantic understanding through synthetic-to-real adaptation.",
-        "zh": "SynRS3D 通过合成到真实迁移，支持高度与语义联合理解。"
+        "en": "OpenSatMap supports fine-grained vector mapping aligned with driving benchmarks.",
+        "zh": "OpenSatMap 将细粒度卫星矢量制图与自动驾驶基准对齐。"
       }
     },
     {
-      "id": "arxiv-2502.01159",
-      "label": "Test physical reasoning in the atmosphere",
+      "id": "arxiv-2406.04230",
+      "label": "Learn from richer radar observations",
       "reason": {
-        "en": "AtmosSci-Bench probes symbolic robustness and open-ended atmospheric-science reasoning.",
-        "zh": "AtmosSci-Bench 检验符号鲁棒性与开放式大气科学推理。"
+        "en": "M3LEO adds interferometry and coherence to multimodal Earth observation learning.",
+        "zh": "M3LEO 为多模态地球观测学习引入干涉与相干 SAR 观测。"
       }
     },
     {
-      "id": "arxiv-2509.01907",
-      "label": "Describe disaster-driven changes",
+      "id": "arxiv-2410.23891",
+      "label": "Reconstruct observations through clouds",
       "reason": {
-        "en": "RSCC grounds detailed disaster descriptions in paired before-and-after satellite observations.",
-        "zh": "RSCC 以灾前灾后卫星影像对支撑细粒度灾害变化描述。"
+        "en": "AllClear tests multimodal cloud removal and the effects of data scale.",
+        "zh": "AllClear 检验多模态去云及数据规模对重建效果的影响。"
       }
     },
     {
-      "id": "arxiv-2507.16228",
-      "label": "Track disasters across observations",
+      "id": "arxiv-2309.15599",
+      "label": "Recover ocean dynamics from sparse sensing",
       "reason": {
-        "en": "MONITRS connects satellite sequences, locations, news and event-centered questions.",
-        "zh": "MONITRS 连接卫星影像序列、位置、新闻和事件相关问答。"
+        "en": "OceanBench evaluates neural and hybrid sea-surface reconstruction from sparse satellite measurements.",
+        "zh": "OceanBench 评估从稀疏卫星测量重建海表变化的神经与混合方法。"
       }
     }
   ]

@@ -4,6 +4,7 @@
 
 - PolyWorld: Polygonal Building Extraction With Graph Neural Networks in Satellite Images. CVPR'2022. [[Paper](https://www.alphaxiv.org/abs/2111.15491)]
 - TopDiG: Class-Agnostic Topological Directional Graph Extraction From Remote Sensing Images. CVPR'2023. [[Paper](https://openaccess.thecvf.com/content/CVPR2023/html/Yang_TopDiG_Class-Agnostic_Topological_Directional_Graph_Extraction_From_Remote_Sensing_Images_CVPR_2023_paper.html)]
+- OpenSatMap: A Fine-grained High-resolution Satellite Dataset for Large-scale Map Construction. NeurIPS'2024. [[Paper](https://www.alphaxiv.org/abs/2410.23278) | [Project](https://opensatmap.github.io)]
 - Towards Satellite Image Road Graph Extraction: A Global-Scale Dataset and A Novel Method. CVPR'2025. [[Paper](https://www.alphaxiv.org/abs/2411.16733)]
 - VectorLLM: Human-like Extraction of Structured Building Contours via Multimodal LLMs. arXiv'2025. [[Paper](https://www.alphaxiv.org/abs/2507.04664)]
 - HoliTracer: Holistic Vectorization of Geographic Objects from Large-Size Remote Sensing Imagery. ICCV'2025. [[Paper](https://www.alphaxiv.org/abs/2507.16251) | [Code](https://github.com/vvangfaye/HoliTracer)]

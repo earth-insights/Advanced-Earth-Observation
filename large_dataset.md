@@ -10,6 +10,7 @@
 - SSL4EO-L: Datasets and Foundation Models for Landsat Imagery. arXiv'2023. [[Paper](https://www.alphaxiv.org/abs/2306.09424) | [Project](https://github.com/torchgeo/torchgeo)]
 - From LAION-5B to LAION-EO: Filtering Billions of Images Using Anchor Datasets for Satellite Image Extraction. arXiv'2023. [[Paper](https://www.alphaxiv.org/abs/2309.15535)]
 - Major TOM: Expandable Datasets for Earth Observation. arXiv'2024. [[Paper](https://www.alphaxiv.org/abs/2402.12095)]
+- M3LEO: A Multi-Modal, Multi-Label Earth Observation Dataset Integrating Interferometric SAR and Multispectral Data. NeurIPS'2024. [[Paper](https://www.alphaxiv.org/abs/2406.04230) | [Code](https://github.com/spaceml-org/M3LEO)]
 - SeeFar: Satellite Agnostic Multi-Resolution Dataset for Geospatial Foundation Models. arXiv'2024. [[Paper](https://www.alphaxiv.org/abs/2406.06776)]
 - SSL4EO-S12 v1.1: A Multimodal, Multiseasonal Dataset for Pretraining, Updated. arXiv'2025. [[Paper](https://www.alphaxiv.org/abs/2503.00168)]
 
@@ -27,6 +28,7 @@
 ## Geolocation and Cross-View Data
 
 - OpenStreetView-5M: The Many Roads to Global Visual Geolocation. CVPR'2024. [[Paper](https://www.alphaxiv.org/abs/2404.18873)]
+- OpenSatMap: A Fine-grained High-resolution Satellite Dataset for Large-scale Map Construction. NeurIPS'2024. [[Paper](https://www.alphaxiv.org/abs/2410.23278) | [Project](https://opensatmap.github.io)]
 
 ## Temporal and Change Monitoring
 
