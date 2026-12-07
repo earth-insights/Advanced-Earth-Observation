@@ -30,3 +30,7 @@
 ## Positive-Unlabeled and One-Class Learning
 
 - Class Prior-Free Positive-Unlabeled Learning with Taylor Variational Loss for Hyperspectral Remote Sensing Imagery. ICCV'2023. [[Paper](https://www.alphaxiv.org/abs/2308.15081) | [Code](https://github.com/Hengwei-Zhao96/T-HOneCls)]
+
+## Domain Generalization and Style-Robust Recognition
+
+- Style-Content Metric Learning for Multidomain Remote Sensing Object Recognition. AAAI'2023. [[Paper](https://ojs.aaai.org/index.php/AAAI/article/view/25473) | [Code](https://github.com/wdzhao123/TSCM)]

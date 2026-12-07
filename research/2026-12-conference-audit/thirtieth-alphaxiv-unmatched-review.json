@@ -1,0 +1,172 @@
+{
+  "checkedAt": "2026-12-07T01:12:32+00:00",
+  "papers": [
+    {
+      "candidate": "candidate-ebf9fa516eb13aac",
+      "title": "Style-Content Metric Learning for Multidomain Remote Sensing Object Recognition",
+      "checkedAt": "2026-12-07T01:12:32+00:00",
+      "decision": "independent-guide-permitted-after-primary-fulltext-review",
+      "evidence": {
+        "exactTitleArxiv": {
+          "queryUrl": "https://export.arxiv.org/api/query?search_query=ti%3A%22Style-Content+Metric+Learning+for+Multidomain+Remote+Sensing+Object+Recognition%22&max_results=5",
+          "checkedAt": "2026-12-07T00:27:49+00:00",
+          "httpStatus": 200,
+          "responseSha256": "9bcc6855dc812c17dd82ce776787c7496eae68d8d06b41986f5a7594a4f3efb0",
+          "results": []
+        },
+        "focusedNameAuthorArxiv": {
+          "query": "ti:\"Style-Content\" AND au:Zhao",
+          "url": "https://export.arxiv.org/api/query?search_query=ti%3A%22Style-Content%22+AND+au%3AZhao&max_results=12",
+          "status": 200,
+          "checkedAt": "2026-12-07T00:44:02+00:00",
+          "results": [
+            {
+              "title": "The Style-Content Duality of Attractiveness: Learning to Write Eye-Catching Headlines via Disentanglement",
+              "id": "http://arxiv.org/abs/2012.07419v1",
+              "authors": [
+                "Mingzhe Li",
+                "Xiuying Chen",
+                "Min Yang",
+                "Shen Gao",
+                "Dongyan Zhao",
+                "Rui Yan"
+              ],
+              "published": "2020-12-14T11:11:43Z",
+              "abstract": "Eye-catching headlines function as the first device to trigger more clicks, bringing reciprocal effect between producers and viewers. Producers can obtain more traffic and profits, and readers can have access to outstanding articles. When generating attractive headlines, it is important to not only capture the attractive content but also follow an eye-catching written style. In this paper, we propose a Disentanglement-based Attractive Headline Generator (DAHG) that generates headline which captures the attractive content following the attractive style. Concretely, we first devise a disentanglement module to divide the style and content of an attractive prototype headline into latent spaces, with two auxiliary constraints to ensure the two spaces are indeed disentangled. The latent content information is then used to further polish the document representation and help capture the salient part. Finally, the generator takes the polished document as input to generate headline under the guidance of the attractive style. Extensive experiments on the public Kuaibao dataset show that DAHG achieves state-of-the-art performance. Human evaluation also demonstrates that DAHG triggers 22% more clicks than existing models.",
+              "doi": ""
+            }
+          ]
+        },
+        "normalAlphaXivSearch": {
+          "method": "Ordinary alphaXiv search UI reviewed during batches28/29",
+          "queries": "Style Content remote sensing",
+          "matchingPaperResult": false,
+          "note": "Assistant answers and unrelated wireless SINR papers are not a matching alphaXiv paper identity."
+        },
+        "primarySource": "https://ojs.aaai.org/index.php/AAAI/article/view/25473",
+        "projectLinks": [
+          "https://github.com/wdzhao123/TSCM"
+        ]
+      },
+      "scope": "No matching identity found in these cross-checks; this is not proof of global absence. Independent guides must cite and closely review the official main paper.",
+      "exactAlphaXivIdentityFound": false,
+      "alphaXivSearchUrl": "https://www.alphaxiv.org/?q=Style%20Content%20remote%20sensing"
+    },
+    {
+      "candidate": "candidate-222fb4675b57b4f0",
+      "title": "Point-to-Region Co-learning for Poverty Mapping at High Resolution Using Satellite Imagery",
+      "checkedAt": "2026-12-07T01:12:32+00:00",
+      "decision": "independent-guide-permitted-after-primary-fulltext-review",
+      "evidence": {
+        "exactTitleArxiv": {
+          "queryUrl": "https://export.arxiv.org/api/query?search_query=ti%3A%22Point-to-Region+Co-learning+for+Poverty+Mapping+at+High+Resolution+Using+Satellite+Imagery%22&max_results=5",
+          "checkedAt": "2026-12-07T00:27:54+00:00",
+          "httpStatus": 200,
+          "responseSha256": "716df72acbe2209d83b573239cd7e8bb281e1c145e98c85ec117d6bb4cadebf2",
+          "results": []
+        },
+        "focusedNameAuthorArxiv": {
+          "query": "ti:\"Point-to-Region\" AND au:Li",
+          "url": "https://export.arxiv.org/api/query?search_query=ti%3A%22Point-to-Region%22+AND+au%3ALi&max_results=12",
+          "status": 200,
+          "checkedAt": "2026-12-07T00:44:07+00:00",
+          "results": [
+            {
+              "title": "Scalable First-Order Interior Point Trust Region Algorithms for Linearly Constrained Optimization",
+              "id": "http://arxiv.org/abs/2604.24488v1",
+              "authors": [
+                "Yuexin Su",
+                "Chenyi Zhang",
+                "Peiyuan Huang",
+                "Tongyang Li",
+                "Yinyu Ye"
+              ],
+              "published": "2026-04-27T13:55:49Z",
+              "abstract": "Computing approximate Karush--Kuhn--Tucker (KKT) points for constrained nonconvex programs is a fundamental problem in mathematical programming. Interior-point trust-region (IPTR) methods are particularly attractive for such problems because they maintain strictly feasible iterates throughout the iterative process and converge to a first-order and second-order KKT solution. Their scalability, however, is limited by the repeated computation of trust-region search directions. In this paper, we propose an approximate first-order IPTR framework that addresses this bottleneck by replacing exact trust-region subproblem solves with an approximate projector maintained through low-rank updates. The resulting method preserves feasibility and the global convergence guarantees of standard IPTR schemes while substantially reducing the per-iteration cost. We further extend the framework to obtain approximate second-order KKT points using only first-order information by integrating a gradient-based negative-curvature routine, thus avoiding explicit Hessian computations. We conduct numerical experiments to demonstrate the scalability of our approximate first-order IPTR framework in large-scale settings, where it achieves up to a $2.48\\times$ speedup over the existing first-order IPTR algorithm.",
+              "doi": ""
+            }
+          ]
+        },
+        "normalAlphaXivSearch": {
+          "method": "Ordinary alphaXiv search UI reviewed during batches28/29",
+          "queries": "Point to Region poverty",
+          "matchingPaperResult": false,
+          "note": "Assistant answers and unrelated wireless SINR papers are not a matching alphaXiv paper identity."
+        },
+        "primarySource": "https://ojs.aaai.org/index.php/AAAI/article/view/26675",
+        "projectLinks": []
+      },
+      "scope": "No matching identity found in these cross-checks; this is not proof of global absence. Independent guides must cite and closely review the official main paper.",
+      "exactAlphaXivIdentityFound": false,
+      "alphaXivSearchUrl": "https://www.alphaxiv.org/?q=Point%20to%20Region%20poverty"
+    },
+    {
+      "candidate": "candidate-57eff68c5205c315",
+      "title": "Auto-CM: Unsupervised Deep Learning for Satellite Imagery Composition and Cloud Masking Using Spatio-Temporal Dynamics",
+      "checkedAt": "2026-12-07T01:12:32+00:00",
+      "decision": "independent-guide-permitted-after-primary-fulltext-review",
+      "evidence": {
+        "exactTitleArxiv": {
+          "queryUrl": "https://export.arxiv.org/api/query?search_query=ti%3A%22Auto-CM%3A+Unsupervised+Deep+Learning+for+Satellite+Imagery+Composition+and+Cloud+Masking+Using+Spatio-Temporal+Dynamics%22&max_results=5",
+          "checkedAt": "2026-12-07T00:27:59+00:00",
+          "httpStatus": 200,
+          "responseSha256": "7cadb2c06dfeac0cb1e34163cec5e98a599d0104663b25f3059276d7e5163ee2",
+          "results": []
+        },
+        "focusedNameAuthorArxiv": {
+          "query": "all:\"Auto-CM\" AND au:Xie",
+          "url": "https://export.arxiv.org/api/query?search_query=all%3A%22Auto-CM%22+AND+au%3AXie&max_results=12",
+          "status": 200,
+          "checkedAt": "2026-12-07T00:44:12+00:00",
+          "results": []
+        },
+        "normalAlphaXivSearch": {
+          "method": "Ordinary alphaXiv search UI reviewed during batches28/29",
+          "queries": "Auto CM satellite",
+          "matchingPaperResult": false,
+          "note": "Assistant answers and unrelated wireless SINR papers are not a matching alphaXiv paper identity."
+        },
+        "primarySource": "https://ojs.aaai.org/index.php/AAAI/article/view/26704",
+        "projectLinks": []
+      },
+      "scope": "No matching identity found in these cross-checks; this is not proof of global absence. Independent guides must cite and closely review the official main paper.",
+      "exactAlphaXivIdentityFound": false,
+      "alphaXivSearchUrl": "https://www.alphaxiv.org/?q=Auto%20CM%20satellite"
+    },
+    {
+      "candidate": "candidate-15d29c4a4e219653",
+      "title": "Sat-SINR: High-Resolution Species Distribution Models Through Satellite Imagery",
+      "checkedAt": "2026-12-07T01:12:32+00:00",
+      "decision": "independent-guide-permitted-after-primary-fulltext-review",
+      "evidence": {
+        "exactTitleArxiv": {
+          "queryUrl": "https://export.arxiv.org/api/query?search_query=ti%3A%22Sat-SINR%3A+High-Resolution+Species+Distribution+Models+Through+Satellite+Imagery%22&max_results=5",
+          "checkedAt": "2026-12-07T00:28:07+00:00",
+          "httpStatus": 200,
+          "responseSha256": "2de13507149e1e6c0f8310a7a4f76b3b10cf320d26e3abc55c45210e2e68a60c",
+          "results": []
+        },
+        "focusedNameAuthorArxiv": {
+          "query": "all:\"Sat-SINR\" AND au:Dollinger",
+          "url": "https://export.arxiv.org/api/query?search_query=all%3A%22Sat-SINR%22+AND+au%3ADollinger&max_results=12",
+          "status": 200,
+          "checkedAt": "2026-12-07T00:44:17+00:00",
+          "results": []
+        },
+        "normalAlphaXivSearch": {
+          "method": "Ordinary alphaXiv search UI reviewed during batches28/29",
+          "queries": "Sat SINR",
+          "matchingPaperResult": false,
+          "note": "Assistant answers and unrelated wireless SINR papers are not a matching alphaXiv paper identity."
+        },
+        "primarySource": "https://doi.org/10.5194/isprs-annals-x-2-2024-41-2024",
+        "projectLinks": [
+          "https://github.com/ecovision-uzh/sat-sinr"
+        ]
+      },
+      "scope": "No matching identity found in these cross-checks; this is not proof of global absence. Independent guides must cite and closely review the official main paper.",
+      "exactAlphaXivIdentityFound": false,
+      "alphaXivSearchUrl": "https://www.alphaxiv.org/?q=Sat%20SINR"
+    }
+  ]
+}

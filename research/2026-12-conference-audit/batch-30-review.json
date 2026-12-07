@@ -1,0 +1,179 @@
+{
+  "checkedAt": "2026-12-07T01:25:13+00:00",
+  "papers": [
+    {
+      "candidate": "candidate-ebf9fa516eb13aac",
+      "paperId": "paper-ebf9fa516eb13a",
+      "checkedAt": "2026-12-07T01:25:13+00:00",
+      "decision": "include",
+      "reason": "Style-content feature exchange and prediction metrics improve single-source cross-dataset object recognition.",
+      "sources": [
+        "https://ojs.aaai.org/index.php/AAAI/article/view/25473",
+        "https://ojs.aaai.org/index.php/AAAI/article/download/25473/25245"
+      ],
+      "basis": "Official full main-paper text, method figure, experimental tables and selected explicit bibliography references reviewed; independently attributed bilingual long-form guide.",
+      "memberships": [
+        {
+          "file": "classification.md",
+          "section": "Domain Generalization and Style-Robust Recognition"
+        }
+      ],
+      "paperSha256": "7d7f14bed1f93614daa945821a4a993bbd76ec58dbb4306852d527c670bcc5bd"
+    },
+    {
+      "candidate": "candidate-222fb4675b57b4f0",
+      "paperId": "paper-222fb4675b57b4",
+      "checkedAt": "2026-12-07T01:25:13+00:00",
+      "decision": "include",
+      "reason": "Joint point-region learning, attention correction and region gates model geographic heterogeneity without target-city labels.",
+      "sources": [
+        "https://ojs.aaai.org/index.php/AAAI/article/view/26675",
+        "https://ojs.aaai.org/index.php/AAAI/article/download/26675/26447"
+      ],
+      "basis": "Official full main-paper text, method figure, experimental tables and selected explicit bibliography references reviewed; independently attributed bilingual long-form guide.",
+      "memberships": [
+        {
+          "file": "earth_systems.md",
+          "section": "Spatiotemporal Socioeconomic Inference"
+        }
+      ],
+      "paperSha256": "8b534e4577994e03abcdb58e4fed3f3cf48b6a58f992e7fb5b60b979d9046135"
+    },
+    {
+      "candidate": "candidate-57eff68c5205c315",
+      "paperId": "paper-57eff68c5205c3",
+      "checkedAt": "2026-12-07T01:25:13+00:00",
+      "decision": "include",
+      "reason": "Spatiotemporal dynamics provide label-free cloud-mask supervision and optional unlabeled regional adaptation.",
+      "sources": [
+        "https://ojs.aaai.org/index.php/AAAI/article/view/26704",
+        "https://ojs.aaai.org/index.php/AAAI/article/download/26704/26476"
+      ],
+      "basis": "Official full main-paper text, method figure, experimental tables and selected explicit bibliography references reviewed; independently attributed bilingual long-form guide.",
+      "memberships": [
+        {
+          "file": "low_level.md",
+          "section": "Cloud Removal"
+        }
+      ],
+      "paperSha256": "c667edf9ab87e88275c0afa08be18352b0225c0da83f13af616ab2c9fb69e1ff"
+    },
+    {
+      "candidate": "candidate-15d29c4a4e219653",
+      "paperId": "paper-15d29c4a4e2196",
+      "checkedAt": "2026-12-07T01:25:13+00:00",
+      "decision": "include",
+      "reason": "Satellite image fusion complements presence-only spatial implicit representations for species distribution modeling.",
+      "sources": [
+        "https://doi.org/10.5194/isprs-annals-x-2-2024-41-2024",
+        "https://isprs-annals.copernicus.org/articles/X-2-2024/41/2024/isprs-annals-X-2-2024-41-2024.pdf"
+      ],
+      "basis": "Official full main-paper text, method figure, experimental tables and selected explicit bibliography references reviewed; independently attributed bilingual long-form guide.",
+      "memberships": [
+        {
+          "file": "earth_systems.md",
+          "section": "Biodiversity and Species Distribution Modeling"
+        }
+      ],
+      "paperSha256": "3736d9635e6422e91357d39f6c819c79636b230431c8f6b68ab5a8c6bc20fc69"
+    }
+  ],
+  "addedPaperIds": [
+    "paper-ebf9fa516eb13a",
+    "paper-222fb4675b57b4",
+    "paper-57eff68c5205c3",
+    "paper-15d29c4a4e2196"
+  ],
+  "metadataUpgradedIds": [],
+  "deduplication": {
+    "candidate-ebf9fa516eb13aac": {
+      "paperId": "paper-ebf9fa516eb13a",
+      "normalizedTitles": [
+        "stylecontentmetriclearningformultidomainremotesensingobjectrecognition"
+      ],
+      "doi": "10.1609/aaai.v37i3.25473",
+      "existingMatches": []
+    },
+    "candidate-222fb4675b57b4f0": {
+      "paperId": "paper-222fb4675b57b4",
+      "normalizedTitles": [
+        "pointtoregioncolearningforpovertymappingathighresolutionusingsatelliteimagery"
+      ],
+      "doi": "10.1609/aaai.v37i12.26675",
+      "existingMatches": []
+    },
+    "candidate-57eff68c5205c315": {
+      "paperId": "paper-57eff68c5205c3",
+      "normalizedTitles": [
+        "autocmunsuperviseddeeplearningforsatelliteimagerycompositionandcloudmaskingusingspatiotemporaldynamics"
+      ],
+      "doi": "10.1609/aaai.v37i12.26704",
+      "existingMatches": []
+    },
+    "candidate-15d29c4a4e219653": {
+      "paperId": "paper-15d29c4a4e2196",
+      "normalizedTitles": [
+        "satsinrhighresolutionspeciesdistributionmodelsthroughsatelliteimagery"
+      ],
+      "doi": "10.5194/isprs-annals-x-2-2024-41-2024",
+      "existingMatches": []
+    }
+  },
+  "preservedExistingGuides": 768,
+  "cacheCleanup": {
+    "files": 0,
+    "bytes": 0
+  },
+  "independentMainPapers": 4,
+  "temporaryFulltextCleanup": "pending public validation",
+  "explicitBibliographyEdges": 17,
+  "validation": {
+    "checkedAt": "2026-12-07T01:27:27+00:00",
+    "unitTests": {
+      "passed": 53,
+      "failed": 0
+    },
+    "strictBuild": {
+      "papers": 772,
+      "memberships": 861,
+      "topics": 21,
+      "warnings": 0
+    },
+    "preservedCatalogRecords": 768,
+    "oldMetadataExact": true,
+    "oldTrackedGuideDiffs": 0,
+    "citationGraphOldRecordsExact": true,
+    "methodFigures": [
+      {
+        "id": "paper-222fb4675b57b4",
+        "bytes": 141908,
+        "sha256": "34bd263b0c48ae43831e8fb7efd034817eb60da322c89bbad2b34c4b8c98f7aa",
+        "sourceFigureVisuallyInspected": true
+      },
+      {
+        "id": "paper-57eff68c5205c3",
+        "bytes": 81812,
+        "sha256": "713ef5f8174fdbad2772f5f89c9c7216e71722ae3b6a30462e4fd4629bf2a3ff",
+        "sourceFigureVisuallyInspected": true
+      },
+      {
+        "id": "paper-15d29c4a4e2196",
+        "bytes": 45376,
+        "sha256": "20f1db9654c9c71b9b4e4ec48659f7d7ff033bf3a403f8c417aca148ec0d7ba5",
+        "sourceFigureVisuallyInspected": true
+      },
+      {
+        "id": "paper-ebf9fa516eb13a",
+        "bytes": 104012,
+        "sha256": "b0a9e2ac5d480cb04197daa17b30cdbaa7c6db3590062c2ce12e9fddfa8c4d63",
+        "sourceFigureVisuallyInspected": true
+      }
+    ],
+    "browserQa": "pending deployed-image verification; local complete bilingual bodies inspected"
+  },
+  "validationRepair": {
+    "initialTestFailure": "Non-ISO publisher date 2024/06 copied into publicationDate.",
+    "repair": "Normalized verified publisher date to ISO 2024-06 / 2024-06-10.",
+    "status": "53 tests passed after ISO normalization"
+  }
+}

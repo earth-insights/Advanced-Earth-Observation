@@ -1,56 +1,54 @@
 {
   "updatedAt": "2026-12-07",
-  "batch": "conference-backfill-geographic-reasoning-and-multisensor-representations",
+  "batch": "conference-backfill-domain-region-cloud-and-ecology",
   "addedPaperIds": [
-    "arxiv-2306.05064",
-    "arxiv-2406.13948",
-    "arxiv-2407.11014",
-    "arxiv-2406.19065",
-    "arxiv-2507.11625",
-    "arxiv-2401.00434",
     "arxiv-2609.03391",
     "arxiv-2609.02187",
-    "arxiv-2609.01289"
+    "arxiv-2609.01289",
+    "paper-ebf9fa516eb13a",
+    "paper-222fb4675b57b4",
+    "paper-57eff68c5205c3",
+    "paper-15d29c4a4e2196"
   ],
   "papers": [
     {
+      "id": "paper-ebf9fa516eb13a",
+      "label": "Learn beyond dataset style",
+      "reason": {
+        "en": "Feature exchange and prediction metrics target unseen-domain recognition.",
+        "zh": "用 feature exchange 与 prediction metrics 改善未见域识别。"
+      }
+    },
+    {
+      "id": "paper-222fb4675b57b4",
+      "label": "Let context adapt the local rule",
+      "reason": {
+        "en": "Point-region co-learning addresses geographic heterogeneity.",
+        "zh": "point-region co-learning 表达地理异质性。"
+      }
+    },
+    {
+      "id": "paper-57eff68c5205c3",
+      "label": "Learn clouds from dynamics",
+      "reason": {
+        "en": "Space-time relationships supervise masks without training labels.",
+        "zh": "利用时空关系学习云掩膜，无需训练标签。"
+      }
+    },
+    {
+      "id": "paper-15d29c4a4e2196",
+      "label": "Fuse images with species priors",
+      "reason": {
+        "en": "Sentinel-2 context complements presence-only distribution models.",
+        "zh": "Sentinel-2 context 补充 presence-only 分布模型。"
+      }
+    },
+    {
       "id": "arxiv-2609.03391",
-      "label": "Align remote sensing across sensors",
+      "label": "Align multisensor imagery and language",
       "reason": {
-        "en": "OmniRSCLIP recomposes spatial and spectral bases for heterogeneous image-text alignment.",
-        "zh": "OmniRSCLIP 重组空间与光谱基，在异构传感器间进行图文对齐。"
-      }
-    },
-    {
-      "id": "arxiv-2609.02187",
-      "label": "Adapt VLMs through sensor views",
-      "reason": {
-        "en": "MVSA combines sensor-aware views, LoRA and evidence-consistency preference learning.",
-        "zh": "MVSA 结合传感器视图、LoRA 与证据一致性偏好学习。"
-      }
-    },
-    {
-      "id": "arxiv-2507.11625",
-      "label": "Read maps beyond familiar place names",
-      "reason": {
-        "en": "MapIQ tests multimodal map reading and sensitivity to visualization design.",
-        "zh": "MapIQ 评估多模态地图阅读及其对可视化设计的敏感性。"
-      }
-    },
-    {
-      "id": "arxiv-2406.13948",
-      "label": "Learn the spatial structure of cities",
-      "reason": {
-        "en": "CityInstruction and self-weighted fine-tuning improve urban spatial cognition.",
-        "zh": "CityInstruction 与 self-weighted fine-tuning 改善城市空间认知。"
-      }
-    },
-    {
-      "id": "arxiv-2306.05064",
-      "label": "Adapt a language model to geoscience",
-      "reason": {
-        "en": "K2 combines domain pretraining, instruction data and geoscience evaluation.",
-        "zh": "K2 结合领域预训练、instruction 数据与地学评估。"
+        "en": "Contrastive alignment explores shared representations across sensor types.",
+        "zh": "contrastive alignment 探索多传感器共享表示。"
       }
     }
   ]

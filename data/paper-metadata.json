@@ -24545,6 +24545,145 @@
       "alphaXivVerifiedAt": "2026-12-07",
       "conferenceTrack": "Preprint",
       "officialPublicationDate": "2026-09-01"
+    },
+    "paper-ebf9fa516eb13a": {
+      "title": "Style-Content Metric Learning for Multidomain Remote Sensing Object Recognition",
+      "year": 2023,
+      "venue": "AAAI",
+      "conferenceName": "AAAI",
+      "authors": [
+        "Wenda Zhao",
+        "Ruikai Yang",
+        "Yu Liu",
+        "You He"
+      ],
+      "published": "",
+      "publicationDate": "2023-06",
+      "doi": "10.1609/aaai.v37i3.25473",
+      "abstract": "Previous remote sensing recognition approaches predominantly perform well on the training-testing dataset. However, due to large style discrepancies not only among multidomain datasets but also within a single domain, they suffer from obvious performance degradation when applied to unseen domains. In this paper, we propose a style-content metric learning framework to address the generalizable remote sensing object recognition issue. Specifically, we firstly design an inter-class dispersion metric to encourage the model to make decision based on content rather than the style, which is achieved by dispersing predictions generated from the contents of both positive sample and negative sample and the style of input image. Secondly, we propose an intra-class compactness metric to force the model to be less style-biased by compacting classifier's predictions from the content of input image and the styles of positive sample and negative sample. Lastly, we design an intra-class interaction metric to improve model's recognition accuracy by pulling in classifier's predictions obtained from the input image and positive sample. Extensive experiments on four datasets show that our style-content metric learning achieves superior generalization performance against the state-of-the-art competitors. Code and model are available at: https://github.com/wdzhao123/TSCM.",
+      "abstractSource": "AAAI official proceedings abstract",
+      "metadataSource": "https://ojs.aaai.org/index.php/AAAI/article/view/25473",
+      "venueSource": "https://ojs.aaai.org/index.php/AAAI/article/view/25473",
+      "authorSource": "https://ojs.aaai.org/index.php/AAAI/article/view/25473",
+      "guideSource": "https://ojs.aaai.org/index.php/AAAI/article/view/25473",
+      "identityUrls": [
+        "https://ojs.aaai.org/index.php/AAAI/article/view/25473"
+      ],
+      "verifiedAt": "2026-12-07",
+      "conferenceTrack": "Computer Vision III",
+      "proceedingsVolume": "37(3)",
+      "officialPublicationDate": "2023-06-26",
+      "pages": "3624–3632",
+      "projectLinkProvenance": [
+        {
+          "url": "https://github.com/wdzhao123/TSCM",
+          "httpStatus": 200,
+          "checkedAt": "2026-12-07T01:24:30+00:00",
+          "label": "Code",
+          "source": "Verified official main article and earlier recorded project identity check.",
+          "titleOrPaperMention": true
+        }
+      ]
+    },
+    "paper-222fb4675b57b4": {
+      "title": "Point-to-Region Co-learning for Poverty Mapping at High Resolution Using Satellite Imagery",
+      "year": 2023,
+      "venue": "AAAI",
+      "conferenceName": "AAAI",
+      "authors": [
+        "Zhili Li",
+        "Yiqun Xie",
+        "Xiaowei Jia",
+        "Kara Stuart",
+        "Caroline Delaire",
+        "Sergii Skakun"
+      ],
+      "published": "",
+      "publicationDate": "2023-06",
+      "doi": "10.1609/aaai.v37i12.26675",
+      "abstract": "Despite improvements in safe water and sanitation services in low-income countries, a substantial proportion of the population in Africa still does not have access to these essential services. Up-to-date fine-scale maps of low-income settlements are urgently needed by authorities to improve service provision. We aim to develop a cost-effective solution to generate fine-scale maps of these vulnerable populations using multi-source public information. The problem is challenging as ground-truth maps are available at only a limited number of cities, and the patterns are heterogeneous across cities. Recent attempts tackling the spatial heterogeneity issue focus on scenarios where true labels partially exist for each input region, which are unavailable for the present problem. We propose a dynamic point-to-region co-learning framework to learn heterogeneity patterns that cannot be reflected by point-level information and generalize deep learners to new areas with no labels. We also propose an attention-based correction layer to remove spurious signatures, and a region-gate to capture both region-invariant and variant patterns. Experiment results on real-world fine-scale data in three cities of Kenya show that the proposed approach can largely improve model performance on various base network architectures.",
+      "abstractSource": "AAAI official proceedings abstract",
+      "metadataSource": "https://ojs.aaai.org/index.php/AAAI/article/view/26675",
+      "venueSource": "https://ojs.aaai.org/index.php/AAAI/article/view/26675",
+      "authorSource": "https://ojs.aaai.org/index.php/AAAI/article/view/26675",
+      "guideSource": "https://ojs.aaai.org/index.php/AAAI/article/view/26675",
+      "identityUrls": [
+        "https://ojs.aaai.org/index.php/AAAI/article/view/26675"
+      ],
+      "verifiedAt": "2026-12-07",
+      "conferenceTrack": "AI for Social Impact",
+      "proceedingsVolume": "37(12)",
+      "officialPublicationDate": "2023-06-26",
+      "pages": "14321–14328"
+    },
+    "paper-57eff68c5205c3": {
+      "title": "Auto-CM: Unsupervised Deep Learning for Satellite Imagery Composition and Cloud Masking Using Spatio-Temporal Dynamics",
+      "year": 2023,
+      "venue": "AAAI",
+      "conferenceName": "AAAI",
+      "authors": [
+        "Yiqun Xie",
+        "Zhili Li",
+        "Han Bao",
+        "Xiaowei Jia",
+        "Dongkuan Xu",
+        "Xun Zhou",
+        "Sergii Skakun"
+      ],
+      "published": "",
+      "publicationDate": "2023-06",
+      "doi": "10.1609/aaai.v37i12.26704",
+      "abstract": "Cloud masking is both a fundamental and a critical task in the vast majority of Earth observation problems across social sectors, including agriculture, energy, water, etc. The sheer volume of satellite imagery to be processed has fast-climbed to a scale (e.g., >10 PBs/year) that is prohibitive for manual processing. Meanwhile, generating reliable cloud masks and image composite is increasingly challenging due to the continued distribution-shifts in the imagery collected by existing sensors and the ever-growing variety of sensors and platforms. Moreover, labeled samples are scarce and geographically limited compared to the needs in real large-scale applications. In related work, traditional remote sensing methods are often physics-based and rely on special spectral signatures from multi- or hyper-spectral bands, which are often not available in data collected by many -- and especially more recent -- high-resolution platforms. Machine learning and deep learning based methods, on the other hand, often require large volumes of up-to-date training data to be reliable and generalizable over space. We propose an autonomous image composition and masking (Auto-CM) framework to learn to solve the fundamental tasks in a label-free manner, by leveraging different dynamics of events in both geographic domains and time-series. Our experiments show that Auto-CM outperforms existing methods on a wide-range of data with different satellite platforms, geographic regions and bands.",
+      "abstractSource": "AAAI official proceedings abstract",
+      "metadataSource": "https://ojs.aaai.org/index.php/AAAI/article/view/26704",
+      "venueSource": "https://ojs.aaai.org/index.php/AAAI/article/view/26704",
+      "authorSource": "https://ojs.aaai.org/index.php/AAAI/article/view/26704",
+      "guideSource": "https://ojs.aaai.org/index.php/AAAI/article/view/26704",
+      "identityUrls": [
+        "https://ojs.aaai.org/index.php/AAAI/article/view/26704"
+      ],
+      "verifiedAt": "2026-12-07",
+      "conferenceTrack": "AI for Social Impact",
+      "proceedingsVolume": "37(12)",
+      "officialPublicationDate": "2023-06-26",
+      "pages": "14575–14583"
+    },
+    "paper-15d29c4a4e2196": {
+      "title": "Sat-SINR: High-Resolution Species Distribution Models Through Satellite Imagery",
+      "year": 2024,
+      "venue": "ISPRS Annals",
+      "conferenceName": "ISPRS Annals",
+      "authors": [
+        "Johannes Dollinger",
+        "Philipp Brun",
+        "Vivien Sainte Fare Garnot",
+        "Jan Dirk Wegner"
+      ],
+      "published": "",
+      "publicationDate": "2024-06",
+      "doi": "10.5194/isprs-annals-X-2-2024-41-2024",
+      "abstract": "We propose a deep learning approach for high-resolution species distribution modelling (SDM) at large scale combining point-wise, crowd-sourced species observation data and environmental data with Sentinel-2 satellite imagery. What makes this task challenging is the great variety of controlling factors for species distribution, such as habitat conditions, human intervention, competition, disturbances, and evolutionary history. Experts either incorporate these factors into complex mechanistic models based on presence-absence data collected in field campaigns or train machine learning models to learn the relationship between environmental data and presence-only species occurrence. We extend the latter approach here and learn deep SDMs end-to-end based on point-wise, crowd-sourced presence-only data in combination with satellite imagery. Our method, dubbed Sat-SINR, jointly models the spatial distributions of 5.6k plant species across Europe and increases the spatial resolution by a factor of 100 compared to the current state of the art. We exhaustively test and ablate multiple variations of combining geo-referenced point data with satellite imagery and show that our deep learning-based SDM method consistently shows an improvement of up to 3 percentage points across three metrics. We make all code publicly available at https://github.com/ecovision-uzh/sat-sinr .",
+      "abstractSource": "ISPRS Annals official proceedings abstract",
+      "metadataSource": "https://doi.org/10.5194/isprs-annals-x-2-2024-41-2024",
+      "venueSource": "https://doi.org/10.5194/isprs-annals-x-2-2024-41-2024",
+      "authorSource": "https://doi.org/10.5194/isprs-annals-x-2-2024-41-2024",
+      "guideSource": "https://doi.org/10.5194/isprs-annals-x-2-2024-41-2024",
+      "identityUrls": [
+        "https://doi.org/10.5194/isprs-annals-x-2-2024-41-2024"
+      ],
+      "verifiedAt": "2026-12-07",
+      "conferenceTrack": "ISPRS TC II Mid-term Symposium",
+      "officialPublicationDate": "2024-06-10",
+      "projectLinkProvenance": [
+        {
+          "url": "https://github.com/ecovision-uzh/sat-sinr",
+          "httpStatus": 200,
+          "checkedAt": "2026-12-07T01:24:30+00:00",
+          "label": "Code",
+          "source": "Verified official main article and earlier recorded project identity check.",
+          "titleOrPaperMention": true
+        }
+      ]
     }
   }
 }

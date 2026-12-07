@@ -15922,6 +15922,16 @@
           "checkedAt": "2026-12-06T22:17:17+00:00",
           "edge": "pair-98e49d2dfeafc84a0f7eee4f",
           "basis": "Explicit bibliography title; not a related-paper recommendation."
+        },
+        {
+          "source": "Official main PDF bibliography",
+          "seed": "candidate-15d29c4a4e219653",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://isprs-annals.copernicus.org/articles/X-2-2024/41/2024/isprs-annals-X-2-2024-41-2024.pdf#page=8",
+          "checkedAt": "2026-12-07T01:24:30+00:00",
+          "edge": "pair-b4bcbcaf3e0c6f745edbeada",
+          "basis": "Actual selected bibliography entry; separate identity/relevance review required."
         }
       ],
       "keywordGroups": [
@@ -32672,6 +32682,16 @@
           "checkedAt": "2026-12-06T22:17:17+00:00",
           "edge": "pair-3ea99901080a36c56fb5e761",
           "basis": "Explicit bibliography title; not a related-paper recommendation."
+        },
+        {
+          "source": "Official main PDF bibliography",
+          "seed": "candidate-15d29c4a4e219653",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://isprs-annals.copernicus.org/articles/X-2-2024/41/2024/isprs-annals-X-2-2024-41-2024.pdf#page=8",
+          "checkedAt": "2026-12-07T01:24:30+00:00",
+          "edge": "pair-6362395368ea6301a05a1219",
+          "basis": "Actual selected bibliography entry; separate identity/relevance review required."
         }
       ],
       "keywordGroups": [
@@ -89191,7 +89211,7 @@
       "url": "https://doi.org/10.5194/isprs-annals-x-2-2024-41-2024",
       "year": 2024,
       "venue": "unverified",
-      "status": "needs-abstract-review",
+      "status": "published",
       "existingPaperId": null,
       "discoveredAt": "2026-12-06T16:53:11+00:00",
       "discoveries": [
@@ -89208,7 +89228,25 @@
       "keywordGroups": [
         "earth-observation"
       ],
-      "openalexId": "https://openalex.org/W4399505510"
+      "openalexId": "https://openalex.org/W4399505510",
+      "paperId": "paper-15d29c4a4e2196",
+      "review": {
+        "checkedAt": "2026-12-07T01:25:13+00:00",
+        "decision": "include",
+        "reason": "Satellite image fusion complements presence-only spatial implicit representations for species distribution modeling.",
+        "sources": [
+          "https://doi.org/10.5194/isprs-annals-x-2-2024-41-2024",
+          "https://isprs-annals.copernicus.org/articles/X-2-2024/41/2024/isprs-annals-X-2-2024-41-2024.pdf"
+        ],
+        "basis": "Official full main-paper text, method figure, experimental tables and selected explicit bibliography references reviewed; independently attributed bilingual long-form guide.",
+        "memberships": [
+          {
+            "file": "earth_systems.md",
+            "section": "Biodiversity and Species Distribution Modeling"
+          }
+        ],
+        "paperSha256": "3736d9635e6422e91357d39f6c819c79636b230431c8f6b68ab5a8c6bc20fc69"
+      }
     },
     "candidate-21341b0cb1f0f30d": {
       "title": "Learning Tri-modal Embeddings for Zero-Shot Soundscape Mapping",
@@ -95097,7 +95135,7 @@
       "url": "https://ojs.aaai.org/index.php/AAAI/article/view/25473",
       "venue": "AAAI",
       "year": 2023,
-      "status": "needs-abstract-review",
+      "status": "published",
       "existingPaperId": null,
       "discoveredAt": "2026-12-06T17:54:14.911Z",
       "discoveries": [
@@ -95112,7 +95150,25 @@
       "keywordGroups": [
         "earth-observation"
       ],
-      "track": "AAAI Technical Track on Computer Vision III"
+      "track": "AAAI Technical Track on Computer Vision III",
+      "paperId": "paper-ebf9fa516eb13a",
+      "review": {
+        "checkedAt": "2026-12-07T01:25:13+00:00",
+        "decision": "include",
+        "reason": "Style-content feature exchange and prediction metrics improve single-source cross-dataset object recognition.",
+        "sources": [
+          "https://ojs.aaai.org/index.php/AAAI/article/view/25473",
+          "https://ojs.aaai.org/index.php/AAAI/article/download/25473/25245"
+        ],
+        "basis": "Official full main-paper text, method figure, experimental tables and selected explicit bibliography references reviewed; independently attributed bilingual long-form guide.",
+        "memberships": [
+          {
+            "file": "classification.md",
+            "section": "Domain Generalization and Style-Robust Recognition"
+          }
+        ],
+        "paperSha256": "7d7f14bed1f93614daa945821a4a993bbd76ec58dbb4306852d527c670bcc5bd"
+      }
     },
     "candidate-188c14c06c39fbeb": {
       "title": "Spatio-Temporal Neural Structural Causal Models for Bike Flow Prediction",
@@ -95419,7 +95475,7 @@
       "url": "https://ojs.aaai.org/index.php/AAAI/article/view/26675",
       "venue": "AAAI",
       "year": 2023,
-      "status": "needs-abstract-review",
+      "status": "published",
       "existingPaperId": null,
       "discoveredAt": "2026-12-06T17:55:03.091Z",
       "discoveries": [
@@ -95445,7 +95501,25 @@
         "earth-observation",
         "maps-and-cities"
       ],
-      "trackReview": "Multiple sections in official issue; individual article section must be verified before inclusion."
+      "trackReview": "Multiple sections in official issue; individual article section must be verified before inclusion.",
+      "paperId": "paper-222fb4675b57b4",
+      "review": {
+        "checkedAt": "2026-12-07T01:25:13+00:00",
+        "decision": "include",
+        "reason": "Joint point-region learning, attention correction and region gates model geographic heterogeneity without target-city labels.",
+        "sources": [
+          "https://ojs.aaai.org/index.php/AAAI/article/view/26675",
+          "https://ojs.aaai.org/index.php/AAAI/article/download/26675/26447"
+        ],
+        "basis": "Official full main-paper text, method figure, experimental tables and selected explicit bibliography references reviewed; independently attributed bilingual long-form guide.",
+        "memberships": [
+          {
+            "file": "earth_systems.md",
+            "section": "Spatiotemporal Socioeconomic Inference"
+          }
+        ],
+        "paperSha256": "8b534e4577994e03abcdb58e4fed3f3cf48b6a58f992e7fb5b60b979d9046135"
+      }
     },
     "candidate-14396be05a345278": {
       "title": "Weather2vec: Representation Learning for Causal Inference with Non-local Confounding in Air Pollution and Climate Studies",
@@ -95500,7 +95574,7 @@
       "url": "https://ojs.aaai.org/index.php/AAAI/article/view/26704",
       "venue": "AAAI",
       "year": 2023,
-      "status": "needs-abstract-review",
+      "status": "published",
       "existingPaperId": null,
       "discoveredAt": "2026-12-06T17:55:03.091Z",
       "discoveries": [
@@ -95526,7 +95600,25 @@
         "earth-observation",
         "maps-and-cities"
       ],
-      "trackReview": "Multiple sections in official issue; individual article section must be verified before inclusion."
+      "trackReview": "Multiple sections in official issue; individual article section must be verified before inclusion.",
+      "paperId": "paper-57eff68c5205c3",
+      "review": {
+        "checkedAt": "2026-12-07T01:25:13+00:00",
+        "decision": "include",
+        "reason": "Spatiotemporal dynamics provide label-free cloud-mask supervision and optional unlabeled regional adaptation.",
+        "sources": [
+          "https://ojs.aaai.org/index.php/AAAI/article/view/26704",
+          "https://ojs.aaai.org/index.php/AAAI/article/download/26704/26476"
+        ],
+        "basis": "Official full main-paper text, method figure, experimental tables and selected explicit bibliography references reviewed; independently attributed bilingual long-form guide.",
+        "memberships": [
+          {
+            "file": "low_level.md",
+            "section": "Cloud Removal"
+          }
+        ],
+        "paperSha256": "c667edf9ab87e88275c0afa08be18352b0225c0da83f13af616ab2c9fb69e1ff"
+      }
     },
     "candidate-64cc34e96eb32da7": {
       "title": "OpenMapFlow: A Library for Rapid Map Creation with Machine Learning and Remote Sensing Data",
@@ -115083,7 +115175,79 @@
         }
       ],
       "discoveredAt": "2026-12-07T01:06:14+00:00"
+    },
+    "candidate-40fc149e74236664": {
+      "title": "Diversity Consistency Learning for Remote-Sensing Object Recognition With Limited Labels",
+      "url": "https://ojs.aaai.org/index.php/AAAI/article/download/25473/25245#page=9",
+      "venue": "Reference citation; venue unverified",
+      "year": 2022,
+      "status": "needs-abstract-review",
+      "existingPaperId": null,
+      "discoveredAt": "2026-12-07T01:24:30+00:00",
+      "discoveries": [
+        {
+          "source": "Official main PDF bibliography",
+          "seed": "candidate-ebf9fa516eb13aac",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://ojs.aaai.org/index.php/AAAI/article/download/25473/25245#page=9",
+          "checkedAt": "2026-12-07T01:24:30+00:00",
+          "edge": "pair-4290ab0153e60531ae42d3c5",
+          "basis": "Actual selected bibliography entry; separate identity/relevance review required."
+        }
+      ],
+      "keywordGroups": [
+        "earth-observation"
+      ]
+    },
+    "candidate-ec7a938777467b76": {
+      "title": "Fourier Disentangled Space-Time Attention for Aerial Video Recognition",
+      "url": "https://ojs.aaai.org/index.php/AAAI/article/download/26704/26476#page=8",
+      "venue": "Reference citation; venue unverified",
+      "year": 2022,
+      "status": "needs-abstract-review",
+      "existingPaperId": null,
+      "discoveredAt": "2026-12-07T01:24:30+00:00",
+      "discoveries": [
+        {
+          "source": "Official main PDF bibliography",
+          "seed": "candidate-57eff68c5205c315",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://ojs.aaai.org/index.php/AAAI/article/download/26704/26476#page=8",
+          "checkedAt": "2026-12-07T01:24:30+00:00",
+          "edge": "pair-bceec322d9b10363838f7bf4",
+          "basis": "Actual selected bibliography entry; separate identity/relevance review required."
+        }
+      ],
+      "keywordGroups": [
+        "earth-observation"
+      ]
+    },
+    "candidate-cf9766f96b82c847": {
+      "title": "SatBird: Bird Species Distribution Modeling with Remote Sensing and Citizen Science Data",
+      "url": "https://arxiv.org/abs/2311.00936",
+      "venue": "Reference citation; venue unverified",
+      "year": 2023,
+      "status": "already-in-library",
+      "existingPaperId": "arxiv-2311.00936",
+      "discoveredAt": "2026-12-07T01:24:30+00:00",
+      "discoveries": [
+        {
+          "source": "Official main PDF bibliography",
+          "seed": "candidate-15d29c4a4e219653",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://isprs-annals.copernicus.org/articles/X-2-2024/41/2024/isprs-annals-X-2-2024-41-2024.pdf#page=8",
+          "checkedAt": "2026-12-07T01:24:30+00:00",
+          "edge": "pair-794b052e3673fe38ceb69c86",
+          "basis": "Actual selected bibliography entry; separate identity/relevance review required."
+        }
+      ],
+      "keywordGroups": [
+        "earth-observation"
+      ]
     }
   },
-  "updatedAt": "2026-12-07T01:07:52+00:00"
+  "updatedAt": "2026-12-07T01:25:13+00:00"
 }

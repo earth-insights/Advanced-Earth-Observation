@@ -1,0 +1,340 @@
+{
+  "checkedAt": "2026-12-07T01:25:13+00:00",
+  "papers": {
+    "candidate-222fb4675b57b4f0": {
+      "paperId": "paper-222fb4675b57b4",
+      "title": "Point-to-Region Co-learning for Poverty Mapping at High Resolution Using Satellite Imagery",
+      "officialUrl": "https://ojs.aaai.org/index.php/AAAI/article/view/26675",
+      "officialPdf": "https://ojs.aaai.org/index.php/AAAI/article/download/26675/26447",
+      "focusedIdentityLookup": {
+        "exactTitleQuery": "https://export.arxiv.org/api/query?search_query=ti%3A%22Point-to-Region+Co-learning+for+Poverty+Mapping+at+High+Resolution+Using+Satellite+Imagery%22&max_results=5",
+        "checkedAt": "2026-12-07T00:27:54+00:00",
+        "exactTitleMatches": [],
+        "alphaXivGuiSearch": "https://www.alphaxiv.org/?q=Point%20to%20Region%20poverty",
+        "decision": "No corresponding identity found across official proceedings, exact-title arXiv search and normal alphaXiv GUI method/title search."
+      },
+      "alphaXivGuiSearch": {
+        "candidate": "candidate-222fb4675b57b4f0",
+        "title": "Point-to-Region Co-learning for Poverty Mapping at High Resolution Using Satellite Imagery",
+        "checkedAt": "2026-12-07T01:12:32+00:00",
+        "decision": "independent-guide-permitted-after-primary-fulltext-review",
+        "evidence": {
+          "exactTitleArxiv": {
+            "queryUrl": "https://export.arxiv.org/api/query?search_query=ti%3A%22Point-to-Region+Co-learning+for+Poverty+Mapping+at+High+Resolution+Using+Satellite+Imagery%22&max_results=5",
+            "checkedAt": "2026-12-07T00:27:54+00:00",
+            "httpStatus": 200,
+            "responseSha256": "716df72acbe2209d83b573239cd7e8bb281e1c145e98c85ec117d6bb4cadebf2",
+            "results": []
+          },
+          "focusedNameAuthorArxiv": {
+            "query": "ti:\"Point-to-Region\" AND au:Li",
+            "url": "https://export.arxiv.org/api/query?search_query=ti%3A%22Point-to-Region%22+AND+au%3ALi&max_results=12",
+            "status": 200,
+            "checkedAt": "2026-12-07T00:44:07+00:00",
+            "results": [
+              {
+                "title": "Scalable First-Order Interior Point Trust Region Algorithms for Linearly Constrained Optimization",
+                "id": "http://arxiv.org/abs/2604.24488v1",
+                "authors": [
+                  "Yuexin Su",
+                  "Chenyi Zhang",
+                  "Peiyuan Huang",
+                  "Tongyang Li",
+                  "Yinyu Ye"
+                ],
+                "published": "2026-04-27T13:55:49Z",
+                "abstract": "Computing approximate Karush--Kuhn--Tucker (KKT) points for constrained nonconvex programs is a fundamental problem in mathematical programming. Interior-point trust-region (IPTR) methods are particularly attractive for such problems because they maintain strictly feasible iterates throughout the iterative process and converge to a first-order and second-order KKT solution. Their scalability, however, is limited by the repeated computation of trust-region search directions. In this paper, we propose an approximate first-order IPTR framework that addresses this bottleneck by replacing exact trust-region subproblem solves with an approximate projector maintained through low-rank updates. The resulting method preserves feasibility and the global convergence guarantees of standard IPTR schemes while substantially reducing the per-iteration cost. We further extend the framework to obtain approximate second-order KKT points using only first-order information by integrating a gradient-based negative-curvature routine, thus avoiding explicit Hessian computations. We conduct numerical experiments to demonstrate the scalability of our approximate first-order IPTR framework in large-scale settings, where it achieves up to a $2.48\\times$ speedup over the existing first-order IPTR algorithm.",
+                "doi": ""
+              }
+            ]
+          },
+          "normalAlphaXivSearch": {
+            "method": "Ordinary alphaXiv search UI reviewed during batches28/29",
+            "queries": "Point to Region poverty",
+            "matchingPaperResult": false,
+            "note": "Assistant answers and unrelated wireless SINR papers are not a matching alphaXiv paper identity."
+          },
+          "primarySource": "https://ojs.aaai.org/index.php/AAAI/article/view/26675",
+          "projectLinks": []
+        },
+        "scope": "No matching identity found in these cross-checks; this is not proof of global absence. Independent guides must cite and closely review the official main paper.",
+        "exactAlphaXivIdentityFound": false,
+        "alphaXivSearchUrl": "https://www.alphaxiv.org/?q=Point%20to%20Region%20poverty"
+      },
+      "checkedAt": "2026-12-07T01:25:12+00:00",
+      "paperSha256": "8b534e4577994e03abcdb58e4fed3f3cf48b6a58f992e7fb5b60b979d9046135",
+      "readPages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "scope": "Official main text, method figure, experimental setup and numerical tables reviewed.",
+      "figureVisuallyInspected": true,
+      "independentGuideReason": "Official article, exact/focused arXiv queries and ordinary alphaXiv UI cross-checked without a matching paper identity.",
+      "numericCautions": [
+        "City and subregion populations differ.",
+        "Aggregate rows are not independent replications."
+      ],
+      "temporaryFilesToDeleteAfterValidation": [
+        "C:\\Users\\liky1\\Documents\\Codex\\2026-12-06\\new-chat\\work\\conference-expansion-staging\\thirtieth-unmatched-fulltext\\candidate-222fb4675b57b4f0\\PDFs\\Point-to-Region_Co-learning_for_Poverty_Mapping_at_High_Resolution_Using_Satellite_Imagery.pdf",
+        "C:\\Users\\liky1\\Documents\\Codex\\2026-12-06\\new-chat\\work\\conference-expansion-staging\\thirtieth-unmatched-fulltext\\candidate-222fb4675b57b4f0\\main.txt",
+        "C:\\Users\\liky1\\Documents\\Codex\\2026-12-06\\new-chat\\work\\conference-expansion-staging\\thirtieth-unmatched-fulltext\\candidate-222fb4675b57b4f0\\method.webp",
+        "C:\\Users\\liky1\\Documents\\Codex\\2026-12-06\\new-chat\\work\\conference-expansion-staging\\thirtieth-unmatched-fulltext\\candidate-222fb4675b57b4f0\\preview-3.png",
+        "C:\\Users\\liky1\\Documents\\Codex\\2026-12-06\\new-chat\\work\\conference-expansion-staging\\thirtieth-unmatched-fulltext\\candidate-222fb4675b57b4f0\\preview-4.png",
+        "C:\\Users\\liky1\\Documents\\Codex\\2026-12-06\\new-chat\\work\\conference-expansion-staging\\thirtieth-unmatched-fulltext\\candidate-222fb4675b57b4f0\\preview-5.png",
+        "C:\\Users\\liky1\\Documents\\Codex\\2026-12-06\\new-chat\\work\\conference-expansion-staging\\thirtieth-unmatched-fulltext\\candidate-222fb4675b57b4f0\\preview-6.png"
+      ]
+    },
+    "candidate-57eff68c5205c315": {
+      "paperId": "paper-57eff68c5205c3",
+      "title": "Auto-CM: Unsupervised Deep Learning for Satellite Imagery Composition and Cloud Masking Using Spatio-Temporal Dynamics",
+      "officialUrl": "https://ojs.aaai.org/index.php/AAAI/article/view/26704",
+      "officialPdf": "https://ojs.aaai.org/index.php/AAAI/article/download/26704/26476",
+      "focusedIdentityLookup": {
+        "exactTitleQuery": "https://export.arxiv.org/api/query?search_query=ti%3A%22Auto-CM%3A+Unsupervised+Deep+Learning+for+Satellite+Imagery+Composition+and+Cloud+Masking+Using+Spatio-Temporal+Dynamics%22&max_results=5",
+        "checkedAt": "2026-12-07T00:27:59+00:00",
+        "exactTitleMatches": [],
+        "alphaXivGuiSearch": "https://www.alphaxiv.org/?q=Auto%20CM%20satellite",
+        "decision": "No corresponding identity found across official proceedings, exact-title arXiv search and normal alphaXiv GUI method/title search."
+      },
+      "alphaXivGuiSearch": {
+        "candidate": "candidate-57eff68c5205c315",
+        "title": "Auto-CM: Unsupervised Deep Learning for Satellite Imagery Composition and Cloud Masking Using Spatio-Temporal Dynamics",
+        "checkedAt": "2026-12-07T01:12:32+00:00",
+        "decision": "independent-guide-permitted-after-primary-fulltext-review",
+        "evidence": {
+          "exactTitleArxiv": {
+            "queryUrl": "https://export.arxiv.org/api/query?search_query=ti%3A%22Auto-CM%3A+Unsupervised+Deep+Learning+for+Satellite+Imagery+Composition+and+Cloud+Masking+Using+Spatio-Temporal+Dynamics%22&max_results=5",
+            "checkedAt": "2026-12-07T00:27:59+00:00",
+            "httpStatus": 200,
+            "responseSha256": "7cadb2c06dfeac0cb1e34163cec5e98a599d0104663b25f3059276d7e5163ee2",
+            "results": []
+          },
+          "focusedNameAuthorArxiv": {
+            "query": "all:\"Auto-CM\" AND au:Xie",
+            "url": "https://export.arxiv.org/api/query?search_query=all%3A%22Auto-CM%22+AND+au%3AXie&max_results=12",
+            "status": 200,
+            "checkedAt": "2026-12-07T00:44:12+00:00",
+            "results": []
+          },
+          "normalAlphaXivSearch": {
+            "method": "Ordinary alphaXiv search UI reviewed during batches28/29",
+            "queries": "Auto CM satellite",
+            "matchingPaperResult": false,
+            "note": "Assistant answers and unrelated wireless SINR papers are not a matching alphaXiv paper identity."
+          },
+          "primarySource": "https://ojs.aaai.org/index.php/AAAI/article/view/26704",
+          "projectLinks": []
+        },
+        "scope": "No matching identity found in these cross-checks; this is not proof of global absence. Independent guides must cite and closely review the official main paper.",
+        "exactAlphaXivIdentityFound": false,
+        "alphaXivSearchUrl": "https://www.alphaxiv.org/?q=Auto%20CM%20satellite"
+      },
+      "checkedAt": "2026-12-07T01:25:12+00:00",
+      "paperSha256": "c667edf9ab87e88275c0afa08be18352b0225c0da83f13af616ab2c9fb69e1ff",
+      "readPages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "scope": "Official main text, method figure, experimental setup and numerical tables reviewed.",
+      "figureVisuallyInspected": true,
+      "independentGuideReason": "Official article, exact/focused arXiv queries and ordinary alphaXiv UI cross-checked without a matching paper identity.",
+      "numericCautions": [
+        "Adaptation differs from direct full-target training.",
+        "Parenthesized supervised scores use target labels.",
+        "Composite evaluation is qualitative."
+      ],
+      "temporaryFilesToDeleteAfterValidation": [
+        "C:\\Users\\liky1\\Documents\\Codex\\2026-12-06\\new-chat\\work\\conference-expansion-staging\\thirtieth-unmatched-fulltext\\candidate-57eff68c5205c315\\main.pdf",
+        "C:\\Users\\liky1\\Documents\\Codex\\2026-12-06\\new-chat\\work\\conference-expansion-staging\\thirtieth-unmatched-fulltext\\candidate-57eff68c5205c315\\main.txt",
+        "C:\\Users\\liky1\\Documents\\Codex\\2026-12-06\\new-chat\\work\\conference-expansion-staging\\thirtieth-unmatched-fulltext\\candidate-57eff68c5205c315\\method.webp",
+        "C:\\Users\\liky1\\Documents\\Codex\\2026-12-06\\new-chat\\work\\conference-expansion-staging\\thirtieth-unmatched-fulltext\\candidate-57eff68c5205c315\\preview-3.png",
+        "C:\\Users\\liky1\\Documents\\Codex\\2026-12-06\\new-chat\\work\\conference-expansion-staging\\thirtieth-unmatched-fulltext\\candidate-57eff68c5205c315\\preview-4.png",
+        "C:\\Users\\liky1\\Documents\\Codex\\2026-12-06\\new-chat\\work\\conference-expansion-staging\\thirtieth-unmatched-fulltext\\candidate-57eff68c5205c315\\preview-5.png",
+        "C:\\Users\\liky1\\Documents\\Codex\\2026-12-06\\new-chat\\work\\conference-expansion-staging\\thirtieth-unmatched-fulltext\\candidate-57eff68c5205c315\\preview-6.png"
+      ]
+    },
+    "candidate-15d29c4a4e219653": {
+      "paperId": "paper-15d29c4a4e2196",
+      "title": "Sat-SINR: High-Resolution Species Distribution Models Through Satellite Imagery",
+      "officialUrl": "https://doi.org/10.5194/isprs-annals-x-2-2024-41-2024",
+      "officialPdf": "https://isprs-annals.copernicus.org/articles/X-2-2024/41/2024/isprs-annals-X-2-2024-41-2024.pdf",
+      "focusedIdentityLookup": {
+        "exactTitleQuery": "https://export.arxiv.org/api/query?search_query=ti%3A%22Sat-SINR%3A+High-Resolution+Species+Distribution+Models+Through+Satellite+Imagery%22&max_results=5",
+        "checkedAt": "2026-12-07T00:28:07+00:00",
+        "exactTitleMatches": [],
+        "alphaXivGuiSearch": "https://www.alphaxiv.org/?q=Sat%20SINR",
+        "decision": "No corresponding identity found across official proceedings, exact-title arXiv search and normal alphaXiv GUI method/title search."
+      },
+      "alphaXivGuiSearch": {
+        "candidate": "candidate-15d29c4a4e219653",
+        "title": "Sat-SINR: High-Resolution Species Distribution Models Through Satellite Imagery",
+        "checkedAt": "2026-12-07T01:12:32+00:00",
+        "decision": "independent-guide-permitted-after-primary-fulltext-review",
+        "evidence": {
+          "exactTitleArxiv": {
+            "queryUrl": "https://export.arxiv.org/api/query?search_query=ti%3A%22Sat-SINR%3A+High-Resolution+Species+Distribution+Models+Through+Satellite+Imagery%22&max_results=5",
+            "checkedAt": "2026-12-07T00:28:07+00:00",
+            "httpStatus": 200,
+            "responseSha256": "2de13507149e1e6c0f8310a7a4f76b3b10cf320d26e3abc55c45210e2e68a60c",
+            "results": []
+          },
+          "focusedNameAuthorArxiv": {
+            "query": "all:\"Sat-SINR\" AND au:Dollinger",
+            "url": "https://export.arxiv.org/api/query?search_query=all%3A%22Sat-SINR%22+AND+au%3ADollinger&max_results=12",
+            "status": 200,
+            "checkedAt": "2026-12-07T00:44:17+00:00",
+            "results": []
+          },
+          "normalAlphaXivSearch": {
+            "method": "Ordinary alphaXiv search UI reviewed during batches28/29",
+            "queries": "Sat SINR",
+            "matchingPaperResult": false,
+            "note": "Assistant answers and unrelated wireless SINR papers are not a matching alphaXiv paper identity."
+          },
+          "primarySource": "https://doi.org/10.5194/isprs-annals-x-2-2024-41-2024",
+          "projectLinks": [
+            "https://github.com/ecovision-uzh/sat-sinr"
+          ]
+        },
+        "scope": "No matching identity found in these cross-checks; this is not proof of global absence. Independent guides must cite and closely review the official main paper.",
+        "exactAlphaXivIdentityFound": false,
+        "alphaXivSearchUrl": "https://www.alphaxiv.org/?q=Sat%20SINR"
+      },
+      "checkedAt": "2026-12-07T01:25:12+00:00",
+      "paperSha256": "3736d9635e6422e91357d39f6c819c79636b230431c8f6b68ab5a8c6bc20fc69",
+      "readPages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "scope": "Official main text, method figure, experimental setup and numerical tables reviewed.",
+      "figureVisuallyInspected": true,
+      "independentGuideReason": "Official article, exact/focused arXiv queries and ordinary alphaXiv UI cross-checked without a matching paper identity.",
+      "numericCautions": [
+        "Input resolution is not ecological accuracy.",
+        "Run-count and metric descriptions are inconsistent in source.",
+        "Background sampling changes alongside modality."
+      ],
+      "temporaryFilesToDeleteAfterValidation": [
+        "C:\\Users\\liky1\\Documents\\Codex\\2026-12-06\\new-chat\\work\\conference-expansion-staging\\thirtieth-unmatched-fulltext\\candidate-15d29c4a4e219653\\PDFs\\Sat-SINR_High-Resolution_Species_Distribution_Models_Through_Satellite_Imagery.pdf",
+        "C:\\Users\\liky1\\Documents\\Codex\\2026-12-06\\new-chat\\work\\conference-expansion-staging\\thirtieth-unmatched-fulltext\\candidate-15d29c4a4e219653\\main.txt",
+        "C:\\Users\\liky1\\Documents\\Codex\\2026-12-06\\new-chat\\work\\conference-expansion-staging\\thirtieth-unmatched-fulltext\\candidate-15d29c4a4e219653\\method.webp",
+        "C:\\Users\\liky1\\Documents\\Codex\\2026-12-06\\new-chat\\work\\conference-expansion-staging\\thirtieth-unmatched-fulltext\\candidate-15d29c4a4e219653\\preview-3.png",
+        "C:\\Users\\liky1\\Documents\\Codex\\2026-12-06\\new-chat\\work\\conference-expansion-staging\\thirtieth-unmatched-fulltext\\candidate-15d29c4a4e219653\\preview-4.png",
+        "C:\\Users\\liky1\\Documents\\Codex\\2026-12-06\\new-chat\\work\\conference-expansion-staging\\thirtieth-unmatched-fulltext\\candidate-15d29c4a4e219653\\preview-5.png",
+        "C:\\Users\\liky1\\Documents\\Codex\\2026-12-06\\new-chat\\work\\conference-expansion-staging\\thirtieth-unmatched-fulltext\\candidate-15d29c4a4e219653\\preview-6.png"
+      ]
+    },
+    "candidate-ebf9fa516eb13aac": {
+      "paperId": "paper-ebf9fa516eb13a",
+      "title": "Style-Content Metric Learning for Multidomain Remote Sensing Object Recognition",
+      "officialUrl": "https://ojs.aaai.org/index.php/AAAI/article/view/25473",
+      "officialPdf": "https://ojs.aaai.org/index.php/AAAI/article/download/25473/25245",
+      "focusedIdentityLookup": {
+        "exactTitleQuery": "https://export.arxiv.org/api/query?search_query=ti%3A%22Style-Content+Metric+Learning+for+Multidomain+Remote+Sensing+Object+Recognition%22&max_results=5",
+        "checkedAt": "2026-12-07T00:27:49+00:00",
+        "exactTitleMatches": [],
+        "alphaXivGuiSearch": "https://www.alphaxiv.org/?q=Style%20Content%20remote%20sensing",
+        "decision": "No corresponding identity found across official proceedings, exact-title arXiv search and normal alphaXiv GUI method/title search."
+      },
+      "alphaXivGuiSearch": {
+        "candidate": "candidate-ebf9fa516eb13aac",
+        "title": "Style-Content Metric Learning for Multidomain Remote Sensing Object Recognition",
+        "checkedAt": "2026-12-07T01:12:32+00:00",
+        "decision": "independent-guide-permitted-after-primary-fulltext-review",
+        "evidence": {
+          "exactTitleArxiv": {
+            "queryUrl": "https://export.arxiv.org/api/query?search_query=ti%3A%22Style-Content+Metric+Learning+for+Multidomain+Remote+Sensing+Object+Recognition%22&max_results=5",
+            "checkedAt": "2026-12-07T00:27:49+00:00",
+            "httpStatus": 200,
+            "responseSha256": "9bcc6855dc812c17dd82ce776787c7496eae68d8d06b41986f5a7594a4f3efb0",
+            "results": []
+          },
+          "focusedNameAuthorArxiv": {
+            "query": "ti:\"Style-Content\" AND au:Zhao",
+            "url": "https://export.arxiv.org/api/query?search_query=ti%3A%22Style-Content%22+AND+au%3AZhao&max_results=12",
+            "status": 200,
+            "checkedAt": "2026-12-07T00:44:02+00:00",
+            "results": [
+              {
+                "title": "The Style-Content Duality of Attractiveness: Learning to Write Eye-Catching Headlines via Disentanglement",
+                "id": "http://arxiv.org/abs/2012.07419v1",
+                "authors": [
+                  "Mingzhe Li",
+                  "Xiuying Chen",
+                  "Min Yang",
+                  "Shen Gao",
+                  "Dongyan Zhao",
+                  "Rui Yan"
+                ],
+                "published": "2020-12-14T11:11:43Z",
+                "abstract": "Eye-catching headlines function as the first device to trigger more clicks, bringing reciprocal effect between producers and viewers. Producers can obtain more traffic and profits, and readers can have access to outstanding articles. When generating attractive headlines, it is important to not only capture the attractive content but also follow an eye-catching written style. In this paper, we propose a Disentanglement-based Attractive Headline Generator (DAHG) that generates headline which captures the attractive content following the attractive style. Concretely, we first devise a disentanglement module to divide the style and content of an attractive prototype headline into latent spaces, with two auxiliary constraints to ensure the two spaces are indeed disentangled. The latent content information is then used to further polish the document representation and help capture the salient part. Finally, the generator takes the polished document as input to generate headline under the guidance of the attractive style. Extensive experiments on the public Kuaibao dataset show that DAHG achieves state-of-the-art performance. Human evaluation also demonstrates that DAHG triggers 22% more clicks than existing models.",
+                "doi": ""
+              }
+            ]
+          },
+          "normalAlphaXivSearch": {
+            "method": "Ordinary alphaXiv search UI reviewed during batches28/29",
+            "queries": "Style Content remote sensing",
+            "matchingPaperResult": false,
+            "note": "Assistant answers and unrelated wireless SINR papers are not a matching alphaXiv paper identity."
+          },
+          "primarySource": "https://ojs.aaai.org/index.php/AAAI/article/view/25473",
+          "projectLinks": [
+            "https://github.com/wdzhao123/TSCM"
+          ]
+        },
+        "scope": "No matching identity found in these cross-checks; this is not proof of global absence. Independent guides must cite and closely review the official main paper.",
+        "exactAlphaXivIdentityFound": false,
+        "alphaXivSearchUrl": "https://www.alphaxiv.org/?q=Style%20Content%20remote%20sensing"
+      },
+      "checkedAt": "2026-12-07T01:25:13+00:00",
+      "paperSha256": "7d7f14bed1f93614daa945821a4a993bbd76ec58dbb4306852d527c670bcc5bd",
+      "readPages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "scope": "Official main text, method figure, experimental setup and numerical tables reviewed.",
+      "figureVisuallyInspected": true,
+      "independentGuideReason": "Official article, exact/focused arXiv queries and ordinary alphaXiv UI cross-checked without a matching paper identity.",
+      "numericCautions": [
+        "Cropped-object accuracy is not detection AP.",
+        "Table6 overall is retained as published."
+      ],
+      "temporaryFilesToDeleteAfterValidation": [
+        "C:\\Users\\liky1\\Documents\\Codex\\2026-12-06\\new-chat\\work\\conference-expansion-staging\\thirtieth-unmatched-fulltext\\candidate-ebf9fa516eb13aac\\PDFs\\Style-Content_Metric_Learning_for_Multidomain_Remote_Sensing_Object_Recognition.pdf",
+        "C:\\Users\\liky1\\Documents\\Codex\\2026-12-06\\new-chat\\work\\conference-expansion-staging\\thirtieth-unmatched-fulltext\\candidate-ebf9fa516eb13aac\\main.txt",
+        "C:\\Users\\liky1\\Documents\\Codex\\2026-12-06\\new-chat\\work\\conference-expansion-staging\\thirtieth-unmatched-fulltext\\candidate-ebf9fa516eb13aac\\method.webp",
+        "C:\\Users\\liky1\\Documents\\Codex\\2026-12-06\\new-chat\\work\\conference-expansion-staging\\thirtieth-unmatched-fulltext\\candidate-ebf9fa516eb13aac\\preview-3.png",
+        "C:\\Users\\liky1\\Documents\\Codex\\2026-12-06\\new-chat\\work\\conference-expansion-staging\\thirtieth-unmatched-fulltext\\candidate-ebf9fa516eb13aac\\preview-4.png",
+        "C:\\Users\\liky1\\Documents\\Codex\\2026-12-06\\new-chat\\work\\conference-expansion-staging\\thirtieth-unmatched-fulltext\\candidate-ebf9fa516eb13aac\\preview-5.png",
+        "C:\\Users\\liky1\\Documents\\Codex\\2026-12-06\\new-chat\\work\\conference-expansion-staging\\thirtieth-unmatched-fulltext\\candidate-ebf9fa516eb13aac\\preview-6.png"
+      ]
+    }
+  }
+}

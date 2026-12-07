@@ -121,11 +121,47 @@
       "allOldObservationsRetained": true
     },
     "parsedReferenceTitles": 121,
-    "bibliographyParserScope": "Verified document identity and actual bibliography anchors; quote, author-colon and multi-block layouts handled separately. Parsed reference title strings still require independent target identity/relevance review before inclusion. No claim of full-paper close reading."
+    "bibliographyParserScope": "Verified document identity and actual bibliography anchors; quote, author-colon and multi-block layouts handled separately. Parsed reference title strings still require independent target identity/relevance review before inclusion. No claim of full-paper close reading.",
+    "browserQa": {
+      "checkedAt": "2026-12-07T01:11:34+00:00",
+      "publicBothLanguages": true,
+      "viewport": 1280,
+      "scrollWidth": 1265,
+      "screenshotsInspected": true,
+      "figureNaturalWidths": {
+        "OmniRSCLIP": [
+          1651,
+          3423,
+          1624
+        ],
+        "MVSA": [
+          1635,
+          3351,
+          3380
+        ],
+        "AgenticUnmixing": [
+          2369,
+          2746
+        ]
+      },
+      "lazyImagesLoadedAfterNormalScrolling": true
+    }
   },
   "abstractDisplayFix": {
     "rawSourcePreserved": true,
     "scope": "Unwrap known TeX prose formatting commands at static and dynamic display only. Math and imported alphaXiv bodies remain untouched.",
     "tests": 53
+  },
+  "publicationVerification": {
+    "checkedAt": "2026-12-07T01:10:10.532971+00:00",
+    "sha": "e591e66677ddd184f0f35afa730f4f793ec6d08d",
+    "papers": 768,
+    "alphaXivGuides": 709,
+    "newGuidesVerified": 3,
+    "publicCatalogMatchesLocal": true,
+    "responseCacheFiles": 0,
+    "exactShaVerified": true,
+    "pagesRun": 47727131145,
+    "pagesConclusion": "success"
   }
 }

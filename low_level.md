@@ -25,6 +25,7 @@
 ## Cloud Removal
 
 - DiffCR: A Fast Conditional Diffusion Framework for Cloud Removal from Optical Satellite Images. arXiv'2023. [[Paper](https://www.alphaxiv.org/abs/2308.04417) | [Project](https://github.com/XavierJiezou/DiffCR)]
+- Auto-CM: Unsupervised Deep Learning for Satellite Imagery Composition and Cloud Masking Using Spatio-Temporal Dynamics. AAAI'2023. [[Paper](https://ojs.aaai.org/index.php/AAAI/article/view/26704)]
 - Seeing Through the Clouds: Cloud Gap Imputation with Prithvi Foundation Model. arXiv'2024. [[Paper](https://www.alphaxiv.org/abs/2404.19609)]
 - Multimodal Diffusion Bridge with Attention-Based SAR Fusion for Satellite Image Cloud Removal. arXiv'2025. [[Paper](https://www.alphaxiv.org/abs/2504.03607)]
 - DC4CR: When Cloud Removal Meets Diffusion Control in Remote Sensing. arXiv'2025. [[Paper](https://www.alphaxiv.org/abs/2504.14785)]
