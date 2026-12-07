@@ -25985,6 +25985,343 @@
           "source": "https://arxiv.org/html/2406.11217v2"
         }
       ]
+    },
+    "arxiv-2311.04245": {
+      "title": "GPT-ST: Generative Pre-Training of Spatio-Temporal Graph Neural Networks",
+      "arxiv": "2311.04245",
+      "arxivVersion": 1,
+      "year": 2023,
+      "venue": "NeurIPS",
+      "conferenceName": "NeurIPS",
+      "authors": [
+        "Zhonghang Li",
+        "Lianghao Xia",
+        "Yong Xu",
+        "Chao Huang"
+      ],
+      "published": "2023-11-07T02:36:24Z",
+      "publicationDate": "2023-12",
+      "doi": "",
+      "abstract": "In recent years, there has been a rapid development of spatio-temporal prediction techniques in response to the increasing demands of traffic management and travel planning. While advanced end-to-end models have achieved notable success in improving predictive performance, their integration and expansion pose significant challenges. This work aims to address these challenges by introducing a spatio-temporal pre-training framework that seamlessly integrates with downstream baselines and enhances their performance. The framework is built upon two key designs: (i) We propose a spatio-temporal mask autoencoder as a pre-training model for learning spatio-temporal dependencies. The model incorporates customized parameter learners and hierarchical spatial pattern encoding networks. These modules are specifically designed to capture spatio-temporal customized representations and intra- and inter-cluster region semantic relationships, which have often been neglected in existing approaches. (ii) We introduce an adaptive mask strategy as part of the pre-training mechanism. This strategy guides the mask autoencoder in learning robust spatio-temporal representations and facilitates the modeling of different relationships, ranging from intra-cluster to inter-cluster, in an easy-to-hard training manner. Extensive experiments conducted on representative benchmarks demonstrate the effectiveness of our proposed method. We have made our model implementation publicly available at https://github.com/HKUDS/GPT-ST.",
+      "abstractSource": "arXiv metadata (CC0)",
+      "metadataSource": "https://arxiv.org/abs/2311.04245",
+      "venueSource": "https://proceedings.neurips.cc/paper_files/paper/2023/hash/de7858e3e7f9f0f7b2c7bfdc86f6d928-Abstract-Conference.html",
+      "authorSource": "https://proceedings.neurips.cc/paper_files/paper/2023/hash/de7858e3e7f9f0f7b2c7bfdc86f6d928-Abstract-Conference.html",
+      "identityUrls": [
+        "https://proceedings.neurips.cc/paper_files/paper/2023/hash/de7858e3e7f9f0f7b2c7bfdc86f6d928-Abstract-Conference.html",
+        "https://arxiv.org/abs/2311.04245",
+        "https://www.alphaxiv.org/abs/2311.04245"
+      ],
+      "verifiedAt": "2026-12-07",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2311.04245",
+      "alphaXivVerifiedAt": "2026-12-07",
+      "publicationType": "conference-paper",
+      "conferenceTrack": "Main conference",
+      "officialDateProvenance": {
+        "raw": "2023-12-15",
+        "normalized": "2023-12-15",
+        "resolution": "day",
+        "source": "https://proceedings.neurips.cc/paper_files/paper/2023/hash/de7858e3e7f9f0f7b2c7bfdc86f6d928-Abstract-Conference.html"
+      },
+      "officialPublicationDate": "2023-12-15",
+      "officialStatus": "Published NeurIPS main-conference paper",
+      "officialAuthorStrings": [
+        "Li, Zhonghang",
+        "Xia, Lianghao",
+        "Xu, Yong",
+        "Huang, Chao"
+      ],
+      "projectLinkProvenance": [
+        {
+          "url": "https://github.com/HKUDS/GPT-ST",
+          "resolvedUrl": "https://github.com/HKUDS/GPT-ST",
+          "status": 200,
+          "title": "GitHub - HKUDS/GPT-ST: [NeurIPS'2023] \"GPT-ST: Generative Pre-Training of Spatio-Temporal Graph Neural Networks\" · GitHub",
+          "checkedAt": "2026-12-07T02:45:27.019791+00:00",
+          "source": "https://arxiv.org/html/2311.04245v1",
+          "basis": "Paper/project-specific link explicitly supplied by the primary abstract, author materials or official Code Availability; unrelated baseline/data links excluded."
+        }
+      ]
+    },
+    "arxiv-2306.17624": {
+      "title": "Sphere2Vec: A general-purpose location representation learning over a spherical surface for large-scale geospatial predictions",
+      "arxiv": "2306.17624",
+      "arxivVersion": 2,
+      "year": 2023,
+      "venue": "ISPRS JPRS",
+      "authors": [
+        "Gengchen Mai",
+        "Yao Xuan",
+        "Wenyun Zuo",
+        "Yutong He",
+        "Jiaming Song",
+        "Stefano Ermon",
+        "Krzysztof Janowicz",
+        "Ni Lao"
+      ],
+      "published": "2023-06-30T12:55:02Z",
+      "publicationDate": "2023-08",
+      "doi": "10.1016/j.isprsjprs.2023.06.016",
+      "abstract": "Generating learning-friendly representations for points in space is a fundamental and long-standing problem in ML. Recently, multi-scale encoding schemes (such as Space2Vec and NeRF) were proposed to directly encode any point in 2D/3D Euclidean space as a high-dimensional vector, and has been successfully applied to various geospatial prediction and generative tasks. However, all current 2D and 3D location encoders are designed to model point distances in Euclidean space. So when applied to large-scale real-world GPS coordinate datasets, which require distance metric learning on the spherical surface, both types of models can fail due to the map projection distortion problem (2D) and the spherical-to-Euclidean distance approximation error (3D). To solve these problems, we propose a multi-scale location encoder called Sphere2Vec which can preserve spherical distances when encoding point coordinates on a spherical surface. We developed a unified view of distance-reserving encoding on spheres based on the DFS. We also provide theoretical proof that the Sphere2Vec preserves the spherical surface distance between any two points, while existing encoding schemes do not. Experiments on 20 synthetic datasets show that Sphere2Vec can outperform all baseline models on all these datasets with up to 30.8% error rate reduction. We then apply Sphere2Vec to three geo-aware image classification tasks - fine-grained species recognition, Flickr image recognition, and remote sensing image classification. Results on 7 real-world datasets show the superiority of Sphere2Vec over multiple location encoders on all three tasks. Further analysis shows that Sphere2Vec outperforms other location encoder models, especially in the polar regions and data-sparse areas because of its nature for spherical surface distance preservation. Code and data are available at https://gengchenmai.github.io/sphere2vec-website/.",
+      "abstractSource": "arXiv metadata (CC0)",
+      "metadataSource": "https://arxiv.org/abs/2306.17624",
+      "venueSource": "https://doi.org/10.1016/j.isprsjprs.2023.06.016",
+      "authorSource": "https://doi.org/10.1016/j.isprsjprs.2023.06.016",
+      "identityUrls": [
+        "https://doi.org/10.1016/j.isprsjprs.2023.06.016",
+        "https://arxiv.org/abs/2306.17624",
+        "https://www.alphaxiv.org/abs/2306.17624"
+      ],
+      "verifiedAt": "2026-12-07",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2306.17624",
+      "alphaXivVerifiedAt": "2026-12-07",
+      "publicationType": "journal-article",
+      "journalName": "ISPRS Journal of Photogrammetry and Remote Sensing",
+      "officialDateProvenance": {
+        "raw": "2023-08",
+        "normalized": "2023-08",
+        "resolution": "month",
+        "source": "https://doi.org/10.1016/j.isprsjprs.2023.06.016"
+      },
+      "officialPublicationDate": "2023-08",
+      "officialStatus": "Published journal article; exact publisher identity verified",
+      "pages": "439-462",
+      "crossrefIdentity": {
+        "url": "https://api.crossref.org/works/10.1016/j.isprsjprs.2023.06.016",
+        "checkedAt": "2026-12-07T02:44:29.576380+00:00",
+        "doi": "10.1016/j.isprsjprs.2023.06.016",
+        "title": "Sphere2Vec: A general-purpose location representation learning over a spherical surface for large-scale geospatial predictions",
+        "authors": [
+          "Gengchen Mai",
+          "Yao Xuan",
+          "Wenyun Zuo",
+          "Yutong He",
+          "Jiaming Song",
+          "Stefano Ermon",
+          "Krzysztof Janowicz",
+          "Ni Lao"
+        ],
+        "container": [
+          "ISPRS Journal of Photogrammetry and Remote Sensing"
+        ],
+        "published": "2023-08"
+      },
+      "projectLinkProvenance": [
+        {
+          "url": "https://gengchenmai.github.io/sphere2vec-website/",
+          "resolvedUrl": "https://gengchenmai.github.io/sphere2vec-website/",
+          "status": 200,
+          "title": "Sphere2Vec: A General-Purpose Location Representation Learning over a Spherical Surface for Large-Scale Geospatial Predictions",
+          "checkedAt": "2026-12-07T02:45:28.440428+00:00",
+          "source": "https://arxiv.org/html/2306.17624v2",
+          "basis": "Paper/project-specific link explicitly supplied by the primary abstract, author materials or official Code Availability; unrelated baseline/data links excluded."
+        }
+      ]
+    },
+    "arxiv-2405.13063": {
+      "title": "A foundation model for the Earth system",
+      "arxiv": "2405.13063",
+      "arxivVersion": 3,
+      "year": 2025,
+      "venue": "Nature",
+      "authors": [
+        "Cristian Bodnar",
+        "Wessel P. Bruinsma",
+        "Ana Lucic",
+        "Megan Stanley",
+        "Anna Allen",
+        "Johannes Brandstetter",
+        "Patrick Garvan",
+        "Maik Riechert",
+        "Jonathan A. Weyn",
+        "Haiyu Dong",
+        "Jayesh K. Gupta",
+        "Kit Thambiratnam",
+        "Alexander T. Archibald",
+        "Chun-Chieh Wu",
+        "Elizabeth Heider",
+        "Max Welling",
+        "Richard E. Turner",
+        "Paris Perdikaris"
+      ],
+      "published": "2024-05-20T14:45:18Z",
+      "publicationDate": "2025-05",
+      "doi": "10.1038/s41586-025-09005-y",
+      "abstract": "Reliable forecasts of the Earth system are crucial for human progress and safety from natural disasters. Artificial intelligence offers substantial potential to improve prediction accuracy and computational efficiency in this field, however this remains underexplored in many domains. Here we introduce Aurora, a large-scale foundation model for the Earth system trained on over a million hours of diverse data. Aurora outperforms operational forecasts for air quality, ocean waves, tropical cyclone tracks, and high-resolution weather forecasting at orders of magnitude smaller computational expense than dedicated existing systems. With the ability to fine-tune Aurora to diverse application domains at only modest computational cost, Aurora represents significant progress in making actionable Earth system predictions accessible to anyone.",
+      "abstractSource": "arXiv metadata (CC0)",
+      "metadataSource": "https://arxiv.org/abs/2405.13063",
+      "venueSource": "https://www.nature.com/articles/s41586-025-09005-y",
+      "authorSource": "https://www.nature.com/articles/s41586-025-09005-y",
+      "identityUrls": [
+        "https://www.nature.com/articles/s41586-025-09005-y",
+        "https://arxiv.org/abs/2405.13063",
+        "https://www.alphaxiv.org/abs/2405.13063"
+      ],
+      "verifiedAt": "2026-12-07",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2405.13063",
+      "alphaXivVerifiedAt": "2026-12-07",
+      "publicationType": "journal-article",
+      "journalName": "Nature",
+      "officialDateProvenance": {
+        "raw": "2025-05-21",
+        "normalized": "2025-05-21",
+        "resolution": "day",
+        "source": "https://www.nature.com/articles/s41586-025-09005-y"
+      },
+      "officialPublicationDate": "2025-05-21",
+      "officialStatus": "Published journal article; exact publisher identity verified",
+      "pages": "1180-1187",
+      "authorIdentityReview": {
+        "officialSource": "https://www.nature.com/articles/s41586-025-09005-y",
+        "arxivSource": "http://arxiv.org/abs/2405.13063v3",
+        "difference": {
+          "position": 5,
+          "publishedString": "Anna Allen",
+          "arxivString": "Anna Vaughan"
+        },
+        "note": "Same title, ordered 18-author list with one different author string. Both version strings retained; no personal-name-change inference."
+      },
+      "proceedingsVolume": "641",
+      "publicationYearReview": {
+        "arxivFirstPublished": "2024-05-20T14:45:18Z",
+        "journalPublished": "2025-05-21",
+        "displayYear": 2025,
+        "basis": "Official Nature publication date; the 2024 preprint date remains separately retained."
+      },
+      "crossrefIdentity": {
+        "url": "https://api.crossref.org/works/10.1038/s41586-025-09005-y",
+        "checkedAt": "2026-12-07T02:44:29.891534+00:00",
+        "doi": "10.1038/s41586-025-09005-y",
+        "title": "A foundation model for the Earth system",
+        "authors": [
+          "Cristian Bodnar",
+          "Wessel P. Bruinsma",
+          "Ana Lucic",
+          "Megan Stanley",
+          "Anna Allen",
+          "Johannes Brandstetter",
+          "Patrick Garvan",
+          "Maik Riechert",
+          "Jonathan A. Weyn",
+          "Haiyu Dong",
+          "Jayesh K. Gupta",
+          "Kit Thambiratnam",
+          "Alexander T. Archibald",
+          "Chun-Chieh Wu",
+          "Elizabeth Heider",
+          "Max Welling",
+          "Richard E. Turner",
+          "Paris Perdikaris"
+        ],
+        "container": [
+          "Nature"
+        ],
+        "published": "2025-05-21"
+      },
+      "authorVersionProvenance": {
+        "conferenceAuthors": [
+          "Cristian Bodnar",
+          "Wessel P. Bruinsma",
+          "Ana Lucic",
+          "Megan Stanley",
+          "Anna Allen",
+          "Johannes Brandstetter",
+          "Patrick Garvan",
+          "Maik Riechert",
+          "Jonathan A. Weyn",
+          "Haiyu Dong",
+          "Jayesh K. Gupta",
+          "Kit Thambiratnam",
+          "Alexander T. Archibald",
+          "Chun-Chieh Wu",
+          "Elizabeth Heider",
+          "Max Welling",
+          "Richard E. Turner",
+          "Paris Perdikaris"
+        ],
+        "conferenceSource": "https://www.nature.com/articles/s41586-025-09005-y",
+        "arxivAuthors": [
+          "Cristian Bodnar",
+          "Wessel P. Bruinsma",
+          "Ana Lucic",
+          "Megan Stanley",
+          "Anna Vaughan",
+          "Johannes Brandstetter",
+          "Patrick Garvan",
+          "Maik Riechert",
+          "Jonathan A. Weyn",
+          "Haiyu Dong",
+          "Jayesh K. Gupta",
+          "Kit Thambiratnam",
+          "Alexander T. Archibald",
+          "Chun-Chieh Wu",
+          "Elizabeth Heider",
+          "Max Welling",
+          "Richard E. Turner",
+          "Paris Perdikaris"
+        ],
+        "arxivSource": "http://arxiv.org/abs/2405.13063v3",
+        "note": "Official bibliography retained; source-version and orthographic differences remain explicit."
+      },
+      "projectLinkProvenance": [
+        {
+          "url": "https://github.com/microsoft/aurora",
+          "resolvedUrl": "https://github.com/microsoft/aurora",
+          "status": 200,
+          "title": "GitHub - microsoft/aurora: Implementation of the Aurora model for Earth system forecasting · GitHub",
+          "checkedAt": "2026-12-07T02:45:29.456087+00:00",
+          "source": "https://www.nature.com/articles/s41586-025-09005-y",
+          "basis": "Paper/project-specific link explicitly supplied by the primary abstract, author materials or official Code Availability; unrelated baseline/data links excluded."
+        }
+      ]
+    },
+    "arxiv-2608.06150": {
+      "title": "CogVis: Must Open-Vocabulary Change Detection Perceive the Scene Anew for Every Query?",
+      "arxiv": "2608.06150",
+      "arxivVersion": 1,
+      "year": 2026,
+      "venue": "arXiv",
+      "authors": [
+        "Zijie Wang",
+        "Chen Zhong",
+        "Wei He"
+      ],
+      "published": "2026-08-06T15:18:35Z",
+      "publicationDate": "2026-08",
+      "doi": "",
+      "abstract": "Earth-surface monitoring requires change detection models capable of recognizing arbitrary semantic categories. Open-Vocabulary Change Detection (OVCD) addresses this need. However, existing methods often entangle temporal perception, semantic discrimination, and region verification, causing unstable results and redundant computation. Inspired by human visual change perception, we propose CogVis, a cognitive memory-guided framework that reformulates OVCD as a perception-memory-verification paradigm. CogVis first employs a Scene Change Perceptron (SCP) to extract a reusable, category-agnostic change prior from frozen bi-temporal features, thereby decoupling temporal evidence from semantic category decisions. A Semantic Memory Calibrator (SMC) then compensates for category-dependent score shifts by dynamically estimating an image-query-specific decision threshold. Finally, an Adaptive Region Filter (ARF) filters connected candidates using learned semantic, temporal, and structural reliability. Experiments on seven benchmarks spanning semantic change detection, binary change localization, and building-damage assessment show that CogVis achieves state-of-the-art performance across all evaluated datasets. By sharing scene-level change perception, CogVis further avoids repeating category-agnostic temporal perception across queries and improves inference throughput by 28.50%.",
+      "abstractSource": "arXiv metadata (CC0)",
+      "metadataSource": "https://arxiv.org/abs/2608.06150",
+      "venueSource": "https://arxiv.org/abs/2608.06150",
+      "authorSource": "https://arxiv.org/abs/2608.06150",
+      "identityUrls": [
+        "https://arxiv.org/abs/2608.06150",
+        "https://arxiv.org/abs/2608.06150",
+        "https://www.alphaxiv.org/abs/2608.06150"
+      ],
+      "verifiedAt": "2026-12-07",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2608.06150",
+      "alphaXivVerifiedAt": "2026-12-07",
+      "publicationType": "preprint",
+      "officialDateProvenance": {
+        "raw": "2026-08-06",
+        "normalized": "2026-08-06",
+        "resolution": "day",
+        "source": "https://arxiv.org/abs/2608.06150"
+      },
+      "officialPublicationDate": "2026-08-06",
+      "officialStatus": "arXiv preprint; no formal conference venue verified",
+      "projectLinkProvenance": [
+        {
+          "url": "https://github.com/KotlinWang/CogVis",
+          "resolvedUrl": "https://github.com/KotlinWang/CogVis",
+          "status": 200,
+          "title": "GitHub - KotlinWang/CogVis: Official implementation of CogVis, a cognitive memory-guided framework for efficient and reliable open-vocabulary change detection in remote sensing. · GitHub",
+          "checkedAt": "2026-12-07T02:45:30.369175+00:00",
+          "source": "https://arxiv.org/abs/2608.06150",
+          "basis": "Paper/project-specific link explicitly supplied by the primary abstract, author materials or official Code Availability; unrelated baseline/data links excluded."
+        }
+      ]
     }
   }
 }

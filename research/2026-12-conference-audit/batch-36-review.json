@@ -1,0 +1,151 @@
+{
+  "checkedAt": "2026-12-07T02:50:53+00:00",
+  "papers": [
+    {
+      "candidate": "candidate-9ede178655920bc5",
+      "paperId": "arxiv-2311.04245",
+      "checkedAt": "2026-12-07T02:50:53+00:00",
+      "decision": "include",
+      "reason": "Pretrains reusable urban spatiotemporal representations with hierarchical spatial encoding, customized temporal parameters and adaptive masking, improving multiple downstream predictors rather than introducing another task-specific forecast model.",
+      "sources": [
+        "https://proceedings.neurips.cc/paper_files/paper/2023/hash/de7858e3e7f9f0f7b2c7bfdc86f6d928-Abstract-Conference.html",
+        "https://arxiv.org/abs/2311.04245"
+      ],
+      "basis": "Official proceedings identity, ordered authors, date and track; verified arXiv identity and non-withdrawal; substantive method or evaluation contribution; full alphaXiv EN/ZH bodies. Bibliography parsing is separately audited.",
+      "memberships": [
+        {
+          "file": "pretraining.md",
+          "section": "Urban Spatiotemporal Foundation Models"
+        },
+        {
+          "file": "earth_systems.md",
+          "section": "Spatiotemporal Forecasting"
+        }
+      ]
+    },
+    {
+      "candidate": "candidate-5de8263e20e3d580",
+      "paperId": "arxiv-2306.17624",
+      "checkedAt": "2026-12-07T02:50:53+00:00",
+      "decision": "include",
+      "reason": "Develops multi-scale spherical location encodings with distance-preservation analysis and geographic image, species and remote-sensing evaluations; distinguishes global spherical geometry from planar positional embeddings.",
+      "sources": [
+        "https://doi.org/10.1016/j.isprsjprs.2023.06.016",
+        "https://arxiv.org/abs/2306.17624"
+      ],
+      "basis": "Official proceedings identity, ordered authors, date and track; verified arXiv identity and non-withdrawal; substantive method or evaluation contribution; full alphaXiv EN/ZH bodies. Bibliography parsing is separately audited.",
+      "memberships": [
+        {
+          "file": "embeddings.md",
+          "section": "Geographic Location and Geometry Encoders"
+        }
+      ]
+    },
+    {
+      "candidate": "candidate-b3d13c209e4a6c2f",
+      "paperId": "arxiv-2405.13063",
+      "checkedAt": "2026-12-07T02:50:53+00:00",
+      "decision": "include",
+      "reason": "Pretrains a flexible Earth-system model across heterogeneous data and adapts it to weather, air quality, ocean waves and tropical-cyclone tracking; formal Nature publication and preprint author strings retained separately.",
+      "sources": [
+        "https://www.nature.com/articles/s41586-025-09005-y",
+        "https://arxiv.org/abs/2405.13063"
+      ],
+      "basis": "Official proceedings identity, ordered authors, date and track; verified arXiv identity and non-withdrawal; substantive method or evaluation contribution; full alphaXiv EN/ZH bodies. Bibliography parsing is separately audited.",
+      "memberships": [
+        {
+          "file": "pretraining.md",
+          "section": "Earth System Foundation Models"
+        },
+        {
+          "file": "earth_systems.md",
+          "section": "Weather and Climate Foundation Models"
+        }
+      ]
+    },
+    {
+      "candidate": "candidate-c1e49707a3c9754a",
+      "paperId": "arxiv-2608.06150",
+      "checkedAt": "2026-12-07T02:50:53+00:00",
+      "decision": "include",
+      "reason": "Separates reusable category-agnostic temporal perception, memory-calibrated query thresholds and region verification for open-vocabulary change detection, with seven-benchmark and multi-query efficiency evaluations.",
+      "sources": [
+        "https://arxiv.org/abs/2608.06150",
+        "https://arxiv.org/abs/2608.06150"
+      ],
+      "basis": "Official proceedings identity, ordered authors, date and track; verified arXiv identity and non-withdrawal; substantive method or evaluation contribution; full alphaXiv EN/ZH bodies. Bibliography parsing is separately audited.",
+      "memberships": [
+        {
+          "file": "change_detection.md",
+          "section": "Open-Vocabulary Change Detection"
+        }
+      ]
+    }
+  ],
+  "addedPaperIds": [
+    "arxiv-2311.04245",
+    "arxiv-2306.17624",
+    "arxiv-2405.13063",
+    "arxiv-2608.06150"
+  ],
+  "metadataUpgradedIds": [],
+  "deduplication": {
+    "candidate-9ede178655920bc5": {
+      "paperId": "arxiv-2311.04245",
+      "normalizedTitles": [
+        "gptstgenerativepretrainingofspatiotemporalgraphneuralnetworks"
+      ],
+      "doi": "",
+      "existingMatches": []
+    },
+    "candidate-5de8263e20e3d580": {
+      "paperId": "arxiv-2306.17624",
+      "normalizedTitles": [
+        "sphere2vecageneralpurposelocationrepresentationlearningoverasphericalsurfaceforlargescalegeospatialpredictions"
+      ],
+      "doi": "10.1016/j.isprsjprs.2023.06.016",
+      "existingMatches": []
+    },
+    "candidate-b3d13c209e4a6c2f": {
+      "paperId": "arxiv-2405.13063",
+      "normalizedTitles": [
+        "afoundationmodelfortheearthsystem"
+      ],
+      "doi": "10.1038/s41586-025-09005-y",
+      "existingMatches": []
+    },
+    "candidate-c1e49707a3c9754a": {
+      "paperId": "arxiv-2608.06150",
+      "normalizedTitles": [
+        "cogvismustopenvocabularychangedetectionperceivethesceneanewforeveryquery"
+      ],
+      "doi": "",
+      "existingMatches": []
+    }
+  },
+  "preservedExistingGuides": 794,
+  "cacheCleanup": {
+    "files": 8,
+    "bytes": 69847
+  },
+  "downloadedPdfs": 0,
+  "bibliographyAudit": "thirty-sixth-primary-reference-review.json",
+  "validation": {
+    "checkedAt": "2026-12-07T02:51:44+00:00",
+    "unitTests": {
+      "passed": 54,
+      "failed": 0
+    },
+    "strictBuild": {
+      "papers": 798,
+      "memberships": 898,
+      "topics": 21,
+      "warnings": 0
+    },
+    "preservedCatalogRecords": 794,
+    "oldMetadataExact": true,
+    "oldTrackedGuideDiffs": 0,
+    "citationGraphOldRecordsPreserved": true,
+    "browserQa": "pending deployed bilingual body and image verification"
+  }
+}

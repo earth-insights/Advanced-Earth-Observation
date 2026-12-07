@@ -210,6 +210,7 @@ See [Earth observation embeddings](embeddings.md) for TESSERA, VLM2GeoVec, Geo-E
 ## Earth System Foundation Models
 
 - ClimaX: A foundation model for weather and climate. ICML'2023. [[Paper](https://www.alphaxiv.org/abs/2301.10343) | [Code](https://github.com/microsoft/ClimaX)]
+- A foundation model for the Earth system. Nature'2025. [[Paper](https://www.alphaxiv.org/abs/2405.13063) | [Code](https://github.com/microsoft/aurora)]
 - WeatherGFM: Learning a Weather Generalist Foundation Model via In-context Learning. ICLR'2025. [[Paper](https://www.alphaxiv.org/abs/2411.05420) | [Code](https://github.com/xiangyu-mm/WeatherGFM)]
 
 ## Detection-Specific Pretraining
@@ -218,6 +219,7 @@ See [Earth observation embeddings](embeddings.md) for TESSERA, VLM2GeoVec, Geo-E
 
 ## Urban Spatiotemporal Foundation Models
 
+- GPT-ST: Generative Pre-Training of Spatio-Temporal Graph Neural Networks. NeurIPS'2023. [[Paper](https://www.alphaxiv.org/abs/2311.04245) | [Code](https://github.com/HKUDS/GPT-ST)]
 - Diffusion Transformers as Open-World Spatiotemporal Foundation Models. NeurIPS'2025. [[Paper](https://www.alphaxiv.org/abs/2411.12164)]
 
 ## Urban Multiview Representation Learning

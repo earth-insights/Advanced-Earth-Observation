@@ -37,6 +37,7 @@
 - CoRegOVCD: Consistency-Regularized Open-Vocabulary Change Detection. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2604.02160)]
 - Seg2Change: Adapting Open-Vocabulary Semantic Segmentation Model for Remote Sensing Change Detection. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2604.11231) | [Code](https://github.com/yogurts-sy/Seg2Change)]
 - ReA-OVCD: Reliability-Aware Open-Vocabulary Change Detection via Semantic and Spatial Refinement. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2606.20032) | [Code](https://github.com/Funny0101/ReA-OVCD)]
+- CogVis: Must Open-Vocabulary Change Detection Perceive the Scene Anew for Every Query?. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2608.06150) | [Code](https://github.com/KotlinWang/CogVis)]
 - Look Back Before You Change: Exploring Multimodal LLM Feedback for Training-free Open-Vocabulary Change Detection. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2611.38701)]
 
 ## Question Answering and Grounding

@@ -32,6 +32,7 @@ Reusable satellite embeddings, aligned multimodal representations, and studies o
 ## Geographic Location and Geometry Encoders
 
 - SpaBERT: A Pretrained Language Model from Geographic Data for Geo-Entity Representation. Findings of EMNLP'2022. [[Paper](https://www.alphaxiv.org/abs/2210.12213)]
+- Sphere2Vec: A general-purpose location representation learning over a spherical surface for large-scale geospatial predictions. ISPRS JPRS'2023. [[Paper](https://www.alphaxiv.org/abs/2306.17624) | [Project](https://gengchenmai.github.io/sphere2vec-website/)]
 - Geographic Location Encoding with Spherical Harmonics and Sinusoidal Representation Networks. ICLR'2024. [[Paper](https://www.alphaxiv.org/abs/2310.06743)]
 - Geolocation Representation from Large Language Models Are Generic Enhancers for Spatio-Temporal Learning. AAAI'2025. [[Paper](https://www.alphaxiv.org/abs/2408.12116)]
 - Poly2Vec: Polymorphic Fourier-Based Encoding of Geospatial Objects for GeoAI Applications. ICML'2025. [[Paper](https://www.alphaxiv.org/abs/2408.14806) | [Code](https://github.com/USC-InfoLab/poly2vec)]

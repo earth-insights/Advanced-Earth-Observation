@@ -151,5 +151,80 @@
     "oldTrackedGuideDiffs": 0,
     "citationGraphOldRecordsPreserved": true,
     "browserQa": "pending deployed bilingual body and image verification"
+  },
+  "publicationVerification": {
+    "checkedAt": "2026-12-07T02:37:58.484597+00:00",
+    "sha": "04ea74e661305e84c57ca85dc6cf220be43566bd",
+    "papers": 794,
+    "alphaXivGuides": 729,
+    "newGuidesVerified": 4,
+    "publicCatalogMatchesLocal": true,
+    "responseCacheFiles": 0,
+    "exactShaVerified": true,
+    "pagesRun": 47736774424,
+    "pagesConclusion": "success"
+  },
+  "browserQa": {
+    "checkedAt": "2026-12-07T02:43:05.076270+00:00",
+    "languagesVerified": [
+      "en",
+      "zh"
+    ],
+    "width": 1280,
+    "scrollWidth": 1265,
+    "allGuideImagesLoaded": true,
+    "images": {
+      "arxiv-2403.00813": [
+        1402,
+        1379,
+        666,
+        629
+      ],
+      "arxiv-2403.19584": [
+        2469,
+        3406,
+        5063
+      ],
+      "arxiv-2406.09838": [
+        3480,
+        2788
+      ],
+      "arxiv-2406.11217": [
+        2654,
+        2725,
+        2694
+      ]
+    },
+    "layoutInspected": true
+  },
+  "coverageRepair": {
+    "separateTrack": "NeurIPS Datasets and Benchmarks",
+    "years": [
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "titlesScreened": 1441,
+    "keywordHitsRequiringOrRetainingSeparateReview": 79,
+    "note": "Main-conference coverage was not treated as dataset-track coverage. Creative/position-paper tracks excluded. Historical and current suffix spellings handled."
+  },
+  "temporaryResponseCleanup": {
+    "checkedAt": "2026-12-07T02:43:05.078063+00:00",
+    "files": 2,
+    "bytes": 47239,
+    "deletedExactFiles": [
+      {
+        "path": "C:\\Users\\liky1\\Documents\\Codex\\2026-12-06\\new-chat\\work\\conference-expansion-staging\\references35.log",
+        "bytes": 26819,
+        "sha256": "67f657337ef98d2b2e54dc3682f48fb9ab0e2ae3331d05e1772b42f5b1a9461e"
+      },
+      {
+        "path": "C:\\Users\\liky1\\Documents\\Codex\\2026-12-06\\new-chat\\work\\conference-expansion-staging\\enrich35.log",
+        "bytes": 20420,
+        "sha256": "9ba2ffd458378deb92cc2eef38dd1a6c0917c4e8486231bb46be2c40b2d6601a"
+      }
+    ],
+    "retained": "Compact source checks, reference records and production guide assets. No PDFs downloaded."
   }
 }

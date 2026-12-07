@@ -1,61 +1,63 @@
 {
   "updatedAt": "2026-12-07",
-  "batch": "citation-backfill-urban-language-retrieval-and-weather-reasoning",
+  "batch": "citation-backfill-spherical-urban-and-earth-system-models",
   "addedPaperIds": [
-    "paper-819b298276829e",
-    "paper-f1da4f8478cacd",
     "arxiv-2403.00813",
     "arxiv-2403.19584",
     "arxiv-2406.09838",
-    "arxiv-2406.11217"
+    "arxiv-2406.11217",
+    "arxiv-2311.04245",
+    "arxiv-2306.17624",
+    "arxiv-2405.13063",
+    "arxiv-2608.06150"
   ],
   "papers": [
     {
-      "id": "arxiv-2403.00813",
-      "label": "Connect language with urban dynamics",
+      "id": "arxiv-2608.06150",
+      "label": "Reuse temporal evidence across queries",
       "reason": {
-        "en": "UrbanGPT aligns temporal dependencies and language instructions for cross-region prediction.",
-        "zh": "UrbanGPT 将时序依赖与语言指令对齐，用于跨区域预测。"
+        "en": "CogVis separates shared change perception from query-specific calibration and region checks.",
+        "zh": "CogVis 将共享变化感知与查询专属校准、区域检查分离。"
+      }
+    },
+    {
+      "id": "arxiv-2405.13063",
+      "label": "Adapt one model across Earth systems",
+      "reason": {
+        "en": "Aurora transfers pretraining to weather, air quality, waves and cyclone tracking.",
+        "zh": "Aurora 将预训练迁移到天气、空气质量、海浪与气旋追踪。"
+      }
+    },
+    {
+      "id": "arxiv-2306.17624",
+      "label": "Encode locations on the sphere",
+      "reason": {
+        "en": "Sphere2Vec studies location representations that preserve spherical geographic structure.",
+        "zh": "Sphere2Vec 研究保留球面地理结构的位置表征。"
+      }
+    },
+    {
+      "id": "arxiv-2311.04245",
+      "label": "Pretrain reusable urban dynamics",
+      "reason": {
+        "en": "GPT-ST learns spatial hierarchies and temporal patterns for downstream forecasting.",
+        "zh": "GPT-ST 学习空间层级与时间模式，支持下游预测。"
       }
     },
     {
       "id": "arxiv-2403.19584",
       "label": "Retrieve evidence before locating",
       "reason": {
-        "en": "Img2Loc supplies similar and dissimilar location anchors to a multimodal model.",
-        "zh": "Img2Loc 为多模态模型提供相似与不相似图像的位置锚点。"
+        "en": "Img2Loc grounds multimodal location generation in retrieved geographic anchors.",
+        "zh": "Img2Loc 用检索得到的地理锚点支撑多模态位置生成。"
       }
     },
     {
       "id": "arxiv-2406.11217",
-      "label": "Reason across severe-weather ingredients",
+      "label": "Read severe-weather ingredients",
       "reason": {
-        "en": "WeatherQA tests affected-area and convection-potential reasoning over weather charts.",
-        "zh": "WeatherQA 检验多张气象图中的受影响区域与对流发展潜势推理。"
-      }
-    },
-    {
-      "id": "arxiv-2406.09838",
-      "label": "Interpret meteorological anomaly maps",
-      "reason": {
-        "en": "ClimateIQA connects spatial heatmap structure with vision-language evaluation.",
-        "zh": "ClimateIQA 将空间热图结构与 vision-language 评测相连接。"
-      }
-    },
-    {
-      "id": "paper-819b298276829e",
-      "label": "Fuse sensors across viewpoints",
-      "reason": {
-        "en": "AGPlace aligns camera/LiDAR fusion states with aerial and road-map descriptors.",
-        "zh": "AGPlace 将 camera/LiDAR fusion state 与 aerial 和道路地图表征对齐。"
-      }
-    },
-    {
-      "id": "paper-f1da4f8478cacd",
-      "label": "Measure geographic generalization",
-      "reason": {
-        "en": "Auto Arborist pairs aerial and street views to test geographic and long-tail shift.",
-        "zh": "Auto Arborist 配对 aerial 与 street view，检验地理与 long-tail 分布偏移。"
+        "en": "WeatherQA tests reasoning across multiple charts and expert weather concerns.",
+        "zh": "WeatherQA 检验跨多张图表与专家气象关注事项的推理。"
       }
     }
   ]

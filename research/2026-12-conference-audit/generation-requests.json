@@ -200,12 +200,57 @@
       "url": "https://www.alphaxiv.org/abs/2608.06150",
       "candidate": "candidate-c1e49707a3c9754a",
       "preparedAt": "2026-12-07T02:35:20+00:00",
-      "state": "generating",
+      "state": "complete",
       "method": "Signed-in normal Generate overview UI",
       "nextAction": "Verify matching page and UI receipt; never repeat submission while running.",
       "downloadedPdf": false,
       "requestedAt": "2026-12-07T02:36:00+00:00",
-      "observation": "Matching title/identifier verified. Normal Generate overview UI showed queued progress and five-minute notice."
+      "observation": "Complete matching EN/ZH overview bodies retrieved, identity-verified and hashed; no PDF downloaded.",
+      "bilingualSha256": {
+        "en": "fec0676c173c3cda4089bd5d2029533bb625b62f7db9c32f15b54215c33de002",
+        "zh": "d06b4a656f52b7f690e96f8f9e996b216f00ba32e10c7c88e57582865a4cca19"
+      }
+    },
+    "2311.04245": {
+      "url": "https://www.alphaxiv.org/abs/2311.04245",
+      "candidate": "candidate-9ede178655920bc5",
+      "preparedAt": "2026-12-07T02:37:49+00:00",
+      "state": "complete",
+      "method": "Signed-in normal Generate overview UI",
+      "nextAction": "Verify matching page and UI receipt; never repeat submission while running.",
+      "downloadedPdf": false,
+      "requestedAt": "2026-12-07T02:38:36+00:00",
+      "observation": "Complete matching EN/ZH overview bodies retrieved, identity-verified and hashed; no PDF downloaded.",
+      "bilingualSha256": {
+        "en": "910f0b058dd07bb3091fcf91d8d31b3a39647192e6b1f818508de0cc3e167e07",
+        "zh": "e47d0599f9eab4dc90818d10b95ba363a82e9e934a7907e81ad6a0ddb90e6ffc"
+      }
+    },
+    "2306.17624": {
+      "url": "https://www.alphaxiv.org/abs/2306.17624",
+      "candidate": "candidate-5de8263e20e3d580",
+      "preparedAt": "2026-12-07T02:43:05+00:00",
+      "state": "complete",
+      "method": "Signed-in normal Generate overview UI",
+      "nextAction": "Verify matching page and UI receipt; never repeat submission while running.",
+      "downloadedPdf": false,
+      "requestedAt": "2026-12-07T02:44:26+00:00",
+      "observation": "Complete matching EN/ZH overview bodies retrieved, identity-verified and hashed; no PDF downloaded.",
+      "bilingualSha256": {
+        "en": "8f8b3f471b518aac96daa1efc4c858ef26ee18dd0b6c40b89a5eed7e727eebfd",
+        "zh": "2e684a3afa22d2038e120e8651acaf3a17ce47df2ef1e49f0508621ac9f0f4e3"
+      }
+    },
+    "2306.08754v4": {
+      "url": "https://www.alphaxiv.org/abs/2306.08754v4",
+      "candidate": "candidate-cb30a691c7fbaef4",
+      "preparedAt": "2026-12-07T02:52:17+00:00",
+      "state": "generating",
+      "method": "Signed-in normal Generate overview UI",
+      "nextAction": "Verify matching page and UI receipt; never repeat submission while running.",
+      "downloadedPdf": false,
+      "requestedAt": "2026-12-07T02:52:48+00:00",
+      "observation": "Original ClimSim v4 matching title and abstract verified. Normal Generate overview UI accepted request and showed 14% and five-minute notice. No PDF downloaded."
     }
   },
   "spacingAudit": {
@@ -221,5 +266,5 @@
     "requiredSeconds": 95,
     "finding": "First interval was shorter than the established 95-second preference. No rate-limit notice appeared. Use persisted UTC gate before each further request."
   },
-  "nextAllowedSubmissionUtc": "2026-12-07T02:36:55+00:00"
+  "nextAllowedSubmissionUtc": "2026-12-07T02:53:52+00:00"
 }

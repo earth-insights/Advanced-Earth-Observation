@@ -5,6 +5,7 @@
 - Prompt Federated Learning for Weather Forecasting: Toward Foundation Models on Meteorological Data. IJCAI'2023. [[Paper](https://www.alphaxiv.org/abs/2301.09152)]
 - ClimaX: A foundation model for weather and climate. ICML'2023. [[Paper](https://www.alphaxiv.org/abs/2301.10343) | [Code](https://github.com/microsoft/ClimaX)]
 - Personalized Adapter for Large Meteorology Model on Devices: Towards Weather Foundation Models. NeurIPS'2024. [[Paper](https://www.alphaxiv.org/abs/2405.20348)]
+- A foundation model for the Earth system. Nature'2025. [[Paper](https://www.alphaxiv.org/abs/2405.13063) | [Code](https://github.com/microsoft/aurora)]
 - WeatherGFM: Learning a Weather Generalist Foundation Model via In-context Learning. ICLR'2025. [[Paper](https://www.alphaxiv.org/abs/2411.05420) | [Code](https://github.com/xiangyu-mm/WeatherGFM)]
 
 ## Spatiotemporal Forecasting
@@ -12,6 +13,7 @@
 - Earthformer: Exploring Space-Time Transformers for Earth System Forecasting. NeurIPS'2022. [[Paper](https://www.alphaxiv.org/abs/2207.05833) | [Code](https://github.com/amazon-science/earth-forecasting-transformer)]
 - DYffusion: A Dynamics-informed Diffusion Model for Spatiotemporal Forecasting. NeurIPS'2023. [[Paper](https://www.alphaxiv.org/abs/2306.01984)]
 - PreDiff: Precipitation Nowcasting with Latent Diffusion Models. NeurIPS'2023. [[Paper](https://www.alphaxiv.org/abs/2307.10422)]
+- GPT-ST: Generative Pre-Training of Spatio-Temporal Graph Neural Networks. NeurIPS'2023. [[Paper](https://www.alphaxiv.org/abs/2311.04245) | [Code](https://github.com/HKUDS/GPT-ST)]
 - Multi-modal Learning for Geospatial Vegetation Forecasting. CVPR'2024. [[Paper](https://www.alphaxiv.org/abs/2303.16198)]
 - WeatherGNN: Exploiting Meteo- and Spatial-Dependencies for Local Numerical Weather Prediction Bias-Correction. IJCAI'2024. [[Paper](https://www.alphaxiv.org/abs/2310.05517)]
 - Scaling transformer neural networks for skillful and reliable medium-range weather forecasting. NeurIPS'2024. [[Paper](https://www.alphaxiv.org/abs/2312.03876)]
