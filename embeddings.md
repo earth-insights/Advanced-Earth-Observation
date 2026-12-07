@@ -37,6 +37,7 @@ Reusable satellite embeddings, aligned multimodal representations, and studies o
 - Geolocation Representation from Large Language Models Are Generic Enhancers for Spatio-Temporal Learning. AAAI'2025. [[Paper](https://www.alphaxiv.org/abs/2408.12116)]
 - Poly2Vec: Polymorphic Fourier-Based Encoding of Geospatial Objects for GeoAI Applications. ICML'2025. [[Paper](https://www.alphaxiv.org/abs/2408.14806) | [Code](https://github.com/USC-InfoLab/poly2vec)]
 - Geo2Vec: Shape- and Distance-Aware Neural Representation of Geospatial Entities. AAAI'2026. [[Paper](https://www.alphaxiv.org/abs/2508.19305) | [Code](https://github.com/chuchen2017/GeoNeuralRepresentation)]
+- Localized, High-resolution Geographic Representations with Slepian Functions. ICML'2026. [[Paper](https://www.alphaxiv.org/abs/2602.00392)]
 
 ## Geo-Textual Urban Representations
 

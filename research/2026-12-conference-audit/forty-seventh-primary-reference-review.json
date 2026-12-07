@@ -1,0 +1,816 @@
+{
+  "schemaVersion": 1,
+  "papers": {
+    "2505.14481": {
+      "arxiv": "2505.14481",
+      "candidate": "candidate-bef72f5752d7f559",
+      "title": "PlanGPT-VL: Enhancing Urban Planning with Domain-Specific Vision-Language Models",
+      "source": "https://arxiv.org/html/2505.14481v2",
+      "checkedAt": "2026-12-07T04:50:09+00:00",
+      "downloadedPdf": false,
+      "status": "primary-bibliography-parsed",
+      "sourceSha256": "c4b07ab64182c037af443e65404aa1ddd69e407204534fb92acba99d73752eb7",
+      "bibliographyCount": 65,
+      "parsedBibliographyTitles": 56,
+      "references": [
+        {
+          "title": "Model card and evaluations for claude models",
+          "year": 2023,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2505.14481v2#bib.bib1",
+          "edge": "pair-1bc3ec2fa816073de912118a",
+          "referenceTextSha256": "9874bfac6c85daaf2e365ec32615376c549ead435a51f668f52adad83cd576aa"
+        },
+        {
+          "title": "Baichuan 2: Open large-scale language models ",
+          "year": 2023,
+          "arxiv": "2309.10305",
+          "source": "https://arxiv.org/html/2505.14481v2#bib.bib2",
+          "edge": "pair-087b41c1d37380b9d49e4afb",
+          "referenceTextSha256": "01a311ec13aab89b1798584ac4a06efe73933ba9fd92a86612cecddc303b3ea3"
+        },
+        {
+          "title": "Sharegpt4v: Improving large multi-modal models with better captions",
+          "year": 2024,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2505.14481v2#bib.bib3",
+          "edge": "pair-9768966e6acb6775191eb693",
+          "referenceTextSha256": "f32a6f170cd4d395a5f3b694146919e44c184a411b08f2b33108f87e513361c2"
+        },
+        {
+          "title": "Bring reason to vision: Understanding perception and reasoning through model merging",
+          "year": null,
+          "arxiv": "2505.05464",
+          "source": "https://arxiv.org/html/2505.14481v2#bib.bib4",
+          "edge": "pair-929970adb31f22de2f11ca9b",
+          "referenceTextSha256": "3cea970ff6ad435eb73afd606dec5febffce40463ffe9209e2be04d3f51ca2f7"
+        },
+        {
+          "title": "Do not think that much for 2+3=? on the overthinking of o1-like llms ",
+          "year": null,
+          "arxiv": "2412.21187",
+          "source": "https://arxiv.org/html/2505.14481v2#bib.bib5",
+          "edge": "pair-4c04bdee4905c7b8d3e8e8bc",
+          "referenceTextSha256": "cf6a5400d2d5f6277e3cfbc69fc122e906466387937c6cba61b8c18b1b74e21d"
+        },
+        {
+          "title": "Deepseek-v3 technical report ",
+          "year": 2025,
+          "arxiv": "2412.19437",
+          "source": "https://arxiv.org/html/2505.14481v2#bib.bib8",
+          "edge": "pair-482f47932d87e277497cefb6",
+          "referenceTextSha256": "89176835cdf5af2360d912eece2723e2e05e562b945ee4e260e830c86acff5f4"
+        },
+        {
+          "title": "Mods: Model-oriented data selection for instruction tuning",
+          "year": 2023,
+          "arxiv": "2311.15653",
+          "source": "https://arxiv.org/html/2505.14481v2#bib.bib9",
+          "edge": "pair-95d90b8a98b07ba47560a96d",
+          "referenceTextSha256": "f7bffeb5ade904b8f74e6d256304bc9afe08ff02d4c4a2641cceabd5dc47f382"
+        },
+        {
+          "title": "Glm: General language model pretraining with autoregressive blank infilling",
+          "year": 2022,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2505.14481v2#bib.bib10",
+          "edge": "pair-0da8f6523054fd694db110e1",
+          "referenceTextSha256": "58e1606109e462ade396a21ea433e9e78583b0e5c26d0c407e55cf94c77487c5"
+        },
+        {
+          "title": "Palm 2 technical report ",
+          "year": null,
+          "arxiv": "2305.10403",
+          "source": "https://arxiv.org/html/2505.14481v2#bib.bib12",
+          "edge": "pair-02adf309e1350ae549f851bc",
+          "referenceTextSha256": "c96c94606118e3217f0cce089ec4b4bb9c5c495bd066745799fdd3bba1ba5703"
+        },
+        {
+          "title": "Citygpt: Empowering urban spatial cognition of large language models ",
+          "year": 2024,
+          "arxiv": "2406.13948",
+          "source": "https://arxiv.org/html/2505.14481v2#bib.bib13",
+          "edge": "pair-66a442db3f41319a41e29b08",
+          "referenceTextSha256": "7b2133dbf23d6cfed342abb3a3af79042033c2949150d06b6fed0e48b42118ac"
+        },
+        {
+          "title": "Infinity-mm: Scaling multimodal performance with large-scale and high-quality instruction data",
+          "year": 2024,
+          "arxiv": "2410.18558",
+          "source": "https://arxiv.org/html/2505.14481v2#bib.bib14",
+          "edge": "pair-b6056998da906bab5131440e",
+          "referenceTextSha256": "6493a9992798be4af4c9e92205b8caf7a43ee4d081817c335eb721534367cc0e"
+        },
+        {
+          "title": "Seed1. 5-vl technical report",
+          "year": 2025,
+          "arxiv": "2505.07062",
+          "source": "https://arxiv.org/html/2505.14481v2#bib.bib15",
+          "edge": "pair-905f5521e5a4528dd655ba05",
+          "referenceTextSha256": "92c9640ec7883585097a89ecb225b0fb7bb2df87cd1ee55e3117a282444b91bf"
+        },
+        {
+          "title": "Mammoth-vl: Eliciting multimodal reasoning with instruction tuning at scale",
+          "year": 2024,
+          "arxiv": "2412.05237",
+          "source": "https://arxiv.org/html/2505.14481v2#bib.bib16",
+          "edge": "pair-f9b6526db8b3b23cd1bc3074",
+          "referenceTextSha256": "6db3e649168476eeb727820554dfc50d5dfede097995b14713c96870a4efa463"
+        },
+        {
+          "title": "Collaborative Planning: Shaping Places in Fragmented Societies ",
+          "year": 1997,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2505.14481v2#bib.bib17",
+          "edge": "pair-2019cb48346d863fdb41aa42",
+          "referenceTextSha256": "27a4b14e33cd0a5a9641f06101c8c4c7f81a004a1749d8039ce5bec97bde52ef"
+        },
+        {
+          "title": "Aesbench: An expert benchmark for multimodal large language models on image aesthetics perception",
+          "year": 2024,
+          "arxiv": "2401.08276",
+          "source": "https://arxiv.org/html/2505.14481v2#bib.bib18",
+          "edge": "pair-64a7a2e2b35b3459af6bc269",
+          "referenceTextSha256": "6a4aca4dfd58079d81b80f8c2fe639343130c56bdb76939be52222093e88fd7f"
+        },
+        {
+          "title": "Gqa: A new dataset for real-world visual reasoning and compositional question answering",
+          "year": 2019,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2505.14481v2#bib.bib19",
+          "edge": "pair-bacf58d9cb543a885e132622",
+          "referenceTextSha256": "86ead64a099eda25743881f5e165cc6a0c367bdd2ccbc55a0c5d652d8eebde51"
+        },
+        {
+          "title": "Prismatic vlms: Investigating the design space of visually-conditioned language models ",
+          "year": 2024,
+          "arxiv": "2402.07865",
+          "source": "https://arxiv.org/html/2505.14481v2#bib.bib21",
+          "edge": "pair-65754cbbf7c3355cf1c7429c",
+          "referenceTextSha256": "b4ab30e6f18dbb53d45c4789cddd2bc16586b6b212a4bb6909f697b0d6b9f390"
+        },
+        {
+          "title": "Med-r1: Reinforcement learning for generalizable medical reasoning in vision-language models",
+          "year": 2025,
+          "arxiv": "2503.13939",
+          "source": "https://arxiv.org/html/2505.14481v2#bib.bib22",
+          "edge": "pair-3cc52b32dd77918e7b4ece4d",
+          "referenceTextSha256": "e892b511695b8e8a2e07ea037338e6673e7a132aa8fc49e42d9abd05fadea9b3"
+        },
+        {
+          "title": "Llava-med: Training a large language-and-vision assistant for biomedicine in one day",
+          "year": null,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2505.14481v2#bib.bib23",
+          "edge": "pair-26c4f38277e25b5b6bae4c75",
+          "referenceTextSha256": "4d670bcac94fc6ab229a767bdfac780e1c5a5a0db122fab727423fa8ca761ce9"
+        },
+        {
+          "title": "Llava-med: Training a large language-and-vision assistant for biomedicine in one day",
+          "year": null,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2505.14481v2#bib.bib24",
+          "edge": "pair-26c4f38277e25b5b6bae4c75",
+          "referenceTextSha256": "01b278cc4236ce5960040d4d5a49c0de0904f5e1bfa4ea8d43e3d1d3699e7cff"
+        },
+        {
+          "title": "Evaluating object hallucination in large vision-language models",
+          "year": null,
+          "arxiv": "2305.10355",
+          "source": "https://arxiv.org/html/2505.14481v2#bib.bib25",
+          "edge": "pair-4ed1f8f9767a067a6fddb64f",
+          "referenceTextSha256": "9b8cb33a0b1e13c67e742db698460bb9e748f3f765451a66cd8ebad949b25eb4"
+        },
+        {
+          "title": "Designprobe: A graphic design benchmark for multimodal large language models",
+          "year": 2024,
+          "arxiv": "2404.14801",
+          "source": "https://arxiv.org/html/2505.14481v2#bib.bib26",
+          "edge": "pair-11e8e9f558fa11f4dd7a3f38",
+          "referenceTextSha256": "3d5857d58c9fc6e88b6f6f1d37d569f432afb93b9751f94fa7b1f1bad1413bf5"
+        },
+        {
+          "title": "Visual instruction tuning ",
+          "year": 2023,
+          "arxiv": "2304.08485",
+          "source": "https://arxiv.org/html/2505.14481v2#bib.bib27",
+          "edge": "pair-77f7b3aa8215a09227cd4d43",
+          "referenceTextSha256": "8803ddb6391ff8823b920657c5409cb1d470330b0b0bf6df629d2636747c76a6"
+        },
+        {
+          "title": "Mm-instruct: Generated visual instructions for large multimodal model alignment",
+          "year": null,
+          "arxiv": "2406.19736",
+          "source": "https://arxiv.org/html/2505.14481v2#bib.bib28",
+          "edge": "pair-926892f47f6a2478b26a3282",
+          "referenceTextSha256": "415ee170beab0b169c6a7d7295877d24e3a359c5faccd7e1519cffb407fbdc08"
+        },
+        {
+          "title": "Mminstruct: A high-quality multi-modal instruction tuning dataset with extensive diversity",
+          "year": null,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2505.14481v2#bib.bib29",
+          "edge": "pair-15370e85c1923e932fbce924",
+          "referenceTextSha256": "056eb758a51efeaf4ce0ebf7a5ae45e5a3d279146aafeb1c9fdabf904eb93950"
+        },
+        {
+          "title": "#instag: Instruction tagging for analyzing supervised fine-tuning of large language models ",
+          "year": 2023,
+          "arxiv": "2308.07074",
+          "source": "https://arxiv.org/html/2505.14481v2#bib.bib30",
+          "edge": "pair-0f96046199fc234ca7fc9ce2",
+          "referenceTextSha256": "34a557bb1ada72225a9beecf0cd8e611c52f7e371e45d45063e5c52d292467ac"
+        },
+        {
+          "title": "Mmevol: Empowering multimodal large language models with evol-instruct ",
+          "year": 2024,
+          "arxiv": "2409.05840",
+          "source": "https://arxiv.org/html/2505.14481v2#bib.bib31",
+          "edge": "pair-087eb36ad76ac4e7639dd77c",
+          "referenceTextSha256": "40d9cb766d86a9620351bc714c0263349bca1a1d4150009144cf56105bb3850f"
+        },
+        {
+          "title": "Medvlm-r1: Incentivizing medical reasoning capability of vision-language models (vlms) via reinforcement learning",
+          "year": 2025,
+          "arxiv": "2502.19634",
+          "source": "https://arxiv.org/html/2505.14481v2#bib.bib37",
+          "edge": "pair-36582d09b758419cce2b6aa4",
+          "referenceTextSha256": "d7ecb9f2475dc572efca9c0d67ea8a43e84df69f93203918ea54034ac95e6ec9"
+        },
+        {
+          "title": "Nuscenes-qa: A multi-modal visual question answering benchmark for autonomous driving scenario",
+          "year": 2024,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2505.14481v2#bib.bib38",
+          "edge": "pair-d0b12af722b67f9ad014f346",
+          "referenceTextSha256": "37e4c09ed78d61337579d448e428edbf3e6e349aa26a4858c802f5773bd4abdd"
+        },
+        {
+          "title": "Qwen2.5 technical report ",
+          "year": 2025,
+          "arxiv": "2412.15115",
+          "source": "https://arxiv.org/html/2505.14481v2#bib.bib39",
+          "edge": "pair-7093fbf787e935fc4ca0f431",
+          "referenceTextSha256": "1c8bb3e4f5bfdaac960d1532d4629f51cdd82156ca74d16775287e64d39edf11"
+        },
+        {
+          "title": "Vlm-r1: A stable and generalizable r1-style large vision-language model",
+          "year": 2025,
+          "arxiv": "2504.07615",
+          "source": "https://arxiv.org/html/2505.14481v2#bib.bib40",
+          "edge": "pair-66a9fb804f3909a76eceec60",
+          "referenceTextSha256": "819bd194af601d8eff42f32b2a398a43dfb46f4c51228b5a8e4b9471603dc81b"
+        },
+        {
+          "title": "Hybridflow: A flexible and efficient rlhf framework",
+          "year": 2024,
+          "arxiv": "2409.19256",
+          "source": "https://arxiv.org/html/2505.14481v2#bib.bib41",
+          "edge": "pair-25e3e3f5511cc614287763a5",
+          "referenceTextSha256": "3066bf60abbbe98d25b5d2fbaee11d295afe6ab5b10aca6df0f168a54c7fc00b"
+        },
+        {
+          "title": "Drivelm: Driving with graph visual question answering",
+          "year": 2024,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2505.14481v2#bib.bib42",
+          "edge": "pair-fc92954ed3a91e34ec802a4b",
+          "referenceTextSha256": "2c64e47bc25cf8a913617f036e769b903e9b7a184b1b157cdc0917c628edaa07"
+        },
+        {
+          "title": "A framework for planning practice and education",
+          "year": 1995,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2505.14481v2#bib.bib43",
+          "edge": "pair-6287b1f61ed404525b8ca8a4",
+          "referenceTextSha256": "d5fd9aa32166b575af1677d7774b94607ef241a4a6d984363707b3f3e21d86d6"
+        },
+        {
+          "title": "Mm-verify: Enhancing multimodal reasoning with chain-of-thought verification",
+          "year": 2025,
+          "arxiv": "2502.13383",
+          "source": "https://arxiv.org/html/2505.14481v2#bib.bib44",
+          "edge": "pair-4aebd2dd8cae0dc953da9c01",
+          "referenceTextSha256": "e31b33d432a08e7a87391388746f02437b0bd18be9225b0297d3ad934b428546"
+        },
+        {
+          "title": "Llama: Open and efficient foundation language models",
+          "year": 2023,
+          "arxiv": "2302.13971",
+          "source": "https://arxiv.org/html/2505.14481v2#bib.bib45",
+          "edge": "pair-3b08a744101798298c75d6ee",
+          "referenceTextSha256": "6c1a337def90f9702e70626ee69fe0a0b7b3059d05062576a0854718379261b9"
+        },
+        {
+          "title": "Mathgpt - an exploration into the field of mathematics with large language models",
+          "year": 2023,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2505.14481v2#bib.bib46",
+          "edge": "pair-d1e03bdeed3bab0cb79c4955",
+          "referenceTextSha256": "2d87281b455012fcad2f9159e52a53df10fc9cf3ec4d21cfaf2017542d074667"
+        },
+        {
+          "title": "Huatuo: Tuning llama model with chinese medical knowledge",
+          "year": 2023,
+          "arxiv": "2304.06975",
+          "source": "https://arxiv.org/html/2505.14481v2#bib.bib47",
+          "edge": "pair-e8dcb051cfc95f3fcf6aa887",
+          "referenceTextSha256": "94fabd31eda8e3d1ada54b358460ff9e313d63e82b6a34e9a2015c380b35045c"
+        },
+        {
+          "title": "Qwen2-vl: Enhancing vision-language model’s perception of the world at any resolution ",
+          "year": null,
+          "arxiv": "2409.12191",
+          "source": "https://arxiv.org/html/2505.14481v2#bib.bib48",
+          "edge": "pair-dcc00c6a689e950960512bbb",
+          "referenceTextSha256": "032e59394812d70ddc4aec673cd54d930c633226c6d8fd1a2c96e4cc8a475fae"
+        },
+        {
+          "title": "Qwen2-vl: Enhancing vision-language model’s perception of the world at any resolution",
+          "year": null,
+          "arxiv": "2409.12191",
+          "source": "https://arxiv.org/html/2505.14481v2#bib.bib49",
+          "edge": "pair-dcc00c6a689e950960512bbb",
+          "referenceTextSha256": "d56012ffb8a3024411ca6bc259a3cbbe2faedd3f6d32b2c76977f7f505c8dd1f"
+        },
+        {
+          "title": "Self-instruct: Aligning language model with self generated instructions",
+          "year": 2022,
+          "arxiv": "2212.10560",
+          "source": "https://arxiv.org/html/2505.14481v2#bib.bib50",
+          "edge": "pair-9fcbc4d38c3153d9445729d6",
+          "referenceTextSha256": "336532c22ba572c2ca9acda5e39020c9376d84fe22b54025f172aeeffb2ee945"
+        },
+        {
+          "title": "C-pack: Packed resources for general chinese embeddings",
+          "year": 2024,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2505.14481v2#bib.bib51",
+          "edge": "pair-afdb896f40212b9a79c137f6",
+          "referenceTextSha256": "8b861dc5a7d49e6ba1d938f7dff03c83bb0dfeb4173d2979710d59828b988522"
+        },
+        {
+          "title": "Doctorglm: Fine-tuning your chinese doctor is not a herculean task",
+          "year": 2023,
+          "arxiv": "2304.01097",
+          "source": "https://arxiv.org/html/2505.14481v2#bib.bib52",
+          "edge": "pair-99ec8bd371ed45cebbc0d86b",
+          "referenceTextSha256": "6ec82a4c9e54096f9a0002c4a04601555b4d0143bab0a29540beebbf994fc455"
+        },
+        {
+          "title": "Llava-cot: Let vision language models reason step-by-step ",
+          "year": 2025,
+          "arxiv": "2411.10440",
+          "source": "https://arxiv.org/html/2505.14481v2#bib.bib53",
+          "edge": "pair-5d2bc0ef9ad72b0ae447d74b",
+          "referenceTextSha256": "51cfddfc3c651d585e49f20206b3efc6cff84122e843380fea5dfae4c37ad3a5"
+        },
+        {
+          "title": "Rlaif-v: Aligning mllms through open-source ai feedback for super gpt-4v trustworthiness",
+          "year": 2024,
+          "arxiv": "2405.17220",
+          "source": "https://arxiv.org/html/2505.14481v2#bib.bib54",
+          "edge": "pair-a0501f3f54c295ca617c2c05",
+          "referenceTextSha256": "68b44edfe242b0c9eb69907466e3e528042d7ed9a613736764e08cacb4e57a81"
+        },
+        {
+          "title": "Mmmu: A massive multi-discipline multimodal understanding and reasoning benchmark for expert agi",
+          "year": 2024,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2505.14481v2#bib.bib55",
+          "edge": "pair-b4a6e17e2bf6da602a59b302",
+          "referenceTextSha256": "2b3b6503e7ff0f64475d4104ec2c40add717cf69b0b55e3f906b50e29f71c611"
+        },
+        {
+          "title": "Lmms-eval: Reality check on the evaluation of large multimodal models ",
+          "year": null,
+          "arxiv": "2407.12772",
+          "source": "https://arxiv.org/html/2505.14481v2#bib.bib56",
+          "edge": "pair-0c0984505b70be99e55a8364",
+          "referenceTextSha256": "d3352e8866e06030ff131eead405a67d685b1d0bfa3ff59a1196f28951f296d6"
+        },
+        {
+          "title": "Oasis: One image is all you need for multimodal instruction data synthesis",
+          "year": 2025,
+          "arxiv": "2503.08741",
+          "source": "https://arxiv.org/html/2505.14481v2#bib.bib57",
+          "edge": "pair-4a0ff80b0a50fb8ca705a328",
+          "referenceTextSha256": "954aecae70cd4fa46d11e6f99d949a417ddfed59906d2f47237577891307cce4"
+        },
+        {
+          "title": "Trafficgpt: Viewing, processing and interacting with traffic foundation models ",
+          "year": null,
+          "arxiv": "2309.06719",
+          "source": "https://arxiv.org/html/2505.14481v2#bib.bib58",
+          "edge": "pair-b5f7ba2b565ee0cd3bfbdf4d",
+          "referenceTextSha256": "839d1c45db93d3dab95b1256f564e0fd14fd3ee7abff604cce2706785df0d772"
+        },
+        {
+          "title": "Xuanyuan 2.0: A large chinese financial chat model with hundreds of billions parameters ",
+          "year": null,
+          "arxiv": "2305.12002",
+          "source": "https://arxiv.org/html/2505.14481v2#bib.bib59",
+          "edge": "pair-e2d0ee33f3a2272d4fcabd9c",
+          "referenceTextSha256": "8a9a9f8b386ab50e3f13441a00bf00b3f8fac0f18a3518d221b44d8afe38cc49"
+        },
+        {
+          "title": "Mapgpt: an autonomous framework for mapping by integrating large language model and cartographic tools",
+          "year": null,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2505.14481v2#bib.bib60",
+          "edge": "pair-ddb6424a21a2ecf4dcb31bf8",
+          "referenceTextSha256": "4cc71e142303278eb1488ced647045ca31db4f82870576caf7bad57dfae22695"
+        },
+        {
+          "title": "Bb-geogpt: A framework for learning a large language model for geographic information science",
+          "year": null,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2505.14481v2#bib.bib61",
+          "edge": "pair-ab4b7266dde56d22ee9f5eea",
+          "referenceTextSha256": "0761ff3abc48bea750918c1e97ee01392d0faed390ec366261084d7f34540183"
+        },
+        {
+          "title": "Uniaa: A unified multi-modal image aesthetic assessment baseline and benchmark",
+          "year": 2024,
+          "arxiv": "2404.09619",
+          "source": "https://arxiv.org/html/2505.14481v2#bib.bib62",
+          "edge": "pair-a40f050c00331a6d99a04567",
+          "referenceTextSha256": "600a397b9a541e90dcb19c27bea25abb5bab6d7a188e19cf673b86998b0e6bbf"
+        },
+        {
+          "title": "Fanno: Augmenting high-quality instruction data with open-sourced llms only ",
+          "year": null,
+          "arxiv": "2408.01323",
+          "source": "https://arxiv.org/html/2505.14481v2#bib.bib63",
+          "edge": "pair-b811bd4731404e15ba2519c1",
+          "referenceTextSha256": "09d0a8eaa9cf201a3bc4494342a70686aea90614b0b5cf7aace45a30efbfb839"
+        },
+        {
+          "title": "Plangpt: Enhancing urban planning with tailored language model and efficient retrieval",
+          "year": null,
+          "arxiv": "2402.19273",
+          "source": "https://arxiv.org/html/2505.14481v2#bib.bib64",
+          "edge": "pair-157c15f03bc5e978ea015090",
+          "referenceTextSha256": "13a4962fca475f16635054c0180c37eb3d61f065410706001a906f56c13cd140"
+        },
+        {
+          "title": "Internvl3: Exploring advanced training and test-time recipes for open-source multimodal models",
+          "year": 2025,
+          "arxiv": "2504.10479",
+          "source": "https://arxiv.org/html/2505.14481v2#bib.bib65",
+          "edge": "pair-eed8c8deb5465de6b8beaaf4",
+          "referenceTextSha256": "cc01a6fcd423fa48feadca1f3430b20aada579af70ceedcb183876146586e9f3"
+        }
+      ],
+      "frontierReferenceCandidates": [
+        {
+          "title": "Citygpt: Empowering urban spatial cognition of large language models ",
+          "year": 2024,
+          "arxiv": "2406.13948",
+          "source": "https://arxiv.org/html/2505.14481v2#bib.bib13",
+          "edge": "pair-66a442db3f41319a41e29b08",
+          "referenceTextSha256": "7b2133dbf23d6cfed342abb3a3af79042033c2949150d06b6fed0e48b42118ac",
+          "candidate": "candidate-46dbd8ca5afae0aa",
+          "existingPaperId": "arxiv-2406.13948"
+        }
+      ],
+      "reviewedSectionEvidence": [
+        {
+          "heading": "2 Related Works",
+          "characters": 2170,
+          "sha256": "ba8e1e0f1de2276e78f7d79a1d33306f431623d3dea6fb0aba36c400393439bf"
+        },
+        {
+          "heading": "3 Method",
+          "characters": 7010,
+          "sha256": "78a6e4321f13e3fa4120c0a1a680b35869fb665f85f7ed2928cc6c3b10470c23"
+        },
+        {
+          "heading": "3.5 Training Methodology",
+          "characters": 706,
+          "sha256": "f3687903f7dfd71d21b820cf280f79dcf272c586a3d703bfb2eefaa86a972129"
+        },
+        {
+          "heading": "4 Experiments",
+          "characters": 4448,
+          "sha256": "83345f29262cd4c5744086ac5ebb7e4418a68520b467a202ff1959eb80a2dfad"
+        },
+        {
+          "heading": "4.1 Experimental Setup",
+          "characters": 1463,
+          "sha256": "8fcc87351e2c7ca05ee310e56c72dcc49a1ad07be3fad5972d214ae4c6a758a8"
+        },
+        {
+          "heading": "4.2 Main Results",
+          "characters": 1384,
+          "sha256": "f42a2f550b956fecf2c4c04f2c653608e16315ea92a7006e6d7e342788e75861"
+        }
+      ],
+      "tableEvidence": [
+        {
+          "characters": 2056,
+          "sha256": "38a9f1569791cd6b2303854a9d588e8e2476d3f62cfa70c67336e53ff358daca"
+        },
+        {
+          "characters": 1007,
+          "sha256": "faf87fd5927aec8625367f881b1c3340063e429a5d651d963c3ac8b504e5c5e5"
+        }
+      ]
+    },
+    "2506.21805": {
+      "arxiv": "2506.21805",
+      "candidate": "candidate-321164a0026c46bc",
+      "title": "CitySim: Modeling Urban Behaviors and City Dynamics with Large-Scale LLM-Driven Agent Simulation",
+      "source": "https://arxiv.org/html/2506.21805v1",
+      "checkedAt": "2026-12-07T04:50:12+00:00",
+      "downloadedPdf": false,
+      "status": "primary-bibliography-parsed",
+      "sourceSha256": "895768231ced34a95bfeb3c802bee09e3ef970aadcfa7b301e02eaf69bce89a8",
+      "bibliographyCount": 30,
+      "parsedBibliographyTitles": 29,
+      "references": [
+        {
+          "title": "Generative adversarial reviews: When llms become the critic",
+          "year": 2024,
+          "arxiv": "2412.10415",
+          "source": "https://arxiv.org/html/2506.21805v1#bib.bib1",
+          "edge": "pair-179a75f5e252116f5e49a66d",
+          "referenceTextSha256": "475f81b7662e7b571b63d6b247b047b19aeff4371ba915036b5e56a17a5c9363"
+        },
+        {
+          "title": "Simuser: Simulating user behavior with large language models for recommender system evaluation",
+          "year": 2025,
+          "arxiv": "2504.12722",
+          "source": "https://arxiv.org/html/2506.21805v1#bib.bib2",
+          "edge": "pair-c966542a65e7b41827d50884",
+          "referenceTextSha256": "8aec879e7fd931084eb11c46e8b8c1bd127fb3531b3ea2389471af7066dd9af5"
+        },
+        {
+          "title": "Can large language models be an alternative to human evaluations?",
+          "year": 2023,
+          "arxiv": "2305.01937",
+          "source": "https://arxiv.org/html/2506.21805v1#bib.bib3",
+          "edge": "pair-ea7e09f1c8370886ea198d56",
+          "referenceTextSha256": "1fdc59a3fd3ed0880b2add10afe34e1f9727aa1f2232164c2e4e1078fc02bf75"
+        },
+        {
+          "title": "Agent-based computational models and generative social science",
+          "year": 1999,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2506.21805v1#bib.bib4",
+          "edge": "pair-909d529707793c3d689a5b1e",
+          "referenceTextSha256": "960b671a78c2f715c33d89dbad506fbb9c6799cb597cf63693e55d139920c82f"
+        },
+        {
+          "title": "Citybench: Evaluating the capabilities of large language model as world model",
+          "year": 2024,
+          "arxiv": "2406.13945",
+          "source": "https://arxiv.org/html/2506.21805v1#bib.bib5",
+          "edge": "pair-51bb87225a8279ae7c54d743",
+          "referenceTextSha256": "c65142a9b7d4455c920568232aef3cc3edbb9be041fc9cd7338bfc61b4ae400c"
+        },
+        {
+          "title": "Large language models empowered agent-based modeling and simulation: A survey and perspectives",
+          "year": 2024,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2506.21805v1#bib.bib6",
+          "edge": "pair-b8ae5effc1ebdac87d2669a5",
+          "referenceTextSha256": "9aaff69bf56413159e81a6e60361ceea82b61a663863cb05a8a9fc7e9c52078c"
+        },
+        {
+          "title": "Towards an llm-powered social digital twinning platform",
+          "year": 2025,
+          "arxiv": "2505.10681",
+          "source": "https://arxiv.org/html/2506.21805v1#bib.bib7",
+          "edge": "pair-f874da68b6505313cb3f87d4",
+          "referenceTextSha256": "453bc46db2aef4bee592a2143fef0d2a3d44993e0349782c51fdbe7ed7ba6fc9"
+        },
+        {
+          "title": "Integrating explanation and prediction in computational social science",
+          "year": 2021,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2506.21805v1#bib.bib8",
+          "edge": "pair-8ad54cedc162404660f1dfdd",
+          "referenceTextSha256": "73be76639e263949153d5e0b242a6fa947a8e0afff514cf8932f311786846124"
+        },
+        {
+          "title": "Metagpt: Meta programming for A multi-agent collaborative framework",
+          "year": 2024,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2506.21805v1#bib.bib9",
+          "edge": "pair-a71f354a90b7ec97df46e08a",
+          "referenceTextSha256": "50e18f46a7072c6d115b886ae5299dfad65078639c73a125684463cfaba3b1dc"
+        },
+        {
+          "title": "Maslow’s hierarchy of needs",
+          "year": 2007,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2506.21805v1#bib.bib10",
+          "edge": "pair-280b18bc25222f5dc1a72cde",
+          "referenceTextSha256": "0aea34850cc90e1ddcd5fb1c462470af84614ea150ca896da614766b74c57db2"
+        },
+        {
+          "title": "Cognitive neuroscience of emotional memory",
+          "year": 2006,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2506.21805v1#bib.bib11",
+          "edge": "pair-19cc75dddd924bba624f1078",
+          "referenceTextSha256": "48cc6df93d7374a5ba6052aca83046c60e935c05af3eb42340afb159242ff9af"
+        },
+        {
+          "title": "Computational social science",
+          "year": 2009,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2506.21805v1#bib.bib12",
+          "edge": "pair-262214a36deab3bc4da394f7",
+          "referenceTextSha256": "1adc7584521f9659974eb2a3a81481eb4d83410317084ba75caf01058c069826"
+        },
+        {
+          "title": "Camel: Communicative agents for “mind” exploration of large language model society",
+          "year": 2023,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2506.21805v1#bib.bib13",
+          "edge": "pair-daf63f29198c6f4685e8f644",
+          "referenceTextSha256": "a15b8ab0cb5d8f76a6266ff753ac0ff08228a41cfe4f5fda5e65360fdee65f3a"
+        },
+        {
+          "title": "Large language models as recommender systems: A study of popularity bias",
+          "year": 2024,
+          "arxiv": "2406.01285",
+          "source": "https://arxiv.org/html/2506.21805v1#bib.bib14",
+          "edge": "pair-0768526e73ead817aff10d30",
+          "referenceTextSha256": "fbf2d3d5112c3b79500e7fafb1456e7000f2b61994e91202516498ccc75975c5"
+        },
+        {
+          "title": "Modeling pedestrian flows: Agent-based simulations of pedestrian activity for land use distributions in urban developments",
+          "year": 2021,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2506.21805v1#bib.bib15",
+          "edge": "pair-661cd8ced10cd9eb83873685",
+          "referenceTextSha256": "b7dc17874f81ba04cd1d9a39c335a3db7e0664cce592800808f5236da601302b"
+        },
+        {
+          "title": "Tutorial on agent-based modeling and simulation",
+          "year": 2005,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2506.21805v1#bib.bib16",
+          "edge": "pair-04cdb54b7245724f54bc7e7f",
+          "referenceTextSha256": "9f249e5e9f5bdec540e8690abab6a8cc8f930f760bf65a2b9397ad39aec96e44"
+        },
+        {
+          "title": "Generative agents: Interactive simulacra of human behavior",
+          "year": null,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2506.21805v1#bib.bib18",
+          "edge": "pair-7eaebbe9d5563aa61ad96c30",
+          "referenceTextSha256": "281137621ee53fe0554979efec9398856fc39956164381a6327a2449c046c9be"
+        },
+        {
+          "title": "Generative agents: Interactive simulacra of human behavior",
+          "year": null,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2506.21805v1#bib.bib19",
+          "edge": "pair-7eaebbe9d5563aa61ad96c30",
+          "referenceTextSha256": "c7491062213eda09ac51642827fa14d154ac562c0fd25cd2183ea68cb77db6bb"
+        },
+        {
+          "title": "Generative agent simulations of 1,000 people ",
+          "year": 2024,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2506.21805v1#bib.bib20",
+          "edge": "pair-0c83b6a2a5307ef104895913",
+          "referenceTextSha256": "a1a675f4db5d2570db46929526b1dbcf47178ddb108de618f31ab0efe892573e"
+        },
+        {
+          "title": "Agentsociety: Large-scale simulation of llm-driven generative agents advances understanding of human behaviors and society",
+          "year": 2025,
+          "arxiv": "2502.08691",
+          "source": "https://arxiv.org/html/2506.21805v1#bib.bib21",
+          "edge": "pair-0d62a038554f6883d90c8605",
+          "referenceTextSha256": "e5de915b2de3f8d00697156ddea8df7735cc3fb7cd08c9b543933dc1a695fbfb"
+        },
+        {
+          "title": "Survey on time use and leisure activities",
+          "year": 2024,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2506.21805v1#bib.bib22",
+          "edge": "pair-ec4858f5408348fb1f785867",
+          "referenceTextSha256": "1bc213dcaefa3761b9646e8dbe960a09801671fa44dc1f4070985e660b2af8a8"
+        },
+        {
+          "title": "Humanoid agents: Platform for simulating human-like generative agents",
+          "year": 2023,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2506.21805v1#bib.bib23",
+          "edge": "pair-58ba6f567c1396f6945980f2",
+          "referenceTextSha256": "66fe30cd648767afea97c86a8bfb202bf5ffd71ba06e9172186140f398cc6e3c"
+        },
+        {
+          "title": "Chain-of-thought prompting elicits reasoning in large language models",
+          "year": 2022,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2506.21805v1#bib.bib24",
+          "edge": "pair-5294e5a509ef87947c62dce8",
+          "referenceTextSha256": "56bd63b31a3642d76c02524fc5d7074235b018b7c57f357adee72a162a2b4718"
+        },
+        {
+          "title": "An Introduction to Agent-Based Modeling: Modeling Natural, Social, and Engineered Complex Systems with Netlogo ",
+          "year": 2015,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2506.21805v1#bib.bib25",
+          "edge": "pair-f47157e3f65c7303aba8f34c",
+          "referenceTextSha256": "b0a9d8370eeb0d099a5c03aba0708c4b288c19223e5790a95dc9592989f3b354"
+        },
+        {
+          "title": "Exploring human mobility patterns in urban scenarios: A trajectory data perspective",
+          "year": 2018,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2506.21805v1#bib.bib26",
+          "edge": "pair-6d42731e4598f5b540f0097b",
+          "referenceTextSha256": "61bd31253bba69590e8d4bd209e40c9cf6fc6d4e9aa3af009980ec70426e227f"
+        },
+        {
+          "title": "Mobilecity: An efficient framework for large-scale urban behavior simulation",
+          "year": 2025,
+          "arxiv": "2504.16946",
+          "source": "https://arxiv.org/html/2506.21805v1#bib.bib27",
+          "edge": "pair-d1e61724cea18e2e0bedea6b",
+          "referenceTextSha256": "82c355e22f350a67ff12e06f0d0709c6984455e1bc7ef89deb373857c5d1821c"
+        },
+        {
+          "title": "Affordable generative agents ",
+          "year": 2024,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2506.21805v1#bib.bib28",
+          "edge": "pair-221a00dd8a612ee0f0828167",
+          "referenceTextSha256": "d9156bc049217c47d7d46f3408d3053a06a858f47fbb857962732779ef9720db"
+        },
+        {
+          "title": "The ai economist: Taxation policy design via two-level deep multiagent reinforcement learning",
+          "year": 2022,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2506.21805v1#bib.bib29",
+          "edge": "pair-ee27403190564d9141e2a410",
+          "referenceTextSha256": "ea5a39ad681a719bad1adde1bb12c08475de2a069b19b9b1ff160fa8501cc565"
+        },
+        {
+          "title": "Agents: An open-source framework for autonomous language agents ",
+          "year": 2023,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2506.21805v1#bib.bib30",
+          "edge": "pair-d504d1a7187b0fccad1305de",
+          "referenceTextSha256": "e9343fedd3ce5f5752fa9427bae94bed619ab3607a7d928724e008c0834133f4"
+        }
+      ],
+      "frontierReferenceCandidates": [
+        {
+          "title": "Mobilecity: An efficient framework for large-scale urban behavior simulation",
+          "year": 2025,
+          "arxiv": "2504.16946",
+          "source": "https://arxiv.org/html/2506.21805v1#bib.bib27",
+          "edge": "pair-d1e61724cea18e2e0bedea6b",
+          "referenceTextSha256": "82c355e22f350a67ff12e06f0d0709c6984455e1bc7ef89deb373857c5d1821c",
+          "candidate": "candidate-9459dc517534ea18",
+          "existingPaperId": null
+        }
+      ],
+      "reviewedSectionEvidence": [
+        {
+          "heading": "2 Related Work",
+          "characters": 2070,
+          "sha256": "420327c835996a897185514f9ea258ec9fbb1bdd401ebb0ab6d31dfe376c22d9"
+        },
+        {
+          "heading": "3 Method",
+          "characters": 11896,
+          "sha256": "6411eb6498b4180995dc78bc597acd6aa12ff4f4f3e99863f52c7db184f7470d"
+        },
+        {
+          "heading": "4 Experiments",
+          "characters": 5655,
+          "sha256": "b9a0d34b7981a64ff6da9f35d0053475a9394a70b801106d56dd4720c07c1cc0"
+        },
+        {
+          "heading": "Appendix A Experimental Setup",
+          "characters": 8042,
+          "sha256": "abaf6b5943272860a1880ba833b4bbf2b9623210d70e61ee20b920af83f2bcff"
+        },
+        {
+          "heading": "Appendix C Additional Experiments",
+          "characters": 5867,
+          "sha256": "e3647ae0e6850d6ce20df2aa6e693f1f173377003383de560cbebf819a244f98"
+        }
+      ],
+      "tableEvidence": [
+        {
+          "characters": 371,
+          "sha256": "dfc3d6417caf4ad5d1158ca6ddc223986cca431582b79f61ebe916e4eb002596"
+        },
+        {
+          "characters": 714,
+          "sha256": "73b46bab0023c24e54afe542379f508eae3c301b3373bbd3387467c7c408f5fc"
+        }
+      ]
+    }
+  }
+}

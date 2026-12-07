@@ -151,5 +151,82 @@
     "oldTrackedGuideDiffs": 0,
     "citationGraphOldRecordsPreserved": true,
     "browserQa": "pending deployed bilingual body and image verification"
+  },
+  "publicationVerification": {
+    "checkedAt": "2026-12-07T04:46:49.878865+00:00",
+    "sha": "b8b575ce1dbe9ed6006b63d20ad5d441c1d885ce",
+    "papers": 834,
+    "alphaXivGuides": 767,
+    "newGuidesVerified": 4,
+    "publicCatalogMatchesLocal": true,
+    "responseCacheFiles": 0,
+    "exactShaVerified": true,
+    "pagesRun": 47751175436,
+    "pagesConclusion": "success"
+  },
+  "browserQa": {
+    "checkedAt": "2026-12-07T04:48:29.092139+00:00",
+    "languagesVerified": [
+      "en",
+      "zh"
+    ],
+    "width": 1280,
+    "scrollWidth": 1265,
+    "allGuideImagesLoaded": true,
+    "layoutInspected": true,
+    "images": {
+      "arxiv-2603.22153": [
+        1721,
+        2000,
+        1962,
+        997,
+        2000,
+        2000
+      ],
+      "arxiv-2512.08503": [
+        913,
+        914,
+        1036,
+        914,
+        2000
+      ],
+      "arxiv-2505.18726": [
+        3376,
+        3354,
+        1615
+      ],
+      "arxiv-2608.28891": [
+        947
+      ]
+    },
+    "observation": "One source figure has dark lettering over transparency; inspect a scoped light image backing in the subsequent batch."
+  },
+  "temporaryResponseCleanup": {
+    "checkedAt": "2026-12-07T04:48:29.103316+00:00",
+    "files": 4,
+    "bytes": 94199,
+    "deletedExactFiles": [
+      {
+        "path": "C:\\Users\\liky1\\Documents\\Codex\\2026-12-06\\new-chat\\work\\conference-expansion-staging\\references44.log",
+        "bytes": 32567,
+        "sha256": "adcdd786dadb28815d31a5432246104e500f8ea440469eebe77b9d509794df89"
+      },
+      {
+        "path": "C:\\Users\\liky1\\Documents\\Codex\\2026-12-06\\new-chat\\work\\conference-expansion-staging\\primary-html44.log",
+        "bytes": 59359,
+        "sha256": "5bd8b1a600a54fe410a85326801abae69b9514a902c85b88c1575211034dcfb3"
+      },
+      {
+        "path": "C:\\Users\\liky1\\Documents\\Codex\\2026-12-06\\new-chat\\work\\conference-expansion-staging\\primary44.log",
+        "bytes": 2114,
+        "sha256": "f51442106aa3913bf4b7d2c56a87ff529dc698632263effb373b09614a7b1fcd"
+      },
+      {
+        "path": "C:\\Users\\liky1\\Documents\\Codex\\2026-12-06\\new-chat\\work\\conference-expansion-staging\\tests44.log",
+        "bytes": 159,
+        "sha256": "35a6f670f9da1c4ab7fa2ce9d82692e392e196f4584fe65989769cb12047cca1"
+      }
+    ],
+    "retained": "Compact source checks, citation records and production assets. No PDFs downloaded for these alphaXiv-matched papers."
   }
 }

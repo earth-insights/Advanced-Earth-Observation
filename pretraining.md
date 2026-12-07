@@ -188,6 +188,7 @@ See [Earth observation embeddings](embeddings.md) for TESSERA, VLM2GeoVec, Geo-E
 - How Much of a Model Do We Need? Redundancy and Slimmability in Remote Sensing Foundation Models. NeurIPS'2026. [[Paper](https://www.alphaxiv.org/abs/2601.22841)]
 - Brewing Stronger Features: Dual-Teacher Distillation for Multispectral Earth Observation. CVPR'2026. [[Paper](https://www.alphaxiv.org/abs/2602.19863)]
 - Spectrally Distilled Representations Aligned with Instruction-Augmented LLMs for Satellite Imagery. CVPR'2026. [[Paper](https://www.alphaxiv.org/abs/2602.22613) | [Project](https://ikhado.github.io/sattxt/) | [Code](https://github.com/ikhado/sattxt)]
+- SIMPLER: Efficient Foundation Model Adaptation via Similarity-Guided Layer Pruning for Earth Observation. ECCV'2026. [[Paper](https://www.alphaxiv.org/abs/2603.19873)]
 - Reuse, Don't Retrain: Efficient, Modality-Versatile Geospatial Foundation Models through Feature Distillation. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2610.32566)]
 - Pale Blue Dot on a Dime: Compute-Efficient Foundation Model Pretraining for Remote Sensing. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2612.03025)]
 

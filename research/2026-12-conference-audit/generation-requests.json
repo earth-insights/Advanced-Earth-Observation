@@ -625,12 +625,17 @@
       "url": "https://www.alphaxiv.org/abs/2603.19873",
       "candidate": "candidate-c9df868c6bf1ce19",
       "preparedAt": "2026-12-07T04:37:59+00:00",
-      "state": "generating",
+      "state": "complete",
       "method": "Signed-in normal Generate overview UI",
       "nextAction": "Verify matching page and UI receipt; never repeat submission while running.",
       "downloadedPdf": false,
       "requestedAt": "2026-12-07T04:38:18Z",
-      "observation": "Matching title/identifier verified. Normal Generate overview UI showed queued progress and five-minute notice."
+      "observation": "Complete matching English and Chinese public overview bodies verified by importer after normal UI generation. No PDF downloaded.",
+      "completedAt": "2026-12-07T04:44:47.711289+00:00",
+      "bilingualSha256": {
+        "en": "abaca67353cfc090524e2c7bb0178685d568edc44082f286fbc1c04561c0c2cf",
+        "zh": "8e41190970fc3b9604f81ce4173922773e5841943ffdf955d556b228309fb15a"
+      }
     }
   },
   "spacingAudit": {

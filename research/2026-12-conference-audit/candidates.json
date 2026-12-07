@@ -84912,7 +84912,7 @@
       "track": "Official conference downloads; individual track requires review",
       "venue": "ICML",
       "year": 2026,
-      "status": "needs-abstract-review",
+      "status": "published",
       "existingPaperId": null,
       "discoveredAt": "2026-12-06T16:32:16+00:00",
       "discoveries": [
@@ -84928,7 +84928,25 @@
       "keywordGroups": [
         "geographic-reasoning"
       ],
-      "possibleExistingMatches": []
+      "possibleExistingMatches": [],
+      "paperId": "arxiv-2602.00392",
+      "arxiv": "2602.00392",
+      "review": {
+        "checkedAt": "2026-12-07T04:48:29+00:00",
+        "decision": "include",
+        "reason": "Uses localized spherical Slepian functions and hybrid global-regional bases for spatially detailed geographic representations, with downstream biodiversity and Earth-observation tasks.",
+        "sources": [
+          "https://icml.cc/virtual/2026/poster/62670",
+          "https://arxiv.org/abs/2602.00392"
+        ],
+        "basis": "Official conference or preprint identity, source-specific author correspondence and dates; verified arXiv identity and non-withdrawal; substantive method or evaluation contribution; full alphaXiv EN/ZH bodies. Parsed bibliography coverage is separately reported, not presumed complete.",
+        "memberships": [
+          {
+            "file": "embeddings.md",
+            "section": "Geographic Location and Geometry Encoders"
+          }
+        ]
+      }
     },
     "candidate-41fff13836191871": {
       "title": "Local MAP Sampling for Diffusion Models",
@@ -86158,7 +86176,7 @@
       "track": "Official conference downloads; individual track requires review",
       "venue": "ICML",
       "year": 2026,
-      "status": "needs-abstract-review",
+      "status": "published",
       "existingPaperId": null,
       "discoveredAt": "2026-12-06T16:32:16+00:00",
       "discoveries": [
@@ -86174,7 +86192,25 @@
       "keywordGroups": [
         "earth-systems"
       ],
-      "possibleExistingMatches": []
+      "possibleExistingMatches": [],
+      "paperId": "arxiv-2604.09041",
+      "arxiv": "2604.09041",
+      "review": {
+        "checkedAt": "2026-12-07T04:48:29+00:00",
+        "decision": "include",
+        "reason": "Studies probabilistic weather forecasting with a standard U-Net, deterministic-to-probabilistic curriculum and Monte Carlo Dropout, with explicit resolution-dependent compute comparisons.",
+        "sources": [
+          "https://icml.cc/virtual/2026/poster/63434",
+          "https://arxiv.org/abs/2604.09041"
+        ],
+        "basis": "Official conference or preprint identity, source-specific author correspondence and dates; verified arXiv identity and non-withdrawal; substantive method or evaluation contribution; full alphaXiv EN/ZH bodies. Parsed bibliography coverage is separately reported, not presumed complete.",
+        "memberships": [
+          {
+            "file": "earth_systems.md",
+            "section": "Probabilistic Weather and Climate Modeling"
+          }
+        ]
+      }
     },
     "candidate-1cf57d27148b6b2a": {
       "title": "UHR-BAT: Budget-Aware Token Compression Vision-Language model for Ultra-High-Resolution Remote Sensing",
@@ -86387,7 +86423,7 @@
       "track": "Official conference downloads; individual track requires review",
       "venue": "ICML",
       "year": 2026,
-      "status": "needs-abstract-review",
+      "status": "published",
       "existingPaperId": null,
       "discoveredAt": "2026-12-06T16:32:16+00:00",
       "discoveries": [
@@ -86403,7 +86439,29 @@
       "keywordGroups": [
         "earth-systems"
       ],
-      "possibleExistingMatches": []
+      "possibleExistingMatches": [],
+      "paperId": "arxiv-2605.07522",
+      "arxiv": "2605.07522",
+      "review": {
+        "checkedAt": "2026-12-07T04:48:29+00:00",
+        "decision": "include",
+        "reason": "Aligns meteorological inputs with weather-report generation through supervised, rejection and preference fine-tuning, with factuality and text-quality evaluation treated separately.",
+        "sources": [
+          "https://icml.cc/virtual/2026/poster/63486",
+          "https://arxiv.org/abs/2605.07522"
+        ],
+        "basis": "Official conference or preprint identity, source-specific author correspondence and dates; verified arXiv identity and non-withdrawal; substantive method or evaluation contribution; full alphaXiv EN/ZH bodies. Parsed bibliography coverage is separately reported, not presumed complete.",
+        "memberships": [
+          {
+            "file": "earth_systems.md",
+            "section": "Weather Forecast Quality and Interpretation"
+          },
+          {
+            "file": "large_language_model.md",
+            "section": "Earth System and Ocean Language Models"
+          }
+        ]
+      }
     },
     "candidate-5d31bb079c402767": {
       "title": "Who Evaluates AI's Social Impacts? Mapping Coverage and Gaps in First and Third Party Evaluations",
@@ -89271,7 +89329,7 @@
       "track": "Main conference accepted list",
       "venue": "ECCV",
       "year": 2026,
-      "status": "needs-abstract-review",
+      "status": "published",
       "existingPaperId": null,
       "discoveredAt": "2026-12-06T16:35:22+00:00",
       "discoveries": [
@@ -89287,7 +89345,25 @@
       "keywordGroups": [
         "earth-observation"
       ],
-      "possibleExistingMatches": []
+      "possibleExistingMatches": [],
+      "paperId": "arxiv-2603.19873",
+      "arxiv": "2603.19873",
+      "review": {
+        "checkedAt": "2026-12-07T04:48:29+00:00",
+        "decision": "include",
+        "reason": "Selects an Earth-observation foundation-model depth before fine-tuning using task-data representation similarity, reducing training and inference cost with measured performance trade-offs.",
+        "sources": [
+          "https://eccv.ecva.net/virtual/2026/poster/4430",
+          "https://arxiv.org/abs/2603.19873"
+        ],
+        "basis": "Official conference or preprint identity, source-specific author correspondence and dates; verified arXiv identity and non-withdrawal; substantive method or evaluation contribution; full alphaXiv EN/ZH bodies. Parsed bibliography coverage is separately reported, not presumed complete.",
+        "memberships": [
+          {
+            "file": "pretraining.md",
+            "section": "Efficient Adaptation and Distillation"
+          }
+        ]
+      }
     },
     "candidate-8eaab6a752f87575": {
       "title": "Foundation Model Selection for Remote Sensing via a Constraint-Aware Agent",
@@ -90761,7 +90837,7 @@
       "track": "Main conference accepted list",
       "venue": "ECCV",
       "year": 2026,
-      "status": "needs-abstract-review",
+      "status": "published",
       "existingPaperId": null,
       "discoveredAt": "2026-12-06T16:35:22+00:00",
       "discoveries": [
@@ -90777,7 +90853,29 @@
       "keywordGroups": [
         "earth-observation"
       ],
-      "possibleExistingMatches": []
+      "possibleExistingMatches": [],
+      "paperId": "arxiv-2606.20177",
+      "arxiv": "2606.20177",
+      "review": {
+        "checkedAt": "2026-12-07T04:48:29+00:00",
+        "decision": "include",
+        "reason": "Introduces a multilevel remote-sensing negation benchmark and a LoRA-based test-time adaptation method that combines truth inversion, knowledge retention and entropy objectives on unlabeled test samples.",
+        "sources": [
+          "https://eccv.ecva.net/virtual/2026/poster/3870",
+          "https://arxiv.org/abs/2606.20177"
+        ],
+        "basis": "Official conference or preprint identity, source-specific author correspondence and dates; verified arXiv identity and non-withdrawal; substantive method or evaluation contribution; full alphaXiv EN/ZH bodies. Parsed bibliography coverage is separately reported, not presumed complete.",
+        "memberships": [
+          {
+            "file": "benchmarks.md",
+            "section": "Vision-Language Understanding and Reasoning"
+          },
+          {
+            "file": "large_language_model.md",
+            "section": "Grounded Reasoning and Reinforcement Learning"
+          }
+        ]
+      }
     },
     "candidate-d63548063a9724a8": {
       "title": "FastSTAR: Spatiotemporal Token Pruning for Efficient Autoregressive Video Synthesis",
@@ -90857,7 +90955,7 @@
       "track": "Main conference accepted list",
       "venue": "ECCV",
       "year": 2026,
-      "status": "needs-abstract-review",
+      "status": "published",
       "existingPaperId": null,
       "discoveredAt": "2026-12-06T16:35:22+00:00",
       "discoveries": [
@@ -90873,7 +90971,25 @@
       "keywordGroups": [
         "earth-observation"
       ],
-      "possibleExistingMatches": []
+      "possibleExistingMatches": [],
+      "paperId": "arxiv-2604.11122",
+      "arxiv": "2604.11122",
+      "review": {
+        "checkedAt": "2026-12-07T04:48:29+00:00",
+        "decision": "include",
+        "reason": "Combines semantic and geometric token compression to preserve fine spatial information in ultra-high-resolution remote-sensing MLLMs while reducing inference cost; distinguishes a pretrained router from runtime training.",
+        "sources": [
+          "https://eccv.ecva.net/virtual/2026/poster/3226",
+          "https://arxiv.org/abs/2604.11122"
+        ],
+        "basis": "Official conference or preprint identity, source-specific author correspondence and dates; verified arXiv identity and non-withdrawal; substantive method or evaluation contribution; full alphaXiv EN/ZH bodies. Parsed bibliography coverage is separately reported, not presumed complete.",
+        "memberships": [
+          {
+            "file": "large_language_model.md",
+            "section": "Efficient High-Resolution Understanding"
+          }
+        ]
+      }
     },
     "candidate-a399252b3570567c": {
       "title": "EventSTU: Event-Guided Efficient Spatio-Temporal Understanding for Video-LLMs",
@@ -91993,6 +92109,16 @@
           "paper": "https://arxiv.org/html/2604.07070v2#bib.bib42",
           "checkedAt": "2026-12-07T02:06:14+00:00",
           "edge": "pair-150b8d3e473fce55b133655c",
+          "basis": "Actual bibliography entry; not a related recommendation."
+        },
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-bef72f5752d7f559",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2505.14481v2#bib.bib13",
+          "checkedAt": "2026-12-07T04:50:09+00:00",
+          "edge": "pair-66a442db3f41319a41e29b08",
           "basis": "Actual bibliography entry; not a related recommendation."
         }
       ],
@@ -131113,7 +131239,31 @@
         }
       ],
       "discoveredAt": "2026-12-07T04:36:06+00:00"
+    },
+    "candidate-9459dc517534ea18": {
+      "title": "Mobilecity: An efficient framework for large-scale urban behavior simulation",
+      "url": "https://arxiv.org/abs/2504.16946",
+      "venue": "Reference citation; venue unverified",
+      "year": 2025,
+      "status": "needs-abstract-review",
+      "existingPaperId": null,
+      "discoveredAt": "2026-12-07T04:50:12+00:00",
+      "discoveries": [
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-321164a0026c46bc",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2506.21805v1#bib.bib27",
+          "checkedAt": "2026-12-07T04:50:12+00:00",
+          "edge": "pair-d1e61724cea18e2e0bedea6b",
+          "basis": "Actual bibliography entry; not a related recommendation."
+        }
+      ],
+      "keywordGroups": [
+        "maps-and-cities"
+      ]
     }
   },
-  "updatedAt": "2026-12-07T04:40:54+00:00"
+  "updatedAt": "2026-12-07T04:50:12+00:00"
 }

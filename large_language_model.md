@@ -77,6 +77,7 @@
 - TerraScope: Pixel-Grounded Visual Reasoning for Earth Observation. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2603.19039)]
 - RemoteZero: Geospatial Reasoning with Zero Labels. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2605.04451)]
 - GeoX: Mastering Geospatial Reasoning Through Self-Play and Verifiable Rewards. NeurIPS'2026. [[Paper](https://www.alphaxiv.org/abs/2605.20006)]
+- Evaluating and Enhancing Negation Comprehension in Remote Sensing MLLMs. ECCV'2026. [[Paper](https://www.alphaxiv.org/abs/2606.20177)]
 - GeoArbiter: Verifiability-Guided Grounding for Remote-Sensing Multimodal LLMs. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2608.00877)]
 - LongEarth-R1: Benchmarking and Aligning Vision-Language Models for Long-Horizon Earth Observation Reasoning. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2608.13344)]
 - ReDiS: Reasoning-Diagnosis Self-Evolution for Multimodal Reasoning in Remote Sensing. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2610.18388)]
@@ -111,6 +112,7 @@
 
 ## Efficient High-Resolution Understanding
 
+- Semantic-Geometric Dual Compression: Training-Free Visual Token Reduction for Ultra-High-Resolution Remote Sensing Understanding. ECCV'2026. [[Paper](https://www.alphaxiv.org/abs/2604.11122)]
 - UHR-BAT: Budget-Aware Token Compression Vision-Language model for Ultra-High-Resolution Remote Sensing. ICML'2026. [[Paper](https://www.alphaxiv.org/abs/2604.13565)]
 
 ## Earth System and Ocean Language Models
@@ -122,6 +124,7 @@
 - ClimateIQA: A New Dataset and Benchmark to Advance Vision-Language Models in Meteorology Anomalies Analysis. KDD'2025. [[Paper](https://www.alphaxiv.org/abs/2406.09838) | [Code](https://github.com/AlexJJJChen/Climate-Zoo)]
 - CLLMate: A Multimodal Benchmark for Weather and Climate Events Forecasting. EMNLP'2025. [[Paper](https://www.alphaxiv.org/abs/2409.19058)]
 - K-MetBench: A Multi-Dimensional Benchmark for Fine-Grained Evaluation of Expert Reasoning, Locality, and Multimodality in Meteorology. ACL Findings'2026. [[Paper](https://www.alphaxiv.org/abs/2604.24645) | [Code](https://github.com/kmetbench/kmetbench-release) | [Project](https://kmetbench.github.io/)]
+- WeatherSyn: An Instruction Tuning MLLM For Weather Forecasting Report Generation. ICML'2026. [[Paper](https://www.alphaxiv.org/abs/2605.07522)]
 
 ## Spatiotemporal Urban Language Models
 

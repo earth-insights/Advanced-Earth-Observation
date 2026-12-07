@@ -29065,6 +29065,291 @@
         "arxivSource": "http://arxiv.org/abs/2608.28891v1",
         "note": "Official bibliography retained; source-version and orthographic differences remain explicit."
       }
+    },
+    "arxiv-2606.20177": {
+      "title": "Evaluating and Enhancing Negation Comprehension in Remote Sensing MLLMs",
+      "arxiv": "2606.20177",
+      "arxivVersion": 2,
+      "year": 2026,
+      "venue": "ECCV",
+      "conferenceName": "ECCV",
+      "authors": [
+        "Haochen Han",
+        "Jue Wang",
+        "Alex Jinpeng Wang",
+        "Fangming Liu"
+      ],
+      "published": "2026-06-18T12:46:56Z",
+      "publicationDate": "2026",
+      "doi": "",
+      "abstract": "Multimodal Large Language Models (MLLMs) have demonstrated remarkable success in various Remote Sensing (RS) tasks. However, their ability to comprehend negation remains underexplored, limiting deployment in real-world applications where models must explicitly identify what is false or absent, e.g., emergency responders need to locate non-flooded routes for evacuation. To comprehensively study this limitation, we introduce RS-Neg, the first benchmark to evaluate negation understanding across region-level to scene-level tasks. Specifically, we design an automated data generation pipeline for RS imagery, using LLMs to synthesize diverse negation queries, and introduce a dynamic visual focus module for verification. Our evaluation reveals that advanced RS MLLMs struggle with negation, exhibiting hallucinations and substantial performance degradation. To close this gap, we propose NeFo, a novel test-time learning method that explicitly incorporates the logical role of negation into the model optimization. Remarkably, using about 5\\% unlabeled test samples, NeFo significantly improves the negation understanding of models and shows strong generalization to unseen tasks.",
+      "abstractSource": "arXiv metadata (CC0)",
+      "metadataSource": "https://arxiv.org/abs/2606.20177",
+      "venueSource": "https://eccv.ecva.net/virtual/2026/poster/3870",
+      "authorSource": "https://eccv.ecva.net/virtual/2026/poster/3870",
+      "identityUrls": [
+        "https://eccv.ecva.net/virtual/2026/poster/3870",
+        "https://arxiv.org/abs/2606.20177",
+        "https://www.alphaxiv.org/abs/2606.20177"
+      ],
+      "verifiedAt": "2026-12-07",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2606.20177",
+      "alphaXivVerifiedAt": "2026-12-07",
+      "publicationType": "conference-paper",
+      "officialDateProvenance": {
+        "raw": "2026",
+        "normalized": "2026",
+        "source": "https://eccv.ecva.net/virtual/2026/poster/3870",
+        "conferenceYear": 2026
+      },
+      "officialPublicationDate": "2026",
+      "officialStatus": "Published official conference paper",
+      "pages": "-"
+    },
+    "arxiv-2604.11122": {
+      "title": "Semantic-Geometric Dual Compression: Training-Free Visual Token Reduction for Ultra-High-Resolution Remote Sensing Understanding",
+      "arxiv": "2604.11122",
+      "arxivVersion": 1,
+      "year": 2026,
+      "venue": "ECCV",
+      "conferenceName": "ECCV",
+      "authors": [
+        "Yueying Li",
+        "Fengxiang Wang",
+        "Yan Li",
+        "Mingshuo Chen",
+        "Mengying Zhao",
+        "Long Lan"
+      ],
+      "published": "2026-04-13T07:36:02Z",
+      "publicationDate": "2026",
+      "doi": "",
+      "abstract": "Multimodal Large Language Models (MLLMs) have demonstrated immense potential in Earth observation. However, the massive visual tokens generated when processing Ultra-High-Resolution (UHR) imagery introduce prohibitive computational overhead, severely bottlenecking their inference efficiency. Existing visual token compression methods predominantly adopt static and uniform compression strategies, neglecting the inherent \"Semantic-Geometric Duality\" in remote sensing interpretation tasks. Specifically, object semantic tasks focus on the abstract semantics of objects and benefit from aggressive background pruning, whereas scene geometric tasks critically rely on the integrity of spatial topology. To address this challenge, we propose DualComp, a task-adaptive dual-stream token compression framework. Dynamically guided by a lightweight pre-trained router, DualComp decouples feature processing into two dedicated pathways. In the object semantic stream, the Spatially-Contiguous Semantic Aggregator (SCSA) utilizes size-adaptive clustering to aggregates redundant background while protecting small object. In the scene geometric stream, the Instruction-Guided Structure Recoverer (IGSR) introduces a greedy path-tracing topology completion mechanism to reconstruct spatial skeletons. Experiments on the UHR remote sensing benchmark XLRS-Bench demonstrate that DualComp accomplishes high-fidelity remote sensing interpretation at an exceptionally low computational cost, achieving simultaneous improvements in both efficiency and accuracy.",
+      "abstractSource": "arXiv metadata (CC0)",
+      "metadataSource": "https://arxiv.org/abs/2604.11122",
+      "venueSource": "https://eccv.ecva.net/virtual/2026/poster/3226",
+      "authorSource": "https://eccv.ecva.net/virtual/2026/poster/3226",
+      "identityUrls": [
+        "https://eccv.ecva.net/virtual/2026/poster/3226",
+        "https://arxiv.org/abs/2604.11122",
+        "https://www.alphaxiv.org/abs/2604.11122"
+      ],
+      "verifiedAt": "2026-12-07",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2604.11122",
+      "alphaXivVerifiedAt": "2026-12-07",
+      "publicationType": "conference-paper",
+      "officialDateProvenance": {
+        "raw": "2026",
+        "normalized": "2026",
+        "source": "https://eccv.ecva.net/virtual/2026/poster/3226",
+        "conferenceYear": 2026
+      },
+      "officialPublicationDate": "2026",
+      "officialStatus": "Published official conference paper",
+      "pages": "-"
+    },
+    "arxiv-2602.00392": {
+      "title": "Localized, High-resolution Geographic Representations with Slepian Functions",
+      "arxiv": "2602.00392",
+      "arxivVersion": 2,
+      "year": 2026,
+      "venue": "ICML",
+      "conferenceName": "ICML",
+      "authors": [
+        "Arjun Rao",
+        "Ruth Crasto",
+        "Tessa Ooms",
+        "David Rolnick",
+        "Konstantin Klemmer",
+        "Marc Rußwurm"
+      ],
+      "published": "2026-01-30T23:11:41Z",
+      "publicationDate": "2026",
+      "doi": "",
+      "abstract": "Geographic data is fundamentally local. Disease outbreaks cluster in population centers, ecological patterns emerge along coastlines, and economic activity concentrates within country borders. Machine learning models that encode geographic location, however, distribute representational capacity uniformly across the globe, struggling at the fine-grained resolutions that localized applications require. We propose a geographic location encoder built from spherical Slepian functions that concentrate representational capacity inside a region-of-interest and scale to high resolutions without extensive computational demands. For settings requiring global context, we present a hybrid Slepian-Spherical Harmonic encoder that efficiently bridges the tradeoff between local-global performance, while retaining desirable properties such as pole-safety and spherical-surface-distance preservation. Across five tasks spanning classification, regression, and image-augmented prediction, Slepian encodings outperform baselines and retain performance advantages across a wide range of neural network architectures.",
+      "abstractSource": "arXiv metadata (CC0)",
+      "metadataSource": "https://arxiv.org/abs/2602.00392",
+      "venueSource": "https://icml.cc/virtual/2026/poster/62670",
+      "authorSource": "https://icml.cc/virtual/2026/poster/62670",
+      "identityUrls": [
+        "https://icml.cc/virtual/2026/poster/62670",
+        "https://arxiv.org/abs/2602.00392",
+        "https://www.alphaxiv.org/abs/2602.00392"
+      ],
+      "verifiedAt": "2026-12-07",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2602.00392",
+      "alphaXivVerifiedAt": "2026-12-07",
+      "publicationType": "conference-paper",
+      "officialDateProvenance": {
+        "raw": "2026",
+        "normalized": "2026",
+        "source": "https://icml.cc/virtual/2026/poster/62670",
+        "conferenceYear": 2026
+      },
+      "officialPublicationDate": "2026",
+      "officialStatus": "Published official conference paper",
+      "pages": "-"
+    },
+    "arxiv-2605.07522": {
+      "title": "WeatherSyn: An Instruction Tuning MLLM For Weather Forecasting Report Generation",
+      "arxiv": "2605.07522",
+      "arxivVersion": 1,
+      "year": 2026,
+      "venue": "ICML",
+      "conferenceName": "ICML",
+      "authors": [
+        "Zinan Zheng",
+        "Yang Liu",
+        "Nuo Chen",
+        "Juepeng Zheng",
+        "Hong Cheng",
+        "Jia Li"
+      ],
+      "published": "2026-05-08T09:53:33Z",
+      "publicationDate": "2026",
+      "doi": "",
+      "abstract": "Accurate weather forecast reporting enables individuals and communities to better plan daily activities and agricultural operations. However, the current reporting process primarily relies on manual analysis of multi-source data, which leads to information overload and reduced efficiency. With the development of multimodal large language models (MLLMs), leveraging data-driven models to analyze and generate reports in the weather forecasting domain remains largely underexplored. In this work, we propose the Weather Forecasting Report (WFR) task and construct the first instruction-tuning dataset for this task, named~\\DatasetNameL, which covers 31 cities in America and 8 weather aspects. Based on this corpus, we develop the first model, \\ModelNameL, specialized in generating weather forecast reports. Evaluation across multiple metrics on our dataset shows that \\ModelNameL~ consistently outperforms leading closed-source MLLMs, particularly on structurally complex weather aspects. We further analyze its performance across diverse geographic regions and weather aspects. \\ModelNameL~ demonstrates strong transferability across different regions, highlighting its zero-shot generalization capability. \\ModelNameL~offers valuable insight for developing MLLMs specialized in weather report generation. .",
+      "abstractSource": "arXiv metadata (CC0)",
+      "metadataSource": "https://arxiv.org/abs/2605.07522",
+      "venueSource": "https://icml.cc/virtual/2026/poster/63486",
+      "authorSource": "https://icml.cc/virtual/2026/poster/63486",
+      "identityUrls": [
+        "https://icml.cc/virtual/2026/poster/63486",
+        "https://arxiv.org/abs/2605.07522",
+        "https://www.alphaxiv.org/abs/2605.07522"
+      ],
+      "verifiedAt": "2026-12-07",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2605.07522",
+      "alphaXivVerifiedAt": "2026-12-07",
+      "publicationType": "conference-paper",
+      "officialDateProvenance": {
+        "raw": "2026",
+        "normalized": "2026",
+        "source": "https://icml.cc/virtual/2026/poster/63486",
+        "conferenceYear": 2026
+      },
+      "officialPublicationDate": "2026",
+      "officialStatus": "Published official conference paper",
+      "pages": "-"
+    },
+    "arxiv-2604.09041": {
+      "title": "U-Cast: A Surprisingly Simple and Efficient Frontier Probabilistic AI Weather Forecaster",
+      "arxiv": "2604.09041",
+      "arxivVersion": 2,
+      "year": 2026,
+      "venue": "ICML",
+      "conferenceName": "ICML",
+      "authors": [
+        "Salva Ruhling Cachay",
+        "Duncan Watson-Parris",
+        "Rose Yu"
+      ],
+      "published": "2026-04-10T07:02:20Z",
+      "publicationDate": "2026",
+      "doi": "",
+      "abstract": "AI-based weather forecasting now rivals traditional physics-based ensembles, but state-of-the-art (SOTA) models rely on specialized architectures and massive computational budgets, creating a high barrier to entry. We demonstrate that such complexity is unnecessary for frontier performance. We introduce \\ours, a probabilistic forecaster built on a standard U-Net backbone trained with a simple recipe: deterministic pre-training on Mean Absolute Error followed by short probabilistic fine-tuning on the Continuous Ranked Probability Score (CRPS) using Monte Carlo Dropout for stochasticity. As a result, our model matches or exceeds the probabilistic skill of GenCast and IFS ENS at $1.5^\\circ$ resolution while reducing training compute by over $10\\times$ compared to leading CRPS-based models and inference latency by over $10\\times$ compared to diffusion-based models. U-Cast trains in under 12 H200 GPU-days and generates a 15-day ensemble forecast in 3 seconds. These results suggest that scalable, general-purpose architectures paired with efficient training curricula can match complex domain-specific designs at a fraction of the cost, opening the training of frontier probabilistic weather models to the broader community.",
+      "abstractSource": "arXiv metadata (CC0)",
+      "metadataSource": "https://arxiv.org/abs/2604.09041",
+      "venueSource": "https://icml.cc/virtual/2026/poster/63434",
+      "authorSource": "https://icml.cc/virtual/2026/poster/63434",
+      "identityUrls": [
+        "https://icml.cc/virtual/2026/poster/63434",
+        "https://arxiv.org/abs/2604.09041",
+        "https://www.alphaxiv.org/abs/2604.09041"
+      ],
+      "verifiedAt": "2026-12-07",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2604.09041",
+      "alphaXivVerifiedAt": "2026-12-07",
+      "publicationType": "conference-paper",
+      "officialDateProvenance": {
+        "raw": "2026",
+        "normalized": "2026",
+        "source": "https://icml.cc/virtual/2026/poster/63434",
+        "conferenceYear": 2026
+      },
+      "officialPublicationDate": "2026",
+      "officialStatus": "Published official conference paper",
+      "pages": "-",
+      "authorVersionProvenance": {
+        "conferenceAuthors": [
+          "Salva Ruhling Cachay",
+          "Duncan Watson-Parris",
+          "Rose Yu"
+        ],
+        "conferenceSource": "https://icml.cc/virtual/2026/poster/63434",
+        "arxivAuthors": [
+          "Salva Rühling Cachay",
+          "Duncan Watson-Parris",
+          "Rose Yu"
+        ],
+        "arxivSource": "http://arxiv.org/abs/2604.09041v2",
+        "note": "Official bibliography retained; source-version and orthographic differences remain explicit."
+      }
+    },
+    "arxiv-2603.19873": {
+      "title": "SIMPLER: Efficient Foundation Model Adaptation via Similarity-Guided Layer Pruning for Earth Observation",
+      "arxiv": "2603.19873",
+      "arxivVersion": 3,
+      "year": 2026,
+      "venue": "ECCV",
+      "conferenceName": "ECCV",
+      "authors": [
+        "Víctor Barreiro",
+        "Johannes Jakubik",
+        "Francisco Argüello",
+        "Dora Heras"
+      ],
+      "published": "2026-03-20T11:38:32Z",
+      "publicationDate": "2026",
+      "doi": "",
+      "abstract": "Fine-tuning foundation models for Earth Observation is computationally expensive, with high training time and memory demands for both training and deployment. Parameter-efficient methods reduce training cost but retain full inference complexity, while post-hoc compression optimizes inference only after costly full fine-tuning. We introduce SIMPLER, a pre-fine-tuning architecture selection method that reduces inference and deployment costs by identifying an effective model depth before adaptation. SIMPLER exploits stabilization of representations in deeper layers of pre-trained vision transformers: it computes layer-wise representation similarity on unlabeled task data and applies an automated scoring function to select redundant layers, with no gradients, magnitude heuristics, or hyperparameter tuning required. On Prithvi-EO-2, SIMPLER prunes up to 79% of parameters while retaining 94% of baseline performance, yielding a 2.1x training speedup and 2.6x inference speedup. The method generalizes to TerraMind (a multimodal EO foundation model) and ImageNet-pretrained ViT-MAE, demonstrating applicability across tasks, architectures, and spectral modalities. Code is available at https://gitlab.citius.gal/hpc4rs/simpler.",
+      "abstractSource": "arXiv metadata (CC0)",
+      "metadataSource": "https://arxiv.org/abs/2603.19873",
+      "venueSource": "https://eccv.ecva.net/virtual/2026/poster/4430",
+      "authorSource": "https://eccv.ecva.net/virtual/2026/poster/4430",
+      "identityUrls": [
+        "https://eccv.ecva.net/virtual/2026/poster/4430",
+        "https://arxiv.org/abs/2603.19873",
+        "https://www.alphaxiv.org/abs/2603.19873"
+      ],
+      "verifiedAt": "2026-12-07",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2603.19873",
+      "alphaXivVerifiedAt": "2026-12-07",
+      "publicationType": "conference-paper",
+      "officialDateProvenance": {
+        "raw": "2026",
+        "normalized": "2026",
+        "source": "https://eccv.ecva.net/virtual/2026/poster/4430",
+        "conferenceYear": 2026
+      },
+      "officialPublicationDate": "2026",
+      "officialStatus": "Published official conference paper",
+      "pages": "-",
+      "authorIdentityReview": {
+        "decision": "verified-orthographic-name-variant",
+        "position": 4,
+        "official": "Dora Heras",
+        "arxiv": "Dora B. Heras",
+        "basis": "Same ordered four-author list and exact full title; arXiv retains middle initial B. Official bibliography preserved.",
+        "checkedAt": "2026-12-07T04:37:16+00:00"
+      },
+      "authorVersionProvenance": {
+        "conferenceAuthors": [
+          "Víctor Barreiro",
+          "Johannes Jakubik",
+          "Francisco Argüello",
+          "Dora Heras"
+        ],
+        "conferenceSource": "https://eccv.ecva.net/virtual/2026/poster/4430",
+        "arxivAuthors": [
+          "Víctor Barreiro",
+          "Johannes Jakubik",
+          "Francisco Argüello",
+          "Dora B. Heras"
+        ],
+        "arxivSource": "http://arxiv.org/abs/2603.19873v3",
+        "note": "Official bibliography retained; source-version and orthographic differences remain explicit."
+      }
     }
   }
 }

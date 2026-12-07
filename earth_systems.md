@@ -40,6 +40,7 @@
 - CoDiCast: Conditional Diffusion Model for Global Weather Forecasting with Uncertainty Quantification. IJCAI AI and Social Good'2025. [[Paper](https://www.alphaxiv.org/abs/2409.05975)]
 - Continuous Ensemble Weather Forecasting with Diffusion models. ICLR'2025. [[Paper](https://www.alphaxiv.org/abs/2410.05431)]
 - OmniCast: A Masked Latent Diffusion Model for Weather Forecasting Across Time Scales. NeurIPS'2025. [[Paper](https://www.alphaxiv.org/abs/2510.18707)]
+- U-Cast: A Surprisingly Simple and Efficient Frontier Probabilistic AI Weather Forecaster. ICML'2026. [[Paper](https://www.alphaxiv.org/abs/2604.09041)]
 
 
 
@@ -89,6 +90,7 @@
 
 - WXImpactBench: A Disruptive Weather Impact Understanding Benchmark for Evaluating Large Language Models. ACL Findings'2025. [[Paper](https://www.alphaxiv.org/abs/2505.20249) | [Code](https://github.com/Michaelyya/WXImpactBench)]
 - RadarQA: Multi-modal Quality Analysis of Weather Radar Forecasts. NeurIPS'2025. [[Paper](https://www.alphaxiv.org/abs/2508.12291)]
+- WeatherSyn: An Instruction Tuning MLLM For Weather Forecasting Report Generation. ICML'2026. [[Paper](https://www.alphaxiv.org/abs/2605.07522)]
 
 ## Federated and Parameter-Efficient Weather Adaptation
 

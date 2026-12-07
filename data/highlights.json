@@ -1,56 +1,57 @@
 {
   "updatedAt": "2026-12-07",
-  "batch": "cross-modal-dense-geolocation-and-geographic-privacy",
+  "batch": "efficient-reasoning-geographic-representations-and-probabilistic-forecasting",
   "addedPaperIds": [
-    "arxiv-2505.20249",
-    "arxiv-2402.14744",
-    "arxiv-2307.09693",
-    "arxiv-2412.02503",
-    "arxiv-2307.11914",
     "arxiv-2603.22153",
     "arxiv-2512.08503",
     "arxiv-2505.18726",
-    "arxiv-2608.28891"
+    "arxiv-2608.28891",
+    "arxiv-2606.20177",
+    "arxiv-2604.11122",
+    "arxiv-2602.00392",
+    "arxiv-2605.07522",
+    "arxiv-2604.09041",
+    "arxiv-2603.19873"
   ],
   "papers": [
     {
-      "id": "arxiv-2603.22153",
-      "label": "Navigate with unaligned aerial and satellite views",
+      "id": "arxiv-2606.20177",
+      "label": "Understand what is absent in a remote scene",
       "reason": {
-        "en": "Bearing-UAV jointly estimates position and heading for cross-view navigation.",
-        "zh": "Bearing-UAV 联合估计位置与航向，处理未对齐的跨视角导航。"
+        "en": "RS-Neg measures negation and NeFo adapts remote-sensing MLLMs.",
+        "zh": "RS-Neg 评测否定理解，NeFo 对遥感 MLLM 进行 test-time adaptation。"
       }
     },
     {
-      "id": "arxiv-2608.28891",
-      "label": "Map every visible pixel to geographic coordinates",
+      "id": "arxiv-2604.11122",
+      "label": "Compress visual tokens without losing spatial clues",
       "reason": {
-        "en": "SkyReg combines 3D scene geometry with dense geodetic evaluation.",
-        "zh": "SkyReg 将 3D 场景几何与逐像素地理配准评测连接起来。"
+        "en": "DualComp combines semantic and geometric token reduction for high-resolution scenes.",
+        "zh": "DualComp 联合语义与几何 token 压缩，支持高分辨率场景理解。"
       }
     },
     {
-      "id": "arxiv-2512.08503",
-      "label": "Protect location privacy from multimodal reasoning",
+      "id": "arxiv-2602.00392",
+      "label": "Localize geographic representations on the sphere",
       "reason": {
-        "en": "ReasonBreak tests disruption of geographic inference at multiple scales.",
-        "zh": "ReasonBreak 评测对多尺度地理推理的隐私保护。"
+        "en": "Slepian functions support high-resolution regional representations.",
+        "zh": "Slepian functions 支持局部高分辨率地理表征。"
       }
     },
     {
-      "id": "arxiv-2505.18726",
-      "label": "Locate soundscapes through species distributions",
+      "id": "arxiv-2604.09041",
+      "label": "Build probabilistic forecasts with a simpler backbone",
       "reason": {
-        "en": "Bioacoustic signals connect learned representations with geographic range priors.",
-        "zh": "用物种分布先验连接生物声音表征与地理定位。"
+        "en": "U-Cast combines a U-Net with a probabilistic training curriculum.",
+        "zh": "U-Cast 结合 U-Net 与概率训练课程。"
       }
     },
     {
-      "id": "arxiv-2412.02503",
-      "label": "Extend weather models one variable group at a time",
+      "id": "arxiv-2603.19873",
+      "label": "Choose a smaller model before adaptation",
       "reason": {
-        "en": "Adaptive experts retain forecasting knowledge during variable expansion.",
-        "zh": "Adaptive experts 在增量扩充气象变量时保留预测知识。"
+        "en": "SIMPLER uses representation similarity to select model depth.",
+        "zh": "SIMPLER 利用表征相似度选择适配前的模型深度。"
       }
     }
   ]

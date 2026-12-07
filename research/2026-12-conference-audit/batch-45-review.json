@@ -1,0 +1,205 @@
+{
+  "checkedAt": "2026-12-07T04:48:29+00:00",
+  "papers": [
+    {
+      "candidate": "candidate-7538e421463fa9d2",
+      "paperId": "arxiv-2606.20177",
+      "checkedAt": "2026-12-07T04:48:29+00:00",
+      "decision": "include",
+      "reason": "Introduces a multilevel remote-sensing negation benchmark and a LoRA-based test-time adaptation method that combines truth inversion, knowledge retention and entropy objectives on unlabeled test samples.",
+      "sources": [
+        "https://eccv.ecva.net/virtual/2026/poster/3870",
+        "https://arxiv.org/abs/2606.20177"
+      ],
+      "basis": "Official conference or preprint identity, source-specific author correspondence and dates; verified arXiv identity and non-withdrawal; substantive method or evaluation contribution; full alphaXiv EN/ZH bodies. Parsed bibliography coverage is separately reported, not presumed complete.",
+      "memberships": [
+        {
+          "file": "benchmarks.md",
+          "section": "Vision-Language Understanding and Reasoning"
+        },
+        {
+          "file": "large_language_model.md",
+          "section": "Grounded Reasoning and Reinforcement Learning"
+        }
+      ]
+    },
+    {
+      "candidate": "candidate-4d060d01bec62397",
+      "paperId": "arxiv-2604.11122",
+      "checkedAt": "2026-12-07T04:48:29+00:00",
+      "decision": "include",
+      "reason": "Combines semantic and geometric token compression to preserve fine spatial information in ultra-high-resolution remote-sensing MLLMs while reducing inference cost; distinguishes a pretrained router from runtime training.",
+      "sources": [
+        "https://eccv.ecva.net/virtual/2026/poster/3226",
+        "https://arxiv.org/abs/2604.11122"
+      ],
+      "basis": "Official conference or preprint identity, source-specific author correspondence and dates; verified arXiv identity and non-withdrawal; substantive method or evaluation contribution; full alphaXiv EN/ZH bodies. Parsed bibliography coverage is separately reported, not presumed complete.",
+      "memberships": [
+        {
+          "file": "large_language_model.md",
+          "section": "Efficient High-Resolution Understanding"
+        }
+      ]
+    },
+    {
+      "candidate": "candidate-22e7f7afa5c111a1",
+      "paperId": "arxiv-2602.00392",
+      "checkedAt": "2026-12-07T04:48:29+00:00",
+      "decision": "include",
+      "reason": "Uses localized spherical Slepian functions and hybrid global-regional bases for spatially detailed geographic representations, with downstream biodiversity and Earth-observation tasks.",
+      "sources": [
+        "https://icml.cc/virtual/2026/poster/62670",
+        "https://arxiv.org/abs/2602.00392"
+      ],
+      "basis": "Official conference or preprint identity, source-specific author correspondence and dates; verified arXiv identity and non-withdrawal; substantive method or evaluation contribution; full alphaXiv EN/ZH bodies. Parsed bibliography coverage is separately reported, not presumed complete.",
+      "memberships": [
+        {
+          "file": "embeddings.md",
+          "section": "Geographic Location and Geometry Encoders"
+        }
+      ]
+    },
+    {
+      "candidate": "candidate-9ac5515558e9d0e3",
+      "paperId": "arxiv-2605.07522",
+      "checkedAt": "2026-12-07T04:48:29+00:00",
+      "decision": "include",
+      "reason": "Aligns meteorological inputs with weather-report generation through supervised, rejection and preference fine-tuning, with factuality and text-quality evaluation treated separately.",
+      "sources": [
+        "https://icml.cc/virtual/2026/poster/63486",
+        "https://arxiv.org/abs/2605.07522"
+      ],
+      "basis": "Official conference or preprint identity, source-specific author correspondence and dates; verified arXiv identity and non-withdrawal; substantive method or evaluation contribution; full alphaXiv EN/ZH bodies. Parsed bibliography coverage is separately reported, not presumed complete.",
+      "memberships": [
+        {
+          "file": "earth_systems.md",
+          "section": "Weather Forecast Quality and Interpretation"
+        },
+        {
+          "file": "large_language_model.md",
+          "section": "Earth System and Ocean Language Models"
+        }
+      ]
+    },
+    {
+      "candidate": "candidate-a8ea9b339456ef18",
+      "paperId": "arxiv-2604.09041",
+      "checkedAt": "2026-12-07T04:48:29+00:00",
+      "decision": "include",
+      "reason": "Studies probabilistic weather forecasting with a standard U-Net, deterministic-to-probabilistic curriculum and Monte Carlo Dropout, with explicit resolution-dependent compute comparisons.",
+      "sources": [
+        "https://icml.cc/virtual/2026/poster/63434",
+        "https://arxiv.org/abs/2604.09041"
+      ],
+      "basis": "Official conference or preprint identity, source-specific author correspondence and dates; verified arXiv identity and non-withdrawal; substantive method or evaluation contribution; full alphaXiv EN/ZH bodies. Parsed bibliography coverage is separately reported, not presumed complete.",
+      "memberships": [
+        {
+          "file": "earth_systems.md",
+          "section": "Probabilistic Weather and Climate Modeling"
+        }
+      ]
+    },
+    {
+      "candidate": "candidate-c9df868c6bf1ce19",
+      "paperId": "arxiv-2603.19873",
+      "checkedAt": "2026-12-07T04:48:29+00:00",
+      "decision": "include",
+      "reason": "Selects an Earth-observation foundation-model depth before fine-tuning using task-data representation similarity, reducing training and inference cost with measured performance trade-offs.",
+      "sources": [
+        "https://eccv.ecva.net/virtual/2026/poster/4430",
+        "https://arxiv.org/abs/2603.19873"
+      ],
+      "basis": "Official conference or preprint identity, source-specific author correspondence and dates; verified arXiv identity and non-withdrawal; substantive method or evaluation contribution; full alphaXiv EN/ZH bodies. Parsed bibliography coverage is separately reported, not presumed complete.",
+      "memberships": [
+        {
+          "file": "pretraining.md",
+          "section": "Efficient Adaptation and Distillation"
+        }
+      ]
+    }
+  ],
+  "addedPaperIds": [
+    "arxiv-2606.20177",
+    "arxiv-2604.11122",
+    "arxiv-2602.00392",
+    "arxiv-2605.07522",
+    "arxiv-2604.09041",
+    "arxiv-2603.19873"
+  ],
+  "metadataUpgradedIds": [],
+  "deduplication": {
+    "candidate-7538e421463fa9d2": {
+      "paperId": "arxiv-2606.20177",
+      "normalizedTitles": [
+        "evaluatingandenhancingnegationcomprehensioninremotesensingmllms"
+      ],
+      "doi": "",
+      "existingMatches": []
+    },
+    "candidate-4d060d01bec62397": {
+      "paperId": "arxiv-2604.11122",
+      "normalizedTitles": [
+        "semanticgeometricdualcompressiontrainingfreevisualtokenreductionforultrahighresolutionremotesensingunderstanding"
+      ],
+      "doi": "",
+      "existingMatches": []
+    },
+    "candidate-22e7f7afa5c111a1": {
+      "paperId": "arxiv-2602.00392",
+      "normalizedTitles": [
+        "localizedhighresolutiongeographicrepresentationswithslepianfunctions"
+      ],
+      "doi": "",
+      "existingMatches": []
+    },
+    "candidate-9ac5515558e9d0e3": {
+      "paperId": "arxiv-2605.07522",
+      "normalizedTitles": [
+        "weathersynaninstructiontuningmllmforweatherforecastingreportgeneration"
+      ],
+      "doi": "",
+      "existingMatches": []
+    },
+    "candidate-a8ea9b339456ef18": {
+      "paperId": "arxiv-2604.09041",
+      "normalizedTitles": [
+        "ucastasurprisinglysimpleandefficientfrontierprobabilisticaiweatherforecaster"
+      ],
+      "doi": "",
+      "existingMatches": []
+    },
+    "candidate-c9df868c6bf1ce19": {
+      "paperId": "arxiv-2603.19873",
+      "normalizedTitles": [
+        "simplerefficientfoundationmodeladaptationviasimilarityguidedlayerpruningforearthobservation"
+      ],
+      "doi": "",
+      "existingMatches": []
+    }
+  },
+  "preservedExistingGuides": 834,
+  "cacheCleanup": {
+    "files": 12,
+    "bytes": 151878
+  },
+  "downloadedPdfs": 0,
+  "bibliographyAudit": "forty-fifth-primary-reference-review.json",
+  "validation": {
+    "checkedAt": "2026-12-07T04:49:55+00:00",
+    "unitTests": {
+      "passed": 54,
+      "failed": 0
+    },
+    "strictBuild": {
+      "papers": 840,
+      "memberships": 961,
+      "topics": 21,
+      "warnings": 0
+    },
+    "preservedCatalogRecords": 834,
+    "oldMetadataExact": true,
+    "oldTrackedGuideDiffs": 0,
+    "citationGraphOldRecordsPreserved": true,
+    "browserQa": "pending deployed bilingual body and image verification"
+  }
+}
