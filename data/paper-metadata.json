@@ -29512,6 +29512,110 @@
         "arxivSource": "http://arxiv.org/abs/2506.21805v1",
         "note": "Official bibliography retained; source-version and orthographic differences remain explicit."
       }
+    },
+    "arxiv-2204.02287": {
+      "title": "Rethinking Visual Geo-Localization for Large-Scale Applications",
+      "arxiv": "2204.02287",
+      "arxivVersion": 2,
+      "year": 2022,
+      "venue": "CVPR",
+      "conferenceName": "CVPR",
+      "authors": [
+        "Gabriele Berton",
+        "Carlo Masone",
+        "Barbara Caputo"
+      ],
+      "published": "2022-04-05T15:33:45Z",
+      "publicationDate": "2022",
+      "doi": "",
+      "abstract": "Visual Geo-localization (VG) is the task of estimating the position where a given photo was taken by comparing it with a large database of images of known locations. To investigate how existing techniques would perform on a real-world city-wide VG application, we build San Francisco eXtra Large, a new dataset covering a whole city and providing a wide range of challenging cases, with a size 30x bigger than the previous largest dataset for visual geo-localization. We find that current methods fail to scale to such large datasets, therefore we design a new highly scalable training technique, called CosPlace, which casts the training as a classification problem avoiding the expensive mining needed by the commonly used contrastive learning. We achieve state-of-the-art performance on a wide range of datasets and find that CosPlace is robust to heavy domain changes. Moreover, we show that, compared to the previous state-of-the-art, CosPlace requires roughly 80% less GPU memory at train time, and it achieves better results with 8x smaller descriptors, paving the way for city-wide real-world visual geo-localization. Dataset, code and trained models are available for research purposes at https://github.com/gmberton/CosPlace.",
+      "abstractSource": "arXiv metadata (CC0)",
+      "metadataSource": "https://arxiv.org/abs/2204.02287",
+      "venueSource": "https://openaccess.thecvf.com/content/CVPR2022/html/Berton_Rethinking_Visual_Geo-Localization_for_Large-Scale_Applications_CVPR_2022_paper.html",
+      "authorSource": "https://openaccess.thecvf.com/content/CVPR2022/html/Berton_Rethinking_Visual_Geo-Localization_for_Large-Scale_Applications_CVPR_2022_paper.html",
+      "identityUrls": [
+        "https://openaccess.thecvf.com/content/CVPR2022/html/Berton_Rethinking_Visual_Geo-Localization_for_Large-Scale_Applications_CVPR_2022_paper.html",
+        "https://arxiv.org/abs/2204.02287",
+        "https://www.alphaxiv.org/abs/2204.02287"
+      ],
+      "verifiedAt": "2026-12-07",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2204.02287",
+      "alphaXivVerifiedAt": "2026-12-07",
+      "publicationType": "conference-paper",
+      "officialDateProvenance": {
+        "raw": "2022",
+        "normalized": "2022",
+        "source": "https://openaccess.thecvf.com/content/CVPR2022/html/Berton_Rethinking_Visual_Geo-Localization_for_Large-Scale_Applications_CVPR_2022_paper.html",
+        "conferenceYear": 2022
+      },
+      "officialPublicationDate": "2022",
+      "officialStatus": "Published official conference paper",
+      "pages": "4878-4888",
+      "officialAuthorStrings": [
+        "Berton, Gabriele",
+        "Masone, Carlo",
+        "Caputo, Barbara"
+      ],
+      "projectLinkProvenance": [
+        {
+          "url": "https://github.com/gmberton/CosPlace",
+          "status": 200,
+          "checkedAt": "2026-12-07T05:00:14.641018+00:00",
+          "sha256": "60e0ed58c3d3b73025b7fe868c39db8be0a3ce34547f4fb2aa017800d7f1935f"
+        },
+        {
+          "url": "https://github.com/filipradenovic/cnnimageretrieval-pytorch",
+          "status": 200,
+          "checkedAt": "2026-12-07T05:00:15.564943+00:00",
+          "sha256": "af167102e82ee96ebd4420b6cefd5396f4f656a25f565eea536af8a4087eafc6"
+        }
+      ]
+    },
+    "arxiv-2504.16946": {
+      "title": "MobileCity: An Efficient Framework for Large-Scale Urban Behavior Simulation",
+      "arxiv": "2504.16946",
+      "arxivVersion": 4,
+      "year": 2025,
+      "venue": "arXiv",
+      "authors": [
+        "Xiaotong Ye",
+        "Nicolas Bougie",
+        "Toshihiko Yamasaki",
+        "Narimasa Watanabe"
+      ],
+      "published": "2025-04-18T07:01:05Z",
+      "publicationDate": "2025-04",
+      "doi": "",
+      "abstract": "Generative agents offer promising capabilities for simulating realistic urban behaviors. However, existing methods oversimplify transportation choices, rely heavily on static agent profiles leading to behavioral homogenization, and inherit prohibitive computational costs. To address these limitations, we present MobileCity, a lightweight simulation platform designed to model realistic urban mobility with high computational efficiency. We introduce a comprehensive transportation system with multiple transport modes, and collect questionnaire data from respondents to construct agent profiles. To enable scalable simulation, agents perform action selection within a pre-generated action space and uses local models for efficient agent memory generation. Through extensive micro and macro-level evaluations on 4,000 agents, we demonstrate that MobileCity generates more realistic urban behaviors than baselines while maintaining computational efficiency. We further explore practical applications such as predicting movement patterns and analyzing demographic trends in transportation preferences. Our code is publicly available at https://github.com/Tony-Yip/MobileCity.",
+      "abstractSource": "arXiv metadata (CC0)",
+      "metadataSource": "https://arxiv.org/abs/2504.16946",
+      "venueSource": "https://arxiv.org/abs/2504.16946",
+      "authorSource": "https://arxiv.org/abs/2504.16946",
+      "identityUrls": [
+        "https://arxiv.org/abs/2504.16946",
+        "https://arxiv.org/abs/2504.16946",
+        "https://www.alphaxiv.org/abs/2504.16946"
+      ],
+      "verifiedAt": "2026-12-07",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2504.16946",
+      "alphaXivVerifiedAt": "2026-12-07",
+      "publicationType": "preprint",
+      "officialDateProvenance": {
+        "raw": "2025-04-18",
+        "normalized": "2025-04-18",
+        "source": "https://arxiv.org/abs/2504.16946",
+        "basis": "First arXiv submission, not a claimed conference publication date"
+      },
+      "officialPublicationDate": "2025-04-18",
+      "officialStatus": "arXiv preprint; no top-conference acceptance asserted",
+      "projectLinkProvenance": [
+        {
+          "url": "https://github.com/Tony-Yip/MobileCity",
+          "status": 200,
+          "checkedAt": "2026-12-07T05:00:17.165831+00:00",
+          "sha256": "29965761bf1744976e6f2679d425faad435cffc86fd26f513eeed7bab1d1b226"
+        }
+      ]
     }
   }
 }

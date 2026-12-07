@@ -50,6 +50,7 @@
 
 ## Compact Semantic Place Recognition
 
+- Rethinking Visual Geo-Localization for Large-Scale Applications. CVPR'2022. [[Paper](https://www.alphaxiv.org/abs/2204.02287) | [Code](https://github.com/gmberton/CosPlace) | [Code](https://github.com/filipradenovic/cnnimageretrieval-pytorch)]
 - Efficient Visual Place Recognition Through Multimodal Semantic Knowledge Integration. ICCV'2025. [[Paper](https://openaccess.thecvf.com/content/ICCV2025/html/Zhang_Efficient_Visual_Place_Recognition_Through_Multimodal_Semantic_Knowledge_Integration_ICCV_2025_paper.html)]
 
 ## Cross-Source 3D Place Recognition

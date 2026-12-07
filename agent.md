@@ -80,4 +80,5 @@ See also [agent evaluation](benchmarks.md#open-vocabulary-and-agent-evaluation).
 ## Urban Simulation and Mobility
 
 - Large Language Models as Urban Residents: An LLM Agent Framework for Personal Mobility Generation. NeurIPS'2024. [[Paper](https://www.alphaxiv.org/abs/2402.14744) | [Code](https://github.com/Wangjw6/LLMob/)]
+- MobileCity: An Efficient Framework for Large-Scale Urban Behavior Simulation. arXiv'2025. [[Paper](https://www.alphaxiv.org/abs/2504.16946) | [Code](https://github.com/Tony-Yip/MobileCity)]
 - CitySim: Modeling Urban Behaviors and City Dynamics with Large-Scale LLM-Driven Agent Simulation. EMNLP Industry'2025. [[Paper](https://www.alphaxiv.org/abs/2506.21805)]

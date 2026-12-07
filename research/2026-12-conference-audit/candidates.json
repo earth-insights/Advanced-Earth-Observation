@@ -987,7 +987,7 @@
       "url": "https://openaccess.thecvf.com/content/CVPR2022/html/Berton_Rethinking_Visual_Geo-Localization_for_Large-Scale_Applications_CVPR_2022_paper.html",
       "venue": "CVPR",
       "year": 2022,
-      "status": "needs-abstract-review",
+      "status": "published",
       "existingPaperId": null,
       "discoveredAt": "2026-12-06T15:34:21+00:00",
       "discoveries": [
@@ -1073,7 +1073,25 @@
       "keywordGroups": [
         "geographic-reasoning"
       ],
-      "possibleExistingMatches": []
+      "possibleExistingMatches": [],
+      "paperId": "arxiv-2204.02287",
+      "arxiv": "2204.02287",
+      "review": {
+        "checkedAt": "2026-12-07T05:03:20+00:00",
+        "decision": "include",
+        "reason": "Turns continuous geographic position and heading into separated classification groups to learn compact transferable place descriptors without retrieval mining or feature caching; includes a large-scale city dataset and cross-dataset tests.",
+        "sources": [
+          "https://openaccess.thecvf.com/content/CVPR2022/html/Berton_Rethinking_Visual_Geo-Localization_for_Large-Scale_Applications_CVPR_2022_paper.html",
+          "https://arxiv.org/abs/2204.02287"
+        ],
+        "basis": "Official conference or preprint identity, source-specific author correspondence and dates; verified arXiv identity and non-withdrawal; substantive method or evaluation contribution; full alphaXiv EN/ZH bodies. Parsed bibliography coverage is separately reported, not presumed complete.",
+        "memberships": [
+          {
+            "file": "geo-localization.md",
+            "section": "Compact Semantic Place Recognition"
+          }
+        ]
+      }
     },
     "candidate-a8c279eda961d8ce": {
       "title": "Long-Term Visual Map Sparsification With Heterogeneous GNN",
@@ -2013,6 +2031,16 @@
           "checkedAt": "2026-12-06T22:17:30+00:00",
           "edge": "pair-1253f06d8295e9c6bc497eed",
           "basis": "Explicit bibliography title; not a related-paper recommendation."
+        },
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-829d5dd0c5203c19",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2204.02287v2#bib.bib4",
+          "checkedAt": "2026-12-07T05:02:12+00:00",
+          "edge": "pair-4f093f97360c3cae1ca8c5c8",
+          "basis": "Actual bibliography entry; not a related recommendation."
         }
       ],
       "keywordGroups": [
@@ -29612,6 +29640,16 @@
           "paper": "https://aclanthology.org/2025.emnlp-industry.15/",
           "checkedAt": "2026-12-06T15:39:33+00:00",
           "basis": "title-screen"
+        },
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-9459dc517534ea18",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2504.16946v4#bib.bib3",
+          "checkedAt": "2026-12-07T05:02:15+00:00",
+          "edge": "pair-af56a0ad23eb4a3fa1f8bb05",
+          "basis": "Actual bibliography entry; not a related recommendation."
         }
       ],
       "keywordGroups": [
@@ -75198,6 +75236,16 @@
           "url": "https://export.arxiv.org/api/query?search_query=%28%28ti%3Ageospatial+OR+ti%3Ageographic+OR+ti%3Ageolocation+OR+abs%3A%22geospatial+reasoning%22%29+AND+%28all%3A%22large+language%22+OR+all%3Amultimodal+OR+all%3Afoundation+OR+all%3Agenerative+OR+all%3Arepresentation+OR+all%3Aagent%29%29+AND+submittedDate%3A%5B202201010000+TO+202612062359%5D&start=75&max_results=75&sortBy=submittedDate&sortOrder=descending",
           "checkedAt": "2026-12-06T16:27:49+00:00",
           "basis": "title/abstract-aware query; relevance not yet reviewed"
+        },
+        {
+          "source": "Google Scholar cited-by GUI",
+          "sourceUrl": "https://scholar.google.com/scholar?start=280&hl=en&scisbd=1&as_sdt=2005&sciodt=0,5&cites=11844459546479019649&scipsc=",
+          "seed": "SpectralGPT",
+          "direction": "cited-by",
+          "depth": 1,
+          "paper": "https://arxiv.org/abs/2606.29664",
+          "edge": "scholar-edge-6f8b19d4e16f17602ef3fce9",
+          "checkedAt": "2026-12-07T05:02:16+00:00"
         }
       ],
       "keywordGroups": [],
@@ -131381,7 +131429,7 @@
       "url": "https://arxiv.org/abs/2504.16946",
       "venue": "Reference citation; venue unverified",
       "year": 2025,
-      "status": "needs-abstract-review",
+      "status": "published",
       "existingPaperId": null,
       "discoveredAt": "2026-12-07T04:50:12+00:00",
       "discoveries": [
@@ -131398,8 +131446,113 @@
       ],
       "keywordGroups": [
         "maps-and-cities"
+      ],
+      "paperId": "arxiv-2504.16946",
+      "arxiv": "2504.16946",
+      "review": {
+        "checkedAt": "2026-12-07T05:03:20+00:00",
+        "decision": "include",
+        "reason": "Scales urban generative-agent simulation with constrained action selection, needs/habits/obligations, multimodal transportation and asynchronous batching; retains a preprint label and model-judged human-likeness caveat.",
+        "sources": [
+          "https://arxiv.org/abs/2504.16946",
+          "https://arxiv.org/abs/2504.16946"
+        ],
+        "basis": "Official conference or preprint identity, source-specific author correspondence and dates; verified arXiv identity and non-withdrawal; substantive method or evaluation contribution; full alphaXiv EN/ZH bodies. Parsed bibliography coverage is separately reported, not presumed complete.",
+        "memberships": [
+          {
+            "file": "agent.md",
+            "section": "Urban Simulation and Mobility"
+          }
+        ]
+      }
+    },
+    "candidate-30b187a4b25a6cce": {
+      "title": "Opencity: A scalable platform to simulate urban activities with massive llm agents",
+      "url": "https://arxiv.org/abs/2410.21286",
+      "venue": "Reference citation; venue unverified",
+      "year": 2024,
+      "status": "needs-abstract-review",
+      "existingPaperId": null,
+      "discoveredAt": "2026-12-07T05:02:15+00:00",
+      "discoveries": [
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-9459dc517534ea18",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2504.16946v4#bib.bib30",
+          "checkedAt": "2026-12-07T05:02:15+00:00",
+          "edge": "pair-744bffb9e9e669bbb244bae0",
+          "basis": "Actual bibliography entry; not a related recommendation."
+        }
+      ],
+      "keywordGroups": [
+        "maps-and-cities"
       ]
+    },
+    "candidate-ac0b9fe2cb82e1eb": {
+      "title": "From evolution to autonomous modeling: need-driven self-system and intelligent agent self-evolution for remote sensing detection",
+      "url": "https://www.sciencedirect.com/science/article/pii/S1110866526001428",
+      "venue": "Scholar result; primary venue unverified",
+      "year": 2026,
+      "status": "needs-abstract-review",
+      "existingPaperId": null,
+      "discoveries": [
+        {
+          "source": "Google Scholar cited-by GUI",
+          "sourceUrl": "https://scholar.google.com/scholar?start=280&hl=en&scisbd=1&as_sdt=2005&sciodt=0,5&cites=11844459546479019649&scipsc=",
+          "seed": "SpectralGPT",
+          "direction": "cited-by",
+          "depth": 1,
+          "paper": "https://www.sciencedirect.com/science/article/pii/S1110866526001428",
+          "edge": "scholar-edge-0deb831f203ccf53cb82cad5",
+          "checkedAt": "2026-12-07T05:02:16+00:00"
+        }
+      ],
+      "discoveredAt": "2026-12-07T05:02:16+00:00"
+    },
+    "candidate-9817fd23f6e52053": {
+      "title": "Advancing remote sensing image interpretation through foundation model composition",
+      "url": "https://www.tandfonline.com/doi/abs/10.1080/2150704X.2026.2693605",
+      "venue": "Scholar result; primary venue unverified",
+      "year": 2026,
+      "status": "needs-abstract-review",
+      "existingPaperId": null,
+      "discoveries": [
+        {
+          "source": "Google Scholar cited-by GUI",
+          "sourceUrl": "https://scholar.google.com/scholar?start=280&hl=en&scisbd=1&as_sdt=2005&sciodt=0,5&cites=11844459546479019649&scipsc=",
+          "seed": "SpectralGPT",
+          "direction": "cited-by",
+          "depth": 1,
+          "paper": "https://www.tandfonline.com/doi/abs/10.1080/2150704X.2026.2693605",
+          "edge": "scholar-edge-4d61b7ba53eae42454e68faa",
+          "checkedAt": "2026-12-07T05:02:16+00:00"
+        }
+      ],
+      "discoveredAt": "2026-12-07T05:02:16+00:00"
+    },
+    "candidate-9581aeb9c7b9d43f": {
+      "title": "Tortho–SatGS: A 3D Gaussian Splatting–based Method for True Orthophoto Generation from Multi-view Satellite Imagery",
+      "url": "https://ieeexplore.ieee.org/abstract/document/11579430/",
+      "venue": "Scholar result; primary venue unverified",
+      "year": 2026,
+      "status": "needs-abstract-review",
+      "existingPaperId": null,
+      "discoveries": [
+        {
+          "source": "Google Scholar cited-by GUI",
+          "sourceUrl": "https://scholar.google.com/scholar?start=280&hl=en&scisbd=1&as_sdt=2005&sciodt=0,5&cites=11844459546479019649&scipsc=",
+          "seed": "SpectralGPT",
+          "direction": "cited-by",
+          "depth": 1,
+          "paper": "https://ieeexplore.ieee.org/abstract/document/11579430/",
+          "edge": "scholar-edge-5b675bc6aa02d3a4b127ab37",
+          "checkedAt": "2026-12-07T05:02:16+00:00"
+        }
+      ],
+      "discoveredAt": "2026-12-07T05:02:16+00:00"
     }
   },
-  "updatedAt": "2026-12-07T04:59:46+00:00"
+  "updatedAt": "2026-12-07T05:03:20+00:00"
 }

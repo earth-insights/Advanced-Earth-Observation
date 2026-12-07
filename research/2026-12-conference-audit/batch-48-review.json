@@ -1,0 +1,89 @@
+{
+  "checkedAt": "2026-12-07T05:03:20+00:00",
+  "papers": [
+    {
+      "candidate": "candidate-829d5dd0c5203c19",
+      "paperId": "arxiv-2204.02287",
+      "checkedAt": "2026-12-07T05:03:20+00:00",
+      "decision": "include",
+      "reason": "Turns continuous geographic position and heading into separated classification groups to learn compact transferable place descriptors without retrieval mining or feature caching; includes a large-scale city dataset and cross-dataset tests.",
+      "sources": [
+        "https://openaccess.thecvf.com/content/CVPR2022/html/Berton_Rethinking_Visual_Geo-Localization_for_Large-Scale_Applications_CVPR_2022_paper.html",
+        "https://arxiv.org/abs/2204.02287"
+      ],
+      "basis": "Official conference or preprint identity, source-specific author correspondence and dates; verified arXiv identity and non-withdrawal; substantive method or evaluation contribution; full alphaXiv EN/ZH bodies. Parsed bibliography coverage is separately reported, not presumed complete.",
+      "memberships": [
+        {
+          "file": "geo-localization.md",
+          "section": "Compact Semantic Place Recognition"
+        }
+      ]
+    },
+    {
+      "candidate": "candidate-9459dc517534ea18",
+      "paperId": "arxiv-2504.16946",
+      "checkedAt": "2026-12-07T05:03:20+00:00",
+      "decision": "include",
+      "reason": "Scales urban generative-agent simulation with constrained action selection, needs/habits/obligations, multimodal transportation and asynchronous batching; retains a preprint label and model-judged human-likeness caveat.",
+      "sources": [
+        "https://arxiv.org/abs/2504.16946",
+        "https://arxiv.org/abs/2504.16946"
+      ],
+      "basis": "Official conference or preprint identity, source-specific author correspondence and dates; verified arXiv identity and non-withdrawal; substantive method or evaluation contribution; full alphaXiv EN/ZH bodies. Parsed bibliography coverage is separately reported, not presumed complete.",
+      "memberships": [
+        {
+          "file": "agent.md",
+          "section": "Urban Simulation and Mobility"
+        }
+      ]
+    }
+  ],
+  "addedPaperIds": [
+    "arxiv-2204.02287",
+    "arxiv-2504.16946"
+  ],
+  "metadataUpgradedIds": [],
+  "deduplication": {
+    "candidate-829d5dd0c5203c19": {
+      "paperId": "arxiv-2204.02287",
+      "normalizedTitles": [
+        "rethinkingvisualgeolocalizationforlargescaleapplications"
+      ],
+      "doi": "",
+      "existingMatches": []
+    },
+    "candidate-9459dc517534ea18": {
+      "paperId": "arxiv-2504.16946",
+      "normalizedTitles": [
+        "mobilecityanefficientframeworkforlargescaleurbanbehaviorsimulation"
+      ],
+      "doi": "",
+      "existingMatches": []
+    }
+  },
+  "preservedExistingGuides": 844,
+  "cacheCleanup": {
+    "files": 4,
+    "bytes": 62395
+  },
+  "downloadedPdfs": 0,
+  "bibliographyAudit": "forty-eighth-primary-reference-review.json",
+  "validation": {
+    "checkedAt": "2026-12-07T05:04:16+00:00",
+    "unitTests": {
+      "passed": 54,
+      "failed": 0
+    },
+    "strictBuild": {
+      "papers": 846,
+      "memberships": 968,
+      "topics": 21,
+      "warnings": 0
+    },
+    "preservedCatalogRecords": 844,
+    "oldMetadataExact": true,
+    "oldTrackedGuideDiffs": 0,
+    "citationGraphOldRecordsPreserved": true,
+    "browserQa": "pending deployed bilingual body and image verification"
+  }
+}
