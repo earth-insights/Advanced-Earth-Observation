@@ -93,6 +93,7 @@
 - Fairness and Representation in Satellite-Based Poverty Maps: Evidence of Urban-Rural Disparities and Their Impacts on Downstream Policy. IJCAI AI for Good'2023. [[Paper](https://www.alphaxiv.org/abs/2305.01783)]
 - Time Series of Satellite Imagery Improve Deep Learning Estimates of Neighborhood-Level Poverty in Africa. IJCAI'2023. [[Paper](https://ijcai.org/proceedings/2023/684) | [Code](https://github.com/AIandGlobalDevelopmentLab/temporal-eo-wealth)]
 - Point-to-Region Co-learning for Poverty Mapping at High Resolution Using Satellite Imagery. AAAI'2023. [[Paper](https://ojs.aaai.org/index.php/AAAI/article/view/26675)]
+- UrbanGPT: Spatio-Temporal Large Language Models. KDD'2024. [[Paper](https://www.alphaxiv.org/abs/2403.00813) | [Project](https://urban-gpt.github.io/) | [Code](https://github.com/HKUDS/UrbanGPT)]
 
 ## Global Data-Driven Weather Forecasting
 

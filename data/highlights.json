@@ -1,56 +1,61 @@
 {
   "updatedAt": "2026-12-07",
-  "batch": "conference-backfill-multiview-geographic-generalization",
+  "batch": "citation-backfill-urban-language-retrieval-and-weather-reasoning",
   "addedPaperIds": [
-    "arxiv-2601.16965",
-    "arxiv-2604.07070",
-    "arxiv-2601.03227",
-    "arxiv-2508.01608",
-    "arxiv-2508.04080",
-    "arxiv-2605.30538",
-    "arxiv-2604.24645",
     "paper-819b298276829e",
-    "paper-f1da4f8478cacd"
+    "paper-f1da4f8478cacd",
+    "arxiv-2403.00813",
+    "arxiv-2403.19584",
+    "arxiv-2406.09838",
+    "arxiv-2406.11217"
   ],
   "papers": [
+    {
+      "id": "arxiv-2403.00813",
+      "label": "Connect language with urban dynamics",
+      "reason": {
+        "en": "UrbanGPT aligns temporal dependencies and language instructions for cross-region prediction.",
+        "zh": "UrbanGPT 将时序依赖与语言指令对齐，用于跨区域预测。"
+      }
+    },
+    {
+      "id": "arxiv-2403.19584",
+      "label": "Retrieve evidence before locating",
+      "reason": {
+        "en": "Img2Loc supplies similar and dissimilar location anchors to a multimodal model.",
+        "zh": "Img2Loc 为多模态模型提供相似与不相似图像的位置锚点。"
+      }
+    },
+    {
+      "id": "arxiv-2406.11217",
+      "label": "Reason across severe-weather ingredients",
+      "reason": {
+        "en": "WeatherQA tests affected-area and convection-potential reasoning over weather charts.",
+        "zh": "WeatherQA 检验多张气象图中的受影响区域与对流发展潜势推理。"
+      }
+    },
+    {
+      "id": "arxiv-2406.09838",
+      "label": "Interpret meteorological anomaly maps",
+      "reason": {
+        "en": "ClimateIQA connects spatial heatmap structure with vision-language evaluation.",
+        "zh": "ClimateIQA 将空间热图结构与 vision-language 评测相连接。"
+      }
+    },
     {
       "id": "paper-819b298276829e",
       "label": "Fuse sensors across viewpoints",
       "reason": {
-        "en": "AGPlace aligns neural-ODE camera/LiDAR fusion with satellite and road-map descriptors.",
-        "zh": "AGPlace 将 neural ODE camera/LiDAR fusion 与卫星和道路地图表征对齐。"
+        "en": "AGPlace aligns camera/LiDAR fusion states with aerial and road-map descriptors.",
+        "zh": "AGPlace 将 camera/LiDAR fusion state 与 aerial 和道路地图表征对齐。"
       }
     },
     {
       "id": "paper-f1da4f8478cacd",
       "label": "Measure geographic generalization",
       "reason": {
-        "en": "Auto Arborist pairs aerial and street views to test cross-city and long-tail recognition.",
-        "zh": "Auto Arborist 配对 aerial 与 street view，检验跨城市与 long-tail 识别。"
-      }
-    },
-    {
-      "id": "arxiv-2604.24645",
-      "label": "Read meteorological evidence",
-      "reason": {
-        "en": "K-MetBench tests professional meteorological knowledge, charts and expert rationales.",
-        "zh": "K-MetBench 检验气象专业知识、图表理解与专家推理依据。"
-      }
-    },
-    {
-      "id": "arxiv-2508.04080",
-      "label": "Model geographic dependencies",
-      "reason": {
-        "en": "GeoGR² incorporates geographic neighborhoods into zero-shot spatial prediction.",
-        "zh": "GeoGR² 将地理邻域关系引入 zero-shot 空间预测。"
-      }
-    },
-    {
-      "id": "arxiv-2605.30538",
-      "label": "Query disaster evidence",
-      "reason": {
-        "en": "DisasterLex grounds routed geospatial queries in expert concepts and table schemas.",
-        "zh": "DisasterLex 用专家概念与表结构支撑地理空间查询。"
+        "en": "Auto Arborist pairs aerial and street views to test geographic and long-tail shift.",
+        "zh": "Auto Arborist 配对 aerial 与 street view，检验地理与 long-tail 分布偏移。"
       }
     }
   ]

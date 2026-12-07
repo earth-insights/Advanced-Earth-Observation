@@ -116,5 +116,11 @@
 - K2: A Foundation Language Model for Geoscience Knowledge Understanding and Utilization. WSDM'2024. [[Paper](https://www.alphaxiv.org/abs/2306.05064) | [Code](https://github.com/davendw49/k2)]
 - OceanGPT: A Large Language Model for Ocean Science Tasks. ACL'2024. [[Paper](https://www.alphaxiv.org/abs/2310.02031)]
 - GeoGalactica: A Scientific Large Language Model in Geoscience. arXiv'2024. [[Paper](https://www.alphaxiv.org/abs/2401.00434) | [Code](https://github.com/geobrain-ai/geogalactica)]
+- WeatherQA: Can Multimodal Language Models Reason about Severe Weather?. arXiv'2024. [[Paper](https://www.alphaxiv.org/abs/2406.11217) | [Code](https://github.com/chengqianma/WeatherQA)]
+- ClimateIQA: A New Dataset and Benchmark to Advance Vision-Language Models in Meteorology Anomalies Analysis. KDD'2025. [[Paper](https://www.alphaxiv.org/abs/2406.09838) | [Code](https://github.com/AlexJJJChen/Climate-Zoo)]
 - CLLMate: A Multimodal Benchmark for Weather and Climate Events Forecasting. EMNLP'2025. [[Paper](https://www.alphaxiv.org/abs/2409.19058)]
 - K-MetBench: A Multi-Dimensional Benchmark for Fine-Grained Evaluation of Expert Reasoning, Locality, and Multimodality in Meteorology. ACL Findings'2026. [[Paper](https://www.alphaxiv.org/abs/2604.24645) | [Code](https://github.com/kmetbench/kmetbench-release) | [Project](https://kmetbench.github.io/)]
+
+## Spatiotemporal Urban Language Models
+
+- UrbanGPT: Spatio-Temporal Large Language Models. KDD'2024. [[Paper](https://www.alphaxiv.org/abs/2403.00813) | [Project](https://urban-gpt.github.io/) | [Code](https://github.com/HKUDS/UrbanGPT)]

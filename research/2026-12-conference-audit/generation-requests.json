@@ -184,6 +184,28 @@
         "en": "2e625f166b4f9df16cf40b126bbeb283da0f0d5445851e4d35404de3c27b42ad",
         "zh": "17a5515593fd5f37c6675594e44a60f470ca58fdb8ede07dc9f5e5edcedf1f72"
       }
+    },
+    "2406.11217": {
+      "url": "https://www.alphaxiv.org/abs/2406.11217",
+      "candidate": "candidate-7587d20d9250af60",
+      "preparedAt": "2026-12-07T02:25:52+00:00",
+      "state": "complete",
+      "method": "Signed-in normal Generate overview UI",
+      "nextAction": "Verify matching page and UI receipt; never repeat submission while running.",
+      "downloadedPdf": false,
+      "requestedAt": "2026-12-07T02:26:08+00:00",
+      "observation": "Normal UI completed; full EN and ZH source bodies independently retrieved and hashed."
+    },
+    "2608.06150": {
+      "url": "https://www.alphaxiv.org/abs/2608.06150",
+      "candidate": "candidate-c1e49707a3c9754a",
+      "preparedAt": "2026-12-07T02:35:20+00:00",
+      "state": "generating",
+      "method": "Signed-in normal Generate overview UI",
+      "nextAction": "Verify matching page and UI receipt; never repeat submission while running.",
+      "downloadedPdf": false,
+      "requestedAt": "2026-12-07T02:36:00+00:00",
+      "observation": "Matching title/identifier verified. Normal Generate overview UI showed queued progress and five-minute notice."
     }
   },
   "spacingAudit": {
@@ -199,5 +221,5 @@
     "requiredSeconds": 95,
     "finding": "First interval was shorter than the established 95-second preference. No rate-limit notice appeared. Use persisted UTC gate before each further request."
   },
-  "nextAllowedSubmissionUtc": "2026-12-07T02:13:19+00:00"
+  "nextAllowedSubmissionUtc": "2026-12-07T02:36:55+00:00"
 }

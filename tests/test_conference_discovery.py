@@ -34,6 +34,18 @@ class DiscoveryIndexTests(unittest.TestCase):
         self.assertEqual(len(papers), 1)
         self.assertEqual(papers[0]['title'], 'Geo Model')
 
+    def test_neurips_datasets_track_has_separate_coverage(self):
+        html = '<title>NeurIPS 2023</title>'
+        html += '<a href="/paper_files/paper/2023/hash/a-Abstract-Conference.html">Geo Model</a>'
+        html += '<a href="/paper_files/paper/2023/hash/b-Abstract-Datasets_and_Benchmarks.html">ClimSim</a>'
+        html += '<a href="/paper_files/paper/2023/hash/d-Abstract-Datasets_and_Benchmarks_Track.html">ClimateSet</a>'
+        html += '<a href="/paper_files/paper/2023/hash/c-Abstract-Creative_AI_Track.html">Geo Art</a>'
+        _, main = parse_index(html, 'https://proceedings.neurips.cc/paper_files/paper/2023', 'neurips', 'NeurIPS', 2023)
+        _, datasets = parse_index(html, 'https://proceedings.neurips.cc/paper_files/paper/2023', 'neurips-datasets', 'NeurIPS', 2023)
+        self.assertEqual([p['title'] for p in main], ['Geo Model'])
+        self.assertEqual([p['title'] for p in datasets], ['ClimSim', 'ClimateSet'])
+        self.assertEqual(datasets[0]['track'], 'Datasets and Benchmarks')
+
     def test_acl_preserves_words_split_by_fixed_case_spans(self):
         html = '<title>ACL Anthology</title><p>2025</p><strong><a class="align-middle" href="/2025.acl-long.1/"><span>G</span>eo<span>A</span>gent: Geographic Reasoning</a></strong>'
         _, papers = parse_index(html, 'https://aclanthology.org/events/acl-2025/', 'acl', 'ACL', 2025)

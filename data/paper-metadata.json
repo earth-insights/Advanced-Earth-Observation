@@ -25682,6 +25682,309 @@
           "label": "Project"
         }
       ]
+    },
+    "arxiv-2403.00813": {
+      "title": "UrbanGPT: Spatio-Temporal Large Language Models",
+      "arxiv": "2403.00813",
+      "arxivVersion": 3,
+      "year": 2024,
+      "venue": "KDD",
+      "conferenceName": "KDD",
+      "authors": [
+        "Zhonghang Li",
+        "Lianghao Xia",
+        "Jiabin Tang",
+        "Yong Xu",
+        "Lei Shi",
+        "Long Xia",
+        "Dawei Yin",
+        "Chao Huang"
+      ],
+      "published": "2024-02-25T12:37:29Z",
+      "publicationDate": "2024-08",
+      "doi": "10.1145/3637528.3671578",
+      "abstract": "Spatio-temporal prediction aims to forecast and gain insights into the ever-changing dynamics of urban environments across both time and space. Its purpose is to anticipate future patterns, trends, and events in diverse facets of urban life, including transportation, population movement, and crime rates. Although numerous efforts have been dedicated to developing neural network techniques for accurate predictions on spatio-temporal data, it is important to note that many of these methods heavily depend on having sufficient labeled data to generate precise spatio-temporal representations. Unfortunately, the issue of data scarcity is pervasive in practical urban sensing scenarios. Consequently, it becomes necessary to build a spatio-temporal model with strong generalization capabilities across diverse spatio-temporal learning scenarios. Taking inspiration from the remarkable achievements of large language models (LLMs), our objective is to create a spatio-temporal LLM that can exhibit exceptional generalization capabilities across a wide range of downstream urban tasks. To achieve this objective, we present the UrbanGPT, which seamlessly integrates a spatio-temporal dependency encoder with the instruction-tuning paradigm. This integration enables LLMs to comprehend the complex inter-dependencies across time and space, facilitating more comprehensive and accurate predictions under data scarcity. To validate the effectiveness of our approach, we conduct extensive experiments on various public datasets, covering different spatio-temporal prediction tasks. The results consistently demonstrate that our UrbanGPT, with its carefully designed architecture, consistently outperforms state-of-the-art baselines. These findings highlight the potential of building large language models for spatio-temporal learning, particularly in zero-shot scenarios where labeled data is scarce.",
+      "abstractSource": "arXiv metadata (CC0)",
+      "metadataSource": "https://arxiv.org/abs/2403.00813",
+      "venueSource": "https://dl.acm.org/doi/10.1145/3637528.3671578",
+      "authorSource": "https://dl.acm.org/doi/10.1145/3637528.3671578",
+      "identityUrls": [
+        "https://dl.acm.org/doi/10.1145/3637528.3671578",
+        "https://arxiv.org/abs/2403.00813",
+        "https://www.alphaxiv.org/abs/2403.00813"
+      ],
+      "verifiedAt": "2026-12-07",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2403.00813",
+      "alphaXivVerifiedAt": "2026-12-07",
+      "officialDateProvenance": {
+        "raw": "2024-08-24",
+        "normalized": "2024-08-24",
+        "resolution": "day",
+        "source": "https://api.crossref.org/works?query.bibliographic=UrbanGPT%3A+Spatio-Temporal+Large+Language+Models&rows=3"
+      },
+      "officialPublicationDate": "2024-08-24",
+      "officialStatus": "Published conference paper; publisher-deposited Crossref identity verified",
+      "pages": "5351-5362",
+      "proceedingsVolume": "Proceedings of the 30th ACM SIGKDD Conference on Knowledge Discovery and Data Mining",
+      "crossrefIdentity": {
+        "url": "https://api.crossref.org/works?query.bibliographic=UrbanGPT%3A+Spatio-Temporal+Large+Language+Models&rows=3",
+        "checkedAt": "2026-12-07T02:22:27.405248+00:00",
+        "sha256": "cee9de509f7c297d4fd1b9414a60e3de1ed61f54e8420e97401d791f98ddd329",
+        "doi": "10.1145/3637528.3671578",
+        "title": "UrbanGPT: Spatio-Temporal Large Language Models",
+        "authors": [
+          "Zhonghang Li",
+          "Lianghao Xia",
+          "Jiabin Tang",
+          "Yong Xu",
+          "Lei Shi",
+          "Long Xia",
+          "Dawei Yin",
+          "Chao Huang"
+        ],
+        "container": [
+          "Proceedings of the 30th ACM SIGKDD Conference on Knowledge Discovery and Data Mining"
+        ],
+        "event": {
+          "name": "KDD '24: The 30th ACM SIGKDD Conference on Knowledge Discovery and Data Mining",
+          "location": "Barcelona Spain",
+          "acronym": "KDD '24",
+          "sponsor": [
+            "SIGMOD ACM Special Interest Group on Management of Data",
+            "SIGKDD ACM Special Interest Group on Knowledge Discovery in Data"
+          ]
+        },
+        "published": "2024-08-24"
+      },
+      "projectLinkProvenance": [
+        {
+          "url": "https://urban-gpt.github.io/",
+          "resolvedUrl": "https://urban-gpt.github.io/",
+          "status": 200,
+          "title": "UrbanGPT",
+          "checkedAt": "2026-12-07T02:29:02.644744+00:00",
+          "source": "https://arxiv.org/html/2403.00813v3"
+        },
+        {
+          "url": "https://github.com/HKUDS/UrbanGPT",
+          "resolvedUrl": "https://github.com/HKUDS/UrbanGPT",
+          "status": 200,
+          "title": "GitHub - HKUDS/UrbanGPT: [KDD'2024] \"UrbanGPT: Spatio-Temporal Large Language Models\" · GitHub",
+          "checkedAt": "2026-12-07T02:29:04.863797+00:00",
+          "source": "https://arxiv.org/html/2403.00813v3"
+        }
+      ]
+    },
+    "arxiv-2403.19584": {
+      "title": "Img2Loc: Revisiting Image Geolocalization using Multi-modality Foundation Models and Image-based Retrieval-Augmented Generation",
+      "arxiv": "2403.19584",
+      "arxivVersion": 1,
+      "year": 2024,
+      "venue": "SIGIR",
+      "conferenceName": "SIGIR",
+      "authors": [
+        "Zhongliang Zhou",
+        "Jielu Zhang",
+        "Zihan Guan",
+        "Mengxuan Hu",
+        "Ni Lao",
+        "Lan Mu",
+        "Sheng Li",
+        "Gengchen Mai"
+      ],
+      "published": "2024-03-28T17:07:02Z",
+      "publicationDate": "2024-07",
+      "doi": "10.1145/3626772.3657673",
+      "abstract": "Geolocating precise locations from images presents a challenging problem in computer vision and information retrieval.Traditional methods typically employ either classification, which dividing the Earth surface into grid cells and classifying images accordingly, or retrieval, which identifying locations by matching images with a database of image-location pairs. However, classification-based approaches are limited by the cell size and cannot yield precise predictions, while retrieval-based systems usually suffer from poor search quality and inadequate coverage of the global landscape at varied scale and aggregation levels. To overcome these drawbacks, we present Img2Loc, a novel system that redefines image geolocalization as a text generation task. This is achieved using cutting-edge large multi-modality models like GPT4V or LLaVA with retrieval augmented generation. Img2Loc first employs CLIP-based representations to generate an image-based coordinate query database. It then uniquely combines query results with images itself, forming elaborate prompts customized for LMMs. When tested on benchmark datasets such as Im2GPS3k and YFCC4k, Img2Loc not only surpasses the performance of previous state-of-the-art models but does so without any model training.",
+      "abstractSource": "arXiv metadata (CC0)",
+      "metadataSource": "https://arxiv.org/abs/2403.19584",
+      "venueSource": "https://dl.acm.org/doi/10.1145/3626772.3657673",
+      "authorSource": "https://dl.acm.org/doi/10.1145/3626772.3657673",
+      "identityUrls": [
+        "https://dl.acm.org/doi/10.1145/3626772.3657673",
+        "https://arxiv.org/abs/2403.19584",
+        "https://www.alphaxiv.org/abs/2403.19584"
+      ],
+      "verifiedAt": "2026-12-07",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2403.19584",
+      "alphaXivVerifiedAt": "2026-12-07",
+      "officialDateProvenance": {
+        "raw": "2024-07-10",
+        "normalized": "2024-07-10",
+        "resolution": "day",
+        "source": "https://api.crossref.org/works/10.1145/3626772.3657673"
+      },
+      "officialPublicationDate": "2024-07-10",
+      "officialStatus": "Published conference paper; publisher-deposited Crossref identity verified",
+      "pages": "2749-2754",
+      "proceedingsVolume": "Proceedings of the 47th International ACM SIGIR Conference on Research and Development in Information Retrieval",
+      "crossrefIdentity": {
+        "url": "https://api.crossref.org/works/10.1145/3626772.3657673",
+        "checkedAt": "2026-12-07T02:22:29.719091+00:00",
+        "sha256": "575cd5c35a4159c933bbfaf6f3fd871069e7827cde79a0f9f17c86c7fa4728a0",
+        "doi": "10.1145/3626772.3657673",
+        "title": "Img2Loc: Revisiting Image Geolocalization using Multi-modality Foundation Models and Image-based Retrieval-Augmented Generation",
+        "authors": [
+          "Zhongliang Zhou",
+          "Jielu Zhang",
+          "Zihan Guan",
+          "Mengxuan Hu",
+          "Ni Lao",
+          "Lan Mu",
+          "Sheng Li",
+          "Gengchen Mai"
+        ],
+        "container": [
+          "Proceedings of the 47th International ACM SIGIR Conference on Research and Development in Information Retrieval"
+        ],
+        "event": {
+          "name": "SIGIR 2024: The 47th International ACM SIGIR Conference on Research and Development in Information Retrieval",
+          "location": "Washington DC USA",
+          "acronym": "SIGIR 2024",
+          "sponsor": [
+            "SIGIR ACM Special Interest Group on Information Retrieval"
+          ]
+        },
+        "published": "2024-07-10"
+      }
+    },
+    "arxiv-2406.09838": {
+      "title": "ClimateIQA: A New Dataset and Benchmark to Advance Vision-Language Models in Meteorology Anomalies Analysis",
+      "arxiv": "2406.09838",
+      "arxivVersion": 4,
+      "year": 2025,
+      "venue": "KDD",
+      "conferenceName": "KDD",
+      "authors": [
+        "Jian Chen",
+        "Peilin Zhou",
+        "Yining Hua",
+        "Dading Chong",
+        "Meng Cao",
+        "Yaowei Li",
+        "Wei Chen",
+        "Bing Zhu",
+        "Junwei Liang",
+        "Zixuan Yuan"
+      ],
+      "published": "2024-06-14T08:46:44Z",
+      "publicationDate": "2025-08",
+      "doi": "10.1145/3711896.3737406",
+      "abstract": "Meteorological heatmaps play a vital role in deciphering extreme weather phenomena, yet their inherent complexities marked by irregular contours, unstructured patterns, and complex color variations present unique analytical hurdles for state-of-the-art Vision-Language Models (VLMs). Current state-of-the-art models like GPT-4o, Qwen-VL, and LLaVA 1.6 struggle with tasks such as precise color identification and spatial localization, resulting in inaccurate or incomplete interpretations. To address these challenges, we introduce Sparse Position and Outline Tracking (SPOT), a novel algorithm specifically designed to process irregularly shaped colored regions in visual data. SPOT identifies and localizes these regions by extracting their spatial coordinates, enabling structured representations of irregular shapes. Building on SPOT, we construct ClimateIQA, a novel meteorological visual question answering (VQA) dataset, comprising 26,280 high-resolution heatmaps and 762,120 instruction samples for wind gust, total precipitation, wind chill index and heat index analysis. ClimateIQA enhances VLM training by incorporating spatial cues, geographic metadata, and reanalysis data, improving model accuracy in interpreting and describing extreme weather features. Furthermore, we develop Climate-Zoo, a suite of fine-tuned VLMs based on SPOT-empowered ClimateIQA, which significantly outperforms existing models in meteorological heatmap tasks.",
+      "abstractSource": "arXiv metadata (CC0)",
+      "metadataSource": "https://arxiv.org/abs/2406.09838",
+      "venueSource": "https://dl.acm.org/doi/10.1145/3711896.3737406",
+      "authorSource": "https://dl.acm.org/doi/10.1145/3711896.3737406",
+      "identityUrls": [
+        "https://dl.acm.org/doi/10.1145/3711896.3737406",
+        "https://arxiv.org/abs/2406.09838",
+        "https://www.alphaxiv.org/abs/2406.09838"
+      ],
+      "verifiedAt": "2026-12-07",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2406.09838",
+      "alphaXivVerifiedAt": "2026-12-07",
+      "versionScaleCaution": "Current arXiv v4 abstract reports 26,280 heatmaps and 762,120 instructions. Do not substitute older dataset counts from secondary comparison tables.",
+      "officialDateProvenance": {
+        "raw": "2025-08-03",
+        "normalized": "2025-08-03",
+        "resolution": "day",
+        "source": "https://api.crossref.org/works/10.1145/3711896.3737406"
+      },
+      "officialPublicationDate": "2025-08-03",
+      "officialStatus": "Published conference paper; publisher-deposited Crossref identity verified",
+      "pages": "5322-5333",
+      "proceedingsVolume": "Proceedings of the 31st ACM SIGKDD Conference on Knowledge Discovery and Data Mining V.2",
+      "crossrefIdentity": {
+        "url": "https://api.crossref.org/works/10.1145/3711896.3737406",
+        "checkedAt": "2026-12-07T02:22:32.102343+00:00",
+        "sha256": "e3d2807fa3cb43dc4d2da321989d1de83a4a00f20274924ad6bdf8814208d8d3",
+        "doi": "10.1145/3711896.3737406",
+        "title": "ClimateIQA: A New Dataset and Benchmark to Advance Vision-Language Models in Meteorology Anomalies Analysis",
+        "authors": [
+          "Jian Chen",
+          "Peilin Zhou",
+          "Yining Hua",
+          "Dading Chong",
+          "Meng Cao",
+          "Yaowei Li",
+          "Wei Chen",
+          "Bing Zhu",
+          "Junwei Liang",
+          "Zixuan Yuan"
+        ],
+        "container": [
+          "Proceedings of the 31st ACM SIGKDD Conference on Knowledge Discovery and Data Mining V.2"
+        ],
+        "event": {
+          "name": "KDD '25: The 31st ACM SIGKDD Conference on Knowledge Discovery and Data Mining",
+          "location": "Toronto ON Canada",
+          "acronym": "KDD '25",
+          "sponsor": [
+            "SIGKDD ACM Special Interest Group on Knowledge Discovery in Data",
+            "SIGMOD ACM Special Interest Group on Management of Data"
+          ]
+        },
+        "published": "2025-08-03"
+      },
+      "projectLinkProvenance": [
+        {
+          "url": "https://github.com/AlexJJJChen/Climate-Zoo",
+          "resolvedUrl": "https://github.com/AlexJJJChen/Climate-Zoo",
+          "status": 200,
+          "title": "GitHub - AlexJJJChen/Climate-Zoo · GitHub",
+          "checkedAt": "2026-12-07T02:29:07.709481+00:00",
+          "source": "https://arxiv.org/html/2406.09838v4"
+        }
+      ]
+    },
+    "arxiv-2406.11217": {
+      "title": "WeatherQA: Can Multimodal Language Models Reason about Severe Weather?",
+      "arxiv": "2406.11217",
+      "arxivVersion": 2,
+      "year": 2024,
+      "venue": "arXiv",
+      "authors": [
+        "Chengqian Ma",
+        "Zhanxiang Hua",
+        "Alexandra Anderson-Frey",
+        "Vikram Iyer",
+        "Xin Liu",
+        "Lianhui Qin"
+      ],
+      "published": "2024-06-17T05:23:18Z",
+      "publicationDate": "2024-06",
+      "doi": "",
+      "abstract": "Severe convective weather events, such as hail, tornadoes, and thunderstorms, often occur quickly yet cause significant damage, costing billions of dollars every year. This highlights the importance of forecasting severe weather threats hours in advance to better prepare meteorologists and residents in at-risk areas. Can modern large foundation models perform such forecasting? Existing weather benchmarks typically focus only on predicting time-series changes in certain weather parameters (e.g., temperature, moisture) with text-only features. In this work, we introduce WeatherQA, the first multimodal dataset designed for machines to reason about complex combinations of weather parameters (a.k.a., ingredients) and predict severe weather in real-world scenarios. The dataset includes over 8,000 (multi-images, text) pairs for diverse severe weather events. Each pair contains rich information crucial for forecasting -- the images describe the ingredients capturing environmental instability, surface observations, and radar reflectivity, and the text contains forecast analyses written by human experts. With WeatherQA, we evaluate state-of-the-art vision language models, including GPT4, Claude3.5, Gemini-1.5, and a fine-tuned Llama3-based VLM, by designing two challenging tasks: (1) multi-choice QA for predicting affected area and (2) classification of the development potential of severe convection. These tasks require deep understanding of domain knowledge (e.g., atmospheric dynamics) and complex reasoning over multimodal data (e.g., interactions between weather parameters). We show a substantial gap between the strongest VLM, GPT4o, and human reasoning. Our comprehensive case study with meteorologists further reveals the weaknesses of the models, suggesting that better training and data integration are necessary to bridge this gap. WeatherQA link: https://github.com/chengqianma/WeatherQA.",
+      "abstractSource": "arXiv metadata (CC0)",
+      "metadataSource": "https://arxiv.org/abs/2406.11217",
+      "venueSource": "https://arxiv.org/abs/2406.11217",
+      "authorSource": "https://arxiv.org/abs/2406.11217",
+      "identityUrls": [
+        "https://arxiv.org/abs/2406.11217",
+        "https://arxiv.org/abs/2406.11217",
+        "https://www.alphaxiv.org/abs/2406.11217"
+      ],
+      "verifiedAt": "2026-12-07",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2406.11217",
+      "alphaXivVerifiedAt": "2026-12-07",
+      "officialDateProvenance": {
+        "raw": "2024-06-17",
+        "normalized": "2024-06-17",
+        "resolution": "day",
+        "source": "https://arxiv.org/abs/2406.11217"
+      },
+      "officialPublicationDate": "2024-06-17",
+      "officialStatus": "arXiv preprint; formal conference venue not verified",
+      "projectLinkProvenance": [
+        {
+          "url": "https://github.com/chengqianma/WeatherQA",
+          "resolvedUrl": "https://github.com/chengqianma/WeatherQA",
+          "status": 200,
+          "title": "GitHub - chengqianma/WeatherQA · GitHub",
+          "checkedAt": "2026-12-07T02:29:10.940457+00:00",
+          "source": "https://arxiv.org/html/2406.11217v2"
+        }
+      ]
     }
   }
 }

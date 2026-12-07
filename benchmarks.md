@@ -107,6 +107,8 @@ Related model-specific evaluations are also listed under [vision-language models
 
 ## Expert Meteorological Reasoning
 
+- WeatherQA: Can Multimodal Language Models Reason about Severe Weather?. arXiv'2024. [[Paper](https://www.alphaxiv.org/abs/2406.11217) | [Code](https://github.com/chengqianma/WeatherQA)]
+- ClimateIQA: A New Dataset and Benchmark to Advance Vision-Language Models in Meteorology Anomalies Analysis. KDD'2025. [[Paper](https://www.alphaxiv.org/abs/2406.09838) | [Code](https://github.com/AlexJJJChen/Climate-Zoo)]
 - K-MetBench: A Multi-Dimensional Benchmark for Fine-Grained Evaluation of Expert Reasoning, Locality, and Multimodality in Meteorology. ACL Findings'2026. [[Paper](https://www.alphaxiv.org/abs/2604.24645) | [Code](https://github.com/kmetbench/kmetbench-release) | [Project](https://kmetbench.github.io/)]
 
 ## Geographic Domain Generalization

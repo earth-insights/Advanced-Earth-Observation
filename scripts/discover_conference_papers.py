@@ -75,6 +75,13 @@ def initial_coverage():
             elif venue == "NeurIPS":
                 row.update(parser="neurips", url=f"https://proceedings.neurips.cc/paper_files/paper/{year}")
             rows.append(row)
+    # Datasets and Benchmarks is a separate proceedings track. Keep its
+    # coverage separate from the main conference and creative/workshop tracks.
+    for year in range(2022, 2026):
+        rows.append({"id": f"neurips-datasets-{year}", "venue": "NeurIPS", "year": year,
+                     "track": "Datasets and Benchmarks", "status": "not-checked", "coverageLevel": "none",
+                     "parser": "neurips-datasets", "url": f"https://proceedings.neurips.cc/paper_files/paper/{year}",
+                     "note": "Separate Datasets and Benchmarks title-index coverage; inclusion requires individual review."})
     return {"schemaVersion": 1, "createdAt": now(), "keywords": KEYWORDS, "cells": rows}
 
 
@@ -105,10 +112,12 @@ def parse_index(source, url, parser, venue, year):
             if pattern.fullmatch(a["href"]):
                 track = "Findings" if ".findings-" in a["href"] else "Main conference" if re.search(r"-(long|short|main)\.", a["href"]) else "Other conference track"
                 records.append({"title": re.sub(r"\s+", " ", a.get_text()).strip(), "url": urljoin(url, a["href"]), "track": track})
-    elif parser == "neurips":
+    elif parser in ("neurips", "neurips-datasets"):
+        suffix = r"-Abstract-Datasets_and_Benchmarks(?:_Track)?\.html$" if parser == "neurips-datasets" else r"-Abstract(?:-Conference)?\.html$"
+        track = "Datasets and Benchmarks" if parser == "neurips-datasets" else "Main conference"
         for a in soup.select('a[href*="/hash/"]'):
-            if re.search(r"-Abstract(?:-Conference)?\.html$", a["href"]):
-                records.append({"title": a.get_text(" ", strip=True), "url": urljoin(url, a["href"]), "track": "Main conference"})
+            if re.search(suffix, a["href"]):
+                records.append({"title": a.get_text(" ", strip=True), "url": urljoin(url, a["href"]), "track": track})
     elif parser == "iclr":
         heading = soup.get_text(" ", strip=True)
         if "Downloads " + str(year) not in heading:
@@ -165,6 +174,8 @@ def main():
     coverage = read(AUDIT / "coverage.json", initial_coverage())
     # Upgrade an existing ledger without discarding checked cells.
     defaults = {c["id"]: c for c in initial_coverage()["cells"]}
+    existing_cells = {c["id"] for c in coverage["cells"]}
+    coverage["cells"].extend(c for identifier, c in defaults.items() if identifier not in existing_cells)
     for cell in coverage["cells"]:
         if defaults[cell["id"]].get("url") and (not cell.get("url") or cell["status"] == "not-checked"):
             cell.update({key:defaults[cell["id"]][key] for key in ("url", "parser")})
@@ -182,7 +193,7 @@ def main():
         try:
             response = session.get(cell["url"], timeout=45)
             response.raise_for_status()
-            if cell["parser"] == "neurips":
+            if cell["parser"] in ("neurips", "neurips-datasets"):
                 from bs4 import BeautifulSoup
                 navigation = BeautifulSoup(response.text, "html.parser")
                 main_link = next((a for a in navigation.select('a[href]') if "Main Conference" in a.get_text(" ", strip=True) and "/hash/" not in a["href"]), None)
@@ -225,6 +236,7 @@ def main():
                         candidateCount=len(candidate_ids), candidateIds=candidate_ids,
                         responseSha256=hashlib.sha256(response.content).hexdigest(),
                         note="All parsed titles screened against recorded broad terms. Abstracts, semantic query recall and citation expansion are separate pending tasks; this is not full conference coverage.")
+            cell.pop("error", None)
             print(json.dumps({"source":cell["id"], "titles":len(papers), "candidates":len(candidate_ids)}, ensure_ascii=False), flush=True)
         except Exception as error:
             cell.update(status="source-review-needed", checkedAt=checked, error=str(error)[:300])
