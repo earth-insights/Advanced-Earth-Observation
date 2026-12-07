@@ -65,6 +65,7 @@
 
 ## Geolocation Reasoning and Evidence
 
+- G3: Geolocation via Guidebook Grounding. EMNLP Findings'2022. [[Paper](https://www.alphaxiv.org/abs/2211.15521) | [Code](https://github.com/g-luo/geolocation_via_guidebook_grounding)]
 - Img2Loc: Revisiting Image Geolocalization using Multi-modality Foundation Models and Image-based Retrieval-Augmented Generation. SIGIR'2024. [[Paper](https://www.alphaxiv.org/abs/2403.19584)]
 - Towards Interactive Global Geolocation Assistant. ECCV'2026. [[Paper](https://www.alphaxiv.org/abs/2412.08907) | [Project](https://huggingface.co/datasets/kendouvg/MG-Geo)]
 - From Pixels to Places: A Systematic Benchmark for Evaluating Image Geolocalization Ability in Large Language Models. EMNLP'2026. [[Paper](https://www.alphaxiv.org/abs/2508.01608) | [Code](https://github.com/Lingyao1219/benchmark-reverse-geocoding)]

@@ -127,3 +127,7 @@
 
 - Empowering LLM Agents with Geospatial Awareness: Toward Grounded Reasoning for Wildfire Response. EMNLP Findings'2026. [[Paper](https://www.alphaxiv.org/abs/2510.12061)]
 - DisasterLex: An Expert Concept-to-Schema Knowledge Graph for Geospatial Reasoning in Disaster Analytics. EMNLP Findings'2026. [[Paper](https://www.alphaxiv.org/abs/2605.30538) | [Code](https://github.com/YimingXiao98/DisasterLex)]
+
+## Precipitation Downscaling and Fine-Scale Dynamics
+
+- RainNet: A Large-Scale Imagery Dataset and Benchmark for Spatial Precipitation Downscaling. NeurIPS'2022. [[Paper](https://www.alphaxiv.org/abs/2012.09700) | [Project](https://neuralchen.github.io/RainNet/)]

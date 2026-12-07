@@ -28206,6 +28206,269 @@
         ],
         "normalizedSha256": "33b45b62616b116ed79be77ff145bce7339f3eae20654951f548c2d190ed8278"
       }
+    },
+    "arxiv-2012.09700": {
+      "title": "RainNet: A Large-Scale Imagery Dataset and Benchmark for Spatial Precipitation Downscaling",
+      "arxiv": "2012.09700",
+      "arxivVersion": 3,
+      "year": 2022,
+      "venue": "NeurIPS",
+      "conferenceName": "NeurIPS",
+      "authors": [
+        "Xuanhong Chen",
+        "Kairui Feng",
+        "Naiyuan Liu",
+        "Bingbing Ni",
+        "Yifan Lu",
+        "Zhengyan Tong",
+        "Ziang Liu"
+      ],
+      "published": "2020-12-17T16:12:17Z",
+      "publicationDate": "2022-12",
+      "doi": "10.52202/068431-0712",
+      "abstract": "AI-for-science approaches have been applied to solve scientific problems (e.g., nuclear fusion, ecology, genomics, meteorology) and have achieved highly promising results. Spatial precipitation downscaling is one of the most important meteorological problem and urgently requires the participation of AI. However, the lack of a well-organized and annotated large-scale dataset hinders the training and verification of more effective and advancing deep-learning models for precipitation downscaling. To alleviate these obstacles, we present the first large-scale spatial precipitation downscaling dataset named RainNet, which contains more than $62,400$ pairs of high-quality low/high-resolution precipitation maps for over $17$ years, ready to help the evolution of deep learning models in precipitation downscaling. Specifically, the precipitation maps carefully collected in RainNet cover various meteorological phenomena (e.g., hurricane, squall), which is of great help to improve the model generalization ability. In addition, the map pairs in RainNet are organized in the form of image sequences ($720$ maps per month or 1 map/hour), showing complex physical properties, e.g., temporal misalignment, temporal sparse, and fluid properties. Furthermore, two deep-learning-oriented metrics are specifically introduced to evaluate or verify the comprehensive performance of the trained model (e.g., prediction maps reconstruction accuracy). To illustrate the applications of RainNet, 14 state-of-the-art models, including deep models and traditional approaches, are evaluated. To fully explore potential downscaling solutions, we propose an implicit physical estimation benchmark framework to learn the above characteristics. Extensive experiments demonstrate the value of RainNet in training and evaluating downscaling models. Our dataset is available at https://neuralchen.github.io/RainNet/.",
+      "abstractSource": "arXiv metadata (CC0)",
+      "metadataSource": "https://arxiv.org/abs/2012.09700",
+      "venueSource": "https://proceedings.neurips.cc/paper_files/paper/2022/hash/3fbf0c1ea0716c03dea93bb6be78dd6f-Abstract-Conference.html",
+      "authorSource": "https://proceedings.neurips.cc/paper_files/paper/2022/hash/3fbf0c1ea0716c03dea93bb6be78dd6f-Abstract-Conference.html",
+      "identityUrls": [
+        "https://proceedings.neurips.cc/paper_files/paper/2022/hash/3fbf0c1ea0716c03dea93bb6be78dd6f-Abstract-Conference.html",
+        "https://arxiv.org/abs/2012.09700",
+        "https://www.alphaxiv.org/abs/2012.09700"
+      ],
+      "verifiedAt": "2026-12-07",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2012.09700",
+      "alphaXivVerifiedAt": "2026-12-07",
+      "publicationType": "conference-paper",
+      "officialDateProvenance": {
+        "raw": "2022-12-06",
+        "normalized": "2022-12-06",
+        "source": "https://proceedings.neurips.cc/paper_files/paper/2022/hash/3fbf0c1ea0716c03dea93bb6be78dd6f-Abstract-Conference.html",
+        "conferenceYear": 2022
+      },
+      "officialPublicationDate": "2022-12-06",
+      "officialStatus": "Published official conference paper",
+      "pages": "9797-9812",
+      "proceedingsVolume": "35",
+      "publicationYearReview": {
+        "conferenceYear": 2022,
+        "originalPreprintYear": 2020,
+        "decision": "Use NeurIPS 2022 official venue/year; retain original arXiv timestamp independently.",
+        "sources": [
+          "https://proceedings.neurips.cc/paper_files/paper/2022/hash/3fbf0c1ea0716c03dea93bb6be78dd6f-Abstract-Conference.html",
+          "http://arxiv.org/abs/2012.09700v3"
+        ]
+      },
+      "officialAuthorStrings": [
+        "Chen, Xuanhong",
+        "Feng, Kairui",
+        "Liu, Naiyuan",
+        "Ni, Bingbing",
+        "Lu, Yifan",
+        "Tong, Zhengyan",
+        "Liu, Ziang"
+      ],
+      "projectLinkProvenance": [
+        {
+          "url": "https://neuralchen.github.io/RainNet/",
+          "status": 200,
+          "resolvedUrl": "https://neuralchen.github.io/RainNet/",
+          "sha256": "6f39f7b91c4078d77a23b644e180feab327174dfd3cb1da148d20bb80dfe786c",
+          "checkedAt": "2026-12-07T04:10:35.164348+00:00"
+        }
+      ]
+    },
+    "arxiv-2211.15521": {
+      "title": "G3: Geolocation via Guidebook Grounding",
+      "arxiv": "2211.15521",
+      "arxivVersion": 1,
+      "year": 2022,
+      "venue": "EMNLP Findings",
+      "conferenceName": "EMNLP",
+      "authors": [
+        "Grace Luo",
+        "Giscard Biamby",
+        "Trevor Darrell",
+        "Daniel Fried",
+        "Anna Rohrbach"
+      ],
+      "published": "2022-11-28T16:34:40Z",
+      "publicationDate": "2022-12",
+      "doi": "10.18653/v1/2022.findings-emnlp.430",
+      "abstract": "We demonstrate how language can improve geolocation: the task of predicting the location where an image was taken. Here we study explicit knowledge from human-written guidebooks that describe the salient and class-discriminative visual features humans use for geolocation. We propose the task of Geolocation via Guidebook Grounding that uses a dataset of StreetView images from a diverse set of locations and an associated textual guidebook for GeoGuessr, a popular interactive geolocation game. Our approach predicts a country for each image by attending over the clues automatically extracted from the guidebook. Supervising attention with country-level pseudo labels achieves the best performance. Our approach substantially outperforms a state-of-the-art image-only geolocation method, with an improvement of over 5% in Top-1 accuracy. Our dataset and code can be found at https://github.com/g-luo/geolocation_via_guidebook_grounding.",
+      "abstractSource": "arXiv metadata (CC0)",
+      "metadataSource": "https://arxiv.org/abs/2211.15521",
+      "venueSource": "https://aclanthology.org/2022.findings-emnlp.430/",
+      "authorSource": "https://aclanthology.org/2022.findings-emnlp.430/",
+      "identityUrls": [
+        "https://aclanthology.org/2022.findings-emnlp.430/",
+        "https://arxiv.org/abs/2211.15521",
+        "https://www.alphaxiv.org/abs/2211.15521"
+      ],
+      "verifiedAt": "2026-12-07",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2211.15521",
+      "alphaXivVerifiedAt": "2026-12-07",
+      "publicationType": "conference-paper",
+      "conferenceTrack": "Findings",
+      "officialDateProvenance": {
+        "raw": "2022-12",
+        "normalized": "2022-12",
+        "source": "https://aclanthology.org/2022.findings-emnlp.430/",
+        "conferenceYear": 2022
+      },
+      "officialPublicationDate": "2022-12",
+      "officialStatus": "Published official conference paper",
+      "pages": "5841-5853",
+      "projectLinkProvenance": [
+        {
+          "url": "https://github.com/g-luo/geolocation_via_guidebook_grounding",
+          "status": 200,
+          "resolvedUrl": "https://github.com/g-luo/geolocation_via_guidebook_grounding",
+          "sha256": "646ccfdb86e9eaa83643cfbe5515bcd9686a0915d7b0a3cb383a19a33b35f6ef",
+          "checkedAt": "2026-12-07T04:10:37.255636+00:00"
+        }
+      ]
+    },
+    "arxiv-2411.00210": {
+      "title": "Scale-aware Recognition in Satellite Images under Resource Constraints",
+      "arxiv": "2411.00210",
+      "arxivVersion": 2,
+      "year": 2025,
+      "venue": "ICLR",
+      "conferenceName": "ICLR",
+      "authors": [
+        "Shreelekha Revankar",
+        "Cheng Perng Phoo",
+        "Utkarsh Kumar Mall",
+        "Bharath Hariharan",
+        "Kavita Bala"
+      ],
+      "published": "2024-10-31T21:14:22Z",
+      "publicationDate": "2025",
+      "doi": "",
+      "abstract": "Recognition of features in satellite imagery (forests, swimming pools, etc.) depends strongly on the spatial scale of the concept and therefore the resolution of the images. This poses two challenges: Which resolution is best suited for recognizing a given concept, and where and when should the costlier higher-resolution (HR) imagery be acquired? We present a novel scheme to address these challenges by introducing three components: (1) A technique to distill knowledge from models trained on HR imagery to recognition models that operate on imagery of lower resolution (LR), (2) a sampling strategy for HR imagery based on model disagreement, and (3) an LLM-based approach for inferring concept \"scale\". With these components we present a system to efficiently perform scale-aware recognition in satellite imagery, improving accuracy over single-scale inference while following budget constraints. Our novel approach offers up to a 26.3% improvement over entirely HR baselines, using 76.3% fewer HR images.",
+      "abstractSource": "arXiv metadata (CC0)",
+      "metadataSource": "https://arxiv.org/abs/2411.00210",
+      "venueSource": "https://iclr.cc/virtual/2025/poster/29697",
+      "authorSource": "https://iclr.cc/virtual/2025/poster/29697",
+      "identityUrls": [
+        "https://iclr.cc/virtual/2025/poster/29697",
+        "https://arxiv.org/abs/2411.00210",
+        "https://www.alphaxiv.org/abs/2411.00210"
+      ],
+      "verifiedAt": "2026-12-07",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2411.00210",
+      "alphaXivVerifiedAt": "2026-12-07",
+      "publicationType": "conference-paper",
+      "officialDateProvenance": {
+        "raw": "2025",
+        "normalized": "2025",
+        "source": "https://iclr.cc/virtual/2025/poster/29697",
+        "conferenceYear": 2025
+      },
+      "officialPublicationDate": "2025",
+      "officialStatus": "Published official conference paper",
+      "pages": "-",
+      "authorIdentityReview": {
+        "decision": "verified-source-name-variation",
+        "differences": [
+          {
+            "position": 3,
+            "official": "Utkarsh Kumar Mall",
+            "arxiv": "Utkarsh Mall"
+          }
+        ],
+        "basis": "All other ordered authors and exact paper title agree. Official source and arXiv landing page cross-check; middle name omission or literal given/family order retained separately."
+      },
+      "authorVersionProvenance": {
+        "conferenceAuthors": [
+          "Shreelekha Revankar",
+          "Cheng Perng Phoo",
+          "Utkarsh Kumar Mall",
+          "Bharath Hariharan",
+          "Kavita Bala"
+        ],
+        "conferenceSource": "https://iclr.cc/virtual/2025/poster/29697",
+        "arxivAuthors": [
+          "Shreelekha Revankar",
+          "Cheng Perng Phoo",
+          "Utkarsh Mall",
+          "Bharath Hariharan",
+          "Kavita Bala"
+        ],
+        "arxivSource": "http://arxiv.org/abs/2411.00210v2",
+        "note": "Official bibliography retained; source-version and orthographic differences remain explicit."
+      }
+    },
+    "arxiv-2210.00828": {
+      "title": "Mastering Spatial Graph Prediction of Road Networks",
+      "arxiv": "2210.00828",
+      "arxivVersion": 1,
+      "year": 2023,
+      "venue": "ICCV",
+      "conferenceName": "ICCV",
+      "authors": [
+        "Anagnostidis Sotiris",
+        "Aurelien Lucchi",
+        "Thomas Hofmann"
+      ],
+      "published": "2022-10-03T11:26:09Z",
+      "publicationDate": "2023",
+      "doi": "",
+      "abstract": "Accurately predicting road networks from satellite images requires a global understanding of the network topology. We propose to capture such high-level information by introducing a graph-based framework that simulates the addition of sequences of graph edges using a reinforcement learning (RL) approach. In particular, given a partially generated graph associated with a satellite image, an RL agent nominates modifications that maximize a cumulative reward. As opposed to standard supervised techniques that tend to be more restricted to commonly used surrogate losses, these rewards can be based on various complex, potentially non-continuous, metrics of interest. This yields more power and flexibility to encode problem-dependent knowledge. Empirical results on several benchmark datasets demonstrate enhanced performance and increased high-level reasoning about the graph topology when using a tree-based search. We further highlight the superiority of our approach under substantial occlusions by introducing a new synthetic benchmark dataset for this task.",
+      "abstractSource": "arXiv metadata (CC0)",
+      "metadataSource": "https://arxiv.org/abs/2210.00828",
+      "venueSource": "https://openaccess.thecvf.com/content/ICCV2023/html/Sotiris_Mastering_Spatial_Graph_Prediction_of_Road_Networks_ICCV_2023_paper.html",
+      "authorSource": "https://openaccess.thecvf.com/content/ICCV2023/html/Sotiris_Mastering_Spatial_Graph_Prediction_of_Road_Networks_ICCV_2023_paper.html",
+      "identityUrls": [
+        "https://openaccess.thecvf.com/content/ICCV2023/html/Sotiris_Mastering_Spatial_Graph_Prediction_of_Road_Networks_ICCV_2023_paper.html",
+        "https://arxiv.org/abs/2210.00828",
+        "https://www.alphaxiv.org/abs/2210.00828"
+      ],
+      "verifiedAt": "2026-12-07",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2210.00828",
+      "alphaXivVerifiedAt": "2026-12-07",
+      "publicationType": "conference-paper",
+      "officialDateProvenance": {
+        "raw": "2023",
+        "normalized": "2023",
+        "source": "https://openaccess.thecvf.com/content/ICCV2023/html/Sotiris_Mastering_Spatial_Graph_Prediction_of_Road_Networks_ICCV_2023_paper.html",
+        "conferenceYear": 2023
+      },
+      "officialPublicationDate": "2023",
+      "officialStatus": "Published official conference paper",
+      "pages": "5408-5418",
+      "authorIdentityReview": {
+        "decision": "verified-source-name-variation",
+        "differences": [
+          {
+            "position": 1,
+            "official": "Anagnostidis Sotiris",
+            "arxiv": "Sotiris Anagnostidis"
+          }
+        ],
+        "basis": "All other ordered authors and exact paper title agree. Official source and arXiv landing page cross-check; middle name omission or literal given/family order retained separately."
+      },
+      "officialAuthorStrings": [
+        "Sotiris, Anagnostidis",
+        "Lucchi, Aurelien",
+        "Hofmann, Thomas"
+      ],
+      "authorVersionProvenance": {
+        "conferenceAuthors": [
+          "Anagnostidis Sotiris",
+          "Aurelien Lucchi",
+          "Thomas Hofmann"
+        ],
+        "conferenceSource": "https://openaccess.thecvf.com/content/ICCV2023/html/Sotiris_Mastering_Spatial_Graph_Prediction_of_Road_Networks_ICCV_2023_paper.html",
+        "arxivAuthors": [
+          "Sotiris Anagnostidis",
+          "Aurelien Lucchi",
+          "Thomas Hofmann"
+        ],
+        "arxivSource": "http://arxiv.org/abs/2210.00828v1",
+        "note": "Official bibliography retained; source-version and orthographic differences remain explicit."
+      }
     }
   }
 }

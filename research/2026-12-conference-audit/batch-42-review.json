@@ -1,0 +1,147 @@
+{
+  "checkedAt": "2026-12-07T04:15:21+00:00",
+  "papers": [
+    {
+      "candidate": "candidate-f8011ca870007366",
+      "paperId": "arxiv-2012.09700",
+      "checkedAt": "2026-12-07T04:15:21+00:00",
+      "decision": "include",
+      "reason": "A real paired multi-resolution precipitation benchmark connects radar/gauge products to spatiotemporal super-resolution, task-specific dynamics evaluation and an implicit physical-estimation baseline; use the official NeurIPS 2022 venue while preserving the 2020 original preprint timestamp.",
+      "sources": [
+        "https://proceedings.neurips.cc/paper_files/paper/2022/hash/3fbf0c1ea0716c03dea93bb6be78dd6f-Abstract-Conference.html",
+        "https://arxiv.org/abs/2012.09700"
+      ],
+      "basis": "Official conference or preprint identity, source-specific author correspondence and dates; verified arXiv identity and non-withdrawal; substantive method or evaluation contribution; full alphaXiv EN/ZH bodies. Parsed bibliography coverage is separately reported, not presumed complete.",
+      "memberships": [
+        {
+          "file": "earth_systems.md",
+          "section": "Precipitation Downscaling and Fine-Scale Dynamics"
+        },
+        {
+          "file": "large_dataset.md",
+          "section": "Earth-System Observation Benchmarks"
+        }
+      ]
+    },
+    {
+      "candidate": "candidate-22fbd747663f6401",
+      "paperId": "arxiv-2211.15521",
+      "checkedAt": "2026-12-07T04:15:21+00:00",
+      "decision": "include",
+      "reason": "Grounds image geolocation in a human-authored geographic guidebook using frozen language representations and weakly supervised clue attention, exposing an early language-and-vision evidence pathway rather than purely visual country prediction.",
+      "sources": [
+        "https://aclanthology.org/2022.findings-emnlp.430/",
+        "https://arxiv.org/abs/2211.15521"
+      ],
+      "basis": "Official conference or preprint identity, source-specific author correspondence and dates; verified arXiv identity and non-withdrawal; substantive method or evaluation contribution; full alphaXiv EN/ZH bodies. Parsed bibliography coverage is separately reported, not presumed complete.",
+      "memberships": [
+        {
+          "file": "geo-localization.md",
+          "section": "Geolocation Reasoning and Evidence"
+        }
+      ]
+    },
+    {
+      "candidate": "candidate-a1bb97286601911d",
+      "paperId": "arxiv-2411.00210",
+      "checkedAt": "2026-12-07T04:15:21+00:00",
+      "decision": "include",
+      "reason": "Combines cross-resolution distillation, disagreement-driven acquisition and language-based concept-scale estimation to optimize open-vocabulary or supervised satellite recognition under explicit high-resolution imagery and inference budgets.",
+      "sources": [
+        "https://iclr.cc/virtual/2025/poster/29697",
+        "https://arxiv.org/abs/2411.00210"
+      ],
+      "basis": "Official conference or preprint identity, source-specific author correspondence and dates; verified arXiv identity and non-withdrawal; substantive method or evaluation contribution; full alphaXiv EN/ZH bodies. Parsed bibliography coverage is separately reported, not presumed complete.",
+      "memberships": [
+        {
+          "file": "classification.md",
+          "section": "Budget-Aware and Multi-Resolution Recognition"
+        }
+      ]
+    },
+    {
+      "candidate": "candidate-fdf67afd2608ad60",
+      "paperId": "arxiv-2210.00828",
+      "checkedAt": "2026-12-07T04:15:21+00:00",
+      "decision": "include",
+      "reason": "Models road topology as graph-edge decisions with a learned reinforcement-learning world model and search, distinguishing local keypoint extraction from globally coherent connectivity inference under occlusion.",
+      "sources": [
+        "https://openaccess.thecvf.com/content/ICCV2023/html/Sotiris_Mastering_Spatial_Graph_Prediction_of_Road_Networks_ICCV_2023_paper.html",
+        "https://arxiv.org/abs/2210.00828"
+      ],
+      "basis": "Official conference or preprint identity, source-specific author correspondence and dates; verified arXiv identity and non-withdrawal; substantive method or evaluation contribution; full alphaXiv EN/ZH bodies. Parsed bibliography coverage is separately reported, not presumed complete.",
+      "memberships": [
+        {
+          "file": "vectorization.md",
+          "section": "Vector Mapping and Structured Extraction"
+        }
+      ]
+    }
+  ],
+  "addedPaperIds": [
+    "arxiv-2012.09700",
+    "arxiv-2211.15521",
+    "arxiv-2411.00210",
+    "arxiv-2210.00828"
+  ],
+  "metadataUpgradedIds": [],
+  "deduplication": {
+    "candidate-f8011ca870007366": {
+      "paperId": "arxiv-2012.09700",
+      "normalizedTitles": [
+        "rainnetalargescaleimagerydatasetandbenchmarkforspatialprecipitationdownscaling"
+      ],
+      "doi": "10.52202/068431-0712",
+      "existingMatches": []
+    },
+    "candidate-22fbd747663f6401": {
+      "paperId": "arxiv-2211.15521",
+      "normalizedTitles": [
+        "g3geolocationviaguidebookgrounding"
+      ],
+      "doi": "10.18653/v1/2022.findings-emnlp.430",
+      "existingMatches": []
+    },
+    "candidate-a1bb97286601911d": {
+      "paperId": "arxiv-2411.00210",
+      "normalizedTitles": [
+        "scaleawarerecognitioninsatelliteimagesunderresourceconstraints"
+      ],
+      "doi": "",
+      "existingMatches": []
+    },
+    "candidate-fdf67afd2608ad60": {
+      "paperId": "arxiv-2210.00828",
+      "normalizedTitles": [
+        "masteringspatialgraphpredictionofroadnetworks"
+      ],
+      "doi": "",
+      "existingMatches": []
+    }
+  },
+  "preservedExistingGuides": 821,
+  "cacheCleanup": {
+    "files": 8,
+    "bytes": 72577
+  },
+  "downloadedPdfs": 0,
+  "bibliographyAudit": "forty-second-primary-reference-review.json",
+  "validation": {
+    "checkedAt": "2026-12-07T04:17:10+00:00",
+    "unitTests": {
+      "passed": 54,
+      "failed": 0
+    },
+    "strictBuild": {
+      "papers": 825,
+      "memberships": 939,
+      "topics": 21,
+      "warnings": 0
+    },
+    "preservedCatalogRecords": 821,
+    "oldMetadataExact": true,
+    "oldTrackedGuideDiffs": 0,
+    "citationGraphOldRecordsPreserved": true,
+    "browserQa": "pending deployed bilingual body and image verification"
+  }
+}

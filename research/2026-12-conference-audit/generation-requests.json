@@ -460,6 +460,76 @@
         "en": "4a9896e75d5236fb8dc9da56a55d9b570d97bd62221aa4dbb489b68aee9f59b0",
         "zh": "e0870d7a89945ec82062e5c46a8a27a5db2266596df565379694ef6ef35478b7"
       }
+    },
+    "2012.09700": {
+      "url": "https://www.alphaxiv.org/abs/2012.09700",
+      "candidate": "candidate-f8011ca870007366",
+      "preparedAt": "2026-12-07T04:04:36+00:00",
+      "state": "complete",
+      "method": "Signed-in normal Generate overview UI",
+      "nextAction": "Verify matching page and UI receipt; never repeat submission while running.",
+      "downloadedPdf": false,
+      "requestedAt": "2026-12-07T04:06:13+00:00",
+      "observation": "Complete matching English and Chinese public overview bodies verified by importer after normal UI generation. No PDF downloaded.",
+      "completedAt": "2026-12-07T04:10:55.910252+00:00",
+      "bilingualSha256": {
+        "en": "023ce31b9d3ac292c08582597372c22b5924fafffe166db1d2ba002788027542",
+        "zh": "02dc68fb33dc8a645cc5944c6235a7e84330e5fd7b03a1ccfab979d8bee88820"
+      }
+    },
+    "2211.15521": {
+      "url": "https://www.alphaxiv.org/abs/2211.15521",
+      "candidate": "candidate-22fbd747663f6401",
+      "preparedAt": "2026-12-07T04:08:35+00:00",
+      "state": "complete",
+      "method": "Signed-in normal Generate overview UI",
+      "nextAction": "Verify matching page and UI receipt; never repeat submission while running.",
+      "downloadedPdf": false,
+      "requestedAt": "2026-12-07T04:09:06+00:00",
+      "observation": "Complete matching English and Chinese public overview bodies verified by importer after normal UI generation. No PDF downloaded.",
+      "completedAt": "2026-12-07T04:14:01.590710+00:00",
+      "bilingualSha256": {
+        "en": "14378f009fb73f4cf18d54168fd4ae666826a768d90290d5f06edadaded2e4d0",
+        "zh": "3816661f815c6c15ed82293face27839d10d4f14a3729e06dc93800c580fadbf"
+      }
+    },
+    "2210.00828": {
+      "url": "https://www.alphaxiv.org/abs/2210.00828",
+      "candidate": "candidate-fdf67afd2608ad60",
+      "preparedAt": "2026-12-07T04:10:55+00:00",
+      "state": "complete",
+      "method": "Signed-in normal Generate overview UI",
+      "nextAction": "Verify matching page and UI receipt; never repeat submission while running.",
+      "downloadedPdf": false,
+      "requestedAt": "2026-12-07T04:11:24+00:00",
+      "observation": "Complete matching English and Chinese public overview bodies verified by importer after normal UI generation. No PDF downloaded.",
+      "completedAt": "2026-12-07T04:15:04.708874+00:00",
+      "bilingualSha256": {
+        "en": "122b33c355ac4217481b17859da2ae087658c261121dcf997de5d5ec9114229d",
+        "zh": "54db5cea677fad654fd095271abaaf2ffdb363caa7265c43ed0733ecfabba460"
+      }
+    },
+    "2505.20249": {
+      "url": "https://www.alphaxiv.org/abs/2505.20249",
+      "candidate": "candidate-da419940810144b7",
+      "preparedAt": "2026-12-07T04:13:55+00:00",
+      "state": "generating",
+      "method": "Signed-in normal Generate overview UI",
+      "nextAction": "Verify matching page and UI receipt; never repeat submission while running.",
+      "downloadedPdf": false,
+      "requestedAt": "2026-12-07T04:15:00+00:00",
+      "observation": "Matching title/identifier verified. Normal Generate overview UI showed queued progress and five-minute notice."
+    },
+    "2307.09693": {
+      "url": "https://www.alphaxiv.org/abs/2307.09693",
+      "candidate": "candidate-0be41cbd6d500027",
+      "preparedAt": "2026-12-07T04:16:42+00:00",
+      "state": "generating",
+      "method": "Signed-in normal Generate overview UI",
+      "nextAction": "Verify matching page and UI receipt; never repeat submission while running.",
+      "downloadedPdf": false,
+      "requestedAt": "2026-12-07T04:17:09+00:00",
+      "observation": "Matching title/identifier verified. Normal Generate overview UI showed queued progress and five-minute notice."
     }
   },
   "spacingAudit": {
@@ -475,5 +545,5 @@
     "requiredSeconds": 95,
     "finding": "First interval was shorter than the established 95-second preference. No rate-limit notice appeared. Use persisted UTC gate before each further request."
   },
-  "nextAllowedSubmissionUtc": "2026-12-07T03:48:01+00:00"
+  "nextAllowedSubmissionUtc": "2026-12-07T04:18:17+00:00"
 }

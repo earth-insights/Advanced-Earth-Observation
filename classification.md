@@ -34,3 +34,7 @@
 ## Domain Generalization and Style-Robust Recognition
 
 - Style-Content Metric Learning for Multidomain Remote Sensing Object Recognition. AAAI'2023. [[Paper](https://ojs.aaai.org/index.php/AAAI/article/view/25473) | [Code](https://github.com/wdzhao123/TSCM)]
+
+## Budget-Aware and Multi-Resolution Recognition
+
+- Scale-aware Recognition in Satellite Images under Resource Constraints. ICLR'2025. [[Paper](https://www.alphaxiv.org/abs/2411.00210)]
