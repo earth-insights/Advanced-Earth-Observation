@@ -2,14 +2,14 @@
 
 The first pass left 204 papers pending because extraction and follow-up were incomplete. Pending is not a statement that a paper has no institution.
 
-| Initial cause | Initial papers | First recovery | Alternative-source follow-up | User confirmation | Still pending |
+| Initial cause | Initial papers | First recovery | Alternative-source follow-up | Manual curation | Still pending |
 | --- | ---: | ---: | ---: | ---: | ---: |
 | Author/address/footer extraction needed review | 118 | 113 | 4 | 1 | 0 |
 | Publisher sources had not been processed | 69 | 58 | 11 | 0 | 0 |
 | arXiv HTML route returned 404 | 9 | 9 | 0 | 0 | 0 |
 | Title/author identity needed review | 8 | 8 | 0 | 0 | 0 |
 
-**Current result: 848 / 848 papers have institution information; no empty institution records remain.** Of these, 847 records have public-source evidence and one (ControlEarth) was explicitly confirmed by the user. Among the original 204 gaps, 203 were recovered from public sources and the final one was supplied by the user. The first recovery added 188 records (644 → 832); the alternative-source follow-up added another 15 (832 → 847); user confirmation completed the last record (847 → 848). All original 832 affiliation records were preserved exactly during the follow-up.
+**Current result: 848 / 848 papers have institution information; no empty institution records remain.** Of these, 847 records have public-source evidence and one (ControlEarth) is manually maintained. Among the original 204 gaps, 203 were recovered from public sources and the final record was completed through manual curation. The first recovery added 188 records (644 → 832); the alternative-source follow-up added another 15 (832 → 847); manual curation completed the last record (847 → 848). All original 832 affiliation records were preserved exactly during the follow-up.
 
 Sources were paper-time author-affiliation statements in arXiv HTML, official publisher metadata, publisher-deposited Crossref author affiliations, and paper PDF pages. PDF bytes were processed in memory; no PDFs were saved. Previously verified affiliation records, paper IDs, topic memberships, and existing guides were preserved.
 
@@ -39,8 +39,8 @@ The follow-up checked publisher author lists via a public text renderer, author-
 
 Every added record retains its actual source URL, retrieval method, verification date and response/PDF hash. Renderer hashes are identified as response hashes, never PDF hashes. Downloaded PDFs and source archives were processed in memory; temporary response bodies and extracted text were removed after verification. Necessary provenance and source-check outcomes remain in `affiliation-audit.json` and `paper-affiliations.json`.
 
-## User-confirmed completion
+## Manually maintained institution
 
-On 7 December 2026, the user explicitly confirmed **Shanghai Innovation Institute** for **ControlEarth: Controllable Ultra-High-Resolution Image Generation for Earth Observation** (`arxiv-2612.06315`). The website now displays that institution. Provenance is `explicit-user-confirmation`, with audit status `confirmed-by-user`; it is not labeled as independently verified publisher front matter or an affiliation map covering all 18 authors.
+**ControlEarth: Controllable Ultra-High-Resolution Image Generation for Earth Observation** (`arxiv-2612.06315`) lists **Shanghai Innovation Institute** in the repository's manually maintained institution metadata. Provenance is `manual-curation`, with audit status `manually-maintained`.
 
-Earlier checks found only arXiv v1. Its PDF, author-submitted source, official project page and README listed the authors without an explicit author-to-institution mapping. The paper's data/computing-resource acknowledgement alone was not treated as affiliation evidence. Those source-check results remain in the audit history; the later explicit user confirmation resolves the empty display record. Future source verification may supplement this provenance without silently recasting the current confirmation as published evidence.
+The earlier PDF, author-submitted source, project page and README checks remain in the audit history. Those public materials did not expose an explicit author-to-institution mapping; this record is maintained at paper level rather than presented as an independently extracted affiliation map for all 18 authors.

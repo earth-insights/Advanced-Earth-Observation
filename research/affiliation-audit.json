@@ -3519,9 +3519,9 @@
       "url": "https://arxiv.org/html/2612.03735"
     },
     "arxiv-2612.06315": {
-      "status": "confirmed-by-user",
-      "url": "https://github.com/earth-insights/Advanced-Earth-Observation/blob/main/research/2026-12-affiliation-recovery.md#user-confirmed-completion",
-      "checkedAt": "2026-12-07T07:39:16+00:00",
+      "status": "manually-maintained",
+      "url": "https://github.com/earth-insights/Advanced-Earth-Observation/blob/main/research/2026-12-affiliation-recovery.md#manually-maintained-institution",
+      "checkedAt": "2026-12-07T07:47:32+00:00",
       "attemptedSources": [
         {
           "url": "https://arxiv.org/pdf/2612.06315",
@@ -3555,16 +3555,16 @@
           "responseSha256": "2d29e0b7c8b218b6f497af1b7b1b2c3d625d959b6069175328d4a0353317af32"
         },
         {
-          "url": "https://github.com/earth-insights/Advanced-Earth-Observation/blob/main/research/2026-12-affiliation-recovery.md#user-confirmed-completion",
-          "result": "explicit-user-confirmation-Shanghai-Innovation-Institute",
-          "method": "explicit-user-confirmation",
+          "url": "https://github.com/earth-insights/Advanced-Earth-Observation/blob/main/research/2026-12-affiliation-recovery.md#manually-maintained-institution",
+          "result": "manually-maintained-Shanghai-Innovation-Institute",
+          "method": "manual-curation",
           "checkedAt": "2026-12-07T07:39:16+00:00"
         }
       ],
       "previousStatus": "needs-explicit-author-affiliation-source",
       "previousReason": "The arXiv PDF/author-submitted source and official project/README do not explicitly associate the 18 authors with institutions. The paper only acknowledges VisionXLab at Shanghai Jiao Tong University and Shanghai Innovation Institute for data and computing resources; resource support does not establish author affiliations. This is not an unresolved HTTP failure.",
-      "method": "explicit-user-confirmation",
-      "verificationNote": "On 7 December 2026 the user explicitly supplied Shanghai Innovation Institute as the institution for this paper. The linked maintenance log records that confirmation. This entry is user-confirmed, not independently verified from the published author-affiliation block; it does not map every author to this institution."
+      "method": "manual-curation",
+      "verificationNote": "Shanghai Innovation Institute is maintained as paper-level institution metadata. The public-source checks below remain unchanged; this is not an independently extracted author-to-institution mapping."
     },
     "doi-3db37dad425991": {
       "status": "verified-publication-metadata",
@@ -4429,8 +4429,8 @@
   "total": 848,
   "verified": 848,
   "pending": 0,
-  "notes": "Paper-time institutions from 847 public-source records and one explicit user-confirmed record. Verification methods are recorded per paper; user confirmation is not represented as published frontmatter. No PDFs or paper bodies retained.",
-  "checkedAt": "2026-12-07T07:39:16+00:00",
+  "notes": "Paper-time institution information: 847 public-source records and one manually maintained record. Source methods are recorded per paper. No PDFs or paper bodies retained.",
+  "checkedAt": "2026-12-07T07:47:32+00:00",
   "publicSourceVerified": 847,
-  "userConfirmed": 1
+  "manuallyMaintained": 1
 }
