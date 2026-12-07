@@ -10296,7 +10296,7 @@
       "url": "https://openaccess.thecvf.com/content/CVPR2025/html/Shan_ROS-SAM_High-Quality_Interactive_Segmentation_for_Remote_Sensing_Moving_Object_CVPR_2025_paper.html",
       "venue": "CVPR",
       "year": 2025,
-      "status": "needs-abstract-review",
+      "status": "published",
       "existingPaperId": null,
       "discoveredAt": "2026-12-06T15:35:06+00:00",
       "discoveries": [
@@ -10312,7 +10312,25 @@
       "keywordGroups": [
         "earth-observation"
       ],
-      "possibleExistingMatches": []
+      "possibleExistingMatches": [],
+      "paperId": "arxiv-2503.12006",
+      "arxiv": "2503.12006",
+      "review": {
+        "checkedAt": "2026-12-07T03:30:05+00:00",
+        "decision": "include",
+        "reason": "Adapts SAM to small moving targets in remote-sensing video with LoRA, selective encoder tuning, high-quality decoding and prompt-centered scale handling; distinguishes training improvements from inference-pipeline gains.",
+        "sources": [
+          "https://openaccess.thecvf.com/content/CVPR2025/html/Shan_ROS-SAM_High-Quality_Interactive_Segmentation_for_Remote_Sensing_Moving_Object_CVPR_2025_paper.html",
+          "https://arxiv.org/abs/2503.12006"
+        ],
+        "basis": "Official CVPR/ICCV identity, ordered author correspondence and dates; verified arXiv identity and non-withdrawal; substantive method or evaluation contribution; full alphaXiv EN/ZH bodies. Parsed bibliography coverage is separately reported, not presumed complete.",
+        "memberships": [
+          {
+            "file": "segmentation.md",
+            "section": "Parameter-efficient Fine-tuning"
+          }
+        ]
+      }
     },
     "candidate-020d2fe149038e71": {
       "title": "Vid2Sim: Realistic and Interactive Simulation from Video for Urban Navigation",
@@ -15290,7 +15308,7 @@
       "url": "https://openaccess.thecvf.com/content/ICCV2025/html/Wu_MP-HSIR_A_Multi-Prompt_Framework_for_Universal_Hyperspectral_Image_Restoration_ICCV_2025_paper.html",
       "venue": "ICCV",
       "year": 2025,
-      "status": "needs-abstract-review",
+      "status": "published",
       "existingPaperId": null,
       "discoveredAt": "2026-12-06T15:35:57+00:00",
       "discoveries": [
@@ -15306,7 +15324,25 @@
       "keywordGroups": [
         "earth-observation"
       ],
-      "possibleExistingMatches": []
+      "possibleExistingMatches": [],
+      "paperId": "arxiv-2503.09131",
+      "arxiv": "2503.09131",
+      "review": {
+        "checkedAt": "2026-12-07T03:30:05+00:00",
+        "decision": "include",
+        "reason": "Unifies hyperspectral restoration across unknown degradation families through complementary spectral, textual and visual prompts and a spatial-spectral transformer; includes remote-sensing sensors, all-in-one evaluation and controlled adaptation tests.",
+        "sources": [
+          "https://openaccess.thecvf.com/content/ICCV2025/html/Wu_MP-HSIR_A_Multi-Prompt_Framework_for_Universal_Hyperspectral_Image_Restoration_ICCV_2025_paper.html",
+          "https://arxiv.org/abs/2503.09131"
+        ],
+        "basis": "Official CVPR/ICCV identity, ordered author correspondence and dates; verified arXiv identity and non-withdrawal; substantive method or evaluation contribution; full alphaXiv EN/ZH bodies. Parsed bibliography coverage is separately reported, not presumed complete.",
+        "memberships": [
+          {
+            "file": "low_level.md",
+            "section": "Image Restoration"
+          }
+        ]
+      }
     },
     "candidate-928125e40e532202": {
       "title": "GeoExplorer: Active Geo-localization with Curiosity-Driven Exploration",
@@ -15686,7 +15722,7 @@
       "url": "https://openaccess.thecvf.com/content/ICCV2025/html/Liu_AerialVG_A_Challenging_Benchmark_for_Aerial_Visual_Grounding_by_Exploring_ICCV_2025_paper.html",
       "venue": "ICCV",
       "year": 2025,
-      "status": "needs-abstract-review",
+      "status": "published",
       "existingPaperId": null,
       "discoveredAt": "2026-12-06T15:35:57+00:00",
       "discoveries": [
@@ -15702,7 +15738,29 @@
       "keywordGroups": [
         "earth-observation"
       ],
-      "possibleExistingMatches": []
+      "possibleExistingMatches": [],
+      "paperId": "arxiv-2504.07836",
+      "arxiv": "2504.07836",
+      "review": {
+        "checkedAt": "2026-12-07T03:30:05+00:00",
+        "decision": "include",
+        "reason": "Benchmarks aerial language grounding where positional relations disambiguate visually similar objects, and augments Grounding DINO with hierarchical cross-attention and relation-aware grounding.",
+        "sources": [
+          "https://openaccess.thecvf.com/content/ICCV2025/html/Liu_AerialVG_A_Challenging_Benchmark_for_Aerial_Visual_Grounding_by_Exploring_ICCV_2025_paper.html",
+          "https://arxiv.org/abs/2504.07836"
+        ],
+        "basis": "Official CVPR/ICCV identity, ordered author correspondence and dates; verified arXiv identity and non-withdrawal; substantive method or evaluation contribution; full alphaXiv EN/ZH bodies. Parsed bibliography coverage is separately reported, not presumed complete.",
+        "memberships": [
+          {
+            "file": "object_detection.md",
+            "section": "Language-Guided Grounding and Counting"
+          },
+          {
+            "file": "large_dataset.md",
+            "section": "Vision-Language and Open-Vocabulary Data"
+          }
+        ]
+      }
     },
     "candidate-509cbdb0e009e14a": {
       "title": "ClaraVid: A Holistic Scene Reconstruction Benchmark From Aerial Perspective With Delentropy-Based Complexity Profiling",
@@ -126104,5 +126162,5 @@
       ]
     }
   },
-  "updatedAt": "2026-12-07T03:23:31+00:00"
+  "updatedAt": "2026-12-07T03:30:05+00:00"
 }

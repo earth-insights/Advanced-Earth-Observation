@@ -27632,6 +27632,185 @@
           "source": "https://arxiv.org/html/2309.15599v1"
         }
       ]
+    },
+    "arxiv-2503.12006": {
+      "title": "ROS-SAM: High-Quality Interactive Segmentation for Remote Sensing Moving Object",
+      "arxiv": "2503.12006",
+      "arxivVersion": 1,
+      "year": 2025,
+      "venue": "CVPR",
+      "conferenceName": "CVPR",
+      "authors": [
+        "Zhe Shan",
+        "Yang Liu",
+        "Lei Zhou",
+        "Cheng Yan",
+        "Heng Wang",
+        "Xia Xie"
+      ],
+      "published": "2025-03-15T06:10:09Z",
+      "publicationDate": "2025",
+      "doi": "",
+      "abstract": "The availability of large-scale remote sensing video data underscores the importance of high-quality interactive segmentation. However, challenges such as small object sizes, ambiguous features, and limited generalization make it difficult for current methods to achieve this goal. In this work, we propose ROS-SAM, a method designed to achieve high-quality interactive segmentation while preserving generalization across diverse remote sensing data. The ROS-SAM is built upon three key innovations: 1) LoRA-based fine-tuning, which enables efficient domain adaptation while maintaining SAM's generalization ability, 2) Enhancement of deep network layers to improve the discriminability of extracted features, thereby reducing misclassifications, and 3) Integration of global context with local boundary details in the mask decoder to generate high-quality segmentation masks. Additionally, we design the data pipeline to ensure the model learns to better handle objects at varying scales during training while focusing on high-quality predictions during inference. Experiments on remote sensing video datasets show that the redesigned data pipeline boosts the IoU by 6%, while ROS-SAM increases the IoU by 13%. Finally, when evaluated on existing remote sensing object tracking datasets, ROS-SAM demonstrates impressive zero-shot capabilities, generating masks that closely resemble manual annotations. These results confirm ROS-SAM as a powerful tool for fine-grained segmentation in remote sensing applications. Code is available at https://github.com/ShanZard/ROS-SAM.",
+      "abstractSource": "arXiv metadata (CC0)",
+      "metadataSource": "https://arxiv.org/abs/2503.12006",
+      "venueSource": "https://openaccess.thecvf.com/content/CVPR2025/html/Shan_ROS-SAM_High-Quality_Interactive_Segmentation_for_Remote_Sensing_Moving_Object_CVPR_2025_paper.html",
+      "authorSource": "https://openaccess.thecvf.com/content/CVPR2025/html/Shan_ROS-SAM_High-Quality_Interactive_Segmentation_for_Remote_Sensing_Moving_Object_CVPR_2025_paper.html",
+      "identityUrls": [
+        "https://openaccess.thecvf.com/content/CVPR2025/html/Shan_ROS-SAM_High-Quality_Interactive_Segmentation_for_Remote_Sensing_Moving_Object_CVPR_2025_paper.html",
+        "https://arxiv.org/abs/2503.12006",
+        "https://www.alphaxiv.org/abs/2503.12006"
+      ],
+      "verifiedAt": "2026-12-07",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2503.12006",
+      "alphaXivVerifiedAt": "2026-12-07",
+      "publicationType": "conference-paper",
+      "officialDateProvenance": {
+        "raw": "2025",
+        "normalized": "2025",
+        "source": "https://openaccess.thecvf.com/content/CVPR2025/html/Shan_ROS-SAM_High-Quality_Interactive_Segmentation_for_Remote_Sensing_Moving_Object_CVPR_2025_paper.html",
+        "conferenceYear": 2025
+      },
+      "officialPublicationDate": "2025",
+      "officialStatus": "Published official conference paper",
+      "pages": "3625-3635",
+      "officialAuthorStrings": [
+        "Shan, Zhe",
+        "Liu, Yang",
+        "Zhou, Lei",
+        "Yan, Cheng",
+        "Wang, Heng",
+        "Xie, Xia"
+      ],
+      "projectLinkProvenance": [
+        {
+          "url": "https://github.com/ShanZard/ROS-SAM",
+          "resolvedUrl": "https://github.com/ShanZard/ROS-SAM",
+          "status": 200,
+          "source": "https://openaccess.thecvf.com/content/CVPR2025/html/Shan_ROS-SAM_High-Quality_Interactive_Segmentation_for_Remote_Sensing_Moving_Object_CVPR_2025_paper.html",
+          "basis": "Explicit project URL in official conference abstract."
+        }
+      ]
+    },
+    "arxiv-2503.09131": {
+      "title": "MP-HSIR: A Multi-Prompt Framework for Universal Hyperspectral Image Restoration",
+      "arxiv": "2503.09131",
+      "arxivVersion": 3,
+      "year": 2025,
+      "venue": "ICCV",
+      "conferenceName": "ICCV",
+      "authors": [
+        "Zhehui Wu",
+        "Yong Chen",
+        "Naoto Yokoya",
+        "Wei He"
+      ],
+      "published": "2025-03-12T07:40:49Z",
+      "publicationDate": "2025",
+      "doi": "",
+      "abstract": "Hyperspectral images (HSIs) often suffer from diverse and unknown degradations during imaging, leading to severe spectral and spatial distortions. Existing HSI restoration methods typically rely on specific degradation assumptions, limiting their effectiveness in complex scenarios. In this paper, we propose \\textbf{MP-HSIR}, a novel multi-prompt framework that effectively integrates spectral, textual, and visual prompts to achieve universal HSI restoration across diverse degradation types and intensities. Specifically, we develop a prompt-guided spatial-spectral transformer, which incorporates spatial self-attention and a prompt-guided dual-branch spectral self-attention. Since degradations affect spectral features differently, we introduce spectral prompts in the local spectral branch to provide universal low-rank spectral patterns as prior knowledge for enhancing spectral reconstruction. Furthermore, the text-visual synergistic prompt fuses high-level semantic representations with fine-grained visual features to encode degradation information, thereby guiding the restoration process. Extensive experiments on 9 HSI restoration tasks, including all-in-one scenarios, generalization tests, and real-world cases, demonstrate that MP-HSIR not only consistently outperforms existing all-in-one methods but also surpasses state-of-the-art task-specific approaches across multiple tasks. The code and models are available at https://github.com/ZhehuiWu/MP-HSIR.",
+      "abstractSource": "arXiv metadata (CC0)",
+      "metadataSource": "https://arxiv.org/abs/2503.09131",
+      "venueSource": "https://openaccess.thecvf.com/content/ICCV2025/html/Wu_MP-HSIR_A_Multi-Prompt_Framework_for_Universal_Hyperspectral_Image_Restoration_ICCV_2025_paper.html",
+      "authorSource": "https://openaccess.thecvf.com/content/ICCV2025/html/Wu_MP-HSIR_A_Multi-Prompt_Framework_for_Universal_Hyperspectral_Image_Restoration_ICCV_2025_paper.html",
+      "identityUrls": [
+        "https://openaccess.thecvf.com/content/ICCV2025/html/Wu_MP-HSIR_A_Multi-Prompt_Framework_for_Universal_Hyperspectral_Image_Restoration_ICCV_2025_paper.html",
+        "https://arxiv.org/abs/2503.09131",
+        "https://www.alphaxiv.org/abs/2503.09131"
+      ],
+      "verifiedAt": "2026-12-07",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2503.09131",
+      "alphaXivVerifiedAt": "2026-12-07",
+      "publicationType": "conference-paper",
+      "officialDateProvenance": {
+        "raw": "2025",
+        "normalized": "2025",
+        "source": "https://openaccess.thecvf.com/content/ICCV2025/html/Wu_MP-HSIR_A_Multi-Prompt_Framework_for_Universal_Hyperspectral_Image_Restoration_ICCV_2025_paper.html",
+        "conferenceYear": 2025
+      },
+      "officialPublicationDate": "2025",
+      "officialStatus": "Published official conference paper",
+      "pages": "13009-13020",
+      "officialAuthorStrings": [
+        "Wu, Zhehui",
+        "Chen, Yong",
+        "Yokoya, Naoto",
+        "He, Wei"
+      ],
+      "projectLinkProvenance": [
+        {
+          "url": "https://github.com/ZhehuiWu/MP-HSIR",
+          "resolvedUrl": "https://github.com/ZhehuiWu/MP-HSIR",
+          "status": 200,
+          "source": "https://openaccess.thecvf.com/content/ICCV2025/html/Wu_MP-HSIR_A_Multi-Prompt_Framework_for_Universal_Hyperspectral_Image_Restoration_ICCV_2025_paper.html",
+          "basis": "Explicit project URL in official conference abstract."
+        }
+      ]
+    },
+    "arxiv-2504.07836": {
+      "title": "AerialVG: A Challenging Benchmark for Aerial Visual Grounding by Exploring Positional Relations",
+      "arxiv": "2504.07836",
+      "arxivVersion": 4,
+      "year": 2025,
+      "venue": "ICCV",
+      "conferenceName": "ICCV",
+      "authors": [
+        "Junli Liu",
+        "Qizhi Chen",
+        "Zhigang Wang",
+        "Yiwen Tang",
+        "Yiting Zhang",
+        "Chi Yan",
+        "Dong Wang",
+        "Xuelong Li",
+        "Bin Zhao"
+      ],
+      "published": "2025-04-10T15:13:00Z",
+      "publicationDate": "2025",
+      "doi": "",
+      "abstract": "Visual grounding (VG) aims to localize target objects in an image based on natural language descriptions. In this paper, we propose AerialVG, a new task focusing on visual grounding from aerial views. Compared to traditional VG, AerialVG poses new challenges, \\emph{e.g.}, appearance-based grounding is insufficient to distinguish among multiple visually similar objects, and positional relations should be emphasized. Besides, existing VG models struggle when applied to aerial imagery, where high-resolution images cause significant difficulties. To address these challenges, we introduce the first AerialVG dataset, consisting of 5K real-world aerial images, 50K manually annotated descriptions, and 103K objects. Particularly, each annotation in AerialVG dataset contains multiple target objects annotated with relative spatial relations, requiring models to perform comprehensive spatial reasoning. Furthermore, we propose an innovative model especially for the AerialVG task, where a Hierarchical Cross-Attention is devised to focus on target regions, and a Relation-Aware Grounding module is designed to infer positional relations. Experimental results validate the effectiveness of our dataset and method, highlighting the importance of spatial reasoning in aerial visual grounding. The code and dataset will be released.",
+      "abstractSource": "arXiv metadata (CC0)",
+      "metadataSource": "https://arxiv.org/abs/2504.07836",
+      "venueSource": "https://openaccess.thecvf.com/content/ICCV2025/html/Liu_AerialVG_A_Challenging_Benchmark_for_Aerial_Visual_Grounding_by_Exploring_ICCV_2025_paper.html",
+      "authorSource": "https://openaccess.thecvf.com/content/ICCV2025/html/Liu_AerialVG_A_Challenging_Benchmark_for_Aerial_Visual_Grounding_by_Exploring_ICCV_2025_paper.html",
+      "identityUrls": [
+        "https://openaccess.thecvf.com/content/ICCV2025/html/Liu_AerialVG_A_Challenging_Benchmark_for_Aerial_Visual_Grounding_by_Exploring_ICCV_2025_paper.html",
+        "https://arxiv.org/abs/2504.07836",
+        "https://www.alphaxiv.org/abs/2504.07836"
+      ],
+      "verifiedAt": "2026-12-07",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2504.07836",
+      "alphaXivVerifiedAt": "2026-12-07",
+      "publicationType": "conference-paper",
+      "officialDateProvenance": {
+        "raw": "2025",
+        "normalized": "2025",
+        "source": "https://openaccess.thecvf.com/content/ICCV2025/html/Liu_AerialVG_A_Challenging_Benchmark_for_Aerial_Visual_Grounding_by_Exploring_ICCV_2025_paper.html",
+        "conferenceYear": 2025
+      },
+      "officialPublicationDate": "2025",
+      "officialStatus": "Published official conference paper",
+      "pages": "5177-5187",
+      "officialAuthorStrings": [
+        "Liu, Junli",
+        "Chen, Qizhi",
+        "Wang, Zhigang",
+        "Tang, Yiwen",
+        "Zhang, Yiting",
+        "Yan, Chi",
+        "Wang, Dong",
+        "Li, Xuelong",
+        "Zhao, Bin"
+      ],
+      "projectLinkProvenance": [
+        {
+          "url": "https://github.com/Ideal-ljl/AerialVG",
+          "resolvedUrl": "https://github.com/Ideal-ljl/AerialVG",
+          "status": 200,
+          "source": "https://openaccess.thecvf.com/content/ICCV2025/html/Liu_AerialVG_A_Challenging_Benchmark_for_Aerial_Visual_Grounding_by_Exploring_ICCV_2025_paper.html",
+          "basis": "Explicit project URL in official conference abstract."
+        }
+      ]
     }
   }
 }

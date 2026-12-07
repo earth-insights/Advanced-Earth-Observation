@@ -1,68 +1,65 @@
 {
   "updatedAt": "2026-12-07",
-  "batch": "neurips-earth-system-and-multimodal-data-benchmarks",
+  "batch": "cvpr-iccv-interactive-segmentation-restoration-and-grounding",
   "addedPaperIds": [
-    "arxiv-2306.08754",
-    "arxiv-2502.01159",
-    "arxiv-2509.01907",
-    "arxiv-2505.21962",
-    "arxiv-2507.16228",
-    "arxiv-2406.18151",
     "arxiv-2311.03721",
     "arxiv-2307.01909",
     "arxiv-2402.00712",
     "arxiv-2410.23278",
     "arxiv-2406.04230",
     "arxiv-2410.23891",
-    "arxiv-2309.15599"
+    "arxiv-2309.15599",
+    "arxiv-2503.12006",
+    "arxiv-2503.09131",
+    "arxiv-2504.07836"
   ],
   "papers": [
     {
-      "id": "arxiv-2311.03721",
-      "label": "Emulate multiple climate models",
+      "id": "arxiv-2503.12006",
+      "label": "Segment small targets interactively",
       "reason": {
-        "en": "ClimateSet tests shared emulators across 36 climate models and emissions scenarios.",
-        "zh": "ClimateSet 支持跨 36 个气候模型和排放情景的共享仿真研究。"
+        "en": "ROS-SAM adapts a general segmentation model to fine boundaries in remote-sensing video.",
+        "zh": "ROS-SAM 将通用分割模型适配到遥感视频小目标的精细边界。"
       }
     },
     {
-      "id": "arxiv-2402.00712",
-      "label": "Forecast beyond the weather horizon",
+      "id": "arxiv-2503.09131",
+      "label": "Restore diverse hyperspectral observations",
       "reason": {
-        "en": "ChaosBench probes long-range Earth-system predictions with physical and probabilistic diagnostics.",
-        "zh": "ChaosBench 以物理和概率指标检验更长时效的地球系统预测。"
+        "en": "MP-HSIR combines spectral, visual and textual prompts across restoration tasks.",
+        "zh": "MP-HSIR 将光谱、视觉和文本 prompt 融合到多种高光谱重建任务。"
       }
     },
     {
-      "id": "arxiv-2410.23278",
-      "label": "Connect satellite imagery to road maps",
+      "id": "arxiv-2504.07836",
+      "label": "Ground aerial descriptions through relations",
       "reason": {
-        "en": "OpenSatMap supports fine-grained vector mapping aligned with driving benchmarks.",
-        "zh": "OpenSatMap 将细粒度卫星矢量制图与自动驾驶基准对齐。"
+        "en": "AerialVG tests how spatial relations distinguish similar targets in aerial imagery.",
+        "zh": "AerialVG 检验空间关系如何帮助区分空中影像中的相似目标。"
       }
     },
     {
       "id": "arxiv-2406.04230",
       "label": "Learn from richer radar observations",
       "reason": {
-        "en": "M3LEO adds interferometry and coherence to multimodal Earth observation learning.",
-        "zh": "M3LEO 为多模态地球观测学习引入干涉与相干 SAR 观测。"
+        "en": "M3LEO connects interferometric and coherence SAR with multispectral data.",
+        "zh": "M3LEO 将干涉、相干 SAR 与多光谱数据连接起来。"
       }
     },
     {
-      "id": "arxiv-2410.23891",
-      "label": "Reconstruct observations through clouds",
+      "id": "arxiv-2311.03721",
+      "label": "Emulate multiple climate models",
       "reason": {
-        "en": "AllClear tests multimodal cloud removal and the effects of data scale.",
-        "zh": "AllClear 检验多模态去云及数据规模对重建效果的影响。"
+        "en": "ClimateSet supports shared emulators across diverse climate models.",
+        "zh": "ClimateSet 支持跨多种气候模型的共享仿真研究。"
       }
     },
     {
       "id": "arxiv-2309.15599",
       "label": "Recover ocean dynamics from sparse sensing",
       "reason": {
-        "en": "OceanBench evaluates neural and hybrid sea-surface reconstruction from sparse satellite measurements.",
-        "zh": "OceanBench 评估从稀疏卫星测量重建海表变化的神经与混合方法。"
+        "en": "OceanBench evaluates sea-surface reconstruction using physical spectral diagnostics.",
+        "zh": "OceanBench 以物理谱域指标评估稀疏观测下的海表重建。"
       }
     }
   ]

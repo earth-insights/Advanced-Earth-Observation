@@ -1,0 +1,120 @@
+{
+  "checkedAt": "2026-12-07T03:30:05+00:00",
+  "papers": [
+    {
+      "candidate": "candidate-92bb821c41896514",
+      "paperId": "arxiv-2503.12006",
+      "checkedAt": "2026-12-07T03:30:05+00:00",
+      "decision": "include",
+      "reason": "Adapts SAM to small moving targets in remote-sensing video with LoRA, selective encoder tuning, high-quality decoding and prompt-centered scale handling; distinguishes training improvements from inference-pipeline gains.",
+      "sources": [
+        "https://openaccess.thecvf.com/content/CVPR2025/html/Shan_ROS-SAM_High-Quality_Interactive_Segmentation_for_Remote_Sensing_Moving_Object_CVPR_2025_paper.html",
+        "https://arxiv.org/abs/2503.12006"
+      ],
+      "basis": "Official CVPR/ICCV identity, ordered author correspondence and dates; verified arXiv identity and non-withdrawal; substantive method or evaluation contribution; full alphaXiv EN/ZH bodies. Parsed bibliography coverage is separately reported, not presumed complete.",
+      "memberships": [
+        {
+          "file": "segmentation.md",
+          "section": "Parameter-efficient Fine-tuning"
+        }
+      ]
+    },
+    {
+      "candidate": "candidate-8971fbdd3cf0d140",
+      "paperId": "arxiv-2503.09131",
+      "checkedAt": "2026-12-07T03:30:05+00:00",
+      "decision": "include",
+      "reason": "Unifies hyperspectral restoration across unknown degradation families through complementary spectral, textual and visual prompts and a spatial-spectral transformer; includes remote-sensing sensors, all-in-one evaluation and controlled adaptation tests.",
+      "sources": [
+        "https://openaccess.thecvf.com/content/ICCV2025/html/Wu_MP-HSIR_A_Multi-Prompt_Framework_for_Universal_Hyperspectral_Image_Restoration_ICCV_2025_paper.html",
+        "https://arxiv.org/abs/2503.09131"
+      ],
+      "basis": "Official CVPR/ICCV identity, ordered author correspondence and dates; verified arXiv identity and non-withdrawal; substantive method or evaluation contribution; full alphaXiv EN/ZH bodies. Parsed bibliography coverage is separately reported, not presumed complete.",
+      "memberships": [
+        {
+          "file": "low_level.md",
+          "section": "Image Restoration"
+        }
+      ]
+    },
+    {
+      "candidate": "candidate-5897a12baf9cdda1",
+      "paperId": "arxiv-2504.07836",
+      "checkedAt": "2026-12-07T03:30:05+00:00",
+      "decision": "include",
+      "reason": "Benchmarks aerial language grounding where positional relations disambiguate visually similar objects, and augments Grounding DINO with hierarchical cross-attention and relation-aware grounding.",
+      "sources": [
+        "https://openaccess.thecvf.com/content/ICCV2025/html/Liu_AerialVG_A_Challenging_Benchmark_for_Aerial_Visual_Grounding_by_Exploring_ICCV_2025_paper.html",
+        "https://arxiv.org/abs/2504.07836"
+      ],
+      "basis": "Official CVPR/ICCV identity, ordered author correspondence and dates; verified arXiv identity and non-withdrawal; substantive method or evaluation contribution; full alphaXiv EN/ZH bodies. Parsed bibliography coverage is separately reported, not presumed complete.",
+      "memberships": [
+        {
+          "file": "object_detection.md",
+          "section": "Language-Guided Grounding and Counting"
+        },
+        {
+          "file": "large_dataset.md",
+          "section": "Vision-Language and Open-Vocabulary Data"
+        }
+      ]
+    }
+  ],
+  "addedPaperIds": [
+    "arxiv-2503.12006",
+    "arxiv-2503.09131",
+    "arxiv-2504.07836"
+  ],
+  "metadataUpgradedIds": [],
+  "deduplication": {
+    "candidate-92bb821c41896514": {
+      "paperId": "arxiv-2503.12006",
+      "normalizedTitles": [
+        "rossamhighqualityinteractivesegmentationforremotesensingmovingobject"
+      ],
+      "doi": "",
+      "existingMatches": []
+    },
+    "candidate-8971fbdd3cf0d140": {
+      "paperId": "arxiv-2503.09131",
+      "normalizedTitles": [
+        "mphsiramultipromptframeworkforuniversalhyperspectralimagerestoration"
+      ],
+      "doi": "",
+      "existingMatches": []
+    },
+    "candidate-5897a12baf9cdda1": {
+      "paperId": "arxiv-2504.07836",
+      "normalizedTitles": [
+        "aerialvgachallengingbenchmarkforaerialvisualgroundingbyexploringpositionalrelations"
+      ],
+      "doi": "",
+      "existingMatches": []
+    }
+  },
+  "preservedExistingGuides": 811,
+  "cacheCleanup": {
+    "files": 6,
+    "bytes": 94213
+  },
+  "downloadedPdfs": 0,
+  "bibliographyAudit": "thirty-ninth-primary-reference-review.json",
+  "validation": {
+    "checkedAt": "2026-12-07T03:33:22+00:00",
+    "unitTests": {
+      "passed": 54,
+      "failed": 0
+    },
+    "strictBuild": {
+      "papers": 814,
+      "memberships": 922,
+      "topics": 21,
+      "warnings": 0
+    },
+    "preservedCatalogRecords": 811,
+    "oldMetadataExact": true,
+    "oldTrackedGuideDiffs": 0,
+    "citationGraphOldRecordsPreserved": true,
+    "browserQa": "pending deployed bilingual body and image verification"
+  }
+}

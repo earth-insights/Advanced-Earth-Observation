@@ -71,6 +71,7 @@
 
 ## Parameter-efficient Fine-tuning
 
+- ROS-SAM: High-Quality Interactive Segmentation for Remote Sensing Moving Object. CVPR'2025. [[Paper](https://www.alphaxiv.org/abs/2503.12006) | [Code](https://github.com/ShanZard/ROS-SAM)]
 - SpectralX: Parameter-efficient Domain Generalization for Spectral Remote Sensing Foundation Models. arXiv'2025. [[Paper](https://www.alphaxiv.org/abs/2508.01731) | [Code](https://github.com/YuxiangZhang-BIT/SpectralX)]
 
 ## Foundation Models for Referring and Instance Segmentation

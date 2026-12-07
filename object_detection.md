@@ -33,6 +33,7 @@
 
 ## Language-Guided Grounding and Counting
 
+- AerialVG: A Challenging Benchmark for Aerial Visual Grounding by Exploring Positional Relations. ICCV'2025. [[Paper](https://www.alphaxiv.org/abs/2504.07836) | [Code](https://github.com/Ideal-ljl/AerialVG)]
 - Language-Guided Hybrid Representation Learning for Visual Grounding on Remote Sensing Images. IJCAI'2025. [[Paper](https://ijcai.org/proceedings/2025/174)]
 - RSGround-R1: Rethinking Remote Sensing Visual Grounding through Spatial Reasoning. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2601.21634)]
 - RS-OVC: Open-Vocabulary Counting for Remote-Sensing Data. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2604.08704)]

@@ -21,6 +21,7 @@
 - SARChat-Bench-2M: A Multi-Task Vision-Language Benchmark for SAR Image Interpretation. arXiv'2025. [[Paper](https://www.alphaxiv.org/abs/2502.08168) | [Project](https://github.com/JimmyMa99/SARChat)]
 - GAIA: A Global, Multi-modal, Multi-scale Vision-Language Dataset for Remote Sensing Image Analysis. arXiv'2025. [[Paper](https://www.alphaxiv.org/abs/2502.09598) | [Project](https://github.com/Orion-AI-Lab/GAIA)]
 - SARLANG-1M: A Benchmark for Vision-Language Modeling in SAR Image Understanding. arXiv'2025. [[Paper](https://www.alphaxiv.org/abs/2504.03254) | [Project](https://github.com/Jimmyxichen/SARLANG-1M)]
+- AerialVG: A Challenging Benchmark for Aerial Visual Grounding by Exploring Positional Relations. ICCV'2025. [[Paper](https://www.alphaxiv.org/abs/2504.07836) | [Code](https://github.com/Ideal-ljl/AerialVG)]
 - HyperCap: Hyperspectral Land Cover Captioning Dataset for Vision Language Models. arXiv'2025. [[Paper](https://www.alphaxiv.org/abs/2505.12217) | [Project](https://github.com/arya-domain/HyperCap)]
 - DisasterM3: A Remote Sensing Vision-Language Dataset for Disaster Damage Assessment and Response. arXiv'2025. [[Paper](https://www.alphaxiv.org/abs/2505.21089) | [Project](https://github.com/Junjue-Wang/DisasterM3)]
 - OpenEarth-OVS44: A Multimodal Remote Sensing Dataset for Open-Vocabulary Segmentation. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2610.29642)]

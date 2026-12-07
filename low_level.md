@@ -8,6 +8,7 @@
 - PromptHSI: Universal Hyperspectral Image Restoration with Vision-Language Modulated Frequency Adaptation. arXiv'2024. [[Paper](https://www.alphaxiv.org/abs/2411.15922) | [Project](https://github.com/chingheng0808/PromptHSI)]
 - Unmixing Diffusion for Self-Supervised Hyperspectral Image Denoising. CVPR'2024. [[Paper](https://openaccess.thecvf.com/content/CVPR2024/html/Zeng_Unmixing_Diffusion_for_Self-Supervised_Hyperspectral_Image_Denoising_CVPR_2024_paper.html)]
 - Region-Aware Sequence-to-Sequence Learning for Hyperspectral Denoising. ECCV'2024. [[Paper](https://www.ecva.net/papers/eccv_2024/papers_ECCV/html/7745_ECCV_2024_paper.php)]
+- MP-HSIR: A Multi-Prompt Framework for Universal Hyperspectral Image Restoration. ICCV'2025. [[Paper](https://www.alphaxiv.org/abs/2503.09131) | [Code](https://github.com/ZhehuiWu/MP-HSIR)]
 - HSI-VAR: Rethinking Hyperspectral Restoration through Spatial-Spectral Visual Autoregression. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2602.00749)]
 - A Unified Foundation Model for All-in-One Multi-Modal Remote Sensing Image Restoration and Fusion with Language Prompting. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2604.05629) | [Project](https://github.com/yc-cui/LLaRS)]
 - HIR-ALIGN: Enhancing Hyperspectral Image Restoration via Diffusion-Based Data Generation. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2605.13581)]
