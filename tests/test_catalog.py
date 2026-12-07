@@ -15,6 +15,7 @@ from pathlib import Path
 import re
 import sys
 import tempfile
+from types import SimpleNamespace
 import unittest
 from unittest.mock import patch
 from urllib.parse import unquote, urlparse
@@ -119,6 +120,48 @@ class SafetyAndOrderingTests(unittest.TestCase):
         html = '<div class="ltx_authors">Authors<span class="ltx_note_content">First Author is with the Example University; Second Author is with Another Research Institute, Third Author is with Third University.</span></div>'
         names, _ = sync_affiliations.extract_affiliations(html)
         self.assertEqual(names, ['Example University','Another Research Institute','Third University'])
+
+    def test_first_page_bottom_affiliations_do_not_include_body_or_funders(self):
+        html = '''<article><div class="ltx_authors">First Author</div>
+        <div class="ltx_abstract">A collaboration with Unrelated University.</div>
+        <div class="ltx_logical-block ltx_align_bottom"><p class="ltx_p"><sup>1</sup>Cornell University</p>
+        <p class="ltx_p">This work was funded by the Research Council.</p></div>
+        <section><p>Previous work at Stanford University.</p></section></article>'''
+        self.assertEqual(sync_affiliations.extract_affiliations(html)[0], ['Cornell University'])
+
+    def test_address_soft_wraps_keep_one_institution_and_remove_contact(self):
+        html = '''<article><div class="ltx_authors">First Author</div>
+        <span class="ltx_role_address"><span class="ltx_contact_name">Address:</span>
+        Department of Geography,<br/>University of Hong Kong, China</span></article>'''
+        self.assertEqual(sync_affiliations.extract_affiliations(html)[0], ['Department of Geography, University of Hong Kong, China'])
+
+    def test_explicit_university_aliases_and_company_names_are_not_discarded(self):
+        html = '''<div class="ltx_authors"><span class="ltx_role_affiliation">Politecnico di Torino</span>
+        <span class="ltx_role_affiliation">CINI</span><span class="ltx_role_affiliation">Aspia Space Ltd.</span></div>'''
+        self.assertEqual(sync_affiliations.extract_affiliations(html)[0], ['Politecnico di Torino', 'CINI', 'Aspia Space Ltd'])
+
+    def test_turkish_author_identity_is_preserved(self):
+        self.assertEqual(sync_affiliations.normalize_identity('A. Aydın Alatan'), sync_affiliations.normalize_identity('A. Aydin Alatan'))
+
+    def test_publisher_deposit_affiliations_use_the_publication_and_doi(self):
+        paper = {'title': 'One Paper', 'doi': '10.1234/example', 'authors': ['First Author']}
+        response = SimpleNamespace(status_code=200, url='https://api.crossref.org/works/10.1234/example',
+                                   json=lambda: {'message': {'title': ['One Paper'], 'author': [{'given': 'First', 'family': 'Author', 'affiliation': [{'name': 'Example University; Research Lab &amp; Institute'}]}]}})
+        row, status = sync_affiliations.publisher_affiliations(paper, lambda url: response)
+        self.assertEqual(row['names'], ['Example University', 'Research Lab & Institute'])
+        self.assertEqual(row['source']['url'], response.url)
+        self.assertEqual(status['status'], 'verified-paper-frontmatter')
+
+    def test_publisher_fallback_rejects_mismatches_and_records_http_failures(self):
+        paper = {'title': 'One Paper', 'doi': '10.1234/example', 'authors': ['First Author']}
+        mismatch = SimpleNamespace(status_code=200, url='https://api.crossref.org/works/10.1234/example',
+                                   json=lambda: {'message': {'title': ['Different Paper'], 'author': [{'given': 'Wrong', 'family': 'Author', 'affiliation': [{'name': 'Wrong University'}]}]}})
+        row, status = sync_affiliations.publisher_affiliations(paper, lambda url: mismatch)
+        self.assertIsNone(row)
+        self.assertEqual(status['attemptedSources'][0]['status'], 'identity-review')
+        row, status = sync_affiliations.publisher_affiliations(paper, lambda url: SimpleNamespace(status_code=429))
+        self.assertIsNone(row)
+        self.assertEqual(status['attemptedSources'][0]['status'], 429)
     def test_abstract_display_unwraps_prose_formatting_and_keeps_source_safe(self):
         source = r"We introduce \textit{CityGPT} and \textbf{nested \emph{SWFT}}; $x_{t}$ <script>x</script>."
         display = build_site.abstract_text(source)

@@ -57,10 +57,26 @@ when reorganizing memberships.
 To populate institution names without retaining PDFs or paper bodies, run
 `python scripts/sync_affiliations.py`. This resumable network task needs
 `requests` and `beautifulsoup4`; the ordinary build remains offline. It accepts
-explicit affiliation elements and affiliation statements in author front matter,
-checks the paper title, and records unresolved cases in
-`research/affiliation-audit.json`. Review extracted names before publication;
-unresolved papers need first-party HTML or publisher front-matter review.
+explicit affiliation elements, author-address blocks, first-page bottom matter,
+and affiliation statements in author footnotes. It checks paper identity using
+the title/recorded aliases or the arXiv identifier and author names. For papers
+without an arXiv identifier, it also checks publication-specific publisher
+deposits in Crossref and explicit publisher HTML affiliation metadata.
+Unresolved records in `research/affiliation-audit.json` are retried by default;
+`--status` restricts the batch and `--limit` bounds it. `--retry` remains a
+compatibility flag. Audit totals are recomputed whenever results are saved.
+
+Review extracted names before publication. A pending record means verification
+is incomplete, not that the paper has no institution. Inspect its `reason`,
+`attemptedSources`, and `nextAction`, then use the official paper/publisher
+front matter, a publication-specific metadata deposit, or an author-hosted copy
+of the same paper. If HTML omits an affiliation present in the PDF, read only
+the pages needed, retain provenance rather than the PDF, and delete any
+temporary download after checking it. Do not infer institutions from email
+domains, funder acknowledgements, or the authors' current profiles. A failed
+HTML route is not evidence that the PDF or publisher version is unavailable.
+The December recovery and remaining source-specific tasks are documented in
+[`research/2026-12-affiliation-recovery.md`](../research/2026-12-affiliation-recovery.md).
 
 1. Verify the paper's identity and relevance to the repository scope. Add it to
    the appropriate Markdown section in chronological order. Retain memberships

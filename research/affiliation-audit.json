@@ -13,8 +13,11 @@
       "url": "https://arxiv.org/html/2110.02871"
     },
     "arxiv-2111.08900": {
-      "status": "needs-frontmatter-review",
-      "url": "https://arxiv.org/html/2111.08900"
+      "status": "verified-paper-frontmatter",
+      "url": "https://arxiv.org/html/2111.08900",
+      "checkedAt": "2026-12-07T06:21:04+00:00",
+      "previousStatus": "needs-frontmatter-review",
+      "method": "reviewed-author-affiliations-addresses-and-first-page-footnotes"
     },
     "arxiv-2111.15491": {
       "status": "verified-paper-frontmatter",
@@ -25,8 +28,11 @@
       "url": "https://arxiv.org/html/2112.09081"
     },
     "arxiv-2112.09126": {
-      "status": "needs-frontmatter-review",
-      "url": "https://arxiv.org/html/2112.09126"
+      "status": "verified-paper-frontmatter",
+      "url": "https://arxiv.org/html/2112.09126",
+      "checkedAt": "2026-12-07T06:21:04+00:00",
+      "previousStatus": "needs-frontmatter-review",
+      "method": "reviewed-author-affiliations-addresses-and-first-page-footnotes"
     },
     "arxiv-2202.11214": {
       "status": "verified-paper-frontmatter",
@@ -49,8 +55,11 @@
       "url": "https://arxiv.org/html/2204.01807"
     },
     "arxiv-2204.02287": {
-      "status": "needs-frontmatter-review",
-      "url": "https://arxiv.org/html/2204.02287"
+      "status": "verified-paper-frontmatter",
+      "url": "https://arxiv.org/html/2204.02287",
+      "checkedAt": "2026-12-07T06:21:04+00:00",
+      "previousStatus": "needs-frontmatter-review",
+      "method": "reviewed-author-affiliations-addresses-and-first-page-footnotes"
     },
     "arxiv-2204.03444": {
       "status": "verified-paper-frontmatter",
@@ -61,8 +70,11 @@
       "url": "https://arxiv.org/html/2204.04752"
     },
     "arxiv-2204.05381": {
-      "status": "needs-frontmatter-review",
-      "url": "https://arxiv.org/html/2204.05381"
+      "status": "verified-paper-frontmatter",
+      "url": "https://arxiv.org/html/2204.05381",
+      "checkedAt": "2026-12-07T06:21:04+00:00",
+      "previousStatus": "needs-frontmatter-review",
+      "method": "reviewed-author-affiliations-addresses-and-first-page-footnotes"
     },
     "arxiv-2204.13861": {
       "status": "verified-paper-frontmatter",
@@ -89,8 +101,11 @@
       "url": "https://arxiv.org/html/2208.05424"
     },
     "arxiv-2209.12316": {
-      "status": "needs-frontmatter-review",
-      "url": "https://arxiv.org/html/2209.12316"
+      "status": "verified-paper-frontmatter",
+      "url": "https://arxiv.org/html/2209.12316",
+      "checkedAt": "2026-12-07T06:21:04+00:00",
+      "previousStatus": "needs-frontmatter-review",
+      "method": "reviewed-author-affiliations-addresses-and-first-page-footnotes"
     },
     "arxiv-2210.00828": {
       "status": "verified-paper-frontmatter",
@@ -153,8 +168,11 @@
       "url": "https://arxiv.org/html/2301.10343"
     },
     "arxiv-2301.13422": {
-      "status": "http-404",
-      "url": "https://arxiv.org/html/2301.13422"
+      "status": "verified-paper-frontmatter",
+      "url": "https://arxiv.org/pdf/2301.13422",
+      "checkedAt": "2026-12-07T06:21:04+00:00",
+      "previousStatus": "http-404",
+      "method": "manual-paper-first-page-title-author-and-affiliation-review"
     },
     "arxiv-2302.04476": {
       "status": "verified-paper-frontmatter",
@@ -166,7 +184,28 @@
     },
     "arxiv-2303.06670": {
       "status": "needs-frontmatter-review",
-      "url": "https://arxiv.org/html/2303.06670"
+      "url": "https://arxiv.org/html/2303.06670",
+      "pendingReason": "frontmatter-without-affiliations",
+      "reason": "No explicit author institution was found in the reviewed arXiv front matter and PDF pages. Email domains and funding-only acknowledgements were not used as affiliations.",
+      "nextAction": "Verify the official publication or an author-hosted copy of this exact paper; use a publication-specific affiliation statement, not a current author profile.",
+      "checkedAt": "2026-12-07T06:21:57+00:00",
+      "attemptedSources": [
+        {
+          "url": "https://arxiv.org/pdf/2303.06670",
+          "result": "no-institution-listed-in-first-page-author-block",
+          "checkedAt": "2026-12-07T06:21:57+00:00"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2303.06670",
+          "result": "no-affiliation-in-reviewed-pages",
+          "checkedAt": "2026-12-07T06:21:57+00:00"
+        },
+        {
+          "url": "https://api.crossref.org/works?query.title=Extending+global-local+view+alignment+for+self-supervised+learning+with+remote+sensing+imagery&rows=1",
+          "result": "no-affiliations-in-matching-record",
+          "checkedAt": "2026-12-07T06:21:57+00:00"
+        }
+      ]
     },
     "arxiv-2303.06682": {
       "status": "verified-paper-frontmatter",
@@ -205,8 +244,11 @@
       "url": "https://arxiv.org/html/2304.02948"
     },
     "arxiv-2304.05215": {
-      "status": "needs-frontmatter-review",
-      "url": "https://arxiv.org/html/2304.05215"
+      "status": "verified-paper-frontmatter",
+      "url": "https://arxiv.org/html/2304.05215",
+      "checkedAt": "2026-12-07T06:21:04+00:00",
+      "previousStatus": "needs-frontmatter-review",
+      "method": "reviewed-author-affiliations-addresses-and-first-page-footnotes"
     },
     "arxiv-2304.09670": {
       "status": "verified-paper-frontmatter",
@@ -261,8 +303,11 @@
       "url": "https://arxiv.org/html/2306.02564"
     },
     "arxiv-2306.03110": {
-      "status": "needs-frontmatter-review",
-      "url": "https://arxiv.org/html/2306.03110"
+      "status": "verified-paper-frontmatter",
+      "url": "https://arxiv.org/html/2306.03110",
+      "checkedAt": "2026-12-07T06:21:04+00:00",
+      "previousStatus": "needs-frontmatter-review",
+      "method": "reviewed-author-affiliations-addresses-and-first-page-footnotes"
     },
     "arxiv-2306.03831": {
       "status": "verified-paper-frontmatter",
@@ -305,8 +350,11 @@
       "url": "https://arxiv.org/html/2306.16269"
     },
     "arxiv-2306.17624": {
-      "status": "needs-frontmatter-review",
-      "url": "https://arxiv.org/html/2306.17624"
+      "status": "verified-paper-frontmatter",
+      "url": "https://arxiv.org/html/2306.17624",
+      "checkedAt": "2026-12-07T06:21:04+00:00",
+      "previousStatus": "needs-frontmatter-review",
+      "method": "reviewed-author-affiliations-addresses-and-first-page-footnotes"
     },
     "arxiv-2307.01909": {
       "status": "verified-paper-frontmatter",
@@ -317,8 +365,11 @@
       "url": "https://arxiv.org/html/2307.05845"
     },
     "arxiv-2307.06082": {
-      "status": "needs-frontmatter-review",
-      "url": "https://arxiv.org/html/2307.06082"
+      "status": "verified-paper-frontmatter",
+      "url": "https://arxiv.org/html/2307.06082",
+      "checkedAt": "2026-12-07T06:21:04+00:00",
+      "previousStatus": "needs-frontmatter-review",
+      "method": "manual-paper-frontmatter-and-custom-template-review"
     },
     "arxiv-2307.08015": {
       "status": "verified-paper-frontmatter",
@@ -341,8 +392,11 @@
       "url": "https://arxiv.org/html/2307.15266"
     },
     "arxiv-2308.04417": {
-      "status": "needs-frontmatter-review",
-      "url": "https://arxiv.org/html/2308.04417"
+      "status": "verified-paper-frontmatter",
+      "url": "https://api.crossref.org/works?query.title=DiffCR%3A+A+Fast+Conditional+Diffusion+Framework+for+Cloud+Removal+from+Optical+Satellite+Images&rows=1",
+      "checkedAt": "2026-12-07T06:21:04+00:00",
+      "previousStatus": "needs-frontmatter-review",
+      "method": "manually-matched-publication-title-authors-and-affiliations"
     },
     "arxiv-2308.06198": {
       "status": "verified-paper-frontmatter",
@@ -365,8 +419,11 @@
       "url": "https://arxiv.org/html/2309.02455"
     },
     "arxiv-2309.07207": {
-      "status": "needs-frontmatter-review",
-      "url": "https://arxiv.org/html/2309.07207"
+      "status": "verified-paper-frontmatter",
+      "url": "https://arxiv.org/html/2309.07207",
+      "checkedAt": "2026-12-07T06:21:04+00:00",
+      "previousStatus": "needs-frontmatter-review",
+      "method": "reviewed-author-affiliations-addresses-and-first-page-footnotes"
     },
     "arxiv-2309.09067": {
       "status": "verified-paper-frontmatter",
@@ -401,16 +458,22 @@
       "url": "https://arxiv.org/html/2310.02932"
     },
     "arxiv-2310.04698": {
-      "status": "needs-frontmatter-review",
-      "url": "https://arxiv.org/html/2310.04698"
+      "status": "verified-paper-frontmatter",
+      "url": "https://arxiv.org/html/2310.04698",
+      "checkedAt": "2026-12-07T06:21:04+00:00",
+      "previousStatus": "needs-frontmatter-review",
+      "method": "reviewed-author-affiliations-addresses-and-first-page-footnotes"
     },
     "arxiv-2310.05517": {
       "status": "verified-paper-frontmatter",
       "url": "https://arxiv.org/html/2310.05517"
     },
     "arxiv-2310.06213": {
-      "status": "needs-frontmatter-review",
-      "url": "https://arxiv.org/html/2310.06213"
+      "status": "verified-paper-frontmatter",
+      "url": "https://arxiv.org/html/2310.06213",
+      "checkedAt": "2026-12-07T06:21:04+00:00",
+      "previousStatus": "needs-frontmatter-review",
+      "method": "reviewed-author-affiliations-addresses-and-first-page-footnotes"
     },
     "arxiv-2310.06743": {
       "status": "verified-paper-frontmatter",
@@ -433,8 +496,11 @@
       "url": "https://arxiv.org/html/2310.18660"
     },
     "arxiv-2311.00566": {
-      "status": "http-404",
-      "url": "https://arxiv.org/html/2311.00566"
+      "status": "verified-paper-frontmatter",
+      "url": "https://arxiv.org/pdf/2311.00566",
+      "checkedAt": "2026-12-07T06:21:04+00:00",
+      "previousStatus": "http-404",
+      "method": "manual-paper-first-page-title-author-and-affiliation-review"
     },
     "arxiv-2311.00936": {
       "status": "verified-paper-frontmatter",
@@ -465,8 +531,11 @@
       "url": "https://arxiv.org/html/2311.15138"
     },
     "arxiv-2311.15153": {
-      "status": "needs-frontmatter-review",
-      "url": "https://arxiv.org/html/2311.15153"
+      "status": "verified-paper-frontmatter",
+      "url": "https://arxiv.org/html/2311.15153",
+      "checkedAt": "2026-12-07T06:21:04+00:00",
+      "previousStatus": "needs-frontmatter-review",
+      "method": "reviewed-author-affiliations-addresses-and-first-page-footnotes"
     },
     "arxiv-2311.15826": {
       "status": "verified-paper-frontmatter",
@@ -493,8 +562,11 @@
       "url": "https://arxiv.org/html/2312.03876"
     },
     "arxiv-2312.04548": {
-      "status": "needs-frontmatter-review",
-      "url": "https://arxiv.org/html/2312.04548"
+      "status": "verified-paper-frontmatter",
+      "url": "https://arxiv.org/html/2312.04548",
+      "checkedAt": "2026-12-07T06:21:04+00:00",
+      "previousStatus": "needs-frontmatter-review",
+      "method": "reviewed-author-affiliations-addresses-and-first-page-footnotes"
     },
     "arxiv-2312.06719": {
       "status": "verified-paper-frontmatter",
@@ -505,12 +577,18 @@
       "url": "https://arxiv.org/html/2312.06960"
     },
     "arxiv-2312.08403": {
-      "status": "needs-frontmatter-review",
-      "url": "https://arxiv.org/html/2312.08403"
+      "status": "verified-paper-frontmatter",
+      "url": "https://arxiv.org/html/2312.08403",
+      "checkedAt": "2026-12-07T06:21:04+00:00",
+      "previousStatus": "needs-frontmatter-review",
+      "method": "reviewed-author-affiliations-addresses-and-first-page-footnotes"
     },
     "arxiv-2312.10114": {
-      "status": "needs-frontmatter-review",
-      "url": "https://arxiv.org/html/2312.10114"
+      "status": "verified-paper-frontmatter",
+      "url": "https://arxiv.org/html/2312.10114",
+      "checkedAt": "2026-12-07T06:21:04+00:00",
+      "previousStatus": "needs-frontmatter-review",
+      "method": "reviewed-author-affiliations-addresses-and-first-page-footnotes"
     },
     "arxiv-2312.10115": {
       "status": "verified-paper-frontmatter",
@@ -521,40 +599,61 @@
       "url": "https://arxiv.org/html/2312.12470"
     },
     "arxiv-2312.12856": {
-      "status": "needs-frontmatter-review",
-      "url": "https://arxiv.org/html/2312.12856"
+      "status": "verified-paper-frontmatter",
+      "url": "https://arxiv.org/html/2312.12856",
+      "checkedAt": "2026-12-07T06:21:04+00:00",
+      "previousStatus": "needs-frontmatter-review",
+      "method": "reviewed-author-affiliations-addresses-and-first-page-footnotes"
     },
     "arxiv-2312.16202": {
-      "status": "needs-frontmatter-review",
-      "url": "https://arxiv.org/html/2312.16202"
+      "status": "verified-paper-frontmatter",
+      "url": "https://arxiv.org/html/2312.16202",
+      "checkedAt": "2026-12-07T06:21:04+00:00",
+      "previousStatus": "needs-frontmatter-review",
+      "method": "reviewed-author-affiliations-addresses-and-first-page-footnotes"
     },
     "arxiv-2312.16410": {
-      "status": "needs-frontmatter-review",
-      "url": "https://arxiv.org/html/2312.16410"
+      "status": "verified-paper-frontmatter",
+      "url": "https://arxiv.org/html/2312.16410",
+      "checkedAt": "2026-12-07T06:21:04+00:00",
+      "previousStatus": "needs-frontmatter-review",
+      "method": "reviewed-author-affiliations-addresses-and-first-page-footnotes"
     },
     "arxiv-2401.00434": {
       "status": "verified-paper-frontmatter",
       "url": "https://arxiv.org/html/2401.00434"
     },
     "arxiv-2401.01107": {
-      "status": "needs-frontmatter-review",
-      "url": "https://arxiv.org/html/2401.01107"
+      "status": "verified-paper-frontmatter",
+      "url": "https://arxiv.org/html/2401.01107",
+      "checkedAt": "2026-12-07T06:21:04+00:00",
+      "previousStatus": "needs-frontmatter-review",
+      "method": "reviewed-author-affiliations-addresses-and-first-page-footnotes"
     },
     "arxiv-2401.01482": {
-      "status": "needs-frontmatter-review",
-      "url": "https://arxiv.org/html/2401.01482"
+      "status": "verified-paper-frontmatter",
+      "url": "https://arxiv.org/html/2401.01482",
+      "checkedAt": "2026-12-07T06:21:04+00:00",
+      "previousStatus": "needs-frontmatter-review",
+      "method": "manual-paper-frontmatter-and-custom-template-review"
     },
     "arxiv-2401.04464": {
-      "status": "needs-frontmatter-review",
-      "url": "https://arxiv.org/html/2401.04464"
+      "status": "verified-paper-frontmatter",
+      "url": "https://arxiv.org/html/2401.04464",
+      "checkedAt": "2026-12-07T06:21:04+00:00",
+      "previousStatus": "needs-frontmatter-review",
+      "method": "reviewed-author-affiliations-addresses-and-first-page-footnotes"
     },
     "arxiv-2401.05932": {
       "status": "verified-paper-frontmatter",
       "url": "https://arxiv.org/html/2401.05932"
     },
     "arxiv-2401.08083": {
-      "status": "needs-frontmatter-review",
-      "url": "https://arxiv.org/html/2401.08083"
+      "status": "verified-paper-frontmatter",
+      "url": "https://arxiv.org/html/2401.08083",
+      "checkedAt": "2026-12-07T06:21:04+00:00",
+      "previousStatus": "needs-frontmatter-review",
+      "method": "reviewed-author-affiliations-addresses-and-first-page-footnotes"
     },
     "arxiv-2401.09466": {
       "status": "verified-paper-frontmatter",
@@ -573,8 +672,11 @@
       "url": "https://arxiv.org/html/2401.14657"
     },
     "arxiv-2401.15855": {
-      "status": "needs-frontmatter-review",
-      "url": "https://arxiv.org/html/2401.15855"
+      "status": "verified-paper-frontmatter",
+      "url": "https://arxiv.org/html/2401.15855",
+      "checkedAt": "2026-12-07T06:21:04+00:00",
+      "previousStatus": "needs-frontmatter-review",
+      "method": "reviewed-author-affiliations-addresses-and-first-page-footnotes"
     },
     "arxiv-2401.16822": {
       "status": "verified-paper-frontmatter",
@@ -593,9 +695,11 @@
       "url": "https://arxiv.org/html/2402.01188"
     },
     "arxiv-2402.01444": {
-      "status": "needs-title-review",
+      "status": "verified-paper-frontmatter",
       "url": "https://arxiv.org/html/2402.01444",
-      "htmlTitle": "Mission Critical –\nSatellite Data is a Distinct Modality in Machine Learning"
+      "checkedAt": "2026-12-07T06:21:04+00:00",
+      "previousStatus": "needs-title-review",
+      "method": "manual-paper-frontmatter-and-custom-template-review"
     },
     "arxiv-2402.02544": {
       "status": "verified-paper-frontmatter",
@@ -622,12 +726,18 @@
       "url": "https://arxiv.org/html/2402.09816"
     },
     "arxiv-2402.11325": {
-      "status": "needs-frontmatter-review",
-      "url": "https://arxiv.org/html/2402.11325"
+      "status": "verified-paper-frontmatter",
+      "url": "https://arxiv.org/html/2402.11325",
+      "checkedAt": "2026-12-07T06:21:04+00:00",
+      "previousStatus": "needs-frontmatter-review",
+      "method": "manual-paper-frontmatter-and-custom-template-review"
     },
     "arxiv-2402.12095": {
-      "status": "needs-frontmatter-review",
-      "url": "https://arxiv.org/html/2402.12095"
+      "status": "verified-paper-frontmatter",
+      "url": "https://arxiv.org/html/2402.12095",
+      "checkedAt": "2026-12-07T06:21:04+00:00",
+      "previousStatus": "needs-frontmatter-review",
+      "method": "reviewed-author-affiliations-addresses-and-first-page-footnotes"
     },
     "arxiv-2402.14744": {
       "status": "verified-paper-frontmatter",
@@ -642,8 +752,11 @@
       "url": "https://arxiv.org/html/2402.15865"
     },
     "arxiv-2402.18233": {
-      "status": "needs-frontmatter-review",
-      "url": "https://arxiv.org/html/2402.18233"
+      "status": "verified-paper-frontmatter",
+      "url": "https://arxiv.org/html/2402.18233",
+      "checkedAt": "2026-12-07T06:21:04+00:00",
+      "previousStatus": "needs-frontmatter-review",
+      "method": "manual-paper-frontmatter-and-custom-template-review"
     },
     "arxiv-2403.00813": {
       "status": "verified-paper-frontmatter",
@@ -658,8 +771,11 @@
       "url": "https://arxiv.org/html/2403.05419"
     },
     "arxiv-2403.05521": {
-      "status": "needs-frontmatter-review",
-      "url": "https://arxiv.org/html/2403.05521"
+      "status": "verified-paper-frontmatter",
+      "url": "https://arxiv.org/html/2403.05521",
+      "checkedAt": "2026-12-07T06:21:04+00:00",
+      "previousStatus": "needs-frontmatter-review",
+      "method": "reviewed-author-affiliations-addresses-and-first-page-footnotes"
     },
     "arxiv-2403.06258": {
       "status": "verified-paper-frontmatter",
@@ -690,8 +806,11 @@
       "url": "https://arxiv.org/html/2403.16605"
     },
     "arxiv-2403.16831": {
-      "status": "needs-frontmatter-review",
-      "url": "https://arxiv.org/html/2403.16831"
+      "status": "verified-paper-frontmatter",
+      "url": "https://arxiv.org/html/2403.16831",
+      "checkedAt": "2026-12-07T06:21:04+00:00",
+      "previousStatus": "needs-frontmatter-review",
+      "method": "reviewed-author-affiliations-addresses-and-first-page-footnotes"
     },
     "arxiv-2403.17886": {
       "status": "verified-paper-frontmatter",
@@ -702,8 +821,11 @@
       "url": "https://arxiv.org/html/2403.19584"
     },
     "arxiv-2403.20213": {
-      "status": "needs-frontmatter-review",
-      "url": "https://arxiv.org/html/2403.20213"
+      "status": "verified-paper-frontmatter",
+      "url": "https://arxiv.org/html/2403.20213",
+      "checkedAt": "2026-12-07T06:21:04+00:00",
+      "previousStatus": "needs-frontmatter-review",
+      "method": "reviewed-author-affiliations-addresses-and-first-page-footnotes"
     },
     "arxiv-2404.01260": {
       "status": "verified-paper-frontmatter",
@@ -726,9 +848,11 @@
       "url": "https://arxiv.org/html/2404.08351"
     },
     "arxiv-2404.08892": {
-      "status": "needs-title-review",
-      "url": "https://arxiv.org/html/2404.08892",
-      "htmlTitle": "\\titlecap ChangeAnywhere : Sample Generation for Remote Sensing Change Detection via Semantic Latent Diffusion Model"
+      "status": "verified-paper-frontmatter",
+      "url": "https://arxiv.org/pdf/2404.08892",
+      "checkedAt": "2026-12-07T06:21:04+00:00",
+      "previousStatus": "needs-title-review",
+      "method": "manual-paper-first-page-title-author-and-affiliation-review"
     },
     "arxiv-2404.08926": {
       "status": "verified-paper-frontmatter",
@@ -743,8 +867,11 @@
       "url": "https://arxiv.org/html/2404.11537"
     },
     "arxiv-2404.15174": {
-      "status": "needs-frontmatter-review",
-      "url": "https://arxiv.org/html/2404.15174"
+      "status": "verified-paper-frontmatter",
+      "url": "https://arxiv.org/html/2404.15174",
+      "checkedAt": "2026-12-07T06:21:04+00:00",
+      "previousStatus": "needs-frontmatter-review",
+      "method": "reviewed-author-affiliations-addresses-and-first-page-footnotes"
     },
     "arxiv-2404.18873": {
       "status": "verified-paper-frontmatter",
@@ -771,8 +898,11 @@
       "url": "https://arxiv.org/html/2405.09789"
     },
     "arxiv-2405.10160": {
-      "status": "needs-frontmatter-review",
-      "url": "https://arxiv.org/html/2405.10160"
+      "status": "verified-paper-frontmatter",
+      "url": "https://api.crossref.org/works?query.title=PriorCLIP%3A+Visual+Prior+Guided+Vision-Language+Model+for+Remote+Sensing+Image-Text+Retrieval&rows=1",
+      "checkedAt": "2026-12-07T06:21:04+00:00",
+      "previousStatus": "needs-frontmatter-review",
+      "method": "manually-matched-publication-title-authors-and-affiliations"
     },
     "arxiv-2405.13063": {
       "status": "verified-paper-frontmatter",
@@ -791,8 +921,11 @@
       "url": "https://arxiv.org/html/2405.14702"
     },
     "arxiv-2405.15587": {
-      "status": "needs-frontmatter-review",
-      "url": "https://arxiv.org/html/2405.15587"
+      "status": "verified-paper-frontmatter",
+      "url": "https://arxiv.org/html/2405.15587",
+      "checkedAt": "2026-12-07T06:21:04+00:00",
+      "previousStatus": "needs-frontmatter-review",
+      "method": "manual-paper-frontmatter-and-custom-template-review"
     },
     "arxiv-2405.19836": {
       "status": "verified-paper-frontmatter",
@@ -831,8 +964,11 @@
       "url": "https://arxiv.org/html/2406.07032"
     },
     "arxiv-2406.07089": {
-      "status": "needs-frontmatter-review",
-      "url": "https://arxiv.org/html/2406.07089"
+      "status": "verified-paper-frontmatter",
+      "url": "https://arxiv.org/html/2406.07089",
+      "checkedAt": "2026-12-07T06:21:04+00:00",
+      "previousStatus": "needs-frontmatter-review",
+      "method": "reviewed-author-affiliations-addresses-and-first-page-footnotes"
     },
     "arxiv-2406.08079": {
       "status": "verified-paper-frontmatter",
@@ -967,28 +1103,40 @@
       "url": "https://arxiv.org/html/2408.08447"
     },
     "arxiv-2408.09110": {
-      "status": "needs-frontmatter-review",
-      "url": "https://arxiv.org/html/2408.09110"
+      "status": "verified-paper-frontmatter",
+      "url": "https://arxiv.org/html/2408.09110",
+      "checkedAt": "2026-12-07T06:21:04+00:00",
+      "previousStatus": "needs-frontmatter-review",
+      "method": "reviewed-author-affiliations-addresses-and-first-page-footnotes"
     },
     "arxiv-2408.11000": {
       "status": "verified-paper-frontmatter",
       "url": "https://arxiv.org/html/2408.11000"
     },
     "arxiv-2408.12116": {
-      "status": "needs-frontmatter-review",
-      "url": "https://arxiv.org/html/2408.12116"
+      "status": "verified-paper-frontmatter",
+      "url": "https://arxiv.org/html/2408.12116",
+      "checkedAt": "2026-12-07T06:21:04+00:00",
+      "previousStatus": "needs-frontmatter-review",
+      "method": "reviewed-author-affiliations-addresses-and-first-page-footnotes"
     },
     "arxiv-2408.14744": {
-      "status": "needs-frontmatter-review",
-      "url": "https://arxiv.org/html/2408.14744"
+      "status": "verified-paper-frontmatter",
+      "url": "https://arxiv.org/html/2408.14744",
+      "checkedAt": "2026-12-07T06:21:04+00:00",
+      "previousStatus": "needs-frontmatter-review",
+      "method": "reviewed-author-affiliations-addresses-and-first-page-footnotes"
     },
     "arxiv-2408.14806": {
       "status": "verified-paper-frontmatter",
       "url": "https://arxiv.org/html/2408.14806"
     },
     "arxiv-2408.17267": {
-      "status": "needs-frontmatter-review",
-      "url": "https://arxiv.org/html/2408.17267"
+      "status": "verified-paper-frontmatter",
+      "url": "https://arxiv.org/html/2408.17267",
+      "checkedAt": "2026-12-07T06:21:04+00:00",
+      "previousStatus": "needs-frontmatter-review",
+      "method": "reviewed-author-affiliations-addresses-and-first-page-footnotes"
     },
     "arxiv-2409.00255": {
       "status": "verified-paper-frontmatter",
@@ -1007,8 +1155,11 @@
       "url": "https://arxiv.org/html/2409.07683"
     },
     "arxiv-2409.08582": {
-      "status": "needs-frontmatter-review",
-      "url": "https://arxiv.org/html/2409.08582"
+      "status": "verified-paper-frontmatter",
+      "url": "https://arxiv.org/html/2409.08582",
+      "checkedAt": "2026-12-07T06:21:04+00:00",
+      "previousStatus": "needs-frontmatter-review",
+      "method": "reviewed-author-affiliations-addresses-and-first-page-footnotes"
     },
     "arxiv-2409.12470": {
       "status": "verified-paper-frontmatter",
@@ -1055,8 +1206,11 @@
       "url": "https://arxiv.org/html/2410.07824"
     },
     "arxiv-2410.12269": {
-      "status": "needs-frontmatter-review",
-      "url": "https://arxiv.org/html/2410.12269"
+      "status": "verified-paper-frontmatter",
+      "url": "https://arxiv.org/html/2410.12269",
+      "checkedAt": "2026-12-07T06:21:04+00:00",
+      "previousStatus": "needs-frontmatter-review",
+      "method": "manual-paper-frontmatter-and-custom-template-review"
     },
     "arxiv-2410.13384": {
       "status": "verified-paper-frontmatter",
@@ -1068,7 +1222,23 @@
     },
     "arxiv-2410.18792": {
       "status": "needs-frontmatter-review",
-      "url": "https://arxiv.org/html/2410.18792"
+      "url": "https://arxiv.org/html/2410.18792",
+      "pendingReason": "frontmatter-without-affiliations",
+      "reason": "No explicit author institution was found in the reviewed arXiv front matter and PDF pages. Email domains and funding-only acknowledgements were not used as affiliations.",
+      "nextAction": "Verify the official publication or an author-hosted copy of this exact paper; use a publication-specific affiliation statement, not a current author profile.",
+      "checkedAt": "2026-12-07T06:21:57+00:00",
+      "attemptedSources": [
+        {
+          "url": "https://arxiv.org/pdf/2410.18792",
+          "result": "no-institution-listed-in-first-page-author-block",
+          "checkedAt": "2026-12-07T06:21:57+00:00"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2410.18792",
+          "result": "no-affiliation-in-reviewed-pages",
+          "checkedAt": "2026-12-07T06:21:57+00:00"
+        }
+      ]
     },
     "arxiv-2410.19965": {
       "status": "verified-paper-frontmatter",
@@ -1099,8 +1269,11 @@
       "url": "https://arxiv.org/html/2411.05420"
     },
     "arxiv-2411.06074": {
-      "status": "http-404",
-      "url": "https://arxiv.org/html/2411.06074"
+      "status": "verified-paper-frontmatter",
+      "url": "https://arxiv.org/pdf/2411.06074",
+      "checkedAt": "2026-12-07T06:21:04+00:00",
+      "previousStatus": "http-404",
+      "method": "manual-paper-first-page-title-author-and-affiliation-review"
     },
     "arxiv-2411.07688": {
       "status": "verified-paper-frontmatter",
@@ -1135,16 +1308,22 @@
       "url": "https://arxiv.org/html/2411.16733"
     },
     "arxiv-2411.17000": {
-      "status": "needs-frontmatter-review",
-      "url": "https://arxiv.org/html/2411.17000"
+      "status": "verified-paper-frontmatter",
+      "url": "https://arxiv.org/html/2411.17000",
+      "checkedAt": "2026-12-07T06:21:04+00:00",
+      "previousStatus": "needs-frontmatter-review",
+      "method": "manual-paper-frontmatter-and-custom-template-review"
     },
     "arxiv-2411.17984": {
       "status": "verified-paper-frontmatter",
       "url": "https://arxiv.org/html/2411.17984"
     },
     "arxiv-2411.18145": {
-      "status": "needs-frontmatter-review",
-      "url": "https://arxiv.org/html/2411.18145"
+      "status": "verified-paper-frontmatter",
+      "url": "https://arxiv.org/html/2411.18145",
+      "checkedAt": "2026-12-07T06:21:04+00:00",
+      "previousStatus": "needs-frontmatter-review",
+      "method": "manual-paper-frontmatter-and-custom-template-review"
     },
     "arxiv-2411.19325": {
       "status": "verified-paper-frontmatter",
@@ -1187,8 +1366,11 @@
       "url": "https://arxiv.org/html/2412.06781"
     },
     "arxiv-2412.08287": {
-      "status": "needs-frontmatter-review",
-      "url": "https://arxiv.org/html/2412.08287"
+      "status": "verified-paper-frontmatter",
+      "url": "https://arxiv.org/html/2412.08287",
+      "checkedAt": "2026-12-07T06:21:04+00:00",
+      "previousStatus": "needs-frontmatter-review",
+      "method": "reviewed-author-affiliations-addresses-and-first-page-footnotes"
     },
     "arxiv-2412.08464": {
       "status": "verified-paper-frontmatter",
@@ -1203,8 +1385,11 @@
       "url": "https://arxiv.org/html/2412.08907"
     },
     "arxiv-2412.12798": {
-      "status": "needs-frontmatter-review",
-      "url": "https://arxiv.org/html/2412.12798"
+      "status": "verified-paper-frontmatter",
+      "url": "https://arxiv.org/html/2412.12798",
+      "checkedAt": "2026-12-07T06:21:04+00:00",
+      "previousStatus": "needs-frontmatter-review",
+      "method": "reviewed-author-affiliations-addresses-and-first-page-footnotes"
     },
     "arxiv-2412.13047": {
       "status": "verified-paper-frontmatter",
@@ -1235,8 +1420,11 @@
       "url": "https://arxiv.org/html/2412.17339"
     },
     "arxiv-2412.19492": {
-      "status": "needs-frontmatter-review",
-      "url": "https://arxiv.org/html/2412.19492"
+      "status": "verified-paper-frontmatter",
+      "url": "https://arxiv.org/html/2412.19492",
+      "checkedAt": "2026-12-07T06:21:04+00:00",
+      "previousStatus": "needs-frontmatter-review",
+      "method": "reviewed-author-affiliations-addresses-and-first-page-footnotes"
     },
     "arxiv-2412.20742": {
       "status": "verified-paper-frontmatter",
@@ -1267,8 +1455,11 @@
       "url": "https://arxiv.org/html/2501.06828"
     },
     "arxiv-2501.07447": {
-      "status": "needs-frontmatter-review",
-      "url": "https://arxiv.org/html/2501.07447"
+      "status": "verified-paper-frontmatter",
+      "url": "https://arxiv.org/html/2501.07447",
+      "checkedAt": "2026-12-07T06:21:04+00:00",
+      "previousStatus": "needs-frontmatter-review",
+      "method": "reviewed-author-affiliations-addresses-and-first-page-footnotes"
     },
     "arxiv-2501.08490": {
       "status": "verified-paper-frontmatter",
@@ -1283,8 +1474,11 @@
       "url": "https://arxiv.org/html/2501.10144"
     },
     "arxiv-2501.12535": {
-      "status": "needs-frontmatter-review",
-      "url": "https://arxiv.org/html/2501.12535"
+      "status": "verified-paper-frontmatter",
+      "url": "https://arxiv.org/html/2501.12535",
+      "checkedAt": "2026-12-07T06:21:04+00:00",
+      "previousStatus": "needs-frontmatter-review",
+      "method": "reviewed-author-affiliations-addresses-and-first-page-footnotes"
     },
     "arxiv-2501.12931": {
       "status": "verified-paper-frontmatter",
@@ -1315,8 +1509,11 @@
       "url": "https://arxiv.org/html/2502.00435"
     },
     "arxiv-2502.01159": {
-      "status": "needs-frontmatter-review",
-      "url": "https://arxiv.org/html/2502.01159"
+      "status": "verified-paper-frontmatter",
+      "url": "https://arxiv.org/html/2502.01159",
+      "checkedAt": "2026-12-07T06:21:04+00:00",
+      "previousStatus": "needs-frontmatter-review",
+      "method": "reviewed-author-affiliations-addresses-and-first-page-footnotes"
     },
     "arxiv-2502.03498": {
       "status": "verified-paper-frontmatter",
@@ -1379,8 +1576,11 @@
       "url": "https://arxiv.org/html/2503.07082"
     },
     "arxiv-2503.07266": {
-      "status": "needs-frontmatter-review",
-      "url": "https://arxiv.org/html/2503.07266"
+      "status": "verified-paper-frontmatter",
+      "url": "https://arxiv.org/html/2503.07266",
+      "checkedAt": "2026-12-07T06:21:04+00:00",
+      "previousStatus": "needs-frontmatter-review",
+      "method": "reviewed-author-affiliations-addresses-and-first-page-footnotes"
     },
     "arxiv-2503.07588": {
       "status": "verified-paper-frontmatter",
@@ -1407,16 +1607,22 @@
       "url": "https://arxiv.org/html/2503.10392"
     },
     "arxiv-2503.10845": {
-      "status": "needs-frontmatter-review",
-      "url": "https://arxiv.org/html/2503.10845"
+      "status": "verified-paper-frontmatter",
+      "url": "https://arxiv.org/html/2503.10845",
+      "checkedAt": "2026-12-07T06:21:04+00:00",
+      "previousStatus": "needs-frontmatter-review",
+      "method": "manual-paper-frontmatter-and-custom-template-review"
     },
     "arxiv-2503.11051": {
       "status": "verified-paper-frontmatter",
       "url": "https://arxiv.org/html/2503.11051"
     },
     "arxiv-2503.11070": {
-      "status": "needs-frontmatter-review",
-      "url": "https://arxiv.org/html/2503.11070"
+      "status": "verified-paper-frontmatter",
+      "url": "https://arxiv.org/html/2503.11070",
+      "checkedAt": "2026-12-07T06:21:04+00:00",
+      "previousStatus": "needs-frontmatter-review",
+      "method": "manual-paper-frontmatter-and-custom-template-review"
     },
     "arxiv-2503.11245": {
       "status": "verified-paper-frontmatter",
@@ -1463,8 +1669,11 @@
       "url": "https://arxiv.org/html/2503.16426"
     },
     "arxiv-2503.16683": {
-      "status": "needs-frontmatter-review",
-      "url": "https://arxiv.org/html/2503.16683"
+      "status": "verified-paper-frontmatter",
+      "url": "https://arxiv.org/html/2503.16683",
+      "checkedAt": "2026-12-07T06:21:04+00:00",
+      "previousStatus": "needs-frontmatter-review",
+      "method": "reviewed-author-affiliations-addresses-and-first-page-footnotes"
     },
     "arxiv-2503.16825": {
       "status": "verified-paper-frontmatter",
@@ -1483,8 +1692,11 @@
       "url": "https://arxiv.org/html/2503.22081"
     },
     "arxiv-2503.23330": {
-      "status": "needs-frontmatter-review",
-      "url": "https://arxiv.org/html/2503.23330"
+      "status": "verified-paper-frontmatter",
+      "url": "https://arxiv.org/html/2503.23330",
+      "checkedAt": "2026-12-07T06:21:04+00:00",
+      "previousStatus": "needs-frontmatter-review",
+      "method": "reviewed-author-affiliations-addresses-and-first-page-footnotes"
     },
     "arxiv-2503.23771": {
       "status": "verified-paper-frontmatter",
@@ -1599,9 +1811,11 @@
       "url": "https://arxiv.org/html/2505.11822"
     },
     "arxiv-2505.12099": {
-      "status": "needs-title-review",
+      "status": "verified-paper-frontmatter",
       "url": "https://arxiv.org/html/2505.12099",
-      "htmlTitle": "TinyRS-R1: Compact Vision Language Model for Remote Sensing"
+      "checkedAt": "2026-12-07T06:21:04+00:00",
+      "previousStatus": "needs-title-review",
+      "method": "reviewed-author-affiliations-addresses-and-first-page-footnotes"
     },
     "arxiv-2505.12108": {
       "status": "verified-paper-frontmatter",
@@ -1624,8 +1838,11 @@
       "url": "https://arxiv.org/html/2505.14481"
     },
     "arxiv-2505.15818": {
-      "status": "needs-frontmatter-review",
-      "url": "https://arxiv.org/html/2505.15818"
+      "status": "verified-paper-frontmatter",
+      "url": "https://arxiv.org/html/2505.15818",
+      "checkedAt": "2026-12-07T06:21:04+00:00",
+      "previousStatus": "needs-frontmatter-review",
+      "method": "manual-paper-frontmatter-and-custom-template-review"
     },
     "arxiv-2505.16793": {
       "status": "verified-paper-frontmatter",
@@ -1656,8 +1873,11 @@
       "url": "https://arxiv.org/html/2505.21089"
     },
     "arxiv-2505.21357": {
-      "status": "needs-frontmatter-review",
-      "url": "https://arxiv.org/html/2505.21357"
+      "status": "verified-paper-frontmatter",
+      "url": "https://arxiv.org/html/2505.21357",
+      "checkedAt": "2026-12-07T06:21:04+00:00",
+      "previousStatus": "needs-frontmatter-review",
+      "method": "reviewed-author-affiliations-addresses-and-first-page-footnotes"
     },
     "arxiv-2505.21375": {
       "status": "verified-paper-frontmatter",
@@ -1696,16 +1916,22 @@
       "url": "https://arxiv.org/html/2506.01667"
     },
     "arxiv-2506.02744": {
-      "status": "needs-frontmatter-review",
-      "url": "https://arxiv.org/html/2506.02744"
+      "status": "verified-paper-frontmatter",
+      "url": "https://arxiv.org/html/2506.02744",
+      "checkedAt": "2026-12-07T06:21:04+00:00",
+      "previousStatus": "needs-frontmatter-review",
+      "method": "manual-paper-frontmatter-and-custom-template-review"
     },
     "arxiv-2506.03371": {
       "status": "verified-paper-frontmatter",
       "url": "https://arxiv.org/html/2506.03371"
     },
     "arxiv-2506.04106": {
-      "status": "needs-frontmatter-review",
-      "url": "https://arxiv.org/html/2506.04106"
+      "status": "verified-paper-frontmatter",
+      "url": "https://arxiv.org/html/2506.04106",
+      "checkedAt": "2026-12-07T06:21:04+00:00",
+      "previousStatus": "needs-frontmatter-review",
+      "method": "manual-paper-frontmatter-and-custom-template-review"
     },
     "arxiv-2506.06281": {
       "status": "verified-paper-frontmatter",
@@ -1716,16 +1942,22 @@
       "url": "https://arxiv.org/html/2506.08780"
     },
     "arxiv-2506.13188": {
-      "status": "needs-frontmatter-review",
-      "url": "https://arxiv.org/html/2506.13188"
+      "status": "verified-paper-frontmatter",
+      "url": "https://arxiv.org/html/2506.13188",
+      "checkedAt": "2026-12-07T06:21:04+00:00",
+      "previousStatus": "needs-frontmatter-review",
+      "method": "reviewed-author-affiliations-addresses-and-first-page-footnotes"
     },
     "arxiv-2506.14674": {
       "status": "verified-paper-frontmatter",
       "url": "https://arxiv.org/html/2506.14674"
     },
     "arxiv-2506.14765": {
-      "status": "needs-frontmatter-review",
-      "url": "https://arxiv.org/html/2506.14765"
+      "status": "verified-paper-frontmatter",
+      "url": "https://arxiv.org/html/2506.14765",
+      "checkedAt": "2026-12-07T06:21:04+00:00",
+      "previousStatus": "needs-frontmatter-review",
+      "method": "reviewed-author-affiliations-addresses-and-first-page-footnotes"
     },
     "arxiv-2506.14786": {
       "status": "verified-paper-frontmatter",
@@ -1744,16 +1976,22 @@
       "url": "https://arxiv.org/html/2506.19585"
     },
     "arxiv-2506.19656": {
-      "status": "needs-frontmatter-review",
-      "url": "https://arxiv.org/html/2506.19656"
+      "status": "verified-paper-frontmatter",
+      "url": "https://arxiv.org/html/2506.19656",
+      "checkedAt": "2026-12-07T06:21:04+00:00",
+      "previousStatus": "needs-frontmatter-review",
+      "method": "reviewed-author-affiliations-addresses-and-first-page-footnotes"
     },
     "arxiv-2506.20380": {
       "status": "verified-paper-frontmatter",
       "url": "https://arxiv.org/html/2506.20380"
     },
     "arxiv-2506.21805": {
-      "status": "needs-frontmatter-review",
-      "url": "https://arxiv.org/html/2506.21805"
+      "status": "verified-paper-frontmatter",
+      "url": "https://arxiv.org/html/2506.21805",
+      "checkedAt": "2026-12-07T06:21:04+00:00",
+      "previousStatus": "needs-frontmatter-review",
+      "method": "reviewed-author-affiliations-addresses-and-first-page-footnotes"
     },
     "arxiv-2506.21863": {
       "status": "verified-paper-frontmatter",
@@ -1764,24 +2002,36 @@
       "url": "https://arxiv.org/html/2506.23219"
     },
     "arxiv-2507.00356": {
-      "status": "http-404",
-      "url": "https://arxiv.org/html/2507.00356"
+      "status": "verified-paper-frontmatter",
+      "url": "https://arxiv.org/pdf/2507.00356",
+      "checkedAt": "2026-12-07T06:21:04+00:00",
+      "previousStatus": "http-404",
+      "method": "manual-paper-first-page-title-author-and-affiliation-review"
     },
     "arxiv-2507.02294": {
       "status": "verified-paper-frontmatter",
       "url": "https://arxiv.org/html/2507.02294"
     },
     "arxiv-2507.04366": {
-      "status": "needs-frontmatter-review",
-      "url": "https://arxiv.org/html/2507.04366"
+      "status": "verified-paper-frontmatter",
+      "url": "https://arxiv.org/html/2507.04366",
+      "checkedAt": "2026-12-07T06:21:04+00:00",
+      "previousStatus": "needs-frontmatter-review",
+      "method": "reviewed-author-affiliations-addresses-and-first-page-footnotes"
     },
     "arxiv-2507.04403": {
-      "status": "needs-frontmatter-review",
-      "url": "https://arxiv.org/html/2507.04403"
+      "status": "verified-paper-frontmatter",
+      "url": "https://arxiv.org/html/2507.04403",
+      "checkedAt": "2026-12-07T06:21:04+00:00",
+      "previousStatus": "needs-frontmatter-review",
+      "method": "reviewed-author-affiliations-addresses-and-first-page-footnotes"
     },
     "arxiv-2507.04664": {
-      "status": "needs-frontmatter-review",
-      "url": "https://arxiv.org/html/2507.04664"
+      "status": "verified-paper-frontmatter",
+      "url": "https://arxiv.org/html/2507.04664",
+      "checkedAt": "2026-12-07T06:21:04+00:00",
+      "previousStatus": "needs-frontmatter-review",
+      "method": "reviewed-author-affiliations-addresses-and-first-page-footnotes"
     },
     "arxiv-2507.04678": {
       "status": "verified-paper-frontmatter",
@@ -1808,8 +2058,11 @@
       "url": "https://arxiv.org/html/2507.08683"
     },
     "arxiv-2507.10403": {
-      "status": "needs-frontmatter-review",
-      "url": "https://arxiv.org/html/2507.10403"
+      "status": "verified-paper-frontmatter",
+      "url": "https://arxiv.org/html/2507.10403",
+      "checkedAt": "2026-12-07T06:21:04+00:00",
+      "previousStatus": "needs-frontmatter-review",
+      "method": "reviewed-author-affiliations-addresses-and-first-page-footnotes"
     },
     "arxiv-2507.10935": {
       "status": "verified-paper-frontmatter",
@@ -1852,8 +2105,11 @@
       "url": "https://arxiv.org/html/2507.18743"
     },
     "arxiv-2507.19280": {
-      "status": "needs-frontmatter-review",
-      "url": "https://arxiv.org/html/2507.19280"
+      "status": "verified-paper-frontmatter",
+      "url": "https://arxiv.org/html/2507.19280",
+      "checkedAt": "2026-12-07T06:21:04+00:00",
+      "previousStatus": "needs-frontmatter-review",
+      "method": "reviewed-author-affiliations-addresses-and-first-page-footnotes"
     },
     "arxiv-2507.19586": {
       "status": "verified-paper-frontmatter",
@@ -1888,12 +2144,18 @@
       "url": "https://arxiv.org/html/2508.01731"
     },
     "arxiv-2508.03209": {
-      "status": "needs-frontmatter-review",
-      "url": "https://arxiv.org/html/2508.03209"
+      "status": "verified-paper-frontmatter",
+      "url": "https://arxiv.org/html/2508.03209",
+      "checkedAt": "2026-12-07T06:21:04+00:00",
+      "previousStatus": "needs-frontmatter-review",
+      "method": "reviewed-author-affiliations-addresses-and-first-page-footnotes"
     },
     "arxiv-2508.03589": {
-      "status": "needs-frontmatter-review",
-      "url": "https://arxiv.org/html/2508.03589"
+      "status": "verified-paper-frontmatter",
+      "url": "https://arxiv.org/html/2508.03589",
+      "checkedAt": "2026-12-07T06:21:04+00:00",
+      "previousStatus": "needs-frontmatter-review",
+      "method": "reviewed-author-affiliations-addresses-and-first-page-footnotes"
     },
     "arxiv-2508.04080": {
       "status": "verified-paper-frontmatter",
@@ -1912,12 +2174,18 @@
       "url": "https://arxiv.org/html/2508.10104"
     },
     "arxiv-2508.10801": {
-      "status": "needs-frontmatter-review",
-      "url": "https://arxiv.org/html/2508.10801"
+      "status": "verified-paper-frontmatter",
+      "url": "https://arxiv.org/html/2508.10801",
+      "checkedAt": "2026-12-07T06:21:04+00:00",
+      "previousStatus": "needs-frontmatter-review",
+      "method": "manual-paper-frontmatter-and-custom-template-review"
     },
     "arxiv-2508.11919": {
-      "status": "needs-frontmatter-review",
-      "url": "https://arxiv.org/html/2508.11919"
+      "status": "verified-paper-frontmatter",
+      "url": "https://arxiv.org/html/2508.11919",
+      "checkedAt": "2026-12-07T06:21:04+00:00",
+      "previousStatus": "needs-frontmatter-review",
+      "method": "reviewed-author-affiliations-addresses-and-first-page-footnotes"
     },
     "arxiv-2508.12291": {
       "status": "verified-paper-frontmatter",
@@ -1928,20 +2196,29 @@
       "url": "https://arxiv.org/html/2508.12409"
     },
     "arxiv-2508.17102": {
-      "status": "needs-frontmatter-review",
-      "url": "https://arxiv.org/html/2508.17102"
+      "status": "verified-paper-frontmatter",
+      "url": "https://arxiv.org/html/2508.17102",
+      "checkedAt": "2026-12-07T06:21:04+00:00",
+      "previousStatus": "needs-frontmatter-review",
+      "method": "reviewed-author-affiliations-addresses-and-first-page-footnotes"
     },
     "arxiv-2508.18067": {
       "status": "verified-paper-frontmatter",
       "url": "https://arxiv.org/html/2508.18067"
     },
     "arxiv-2508.19305": {
-      "status": "needs-frontmatter-review",
-      "url": "https://arxiv.org/html/2508.19305"
+      "status": "verified-paper-frontmatter",
+      "url": "https://arxiv.org/html/2508.19305",
+      "checkedAt": "2026-12-07T06:21:04+00:00",
+      "previousStatus": "needs-frontmatter-review",
+      "method": "reviewed-author-affiliations-addresses-and-first-page-footnotes"
     },
     "arxiv-2508.19499": {
-      "status": "needs-frontmatter-review",
-      "url": "https://arxiv.org/html/2508.19499"
+      "status": "verified-paper-frontmatter",
+      "url": "https://arxiv.org/html/2508.19499",
+      "checkedAt": "2026-12-07T06:21:04+00:00",
+      "previousStatus": "needs-frontmatter-review",
+      "method": "reviewed-author-affiliations-addresses-and-first-page-footnotes"
     },
     "arxiv-2508.21402": {
       "status": "verified-paper-frontmatter",
@@ -1956,20 +2233,29 @@
       "url": "https://arxiv.org/html/2509.04334"
     },
     "arxiv-2509.05895": {
-      "status": "needs-frontmatter-review",
-      "url": "https://arxiv.org/html/2509.05895"
+      "status": "verified-paper-frontmatter",
+      "url": "https://arxiv.org/html/2509.05895",
+      "checkedAt": "2026-12-07T06:21:04+00:00",
+      "previousStatus": "needs-frontmatter-review",
+      "method": "reviewed-author-affiliations-addresses-and-first-page-footnotes"
     },
     "arxiv-2509.06011": {
       "status": "verified-paper-frontmatter",
       "url": "https://arxiv.org/html/2509.06011"
     },
     "arxiv-2509.07450": {
-      "status": "needs-frontmatter-review",
-      "url": "https://arxiv.org/html/2509.07450"
+      "status": "verified-paper-frontmatter",
+      "url": "https://arxiv.org/html/2509.07450",
+      "checkedAt": "2026-12-07T06:21:04+00:00",
+      "previousStatus": "needs-frontmatter-review",
+      "method": "manual-paper-frontmatter-and-custom-template-review"
     },
     "arxiv-2509.12040": {
-      "status": "needs-frontmatter-review",
-      "url": "https://arxiv.org/html/2509.12040"
+      "status": "verified-paper-frontmatter",
+      "url": "https://arxiv.org/html/2509.12040",
+      "checkedAt": "2026-12-07T06:21:04+00:00",
+      "previousStatus": "needs-frontmatter-review",
+      "method": "reviewed-author-affiliations-addresses-and-first-page-footnotes"
     },
     "arxiv-2509.14104": {
       "status": "verified-paper-frontmatter",
@@ -1992,8 +2278,11 @@
       "url": "https://arxiv.org/html/2509.18173"
     },
     "arxiv-2509.18711": {
-      "status": "needs-frontmatter-review",
-      "url": "https://arxiv.org/html/2509.18711"
+      "status": "verified-paper-frontmatter",
+      "url": "https://arxiv.org/html/2509.18711",
+      "checkedAt": "2026-12-07T06:21:04+00:00",
+      "previousStatus": "needs-frontmatter-review",
+      "method": "reviewed-author-affiliations-addresses-and-first-page-footnotes"
     },
     "arxiv-2509.19087": {
       "status": "verified-paper-frontmatter",
@@ -2084,20 +2373,29 @@
       "url": "https://arxiv.org/html/2511.02607"
     },
     "arxiv-2511.09722": {
-      "status": "needs-frontmatter-review",
-      "url": "https://arxiv.org/html/2511.09722"
+      "status": "verified-paper-frontmatter",
+      "url": "https://arxiv.org/html/2511.09722",
+      "checkedAt": "2026-12-07T06:21:04+00:00",
+      "previousStatus": "needs-frontmatter-review",
+      "method": "reviewed-author-affiliations-addresses-and-first-page-footnotes"
     },
     "arxiv-2511.12267": {
       "status": "verified-paper-frontmatter",
       "url": "https://arxiv.org/html/2511.12267"
     },
     "arxiv-2511.13259": {
-      "status": "needs-frontmatter-review",
-      "url": "https://arxiv.org/html/2511.13259"
+      "status": "verified-paper-frontmatter",
+      "url": "https://arxiv.org/html/2511.13259",
+      "checkedAt": "2026-12-07T06:21:04+00:00",
+      "previousStatus": "needs-frontmatter-review",
+      "method": "reviewed-author-affiliations-addresses-and-first-page-footnotes"
     },
     "arxiv-2511.13655": {
-      "status": "needs-frontmatter-review",
-      "url": "https://arxiv.org/html/2511.13655"
+      "status": "verified-paper-frontmatter",
+      "url": "https://arxiv.org/html/2511.13655",
+      "checkedAt": "2026-12-07T06:21:04+00:00",
+      "previousStatus": "needs-frontmatter-review",
+      "method": "manual-paper-frontmatter-and-custom-template-review"
     },
     "arxiv-2511.14901": {
       "status": "verified-paper-frontmatter",
@@ -2136,8 +2434,11 @@
       "url": "https://arxiv.org/html/2512.02505"
     },
     "arxiv-2512.02517": {
-      "status": "needs-frontmatter-review",
-      "url": "https://arxiv.org/html/2512.02517"
+      "status": "verified-paper-frontmatter",
+      "url": "https://arxiv.org/html/2512.02517",
+      "checkedAt": "2026-12-07T06:21:04+00:00",
+      "previousStatus": "needs-frontmatter-review",
+      "method": "reviewed-author-affiliations-addresses-and-first-page-footnotes"
     },
     "arxiv-2512.02697": {
       "status": "verified-paper-frontmatter",
@@ -2148,8 +2449,11 @@
       "url": "https://arxiv.org/html/2512.02715"
     },
     "arxiv-2512.05025": {
-      "status": "needs-frontmatter-review",
-      "url": "https://arxiv.org/html/2512.05025"
+      "status": "verified-paper-frontmatter",
+      "url": "https://arxiv.org/html/2512.05025",
+      "checkedAt": "2026-12-07T06:21:04+00:00",
+      "previousStatus": "needs-frontmatter-review",
+      "method": "manual-paper-frontmatter-and-custom-template-review"
     },
     "arxiv-2512.08503": {
       "status": "verified-paper-frontmatter",
@@ -2184,8 +2488,11 @@
       "url": "https://arxiv.org/html/2512.17319"
     },
     "arxiv-2512.19302": {
-      "status": "needs-frontmatter-review",
-      "url": "https://arxiv.org/html/2512.19302"
+      "status": "verified-paper-frontmatter",
+      "url": "https://arxiv.org/html/2512.19302",
+      "checkedAt": "2026-12-07T06:21:04+00:00",
+      "previousStatus": "needs-frontmatter-review",
+      "method": "reviewed-author-affiliations-addresses-and-first-page-footnotes"
     },
     "arxiv-2512.20013": {
       "status": "verified-paper-frontmatter",
@@ -2240,8 +2547,11 @@
       "url": "https://arxiv.org/html/2601.21634"
     },
     "arxiv-2601.22841": {
-      "status": "needs-frontmatter-review",
-      "url": "https://arxiv.org/html/2601.22841"
+      "status": "verified-paper-frontmatter",
+      "url": "https://arxiv.org/html/2601.22841",
+      "checkedAt": "2026-12-07T06:21:04+00:00",
+      "previousStatus": "needs-frontmatter-review",
+      "method": "manual-paper-frontmatter-and-custom-template-review"
     },
     "arxiv-2602.00117": {
       "status": "verified-paper-frontmatter",
@@ -2272,18 +2582,25 @@
       "url": "https://arxiv.org/html/2602.10799"
     },
     "arxiv-2602.12617": {
-      "status": "needs-frontmatter-review",
-      "url": "https://arxiv.org/html/2602.12617"
+      "status": "verified-paper-frontmatter",
+      "url": "https://arxiv.org/html/2602.12617",
+      "checkedAt": "2026-12-07T06:21:04+00:00",
+      "previousStatus": "needs-frontmatter-review",
+      "method": "manual-paper-frontmatter-and-custom-template-review"
     },
     "arxiv-2602.14201": {
-      "status": "needs-title-review",
+      "status": "verified-paper-frontmatter",
       "url": "https://arxiv.org/html/2602.14201",
-      "htmlTitle": ""
+      "checkedAt": "2026-12-07T06:21:04+00:00",
+      "previousStatus": "needs-title-review",
+      "method": "manual-paper-frontmatter-and-custom-template-review"
     },
     "arxiv-2602.14225": {
-      "status": "needs-title-review",
+      "status": "verified-paper-frontmatter",
       "url": "https://arxiv.org/html/2602.14225",
-      "htmlTitle": ""
+      "checkedAt": "2026-12-07T06:21:04+00:00",
+      "previousStatus": "needs-title-review",
+      "method": "manual-paper-frontmatter-and-custom-template-review"
     },
     "arxiv-2602.15918": {
       "status": "verified-paper-frontmatter",
@@ -2362,8 +2679,11 @@
       "url": "https://arxiv.org/html/2603.09551"
     },
     "arxiv-2603.12008": {
-      "status": "needs-frontmatter-review",
-      "url": "https://arxiv.org/html/2603.12008"
+      "status": "verified-paper-frontmatter",
+      "url": "https://arxiv.org/html/2603.12008",
+      "checkedAt": "2026-12-07T06:21:04+00:00",
+      "previousStatus": "needs-frontmatter-review",
+      "method": "manual-paper-frontmatter-and-custom-template-review"
     },
     "arxiv-2603.12762": {
       "status": "verified-paper-frontmatter",
@@ -2450,8 +2770,11 @@
       "url": "https://arxiv.org/html/2604.08896"
     },
     "arxiv-2604.09041": {
-      "status": "needs-frontmatter-review",
-      "url": "https://arxiv.org/html/2604.09041"
+      "status": "verified-paper-frontmatter",
+      "url": "https://arxiv.org/html/2604.09041",
+      "checkedAt": "2026-12-07T06:21:04+00:00",
+      "previousStatus": "needs-frontmatter-review",
+      "method": "reviewed-author-affiliations-addresses-and-first-page-footnotes"
     },
     "arxiv-2604.10721": {
       "status": "verified-paper-frontmatter",
@@ -2522,8 +2845,11 @@
       "url": "https://arxiv.org/html/2605.10576"
     },
     "arxiv-2605.11633": {
-      "status": "needs-frontmatter-review",
-      "url": "https://arxiv.org/html/2605.11633"
+      "status": "verified-paper-frontmatter",
+      "url": "https://arxiv.org/html/2605.11633",
+      "checkedAt": "2026-12-07T06:21:04+00:00",
+      "previousStatus": "needs-frontmatter-review",
+      "method": "manual-paper-frontmatter-and-custom-template-review"
     },
     "arxiv-2605.12678": {
       "status": "verified-paper-frontmatter",
@@ -2535,7 +2861,28 @@
     },
     "arxiv-2605.13581": {
       "status": "needs-frontmatter-review",
-      "url": "https://arxiv.org/html/2605.13581"
+      "url": "https://arxiv.org/html/2605.13581",
+      "pendingReason": "frontmatter-without-affiliations",
+      "reason": "No explicit author institution was found in the reviewed arXiv front matter and PDF pages. Email domains and funding-only acknowledgements were not used as affiliations.",
+      "nextAction": "Verify the official publication or an author-hosted copy of this exact paper; use a publication-specific affiliation statement, not a current author profile.",
+      "checkedAt": "2026-12-07T06:21:57+00:00",
+      "attemptedSources": [
+        {
+          "url": "https://arxiv.org/pdf/2605.13581",
+          "result": "no-institution-listed-in-first-page-author-block",
+          "checkedAt": "2026-12-07T06:21:57+00:00"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2605.13581",
+          "result": "no-affiliation-in-reviewed-pages",
+          "checkedAt": "2026-12-07T06:21:57+00:00"
+        },
+        {
+          "url": "https://api.crossref.org/works?query.title=HIR-ALIGN%3A+Enhancing+Hyperspectral+Image+Restoration+via+Diffusion-Based+Data+Generation&rows=1",
+          "result": "different-paper-rejected: HIR-Diff: Unsupervised Hyperspectral Image Restoration Via Improved Diffusion Models",
+          "checkedAt": "2026-12-07T06:21:57+00:00"
+        }
+      ]
     },
     "arxiv-2605.14341": {
       "status": "verified-paper-frontmatter",
@@ -2546,8 +2893,11 @@
       "url": "https://arxiv.org/html/2605.14984"
     },
     "arxiv-2605.17949": {
-      "status": "http-404",
-      "url": "https://arxiv.org/html/2605.17949"
+      "status": "verified-paper-frontmatter",
+      "url": "https://arxiv.org/pdf/2605.17949",
+      "checkedAt": "2026-12-07T06:21:04+00:00",
+      "previousStatus": "http-404",
+      "method": "manual-paper-first-page-title-author-and-affiliation-review"
     },
     "arxiv-2605.19656": {
       "status": "verified-paper-frontmatter",
@@ -2574,8 +2924,11 @@
       "url": "https://arxiv.org/html/2605.30538"
     },
     "arxiv-2606.00706": {
-      "status": "needs-frontmatter-review",
-      "url": "https://arxiv.org/html/2606.00706"
+      "status": "verified-paper-frontmatter",
+      "url": "https://arxiv.org/html/2606.00706",
+      "checkedAt": "2026-12-07T06:21:04+00:00",
+      "previousStatus": "needs-frontmatter-review",
+      "method": "manual-paper-frontmatter-and-custom-template-review"
     },
     "arxiv-2606.02374": {
       "status": "verified-paper-frontmatter",
@@ -2594,8 +2947,11 @@
       "url": "https://arxiv.org/html/2606.10819"
     },
     "arxiv-2606.17564": {
-      "status": "needs-frontmatter-review",
-      "url": "https://arxiv.org/html/2606.17564"
+      "status": "verified-paper-frontmatter",
+      "url": "https://arxiv.org/html/2606.17564",
+      "checkedAt": "2026-12-07T06:21:04+00:00",
+      "previousStatus": "needs-frontmatter-review",
+      "method": "reviewed-author-affiliations-addresses-and-first-page-footnotes"
     },
     "arxiv-2606.20032": {
       "status": "verified-paper-frontmatter",
@@ -2666,12 +3022,18 @@
       "url": "https://arxiv.org/html/2607.24772"
     },
     "arxiv-2607.25563": {
-      "status": "needs-frontmatter-review",
-      "url": "https://arxiv.org/html/2607.25563"
+      "status": "verified-paper-frontmatter",
+      "url": "https://arxiv.org/html/2607.25563",
+      "checkedAt": "2026-12-07T06:21:04+00:00",
+      "previousStatus": "needs-frontmatter-review",
+      "method": "reviewed-author-affiliations-addresses-and-first-page-footnotes"
     },
     "arxiv-2607.27278": {
-      "status": "needs-frontmatter-review",
-      "url": "https://arxiv.org/html/2607.27278"
+      "status": "verified-paper-frontmatter",
+      "url": "https://arxiv.org/html/2607.27278",
+      "checkedAt": "2026-12-07T06:21:04+00:00",
+      "previousStatus": "needs-frontmatter-review",
+      "method": "manual-paper-frontmatter-and-custom-template-review"
     },
     "arxiv-2608.00877": {
       "status": "verified-paper-frontmatter",
@@ -2686,8 +3048,11 @@
       "url": "https://arxiv.org/html/2608.02039"
     },
     "arxiv-2608.03023": {
-      "status": "needs-frontmatter-review",
-      "url": "https://arxiv.org/html/2608.03023"
+      "status": "verified-paper-frontmatter",
+      "url": "https://arxiv.org/html/2608.03023",
+      "checkedAt": "2026-12-07T06:21:04+00:00",
+      "previousStatus": "needs-frontmatter-review",
+      "method": "reviewed-author-affiliations-addresses-and-first-page-footnotes"
     },
     "arxiv-2608.03410": {
       "status": "verified-paper-frontmatter",
@@ -2698,28 +3063,46 @@
       "url": "https://arxiv.org/html/2608.03804"
     },
     "arxiv-2608.03826": {
-      "status": "needs-frontmatter-review",
-      "url": "https://arxiv.org/html/2608.03826"
+      "status": "verified-paper-frontmatter",
+      "url": "https://arxiv.org/html/2608.03826",
+      "checkedAt": "2026-12-07T06:21:04+00:00",
+      "previousStatus": "needs-frontmatter-review",
+      "method": "reviewed-author-affiliations-addresses-and-first-page-footnotes"
     },
     "arxiv-2608.04792": {
-      "status": "http-404",
-      "url": "https://arxiv.org/html/2608.04792"
+      "status": "verified-paper-frontmatter",
+      "url": "https://arxiv.org/pdf/2608.04792",
+      "checkedAt": "2026-12-07T06:21:04+00:00",
+      "previousStatus": "http-404",
+      "method": "manual-paper-first-page-title-author-and-affiliation-review"
     },
     "arxiv-2608.06150": {
-      "status": "needs-frontmatter-review",
-      "url": "https://arxiv.org/html/2608.06150"
+      "status": "verified-paper-frontmatter",
+      "url": "https://arxiv.org/html/2608.06150",
+      "checkedAt": "2026-12-07T06:21:04+00:00",
+      "previousStatus": "needs-frontmatter-review",
+      "method": "reviewed-author-affiliations-addresses-and-first-page-footnotes"
     },
     "arxiv-2608.10494": {
-      "status": "needs-frontmatter-review",
-      "url": "https://arxiv.org/html/2608.10494"
+      "status": "verified-paper-frontmatter",
+      "url": "https://arxiv.org/html/2608.10494",
+      "checkedAt": "2026-12-07T06:21:04+00:00",
+      "previousStatus": "needs-frontmatter-review",
+      "method": "reviewed-author-affiliations-addresses-and-first-page-footnotes"
     },
     "arxiv-2608.13344": {
-      "status": "needs-frontmatter-review",
-      "url": "https://arxiv.org/html/2608.13344"
+      "status": "verified-paper-frontmatter",
+      "url": "https://arxiv.org/html/2608.13344",
+      "checkedAt": "2026-12-07T06:21:04+00:00",
+      "previousStatus": "needs-frontmatter-review",
+      "method": "reviewed-author-affiliations-addresses-and-first-page-footnotes"
     },
     "arxiv-2608.13980": {
-      "status": "needs-frontmatter-review",
-      "url": "https://arxiv.org/html/2608.13980"
+      "status": "verified-paper-frontmatter",
+      "url": "https://arxiv.org/html/2608.13980",
+      "checkedAt": "2026-12-07T06:21:04+00:00",
+      "previousStatus": "needs-frontmatter-review",
+      "method": "reviewed-author-affiliations-addresses-and-first-page-footnotes"
     },
     "arxiv-2608.15456": {
       "status": "verified-paper-frontmatter",
@@ -2734,8 +3117,11 @@
       "url": "https://arxiv.org/html/2608.26722"
     },
     "arxiv-2608.28891": {
-      "status": "needs-frontmatter-review",
-      "url": "https://arxiv.org/html/2608.28891"
+      "status": "verified-paper-frontmatter",
+      "url": "https://arxiv.org/html/2608.28891",
+      "checkedAt": "2026-12-07T06:21:04+00:00",
+      "previousStatus": "needs-frontmatter-review",
+      "method": "manual-paper-frontmatter-and-custom-template-review"
     },
     "arxiv-2608.30277": {
       "status": "verified-paper-frontmatter",
@@ -2755,11 +3141,30 @@
     },
     "arxiv-2609.02187": {
       "status": "needs-frontmatter-review",
-      "url": "https://arxiv.org/html/2609.02187"
+      "url": "https://arxiv.org/html/2609.02187",
+      "pendingReason": "frontmatter-without-affiliations",
+      "reason": "No explicit author institution was found in the reviewed arXiv front matter and PDF pages. Email domains and funding-only acknowledgements were not used as affiliations.",
+      "nextAction": "Verify the official publication or an author-hosted copy of this exact paper; use a publication-specific affiliation statement, not a current author profile.",
+      "checkedAt": "2026-12-07T06:21:57+00:00",
+      "attemptedSources": [
+        {
+          "url": "https://arxiv.org/pdf/2609.02187",
+          "result": "no-institution-listed-in-first-page-author-block",
+          "checkedAt": "2026-12-07T06:21:57+00:00"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2609.02187",
+          "result": "no-affiliation-in-reviewed-pages",
+          "checkedAt": "2026-12-07T06:21:57+00:00"
+        }
+      ]
     },
     "arxiv-2609.03391": {
-      "status": "needs-frontmatter-review",
-      "url": "https://arxiv.org/html/2609.03391"
+      "status": "verified-paper-frontmatter",
+      "url": "https://arxiv.org/html/2609.03391",
+      "checkedAt": "2026-12-07T06:21:04+00:00",
+      "previousStatus": "needs-frontmatter-review",
+      "method": "reviewed-author-affiliations-addresses-and-first-page-footnotes"
     },
     "arxiv-2609.08391": {
       "status": "verified-paper-frontmatter",
@@ -2774,17 +3179,22 @@
       "url": "https://arxiv.org/html/2609.12533"
     },
     "arxiv-2609.19911": {
-      "status": "needs-title-review",
+      "status": "verified-paper-frontmatter",
       "url": "https://arxiv.org/html/2609.19911",
-      "htmlTitle": ""
+      "checkedAt": "2026-12-07T06:21:04+00:00",
+      "previousStatus": "needs-title-review",
+      "method": "manual-paper-frontmatter-and-custom-template-review"
     },
     "arxiv-2609.22258": {
       "status": "verified-paper-frontmatter",
       "url": "https://arxiv.org/html/2609.22258"
     },
     "arxiv-2609.22834": {
-      "status": "needs-frontmatter-review",
-      "url": "https://arxiv.org/html/2609.22834"
+      "status": "verified-paper-frontmatter",
+      "url": "https://arxiv.org/html/2609.22834",
+      "checkedAt": "2026-12-07T06:21:04+00:00",
+      "previousStatus": "needs-frontmatter-review",
+      "method": "reviewed-author-affiliations-addresses-and-first-page-footnotes"
     },
     "arxiv-2609.28230": {
       "status": "verified-paper-frontmatter",
@@ -2819,8 +3229,11 @@
       "url": "https://arxiv.org/html/2610.04836"
     },
     "arxiv-2610.05731": {
-      "status": "needs-frontmatter-review",
-      "url": "https://arxiv.org/html/2610.05731"
+      "status": "verified-paper-frontmatter",
+      "url": "https://arxiv.org/html/2610.05731",
+      "checkedAt": "2026-12-07T06:21:04+00:00",
+      "previousStatus": "needs-frontmatter-review",
+      "method": "reviewed-author-affiliations-addresses-and-first-page-footnotes"
     },
     "arxiv-2610.06196": {
       "status": "verified-paper-frontmatter",
@@ -2839,8 +3252,11 @@
       "url": "https://arxiv.org/html/2610.12517"
     },
     "arxiv-2610.13636": {
-      "status": "needs-frontmatter-review",
-      "url": "https://arxiv.org/html/2610.13636"
+      "status": "verified-paper-frontmatter",
+      "url": "https://arxiv.org/html/2610.13636",
+      "checkedAt": "2026-12-07T06:21:04+00:00",
+      "previousStatus": "needs-frontmatter-review",
+      "method": "reviewed-author-affiliations-addresses-and-first-page-footnotes"
     },
     "arxiv-2610.15414": {
       "status": "verified-paper-frontmatter",
@@ -2851,8 +3267,11 @@
       "url": "https://arxiv.org/html/2610.15750"
     },
     "arxiv-2610.18388": {
-      "status": "needs-frontmatter-review",
-      "url": "https://arxiv.org/html/2610.18388"
+      "status": "verified-paper-frontmatter",
+      "url": "https://arxiv.org/html/2610.18388",
+      "checkedAt": "2026-12-07T06:21:04+00:00",
+      "previousStatus": "needs-frontmatter-review",
+      "method": "reviewed-author-affiliations-addresses-and-first-page-footnotes"
     },
     "arxiv-2610.18845": {
       "status": "verified-paper-frontmatter",
@@ -2871,33 +3290,44 @@
       "url": "https://arxiv.org/html/2610.28313"
     },
     "arxiv-2610.29642": {
-      "status": "http-404",
-      "url": "https://arxiv.org/html/2610.29642"
+      "status": "verified-paper-frontmatter",
+      "url": "https://arxiv.org/pdf/2610.29642",
+      "checkedAt": "2026-12-07T06:21:04+00:00",
+      "previousStatus": "http-404",
+      "method": "manual-paper-first-page-title-author-and-affiliation-review"
     },
     "arxiv-2610.31304": {
       "status": "verified-paper-frontmatter",
       "url": "https://arxiv.org/html/2610.31304"
     },
     "arxiv-2610.32294": {
-      "status": "needs-title-review",
-      "url": "https://arxiv.org/html/2610.32294",
-      "htmlTitle": "OlmoEarth v1. 3 mbeddings"
+      "status": "verified-paper-frontmatter",
+      "url": "https://arxiv.org/pdf/2610.32294",
+      "checkedAt": "2026-12-07T06:21:04+00:00",
+      "previousStatus": "needs-title-review",
+      "method": "manual-paper-first-page-title-author-and-affiliation-review"
     },
     "arxiv-2610.32566": {
       "status": "verified-paper-frontmatter",
       "url": "https://arxiv.org/html/2610.32566"
     },
     "arxiv-2611.06105": {
-      "status": "http-404",
-      "url": "https://arxiv.org/html/2611.06105"
+      "status": "verified-paper-frontmatter",
+      "url": "https://arxiv.org/pdf/2611.06105",
+      "checkedAt": "2026-12-07T06:21:04+00:00",
+      "previousStatus": "http-404",
+      "method": "manual-paper-first-page-title-author-and-affiliation-review"
     },
     "arxiv-2611.07575": {
       "status": "verified-paper-frontmatter",
       "url": "https://arxiv.org/html/2611.07575"
     },
     "arxiv-2611.08003": {
-      "status": "needs-frontmatter-review",
-      "url": "https://arxiv.org/html/2611.08003"
+      "status": "verified-paper-frontmatter",
+      "url": "https://arxiv.org/pdf/2611.08003",
+      "checkedAt": "2026-12-07T06:21:04+00:00",
+      "previousStatus": "needs-frontmatter-review",
+      "method": "manual-paper-first-page-title-author-and-affiliation-review"
     },
     "arxiv-2611.08081": {
       "status": "verified-paper-frontmatter",
@@ -2916,8 +3346,11 @@
       "url": "https://arxiv.org/html/2611.16413"
     },
     "arxiv-2611.18393": {
-      "status": "needs-frontmatter-review",
-      "url": "https://arxiv.org/html/2611.18393"
+      "status": "verified-paper-frontmatter",
+      "url": "https://arxiv.org/html/2611.18393",
+      "checkedAt": "2026-12-07T06:21:04+00:00",
+      "previousStatus": "needs-frontmatter-review",
+      "method": "reviewed-author-affiliations-addresses-and-first-page-footnotes"
     },
     "arxiv-2611.19146": {
       "status": "verified-paper-frontmatter",
@@ -2956,17 +3389,22 @@
       "url": "https://arxiv.org/html/2611.33990"
     },
     "arxiv-2611.34240": {
-      "status": "needs-frontmatter-review",
-      "url": "https://arxiv.org/html/2611.34240"
+      "status": "verified-paper-frontmatter",
+      "url": "https://arxiv.org/pdf/2611.34240",
+      "checkedAt": "2026-12-07T06:21:04+00:00",
+      "previousStatus": "needs-frontmatter-review",
+      "method": "manual-paper-first-page-title-author-and-affiliation-review"
     },
     "arxiv-2611.35590": {
       "status": "verified-paper-frontmatter",
       "url": "https://arxiv.org/html/2611.35590"
     },
     "arxiv-2611.35966": {
-      "status": "needs-title-review",
+      "status": "verified-paper-frontmatter",
       "url": "https://arxiv.org/html/2611.35966",
-      "htmlTitle": ""
+      "checkedAt": "2026-12-07T06:21:04+00:00",
+      "previousStatus": "needs-title-review",
+      "method": "manual-paper-frontmatter-and-custom-template-review"
     },
     "arxiv-2611.36989": {
       "status": "verified-paper-frontmatter",
@@ -3005,8 +3443,11 @@
       "url": "https://arxiv.org/html/2612.00848"
     },
     "arxiv-2612.03025": {
-      "status": "needs-frontmatter-review",
-      "url": "https://arxiv.org/html/2612.03025"
+      "status": "verified-paper-frontmatter",
+      "url": "https://arxiv.org/html/2612.03025",
+      "checkedAt": "2026-12-07T06:21:04+00:00",
+      "previousStatus": "needs-frontmatter-review",
+      "method": "reviewed-author-affiliations-addresses-and-first-page-footnotes"
     },
     "arxiv-2612.03257": {
       "status": "verified-paper-frontmatter",
@@ -3025,8 +3466,11 @@
       "url": "https://arxiv.org/html/2612.03399"
     },
     "arxiv-2612.03538": {
-      "status": "needs-frontmatter-review",
-      "url": "https://arxiv.org/html/2612.03538"
+      "status": "verified-paper-frontmatter",
+      "url": "https://arxiv.org/html/2612.03538",
+      "checkedAt": "2026-12-07T06:21:04+00:00",
+      "previousStatus": "needs-frontmatter-review",
+      "method": "manual-paper-frontmatter-and-custom-template-review"
     },
     "arxiv-2612.03735": {
       "status": "verified-paper-frontmatter",
@@ -3034,96 +3478,304 @@
     },
     "arxiv-2612.06315": {
       "status": "needs-frontmatter-review",
-      "url": "https://arxiv.org/html/2612.06315"
+      "url": "https://arxiv.org/html/2612.06315",
+      "pendingReason": "frontmatter-without-affiliations",
+      "reason": "No explicit author institution was found in the reviewed arXiv front matter and PDF pages. Email domains and funding-only acknowledgements were not used as affiliations.",
+      "nextAction": "Verify the official publication or an author-hosted copy of this exact paper; use a publication-specific affiliation statement, not a current author profile.",
+      "checkedAt": "2026-12-07T06:21:57+00:00",
+      "attemptedSources": [
+        {
+          "url": "https://arxiv.org/pdf/2612.06315",
+          "result": "no-institution-listed-in-first-page-author-block",
+          "checkedAt": "2026-12-07T06:21:57+00:00"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.06315",
+          "result": "no-author-affiliation-in-reviewed-pages; funding-only mentions excluded",
+          "checkedAt": "2026-12-07T06:21:57+00:00"
+        }
+      ]
     },
     "doi-3db37dad425991": {
-      "status": "needs-publisher-review"
+      "status": "needs-publisher-review",
+      "attemptedSources": [
+        {
+          "url": "https://github.com/CAESAR-Radi/SARCLIP",
+          "result": "200",
+          "checkedAt": "2026-12-07T06:21:57+00:00"
+        },
+        {
+          "url": "https://api.crossref.org/works/10.1016/j.isprsjprs.2025.10.017",
+          "result": "author-affiliation-metadata-empty",
+          "checkedAt": "2026-12-07T06:21:57+00:00"
+        },
+        {
+          "url": "https://api.elsevier.com/content/abstract/pii/S0924271625004058",
+          "result": "200",
+          "checkedAt": "2026-12-07T06:21:57+00:00"
+        },
+        {
+          "url": "https://api.github.com/repos/CAESAR-Radi/SARCLIP/contents",
+          "result": "200",
+          "checkedAt": "2026-12-07T06:21:57+00:00"
+        }
+      ],
+      "checkedAt": "2026-12-07T06:21:57+00:00",
+      "attempts": 2,
+      "pendingReason": "publisher-metadata-without-affiliations",
+      "reason": "Available publisher/Crossref responses did not include author affiliations; some article pages returned HTTP 403 or only core bibliographic metadata.",
+      "nextAction": "Locate the author-hosted accepted paper or inspect the publisher author-affiliation panel; verify paper identity and retain the exact paper source."
     },
     "doi-d148988936f831": {
-      "status": "needs-publisher-review"
+      "status": "needs-publisher-review",
+      "pendingReason": "publisher-metadata-without-affiliations",
+      "reason": "Available publisher/Crossref responses did not include author affiliations; some article pages returned HTTP 403 or only core bibliographic metadata.",
+      "nextAction": "Locate the author-hosted accepted paper or inspect the publisher author-affiliation panel; verify paper identity and retain the exact paper source.",
+      "checkedAt": "2026-12-07T06:21:57+00:00",
+      "attemptedSources": [
+        {
+          "url": "https://linkinghub.elsevier.com/retrieve/pii/S0034425725002767",
+          "result": "200",
+          "checkedAt": "2026-12-07T06:21:57+00:00"
+        },
+        {
+          "url": "https://api.crossref.org/works/10.1016/j.rse.2025.114872",
+          "result": "author-affiliation-metadata-empty",
+          "checkedAt": "2026-12-07T06:21:57+00:00"
+        },
+        {
+          "url": "https://api.elsevier.com/content/abstract/pii/S0034425725002767",
+          "result": "200",
+          "checkedAt": "2026-12-07T06:21:57+00:00"
+        },
+        {
+          "url": "https://api.elsevier.com/content/article/PII:S0034425725002767?httpAccept=text/xml",
+          "result": "200",
+          "checkedAt": "2026-12-07T06:21:57+00:00"
+        }
+      ]
     },
     "paper-038b4a958ac741": {
-      "status": "needs-publisher-review"
+      "status": "verified-paper-frontmatter",
+      "url": "https://ijcai.org/proceedings/2025/171",
+      "checkedAt": "2026-12-07T06:21:04+00:00",
+      "previousStatus": "needs-publisher-review",
+      "method": "reviewed-citation-author-institution-metadata"
     },
     "paper-04d32024d9279c": {
-      "status": "needs-publisher-review"
+      "status": "verified-paper-frontmatter",
+      "url": "https://openaccess.thecvf.com/content/CVPR2023/papers/Yang_TopDiG_Class-Agnostic_Topological_Directional_Graph_Extraction_From_Remote_Sensing_Images_CVPR_2023_paper.pdf",
+      "checkedAt": "2026-12-07T06:21:04+00:00",
+      "previousStatus": "needs-publisher-review",
+      "method": "manual-paper-first-page-title-author-and-affiliation-review"
     },
     "paper-05551e3ea89d24": {
-      "status": "needs-publisher-review"
+      "status": "verified-paper-frontmatter",
+      "url": "https://aclanthology.org/2026.acl-long.1867.pdf",
+      "checkedAt": "2026-12-07T06:21:04+00:00",
+      "previousStatus": "needs-publisher-review",
+      "method": "manual-paper-first-page-title-author-and-affiliation-review"
     },
     "paper-0708c4d175a22b": {
-      "status": "needs-publisher-review"
+      "status": "needs-publisher-review",
+      "pendingReason": "publisher-route-http-error",
+      "reason": "The official AAAI article route returned HTTP 520 in this pass. Where a recorded direct PDF URL was available, it also returned HTTP 520.",
+      "nextAction": "Retry the official AAAI article and recorded PDF URLs in a later maintenance pass; inspect the author-affiliation block once the publisher route responds.",
+      "checkedAt": "2026-12-07T06:21:57+00:00",
+      "attemptedSources": [
+        {
+          "url": "https://ojs.aaai.org/index.php/AAAI/article/view/35028",
+          "result": "520 Server Error: <none> for url: https://ojs.aaai.org/index.php/AAAI/article/view/35028",
+          "checkedAt": "2026-12-07T06:21:57+00:00"
+        },
+        {
+          "url": "https://api.crossref.org/works/10.1609/aaai.v39i27.35028",
+          "result": "author-affiliation-metadata-empty",
+          "checkedAt": "2026-12-07T06:21:57+00:00"
+        }
+      ]
     },
     "paper-07109a8be862d8": {
-      "status": "http-404",
-      "url": "https://arxiv.org/html/2401.09083"
+      "status": "verified-paper-frontmatter",
+      "url": "https://arxiv.org/pdf/2401.09083",
+      "checkedAt": "2026-12-07T06:21:04+00:00",
+      "previousStatus": "http-404",
+      "method": "manual-paper-first-page-title-author-and-affiliation-review"
     },
     "paper-07a1655bac222b": {
-      "status": "needs-publisher-review"
+      "status": "verified-paper-frontmatter",
+      "url": "https://www.ecva.net/papers/eccv_2024/papers_ECCV/papers/03849.pdf",
+      "checkedAt": "2026-12-07T06:21:04+00:00",
+      "previousStatus": "needs-publisher-review",
+      "method": "manual-paper-first-page-title-author-and-affiliation-review"
     },
     "paper-09c425f7398651": {
-      "status": "needs-publisher-review"
+      "status": "verified-paper-frontmatter",
+      "url": "https://aclanthology.org/2024.naacl-short.3.pdf",
+      "checkedAt": "2026-12-07T06:21:04+00:00",
+      "previousStatus": "needs-publisher-review",
+      "method": "manual-paper-first-page-title-author-and-affiliation-review"
     },
     "paper-0f2bed39fd4c58": {
-      "status": "needs-publisher-review"
+      "status": "verified-paper-frontmatter",
+      "url": "https://openaccess.thecvf.com/content/CVPR2025/papers/Xiao_Hyperspectral_Pansharpening_via_Diffusion_Models_with_Iteratively_Zero-Shot_Guidance_CVPR_2025_paper.pdf",
+      "checkedAt": "2026-12-07T06:21:04+00:00",
+      "previousStatus": "needs-publisher-review",
+      "method": "manual-paper-first-page-title-author-and-affiliation-review"
     },
     "paper-0f3275e7924449": {
-      "status": "needs-publisher-review"
+      "status": "verified-paper-frontmatter",
+      "url": "https://www.ecva.net/papers/eccv_2024/papers_ECCV/papers/07745.pdf",
+      "checkedAt": "2026-12-07T06:21:04+00:00",
+      "previousStatus": "needs-publisher-review",
+      "method": "manual-paper-first-page-title-author-and-affiliation-review"
     },
     "paper-1581efb0ce62d4": {
-      "status": "needs-publisher-review"
+      "status": "verified-paper-frontmatter",
+      "url": "https://openaccess.thecvf.com/content/ICCV2025/papers/Ji_MMGeo_Multimodal_Compositional_Geo-Localization_for_UAVs_ICCV_2025_paper.pdf",
+      "checkedAt": "2026-12-07T06:21:04+00:00",
+      "previousStatus": "needs-publisher-review",
+      "method": "manual-paper-first-page-title-author-and-affiliation-review"
     },
     "paper-15b1a88c2f59c7": {
-      "status": "needs-publisher-review"
+      "status": "verified-paper-frontmatter",
+      "url": "https://link.springer.com/chapter/10.1007/978-981-96-6972-1_29",
+      "checkedAt": "2026-12-07T06:21:04+00:00",
+      "previousStatus": "needs-publisher-review",
+      "method": "reviewed-citation-author-institution-metadata"
     },
     "paper-15d29c4a4e2196": {
-      "status": "needs-publisher-review"
+      "status": "verified-paper-frontmatter",
+      "url": "https://isprs-annals.copernicus.org/articles/X-2-2024/41/2024/",
+      "checkedAt": "2026-12-07T06:21:04+00:00",
+      "previousStatus": "needs-publisher-review",
+      "method": "manual-publisher-affiliation-metadata-review"
     },
     "paper-1ca6a62706791a": {
-      "status": "needs-publisher-review"
+      "status": "verified-paper-frontmatter",
+      "url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Niu_ReAttnCLIP_Training-Free_Open-Vocabulary_Remote_Sensing_Image_Segmentation_via_Re-defined_Attention_CVPR_2026_paper.pdf",
+      "checkedAt": "2026-12-07T06:21:04+00:00",
+      "previousStatus": "needs-publisher-review",
+      "method": "manual-paper-first-page-title-author-and-affiliation-review"
     },
     "paper-1e79dfd5cf0e16": {
-      "status": "needs-publisher-review"
+      "status": "verified-paper-frontmatter",
+      "url": "https://ijcai.org/proceedings/2023/684",
+      "checkedAt": "2026-12-07T06:21:04+00:00",
+      "previousStatus": "needs-publisher-review",
+      "method": "reviewed-citation-author-institution-metadata"
     },
     "paper-222fb4675b57b4": {
-      "status": "needs-publisher-review"
+      "status": "needs-publisher-review",
+      "pendingReason": "publisher-route-http-error",
+      "reason": "The official AAAI article route returned HTTP 520 in this pass. Where a recorded direct PDF URL was available, it also returned HTTP 520.",
+      "nextAction": "Retry the official AAAI article and recorded PDF URLs in a later maintenance pass; inspect the author-affiliation block once the publisher route responds.",
+      "checkedAt": "2026-12-07T06:21:57+00:00",
+      "attemptedSources": [
+        {
+          "url": "https://ojs.aaai.org/index.php/AAAI/article/view/26675",
+          "result": "520 Server Error: <none> for url: https://ojs.aaai.org/index.php/AAAI/article/view/26675",
+          "checkedAt": "2026-12-07T06:21:57+00:00"
+        },
+        {
+          "url": "https://ojs.aaai.org/index.php/AAAI/article/download/26675/26447",
+          "result": "520 Server Error: <none> for url: https://ojs.aaai.org/index.php/AAAI/article/download/26675/26447",
+          "checkedAt": "2026-12-07T06:21:57+00:00"
+        }
+      ]
     },
     "paper-248010cb27a7e2": {
-      "status": "needs-publisher-review"
+      "status": "needs-publisher-review",
+      "pendingReason": "publisher-route-http-error",
+      "reason": "The official AAAI article route returned HTTP 520 in this pass. Where a recorded direct PDF URL was available, it also returned HTTP 520.",
+      "nextAction": "Retry the official AAAI article and recorded PDF URLs in a later maintenance pass; inspect the author-affiliation block once the publisher route responds.",
+      "checkedAt": "2026-12-07T06:21:57+00:00",
+      "attemptedSources": [
+        {
+          "url": "https://ojs.aaai.org/index.php/AAAI/article/view/38153",
+          "result": "520 Server Error: <none> for url: https://ojs.aaai.org/index.php/AAAI/article/view/38153",
+          "checkedAt": "2026-12-07T06:21:57+00:00"
+        },
+        {
+          "url": "https://ojs.aaai.org/index.php/AAAI/article/download/38153/42115",
+          "result": "520 Server Error: <none> for url: https://ojs.aaai.org/index.php/AAAI/article/download/38153/42115",
+          "checkedAt": "2026-12-07T06:21:57+00:00"
+        }
+      ]
     },
     "paper-25e81caf8c84b1": {
-      "status": "needs-publisher-review"
+      "status": "verified-paper-frontmatter",
+      "url": "https://openaccess.thecvf.com/content/ICCV2025/papers/Sun_Dual_Domain_Control_via_Active_Learning_for_Remote_Sensing_Domain_ICCV_2025_paper.pdf",
+      "checkedAt": "2026-12-07T06:21:04+00:00",
+      "previousStatus": "needs-publisher-review",
+      "method": "manual-paper-first-page-title-author-and-affiliation-review"
     },
     "paper-266917bca361e9": {
-      "status": "needs-publisher-review"
+      "status": "verified-paper-frontmatter",
+      "url": "https://openaccess.thecvf.com/content/CVPR2023W/EarthVision/papers/Prexl_Multi-Modal_Multi-Objective_Contrastive_Learning_for_Sentinel-12_Imagery_CVPRW_2023_paper.pdf",
+      "checkedAt": "2026-12-07T06:21:04+00:00",
+      "previousStatus": "needs-publisher-review",
+      "method": "manual-paper-first-page-title-author-and-affiliation-review"
     },
     "paper-27632d4706e1ba": {
-      "status": "needs-publisher-review"
+      "status": "verified-paper-frontmatter",
+      "url": "https://openaccess.thecvf.com/content/ICCV2025/papers/Burges_Active_Learning_Meets_Foundation_Models_Fast_Remote_Sensing_Data_Annotation_ICCV_2025_paper.pdf",
+      "checkedAt": "2026-12-07T06:21:04+00:00",
+      "previousStatus": "needs-publisher-review",
+      "method": "manual-paper-first-page-title-author-and-affiliation-review"
     },
     "paper-2b6bd2281a3af1": {
-      "status": "needs-publisher-review"
+      "status": "verified-paper-frontmatter",
+      "url": "https://openaccess.thecvf.com/content/CVPR2022/papers/Yang_Sparse_and_Complete_Latent_Organization_for_Geospatial_Semantic_Segmentation_CVPR_2022_paper.pdf",
+      "checkedAt": "2026-12-07T06:21:04+00:00",
+      "previousStatus": "needs-publisher-review",
+      "method": "manual-paper-first-page-title-author-and-affiliation-review"
     },
     "paper-2c2d648ca40076": {
-      "status": "needs-publisher-review"
+      "status": "verified-paper-frontmatter",
+      "url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/c745bfa5b50544882938ff4f89ff26ac-Paper-Conference.pdf",
+      "checkedAt": "2026-12-07T06:21:04+00:00",
+      "previousStatus": "needs-publisher-review",
+      "method": "manual-paper-first-page-title-author-and-affiliation-review"
     },
     "paper-2ed8a2ec36f8cc": {
-      "status": "needs-publisher-review"
+      "status": "verified-paper-frontmatter",
+      "url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/b97bc7daac28c69ab28e9ab92f822645-Paper-Conference.pdf",
+      "checkedAt": "2026-12-07T06:21:04+00:00",
+      "previousStatus": "needs-publisher-review",
+      "method": "manual-paper-first-page-title-author-and-affiliation-review"
     },
     "paper-335cc96ba3f7cd": {
-      "status": "needs-publisher-review"
+      "status": "verified-paper-frontmatter",
+      "url": "https://raw.githubusercontent.com/mlresearch/v235/main/assets/kazadi24a/kazadi24a.pdf",
+      "checkedAt": "2026-12-07T06:21:04+00:00",
+      "previousStatus": "needs-publisher-review",
+      "method": "manual-paper-first-page-title-author-and-affiliation-review"
     },
     "paper-348195845b1b67": {
-      "status": "needs-publisher-review"
+      "status": "verified-paper-frontmatter",
+      "url": "https://openaccess.thecvf.com/content/CVPR2024/papers/Zeng_Unmixing_Diffusion_for_Self-Supervised_Hyperspectral_Image_Denoising_CVPR_2024_paper.pdf",
+      "checkedAt": "2026-12-07T06:21:04+00:00",
+      "previousStatus": "needs-publisher-review",
+      "method": "manual-paper-first-page-title-author-and-affiliation-review"
     },
     "paper-34b5432e958df9": {
-      "status": "needs-publisher-review"
+      "status": "verified-paper-frontmatter",
+      "url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/7d03c6bf9f07acb4038eea96c63db52d-Paper-Conference.pdf",
+      "checkedAt": "2026-12-07T06:21:04+00:00",
+      "previousStatus": "needs-publisher-review",
+      "method": "manual-paper-first-page-title-author-and-affiliation-review"
     },
     "paper-3598dc67b71ab2": {
       "status": "verified-paper-frontmatter",
       "url": "https://arxiv.org/html/2504.15786"
     },
     "paper-3b6572475b101b": {
-      "status": "needs-publisher-review"
+      "status": "verified-paper-frontmatter",
+      "url": "https://aclanthology.org/2024.emnlp-industry.58.pdf",
+      "checkedAt": "2026-12-07T06:21:04+00:00",
+      "previousStatus": "needs-publisher-review",
+      "method": "manual-paper-first-page-title-author-and-affiliation-review"
     },
     "paper-3b9b14fc0655b5": {
       "status": "verified-paper-frontmatter",
@@ -3134,23 +3786,46 @@
       "url": "https://arxiv.org/html/2309.01907"
     },
     "paper-4016f5a777d958": {
-      "status": "needs-publisher-review"
+      "status": "verified-paper-frontmatter",
+      "url": "https://api.crossref.org/works/10.1109/tgrs.2022.3194732",
+      "checkedAt": "2026-12-07T06:21:04+00:00",
+      "previousStatus": "verified-paper-frontmatter",
+      "method": "reviewed-publication-specific-author-affiliation-metadata"
     },
     "paper-443f93d2543b8f": {
-      "status": "needs-publisher-review"
+      "status": "verified-paper-frontmatter",
+      "url": "https://api.crossref.org/works/10.1109/tgrs.2024.3510833",
+      "checkedAt": "2026-12-07T06:21:04+00:00",
+      "previousStatus": "verified-paper-frontmatter",
+      "method": "reviewed-publication-specific-author-affiliation-metadata"
     },
     "paper-47d8858d944483": {
-      "status": "needs-publisher-review"
+      "status": "verified-paper-frontmatter",
+      "url": "https://openaccess.thecvf.com/content/ICCV2025/papers/Wang_TopicGeo_An_Efficient_Unified_Framework_for_Geolocation_ICCV_2025_paper.pdf",
+      "checkedAt": "2026-12-07T06:21:04+00:00",
+      "previousStatus": "needs-publisher-review",
+      "method": "manual-paper-first-page-title-author-and-affiliation-review"
     },
     "paper-47df732d8006db": {
-      "status": "needs-publisher-review"
+      "status": "verified-paper-frontmatter",
+      "url": "https://aclanthology.org/2025.emnlp-main.1186.pdf",
+      "checkedAt": "2026-12-07T06:21:04+00:00",
+      "previousStatus": "needs-publisher-review",
+      "method": "manual-paper-first-page-title-author-and-affiliation-review"
     },
     "paper-49ce2ccfed3df0": {
-      "status": "needs-frontmatter-review",
-      "url": "https://arxiv.org/html/2312.12222"
+      "status": "verified-paper-frontmatter",
+      "url": "https://arxiv.org/html/2312.12222",
+      "checkedAt": "2026-12-07T06:21:04+00:00",
+      "previousStatus": "needs-frontmatter-review",
+      "method": "reviewed-author-affiliations-addresses-and-first-page-footnotes"
     },
     "paper-4a029d73a66c18": {
-      "status": "needs-publisher-review"
+      "status": "verified-paper-frontmatter",
+      "url": "https://aclanthology.org/2026.findings-acl.1140.pdf",
+      "checkedAt": "2026-12-07T06:21:04+00:00",
+      "previousStatus": "needs-publisher-review",
+      "method": "manual-paper-first-page-title-author-and-affiliation-review"
     },
     "paper-4ad341cc06cad9": {
       "status": "verified-paper-frontmatter",
@@ -3161,30 +3836,66 @@
       "url": "https://arxiv.org/html/2209.13363"
     },
     "paper-529e49afeeef9f": {
-      "status": "needs-publisher-review"
+      "status": "verified-paper-frontmatter",
+      "url": "https://aclanthology.org/2026.emnlp-main.2269.pdf",
+      "checkedAt": "2026-12-07T06:21:04+00:00",
+      "previousStatus": "needs-publisher-review",
+      "method": "manual-paper-first-page-title-author-and-affiliation-review"
     },
     "paper-57eff68c5205c3": {
-      "status": "needs-publisher-review"
+      "status": "needs-publisher-review",
+      "pendingReason": "publisher-route-http-error",
+      "reason": "The official AAAI article route returned HTTP 520 in this pass. Where a recorded direct PDF URL was available, it also returned HTTP 520.",
+      "nextAction": "Retry the official AAAI article and recorded PDF URLs in a later maintenance pass; inspect the author-affiliation block once the publisher route responds.",
+      "checkedAt": "2026-12-07T06:21:57+00:00",
+      "attemptedSources": [
+        {
+          "url": "https://ojs.aaai.org/index.php/AAAI/article/view/26704",
+          "result": "520 Server Error: <none> for url: https://ojs.aaai.org/index.php/AAAI/article/view/26704",
+          "checkedAt": "2026-12-07T06:21:57+00:00"
+        },
+        {
+          "url": "https://ojs.aaai.org/index.php/AAAI/article/download/26704/26476",
+          "result": "520 Server Error: <none> for url: https://ojs.aaai.org/index.php/AAAI/article/download/26704/26476",
+          "checkedAt": "2026-12-07T06:21:57+00:00"
+        }
+      ]
     },
     "paper-5850d6d0d98085": {
       "status": "verified-paper-frontmatter",
       "url": "https://arxiv.org/html/2208.03987"
     },
     "paper-595016b78443a0": {
-      "status": "needs-publisher-review"
+      "status": "verified-paper-frontmatter",
+      "url": "https://raw.githubusercontent.com/mlresearch/v235/main/assets/huang24s/huang24s.pdf",
+      "checkedAt": "2026-12-07T06:21:04+00:00",
+      "previousStatus": "needs-publisher-review",
+      "method": "manual-paper-first-page-title-author-and-affiliation-review"
     },
     "paper-5cf2d0656bea57": {
-      "status": "needs-publisher-review"
+      "status": "verified-paper-frontmatter",
+      "url": "https://raw.githubusercontent.com/mlresearch/v267/main/assets/goktepe25a/goktepe25a.pdf",
+      "checkedAt": "2026-12-07T06:21:04+00:00",
+      "previousStatus": "needs-publisher-review",
+      "method": "manual-paper-first-page-title-author-and-affiliation-review"
     },
     "paper-5f599397c0ca85": {
       "status": "verified-paper-frontmatter",
       "url": "https://arxiv.org/html/2311.11646"
     },
     "paper-64c820337c1090": {
-      "status": "needs-publisher-review"
+      "status": "verified-paper-frontmatter",
+      "url": "https://openaccess.thecvf.com/content/ICCV2025/papers/Yao_MagicCity_Geometry-Aware_3D_City_Generation_from_Satellite_Imagery_with_Multi-View_ICCV_2025_paper.pdf",
+      "checkedAt": "2026-12-07T06:21:04+00:00",
+      "previousStatus": "needs-publisher-review",
+      "method": "manual-paper-first-page-title-author-and-affiliation-review"
     },
     "paper-67ffcc5f383813": {
-      "status": "needs-publisher-review"
+      "status": "verified-paper-frontmatter",
+      "url": "https://aclanthology.org/2026.findings-emnlp.1125.pdf",
+      "checkedAt": "2026-12-07T06:21:04+00:00",
+      "previousStatus": "needs-publisher-review",
+      "method": "manual-paper-first-page-title-author-and-affiliation-review"
     },
     "paper-6ac69090b0e41d": {
       "status": "verified-paper-frontmatter",
@@ -3199,38 +3910,90 @@
       "url": "https://arxiv.org/html/2404.15500"
     },
     "paper-7882eaa5d6df04": {
-      "status": "needs-publisher-review"
+      "status": "verified-paper-frontmatter",
+      "url": "https://openaccess.thecvf.com/content/CVPR2025/papers/Kha_RobSense_A_Robust_Multi-modal_Foundation_Model_for_Remote_Sensing_with_CVPR_2025_paper.pdf",
+      "checkedAt": "2026-12-07T06:21:04+00:00",
+      "previousStatus": "needs-publisher-review",
+      "method": "manual-paper-first-page-title-author-and-affiliation-review"
     },
     "paper-7c7b9342ee1195": {
-      "status": "needs-publisher-review"
+      "status": "verified-paper-frontmatter",
+      "url": "https://openaccess.thecvf.com/content/CVPR2025/papers/Zhu_SkySense-O_Towards_Open-World_Remote_Sensing_Interpretation_with_Vision-Centric_Visual-Language_Modeling_CVPR_2025_paper.pdf",
+      "checkedAt": "2026-12-07T06:21:04+00:00",
+      "previousStatus": "needs-publisher-review",
+      "method": "manual-paper-first-page-title-author-and-affiliation-review"
     },
     "paper-7f9b39349418ef": {
-      "status": "needs-publisher-review"
+      "status": "verified-paper-frontmatter",
+      "url": "https://proceedings.neurips.cc/paper_files/paper/2024/file/78e839f96568985d18463044a064ea0f-Paper-Conference.pdf",
+      "checkedAt": "2026-12-07T06:21:04+00:00",
+      "previousStatus": "needs-publisher-review",
+      "method": "manual-paper-first-page-title-author-and-affiliation-review"
     },
     "paper-7feb61a78d8727": {
       "status": "verified-paper-frontmatter",
       "url": "https://arxiv.org/html/2309.17031"
     },
     "paper-819b298276829e": {
-      "status": "needs-publisher-review"
+      "status": "verified-paper-frontmatter",
+      "url": "https://openaccess.thecvf.com/content/CVPR2025/papers/Wang_Multi-Modal_Aerial-Ground_Cross-View_Place_Recognition_with_Neural_ODEs_CVPR_2025_paper.pdf",
+      "checkedAt": "2026-12-07T06:21:04+00:00",
+      "previousStatus": "needs-publisher-review",
+      "method": "manual-paper-first-page-title-author-and-affiliation-review"
     },
     "paper-82e00814e55e73": {
-      "status": "needs-publisher-review"
+      "status": "needs-publisher-review",
+      "pendingReason": "publisher-route-http-error",
+      "reason": "The official AAAI article route returned HTTP 520 in this pass. Where a recorded direct PDF URL was available, it also returned HTTP 520.",
+      "nextAction": "Retry the official AAAI article and recorded PDF URLs in a later maintenance pass; inspect the author-affiliation block once the publisher route responds.",
+      "checkedAt": "2026-12-07T06:21:57+00:00",
+      "attemptedSources": [
+        {
+          "url": "https://ojs.aaai.org/index.php/AAAI/article/view/28686",
+          "result": "520 Server Error: <none> for url: https://ojs.aaai.org/index.php/AAAI/article/view/28686",
+          "checkedAt": "2026-12-07T06:21:57+00:00"
+        },
+        {
+          "url": "https://ojs.aaai.org/index.php/AAAI/article/download/28686/29330",
+          "result": "520 Server Error: <none> for url: https://ojs.aaai.org/index.php/AAAI/article/download/28686/29330",
+          "checkedAt": "2026-12-07T06:21:57+00:00"
+        }
+      ]
     },
     "paper-830ba501be3da9": {
-      "status": "needs-publisher-review"
+      "status": "verified-paper-frontmatter",
+      "url": "https://api.crossref.org/works/10.1109/lgrs.2025.3569426",
+      "checkedAt": "2026-12-07T06:21:04+00:00",
+      "previousStatus": "verified-paper-frontmatter",
+      "method": "reviewed-publication-specific-author-affiliation-metadata"
     },
     "paper-85f34d34c339b8": {
-      "status": "needs-publisher-review"
+      "status": "verified-paper-frontmatter",
+      "url": "https://ijcai.org/proceedings/2026/162",
+      "checkedAt": "2026-12-07T06:21:04+00:00",
+      "previousStatus": "needs-publisher-review",
+      "method": "reviewed-citation-author-institution-metadata"
     },
     "paper-8a83881dfe63d4": {
-      "status": "needs-publisher-review"
+      "status": "verified-paper-frontmatter",
+      "url": "https://aclanthology.org/2024.findings-acl.362.pdf",
+      "checkedAt": "2026-12-07T06:21:04+00:00",
+      "previousStatus": "needs-publisher-review",
+      "method": "manual-paper-first-page-title-author-and-affiliation-review"
     },
     "paper-8aedc05dbd4c7b": {
-      "status": "needs-publisher-review"
+      "status": "verified-paper-frontmatter",
+      "url": "https://raw.githubusercontent.com/mlresearch/v267/main/assets/wang25cu/wang25cu.pdf",
+      "checkedAt": "2026-12-07T06:21:04+00:00",
+      "previousStatus": "needs-publisher-review",
+      "method": "manual-paper-first-page-title-author-and-affiliation-review"
     },
     "paper-8af7f20c1082ba": {
-      "status": "needs-publisher-review"
+      "status": "verified-paper-frontmatter",
+      "url": "https://aclanthology.org/2026.findings-emnlp.1026.pdf",
+      "checkedAt": "2026-12-07T06:21:04+00:00",
+      "previousStatus": "needs-publisher-review",
+      "method": "manual-paper-first-page-title-author-and-affiliation-review"
     },
     "paper-8c207405046d6a": {
       "status": "verified-paper-frontmatter",
@@ -3245,77 +4008,228 @@
       "url": "https://arxiv.org/html/2508.16272"
     },
     "paper-98ce7346797010": {
-      "status": "needs-publisher-review"
+      "status": "verified-paper-frontmatter",
+      "url": "https://raw.githubusercontent.com/HuangWBill/KG-OVRSeg/master/paper.pdf",
+      "checkedAt": "2026-12-07T06:21:04+00:00",
+      "previousStatus": "needs-publisher-review",
+      "method": "manual-paper-first-page-title-author-and-affiliation-review"
     },
     "paper-9f29ce3bd2797d": {
       "status": "verified-paper-frontmatter",
       "url": "https://arxiv.org/html/2505.03299"
     },
     "paper-a4f1888dda5c1d": {
-      "status": "needs-publisher-review"
+      "status": "verified-paper-frontmatter",
+      "url": "https://openaccess.thecvf.com/content/CVPR2024/papers/Li_S2MAE_A_Spatial-Spectral_Pretraining_Foundation_Model_for_Spectral_Remote_Sensing_CVPR_2024_paper.pdf",
+      "checkedAt": "2026-12-07T06:21:04+00:00",
+      "previousStatus": "needs-publisher-review",
+      "method": "manual-paper-first-page-title-author-and-affiliation-review"
     },
     "paper-a90ef273f1d59f": {
-      "status": "needs-publisher-review"
+      "status": "needs-publisher-review",
+      "pendingReason": "publisher-metadata-without-affiliations",
+      "reason": "Available publisher/Crossref responses did not include author affiliations; some article pages returned HTTP 403 or only core bibliographic metadata.",
+      "nextAction": "Locate the author-hosted accepted paper or inspect the publisher author-affiliation panel; verify paper identity and retain the exact paper source.",
+      "checkedAt": "2026-12-07T06:21:57+00:00",
+      "attemptedSources": [
+        {
+          "url": "https://www.sciencedirect.com/science/article/pii/S1569843226000415",
+          "result": "403 Client Error: Forbidden for url: https://www.sciencedirect.com/science/article/pii/S1569843226000415",
+          "checkedAt": "2026-12-07T06:21:57+00:00"
+        },
+        {
+          "url": "https://api.elsevier.com/content/abstract/pii/S1569843226000415",
+          "result": "200",
+          "checkedAt": "2026-12-07T06:21:57+00:00"
+        },
+        {
+          "url": "https://api.elsevier.com/content/article/PII:S1569843226000415?httpAccept=text/xml",
+          "result": "200",
+          "checkedAt": "2026-12-07T06:21:57+00:00"
+        },
+        {
+          "url": "https://api.crossref.org/works?query.title=DreamCD%3A+A+change-label-free+framework+for+change+detection+via+a+weakly+conditional+semantic+diffusion+model+in+optical+VHR+imagery&rows=1",
+          "result": "different-paper-rejected: DreamCD: A change-label-free framework for change detection via a weakly conditional semantic diffusion model in optical VHR imagery",
+          "checkedAt": "2026-12-07T06:21:57+00:00"
+        }
+      ]
     },
     "paper-a910fd72280e99": {
       "status": "verified-paper-frontmatter",
       "url": "https://arxiv.org/html/2112.01715"
     },
     "paper-ac6aeb36272985": {
-      "status": "needs-frontmatter-review",
-      "url": "https://arxiv.org/html/2412.15541"
+      "status": "verified-paper-frontmatter",
+      "url": "https://arxiv.org/html/2412.15541",
+      "checkedAt": "2026-12-07T06:21:04+00:00",
+      "previousStatus": "needs-frontmatter-review",
+      "method": "reviewed-author-affiliations-addresses-and-first-page-footnotes"
     },
     "paper-ac93c31d0696da": {
-      "status": "needs-publisher-review"
+      "status": "verified-paper-frontmatter",
+      "url": "https://ijcai.org/proceedings/2025/174",
+      "checkedAt": "2026-12-07T06:21:04+00:00",
+      "previousStatus": "needs-publisher-review",
+      "method": "reviewed-citation-author-institution-metadata"
     },
     "paper-acd6e2eb8e0106": {
-      "status": "needs-publisher-review"
+      "status": "verified-paper-frontmatter",
+      "url": "https://aclanthology.org/2025.acl-long.1239.pdf",
+      "checkedAt": "2026-12-07T06:21:04+00:00",
+      "previousStatus": "needs-publisher-review",
+      "method": "manual-paper-first-page-title-author-and-affiliation-review"
     },
     "paper-af29143cdc21fa": {
-      "status": "needs-publisher-review"
+      "status": "verified-paper-frontmatter",
+      "url": "https://ijcai.org/proceedings/2023/671",
+      "checkedAt": "2026-12-07T06:21:04+00:00",
+      "previousStatus": "needs-publisher-review",
+      "method": "reviewed-citation-author-institution-metadata"
     },
     "paper-b84c7408360585": {
-      "status": "needs-publisher-review"
+      "status": "verified-paper-frontmatter",
+      "url": "https://api.crossref.org/works/10.1109/tgrs.2025.3564332",
+      "checkedAt": "2026-12-07T06:21:04+00:00",
+      "previousStatus": "verified-paper-frontmatter",
+      "method": "reviewed-publication-specific-author-affiliation-metadata"
     },
     "paper-bee1a0ce7ff419": {
-      "status": "needs-publisher-review"
+      "status": "needs-publisher-review",
+      "pendingReason": "publisher-route-http-error",
+      "reason": "The official AAAI article route returned HTTP 520 in this pass. Where a recorded direct PDF URL was available, it also returned HTTP 520.",
+      "nextAction": "Retry the official AAAI article and recorded PDF URLs in a later maintenance pass; inspect the author-affiliation block once the publisher route responds.",
+      "checkedAt": "2026-12-07T06:21:57+00:00",
+      "attemptedSources": [
+        {
+          "url": "https://ojs.aaai.org/index.php/AAAI/article/view/29391",
+          "result": "520 Server Error: <none> for url: https://ojs.aaai.org/index.php/AAAI/article/view/29391",
+          "checkedAt": "2026-12-07T06:21:57+00:00"
+        },
+        {
+          "url": "https://ojs.aaai.org/index.php/AAAI/article/download/29391/30627",
+          "result": "520 Server Error: <none> for url: https://ojs.aaai.org/index.php/AAAI/article/download/29391/30627",
+          "checkedAt": "2026-12-07T06:21:57+00:00"
+        }
+      ]
     },
     "paper-c362930e8a76fe": {
-      "status": "needs-publisher-review"
+      "status": "verified-paper-frontmatter",
+      "url": "https://aclanthology.org/2025.acl-industry.19.pdf",
+      "checkedAt": "2026-12-07T06:21:04+00:00",
+      "previousStatus": "needs-publisher-review",
+      "method": "manual-paper-first-page-title-author-and-affiliation-review"
     },
     "paper-c8306ad0fabf94": {
-      "status": "needs-publisher-review"
+      "status": "verified-paper-frontmatter",
+      "url": "https://openaccess.thecvf.com/content/CVPR2024/papers/Scheibenreif_Parameter_Efficient_Self-Supervised_Geospatial_Domain_Adaptation_CVPR_2024_paper.pdf",
+      "checkedAt": "2026-12-07T06:21:04+00:00",
+      "previousStatus": "needs-publisher-review",
+      "method": "manual-paper-first-page-title-author-and-affiliation-review"
     },
     "paper-cdd920ea24f618": {
-      "status": "needs-publisher-review"
+      "status": "verified-paper-frontmatter",
+      "url": "https://openaccess.thecvf.com/content/CVPR2023W/EarthVision/papers/Scheibenreif_Masked_Vision_Transformers_for_Hyperspectral_Image_Classification_CVPRW_2023_paper.pdf",
+      "checkedAt": "2026-12-07T06:21:04+00:00",
+      "previousStatus": "needs-publisher-review",
+      "method": "manual-paper-first-page-title-author-and-affiliation-review"
     },
     "paper-d34f5f230477f6": {
-      "status": "needs-publisher-review"
+      "status": "verified-paper-frontmatter",
+      "url": "https://ijcai.org/proceedings/2024/174",
+      "checkedAt": "2026-12-07T06:21:04+00:00",
+      "previousStatus": "needs-publisher-review",
+      "method": "reviewed-citation-author-institution-metadata"
     },
     "paper-d4013d3daa9890": {
-      "status": "needs-publisher-review"
+      "status": "needs-publisher-review",
+      "attemptedSources": [
+        {
+          "url": "http://gpcv.whu.edu.cn/data",
+          "result": "403 Client Error: Forbidden for url: http://gpcv.whu.edu.cn/data",
+          "checkedAt": "2026-12-07T06:21:57+00:00"
+        },
+        {
+          "url": "https://api.crossref.org/works/10.1016/j.isprsjprs.2025.04.023",
+          "result": "author-affiliation-metadata-empty",
+          "checkedAt": "2026-12-07T06:21:57+00:00"
+        },
+        {
+          "url": "https://api.elsevier.com/content/abstract/pii/S0924271625001595",
+          "result": "200",
+          "checkedAt": "2026-12-07T06:21:57+00:00"
+        },
+        {
+          "url": "https://gpcv.whu.edu.cn/data/",
+          "result": "403",
+          "checkedAt": "2026-12-07T06:21:57+00:00"
+        }
+      ],
+      "checkedAt": "2026-12-07T06:21:57+00:00",
+      "attempts": 2,
+      "pendingReason": "publisher-metadata-without-affiliations",
+      "reason": "Available publisher/Crossref responses did not include author affiliations; some article pages returned HTTP 403 or only core bibliographic metadata.",
+      "nextAction": "Locate the author-hosted accepted paper or inspect the publisher author-affiliation panel; verify paper identity and retain the exact paper source."
     },
     "paper-d5ee450884226d": {
-      "status": "needs-publisher-review"
+      "status": "verified-paper-frontmatter",
+      "url": "https://api.crossref.org/works?query.title=FASE%3A+Feature-Aligned+Scene+Encoding+for+Open-Vocabulary+Object+Detection+in+Remote+Sensing&rows=1",
+      "checkedAt": "2026-12-07T06:21:04+00:00",
+      "previousStatus": "needs-publisher-review",
+      "method": "manually-matched-publication-title-authors-and-affiliations"
     },
     "paper-d6a00e1abe245c": {
-      "status": "needs-publisher-review"
+      "status": "verified-paper-frontmatter",
+      "url": "https://openaccess.thecvf.com/content/CVPR2023/papers/Mall_Change-Aware_Sampling_and_Contrastive_Learning_for_Satellite_Images_CVPR_2023_paper.pdf",
+      "checkedAt": "2026-12-07T06:21:04+00:00",
+      "previousStatus": "needs-publisher-review",
+      "method": "manual-paper-first-page-title-author-and-affiliation-review"
     },
     "paper-d796bc9bdf7196": {
-      "status": "needs-publisher-review"
+      "status": "verified-paper-frontmatter",
+      "url": "https://openaccess.thecvf.com/content/CVPR2022W/EarthVision/papers/Scheibenreif_Self-Supervised_Vision_Transformers_for_Land-Cover_Segmentation_and_Classification_CVPRW_2022_paper.pdf",
+      "checkedAt": "2026-12-07T06:21:04+00:00",
+      "previousStatus": "needs-publisher-review",
+      "method": "manual-paper-first-page-title-author-and-affiliation-review"
     },
     "paper-da481b76efb380": {
-      "status": "needs-frontmatter-review",
-      "url": "https://arxiv.org/html/2503.15683"
+      "status": "verified-paper-frontmatter",
+      "url": "https://arxiv.org/html/2503.15683",
+      "checkedAt": "2026-12-07T06:21:04+00:00",
+      "previousStatus": "needs-frontmatter-review",
+      "method": "reviewed-author-affiliations-addresses-and-first-page-footnotes"
     },
     "paper-de97d399490bb1": {
-      "status": "needs-publisher-review"
+      "status": "verified-paper-frontmatter",
+      "url": "https://openaccess.thecvf.com/content/ICCV2025/papers/Zhang_Efficient_Visual_Place_Recognition_Through_Multimodal_Semantic_Knowledge_Integration_ICCV_2025_paper.pdf",
+      "checkedAt": "2026-12-07T06:21:04+00:00",
+      "previousStatus": "needs-publisher-review",
+      "method": "manual-paper-first-page-title-author-and-affiliation-review"
     },
     "paper-ebf9fa516eb13a": {
-      "status": "needs-publisher-review"
+      "status": "needs-publisher-review",
+      "pendingReason": "publisher-route-http-error",
+      "reason": "The official AAAI article route returned HTTP 520 in this pass. Where a recorded direct PDF URL was available, it also returned HTTP 520.",
+      "nextAction": "Retry the official AAAI article and recorded PDF URLs in a later maintenance pass; inspect the author-affiliation block once the publisher route responds.",
+      "checkedAt": "2026-12-07T06:21:57+00:00",
+      "attemptedSources": [
+        {
+          "url": "https://ojs.aaai.org/index.php/AAAI/article/view/25473",
+          "result": "520 Server Error: <none> for url: https://ojs.aaai.org/index.php/AAAI/article/view/25473",
+          "checkedAt": "2026-12-07T06:21:57+00:00"
+        },
+        {
+          "url": "https://ojs.aaai.org/index.php/AAAI/article/download/25473/25245",
+          "result": "520 Server Error: <none> for url: https://ojs.aaai.org/index.php/AAAI/article/download/25473/25245",
+          "checkedAt": "2026-12-07T06:21:57+00:00"
+        }
+      ]
     },
     "paper-f1da4f8478cacd": {
-      "status": "needs-publisher-review"
+      "status": "verified-paper-frontmatter",
+      "url": "https://openaccess.thecvf.com/content/CVPR2022/papers/Beery_The_Auto_Arborist_Dataset_A_Large-Scale_Benchmark_for_Multiview_Urban_CVPR_2022_paper.pdf",
+      "checkedAt": "2026-12-07T06:21:04+00:00",
+      "previousStatus": "needs-publisher-review",
+      "method": "manual-paper-first-page-title-author-and-affiliation-review"
     },
     "paper-f6e8a16fd51db3": {
       "status": "verified-paper-frontmatter",
@@ -3326,15 +4240,24 @@
       "url": "https://arxiv.org/html/2403.19646"
     },
     "paper-fb338ca0d5e76f": {
-      "status": "needs-publisher-review"
+      "status": "verified-paper-frontmatter",
+      "url": "https://ijcai.org/proceedings/2024/806",
+      "checkedAt": "2026-12-07T06:21:04+00:00",
+      "previousStatus": "needs-publisher-review",
+      "method": "reviewed-citation-author-institution-metadata"
     },
     "paper-fc48f6ab066b35": {
-      "status": "needs-publisher-review"
+      "status": "verified-paper-frontmatter",
+      "url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Wu_SkySense-VITA_Towards_Universal_In-context_Segmentation_of_Multi-modal_Remote_Sensing_Imagery_CVPR_2026_paper.pdf",
+      "checkedAt": "2026-12-07T06:21:04+00:00",
+      "previousStatus": "needs-publisher-review",
+      "method": "manual-paper-first-page-title-author-and-affiliation-review"
     }
   },
   "updatedAt": "2026-12-07",
   "total": 848,
-  "verified": 644,
-  "pending": 204,
-  "notes": "Paper-time affiliations only; no PDFs or paper bodies retained. Unresolved records are omitted from public affiliation display."
+  "verified": 832,
+  "pending": 16,
+  "notes": "Paper-time affiliations only; no PDFs or paper bodies retained. Unresolved records are omitted from public affiliation display.",
+  "checkedAt": "2026-12-07T06:21:57+00:00"
 }
