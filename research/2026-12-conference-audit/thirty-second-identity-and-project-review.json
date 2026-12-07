@@ -1,0 +1,568 @@
+{
+  "checkedAt": "2026-12-07T01:57:42.514440+00:00",
+  "papers": {
+    "candidate-29d27edb5b24c568": {
+      "title": "Horizon-GS: Unified 3D Gaussian Splatting for Large-Scale Aerial-to-Ground Scenes",
+      "url": "https://openaccess.thecvf.com/content/CVPR2025/html/Jiang_Horizon-GS_Unified_3D_Gaussian_Splatting_for_Large-Scale_Aerial-to-Ground_Scenes_CVPR_2025_paper.html",
+      "venue": "CVPR",
+      "year": 2025,
+      "status": "needs-abstract-review",
+      "existingPaperId": null,
+      "discoveredAt": "2026-12-06T15:35:06+00:00",
+      "discoveries": [
+        {
+          "source": "official-proceedings",
+          "index": "https://openaccess.thecvf.com/CVPR2025?day=all",
+          "cell": "cvpr-2025",
+          "paper": "https://openaccess.thecvf.com/content/CVPR2025/html/Jiang_Horizon-GS_Unified_3D_Gaussian_Splatting_for_Large-Scale_Aerial-to-Ground_Scenes_CVPR_2025_paper.html",
+          "checkedAt": "2026-12-06T15:35:06+00:00",
+          "basis": "title-screen"
+        }
+      ],
+      "keywordGroups": [
+        "earth-observation"
+      ],
+      "possibleExistingMatches": [],
+      "candidate": "candidate-29d27edb5b24c568",
+      "officialTitle": "Horizon-GS: Unified 3D Gaussian Splatting for Large-Scale Aerial-to-Ground Scenes",
+      "officialAuthors": [
+        "Jiang, Lihan",
+        "Ren, Kerui",
+        "Yu, Mulin",
+        "Xu, Linning",
+        "Dong, Junting",
+        "Lu, Tao",
+        "Zhao, Feng",
+        "Lin, Dahua",
+        "Dai, Bo"
+      ],
+      "officialUrl": "https://openaccess.thecvf.com/content/CVPR2025/html/Jiang_Horizon-GS_Unified_3D_Gaussian_Splatting_for_Large-Scale_Aerial-to-Ground_Scenes_CVPR_2025_paper.html",
+      "officialPublished": "2025",
+      "officialProceedingsCheck": {
+        "url": "https://openaccess.thecvf.com/content/CVPR2025/html/Jiang_Horizon-GS_Unified_3D_Gaussian_Splatting_for_Large-Scale_Aerial-to-Ground_Scenes_CVPR_2025_paper.html",
+        "checkedAt": "2026-12-07T01:42:01.818606+00:00",
+        "sha256": "13ef527fc0ea7ed9a8ef0c9da8e8e9b3bfa6fe4c2b1ae4b679bd81c34d5703d1",
+        "authors": [
+          "Jiang, Lihan",
+          "Ren, Kerui",
+          "Yu, Mulin",
+          "Xu, Linning",
+          "Dong, Junting",
+          "Lu, Tao",
+          "Zhao, Feng",
+          "Lin, Dahua",
+          "Dai, Bo"
+        ]
+      },
+      "arxivMetadata": {
+        "id": "https://arxiv.org/abs/2412.01745v1",
+        "title": "Horizon-GS: Unified 3D Gaussian Splatting for Large-Scale Aerial-to-Ground Scenes",
+        "authors": [
+          "Lihan Jiang",
+          "Kerui Ren",
+          "Mulin Yu",
+          "Linning Xu",
+          "Junting Dong",
+          "Tao Lu",
+          "Feng Zhao",
+          "Dahua Lin",
+          "Bo Dai"
+        ],
+        "published": "2024-12-02",
+        "abstract": "Seamless integration of both aerial and street view images remains a significant challenge in neural scene reconstruction and rendering. Existing methods predominantly focus on single domain, limiting their applications in immersive environments, which demand extensive free view exploration with large view changes both horizontally and vertically. We introduce Horizon-GS, a novel approach built upon Gaussian Splatting techniques, tackles the unified reconstruction and rendering for aerial and street views. Our method addresses the key challenges of combining these perspectives with a new training strategy, overcoming viewpoint discrepancies to generate high-fidelity scenes. We also curate a high-quality aerial-to-ground views dataset encompassing both synthetic and real-world scene to advance further research. Experiments across diverse urban scene datasets confirm the effectiveness of our method.",
+        "doi": "",
+        "dateProvenance": "arXiv citation_date day resolution"
+      },
+      "arxivLandingCheck": {
+        "url": "https://arxiv.org/abs/2412.01745",
+        "checkedAt": "2026-12-07T01:42:03.537559+00:00",
+        "title": "Horizon-GS: Unified 3D Gaussian Splatting for Large-Scale Aerial-to-Ground Scenes",
+        "authors": [
+          "Lihan Jiang",
+          "Kerui Ren",
+          "Mulin Yu",
+          "Linning Xu",
+          "Junting Dong",
+          "Tao Lu",
+          "Feng Zhao",
+          "Dahua Lin",
+          "Bo Dai"
+        ],
+        "withdrawn": false,
+        "sha256": "6050e3c0554429c06afe071e08cc443348e080d900d4d39f636ada0bb2e35bbd",
+        "htmlLinks": [
+          "https://arxiv.org/html/2412.01745v1"
+        ]
+      },
+      "existingMatches": [],
+      "primaryHtmlProjectEvidence": {
+        "url": "https://arxiv.org/html/2412.01745v1",
+        "status": 200,
+        "sha256": "d3af0be7134ed5b1d9a25d9a35be7a4be8f868c45c2f21dd3970476205138374",
+        "links": [
+          {
+            "url": "https://city-super.github.io/horizon-gs/",
+            "text": "https://city-super.github.io/horizon-gs/"
+          }
+        ]
+      },
+      "projectLinkChecks": [
+        {
+          "url": "https://city-super.github.io/horizon-gs/",
+          "status": 200,
+          "source": "Direct project/code link in identity-verified primary HTML; project page name matched",
+          "pageTitle": "Horizon-GS: Unified 3D Gaussian Splatting for Large-Scale Aerial-to-Ground Scenes"
+        }
+      ]
+    },
+    "candidate-68431b1bb57c7b33": {
+      "title": "MeshVPR: Citywide Visual Place Recognition Using 3D Meshes",
+      "url": "https://www.ecva.net/papers/eccv_2024/papers_ECCV/html/9464_ECCV_2024_paper.php",
+      "track": "Main conference",
+      "venue": "ECCV",
+      "year": 2024,
+      "status": "needs-abstract-review",
+      "existingPaperId": null,
+      "discoveredAt": "2026-12-06T16:02:21+00:00",
+      "discoveries": [
+        {
+          "source": "official-proceedings",
+          "index": "https://www.ecva.net/papers.php",
+          "cell": "eccv-2024",
+          "paper": "https://www.ecva.net/papers/eccv_2024/papers_ECCV/html/9464_ECCV_2024_paper.php",
+          "checkedAt": "2026-12-06T16:02:21+00:00",
+          "basis": "title-screen"
+        },
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-77f02af0b8859052",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2510.26795v1#bib.bib73",
+          "checkedAt": "2026-12-06T22:17:39+00:00",
+          "edge": "pair-1788d75591230107e03eaed4",
+          "basis": "Explicit bibliography title; not a related-paper recommendation."
+        },
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-f9df55f1a1114d37",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2504.13157v1#bib.bib4",
+          "checkedAt": "2026-12-07T01:38:08+00:00",
+          "edge": "pair-38e2121b97998622424d3d0f",
+          "basis": "Actual bibliography entry; not a related recommendation."
+        }
+      ],
+      "keywordGroups": [
+        "geographic-reasoning"
+      ],
+      "possibleExistingMatches": [],
+      "candidate": "candidate-68431b1bb57c7b33",
+      "officialTitle": "MeshVPR: Citywide Visual Place Recognition Using 3D Meshes",
+      "officialAuthors": [
+        "Gabriele Berton",
+        "Lorenz Junglas",
+        "Riccardo Zaccone",
+        "Thomas Pollok",
+        "Barbara Caputo",
+        "Carlo Masone"
+      ],
+      "officialUrl": "https://www.ecva.net/papers/eccv_2024/papers_ECCV/html/9464_ECCV_2024_paper.php",
+      "officialPublished": "2024",
+      "officialProceedingsCheck": {
+        "url": "https://www.ecva.net/papers/eccv_2024/papers_ECCV/html/9464_ECCV_2024_paper.php",
+        "checkedAt": "2026-12-07T01:42:05.623297+00:00",
+        "sha256": "71194f5b5a91eec659010a2bc505e8b8b5a74f19533f3d939ef5be8a4325a030",
+        "authors": [
+          "Gabriele Berton*",
+          "Lorenz Junglas",
+          "Riccardo Zaccone",
+          "Thomas Pollok",
+          "Barbara Caputo",
+          "Carlo Masone ;"
+        ]
+      },
+      "arxivMetadata": {
+        "id": "https://arxiv.org/abs/2406.02776v2",
+        "title": "MeshVPR: Citywide Visual Place Recognition Using 3D Meshes",
+        "authors": [
+          "Gabriele Berton",
+          "Lorenz Junglas",
+          "Riccardo Zaccone",
+          "Thomas Pollok",
+          "Barbara Caputo",
+          "Carlo Masone"
+        ],
+        "published": "2024-06-04",
+        "abstract": "Mesh-based scene representation offers a promising direction for simplifying large-scale hierarchical visual localization pipelines, combining a visual place recognition step based on global features (retrieval) and a visual localization step based on local features. While existing work demonstrates the viability of meshes for visual localization, the impact of using synthetic databases rendered from them in visual place recognition remains largely unexplored. In this work we investigate using dense 3D textured meshes for large-scale Visual Place Recognition (VPR). We identify a significant performance drop when using synthetic mesh-based image databases compared to real-world images for retrieval. To address this, we propose MeshVPR, a novel VPR pipeline that utilizes a lightweight features alignment framework to bridge the gap between real-world and synthetic domains. MeshVPR leverages pre-trained VPR models and is efficient and scalable for city-wide deployments. We introduce novel datasets with freely available 3D meshes and manually collected queries from Berlin, Paris, and Melbourne. Extensive evaluations demonstrate that MeshVPR achieves competitive performance with standard VPR pipelines, paving the way for mesh-based localization systems. Data, code, and interactive visualizations are available at this https URL",
+        "doi": "",
+        "dateProvenance": "arXiv citation_date day resolution"
+      },
+      "arxivLandingCheck": {
+        "url": "https://arxiv.org/abs/2406.02776",
+        "checkedAt": "2026-12-07T01:42:06.245260+00:00",
+        "title": "MeshVPR: Citywide Visual Place Recognition Using 3D Meshes",
+        "authors": [
+          "Gabriele Berton",
+          "Lorenz Junglas",
+          "Riccardo Zaccone",
+          "Thomas Pollok",
+          "Barbara Caputo",
+          "Carlo Masone"
+        ],
+        "withdrawn": false,
+        "sha256": "69c233017272fa345fef1f99c5423765e508cf7f4bd5f7a1b916c642eb9200d6",
+        "htmlLinks": [
+          "https://arxiv.org/html/2406.02776v2"
+        ]
+      },
+      "existingMatches": [],
+      "authorIdentityReview": {
+        "decision": "publisher-annotation-normalization",
+        "rawConferenceAuthors": [
+          "Gabriele Berton*",
+          "Lorenz Junglas",
+          "Riccardo Zaccone",
+          "Thomas Pollok",
+          "Barbara Caputo",
+          "Carlo Masone ;"
+        ],
+        "normalizedConferenceAuthors": [
+          "Gabriele Berton",
+          "Lorenz Junglas",
+          "Riccardo Zaccone",
+          "Thomas Pollok",
+          "Barbara Caputo",
+          "Carlo Masone"
+        ],
+        "arxivAuthors": [
+          "Gabriele Berton",
+          "Lorenz Junglas",
+          "Riccardo Zaccone",
+          "Thomas Pollok",
+          "Barbara Caputo",
+          "Carlo Masone"
+        ],
+        "note": "Removed literal equal-contribution star and trailing HTML-list semicolon; retained order and spelling."
+      },
+      "primaryHtmlProjectEvidence": {
+        "url": "https://arxiv.org/html/2406.02776v2",
+        "status": 200,
+        "sha256": "5c6b24f67ab0ab8a7c084fc84c3dc2877c846858e8e0e6acdf866215c1d7710c",
+        "links": [
+          {
+            "url": "https://meshvpr.github.io/",
+            "text": "https://meshvpr.github.io/"
+          }
+        ]
+      },
+      "projectLinkChecks": [
+        {
+          "url": "https://meshvpr.github.io/",
+          "status": 200,
+          "source": "Direct project/code link in identity-verified primary HTML; project page name matched",
+          "pageTitle": "MeshVPR"
+        }
+      ]
+    },
+    "candidate-168b5b980d133253": {
+      "title": "SNAP: Self-Supervised Neural Maps for Visual Positioning and Semantic Understanding",
+      "url": "https://proceedings.neurips.cc/paper_files/paper/2023/hash/182c433412b33c14e32a7c4fc2c3e290-Abstract-Conference.html",
+      "track": "Main conference",
+      "venue": "NeurIPS",
+      "year": 2023,
+      "status": "needs-abstract-review",
+      "existingPaperId": null,
+      "discoveredAt": "2026-12-06T15:38:49+00:00",
+      "discoveries": [
+        {
+          "source": "official-proceedings",
+          "index": "https://proceedings.neurips.cc/paper_files/paper/2023",
+          "cell": "neurips-2023",
+          "paper": "https://proceedings.neurips.cc/paper_files/paper/2023/hash/182c433412b33c14e32a7c4fc2c3e290-Abstract-Conference.html",
+          "checkedAt": "2026-12-06T15:38:49+00:00",
+          "basis": "title-screen"
+        },
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-2dbb8b6fb02b5c75",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2410.12269v1#bib.bib56",
+          "checkedAt": "2026-12-06T20:41:49+00:00",
+          "edge": "pair-8905e8cce6003ad9331639ea",
+          "basis": "Explicit bibliography title; not a related-paper recommendation."
+        },
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-6ab21c62ea75b22b",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2503.16825v2#bib.bib28",
+          "checkedAt": "2026-12-06T21:21:31+00:00",
+          "edge": "pair-9bf8655cc23d03b6cc30729b",
+          "basis": "Explicit bibliography title; not a related-paper recommendation."
+        },
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-77f02af0b8859052",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2510.26795v1#bib.bib9",
+          "checkedAt": "2026-12-06T22:17:39+00:00",
+          "edge": "pair-58e6595168155183a1acf276",
+          "basis": "Explicit bibliography title; not a related-paper recommendation."
+        },
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-f9df55f1a1114d37",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2504.13157v1#bib.bib49",
+          "checkedAt": "2026-12-07T01:38:08+00:00",
+          "edge": "pair-facaa60c6caebaadf1869169",
+          "basis": "Actual bibliography entry; not a related recommendation."
+        }
+      ],
+      "keywordGroups": [
+        "maps-and-cities"
+      ],
+      "possibleExistingMatches": [],
+      "candidate": "candidate-168b5b980d133253",
+      "officialTitle": "SNAP: Self-Supervised Neural Maps for Visual Positioning and Semantic Understanding",
+      "officialAuthors": [
+        "Sarlin, Paul-Edouard",
+        "Trulls, Eduard",
+        "Pollefeys, Marc",
+        "Hosang, Jan",
+        "Lynen, Simon"
+      ],
+      "officialUrl": "https://proceedings.neurips.cc/paper_files/paper/2023/hash/182c433412b33c14e32a7c4fc2c3e290-Abstract-Conference.html",
+      "officialPublished": "2023",
+      "officialProceedingsCheck": {
+        "url": "https://proceedings.neurips.cc/paper_files/paper/2023/hash/182c433412b33c14e32a7c4fc2c3e290-Abstract-Conference.html",
+        "checkedAt": "2026-12-07T01:42:07.947989+00:00",
+        "sha256": "1279443376351681d195eebd31b93c3bcfc10a5fab5ecb77d9fc0934cc381a0f",
+        "authors": [
+          "Sarlin, Paul-Edouard",
+          "Trulls, Eduard",
+          "Pollefeys, Marc",
+          "Hosang, Jan",
+          "Lynen, Simon"
+        ]
+      },
+      "arxivMetadata": {
+        "id": "https://arxiv.org/abs/2306.05407v2",
+        "title": "SNAP: Self-Supervised Neural Maps for Visual Positioning and Semantic Understanding",
+        "authors": [
+          "Paul-Edouard Sarlin",
+          "Eduard Trulls",
+          "Marc Pollefeys",
+          "Jan Hosang",
+          "Simon Lynen"
+        ],
+        "published": "2023-06-08",
+        "abstract": "Semantic 2D maps are commonly used by humans and machines for navigation purposes, whether it's walking or driving. However, these maps have limitations: they lack detail, often contain inaccuracies, and are difficult to create and maintain, especially in an automated fashion. Can we use raw imagery to automatically create better maps that can be easily interpreted by both humans and machines? We introduce SNAP, a deep network that learns rich neural 2D maps from ground-level and overhead images. We train our model to align neural maps estimated from different inputs, supervised only with camera poses over tens of millions of StreetView images. SNAP can resolve the location of challenging image queries beyond the reach of traditional methods, outperforming the state of the art in localization by a large margin. Moreover, our neural maps encode not only geometry and appearance but also high-level semantics, discovered without explicit supervision. This enables effective pre-training for data-efficient semantic scene understanding, with the potential to unlock cost-efficient creation of more detailed maps.",
+        "doi": "",
+        "dateProvenance": "arXiv citation_date day resolution"
+      },
+      "arxivLandingCheck": {
+        "url": "https://arxiv.org/abs/2306.05407",
+        "checkedAt": "2026-12-07T01:42:08.580704+00:00",
+        "title": "SNAP: Self-Supervised Neural Maps for Visual Positioning and Semantic Understanding",
+        "authors": [
+          "Paul-Edouard Sarlin",
+          "Eduard Trulls",
+          "Marc Pollefeys",
+          "Jan Hosang",
+          "Simon Lynen"
+        ],
+        "withdrawn": false,
+        "sha256": "8f32eedb7bb43e01c025da16da8719d28b97902789611e1642dd85ea46c47625",
+        "htmlLinks": [
+          "https://arxiv.org/html/2306.05407v2"
+        ]
+      },
+      "existingMatches": [],
+      "primaryHtmlProjectEvidence": {
+        "url": "https://arxiv.org/html/2306.05407v2",
+        "status": 200,
+        "sha256": "02eddd08954ffb040b26c4c7895af94f37b29841e547f7bebc9cc5e65f682861",
+        "links": [
+          {
+            "url": "https://psarlin.com/",
+            "text": "psarlin.com"
+          },
+          {
+            "url": "https://github.com/google-research/snap",
+            "text": "github.com/google-research/snap"
+          },
+          {
+            "url": "https://s2geometry.io",
+            "text": "https://s2geometry.io"
+          },
+          {
+            "url": "https://mlco2.github.io/impact#compute",
+            "text": "ML Impact calculator"
+          }
+        ]
+      },
+      "projectLinkChecks": [
+        {
+          "url": "https://github.com/google-research/snap",
+          "status": 200,
+          "source": "Direct project/code link in identity-verified primary HTML; project page name matched",
+          "pageTitle": "GitHub - google-research/snap: SNAP: Self-supervised Neural Maps for Visual Positioning and Semantic Understanding (NeurIPS 2023) · GitHub"
+        }
+      ]
+    },
+    "candidate-ed87cf1fa7ba77cc": {
+      "title": "Cross-View Splatter: Feed-Forward View Synthesis with Georeferenced Images",
+      "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Turkulainen_Cross-View_Splatter_Feed-Forward_View_Synthesis_with_Georeferenced_Images_CVPR_2026_paper.html",
+      "venue": "CVPR",
+      "year": 2026,
+      "status": "needs-abstract-review",
+      "existingPaperId": null,
+      "discoveredAt": "2026-12-06T16:01:43+00:00",
+      "discoveries": [
+        {
+          "source": "official-proceedings",
+          "index": "https://openaccess.thecvf.com/CVPR2026?day=all",
+          "cell": "cvpr-2026",
+          "paper": "https://openaccess.thecvf.com/content/CVPR2026/html/Turkulainen_Cross-View_Splatter_Feed-Forward_View_Synthesis_with_Georeferenced_Images_CVPR_2026_paper.html",
+          "checkedAt": "2026-12-06T16:01:43+00:00",
+          "basis": "title-screen"
+        }
+      ],
+      "keywordGroups": [
+        "geographic-reasoning"
+      ],
+      "possibleExistingMatches": [],
+      "candidate": "candidate-ed87cf1fa7ba77cc",
+      "officialTitle": "Cross-View Splatter: Feed-Forward View Synthesis with Georeferenced Images",
+      "officialAuthors": [
+        "Turkulainen, Matias",
+        "Krishnan, Akshay",
+        "Aleotti, Filippo",
+        "Sayed, Mohamed",
+        "Garcia-Hernando, Guillermo",
+        "Kannala, Juho",
+        "Solin, Arno",
+        "Brostow, Gabriel",
+        "Turmukhambetov, Daniyar"
+      ],
+      "officialUrl": "https://openaccess.thecvf.com/content/CVPR2026/html/Turkulainen_Cross-View_Splatter_Feed-Forward_View_Synthesis_with_Georeferenced_Images_CVPR_2026_paper.html",
+      "officialPublished": "2026",
+      "officialProceedingsCheck": {
+        "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Turkulainen_Cross-View_Splatter_Feed-Forward_View_Synthesis_with_Georeferenced_Images_CVPR_2026_paper.html",
+        "checkedAt": "2026-12-07T01:42:10.124611+00:00",
+        "sha256": "8e79c43584b5eab344f07141c31376ea8df233722dca5290972edd57113f9e4b",
+        "authors": [
+          "Turkulainen, Matias",
+          "Krishnan, Akshay",
+          "Aleotti, Filippo",
+          "Sayed, Mohamed",
+          "Garcia-Hernando, Guillermo",
+          "Kannala, Juho",
+          "Solin, Arno",
+          "Brostow, Gabriel",
+          "Turmukhambetov, Daniyar"
+        ]
+      },
+      "arxivMetadata": {
+        "id": "https://arxiv.org/abs/2605.19656v1",
+        "title": "Cross-View Splatter: Feed-Forward View Synthesis with Georeferenced Images",
+        "authors": [
+          "Matias Turkulainen",
+          "Akshay Krishnan",
+          "Filippo Aleotti",
+          "Mohamed Sayed",
+          "Guillermo Garcia-Hernando",
+          "Juho Kannala",
+          "Arno Solin",
+          "Gabriel Brostow",
+          "Daniyar Turmukhambetov"
+        ],
+        "published": "2026-05-19",
+        "abstract": "We present Cross-View Splatter, a feed-forward method that predicts pixel-aligned Gaussian splats for outdoor scenes captured at ground level AND by satellite. Faithful reconstructions require good camera coverage, but ground imagery is time-consuming and hard to capture at scale for large outdoor scenes. Fortunately, satellite imagery can provide a global geometric prior that is easy to access via public APIs. Cross-View Splatter fuses orthorectified satellite views with GPS-tagged ground photos to predict Gaussian splats in a unified 3D coordinate frame. By aligning ground and bird's-eye feature representations, our model improves scene coverage and novel-view synthesis, compared to ground imagery alone. We train on curated georeferenced datasets and paired satellite-terrain data, mined from open mapping services. We evaluate our method on a new benchmark for novel-view synthesis with georeferenced imagery allowing comparison to prior state-of-the-art methods. Our code and data preparation will be available at this https URL .",
+        "doi": "",
+        "dateProvenance": "arXiv citation_date day resolution"
+      },
+      "arxivLandingCheck": {
+        "url": "https://arxiv.org/abs/2605.19656",
+        "checkedAt": "2026-12-07T01:42:10.697064+00:00",
+        "title": "Cross-View Splatter: Feed-Forward View Synthesis with Georeferenced Images",
+        "authors": [
+          "Matias Turkulainen",
+          "Akshay Krishnan",
+          "Filippo Aleotti",
+          "Mohamed Sayed",
+          "Guillermo Garcia-Hernando",
+          "Juho Kannala",
+          "Arno Solin",
+          "Gabriel Brostow",
+          "Daniyar Turmukhambetov"
+        ],
+        "withdrawn": false,
+        "sha256": "21f8b83bfef43dae33ffacfe0a466f101c6a9e37b7a7859da27376b1ce0c4926",
+        "htmlLinks": [
+          "https://arxiv.org/html/2605.19656v1"
+        ]
+      },
+      "existingMatches": [],
+      "primaryHtmlProjectEvidence": {
+        "url": "https://arxiv.org/html/2605.19656v1",
+        "status": 200,
+        "sha256": "feae4c8d811068e9e4a28e48c60bcd1630244af03c578833ba995f96210d04f4",
+        "links": [
+          {
+            "url": "https://nianticspatial.github.io/cross-view-splatter/",
+            "text": "https://nianticspatial.github.io/cross-view-splatter/"
+          },
+          {
+            "url": "https://github.com/InternRobotics/AnySplat",
+            "text": "https://github.com/InternRobotics/AnySplat"
+          },
+          {
+            "url": "https://github.com/InternRobotics/AnySplat/issues/9",
+            "text": "https://github.com/InternRobotics/AnySplat/issues/9"
+          },
+          {
+            "url": "https://github.com/arthurhero/Long-LRM?tab=readme-ov-file#long-lrm-evaluation-results",
+            "text": "https://github.com/arthurhero/Long-LRM?tab=readme-ov-file#long-lrm-evaluation-results"
+          },
+          {
+            "url": "https://github.com/ant-research/FLARE/blob/main/assets/DL3DV.json",
+            "text": "https://github.com/ant-research/FLARE/blob/main/assets/DL3DV.json"
+          },
+          {
+            "url": "https://cvpr.thecvf.com/Conferences/2025/ReviewerGuidelines",
+            "text": "https://cvpr.thecvf.com/Conferences/2025/ReviewerGuidelines"
+          },
+          {
+            "url": "https://sai-bi.github.io/project/gs-lrm/",
+            "text": "https://sai-bi.github.io/project/gs-lrm/"
+          },
+          {
+            "url": "https://szymanowiczs.github.io/bolt3d",
+            "text": "https://szymanowiczs.github.io/bolt3d"
+          },
+          {
+            "url": "https://qianmingduowan.github.io/sat2density-pp/",
+            "text": "https://qianmingduowan.github.io/sat2density-pp/"
+          }
+        ]
+      },
+      "projectLinkChecks": [
+        {
+          "url": "https://nianticspatial.github.io/cross-view-splatter/",
+          "status": 200,
+          "source": "Direct project/code link in identity-verified primary HTML; project page name matched",
+          "pageTitle": "Cross-View Splatter: Feed-Forward View Synthesis with Georeferenced Images"
+        }
+      ]
+    }
+  },
+  "scope": "Official main conference identity, arXiv ordered-author matching, project-link checks and full alphaXiv bilingual source bodies. No PDFs downloaded."
+}

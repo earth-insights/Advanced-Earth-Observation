@@ -165,7 +165,49 @@
     "oldMetadataExact": true,
     "oldTrackedGuideDiffs": 0,
     "citationGraphOldRecordsPreserved": true,
-    "browserQa": "pending deployed bilingual body and image verification"
+    "browserQa": {
+      "checkedAt": "2026-12-07T01:57:18.576718+00:00",
+      "publicBothLanguagesVerifiedFor": [
+        "arxiv-2403.02746",
+        "arxiv-2504.13157",
+        "arxiv-2306.02564",
+        "arxiv-2602.22613",
+        "arxiv-2602.19863"
+      ],
+      "languageControlsWorking": true,
+      "viewport": 1280,
+      "scrollWidth": 1265,
+      "screenshotsInspected": true,
+      "observedImageWidths": {
+        "arxiv-2403.02746": [
+          3093,
+          2503,
+          3339
+        ],
+        "arxiv-2504.13157": [
+          830,
+          1553,
+          4372,
+          1140,
+          3745
+        ],
+        "arxiv-2306.02564": [
+          1620,
+          1325
+        ],
+        "arxiv-2602.22613": [
+          1603,
+          3429,
+          1625
+        ],
+        "arxiv-2602.19863": [
+          380,
+          1209,
+          1545
+        ]
+      },
+      "lazyImagesTriggeredWithNormalPageDown": true
+    }
   },
   "identityAndProjectsAudit": "thirty-first-identity-and-project-review.json",
   "deploymentRecovery": [
@@ -185,5 +227,35 @@
       "cause": "Rerunning the combined build/deploy job created a second github-pages artifact; deploy-pages rejected ambiguous artifact metadata. Original attempt failed transiently after creating the Pages deployment.",
       "repair": "Name both upload and deployment artifacts by run_id and run_attempt; publish a fresh commit. No artifact deletion or permissions change."
     }
-  ]
+  ],
+  "publicationVerification": {
+    "checkedAt": "2026-12-07T01:55:23.068008+00:00",
+    "sha": "15f5076189faee930e80f1628d206cf1a8b5f450",
+    "papers": 777,
+    "alphaXivGuides": 714,
+    "newGuidesVerified": 5,
+    "publicCatalogMatchesLocal": true,
+    "responseCacheFiles": 0,
+    "exactShaVerified": true,
+    "pagesRun": 47731941161,
+    "pagesConclusion": "success"
+  },
+  "temporaryResponseCleanup": {
+    "checkedAt": "2026-12-07T01:57:18.473509+00:00",
+    "files": 2,
+    "bytes": 79357,
+    "deletedExactFiles": [
+      {
+        "path": "C:\\Users\\liky1\\Documents\\Codex\\2026-12-06\\new-chat\\work\\conference-expansion-staging\\references31.log",
+        "bytes": 53239,
+        "sha256": "cbeb2645b37e5434aef028a0ed2c68dc85513fe489d8c9e6571214d0f1c9a5c6"
+      },
+      {
+        "path": "C:\\Users\\liky1\\Documents\\Codex\\2026-12-06\\new-chat\\work\\conference-expansion-staging\\references32.log",
+        "bytes": 26118,
+        "sha256": "91ad9c0b5056324f387fae23eb36fd69aeea5c659fb1bf062e6a8e2d5049f423"
+      }
+    ],
+    "retained": "Compact source checks, reference records and production guide assets. No PDFs downloaded."
+  }
 }

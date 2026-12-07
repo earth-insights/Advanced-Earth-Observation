@@ -6,6 +6,7 @@
 - TransGeo: Transformer Is All You Need for Cross-View Image Geo-Localization. CVPR'2022. [[Paper](https://www.alphaxiv.org/abs/2204.00097) | [Code](https://github.com/Jeff-Zilence/TransGeo2022)]
 - SliceMatch: Geometry-Guided Aggregation for Cross-View Pose Estimation. CVPR'2023. [[Paper](https://www.alphaxiv.org/abs/2211.14651)]
 - Sample4Geo: Hard Negative Sampling For Cross-View Geo-Localisation. ICCV'2023. [[Paper](https://www.alphaxiv.org/abs/2303.11851)]
+- SNAP: Self-Supervised Neural Maps for Visual Positioning and Semantic Understanding. NeurIPS'2023. [[Paper](https://www.alphaxiv.org/abs/2306.05407) | [Code](https://github.com/google-research/snap)]
 - Close, But Not There: Boosting Geographic Distance Sensitivity in Visual Place Recognition. ECCV'2024. [[Paper](https://www.alphaxiv.org/abs/2407.02422)]
 - LoD-Loc: Aerial Visual Localization using LoD 3D Map with Neural Wireframe Alignment. NeurIPS'2024. [[Paper](https://www.alphaxiv.org/abs/2410.12269)]
 - Where am I? Cross-View Geo-localization with Natural Language Descriptions. ICCV'2025. [[Paper](https://www.alphaxiv.org/abs/2412.17007) | [Code](https://yejy53.github.io/CVG-Text/)]
@@ -62,3 +63,7 @@
 ## Geolocation Reasoning and Evidence
 
 - GeoRC: A Benchmark for Geolocation Reasoning Chains. ACL'2026. [[Paper](https://www.alphaxiv.org/abs/2601.21278) | [Code](https://github.com/talrejamohit03/GeoRC)]
+
+## Synthetic-to-Real Place Recognition
+
+- MeshVPR: Citywide Visual Place Recognition Using 3D Meshes. ECCV'2024. [[Paper](https://www.alphaxiv.org/abs/2406.02776) | [Project](https://meshvpr.github.io/)]

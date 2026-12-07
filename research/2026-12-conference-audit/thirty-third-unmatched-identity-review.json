@@ -1,0 +1,189 @@
+{
+  "checkedAt": "2026-12-07T01:52:19+00:00",
+  "papers": {
+    "candidate-f1da4f8478cacd26": {
+      "title": "The Auto Arborist Dataset: A Large-Scale Benchmark for Multiview Urban Forest Monitoring Under Domain Shift",
+      "url": "https://openaccess.thecvf.com/content/CVPR2022/html/Beery_The_Auto_Arborist_Dataset_A_Large-Scale_Benchmark_for_Multiview_Urban_CVPR_2022_paper.html",
+      "venue": "CVPR",
+      "year": 2022,
+      "status": "needs-abstract-review",
+      "existingPaperId": null,
+      "discoveredAt": "2026-12-06T15:34:21+00:00",
+      "discoveries": [
+        {
+          "source": "official-proceedings",
+          "index": "https://openaccess.thecvf.com/CVPR2022?day=all",
+          "cell": "cvpr-2022",
+          "paper": "https://openaccess.thecvf.com/content/CVPR2022/html/Beery_The_Auto_Arborist_Dataset_A_Large-Scale_Benchmark_for_Multiview_Urban_CVPR_2022_paper.html",
+          "checkedAt": "2026-12-06T15:34:21+00:00",
+          "basis": "title-screen"
+        }
+      ],
+      "keywordGroups": [
+        "maps-and-cities"
+      ],
+      "possibleExistingMatches": [],
+      "candidate": "candidate-f1da4f8478cacd26",
+      "officialTitle": "The Auto Arborist Dataset: A Large-Scale Benchmark for Multiview Urban Forest Monitoring Under Domain Shift",
+      "officialAuthors": [
+        "Beery, Sara",
+        "Wu, Guanhang",
+        "Edwards, Trevor",
+        "Pavetic, Filip",
+        "Majewski, Bo",
+        "Mukherjee, Shreyasee",
+        "Chan, Stanley",
+        "Morgan, John",
+        "Rathod, Vivek",
+        "Huang, Jonathan"
+      ],
+      "officialAbstract": "Generalization to novel domains is a fundamental challenge for computer vision. Near-perfect accuracy on benchmarks is common, but these models do not work as expected when deployed outside of the training distribution. To build computer vision systems that truly solve real-world problems at global scale, we need benchmarks that fully capture real-world complexity, including geographic domain shift, long-tailed distributions, and data noise. We propose urban forest monitoring as an ideal testbed for studying and improving upon these computer vision challenges, while simultaneously working towards filling a crucial environmental and societal need. Urban forests provide significant benefits to urban societies (e.g., cleaner air and water, carbon sequestration, and energy savings among others). However, planning and maintaining these forests is expensive. One particularly costly aspect of urban forest management is monitoring the existing trees in a city: e.g., tracking tree locations, species, and health. Monitoring efforts are currently based on tree censuses built by human experts, costing cities millions of dollars per census and thus collected infrequently. Previous investigations into automating urban forest monitoring focused on small datasets from single cities, covering only common categories. To address these shortcomings, we introduce a new large-scale dataset that joins public tree censuses from 23 cities with a large collection of street level and aerial imagery. Our Auto Arborist dataset contains over 2.5M trees and 344 genera and is >2 orders of magnitude larger than the closest dataset in the literature. We introduce baseline results on our dataset across modalities as well as metrics for the detailed analysis of generalization with respect to geographic distribution shifts, vital for such a system to be deployed at-scale.",
+      "links": [
+        {
+          "text": "pdf",
+          "url": "https://openaccess.thecvf.com/content/CVPR2022/papers/Beery_The_Auto_Arborist_Dataset_A_Large-Scale_Benchmark_for_Multiview_Urban_CVPR_2022_paper.pdf"
+        },
+        {
+          "text": "supp",
+          "url": "https://openaccess.thecvf.com/content/CVPR2022/supplemental/Beery_The_Auto_Arborist_CVPR_2022_supplemental.pdf"
+        }
+      ],
+      "checkedAt": "2026-12-07T01:29:08.614069+00:00",
+      "httpStatus": 200,
+      "responseSha256": "07c94591056f3c7497eb8c6de21eb832521673a9a72bfa83cfbc7e645e7f4dfc",
+      "arxivIds": [],
+      "officialUrl": "https://openaccess.thecvf.com/content/CVPR2022/html/Beery_The_Auto_Arborist_Dataset_A_Large-Scale_Benchmark_for_Multiview_Urban_CVPR_2022_paper.html",
+      "projectIdentityCheck": {
+        "url": "https://google.github.io/auto-arborist/",
+        "status": 200,
+        "sha256": "3afa1bc4cff15801f21d4a70e9c7fd124aa2ebabb46172bb281fc83c99433c71",
+        "checkedAt": "2026-12-07T01:52:16+00:00",
+        "pageTitle": "The Auto Arborist Dataset",
+        "paperLinks": [
+          {
+            "text": "Paper",
+            "url": "https://openaccess.thecvf.com/content/CVPR2022/html/Beery_The_Auto_Arborist_Dataset_A_Large-Scale_Benchmark_for_Multiview_Urban_CVPR_2022_paper.html"
+          },
+          {
+            "text": "CVPR 2022 publication",
+            "url": "https://openaccess.thecvf.com/content/CVPR2022/html/Beery_The_Auto_Arborist_Dataset_A_Large-Scale_Benchmark_for_Multiview_Urban_CVPR_2022_paper.html"
+          }
+        ]
+      },
+      "alphaXivIdentityCheck": {
+        "method": "Normal signed-in alphaXiv exact-title search UI",
+        "checkedAt": "2026-12-07T01:52:16+00:00",
+        "url": "https://www.alphaxiv.org/?query=The%20Auto%20Arborist%20Dataset%3A%20A%20Large-Scale%20Benchmark%20for%20Multiview%20Urban%20Forest%20Monitoring%20Under%20Domain%20Shift",
+        "exactMatchingPaperFound": false,
+        "resultTitles": [
+          "StreetTree: A Large-Scale Global Benchmark for Fine-Grained Tree Species Classification",
+          "M2fNet: Multi-modal Forest Monitoring Network on Large-scale Virtual Dataset",
+          "Shifts: A Dataset of Real Distributional Shift Across Multiple Large-Scale Tasks",
+          "TUM2TWIN: Introducing the Large-Scale Multimodal Urban Digital Twin Benchmark Dataset",
+          "ForestPersons: A Large-Scale Dataset for Under-Canopy Missing Person Detection",
+          "Urban-ImageNet: A Large-Scale Multi-Modal Dataset and Evaluation Framework for Urban Space Perception",
+          "A Cross-Domain Benchmark for Active Learning",
+          "BugNIST -- a Large Volumetric Dataset for Object Detection under Domain Shift",
+          "Dual-Margin Embedding for Fine-Grained Long-Tailed Plant Taxonomy",
+          "Clustered random forests with correlated data for optimal estimation and inference under potential covariate shift"
+        ],
+        "scope": "Observed first ten paper search results; assistant prose and related results are not treated as identity proof. Cross-checked Google exact-title/arXiv search plus official author project links."
+      },
+      "downloadedPdf": false,
+      "nextAction": "Verify remaining arXiv identity when API cooldown permits; then read only the official main paper and produce a full bilingual independent guide if still unmatched.",
+      "datasetAvailabilityCheck": {
+        "url": "https://google.github.io/auto-arborist/",
+        "checkedAt": "2026-12-07T01:52:16+00:00",
+        "status": "retired",
+        "date": "2025-05-27",
+        "note": "Official project says dataset turned down due to maintenance constraints and can no longer be offered; preserve this availability caveat in any guide."
+      }
+    },
+    "candidate-819b298276829e9c": {
+      "title": "Multi-Modal Aerial-Ground Cross-View Place Recognition with Neural ODEs",
+      "url": "https://openaccess.thecvf.com/content/CVPR2025/html/Wang_Multi-Modal_Aerial-Ground_Cross-View_Place_Recognition_with_Neural_ODEs_CVPR_2025_paper.html",
+      "venue": "CVPR",
+      "year": 2025,
+      "status": "needs-abstract-review",
+      "existingPaperId": null,
+      "discoveredAt": "2026-12-06T15:35:06+00:00",
+      "discoveries": [
+        {
+          "source": "official-proceedings",
+          "index": "https://openaccess.thecvf.com/CVPR2025?day=all",
+          "cell": "cvpr-2025",
+          "paper": "https://openaccess.thecvf.com/content/CVPR2025/html/Wang_Multi-Modal_Aerial-Ground_Cross-View_Place_Recognition_with_Neural_ODEs_CVPR_2025_paper.html",
+          "checkedAt": "2026-12-06T15:35:06+00:00",
+          "basis": "title-screen"
+        }
+      ],
+      "keywordGroups": [
+        "earth-observation",
+        "geographic-reasoning"
+      ],
+      "possibleExistingMatches": [],
+      "candidate": "candidate-819b298276829e9c",
+      "officialTitle": "Multi-Modal Aerial-Ground Cross-View Place Recognition with Neural ODEs",
+      "officialAuthors": [
+        "Wang, Sijie",
+        "She, Rui",
+        "Kang, Qiyu",
+        "Li, Siqi",
+        "Li, Disheng",
+        "Geng, Tianyu",
+        "Yu, Shangshu",
+        "Tay, Wee Peng"
+      ],
+      "officialAbstract": "Place recognition (PR) aims at retrieving the query place from a database and plays a crucial role in various applications, including navigation, autonomous driving, and augmented reality. While previous multi-modal PR works have mainly focused on the same-view scenario in which ground-view descriptors are matched with a database of ground-view descriptors during inference, the multi-modal cross-view scenario, in which ground-view descriptors are matched with aerial-view descriptors in a database, remains under-explored. We propose AGPlace, a model that effectively integrates information from multi-modal ground sensors (cameras and LiDARs) to achieve accurate aerial-ground PR. AGPlace achieves effective aerial-ground cross-view PR by leveraging a manifold-based neural ordinary differential equation (ODE) framework with a multi-domain alignment loss. It outperforms existing state-of-the-art cross-view PR models on large-scale datasets. As most existing PR models are designed for ground-ground PR, we adapt these baselines into our cross-view pipeline. Experiments demonstrate that this direct adaptation performs worse than our overall model architecture AGPlace. AGPlace represents a significant advancement in multi-modal aerial-ground PR, with promising implications for real-world applications.",
+      "links": [
+        {
+          "text": "pdf",
+          "url": "https://openaccess.thecvf.com/content/CVPR2025/papers/Wang_Multi-Modal_Aerial-Ground_Cross-View_Place_Recognition_with_Neural_ODEs_CVPR_2025_paper.pdf"
+        },
+        {
+          "text": "supp",
+          "url": "https://openaccess.thecvf.com/content/CVPR2025/supplemental/Wang_Multi-Modal_Aerial-Ground_Cross-View_CVPR_2025_supplemental.pdf"
+        }
+      ],
+      "checkedAt": "2026-12-07T01:29:13.797994+00:00",
+      "httpStatus": 200,
+      "responseSha256": "6397162bbb0a0afd2a7d91fe8f97fd03d6d9b695cbe799cd2dfa6ac58813fe3c",
+      "arxivIds": [],
+      "officialUrl": "https://openaccess.thecvf.com/content/CVPR2025/html/Wang_Multi-Modal_Aerial-Ground_Cross-View_Place_Recognition_with_Neural_ODEs_CVPR_2025_paper.html",
+      "projectIdentityCheck": {
+        "url": "https://github.com/sijieaaa/AGPlace",
+        "status": 200,
+        "sha256": "9b1aa5beb93816095dff9be9f2324e3e4cb61a1d92081438b4e8175ddc12f88d",
+        "checkedAt": "2026-12-07T01:52:19+00:00",
+        "pageTitle": "GitHub - sijieaaa/AGPlace: (CVPR 2025) Multi-Modal Aerial-Ground Cross-View Place Recognition with Neural ODEs · GitHub",
+        "paperLinks": [
+          {
+            "text": "[Paper]",
+            "url": "https://openaccess.thecvf.com/content/CVPR2025/papers/Wang_Multi-Modal_Aerial-Ground_Cross-View_Place_Recognition_with_Neural_ODEs_CVPR_2025_paper.pdf"
+          }
+        ]
+      },
+      "alphaXivIdentityCheck": {
+        "method": "Normal signed-in alphaXiv exact-title search UI",
+        "checkedAt": "2026-12-07T01:52:19+00:00",
+        "url": "https://www.alphaxiv.org/?query=Multi-Modal%20Aerial-Ground%20Cross-View%20Place%20Recognition%20with%20Neural%20ODEs",
+        "exactMatchingPaperFound": false,
+        "resultTitles": [
+          "MAG-VLAQ: Multi-modal Aerial-Ground Query Aggregation for Cross-View Place Recognition",
+          "TransLocNet: Cross-Modal Attention for Aerial-Ground Vehicle Localization with Contrastive Learning",
+          "AGL-NET: Aerial-Ground Cross-Modal Global Localization with Varying Scales",
+          "CrossLoc3D: Aerial-Ground Cross-Source 3D Place Recognition",
+          "Aerial-ground LiDAR place recognition with patch-level self-supervised learning and expanded reciprocal re-ranking",
+          "HOTFormerLoc: Hierarchical Octree Transformer for Versatile Lidar Place Recognition Across Ground and Aerial Views",
+          "Neural Ordinary Differential Equations",
+          "GeoUniPR: A Geometry-Consistent Unified Framework for Cross-Modal Place Recognition",
+          "M3GA-Wild: A Large-Scale Dataset and Benchmark for Multi-Modal Multi-session Ground-to-Aerial Place Recognition in Forests",
+          "Range and Bird's Eye View Fused Cross-Modal Visual Place Recognition"
+        ],
+        "scope": "Observed first ten paper search results; assistant prose and related results are not treated as identity proof. Cross-checked Google exact-title/arXiv search plus official author project links."
+      },
+      "downloadedPdf": false,
+      "nextAction": "Verify remaining arXiv identity when API cooldown permits; then read only the official main paper and produce a full bilingual independent guide if still unmatched."
+    }
+  }
+}

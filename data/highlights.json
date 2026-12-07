@@ -1,32 +1,48 @@
 {
   "updatedAt": "2026-12-07",
-  "batch": "conference-backfill-cross-view-geometry-biodiversity-and-spectral-distillation",
+  "batch": "conference-backfill-neural-maps-and-cross-view-scene-modeling",
   "addedPaperIds": [
-    "paper-ebf9fa516eb13a",
-    "paper-222fb4675b57b4",
-    "paper-57eff68c5205c3",
-    "paper-15d29c4a4e2196",
     "arxiv-2403.02746",
     "arxiv-2504.13157",
     "arxiv-2306.02564",
     "arxiv-2602.22613",
-    "arxiv-2602.19863"
+    "arxiv-2602.19863",
+    "arxiv-2412.01745",
+    "arxiv-2406.02776",
+    "arxiv-2306.05407",
+    "arxiv-2605.19656"
   ],
   "papers": [
+    {
+      "id": "arxiv-2412.01745",
+      "label": "Unify aerial and ground reconstruction",
+      "reason": {
+        "en": "Horizon-GS balances aerial and street-view evidence in a shared Gaussian scene.",
+        "zh": "Horizon-GS 平衡航拍与街景证据，重建统一的 Gaussian 场景。"
+      }
+    },
+    {
+      "id": "arxiv-2306.05407",
+      "label": "Learn maps from images and poses",
+      "reason": {
+        "en": "SNAP aligns overhead and ground neural maps for positioning and scene understanding.",
+        "zh": "SNAP 对齐俯视与地面神经地图，用于定位与场景理解。"
+      }
+    },
+    {
+      "id": "arxiv-2605.19656",
+      "label": "Reconstruct with georeferenced views",
+      "reason": {
+        "en": "Cross-View Splatter combines satellite coverage and ground-level detail in feed-forward reconstruction.",
+        "zh": "Cross-View Splatter 在前馈重建中结合卫星覆盖与地面细节。"
+      }
+    },
     {
       "id": "arxiv-2403.02746",
       "label": "Update high-resolution land-cover maps",
       "reason": {
-        "en": "Paraformer combines local–global features with label refinement for historical weak supervision.",
-        "zh": "Paraformer 结合局部与全局特征及标签细化，利用历史弱监督更新高分辨率地表覆盖图。"
-      }
-    },
-    {
-      "id": "arxiv-2504.13157",
-      "label": "Connect aerial and ground geometry",
-      "reason": {
-        "en": "AerialMegaDepth adapts reconstruction models to large viewpoint changes between aerial and ground imagery.",
-        "zh": "AerialMegaDepth 使重建模型适应航拍与地面影像之间的大视角变化。"
+        "en": "Paraformer uses historical weak labels with local–global modeling and label refinement.",
+        "zh": "Paraformer 结合历史弱标签、局部与全局建模及标签细化。"
       }
     },
     {
@@ -43,14 +59,6 @@
       "reason": {
         "en": "SATtxt combines spectral distillation and LLM embedding alignment for satellite understanding.",
         "zh": "SATtxt 结合光谱蒸馏与 LLM embedding 对齐进行卫星影像理解。"
-      }
-    },
-    {
-      "id": "arxiv-2602.19863",
-      "label": "Combine complementary visual teachers",
-      "reason": {
-        "en": "Dual-teacher distillation brings optical and multispectral representations together.",
-        "zh": "Dual-teacher distillation 融合光学与多光谱表征。"
       }
     }
   ]

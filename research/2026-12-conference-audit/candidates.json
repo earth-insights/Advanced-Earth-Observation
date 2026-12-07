@@ -201,7 +201,7 @@
       "url": "https://openaccess.thecvf.com/content/CVPR2022/html/Beery_The_Auto_Arborist_Dataset_A_Large-Scale_Benchmark_for_Multiview_Urban_CVPR_2022_paper.html",
       "venue": "CVPR",
       "year": 2022,
-      "status": "needs-abstract-review",
+      "status": "identity-reviewed-independent-fulltext-pending",
       "existingPaperId": null,
       "discoveredAt": "2026-12-06T15:34:21+00:00",
       "discoveries": [
@@ -217,7 +217,27 @@
       "keywordGroups": [
         "maps-and-cities"
       ],
-      "possibleExistingMatches": []
+      "possibleExistingMatches": [],
+      "identityReview": {
+        "method": "Normal signed-in alphaXiv exact-title search UI",
+        "checkedAt": "2026-12-07T01:52:16+00:00",
+        "url": "https://www.alphaxiv.org/?query=The%20Auto%20Arborist%20Dataset%3A%20A%20Large-Scale%20Benchmark%20for%20Multiview%20Urban%20Forest%20Monitoring%20Under%20Domain%20Shift",
+        "exactMatchingPaperFound": false,
+        "resultTitles": [
+          "StreetTree: A Large-Scale Global Benchmark for Fine-Grained Tree Species Classification",
+          "M2fNet: Multi-modal Forest Monitoring Network on Large-scale Virtual Dataset",
+          "Shifts: A Dataset of Real Distributional Shift Across Multiple Large-Scale Tasks",
+          "TUM2TWIN: Introducing the Large-Scale Multimodal Urban Digital Twin Benchmark Dataset",
+          "ForestPersons: A Large-Scale Dataset for Under-Canopy Missing Person Detection",
+          "Urban-ImageNet: A Large-Scale Multi-Modal Dataset and Evaluation Framework for Urban Space Perception",
+          "A Cross-Domain Benchmark for Active Learning",
+          "BugNIST -- a Large Volumetric Dataset for Object Detection under Domain Shift",
+          "Dual-Margin Embedding for Fine-Grained Long-Tailed Plant Taxonomy",
+          "Clustered random forests with correlated data for optimal estimation and inference under potential covariate shift"
+        ],
+        "scope": "Observed first ten paper search results; assistant prose and related results are not treated as identity proof. Cross-checked Google exact-title/arXiv search plus official author project links."
+      },
+      "nextAction": "Verify remaining arXiv identity when API cooldown permits; then read only the official main paper and produce a full bilingual independent guide if still unmatched."
     },
     "candidate-c3e38ec33c9bbfde": {
       "title": "Incremental Cross-View Mutual Distillation for Self-Supervised Medical CT Synthesis",
@@ -7632,7 +7652,7 @@
       "url": "https://openaccess.thecvf.com/content/CVPR2025/html/Wang_Multi-Modal_Aerial-Ground_Cross-View_Place_Recognition_with_Neural_ODEs_CVPR_2025_paper.html",
       "venue": "CVPR",
       "year": 2025,
-      "status": "needs-abstract-review",
+      "status": "identity-reviewed-independent-fulltext-pending",
       "existingPaperId": null,
       "discoveredAt": "2026-12-06T15:35:06+00:00",
       "discoveries": [
@@ -7649,7 +7669,27 @@
         "earth-observation",
         "geographic-reasoning"
       ],
-      "possibleExistingMatches": []
+      "possibleExistingMatches": [],
+      "identityReview": {
+        "method": "Normal signed-in alphaXiv exact-title search UI",
+        "checkedAt": "2026-12-07T01:52:19+00:00",
+        "url": "https://www.alphaxiv.org/?query=Multi-Modal%20Aerial-Ground%20Cross-View%20Place%20Recognition%20with%20Neural%20ODEs",
+        "exactMatchingPaperFound": false,
+        "resultTitles": [
+          "MAG-VLAQ: Multi-modal Aerial-Ground Query Aggregation for Cross-View Place Recognition",
+          "TransLocNet: Cross-Modal Attention for Aerial-Ground Vehicle Localization with Contrastive Learning",
+          "AGL-NET: Aerial-Ground Cross-Modal Global Localization with Varying Scales",
+          "CrossLoc3D: Aerial-Ground Cross-Source 3D Place Recognition",
+          "Aerial-ground LiDAR place recognition with patch-level self-supervised learning and expanded reciprocal re-ranking",
+          "HOTFormerLoc: Hierarchical Octree Transformer for Versatile Lidar Place Recognition Across Ground and Aerial Views",
+          "Neural Ordinary Differential Equations",
+          "GeoUniPR: A Geometry-Consistent Unified Framework for Cross-Modal Place Recognition",
+          "M3GA-Wild: A Large-Scale Dataset and Benchmark for Multi-Modal Multi-session Ground-to-Aerial Place Recognition in Forests",
+          "Range and Bird's Eye View Fused Cross-Modal Visual Place Recognition"
+        ],
+        "scope": "Observed first ten paper search results; assistant prose and related results are not treated as identity proof. Cross-checked Google exact-title/arXiv search plus official author project links."
+      },
+      "nextAction": "Verify remaining arXiv identity when API cooldown permits; then read only the official main paper and produce a full bilingual independent guide if still unmatched."
     },
     "candidate-d62c7c6b89f09ac6": {
       "title": "DeSiRe-GS: 4D Street Gaussians for Static-Dynamic Decomposition and Surface Reconstruction for Urban Driving Scenes",
@@ -9251,7 +9291,7 @@
       "url": "https://openaccess.thecvf.com/content/CVPR2025/html/Jiang_Horizon-GS_Unified_3D_Gaussian_Splatting_for_Large-Scale_Aerial-to-Ground_Scenes_CVPR_2025_paper.html",
       "venue": "CVPR",
       "year": 2025,
-      "status": "needs-abstract-review",
+      "status": "published",
       "existingPaperId": null,
       "discoveredAt": "2026-12-06T15:35:06+00:00",
       "discoveries": [
@@ -9277,7 +9317,25 @@
       "keywordGroups": [
         "earth-observation"
       ],
-      "possibleExistingMatches": []
+      "possibleExistingMatches": [],
+      "paperId": "arxiv-2412.01745",
+      "arxiv": "2412.01745",
+      "review": {
+        "checkedAt": "2026-12-07T01:57:43+00:00",
+        "decision": "include",
+        "reason": "A staged training and view-balancing strategy jointly reconstructs aerial and street-view scenes with Gaussian splatting instead of optimizing only one acquisition domain.",
+        "sources": [
+          "https://openaccess.thecvf.com/content/CVPR2025/html/Jiang_Horizon-GS_Unified_3D_Gaussian_Splatting_for_Large-Scale_Aerial-to-Ground_Scenes_CVPR_2025_paper.html",
+          "https://arxiv.org/abs/2412.01745"
+        ],
+        "basis": "Official proceedings identity, ordered authors, date and track; verified arXiv identity and non-withdrawal; substantive method or evaluation contribution; full alphaXiv EN/ZH bodies. Bibliography parsing is separately audited.",
+        "memberships": [
+          {
+            "file": "3D.md",
+            "section": "Satellite Photogrammetry and Gaussian Splatting"
+          }
+        ]
+      }
     },
     "candidate-500cbe0d18c3bfb4": {
       "title": "BlockDance: Reuse Structurally Similar Spatio-Temporal Features to Accelerate Diffusion Transformers",
@@ -21787,7 +21845,7 @@
       "track": "Main conference",
       "venue": "NeurIPS",
       "year": 2023,
-      "status": "needs-abstract-review",
+      "status": "published",
       "existingPaperId": null,
       "discoveredAt": "2026-12-06T15:38:49+00:00",
       "discoveries": [
@@ -21843,7 +21901,25 @@
       "keywordGroups": [
         "maps-and-cities"
       ],
-      "possibleExistingMatches": []
+      "possibleExistingMatches": [],
+      "paperId": "arxiv-2306.05407",
+      "arxiv": "2306.05407",
+      "review": {
+        "checkedAt": "2026-12-07T01:57:43+00:00",
+        "decision": "include",
+        "reason": "Pose-supervised alignment learns shared neural maps from overhead and ground views, enabling localization and data-efficient semantic understanding without semantic pretraining labels.",
+        "sources": [
+          "https://proceedings.neurips.cc/paper_files/paper/2023/hash/182c433412b33c14e32a7c4fc2c3e290-Abstract-Conference.html",
+          "https://arxiv.org/abs/2306.05407"
+        ],
+        "basis": "Official proceedings identity, ordered authors, date and track; verified arXiv identity and non-withdrawal; substantive method or evaluation contribution; full alphaXiv EN/ZH bodies. Bibliography parsing is separately audited.",
+        "memberships": [
+          {
+            "file": "geo-localization.md",
+            "section": "Location Embeddings and Cross-View Matching"
+          }
+        ]
+      }
     },
     "candidate-a5bb2840c8832367": {
       "title": "GeoCLIP: Clip-Inspired Alignment between Locations and Images for Effective Worldwide Geo-localization",
@@ -49425,7 +49501,7 @@
       "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Turkulainen_Cross-View_Splatter_Feed-Forward_View_Synthesis_with_Georeferenced_Images_CVPR_2026_paper.html",
       "venue": "CVPR",
       "year": 2026,
-      "status": "needs-abstract-review",
+      "status": "published",
       "existingPaperId": null,
       "discoveredAt": "2026-12-06T16:01:43+00:00",
       "discoveries": [
@@ -49441,7 +49517,25 @@
       "keywordGroups": [
         "geographic-reasoning"
       ],
-      "possibleExistingMatches": []
+      "possibleExistingMatches": [],
+      "paperId": "arxiv-2605.19656",
+      "arxiv": "2605.19656",
+      "review": {
+        "checkedAt": "2026-12-07T01:57:43+00:00",
+        "decision": "include",
+        "reason": "A feed-forward model aligns orthorectified satellite images and geotagged ground photos to predict Gaussian splats in a shared geographic frame, improving coverage under sparse ground capture.",
+        "sources": [
+          "https://openaccess.thecvf.com/content/CVPR2026/html/Turkulainen_Cross-View_Splatter_Feed-Forward_View_Synthesis_with_Georeferenced_Images_CVPR_2026_paper.html",
+          "https://arxiv.org/abs/2605.19656"
+        ],
+        "basis": "Official proceedings identity, ordered authors, date and track; verified arXiv identity and non-withdrawal; substantive method or evaluation contribution; full alphaXiv EN/ZH bodies. Bibliography parsing is separately audited.",
+        "memberships": [
+          {
+            "file": "3D.md",
+            "section": "Satellite Photogrammetry and Gaussian Splatting"
+          }
+        ]
+      }
     },
     "candidate-c06363c3d65e9323": {
       "title": "OccAny: Generalized Unconstrained Urban 3D Occupancy",
@@ -51576,7 +51670,7 @@
       "track": "Main conference",
       "venue": "ECCV",
       "year": 2024,
-      "status": "needs-abstract-review",
+      "status": "published",
       "existingPaperId": null,
       "discoveredAt": "2026-12-06T16:02:21+00:00",
       "discoveries": [
@@ -51612,7 +51706,25 @@
       "keywordGroups": [
         "geographic-reasoning"
       ],
-      "possibleExistingMatches": []
+      "possibleExistingMatches": [],
+      "paperId": "arxiv-2406.02776",
+      "arxiv": "2406.02776",
+      "review": {
+        "checkedAt": "2026-12-07T01:57:43+00:00",
+        "decision": "include",
+        "reason": "Teacher–student feature alignment transfers visual place recognition to synthetic databases rendered from city-scale textured 3D meshes.",
+        "sources": [
+          "https://www.ecva.net/papers/eccv_2024/papers_ECCV/html/9464_ECCV_2024_paper.php",
+          "https://arxiv.org/abs/2406.02776"
+        ],
+        "basis": "Official proceedings identity, ordered authors, date and track; verified arXiv identity and non-withdrawal; substantive method or evaluation contribution; full alphaXiv EN/ZH bodies. Bibliography parsing is separately audited.",
+        "memberships": [
+          {
+            "file": "geo-localization.md",
+            "section": "Synthetic-to-Real Place Recognition"
+          }
+        ]
+      }
     },
     "candidate-c309bded8298e0d3": {
       "title": "LHRS-Bot: Empowering Remote Sensing with VGI-Enhanced Large Multimodal Language Model",
@@ -117240,5 +117352,5 @@
       "discoveredAt": "2026-12-07T01:47:26+00:00"
     }
   },
-  "updatedAt": "2026-12-07T01:47:26+00:00"
+  "updatedAt": "2026-12-07T01:57:43+00:00"
 }

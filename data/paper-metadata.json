@@ -24930,6 +24930,234 @@
         "Rolih, Blaž",
         "Zajc, Luka Čehovin"
       ]
+    },
+    "arxiv-2412.01745": {
+      "title": "Horizon-GS: Unified 3D Gaussian Splatting for Large-Scale Aerial-to-Ground Scenes",
+      "arxiv": "2412.01745",
+      "arxivVersion": 1,
+      "year": 2025,
+      "venue": "CVPR",
+      "conferenceName": "CVPR",
+      "authors": [
+        "Lihan Jiang",
+        "Kerui Ren",
+        "Mulin Yu",
+        "Linning Xu",
+        "Junting Dong",
+        "Tao Lu",
+        "Feng Zhao",
+        "Dahua Lin",
+        "Bo Dai"
+      ],
+      "published": "2024-12-02",
+      "publicationDate": "2025",
+      "doi": "",
+      "abstract": "Seamless integration of both aerial and street view images remains a significant challenge in neural scene reconstruction and rendering. Existing methods predominantly focus on single domain, limiting their applications in immersive environments, which demand extensive free view exploration with large view changes both horizontally and vertically. We introduce Horizon-GS, a novel approach built upon Gaussian Splatting techniques, tackles the unified reconstruction and rendering for aerial and street views. Our method addresses the key challenges of combining these perspectives with a new training strategy, overcoming viewpoint discrepancies to generate high-fidelity scenes. We also curate a high-quality aerial-to-ground views dataset encompassing both synthetic and real-world scene to advance further research. Experiments across diverse urban scene datasets confirm the effectiveness of our method.",
+      "abstractSource": "arXiv metadata (CC0)",
+      "metadataSource": "https://arxiv.org/abs/2412.01745",
+      "venueSource": "https://openaccess.thecvf.com/content/CVPR2025/html/Jiang_Horizon-GS_Unified_3D_Gaussian_Splatting_for_Large-Scale_Aerial-to-Ground_Scenes_CVPR_2025_paper.html",
+      "authorSource": "https://openaccess.thecvf.com/content/CVPR2025/html/Jiang_Horizon-GS_Unified_3D_Gaussian_Splatting_for_Large-Scale_Aerial-to-Ground_Scenes_CVPR_2025_paper.html",
+      "identityUrls": [
+        "https://openaccess.thecvf.com/content/CVPR2025/html/Jiang_Horizon-GS_Unified_3D_Gaussian_Splatting_for_Large-Scale_Aerial-to-Ground_Scenes_CVPR_2025_paper.html",
+        "https://arxiv.org/abs/2412.01745",
+        "https://www.alphaxiv.org/abs/2412.01745"
+      ],
+      "verifiedAt": "2026-12-07",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2412.01745",
+      "alphaXivVerifiedAt": "2026-12-07",
+      "officialPublicationDate": "2025",
+      "officialAuthorStrings": [
+        "Jiang, Lihan",
+        "Ren, Kerui",
+        "Yu, Mulin",
+        "Xu, Linning",
+        "Dong, Junting",
+        "Lu, Tao",
+        "Zhao, Feng",
+        "Lin, Dahua",
+        "Dai, Bo"
+      ],
+      "projectLinkProvenance": [
+        {
+          "url": "https://city-super.github.io/horizon-gs/",
+          "status": 200,
+          "source": "Direct project/code link in identity-verified primary HTML; project page name matched",
+          "pageTitle": "Horizon-GS: Unified 3D Gaussian Splatting for Large-Scale Aerial-to-Ground Scenes"
+        }
+      ]
+    },
+    "arxiv-2406.02776": {
+      "title": "MeshVPR: Citywide Visual Place Recognition Using 3D Meshes",
+      "arxiv": "2406.02776",
+      "arxivVersion": 2,
+      "year": 2024,
+      "venue": "ECCV",
+      "conferenceName": "ECCV",
+      "authors": [
+        "Gabriele Berton",
+        "Lorenz Junglas",
+        "Riccardo Zaccone",
+        "Thomas Pollok",
+        "Barbara Caputo",
+        "Carlo Masone"
+      ],
+      "published": "2024-06-04",
+      "publicationDate": "2024",
+      "doi": "",
+      "abstract": "Mesh-based scene representation offers a promising direction for simplifying large-scale hierarchical visual localization pipelines, combining a visual place recognition step based on global features (retrieval) and a visual localization step based on local features. While existing work demonstrates the viability of meshes for visual localization, the impact of using synthetic databases rendered from them in visual place recognition remains largely unexplored. In this work we investigate using dense 3D textured meshes for large-scale Visual Place Recognition (VPR). We identify a significant performance drop when using synthetic mesh-based image databases compared to real-world images for retrieval. To address this, we propose MeshVPR, a novel VPR pipeline that utilizes a lightweight features alignment framework to bridge the gap between real-world and synthetic domains. MeshVPR leverages pre-trained VPR models and is efficient and scalable for city-wide deployments. We introduce novel datasets with freely available 3D meshes and manually collected queries from Berlin, Paris, and Melbourne. Extensive evaluations demonstrate that MeshVPR achieves competitive performance with standard VPR pipelines, paving the way for mesh-based localization systems. Data, code, and interactive visualizations are available at this https URL",
+      "abstractSource": "arXiv metadata (CC0)",
+      "metadataSource": "https://arxiv.org/abs/2406.02776",
+      "venueSource": "https://www.ecva.net/papers/eccv_2024/papers_ECCV/html/9464_ECCV_2024_paper.php",
+      "authorSource": "https://www.ecva.net/papers/eccv_2024/papers_ECCV/html/9464_ECCV_2024_paper.php",
+      "identityUrls": [
+        "https://www.ecva.net/papers/eccv_2024/papers_ECCV/html/9464_ECCV_2024_paper.php",
+        "https://arxiv.org/abs/2406.02776",
+        "https://www.alphaxiv.org/abs/2406.02776"
+      ],
+      "verifiedAt": "2026-12-07",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2406.02776",
+      "alphaXivVerifiedAt": "2026-12-07",
+      "conferenceTrack": "Main conference",
+      "officialPublicationDate": "2024",
+      "authorIdentityReview": {
+        "decision": "publisher-annotation-normalization",
+        "rawConferenceAuthors": [
+          "Gabriele Berton*",
+          "Lorenz Junglas",
+          "Riccardo Zaccone",
+          "Thomas Pollok",
+          "Barbara Caputo",
+          "Carlo Masone ;"
+        ],
+        "normalizedConferenceAuthors": [
+          "Gabriele Berton",
+          "Lorenz Junglas",
+          "Riccardo Zaccone",
+          "Thomas Pollok",
+          "Barbara Caputo",
+          "Carlo Masone"
+        ],
+        "arxivAuthors": [
+          "Gabriele Berton",
+          "Lorenz Junglas",
+          "Riccardo Zaccone",
+          "Thomas Pollok",
+          "Barbara Caputo",
+          "Carlo Masone"
+        ],
+        "note": "Removed literal equal-contribution star and trailing HTML-list semicolon; retained order and spelling."
+      },
+      "projectLinkProvenance": [
+        {
+          "url": "https://meshvpr.github.io/",
+          "status": 200,
+          "source": "Direct project/code link in identity-verified primary HTML; project page name matched",
+          "pageTitle": "MeshVPR"
+        }
+      ]
+    },
+    "arxiv-2306.05407": {
+      "title": "SNAP: Self-Supervised Neural Maps for Visual Positioning and Semantic Understanding",
+      "arxiv": "2306.05407",
+      "arxivVersion": 2,
+      "year": 2023,
+      "venue": "NeurIPS",
+      "conferenceName": "NeurIPS",
+      "authors": [
+        "Paul-Edouard Sarlin",
+        "Eduard Trulls",
+        "Marc Pollefeys",
+        "Jan Hosang",
+        "Simon Lynen"
+      ],
+      "published": "2023-06-08",
+      "publicationDate": "2023",
+      "doi": "",
+      "abstract": "Semantic 2D maps are commonly used by humans and machines for navigation purposes, whether it's walking or driving. However, these maps have limitations: they lack detail, often contain inaccuracies, and are difficult to create and maintain, especially in an automated fashion. Can we use raw imagery to automatically create better maps that can be easily interpreted by both humans and machines? We introduce SNAP, a deep network that learns rich neural 2D maps from ground-level and overhead images. We train our model to align neural maps estimated from different inputs, supervised only with camera poses over tens of millions of StreetView images. SNAP can resolve the location of challenging image queries beyond the reach of traditional methods, outperforming the state of the art in localization by a large margin. Moreover, our neural maps encode not only geometry and appearance but also high-level semantics, discovered without explicit supervision. This enables effective pre-training for data-efficient semantic scene understanding, with the potential to unlock cost-efficient creation of more detailed maps.",
+      "abstractSource": "arXiv metadata (CC0)",
+      "metadataSource": "https://arxiv.org/abs/2306.05407",
+      "venueSource": "https://proceedings.neurips.cc/paper_files/paper/2023/hash/182c433412b33c14e32a7c4fc2c3e290-Abstract-Conference.html",
+      "authorSource": "https://proceedings.neurips.cc/paper_files/paper/2023/hash/182c433412b33c14e32a7c4fc2c3e290-Abstract-Conference.html",
+      "identityUrls": [
+        "https://proceedings.neurips.cc/paper_files/paper/2023/hash/182c433412b33c14e32a7c4fc2c3e290-Abstract-Conference.html",
+        "https://arxiv.org/abs/2306.05407",
+        "https://www.alphaxiv.org/abs/2306.05407"
+      ],
+      "verifiedAt": "2026-12-07",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2306.05407",
+      "alphaXivVerifiedAt": "2026-12-07",
+      "conferenceTrack": "Main conference",
+      "officialPublicationDate": "2023",
+      "officialAuthorStrings": [
+        "Sarlin, Paul-Edouard",
+        "Trulls, Eduard",
+        "Pollefeys, Marc",
+        "Hosang, Jan",
+        "Lynen, Simon"
+      ],
+      "projectLinkProvenance": [
+        {
+          "url": "https://github.com/google-research/snap",
+          "status": 200,
+          "source": "Direct project/code link in identity-verified primary HTML; project page name matched",
+          "pageTitle": "GitHub - google-research/snap: SNAP: Self-supervised Neural Maps for Visual Positioning and Semantic Understanding (NeurIPS 2023) · GitHub"
+        }
+      ]
+    },
+    "arxiv-2605.19656": {
+      "title": "Cross-View Splatter: Feed-Forward View Synthesis with Georeferenced Images",
+      "arxiv": "2605.19656",
+      "arxivVersion": 1,
+      "year": 2026,
+      "venue": "CVPR",
+      "conferenceName": "CVPR",
+      "authors": [
+        "Matias Turkulainen",
+        "Akshay Krishnan",
+        "Filippo Aleotti",
+        "Mohamed Sayed",
+        "Guillermo Garcia-Hernando",
+        "Juho Kannala",
+        "Arno Solin",
+        "Gabriel Brostow",
+        "Daniyar Turmukhambetov"
+      ],
+      "published": "2026-05-19",
+      "publicationDate": "2026",
+      "doi": "",
+      "abstract": "We present Cross-View Splatter, a feed-forward method that predicts pixel-aligned Gaussian splats for outdoor scenes captured at ground level AND by satellite. Faithful reconstructions require good camera coverage, but ground imagery is time-consuming and hard to capture at scale for large outdoor scenes. Fortunately, satellite imagery can provide a global geometric prior that is easy to access via public APIs. Cross-View Splatter fuses orthorectified satellite views with GPS-tagged ground photos to predict Gaussian splats in a unified 3D coordinate frame. By aligning ground and bird's-eye feature representations, our model improves scene coverage and novel-view synthesis, compared to ground imagery alone. We train on curated georeferenced datasets and paired satellite-terrain data, mined from open mapping services. We evaluate our method on a new benchmark for novel-view synthesis with georeferenced imagery allowing comparison to prior state-of-the-art methods. Our code and data preparation will be available at this https URL .",
+      "abstractSource": "arXiv metadata (CC0)",
+      "metadataSource": "https://arxiv.org/abs/2605.19656",
+      "venueSource": "https://openaccess.thecvf.com/content/CVPR2026/html/Turkulainen_Cross-View_Splatter_Feed-Forward_View_Synthesis_with_Georeferenced_Images_CVPR_2026_paper.html",
+      "authorSource": "https://openaccess.thecvf.com/content/CVPR2026/html/Turkulainen_Cross-View_Splatter_Feed-Forward_View_Synthesis_with_Georeferenced_Images_CVPR_2026_paper.html",
+      "identityUrls": [
+        "https://openaccess.thecvf.com/content/CVPR2026/html/Turkulainen_Cross-View_Splatter_Feed-Forward_View_Synthesis_with_Georeferenced_Images_CVPR_2026_paper.html",
+        "https://arxiv.org/abs/2605.19656",
+        "https://www.alphaxiv.org/abs/2605.19656"
+      ],
+      "verifiedAt": "2026-12-07",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2605.19656",
+      "alphaXivVerifiedAt": "2026-12-07",
+      "officialPublicationDate": "2026",
+      "officialAuthorStrings": [
+        "Turkulainen, Matias",
+        "Krishnan, Akshay",
+        "Aleotti, Filippo",
+        "Sayed, Mohamed",
+        "Garcia-Hernando, Guillermo",
+        "Kannala, Juho",
+        "Solin, Arno",
+        "Brostow, Gabriel",
+        "Turmukhambetov, Daniyar"
+      ],
+      "projectLinkProvenance": [
+        {
+          "url": "https://nianticspatial.github.io/cross-view-splatter/",
+          "status": 200,
+          "source": "Direct project/code link in identity-verified primary HTML; project page name matched",
+          "pageTitle": "Cross-View Splatter: Feed-Forward View Synthesis with Georeferenced Images"
+        }
+      ]
     }
   }
 }
