@@ -221,7 +221,7 @@
       "url": "https://openaccess.thecvf.com/content/CVPR2022/html/Beery_The_Auto_Arborist_Dataset_A_Large-Scale_Benchmark_for_Multiview_Urban_CVPR_2022_paper.html",
       "venue": "CVPR",
       "year": 2022,
-      "status": "identity-reviewed-independent-fulltext-pending",
+      "status": "published",
       "existingPaperId": null,
       "discoveredAt": "2026-12-06T15:34:21+00:00",
       "discoveries": [
@@ -257,7 +257,29 @@
         ],
         "scope": "Observed first ten paper search results; assistant prose and related results are not treated as identity proof. Cross-checked Google exact-title/arXiv search plus official author project links."
       },
-      "nextAction": "Verify remaining arXiv identity when API cooldown permits; then read only the official main paper and produce a full bilingual independent guide if still unmatched."
+      "nextAction": "Verify remaining arXiv identity when API cooldown permits; then read only the official main paper and produce a full bilingual independent guide if still unmatched.",
+      "paperId": "paper-f1da4f8478cacd",
+      "review": {
+        "checkedAt": "2026-12-07T02:22:01+00:00",
+        "decision": "include",
+        "reason": "Paired aerial/ground urban-tree data and geographic splits expose cross-city domain shift and long-tail genus recognition; current official data retirement is explicit.",
+        "sources": [
+          "https://openaccess.thecvf.com/content/CVPR2022/html/Beery_The_Auto_Arborist_Dataset_A_Large-Scale_Benchmark_for_Multiview_Urban_CVPR_2022_paper.html",
+          "https://openaccess.thecvf.com/content/CVPR2022/papers/Beery_The_Auto_Arborist_Dataset_A_Large-Scale_Benchmark_for_Multiview_Urban_CVPR_2022_paper.pdf"
+        ],
+        "basis": "Official full main-paper text, method figure, experimental tables and selected explicit bibliography references reviewed; independently attributed bilingual long-form guide.",
+        "memberships": [
+          {
+            "file": "earth_systems.md",
+            "section": "Biodiversity and Species Distribution Modeling"
+          },
+          {
+            "file": "benchmarks.md",
+            "section": "Geographic Domain Generalization"
+          }
+        ],
+        "paperSha256": "2bb2007ca993b80560981cd2cde533699ab3c475112c5e1bdf4e48439f053779"
+      }
     },
     "candidate-c3e38ec33c9bbfde": {
       "title": "Incremental Cross-View Mutual Distillation for Self-Supervised Medical CT Synthesis",
@@ -7692,7 +7714,7 @@
       "url": "https://openaccess.thecvf.com/content/CVPR2025/html/Wang_Multi-Modal_Aerial-Ground_Cross-View_Place_Recognition_with_Neural_ODEs_CVPR_2025_paper.html",
       "venue": "CVPR",
       "year": 2025,
-      "status": "identity-reviewed-independent-fulltext-pending",
+      "status": "published",
       "existingPaperId": null,
       "discoveredAt": "2026-12-06T15:35:06+00:00",
       "discoveries": [
@@ -7729,7 +7751,25 @@
         ],
         "scope": "Observed first ten paper search results; assistant prose and related results are not treated as identity proof. Cross-checked Google exact-title/arXiv search plus official author project links."
       },
-      "nextAction": "Verify remaining arXiv identity when API cooldown permits; then read only the official main paper and produce a full bilingual independent guide if still unmatched."
+      "nextAction": "Verify remaining arXiv identity when API cooldown permits; then read only the official main paper and produce a full bilingual independent guide if still unmatched.",
+      "paperId": "paper-819b298276829e",
+      "review": {
+        "checkedAt": "2026-12-07T02:22:01+00:00",
+        "decision": "include",
+        "reason": "Neural-ODE fusion states mediate camera/LiDAR interaction and align ground descriptors to aerial images or road maps.",
+        "sources": [
+          "https://openaccess.thecvf.com/content/CVPR2025/html/Wang_Multi-Modal_Aerial-Ground_Cross-View_Place_Recognition_with_Neural_ODEs_CVPR_2025_paper.html",
+          "https://openaccess.thecvf.com/content/CVPR2025/papers/Wang_Multi-Modal_Aerial-Ground_Cross-View_Place_Recognition_with_Neural_ODEs_CVPR_2025_paper.pdf"
+        ],
+        "basis": "Official full main-paper text, method figure, experimental tables and selected explicit bibliography references reviewed; independently attributed bilingual long-form guide.",
+        "memberships": [
+          {
+            "file": "geo-localization.md",
+            "section": "Location Embeddings and Cross-View Matching"
+          }
+        ],
+        "paperSha256": "398b486a21ec3ccc1df1e1386a0398b011ade8518e367cfb8f27fe8b4dcb94c7"
+      }
     },
     "candidate-d62c7c6b89f09ac6": {
       "title": "DeSiRe-GS: 4D Street Gaussians for Static-Dynamic Decomposition and Surface Reconstruction for Urban Driving Scenes",
@@ -118149,7 +118189,112 @@
       "keywordGroups": [
         "geographic-reasoning"
       ]
+    },
+    "candidate-12e2fb16bd12302d": {
+      "title": "Bridging the Gap between Labeled and Unlabeled Data via Unified Flow with Feature Memory Bank",
+      "url": "https://arxiv.org/abs/2608.16681",
+      "venue": "Scholar result; primary venue unverified",
+      "year": 2026,
+      "status": "needs-abstract-review",
+      "existingPaperId": null,
+      "discoveries": [
+        {
+          "source": "Google Scholar cited-by GUI",
+          "sourceUrl": "https://scholar.google.com/scholar?start=200&hl=en&scisbd=1&as_sdt=2005&sciodt=0,5&cites=11844459546479019649&scipsc=",
+          "seed": "SpectralGPT",
+          "direction": "cited-by",
+          "depth": 1,
+          "paper": "https://arxiv.org/abs/2608.16681",
+          "edge": "scholar-edge-141a2a6c3547a94a0ec69b5e",
+          "checkedAt": "2026-12-07T02:19:52+00:00"
+        }
+      ],
+      "discoveredAt": "2026-12-07T02:19:52+00:00"
+    },
+    "candidate-a51d25c177986f9a": {
+      "title": "Disentangling geometry and texture: An investigation into large-scale RGB-DSM pre-training for 3D urban understanding",
+      "url": "https://www.sciencedirect.com/science/article/pii/S2667393226000256",
+      "venue": "Scholar result; primary venue unverified",
+      "year": 2026,
+      "status": "needs-abstract-review",
+      "existingPaperId": null,
+      "discoveries": [
+        {
+          "source": "Google Scholar cited-by GUI",
+          "sourceUrl": "https://scholar.google.com/scholar?start=200&hl=en&scisbd=1&as_sdt=2005&sciodt=0,5&cites=11844459546479019649&scipsc=",
+          "seed": "SpectralGPT",
+          "direction": "cited-by",
+          "depth": 1,
+          "paper": "https://www.sciencedirect.com/science/article/pii/S2667393226000256",
+          "edge": "scholar-edge-195b56e226f12fbadd46498a",
+          "checkedAt": "2026-12-07T02:19:52+00:00"
+        }
+      ],
+      "discoveredAt": "2026-12-07T02:19:52+00:00"
+    },
+    "candidate-1dbd0fa9e013ebea": {
+      "title": "Frequency and Edge-Guided Segment Anything Model for Remote Sensing Image Semantic Segmentation",
+      "url": "https://ieeexplore.ieee.org/abstract/document/11658770/",
+      "venue": "Scholar result; primary venue unverified",
+      "year": 2026,
+      "status": "needs-abstract-review",
+      "existingPaperId": null,
+      "discoveries": [
+        {
+          "source": "Google Scholar cited-by GUI",
+          "sourceUrl": "https://scholar.google.com/scholar?start=200&hl=en&scisbd=1&as_sdt=2005&sciodt=0,5&cites=11844459546479019649&scipsc=",
+          "seed": "SpectralGPT",
+          "direction": "cited-by",
+          "depth": 1,
+          "paper": "https://ieeexplore.ieee.org/abstract/document/11658770/",
+          "edge": "scholar-edge-8afcab435f2e650c9b4bd126",
+          "checkedAt": "2026-12-07T02:19:52+00:00"
+        }
+      ],
+      "discoveredAt": "2026-12-07T02:19:52+00:00"
+    },
+    "candidate-8b18f554a927ff39": {
+      "title": "Earth Observation Foundation Models for Terrestrial Ecohydrology: From Representation Learning to Process Inference",
+      "url": "https://arxiv.org/abs/2608.15282",
+      "venue": "Scholar result; primary venue unverified",
+      "year": 2026,
+      "status": "needs-abstract-review",
+      "existingPaperId": null,
+      "discoveries": [
+        {
+          "source": "Google Scholar cited-by GUI",
+          "sourceUrl": "https://scholar.google.com/scholar?start=200&hl=en&scisbd=1&as_sdt=2005&sciodt=0,5&cites=11844459546479019649&scipsc=",
+          "seed": "SpectralGPT",
+          "direction": "cited-by",
+          "depth": 1,
+          "paper": "https://arxiv.org/abs/2608.15282",
+          "edge": "scholar-edge-fc8fe730b0e12480d7c8cb24",
+          "checkedAt": "2026-12-07T02:19:52+00:00"
+        }
+      ],
+      "discoveredAt": "2026-12-07T02:19:52+00:00"
+    },
+    "candidate-ccfe73b30a732efd": {
+      "title": "Earth Embeddings as the Foundations of Geospatial Analysis",
+      "url": "https://eartharxiv.org/repository/view/14428/",
+      "venue": "Scholar result; primary venue unverified",
+      "year": 2026,
+      "status": "needs-abstract-review",
+      "existingPaperId": null,
+      "discoveries": [
+        {
+          "source": "Google Scholar cited-by GUI",
+          "sourceUrl": "https://scholar.google.com/scholar?start=200&hl=en&scisbd=1&as_sdt=2005&sciodt=0,5&cites=11844459546479019649&scipsc=",
+          "seed": "SpectralGPT",
+          "direction": "cited-by",
+          "depth": 1,
+          "paper": "https://eartharxiv.org/repository/view/14428/",
+          "edge": "scholar-edge-574835e9c3a034fa49cf8a3d",
+          "checkedAt": "2026-12-07T02:19:52+00:00"
+        }
+      ],
+      "discoveredAt": "2026-12-07T02:19:52+00:00"
     }
   },
-  "updatedAt": "2026-12-07T02:16:46+00:00"
+  "updatedAt": "2026-12-07T02:22:01+00:00"
 }

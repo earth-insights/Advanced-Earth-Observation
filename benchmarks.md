@@ -108,3 +108,7 @@ Related model-specific evaluations are also listed under [vision-language models
 ## Expert Meteorological Reasoning
 
 - K-MetBench: A Multi-Dimensional Benchmark for Fine-Grained Evaluation of Expert Reasoning, Locality, and Multimodality in Meteorology. ACL Findings'2026. [[Paper](https://www.alphaxiv.org/abs/2604.24645) | [Code](https://github.com/kmetbench/kmetbench-release) | [Project](https://kmetbench.github.io/)]
+
+## Geographic Domain Generalization
+
+- The Auto Arborist Dataset: A Large-Scale Benchmark for Multiview Urban Forest Monitoring Under Domain Shift. CVPR'2022. [[Paper](https://openaccess.thecvf.com/content/CVPR2022/html/Beery_The_Auto_Arborist_Dataset_A_Large-Scale_Benchmark_for_Multiview_Urban_CVPR_2022_paper.html) | [Project](https://google.github.io/auto-arborist/)]

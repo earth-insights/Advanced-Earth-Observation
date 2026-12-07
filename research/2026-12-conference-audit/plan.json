@@ -114,26 +114,25 @@
     "No completed claim before tests, strict build, exact-SHA Pages success and public content verification."
   ],
   "nextActions": [
-    "Verify batch thirty-four exact-SHA Pages and all seven public bilingual guides.",
-    "Continue ECCV2026, earlier AAAI methods and legacy short-guide identity checks.",
-    "Continue genuine references and cited-by expansion; Scholar SpectralGPT next start=200."
+    "Verify exact-SHA public bilingual guides and two method figures, then delete exact temporary main-paper files.",
+    "Continue ECCV2026 official candidates and actual bibliography/cited-by frontier.",
+    "Upgrade eighteen legacy short guides after primary identity cross-checks."
   ],
   "lastBatch": {
-    "checkedAt": "2026-12-07T02:16:46+00:00",
+    "checkedAt": "2026-12-07T02:22:01+00:00",
     "addedPaperIds": [
-      "arxiv-2601.16965",
-      "arxiv-2604.07070",
-      "arxiv-2601.03227",
-      "arxiv-2508.01608",
-      "arxiv-2508.04080",
-      "arxiv-2605.30538",
-      "arxiv-2604.24645"
+      "paper-819b298276829e",
+      "paper-f1da4f8478cacd"
     ],
     "metadataUpgradedIds": [],
-    "papersAfter": 788,
-    "publicationVerification": "pending"
+    "papersAfter": 790,
+    "publicationVerification": "pending",
+    "independentLongformPapers": [
+      "paper-819b298276829e",
+      "paper-f1da4f8478cacd"
+    ]
   },
-  "lastUpdatedAt": "2026-12-07T02:16:46+00:00",
+  "lastUpdatedAt": "2026-12-07T02:22:01+00:00",
   "coverageSummary": {
     "checkedAt": "2026-12-06T17:16:47+00:00",
     "officialTitleIndexesScanned": 43,
@@ -1448,6 +1447,32 @@
         "responseCacheFiles": 0,
         "exactShaVerified": true,
         "pagesRun": 47732515343,
+        "pagesConclusion": "success"
+      }
+    },
+    {
+      "checkedAt": "2026-12-07T02:16:46+00:00",
+      "addedPaperIds": [
+        "arxiv-2601.16965",
+        "arxiv-2604.07070",
+        "arxiv-2601.03227",
+        "arxiv-2508.01608",
+        "arxiv-2508.04080",
+        "arxiv-2605.30538",
+        "arxiv-2604.24645"
+      ],
+      "metadataUpgradedIds": [],
+      "papersAfter": 788,
+      "publicationVerification": {
+        "checkedAt": "2026-12-07T02:20:24.991499+00:00",
+        "sha": "7b7eff5a38a8138a40c8a789aff977f623080f76",
+        "papers": 788,
+        "alphaXivGuides": 725,
+        "newGuidesVerified": 7,
+        "publicCatalogMatchesLocal": true,
+        "responseCacheFiles": 0,
+        "exactShaVerified": true,
+        "pagesRun": 47734674242,
         "pagesConclusion": "success"
       }
     }

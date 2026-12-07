@@ -1,66 +1,56 @@
 {
   "updatedAt": "2026-12-07",
-  "batch": "conference-backfill-geographic-reasoning-audio-and-meteorology",
+  "batch": "conference-backfill-multiview-geographic-generalization",
   "addedPaperIds": [
-    "arxiv-2412.01745",
-    "arxiv-2406.02776",
-    "arxiv-2306.05407",
-    "arxiv-2605.19656",
     "arxiv-2601.16965",
     "arxiv-2604.07070",
     "arxiv-2601.03227",
     "arxiv-2508.01608",
     "arxiv-2508.04080",
     "arxiv-2605.30538",
-    "arxiv-2604.24645"
+    "arxiv-2604.24645",
+    "paper-819b298276829e",
+    "paper-f1da4f8478cacd"
   ],
   "papers": [
     {
-      "id": "arxiv-2604.24645",
-      "label": "Read expert meteorological evidence",
+      "id": "paper-819b298276829e",
+      "label": "Fuse sensors across viewpoints",
       "reason": {
-        "en": "K-MetBench tests meteorological knowledge, charts and expert-verified rationales.",
-        "zh": "K-MetBench 评测气象专业知识、图表理解与专家核验的推理依据。"
+        "en": "AGPlace aligns neural-ODE camera/LiDAR fusion with satellite and road-map descriptors.",
+        "zh": "AGPlace 将 neural ODE camera/LiDAR fusion 与卫星和道路地图表征对齐。"
       }
     },
     {
-      "id": "arxiv-2601.03227",
-      "label": "Locate places through sound",
+      "id": "paper-f1da4f8478cacd",
+      "label": "Measure geographic generalization",
       "reason": {
-        "en": "AGL1K measures audio-language geolocation and its dependence on speech and regional coverage.",
-        "zh": "AGL1K 衡量 audio-language 地理定位，以及对语音线索和区域覆盖的依赖。"
+        "en": "Auto Arborist pairs aerial and street views to test cross-city and long-tail recognition.",
+        "zh": "Auto Arborist 配对 aerial 与 street view，检验跨城市与 long-tail 识别。"
+      }
+    },
+    {
+      "id": "arxiv-2604.24645",
+      "label": "Read meteorological evidence",
+      "reason": {
+        "en": "K-MetBench tests professional meteorological knowledge, charts and expert rationales.",
+        "zh": "K-MetBench 检验气象专业知识、图表理解与专家推理依据。"
       }
     },
     {
       "id": "arxiv-2508.04080",
-      "label": "Reason over geographic dependencies",
+      "label": "Model geographic dependencies",
       "reason": {
-        "en": "GeoGR² incorporates geographic neighborhoods into training-free spatial predictions.",
-        "zh": "GeoGR² 将地理邻域关系引入无需训练的空间预测。"
+        "en": "GeoGR² incorporates geographic neighborhoods into zero-shot spatial prediction.",
+        "zh": "GeoGR² 将地理邻域关系引入 zero-shot 空间预测。"
       }
     },
     {
       "id": "arxiv-2605.30538",
-      "label": "Ground disaster analytics in data",
+      "label": "Query disaster evidence",
       "reason": {
-        "en": "DisasterLex connects expert knowledge with routed queries over geospatial tables.",
-        "zh": "DisasterLex 将专家知识与地理空间多表查询相连接。"
-      }
-    },
-    {
-      "id": "arxiv-2604.07070",
-      "label": "Explore competing spatial constraints",
-      "reason": {
-        "en": "EVGeoQA evaluates multi-objective exploration with charging and nearby activities.",
-        "zh": "EVGeoQA 通过充电与周边活动需求评估多目标空间探索。"
-      }
-    },
-    {
-      "id": "arxiv-2508.01608",
-      "label": "Audit image geolocation reasoning",
-      "reason": {
-        "en": "IMAGEO-Bench compares geographic precision, bias, reasoning and inference cost.",
-        "zh": "IMAGEO-Bench 对比地理定位精度、偏差、推理过程与推理成本。"
+        "en": "DisasterLex grounds routed geospatial queries in expert concepts and table schemas.",
+        "zh": "DisasterLex 用专家概念与表结构支撑地理空间查询。"
       }
     }
   ]

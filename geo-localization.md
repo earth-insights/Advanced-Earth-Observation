@@ -14,6 +14,7 @@
 - Robust Cross-View Geo-Localization via Content-Viewpoint Disentanglement. arXiv'2025. [[Paper](https://www.alphaxiv.org/abs/2505.11822)]
 - GeoDistill: Geometry-Guided Self-Distillation for Weakly Supervised Cross-View Localization. ICCV'2025. [[Paper](https://www.alphaxiv.org/abs/2507.10935) | [Code](https://github.com/tongshw/GeoDistill)]
 - SatCLIP: Global, General-Purpose Location Embeddings with Satellite Imagery. AAAI'2025. [[Paper](https://ojs.aaai.org/index.php/AAAI/article/view/32457) | [Code](https://github.com/microsoft/satclip)]
+- Multi-Modal Aerial-Ground Cross-View Place Recognition with Neural ODEs. CVPR'2025. [[Paper](https://openaccess.thecvf.com/content/CVPR2025/html/Wang_Multi-Modal_Aerial-Ground_Cross-View_Place_Recognition_with_Neural_ODEs_CVPR_2025_paper.html) | [Code](https://github.com/sijieaaa/AGPlace)]
 
 ## Vision-Language Cross-View Localization
 

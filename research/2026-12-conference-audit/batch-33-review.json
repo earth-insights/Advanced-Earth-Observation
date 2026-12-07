@@ -1,0 +1,96 @@
+{
+  "checkedAt": "2026-12-07T02:22:01+00:00",
+  "papers": [
+    {
+      "candidate": "candidate-819b298276829e9c",
+      "paperId": "paper-819b298276829e",
+      "checkedAt": "2026-12-07T02:22:01+00:00",
+      "decision": "include",
+      "reason": "Neural-ODE fusion states mediate camera/LiDAR interaction and align ground descriptors to aerial images or road maps.",
+      "sources": [
+        "https://openaccess.thecvf.com/content/CVPR2025/html/Wang_Multi-Modal_Aerial-Ground_Cross-View_Place_Recognition_with_Neural_ODEs_CVPR_2025_paper.html",
+        "https://openaccess.thecvf.com/content/CVPR2025/papers/Wang_Multi-Modal_Aerial-Ground_Cross-View_Place_Recognition_with_Neural_ODEs_CVPR_2025_paper.pdf"
+      ],
+      "basis": "Official full main-paper text, method figure, experimental tables and selected explicit bibliography references reviewed; independently attributed bilingual long-form guide.",
+      "memberships": [
+        {
+          "file": "geo-localization.md",
+          "section": "Location Embeddings and Cross-View Matching"
+        }
+      ],
+      "paperSha256": "398b486a21ec3ccc1df1e1386a0398b011ade8518e367cfb8f27fe8b4dcb94c7"
+    },
+    {
+      "candidate": "candidate-f1da4f8478cacd26",
+      "paperId": "paper-f1da4f8478cacd",
+      "checkedAt": "2026-12-07T02:22:01+00:00",
+      "decision": "include",
+      "reason": "Paired aerial/ground urban-tree data and geographic splits expose cross-city domain shift and long-tail genus recognition; current official data retirement is explicit.",
+      "sources": [
+        "https://openaccess.thecvf.com/content/CVPR2022/html/Beery_The_Auto_Arborist_Dataset_A_Large-Scale_Benchmark_for_Multiview_Urban_CVPR_2022_paper.html",
+        "https://openaccess.thecvf.com/content/CVPR2022/papers/Beery_The_Auto_Arborist_Dataset_A_Large-Scale_Benchmark_for_Multiview_Urban_CVPR_2022_paper.pdf"
+      ],
+      "basis": "Official full main-paper text, method figure, experimental tables and selected explicit bibliography references reviewed; independently attributed bilingual long-form guide.",
+      "memberships": [
+        {
+          "file": "earth_systems.md",
+          "section": "Biodiversity and Species Distribution Modeling"
+        },
+        {
+          "file": "benchmarks.md",
+          "section": "Geographic Domain Generalization"
+        }
+      ],
+      "paperSha256": "2bb2007ca993b80560981cd2cde533699ab3c475112c5e1bdf4e48439f053779"
+    }
+  ],
+  "addedPaperIds": [
+    "paper-819b298276829e",
+    "paper-f1da4f8478cacd"
+  ],
+  "metadataUpgradedIds": [],
+  "deduplication": {
+    "candidate-819b298276829e9c": {
+      "paperId": "paper-819b298276829e",
+      "normalizedTitles": [
+        "multimodalaerialgroundcrossviewplacerecognitionwithneuralodes"
+      ],
+      "doi": "",
+      "existingMatches": []
+    },
+    "candidate-f1da4f8478cacd26": {
+      "paperId": "paper-f1da4f8478cacd",
+      "normalizedTitles": [
+        "theautoarboristdatasetalargescalebenchmarkformultiviewurbanforestmonitoringunderdomainshift"
+      ],
+      "doi": "",
+      "existingMatches": []
+    }
+  },
+  "preservedExistingGuides": 788,
+  "cacheCleanup": {
+    "files": 0,
+    "bytes": 0
+  },
+  "independentMainPapers": 2,
+  "temporaryFulltextCleanup": "pending public validation",
+  "explicitBibliographyEdges": 12,
+  "validation": {
+    "checkedAt": "2026-12-07T02:25:02+00:00",
+    "unitTests": {
+      "passed": 53,
+      "failed": 0
+    },
+    "strictBuild": {
+      "papers": 790,
+      "memberships": 885,
+      "topics": 21,
+      "warnings": 0
+    },
+    "preservedCatalogRecords": 788,
+    "oldMetadataExact": true,
+    "oldTrackedGuideDiffs": 0,
+    "citationGraphOldRecordsPreserved": true,
+    "browserQa": "pending deployed bilingual body and image verification"
+  }
+}
