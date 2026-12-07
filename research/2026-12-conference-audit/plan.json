@@ -4,7 +4,7 @@
   "deadline": "2026-12-07T05:30:00Z",
   "timezone": "Asia/Shanghai",
   "automationId": "alphaxiv",
-  "status": "in-progress",
+  "status": "closed-with-remaining-work",
   "scope": {
     "publicationYears": [
       2022,
@@ -80,27 +80,28 @@
     },
     {
       "id": "venue-coverage",
-      "status": "in-progress",
+      "status": "partial-saved",
       "description": "Build official venue/year title indexes, supplement semantic abstract search and verify identities."
     },
     {
       "id": "screening",
-      "status": "in-progress",
+      "status": "partial-saved",
       "description": "Read abstracts and first-party methods, deduplicate, record inclusion/exclusion and propose evidence-based topic changes."
     },
     {
       "id": "citation-expansion",
-      "status": "in-progress",
+      "status": "partial-saved",
       "description": "Expand relevant references and cited-by frontiers in recorded rounds."
     },
     {
       "id": "guides-publication",
-      "status": "in-progress",
-      "description": "Import complete alphaXiv English/Chinese guides or generate through normal signed-in UI; publish only complete sourced batches."
+      "status": "completed",
+      "description": "Import complete alphaXiv English/Chinese guides or generate through normal signed-in UI; publish only complete sourced batches.",
+      "result": "All published batches verified; unresolved candidates remain unpublished."
     },
     {
       "id": "final-audit",
-      "status": "pending",
+      "status": "completed",
       "description": "At deadline report actual coverage, additions, guide counts, remaining causes; remove only temporary automation."
     }
   ],
@@ -114,9 +115,10 @@
     "No completed claim before tests, strict build, exact-SHA Pages success and public content verification."
   ],
   "nextActions": [
-    "Verify batch forty-nine exact-SHA Pages and both public bilingual guides.",
-    "Continue verified citation-derived frontier papers and unresolved official-conference candidates.",
-    "Continue genuine references and cited-by expansion; Scholar SpectralGPT next start=290."
+    "Resume remaining-work.json in Wednesday/Saturday maintenance.",
+    "Start with source/date checks and normal alphaXiv overview generation for the two priority candidates.",
+    "Continue exact identity and semantic screening of official proceedings; Scholar SpectralGPT next start=300.",
+    "Preserve venue distinctions, chronology and existing content; publish only verified bilingual batches."
   ],
   "lastBatch": {
     "checkedAt": "2026-12-07T05:16:36+00:00",
@@ -126,17 +128,28 @@
     ],
     "metadataUpgradedIds": [],
     "papersAfter": 848,
-    "publicationVerification": "pending"
+    "publicationVerification": {
+      "checkedAt": "2026-12-07T05:19:17.767486+00:00",
+      "sha": "a540d7a8185332f7ec9f23e1c376bc7b4ad3df7c",
+      "papers": 848,
+      "alphaXivGuides": 779,
+      "newGuidesVerified": 2,
+      "publicCatalogMatchesLocal": true,
+      "responseCacheFiles": 0,
+      "exactShaVerified": true,
+      "pagesRun": 47755295722,
+      "pagesConclusion": "success"
+    }
   },
-  "lastUpdatedAt": "2026-12-07T05:16:36+00:00",
+  "lastUpdatedAt": "2026-12-07T05:25:13+00:00",
   "coverageSummary": {
-    "checkedAt": "2026-12-06T17:16:47+00:00",
-    "officialTitleIndexesScanned": 43,
-    "parsedTitleCount": 116761,
-    "candidateCount": 3287,
-    "coverageLevel": "43 official title indexes plus 121 AAAI issues scanned; primary abstract review and citation frontiers remain incomplete.",
-    "aaaiIssuesScanned": 121,
-    "aaaiTitlesScanned": 14918
+    "venueYearCells": 59,
+    "actualTitleIndexes": 52,
+    "noMatchingEditionCells": 7,
+    "indexedTitles": 133120,
+    "level": "titles-only; not exhaustive semantic review",
+    "checkedAt": "2026-12-07T05:25:13+00:00",
+    "coverageLevel": "Titles-only plus separately audited primary-source reading and genuine citation expansions; not exhaustive."
   },
   "completedBatches": [
     {
@@ -1826,6 +1839,27 @@
         "pagesRun": 47753644878,
         "pagesConclusion": "success"
       }
+    },
+    {
+      "checkedAt": "2026-12-07T05:16:36+00:00",
+      "addedPaperIds": [
+        "arxiv-2204.03444",
+        "arxiv-2606.29664"
+      ],
+      "metadataUpgradedIds": [],
+      "papersAfter": 848,
+      "publicationVerification": {
+        "checkedAt": "2026-12-07T05:19:17.767486+00:00",
+        "sha": "a540d7a8185332f7ec9f23e1c376bc7b4ad3df7c",
+        "papers": 848,
+        "alphaXivGuides": 779,
+        "newGuidesVerified": 2,
+        "publicCatalogMatchesLocal": true,
+        "responseCacheFiles": 0,
+        "exactShaVerified": true,
+        "pagesRun": 47755295722,
+        "pagesConclusion": "success"
+      }
     }
   ],
   "sourceAccessNotes": {
@@ -1837,5 +1871,8 @@
       "continuationSaved": true,
       "action": "Do not treat authorization error as rate limiting. Preserve remaining cursors and use primary references and Scholar citation pages."
     }
-  }
+  },
+  "closedAt": "2026-12-07T05:25:13+00:00",
+  "closureReason": "Autonomous timebox closeout; delivered verified batches, preserved unresolved candidates and continuation cursors. Scope is not exhausted.",
+  "automationCloseout": "automation-closeout.json"
 }

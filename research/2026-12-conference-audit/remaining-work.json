@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "savedAt": "2026-12-07T05:25:13+00:00",
+  "state": "saved-for-regular-maintenance",
+  "candidateLedger": "candidates.json",
+  "candidateStatusCounts": {
+    "needs-abstract-review": 3768,
+    "published": 326,
+    "already-in-library": 277,
+    "excluded": 3,
+    "excluded-editorial-method-threshold": 1,
+    "excluded-out-of-scope": 1,
+    "excluded-withdrawn-preprint": 1,
+    "held-scope-review": 2,
+    "held-date-review": 1,
+    "excluded-undergraduate-consortium": 1,
+    "needs-primary-review": 6
+  },
+  "firstPriorities": [
+    {
+      "candidate": "candidate-d40c75fb79d8e753",
+      "title": "Obshazard-bench: Benchmarking Multimodal Foundation Models for Real-Time Disaster Intelligence from Raw Earth Observation Streams",
+      "arxiv": "2608.00012",
+      "nextChecks": [
+        "Resolve submission-date/identifier discrepancy",
+        "Verify code/data availability and exact task construction",
+        "Normal UI overview generation, then complete English/Chinese import and publication checks"
+      ]
+    },
+    {
+      "candidate": "candidate-deb818bb0f726ccc",
+      "title": "Auditing GeoFM Evaluation for Field-Extent Segmentation: Label Proxies, Baselines, and When Frozen Features Match Fine-tuning",
+      "arxiv": "2611.00054",
+      "nextChecks": [
+        "Independently verify TMLR decision and publication/submission dates",
+        "Review released metric artifacts and references",
+        "Normal UI overview generation, then complete English/Chinese import and publication checks"
+      ]
+    }
+  ],
+  "officialIdentityPending": [
+    "candidate-767c9b0b0c6308f4",
+    "candidate-27a6789d4ab6d0ac"
+  ],
+  "additionalCitationFrontier": [
+    {
+      "title": "From evolution to autonomous modeling: need-driven self-system and intelligent agent self-evolution for remote sensing detection",
+      "url": "https://www.sciencedirect.com/science/article/pii/S1110866526001428",
+      "screening": "needs-primary-review",
+      "edge": "scholar-edge-0deb831f203ccf53cb82cad5"
+    },
+    {
+      "title": "Advancing remote sensing image interpretation through foundation model composition",
+      "url": "https://www.tandfonline.com/doi/abs/10.1080/2150704X.2026.2693605",
+      "screening": "needs-primary-review",
+      "edge": "scholar-edge-4d61b7ba53eae42454e68faa"
+    },
+    {
+      "title": "Tortho–SatGS: A 3D Gaussian Splatting–based Method for True Orthophoto Generation from Multi-view Satellite Imagery",
+      "url": "https://ieeexplore.ieee.org/abstract/document/11579430/",
+      "screening": "needs-primary-review",
+      "edge": "scholar-edge-5b675bc6aa02d3a4b127ab37"
+    }
+  ],
+  "scholarContinuation": {
+    "seed": "SpectralGPT",
+    "cluster": "11844459546479019649",
+    "lastPageRead": 30,
+    "nextStart": 300,
+    "nextUrl": "https://scholar.google.com/scholar?start=300&hl=en&scisbd=1&as_sdt=2005&sciodt=0,5&cites=11844459546479019649&scipsc="
+  },
+  "arxivBackoff": {
+    "service": "export.arxiv.org API",
+    "observedAt": "2026-12-07T05:10:14.685120+00:00",
+    "httpStatus": 429,
+    "retryNotBefore": "2026-12-07T05:15:14.685120+00:00",
+    "affectedCandidates": [
+      "candidate-767c9b0b0c6308f4",
+      "candidate-27a6789d4ab6d0ac"
+    ],
+    "action": "Pause all export API requests for five minutes; do not interpret rate limit as paper absence. Existing public landing pages and already captured source material remain usable."
+  },
+  "legacyShortGuides": 18,
+  "coverageLimitations": [
+    "Titles-only screening is not semantic abstract review.",
+    "References/cited-by expansion remains open; graph counts are evidence records, not editorially accepted papers.",
+    "Additional venues in the proposed scope have not all been indexed.",
+    "Two latest candidates have matching alphaXiv pages with no overview; no generation request was made and no PDF was downloaded."
+  ]
+}

@@ -88,6 +88,69 @@
     "oldMetadataExact": true,
     "oldTrackedGuideDiffs": 0,
     "citationGraphOldRecordsPreserved": true,
-    "browserQa": "pending deployed bilingual body and image verification"
+    "browserQa": "verified deployed English/Chinese body visibility, all guide images loaded, screenshots inspected"
+  },
+  "publicationVerification": {
+    "checkedAt": "2026-12-07T05:19:17.767486+00:00",
+    "sha": "a540d7a8185332f7ec9f23e1c376bc7b4ad3df7c",
+    "papers": 848,
+    "alphaXivGuides": 779,
+    "newGuidesVerified": 2,
+    "publicCatalogMatchesLocal": true,
+    "responseCacheFiles": 0,
+    "exactShaVerified": true,
+    "pagesRun": 47755295722,
+    "pagesConclusion": "success"
+  },
+  "browserQa": {
+    "checkedAt": "2026-12-07T05:21:18.618356+00:00",
+    "languagesVerified": [
+      "en",
+      "zh"
+    ],
+    "width": 1280,
+    "scrollWidth": 1265,
+    "allGuideImagesLoaded": true,
+    "layoutInspected": true,
+    "images": {
+      "arxiv-2204.03444": [
+        1630,
+        3366,
+        3418
+      ],
+      "arxiv-2606.29664": [
+        1362,
+        2754,
+        1114
+      ]
+    }
+  },
+  "temporaryResponseCleanup": {
+    "checkedAt": "2026-12-07T05:21:18.625280+00:00",
+    "files": 4,
+    "bytes": 32898,
+    "deletedExactFiles": [
+      {
+        "path": "C:\\Users\\liky1\\Documents\\Codex\\2026-12-06\\new-chat\\work\\conference-expansion-staging\\references49.log",
+        "bytes": 7774,
+        "sha256": "d5f0ddbee2bff91a2a12883838ffa826dd83056b882dcfaf5021609dbbe12e51"
+      },
+      {
+        "path": "C:\\Users\\liky1\\Documents\\Codex\\2026-12-06\\new-chat\\work\\conference-expansion-staging\\primary-html49.log",
+        "bytes": 15914,
+        "sha256": "1fb828187795ad566b5e5f4edf4007776502c398a3243f869cc13e1d5dc0ba36"
+      },
+      {
+        "path": "C:\\Users\\liky1\\Documents\\Codex\\2026-12-06\\new-chat\\work\\conference-expansion-staging\\primary49.log",
+        "bytes": 593,
+        "sha256": "26a194d8f5add8f8bd102b9f83d27083122d17d3bd45af456397a76a8173379f"
+      },
+      {
+        "path": "C:\\Users\\liky1\\Documents\\Codex\\2026-12-06\\new-chat\\work\\conference-expansion-staging\\tests49.log",
+        "bytes": 8617,
+        "sha256": "956f89fca417650ed1ba8a377053b308e8df4121abc1c739b849d5655f83b4b6"
+      }
+    ],
+    "retained": "Compact source checks, citation records and production assets. No PDFs downloaded for these alphaXiv-matched papers."
   }
 }

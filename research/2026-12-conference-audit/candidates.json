@@ -131819,7 +131819,122 @@
         "earth-observation",
         "maps-and-cities"
       ]
+    },
+    "candidate-d40c75fb79d8e753": {
+      "title": "Obshazard-bench: Benchmarking Multimodal Foundation Models for Real-Time Disaster Intelligence from Raw Earth Observation Streams",
+      "url": "https://arxiv.org/abs/2608.00012",
+      "venue": "Scholar result; primary venue unverified",
+      "year": 2026,
+      "status": "needs-primary-review",
+      "existingPaperId": null,
+      "discoveries": [
+        {
+          "source": "Google Scholar cited-by GUI",
+          "sourceUrl": "https://scholar.google.com/scholar?start=290&hl=en&scisbd=1&as_sdt=2005&sciodt=0,5&cites=11844459546479019649&scipsc=",
+          "seed": "SpectralGPT",
+          "direction": "cited-by",
+          "depth": 1,
+          "paper": "https://arxiv.org/abs/2608.00012",
+          "edge": "scholar-edge-34896553a14a9a4094f8caae",
+          "checkedAt": "2026-12-07T05:19:05+00:00"
+        }
+      ],
+      "discoveredAt": "2026-12-07T05:19:05+00:00",
+      "arxiv": "2608.00012",
+      "priority": "high",
+      "primaryReview": {
+        "arxiv": "2608.00012",
+        "title": "Obshazard-bench: Benchmarking Multimodal Foundation Models for Real-Time Disaster Intelligence from Raw Earth Observation Streams",
+        "source": "https://arxiv.org/abs/2608.00012",
+        "methodsSource": "https://arxiv.org/html/2608.00012v1",
+        "primarySectionsRead": [
+          "abstract",
+          "II Related Work",
+          "III benchmark",
+          "IV Experiments"
+        ],
+        "observedSubmissionDate": "2026-06-24",
+        "dateReview": "Landing, submission history and HTML say 24 June; identifier prefix is 2608. Preserve discrepancy and verify before publication, rather than derive date from identifier.",
+        "publicationState": "preprint; no official conference acceptance verified",
+        "methodNotes": [
+          "Raw atmospheric sounding: AMSU-A 15, HIRS 20 and MHS 5 channels, paired with ground observations and event context.",
+          "Table I: 127 historical events, 62 countries, 4202 VQA samples, 28 hazard subcategories; three lifecycle stages.",
+          "Zero-shot evaluation; normalized task-aware soft scores with equal-weight aggregation. Scores are not exact-match accuracy.",
+          "Historical-event evaluation does not itself establish live operational reliability or end-to-end latency."
+        ],
+        "nextChecks": [
+          "Resolve submission-date/identifier discrepancy",
+          "Verify code/data availability and exact task construction",
+          "Normal UI overview generation, then complete English/Chinese import and publication checks"
+        ],
+        "candidate": "candidate-d40c75fb79d8e753",
+        "checkedAt": "2026-12-07T05:23:13+00:00",
+        "alphaXivUrl": "https://www.alphaxiv.org/abs/2608.00012",
+        "alphaXivState": "matching paper page exists; UI explicitly shows no overview",
+        "generationState": "not-requested",
+        "downloadedPdf": false
+      }
+    },
+    "candidate-deb818bb0f726ccc": {
+      "title": "Auditing GeoFM Evaluation for Field-Extent Segmentation: Label Proxies, Baselines, and When Frozen Features Match Fine-tuning",
+      "url": "https://arxiv.org/abs/2611.00054",
+      "venue": "Scholar result; primary venue unverified",
+      "year": 2026,
+      "status": "needs-primary-review",
+      "existingPaperId": null,
+      "discoveries": [
+        {
+          "source": "Google Scholar cited-by GUI",
+          "sourceUrl": "https://scholar.google.com/scholar?start=290&hl=en&scisbd=1&as_sdt=2005&sciodt=0,5&cites=11844459546479019649&scipsc=",
+          "seed": "SpectralGPT",
+          "direction": "cited-by",
+          "depth": 1,
+          "paper": "https://arxiv.org/abs/2611.00054",
+          "edge": "scholar-edge-7f12c04ad8e5e1bd0417a3b3",
+          "checkedAt": "2026-12-07T05:19:05+00:00"
+        }
+      ],
+      "discoveredAt": "2026-12-07T05:19:05+00:00",
+      "arxiv": "2611.00054",
+      "priority": "high",
+      "primaryReview": {
+        "arxiv": "2611.00054",
+        "title": "Auditing GeoFM Evaluation for Field-Extent Segmentation: Label Proxies, Baselines, and When Frozen Features Match Fine-tuning",
+        "source": "https://arxiv.org/abs/2611.00054",
+        "methodsSource": "https://arxiv.org/html/2611.00054v1",
+        "primarySectionsRead": [
+          "abstract",
+          "3 Setup",
+          "5 frozen versus full fine-tuning",
+          "9 Discussion, Limitations, Conclusion"
+        ],
+        "authors": [
+          "Santosh Pant"
+        ],
+        "observedSubmissionDate": "2026-10-11",
+        "dateReview": "Landing and HTML say 11 October; identifier prefix is 2611. Preserve discrepancy pending independent check.",
+        "publicationState": "arXiv reports TMLR August 2026; publisher decision not independently verified",
+        "claimedPublisherSource": "https://openreview.net/forum?id=qRXVTe1yYp",
+        "publisherCheck": "OpenReview GUI displayed browser verification. Did not solve or bypass challenge; keep venue unverified.",
+        "methodNotes": [
+          "Single-date Sentinel-2, six countries; polygon-derived per-pixel field extent versus WorldCover cropland proxy, not parcel-instance or boundary delineation.",
+          "Matched decoder and ten training seeds for frozen/full-FT; 9/12 in-region cells equivalent at 0.02 AUROC. This is not an IoU-equivalence claim.",
+          "U-Net leads AUROC/AP on all 30 transfers; excluding Kenya gives an explicitly exploratory subset.",
+          "Trainable parameter reduction is auditable; GPU-minute estimates were unlogged. U-Net and GeoFM schedules are not compute-matched."
+        ],
+        "nextChecks": [
+          "Independently verify TMLR decision and publication/submission dates",
+          "Review released metric artifacts and references",
+          "Normal UI overview generation, then complete English/Chinese import and publication checks"
+        ],
+        "candidate": "candidate-deb818bb0f726ccc",
+        "checkedAt": "2026-12-07T05:23:13+00:00",
+        "alphaXivUrl": "https://www.alphaxiv.org/abs/2611.00054",
+        "alphaXivState": "matching paper page exists; UI explicitly shows no overview",
+        "generationState": "not-requested",
+        "downloadedPdf": false
+      }
     }
   },
-  "updatedAt": "2026-12-07T05:16:36+00:00"
+  "updatedAt": "2026-12-07T05:23:13+00:00"
 }

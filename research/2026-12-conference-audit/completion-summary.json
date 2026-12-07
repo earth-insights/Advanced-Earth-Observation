@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-12-07T05:25:13+00:00",
+  "state": "verified-delivery-with-remaining-work",
+  "baselinePapers": 524,
+  "papers": 848,
+  "netAddedPapers": 324,
+  "memberships": 971,
+  "topics": 21,
+  "alphaXivBilingualFullGuides": 779,
+  "independentBilingualLongGuides": 51,
+  "legacyShortGuides": 18,
+  "coverage": {
+    "venueYearCells": 59,
+    "actualTitleIndexes": 52,
+    "noMatchingEditionCells": 7,
+    "indexedTitles": 133120,
+    "level": "titles-only; not exhaustive semantic review"
+  },
+  "citationGraph": {
+    "nodes": 8570,
+    "evidenceEdges": 12137,
+    "recordedExpansions": 254,
+    "notAllEditoriallyIncluded": true
+  },
+  "lastContentPublication": {
+    "checkedAt": "2026-12-07T05:19:17.767486+00:00",
+    "sha": "a540d7a8185332f7ec9f23e1c376bc7b4ad3df7c",
+    "papers": 848,
+    "alphaXivGuides": 779,
+    "newGuidesVerified": 2,
+    "publicCatalogMatchesLocal": true,
+    "responseCacheFiles": 0,
+    "exactShaVerified": true,
+    "pagesRun": 47755295722,
+    "pagesConclusion": "success"
+  },
+  "validation": {
+    "checkedAt": "2026-12-07T05:17:47+00:00",
+    "unitTests": {
+      "passed": 54,
+      "failed": 0
+    },
+    "strictBuild": {
+      "papers": 848,
+      "memberships": 971,
+      "topics": 21,
+      "warnings": 0
+    },
+    "preservedCatalogRecords": 846,
+    "oldMetadataExact": true,
+    "oldTrackedGuideDiffs": 0,
+    "citationGraphOldRecordsPreserved": true,
+    "browserQa": "verified deployed English/Chinese body visibility, all guide images loaded, screenshots inspected"
+  },
+  "activeGenerationRequests": 0,
+  "remainingWork": "remaining-work.json",
+  "temporaryPdfFilesRemainingInTaskStaging": 0,
+  "regularSchedule": "Wednesday and Saturday 09:00 Asia/Shanghai; preserved",
+  "temporaryAutomation": {
+    "id": "alphaxiv",
+    "deleteStatus": "deleted",
+    "confirmedBy": "Codex automation_update tool result"
+  },
+  "regularAutomation": {
+    "id": "https-github-com-earth-insights-advanced-earth-observation-https-githu",
+    "status": "ACTIVE",
+    "rrule": "RRULE:FREQ=WEEKLY;INTERVAL=1;BYHOUR=9;BYMINUTE=0;BYDAY=WE,SA",
+    "schedulePreserved": true,
+    "continuationQueueAddedToPrompt": true
+  }
+}
