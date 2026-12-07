@@ -1,0 +1,3318 @@
+{
+  "schemaVersion": 1,
+  "papers": {
+    "2412.01745": {
+      "arxiv": "2412.01745",
+      "candidate": "candidate-29d27edb5b24c568",
+      "title": "Horizon-GS: Unified 3D Gaussian Splatting for Large-Scale Aerial-to-Ground Scenes",
+      "source": "https://arxiv.org/html/2412.01745v1",
+      "checkedAt": "2026-12-07T01:44:08+00:00",
+      "downloadedPdf": false,
+      "status": "primary-bibliography-parsed",
+      "sourceSha256": "d3af0be7134ed5b1d9a25d9a35be7a4be8f868c45c2f21dd3970476205138374",
+      "bibliographyCount": 47,
+      "parsedBibliographyTitles": 44,
+      "references": [
+        {
+          "title": "Optimizing the latent space of generative networks",
+          "year": 2017,
+          "arxiv": "1707.05776",
+          "source": "https://arxiv.org/html/2412.01745v1#bib.bib1",
+          "edge": "pair-168e36445da9283bfc328c5c",
+          "referenceTextSha256": "6f07405038503f76fb07f2ff7f8ee9ceb930955fcf7f6e4aad879441ebb6fed7"
+        },
+        {
+          "title": "Tensorf: Tensorial radiance fields",
+          "year": 2022,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2412.01745v1#bib.bib2",
+          "edge": "pair-c13ae4570e6eadd384658841",
+          "referenceTextSha256": "576d97d44c5456c99087deaebbdcd9c130f177b72fd78f310b6d354a4bd9740c"
+        },
+        {
+          "title": "Dogaussian: Distributed-oriented gaussian splatting for large-scale 3d reconstruction via gaussian consensus",
+          "year": 2024,
+          "arxiv": "2405.13943",
+          "source": "https://arxiv.org/html/2412.01745v1#bib.bib3",
+          "edge": "pair-08a55d27efe65a6a9e951e6d",
+          "referenceTextSha256": "cf5d1b21425dfbc1a97dbc820acd6271f72e4f6cbeab2b2ec1011dbda8a9e339"
+        },
+        {
+          "title": "Periodic vibration gaussian: Dynamic urban scene reconstruction and real-time rendering",
+          "year": 2023,
+          "arxiv": "2311.18561",
+          "source": "https://arxiv.org/html/2412.01745v1#bib.bib4",
+          "edge": "pair-839a115e68c4efea90833d31",
+          "referenceTextSha256": "afdd6df3ee0f946e7470df2ea3a0f259ae23cea0bea5a5279e519c572b9a1cf2"
+        },
+        {
+          "title": "Sfm with mrfs: Discrete-continuous optimization for large-scale structure from motion",
+          "year": 2012,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2412.01745v1#bib.bib5",
+          "edge": "pair-4ca889e7806d21c923f4a319",
+          "referenceTextSha256": "24934784bf5916fe8b1adc85745e75d73f71ac2f963171cba5549efb71aab4ed"
+        },
+        {
+          "title": "Plenoxels: Radiance fields without neural networks",
+          "year": 2022,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2412.01745v1#bib.bib6",
+          "edge": "pair-0d348eab2041aa4520984572",
+          "referenceTextSha256": "56fb64bcedcd2c68f56ccd09b4c4b4c5202c6670ccf915a99de90f1a0e07133a"
+        },
+        {
+          "title": "Sugar: Surface-aligned gaussian splatting for efficient 3d mesh reconstruction and high-quality mesh rendering",
+          "year": 2024,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2412.01745v1#bib.bib7",
+          "edge": "pair-a5f7305d8cc6f0dd9e810979",
+          "referenceTextSha256": "647aa8979494d84524eb897e9eb922478ee82282ceafc3b270436409e1ba89d0"
+        },
+        {
+          "title": "2d gaussian splatting for geometrically accurate radiance fields",
+          "year": 2024,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2412.01745v1#bib.bib8",
+          "edge": "pair-027b7219aa7756f86603cbdf",
+          "referenceTextSha256": "023d50c44d8a12f7484e61609e1c176450edeeb277f98cb1ae11a0aa64d7e13d"
+        },
+        {
+          "title": "3d gaussian splatting for real-time radiance field rendering",
+          "year": 2023,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2412.01745v1#bib.bib9",
+          "edge": "pair-ca7b7193a89a56d71930315a",
+          "referenceTextSha256": "0718b9759f8f21437510216b4abbfa18ca8f063071e548234ce9fbb96db43dc8"
+        },
+        {
+          "title": "A hierarchical 3d gaussian representation for real-time rendering of very large datasets",
+          "year": 2024,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2412.01745v1#bib.bib10",
+          "edge": "pair-14748f8cecacd0b26d3558db",
+          "referenceTextSha256": "7f3870e6e20206a80f63531cec558b9ab507cda976dcb30174493b7817adb85c"
+        },
+        {
+          "title": "Retinags: Scalable training for dense scene rendering with billion-scale 3d gaussians",
+          "year": 2024,
+          "arxiv": "2406.11836",
+          "source": "https://arxiv.org/html/2412.01745v1#bib.bib11",
+          "edge": "pair-66e667e05cd2fa12e6e729f1",
+          "referenceTextSha256": "8fa1cde85fb55e5ea2753c4674ab68ff61397c8e82df3938dc676e6ed9783bc9"
+        },
+        {
+          "title": "Matrixcity: A large-scale city dataset for city-scale neural rendering and beyond",
+          "year": 2023,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2412.01745v1#bib.bib12",
+          "edge": "pair-7cb42279a7cbde95a0a8f299",
+          "referenceTextSha256": "8303d2cc83b5a3b736702c8f3e7eebee60abae81994c1e83b29bb0b3cd1c91fc"
+        },
+        {
+          "title": "Kitti-360: A novel dataset and benchmarks for urban scene understanding in 2d and 3d",
+          "year": 2022,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2412.01745v1#bib.bib13",
+          "edge": "pair-aae34fa7c6e7b487e1ea6f43",
+          "referenceTextSha256": "59793f2afa67c39bb7525b183a78c3a31957437b5f1370cb6fc8b79f5cb147e9"
+        },
+        {
+          "title": "Vastgaussian: Vast 3d gaussians for large scene reconstruction",
+          "year": 2024,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2412.01745v1#bib.bib14",
+          "edge": "pair-81cf9840423eadf6b529f71d",
+          "referenceTextSha256": "5c7843a27689cf54280628312e74a295453f6bc813a9eeb8b8b2642b86e3830e"
+        },
+        {
+          "title": "Capturing, reconstructing, and simulating: the urbanscene3d dataset",
+          "year": 2022,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2412.01745v1#bib.bib15",
+          "edge": "pair-1296bbb8c5b4a87c1268f4ca",
+          "referenceTextSha256": "11c5dcd5b11c5c9eeba9660908ea16ff1603674cda0a93f70eb44c10e802a7cc"
+        },
+        {
+          "title": "Real-time neural rasterization for large scenes",
+          "year": 2023,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2412.01745v1#bib.bib16",
+          "edge": "pair-3d112d134d08c57eeb6aaaa2",
+          "referenceTextSha256": "53cbe2ad5eb96d48ac1d757497664b6e398e30db7476b3d805b4a3989dfb2717"
+        },
+        {
+          "title": "Neural sparse voxel fields",
+          "year": 2020,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2412.01745v1#bib.bib17",
+          "edge": "pair-e0b5bd9c3ff2fb51941da4ee",
+          "referenceTextSha256": "006cefcbd4ee6ac6af63d4b011736fc8589e07fca5c988ad7ea1ee479a616dd1"
+        },
+        {
+          "title": "Citygaussian: Real-time high-quality large-scale scene rendering with gaussians",
+          "year": 2024,
+          "arxiv": "2404.01133",
+          "source": "https://arxiv.org/html/2412.01745v1#bib.bib18",
+          "edge": "pair-137e5769f2a06a000f136aa3",
+          "referenceTextSha256": "333a0be3e34e7e5406f97f64303ff779b15d8784633c978380aa57ea304d5673"
+        },
+        {
+          "title": "Scaffold-gs: Structured 3d gaussians for view-adaptive rendering",
+          "year": 2023,
+          "arxiv": "2312.00109",
+          "source": "https://arxiv.org/html/2412.01745v1#bib.bib19",
+          "edge": "pair-6c69e65cbd2ed57a3ac7fa13",
+          "referenceTextSha256": "9a45a971407a09f2dc1b098502b019d1b103b94dd04d5b05960a5b7b8c5f3fe0"
+        },
+        {
+          "title": "Nerf: Representing scenes as neural radiance fields for view synthesis",
+          "year": 2021,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2412.01745v1#bib.bib20",
+          "edge": "pair-0516f49d3935b16fcb74e63c",
+          "referenceTextSha256": "21954f0ff92d25c1c8dad5a454e203482b399e7e634be0840e407a1e7a319c48"
+        },
+        {
+          "title": "Instant neural graphics primitives with a multiresolution hash encoding",
+          "year": 2022,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2412.01745v1#bib.bib21",
+          "edge": "pair-40958d8270783ed573a695d1",
+          "referenceTextSha256": "888765793cbc58e39993db53ed11b8b931cc1060b9fcb3e243c51a92fa17081e"
+        },
+        {
+          "title": "Octree-gs: Towards consistent real-time rendering with lod-structured 3d gaussians",
+          "year": null,
+          "arxiv": "2403.17898",
+          "source": "https://arxiv.org/html/2412.01745v1#bib.bib24",
+          "edge": "pair-10e1bf9d190ea1ee56590f10",
+          "referenceTextSha256": "6657fbd6adc78a517a3602ed03cc8be38b19ad50c7fc718b1b8e0d1f6b5462c3"
+        },
+        {
+          "title": "Grounded sam: Assembling open-world models for diverse visual tasks",
+          "year": null,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2412.01745v1#bib.bib25",
+          "edge": "pair-b1c1ebc0f2283a32a88e300c",
+          "referenceTextSha256": "fa162f0ebfcd082caf918e8eb6db27fa85be477cd7f709cd5f09c9caab436248"
+        },
+        {
+          "title": "Direct voxel grid optimization: Super-fast convergence for radiance fields reconstruction",
+          "year": 2022,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2412.01745v1#bib.bib26",
+          "edge": "pair-27dbcc9f83cd3e2d4f7f399f",
+          "referenceTextSha256": "3ecb934c3e045ff528d8ee37696a61394f7ed8ff25194d80d2372fd87f956bc6"
+        },
+        {
+          "title": "Block-nerf: Scalable large scene neural view synthesis",
+          "year": 2022,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2412.01745v1#bib.bib27",
+          "edge": "pair-55171f020da49fea21353893",
+          "referenceTextSha256": "c4b229f6e2a2828b2d269c408bf3ff3d16da0470e4619aad0ae0c097032fc039"
+        },
+        {
+          "title": "Dreamgaussian: Generative gaussian splatting for efficient 3d content creation",
+          "year": 2023,
+          "arxiv": "2309.16653",
+          "source": "https://arxiv.org/html/2412.01745v1#bib.bib28",
+          "edge": "pair-d5c71e355cf9bf7b99bd513a",
+          "referenceTextSha256": "084a29a7853f01e8d0016b72e17d5ba14a3b4b38d43e21ef06c19413039a7112"
+        },
+        {
+          "title": "Lgm: Large multi-view gaussian model for high-resolution 3d content creation",
+          "year": 2024,
+          "arxiv": "2402.05054",
+          "source": "https://arxiv.org/html/2412.01745v1#bib.bib29",
+          "edge": "pair-81727bafd6e15f419e5a3740",
+          "referenceTextSha256": "6db99bccbc71da8dc604b6824ca5dabf57d8838197fc1f6af1368a885842499e"
+        },
+        {
+          "title": "Mega-nerf: Scalable construction of large-scale nerfs for virtual fly-throughs",
+          "year": 2022,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2412.01745v1#bib.bib30",
+          "edge": "pair-f9a3ea1f26d0b6e59939a647",
+          "referenceTextSha256": "366e199abb127b7d5c46db55df38f102e3808e35043833ba146fee6a72295967"
+        },
+        {
+          "title": "Image quality assessment: from error visibility to structural similarity",
+          "year": 2004,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2412.01745v1#bib.bib31",
+          "edge": "pair-39a3588d46f0a2eb92caad33",
+          "referenceTextSha256": "2fa60f6a75208005c9efdc5a7fd65f90930ba99e3c1932b3ec5132a916273fae"
+        },
+        {
+          "title": "Editable scene simulation for autonomous driving via collaborative llm-agents",
+          "year": 2024,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2412.01745v1#bib.bib32",
+          "edge": "pair-257ed430c137985689391996",
+          "referenceTextSha256": "7dd287e03779ee95805004e60c9b75fd50419a67fb8548c41d9bb6511455b9c3"
+        },
+        {
+          "title": "Bungeenerf: Progressive neural radiance field for extreme multi-scale scene rendering",
+          "year": 2022,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2412.01745v1#bib.bib33",
+          "edge": "pair-35581013e3e73e219aa746c5",
+          "referenceTextSha256": "37cd556a5eacdf77a2da34639fbdb50d6598cd3f96593d27a4819162fa1a5b42"
+        },
+        {
+          "title": "Assetfield: Assets mining and reconfiguration in ground feature plane representation",
+          "year": 2023,
+          "arxiv": "2303.13953",
+          "source": "https://arxiv.org/html/2412.01745v1#bib.bib34",
+          "edge": "pair-1f5393258acbaecae88748a3",
+          "referenceTextSha256": "29cca622939d5d925c19bb1b51fd34ad9a06b55695fa7bc7a3c10e8c2c7fbf73"
+        },
+        {
+          "title": "Nerf director: Revisiting view selection in neural volume rendering",
+          "year": 2024,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2412.01745v1#bib.bib35",
+          "edge": "pair-5ad318408d7f03e1cb0c539e",
+          "referenceTextSha256": "9fcf2106b674487a5c659bd7f46708f8b3377c434d95abb1389c7d555171cf2f"
+        },
+        {
+          "title": "Grid-guided neural radiance fields for large urban scenes",
+          "year": 2023,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2412.01745v1#bib.bib36",
+          "edge": "pair-ad21efc59a68af95ef9dfcdc",
+          "referenceTextSha256": "ff899057bfba61ba83ebab0f58086255f15582332ab5e55b0b0c5d134a8fffc7"
+        },
+        {
+          "title": "Grm: Large gaussian reconstruction model for efficient 3d reconstruction and generation",
+          "year": 2024,
+          "arxiv": "2403.14621",
+          "source": "https://arxiv.org/html/2412.01745v1#bib.bib37",
+          "edge": "pair-6f819b3dee75bddf937aef6b",
+          "referenceTextSha256": "5f674a717fa7a21890433c644c7d3a880182a1ce6005baa5ff71c4695db19fc0"
+        },
+        {
+          "title": "Street gaussians for modeling dynamic urban scenes",
+          "year": 2024,
+          "arxiv": "2401.01339",
+          "source": "https://arxiv.org/html/2412.01745v1#bib.bib38",
+          "edge": "pair-2fce7aaf6d9d33fe6068238a",
+          "referenceTextSha256": "b1caa6782728f399883db1282125bb2fb1ce164fccaa9c08588b0859751852cf"
+        },
+        {
+          "title": "Gsdf: 3dgs meets sdf for improved rendering and reconstruction",
+          "year": null,
+          "arxiv": "2403.16964",
+          "source": "https://arxiv.org/html/2412.01745v1#bib.bib40",
+          "edge": "pair-5f26dae4a178f0c1afa181fc",
+          "referenceTextSha256": "f991202076aa952192e8e8f2afa8fef31503edff47ff93434c11e4e76dce675b"
+        },
+        {
+          "title": "Gaussian opacity fields: Efficient and compact surface reconstruction in unbounded scenes",
+          "year": null,
+          "arxiv": "2404.10772",
+          "source": "https://arxiv.org/html/2412.01745v1#bib.bib41",
+          "edge": "pair-0a2637366c4433ef1e886e0b",
+          "referenceTextSha256": "a284ad0ccabaaab72013c48614fc6429bb4b7ed47b059752a6278fb3e3debc06"
+        },
+        {
+          "title": "Gs-lrm: Large reconstruction model for 3d gaussian splatting",
+          "year": 2025,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2412.01745v1#bib.bib42",
+          "edge": "pair-9fd3e58fc401110d08ddf02e",
+          "referenceTextSha256": "8487c61b0344a365c46786b672792adeb04260e8214080ed8070ad138814e21a"
+        },
+        {
+          "title": "The unreasonable effectiveness of deep features as a perceptual metric",
+          "year": 2018,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2412.01745v1#bib.bib43",
+          "edge": "pair-0508618bc25de8f1c2d79e37",
+          "referenceTextSha256": "6471e0f405c0648d47ea3ba4e8a6801c5e56980f245e19168d0ad77b4b526c69"
+        },
+        {
+          "title": "Drone-assisted road gaussian splatting with cross-view uncertainty",
+          "year": 2024,
+          "arxiv": "2408.15242",
+          "source": "https://arxiv.org/html/2412.01745v1#bib.bib44",
+          "edge": "pair-c631f7a11ab14235823aa8b3",
+          "referenceTextSha256": "8443ab359267a24bb318dfc41ced89a84dcee11f79eacae4e3ef5ff6a06e6aea"
+        },
+        {
+          "title": "On scaling up 3d gaussian splatting training",
+          "year": 2024,
+          "arxiv": "2406.18533",
+          "source": "https://arxiv.org/html/2412.01745v1#bib.bib45",
+          "edge": "pair-dec3b4051835b64687440abb",
+          "referenceTextSha256": "fa37bb8af4474647c1a5708d995dae48e84474fc558c881592eeae4330116864"
+        },
+        {
+          "title": "Switch-nerf: Learning scene decomposition with mixture of experts for large-scale neural radiance fields",
+          "year": 2022,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2412.01745v1#bib.bib46",
+          "edge": "pair-2c2bf525fcd6bf63631c1da6",
+          "referenceTextSha256": "e0d255e167507910b1d57e0b4b278b3c0149b60abd52f4cbeb36fe2ea44fa810"
+        },
+        {
+          "title": "Drivinggaussian: Composite gaussian splatting for surrounding dynamic autonomous driving scenes",
+          "year": 2024,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2412.01745v1#bib.bib47",
+          "edge": "pair-d9221ac963c2eb5d9172e2d6",
+          "referenceTextSha256": "08fffb5fa3086b5c5540af5a4589c80ca22a04c4f52ae080078e4c067821de3b"
+        }
+      ],
+      "frontierReferenceCandidates": [
+        {
+          "title": "Periodic vibration gaussian: Dynamic urban scene reconstruction and real-time rendering",
+          "year": 2023,
+          "arxiv": "2311.18561",
+          "source": "https://arxiv.org/html/2412.01745v1#bib.bib4",
+          "edge": "pair-839a115e68c4efea90833d31",
+          "referenceTextSha256": "afdd6df3ee0f946e7470df2ea3a0f259ae23cea0bea5a5279e519c572b9a1cf2",
+          "candidate": "candidate-6b685068518e3cc0",
+          "existingPaperId": null
+        },
+        {
+          "title": "Kitti-360: A novel dataset and benchmarks for urban scene understanding in 2d and 3d",
+          "year": 2022,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2412.01745v1#bib.bib13",
+          "edge": "pair-aae34fa7c6e7b487e1ea6f43",
+          "referenceTextSha256": "59793f2afa67c39bb7525b183a78c3a31957437b5f1370cb6fc8b79f5cb147e9",
+          "candidate": "candidate-db1f29a06857b632",
+          "existingPaperId": null
+        },
+        {
+          "title": "Grid-guided neural radiance fields for large urban scenes",
+          "year": 2023,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2412.01745v1#bib.bib36",
+          "edge": "pair-ad21efc59a68af95ef9dfcdc",
+          "referenceTextSha256": "ff899057bfba61ba83ebab0f58086255f15582332ab5e55b0b0c5d134a8fffc7",
+          "candidate": "candidate-2872b92881d10157",
+          "existingPaperId": null
+        },
+        {
+          "title": "Street gaussians for modeling dynamic urban scenes",
+          "year": 2024,
+          "arxiv": "2401.01339",
+          "source": "https://arxiv.org/html/2412.01745v1#bib.bib38",
+          "edge": "pair-2fce7aaf6d9d33fe6068238a",
+          "referenceTextSha256": "b1caa6782728f399883db1282125bb2fb1ce164fccaa9c08588b0859751852cf",
+          "candidate": "candidate-1ab1d5bfbb4852f2",
+          "existingPaperId": null
+        },
+        {
+          "title": "Drone-assisted road gaussian splatting with cross-view uncertainty",
+          "year": 2024,
+          "arxiv": "2408.15242",
+          "source": "https://arxiv.org/html/2412.01745v1#bib.bib44",
+          "edge": "pair-c631f7a11ab14235823aa8b3",
+          "referenceTextSha256": "8443ab359267a24bb318dfc41ced89a84dcee11f79eacae4e3ef5ff6a06e6aea",
+          "candidate": "candidate-c1291fad14e95949",
+          "existingPaperId": null
+        }
+      ],
+      "reviewedSectionEvidence": [
+        {
+          "heading": "2 Related work",
+          "characters": 2490,
+          "sha256": "fa9ca92f925e4291887b946d6c3d9770ac4b643d426add353dc43cb22210a4e4"
+        },
+        {
+          "heading": "5 Experiments",
+          "characters": 7388,
+          "sha256": "194ab874d5dc91f579ad9e8919cd99edf923e186e0fff260f08911e3bd119684"
+        },
+        {
+          "heading": "5.1 Experimental Setup",
+          "characters": 3092,
+          "sha256": "e7b60126942ec93f4e895b52167103ff65dc6ef49fa53c3abc49683114d2bcbf"
+        },
+        {
+          "heading": "5.2 Results Analysis",
+          "characters": 2561,
+          "sha256": "f154a23297023c95443b2b4527fdc04e30ed1e8a77dfa29b07c549f7679e86d1"
+        },
+        {
+          "heading": "9 More Experiments",
+          "characters": 1232,
+          "sha256": "38b8cbe11f8bd7b65082d54e39381a4eb9c2cc80ed036e87f809db3dac63b1f4"
+        },
+        {
+          "heading": "9.2 More Quantitative Results",
+          "characters": 302,
+          "sha256": "d6db59ba78ca84d6cbc94f1de0cbdc51f60f0ff35ec154f03e8adb5f6365f811"
+        }
+      ],
+      "tableEvidence": [
+        {
+          "characters": 1290,
+          "sha256": "d586554f58a606af53d03212e532ee027d94a857c512bf507a6c915d365399ba"
+        },
+        {
+          "characters": 1383,
+          "sha256": "f155cfcda8958950282a314bf8af5a27c339e7e6d8ff969ca7f2f1da570d880c"
+        }
+      ]
+    },
+    "2406.02776": {
+      "arxiv": "2406.02776",
+      "candidate": "candidate-68431b1bb57c7b33",
+      "title": "MeshVPR: Citywide Visual Place Recognition Using 3D Meshes",
+      "source": "https://arxiv.org/html/2406.02776v2",
+      "checkedAt": "2026-12-07T01:44:10+00:00",
+      "downloadedPdf": false,
+      "status": "primary-bibliography-parsed",
+      "sourceSha256": "5c6b24f67ab0ab8a7c084fc84c3dc2877c846858e8e0e6acdf866215c1d7710c",
+      "bibliographyCount": 71,
+      "parsedBibliographyTitles": 71,
+      "references": [
+        {
+          "title": "Idda: A large-scale multi-domain dataset for autonomous driving",
+          "year": 2020,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2406.02776v2#bib.bib1",
+          "edge": "pair-5e04e9fe3634f22bdc04d42c",
+          "referenceTextSha256": "96de70f90f955eaa461f29a02845282d4e304a329afe756cc50a4d3081533e3f"
+        },
+        {
+          "title": "GSV-Cities: Toward appropriate supervised visual place recognition",
+          "year": 2022,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2406.02776v2#bib.bib2",
+          "edge": "pair-fcf3c026350c03da8c4279d1",
+          "referenceTextSha256": "1a964f56d77d35a6698466630f9af25577e9e04e2ab2abb9dc5aca845e83a9ed"
+        },
+        {
+          "title": "MixVPR: Feature mixing for visual place recognition",
+          "year": 2023,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2406.02776v2#bib.bib3",
+          "edge": "pair-eac26e75dbf52248330bb42c",
+          "referenceTextSha256": "fdecf22852947c066db96e71b2fdddb89660d0f921c4fb6b82ad919fd3531cde"
+        },
+        {
+          "title": "Three things everyone should know to improve object retrieval",
+          "year": 2012,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2406.02776v2#bib.bib4",
+          "edge": "pair-4cef20215193a08176fe02ea",
+          "referenceTextSha256": "2c2a29f4587b925047e247d845007569f57892c7b43d3cadd9dfc4f646b1a460"
+        },
+        {
+          "title": "NetVLAD: CNN architecture for weakly supervised place recognition",
+          "year": 2017,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2406.02776v2#bib.bib5",
+          "edge": "pair-3a67a7b76fe0acb3ac58ee57",
+          "referenceTextSha256": "cd1f6072011f8990902acb29d1e7fcb6920e24e3e632f54493f3ed395269a762"
+        },
+        {
+          "title": "Visual Geo-localization of Non-photographic Depictions via 2D–3D Alignment, pp",
+          "year": 2016,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2406.02776v2#bib.bib6",
+          "edge": "pair-2fd990020fc1ac1be3522e22",
+          "referenceTextSha256": "73c43a4efaab88b03b38cf50eba46e2a70c3fbe9c600c5c389cb553303f54931"
+        },
+        {
+          "title": "Neural codes for image retrieval",
+          "year": 2014,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2406.02776v2#bib.bib7",
+          "edge": "pair-fc1f608cd99647094e85a1b1",
+          "referenceTextSha256": "a5caa226cb710fa868412da7e8214d066973d7763a0342aab08e3d1aa1e1d022"
+        },
+        {
+          "title": "Rethinking visual geo-localization for large-scale applications",
+          "year": 2022,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2406.02776v2#bib.bib8",
+          "edge": "pair-94968301acd11389c0c53b4c",
+          "referenceTextSha256": "0de715119c20def1ec4857fe91946b6685a9bfed950c7c3f6e43304ef6630926"
+        },
+        {
+          "title": "Adaptive-attentive geolocalization from few queries: A hybrid approach",
+          "year": 2021,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2406.02776v2#bib.bib9",
+          "edge": "pair-34757c194c0418d4f894058e",
+          "referenceTextSha256": "6af5a5b5d79e30696831bd645de6a7113bd30bde1c6e643cf67b23a234084688"
+        },
+        {
+          "title": "Eigenplaces: Training viewpoint robust models for visual place recognition",
+          "year": 2023,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2406.02776v2#bib.bib10",
+          "edge": "pair-925f42644522ca9df9681fbc",
+          "referenceTextSha256": "7ff452a08aecf87d95ccfecbef3541fa963fd33ac1c481227d618594121689a7"
+        },
+        {
+          "title": "Deep metric learning to rank",
+          "year": 2019,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2406.02776v2#bib.bib11",
+          "edge": "pair-e97168f5963fd861ce12b295",
+          "referenceTextSha256": "741cb5f8aa49ca2f640c5f2e3ddb2a024e64d702d879f21ecb1018a4833eb9c1"
+        },
+        {
+          "title": "Efficient underground tunnel place recognition algorithm based on farthest point subsampling and dual-attention transformer",
+          "year": 2023,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2406.02776v2#bib.bib12",
+          "edge": "pair-8e5e777f8b9eadc2af705ea9",
+          "referenceTextSha256": "9d405a5570fb4a203e025dc67f48f89107b6653e427b395a358dc0a096645b65"
+        },
+        {
+          "title": "Hierarchical visual localization for visually impaired people using multimodal images",
+          "year": 2020,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2406.02776v2#bib.bib13",
+          "edge": "pair-8472f2f5cae5b36c5b71435f",
+          "referenceTextSha256": "82ed7c09579bd7538eeaab5566772608510eaf33a03177f4878892eaf426e2cd"
+        },
+        {
+          "title": "Paris-CARLA-3D: A real and synthetic outdoor point cloud dataset for challenging tasks in 3D mapping",
+          "year": 2072,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2406.02776v2#bib.bib14",
+          "edge": "pair-f03e781f6181c258d1e36931",
+          "referenceTextSha256": "187bd5d448ab20650319514ad3dabef733e7686d96d671eb1a7b1dc155a71cdc"
+        },
+        {
+          "title": "CARLA: An open urban driving simulator",
+          "year": 2017,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2406.02776v2#bib.bib15",
+          "edge": "pair-a96f393e50f15312da64c135",
+          "referenceTextSha256": "61380b5d86d452738972294da167379bcaad969d47f669599dbc5fbdb746825c"
+        },
+        {
+          "title": "Self-supervising fine-grained region similarities for large-scale image localization",
+          "year": 2020,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2406.02776v2#bib.bib16",
+          "edge": "pair-3b0efa45382bb4a7fe237265",
+          "referenceTextSha256": "e7d3911536cc7e59e11f56c6d7caceb34de9c3b684a090696ab8c1639fdfda0d"
+        },
+        {
+          "title": "Multi-process fusion: Visual place recognition using multiple image processing methods",
+          "year": 2019,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2406.02776v2#bib.bib17",
+          "edge": "pair-74936ba68191d385e798c630",
+          "referenceTextSha256": "144e027ad64a9ced6540c7f3a92f9fb41d88e04c79cbaeea1cf7fb556a994ac5"
+        },
+        {
+          "title": "From structure-from-motion point clouds to fast location recognition",
+          "year": 2009,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2406.02776v2#bib.bib18",
+          "edge": "pair-d9a4d56be93e3dff0c21ecea",
+          "referenceTextSha256": "bc2cc8273132b6d386f547976e19758c599e14b0c140c05a02a911e57f6e25f8"
+        },
+        {
+          "title": "Optimal transport aggregation for visual place recognition",
+          "year": 2024,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2406.02776v2#bib.bib19",
+          "edge": "pair-a7d296335cb6e401b795d48e",
+          "referenceTextSha256": "3d5a177cd330c6d85f173c025eecb19b3388834fc905ef51d563e8cd4c70c248"
+        },
+        {
+          "title": "Supervised contrastive learning",
+          "year": 2020,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2406.02776v2#bib.bib20",
+          "edge": "pair-aa076e983a3fa21df9907c5b",
+          "referenceTextSha256": "77f022cf9f0cba1cdd667a491c0c962c9c11702c0e9b8871e735327382744bbd"
+        },
+        {
+          "title": "Learned contextual feature reweighting for image geo-localization",
+          "year": 2017,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2406.02776v2#bib.bib21",
+          "edge": "pair-02b5f18e200e46c7f6a08418",
+          "referenceTextSha256": "81ad93d6c54913ddf9df3fa4c7482d0766fe5a2c586172d74ec382f7463a1ff2"
+        },
+        {
+          "title": "Adam: A method for stochastic optimization",
+          "year": 2015,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2406.02776v2#bib.bib22",
+          "edge": "pair-30bf638274a512014b5512af",
+          "referenceTextSha256": "32db91ffcb23b8357c07a322e4bdf3712834e7629737b2a4136518a4f7c0e8ee"
+        },
+        {
+          "title": "Assessing and benchmarking 3D city models",
+          "year": 2022,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2406.02776v2#bib.bib23",
+          "edge": "pair-d398941bebc85b1b45ca735f",
+          "referenceTextSha256": "fff0d7be0c655d6c3fa4c09ef998d392bde3866560d0481b95d6c9de43c8089e"
+        },
+        {
+          "title": "MatrixCity: A large-scale city dataset for city-scale neural rendering and beyond",
+          "year": 2023,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2406.02776v2#bib.bib24",
+          "edge": "pair-abf71607691bf1452f17faab",
+          "referenceTextSha256": "976f42896ebee993c6e144e7d7919d40740815dea0c85e5541c19c2c43f9db8a"
+        },
+        {
+          "title": "Infinicity: Infinite-scale city synthesis",
+          "year": 2023,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2406.02776v2#bib.bib25",
+          "edge": "pair-1cc2a7d61b47b7c296767555",
+          "referenceTextSha256": "ba0728b9d793036d8c8261b7f8d7c882c4ce2e2c34e1612497b40e5fb52bdd12"
+        },
+        {
+          "title": "Stochastic attraction-repulsion embedding for large scale image localization",
+          "year": 2019,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2406.02776v2#bib.bib26",
+          "edge": "pair-b6c02f3827c52c981ff7111b",
+          "referenceTextSha256": "1696a3c854a3d49ee399058f2dd9e8f01cb61c883d132fa57998396583b6bee7"
+        },
+        {
+          "title": "Distinctive image features from scale-invariant keypoints",
+          "year": 2004,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2406.02776v2#bib.bib27",
+          "edge": "pair-14c474c16f2145dc3277dc76",
+          "referenceTextSha256": "c9c280c58a20841107834e388e8f546bb07624391512c87e936313a80240e683"
+        },
+        {
+          "title": "1 Year, 1000km: The Oxford RobotCar Dataset",
+          "year": 2017,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2406.02776v2#bib.bib28",
+          "edge": "pair-a0d206b862118e6c56079c5c",
+          "referenceTextSha256": "e35abc4533127469358889dab934557069951bef58e640c14a9394ce1bf2d4fb"
+        },
+        {
+          "title": "A survey on deep visual place recognition",
+          "year": 2021,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2406.02776v2#bib.bib29",
+          "edge": "pair-c5df05557b3a6fc0f8f19576",
+          "referenceTextSha256": "2cbf9f4a050af6bf14665a3e6e9661eaca53a5fcc7d4211c12d99811c6b16755"
+        },
+        {
+          "title": "Learning sequential descriptors for sequence-based visual place recognition",
+          "year": 2022,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2406.02776v2#bib.bib30",
+          "edge": "pair-f24356ebdd8fb25c2568eb0f",
+          "referenceTextSha256": "de5ace9d37e6ac2deb6ac82478ec5a1559f5a977f2478978513651cf10e9084b"
+        },
+        {
+          "title": "Mapping a suburb with a single camera using a biologically inspired slam system",
+          "year": 2008,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2406.02776v2#bib.bib31",
+          "edge": "pair-634989c01f97b7947df46460",
+          "referenceTextSha256": "c48d75f458d34c75d5b2741831cd2352f624c189ce24494ee0a657de93f72d45"
+        },
+        {
+          "title": "Crossfire: Camera relocalization on self-supervised features from an implicit representation",
+          "year": 2023,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2406.02776v2#bib.bib32",
+          "edge": "pair-a5dca36106b437bb415293a7",
+          "referenceTextSha256": "01b708317025769a99ae50c4bc5477212ee18ebcf16f4131e67da73f498a81de"
+        },
+        {
+          "title": "Lens: Localization enhanced by nerf synthesis",
+          "year": 2021,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2406.02776v2#bib.bib33",
+          "edge": "pair-fdfab36a52ba8f71419ff8ca",
+          "referenceTextSha256": "9ba277d3d4ccb099da19c58e51a4f173e5c761414dc4edc693ebbdf1da059a7a"
+        },
+        {
+          "title": "Hyperdimensional computing as a framework for systematic aggregation of image descriptors",
+          "year": 2021,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2406.02776v2#bib.bib34",
+          "edge": "pair-800e00f2bd1d6598f6b83b7e",
+          "referenceTextSha256": "773e914a8610cde6c374460ec2bba97dac2b07aad7fc1979e90f8a78bfd40a9b"
+        },
+        {
+          "title": "Representation learning with contrastive predictive coding",
+          "year": 2018,
+          "arxiv": "1807.03748",
+          "source": "https://arxiv.org/html/2406.02776v2#bib.bib35",
+          "edge": "pair-3b8619dec4cea18c8d481818",
+          "referenceTextSha256": "15f74d76adda190c6591800641d2def8c2eebcefa7ef1a4e2764eed281f5ebcd"
+        },
+        {
+          "title": "MeshLoc: Mesh-based visual localization",
+          "year": 2022,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2406.02776v2#bib.bib36",
+          "edge": "pair-1c697fd3bcae3abc74bc28f5",
+          "referenceTextSha256": "bf5d3e19d8805e4c78b1ddf78319341e573a5f468e35cd8613db30de03c05c4f"
+        },
+        {
+          "title": "Visual localization using imperfect 3d models from the internet",
+          "year": 2023,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2406.02776v2#bib.bib37",
+          "edge": "pair-2b3fbeee7e60b8a16799bfd1",
+          "referenceTextSha256": "921178de8fe21305ff5db4eebfd56eabc4fd56afa9334ccd2f07a97cf3546470"
+        },
+        {
+          "title": "Attentional pyramid pooling of salient visual residuals for place recognition",
+          "year": 2021,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2406.02776v2#bib.bib38",
+          "edge": "pair-b06f67e7bde21cbd82757c8f",
+          "referenceTextSha256": "3207439fabd12caa5251fac764b6a88261d80a09d662c340ecd9a79c5bcade96"
+        },
+        {
+          "title": "Object retrieval with large vocabularies and fast spatial matching",
+          "year": 2007,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2406.02776v2#bib.bib39",
+          "edge": "pair-e2c690fa54942dc118b542ba",
+          "referenceTextSha256": "8ee3015ed81ef3c4fbfdafceb3b849cde0ed2054d871ddacd78b685578010ba7"
+        },
+        {
+          "title": "Lost in quantization: Improving particular object retrieval in large scale image databases",
+          "year": 2008,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2406.02776v2#bib.bib40",
+          "edge": "pair-b84de98dc83a82b08d72ca1f",
+          "referenceTextSha256": "1c1938e33ed0ae4431ddba89e7ef624311edbef118e90d5b6c32c98b8816d649"
+        },
+        {
+          "title": "Unrealgt: Using unreal engine to generate ground truth datasets",
+          "year": 2019,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2406.02776v2#bib.bib41",
+          "edge": "pair-860208cb8f8adab60e071af8",
+          "referenceTextSha256": "640dac56bf564aa1d5a62e042ee4860268fce3f792099cc6db746c1452240187"
+        },
+        {
+          "title": "UnrealCV: Virtual Worlds for Computer Vision",
+          "year": 2017,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2406.02776v2#bib.bib42",
+          "edge": "pair-c8446439c15115113824105e",
+          "referenceTextSha256": "dad976c3ec0a15eea7ae54440de4794d5aa24a5fe24de5c20ea2ed081888277e"
+        },
+        {
+          "title": "Fine-tuning cnn image retrieval with no human annotation",
+          "year": 2018,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2406.02776v2#bib.bib43",
+          "edge": "pair-7e4fe19ff7fdef0eb284ff23",
+          "referenceTextSha256": "66ba33a5a6ce8f836f7287ea1567499fd8074328ec9db8d073c875c84b3cc858"
+        },
+        {
+          "title": "Visual Instance Retrieval with Deep Convolutional Networks",
+          "year": 2016,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2406.02776v2#bib.bib44",
+          "edge": "pair-e1f98eb668f0cdda23dd77c9",
+          "referenceTextSha256": "5fc2726bec77e65f9894e8bb8b0a533134117d1372410ec34894aebc9f7a5604"
+        },
+        {
+          "title": "Image-based localization for augmented reality application: A review",
+          "year": 2021,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2406.02776v2#bib.bib45",
+          "edge": "pair-e48f88cc724087e6eed2096e",
+          "referenceTextSha256": "dea30f13665ca0d7f97c4e6a458a58d4ed0feb4a9d823a05ca3251fcf58fa9f3"
+        },
+        {
+          "title": "From coarse to fine: Robust hierarchical localization at large scale",
+          "year": 2019,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2406.02776v2#bib.bib46",
+          "edge": "pair-5b03b8e4e90b42ebc4f839f6",
+          "referenceTextSha256": "fb32f3415b10e2306bbaed82a2acbc99fa4c1c50a5602938ecebdbef4dee0d1b"
+        },
+        {
+          "title": "Leveraging deep visual descriptors for hierarchical efficient localization",
+          "year": 2018,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2406.02776v2#bib.bib47",
+          "edge": "pair-ea357b6a38c2773277604ccd",
+          "referenceTextSha256": "3d32d0555341ecb48ae538a7fbaf3ef5a7c8a82bdfb25bac60eb980128e74438"
+        },
+        {
+          "title": "SuperGlue: Learning feature matching with graph neural networks",
+          "year": 1911,
+          "arxiv": "1911.11763",
+          "source": "https://arxiv.org/html/2406.02776v2#bib.bib48",
+          "edge": "pair-e8e3398cb3d4103774fcfc8d",
+          "referenceTextSha256": "62b6a854596d7dc9dfecfb8ee2067dda13e292d10aa2e494d42e764e18406a2a"
+        },
+        {
+          "title": "Image retrieval for image-based localization revisited",
+          "year": 2012,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2406.02776v2#bib.bib49",
+          "edge": "pair-f81ba8ab0d7b0866263a293e",
+          "referenceTextSha256": "42235a78e2c4f583789b93e68a6b80bd31c5c996e159b59c51b8de6a7ff07543"
+        },
+        {
+          "title": "Visual place recognition: A tutorial",
+          "year": 2023,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2406.02776v2#bib.bib50",
+          "edge": "pair-7a1dd6b1997b28ad91ee9414",
+          "referenceTextSha256": "7a668013ee07c48190a621b4c63bb2c0f214776497e774c709f86688b4655709"
+        },
+        {
+          "title": "AirSim: High-Fidelity Visual and Physical Simulation for Autonomous Vehicles",
+          "year": 2018,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2406.02776v2#bib.bib51",
+          "edge": "pair-469618d9fa4071cc1c7c9b10",
+          "referenceTextSha256": "ecea8cb8bdfe3d7c708c139fb84c503046e0214bef8ffb5a82c845829cfa5fea"
+        },
+        {
+          "title": "Accurate geo-registration by ground-to-aerial image matching",
+          "year": 2014,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2406.02776v2#bib.bib52",
+          "edge": "pair-72a83ba9fbfb5fd8d4601b01",
+          "referenceTextSha256": "73755cb1258d872400f770b653b2bacab195688146f3419ff44afa84fd01c019"
+        },
+        {
+          "title": "Sift-realistic rendering",
+          "year": 2013,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2406.02776v2#bib.bib53",
+          "edge": "pair-0cac8964b640745be347c783",
+          "referenceTextSha256": "6ddd95a348adc18e44c93aac7e4a28cf7efecd037816971943a0eae5c51fb71e"
+        },
+        {
+          "title": "Deep metric learning via lifted structured feature embedding",
+          "year": 2016,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2406.02776v2#bib.bib54",
+          "edge": "pair-05237fbdeb3710e9cfa5b444",
+          "referenceTextSha256": "b4609cf9644232dbb5d8f49d6612b968b60c88d1740fe165fd890b1598e6da93"
+        },
+        {
+          "title": "Circle loss: A unified perspective of pair similarity optimization",
+          "year": 2020,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2406.02776v2#bib.bib55",
+          "edge": "pair-870367eac3f2e4bce6288ae6",
+          "referenceTextSha256": "309758621a046a6a8a820c53c4e2dbe277ef76d98552e504a26c07f102fb57be"
+        },
+        {
+          "title": "Placenav: Topological navigation through place recognition",
+          "year": 2024,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2406.02776v2#bib.bib56",
+          "edge": "pair-4971e419ddc45f25b28bd942",
+          "referenceTextSha256": "36418847236e790fdc5549162a0d34119e43dff91c9444cafa9ef7057ffe5517"
+        },
+        {
+          "title": "InLoc: Indoor visual localization with dense matching and view synthesis",
+          "year": 2018,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2406.02776v2#bib.bib57",
+          "edge": "pair-d19648f4ee64460164b1a2b4",
+          "referenceTextSha256": "8bf9cd8b65c6674e1070d9374b415688975b07ff7c1095dca127912e5e901723"
+        },
+        {
+          "title": "InLoc: Indoor visual localization with dense matching and view synthesis",
+          "year": 2018,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2406.02776v2#bib.bib58",
+          "edge": "pair-d19648f4ee64460164b1a2b4",
+          "referenceTextSha256": "241f41362df7303e17dd52dc1894501826d81d1adfae62976702a9d1ae2c632c"
+        },
+        {
+          "title": "Is this the right place? geometric-semantic pose verification for indoor visual localization",
+          "year": 2019,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2406.02776v2#bib.bib59",
+          "edge": "pair-a5feeea5b6b8c6fd7ebde7f5",
+          "referenceTextSha256": "e0899e38cca4e61b07b65935a70832ee93a17d619184e32f72cacf96a41f662e"
+        },
+        {
+          "title": "Particular Object Retrieval With Integral Max-Pooling of CNN Activations",
+          "year": 2016,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2406.02776v2#bib.bib60",
+          "edge": "pair-5fffefea239971ff85d00630",
+          "referenceTextSha256": "8025c968d46df50813e5c893e8a617fc3512546502615e7967d7c11d7e637802"
+        },
+        {
+          "title": "24/7 place recognition by view synthesis",
+          "year": 2018,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2406.02776v2#bib.bib61",
+          "edge": "pair-7611817a50741e7c644955ce",
+          "referenceTextSha256": "10943006c5deeacacce2aecbe6b14a82771dbf8dd532adaf00f594282f3df3f1"
+        },
+        {
+          "title": "Are large-scale 3D models really necessary for accurate visual localization? IEEE Transactions on Pattern Analysis and Machine Intelligence 43 , 814–829 (2021)",
+          "year": 2021,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2406.02776v2#bib.bib62",
+          "edge": "pair-7c18b5732c2272aedd23ece0",
+          "referenceTextSha256": "38cf137ddc94817ce33984272246a3ad38c994ebe7f1273d4b05f3974dd12049"
+        },
+        {
+          "title": "Are large-scale 3d models really necessary for accurate visual localization? IEEE Transactions on Pattern Analysis and Machine Intelligence 43 (3), 814–829 (2019)",
+          "year": 2019,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2406.02776v2#bib.bib63",
+          "edge": "pair-b889e8e731801d8704f95593",
+          "referenceTextSha256": "68c01a1c4810a34f2c02bd0de8a9c5c39d8d4adaa3f686251b5c195c2c21553e"
+        },
+        {
+          "title": "Divide&classify: Fine-grained classification for city-wide visual geo-localization",
+          "year": 2023,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2406.02776v2#bib.bib64",
+          "edge": "pair-1eeb3858c486b8b96a018b45",
+          "referenceTextSha256": "628647cb713e0daccca2b8cd333aa65c313498a01e62c2b1ef069923d291b03b"
+        },
+        {
+          "title": "Danish airs and grounds: A dataset for aerial-to-street-level place recognition and localization",
+          "year": 2022,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2406.02776v2#bib.bib65",
+          "edge": "pair-54b7501c1735de0470c87cb0",
+          "referenceTextSha256": "eeb7f9183fcf856c2edc705cbb374e46ff1b41826d9f777613cfeae354395d93"
+        },
+        {
+          "title": "Multi-similarity loss with general pair weighting for deep metric learning",
+          "year": 2019,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2406.02776v2#bib.bib66",
+          "edge": "pair-d6219b722283ac59e706a49b",
+          "referenceTextSha256": "81d26a3d88463e85def774447ed8ac2cc18b6cbeda84fedaf75feaedf90697b9"
+        },
+        {
+          "title": "Mapillary street-level sequences: A dataset for lifelong place recognition",
+          "year": 2020,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2406.02776v2#bib.bib67",
+          "edge": "pair-87a8e84b315ff2a91188f1f2",
+          "referenceTextSha256": "35a78d882f9559df8c9dc969f072d5ced1e3e8d55469681936284e303d630515"
+        },
+        {
+          "title": "Enhancing underground visual place recognition with shannon entropy saliency",
+          "year": 2017,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2406.02776v2#bib.bib68",
+          "edge": "pair-084434d8c52be2988cce3205",
+          "referenceTextSha256": "6e084fc3070a63cf0ef6ca81535bc0d34311760377a00def39320dab1291db30"
+        },
+        {
+          "title": "Vector of locally and adaptively aggregated descriptors for image feature representation",
+          "year": 2021,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2406.02776v2#bib.bib69",
+          "edge": "pair-865e33706c20a215e279c642",
+          "referenceTextSha256": "d0353dac0e27cfc9ce74cf98e1628d142579b935d873b639529125eeab48d3d4"
+        },
+        {
+          "title": "Reference pose generation for long-term visual localization via learned features and view synthesis",
+          "year": 2021,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2406.02776v2#bib.bib70",
+          "edge": "pair-a1111cb96980db5184450588",
+          "referenceTextSha256": "399d089531389bbcee6d64850d3358e6b18d6b2519e340b0f54bf18212780fbd"
+        },
+        {
+          "title": "R2former: Unified retrieval and reranking transformer for place recognition",
+          "year": 2023,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2406.02776v2#bib.bib71",
+          "edge": "pair-b26675c0e67ef4c23792543a",
+          "referenceTextSha256": "9db3014c29767aa4fed4c37bceb4871e02e8b61f15850daf35ea0b9805a8235a"
+        }
+      ],
+      "frontierReferenceCandidates": [
+        {
+          "title": "GSV-Cities: Toward appropriate supervised visual place recognition",
+          "year": 2022,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2406.02776v2#bib.bib2",
+          "edge": "pair-fcf3c026350c03da8c4279d1",
+          "referenceTextSha256": "1a964f56d77d35a6698466630f9af25577e9e04e2ab2abb9dc5aca845e83a9ed",
+          "candidate": "candidate-4616bf23b0631177",
+          "existingPaperId": null
+        },
+        {
+          "title": "MixVPR: Feature mixing for visual place recognition",
+          "year": 2023,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2406.02776v2#bib.bib3",
+          "edge": "pair-eac26e75dbf52248330bb42c",
+          "referenceTextSha256": "fdecf22852947c066db96e71b2fdddb89660d0f921c4fb6b82ad919fd3531cde",
+          "candidate": "candidate-513f4a2001615f89",
+          "existingPaperId": null
+        },
+        {
+          "title": "Rethinking visual geo-localization for large-scale applications",
+          "year": 2022,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2406.02776v2#bib.bib8",
+          "edge": "pair-94968301acd11389c0c53b4c",
+          "referenceTextSha256": "0de715119c20def1ec4857fe91946b6685a9bfed950c7c3f6e43304ef6630926",
+          "candidate": "candidate-829d5dd0c5203c19",
+          "existingPaperId": null
+        },
+        {
+          "title": "Eigenplaces: Training viewpoint robust models for visual place recognition",
+          "year": 2023,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2406.02776v2#bib.bib10",
+          "edge": "pair-925f42644522ca9df9681fbc",
+          "referenceTextSha256": "7ff452a08aecf87d95ccfecbef3541fa963fd33ac1c481227d618594121689a7",
+          "candidate": "candidate-19690755f1f91d54",
+          "existingPaperId": null
+        },
+        {
+          "title": "Optimal transport aggregation for visual place recognition",
+          "year": 2024,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2406.02776v2#bib.bib19",
+          "edge": "pair-a7d296335cb6e401b795d48e",
+          "referenceTextSha256": "3d5a177cd330c6d85f173c025eecb19b3388834fc905ef51d563e8cd4c70c248",
+          "candidate": "candidate-ff8825ae8a2d5dd2",
+          "existingPaperId": null
+        },
+        {
+          "title": "Learning sequential descriptors for sequence-based visual place recognition",
+          "year": 2022,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2406.02776v2#bib.bib30",
+          "edge": "pair-f24356ebdd8fb25c2568eb0f",
+          "referenceTextSha256": "de5ace9d37e6ac2deb6ac82478ec5a1559f5a977f2478978513651cf10e9084b",
+          "candidate": "candidate-b7626fd541572c35",
+          "existingPaperId": null
+        },
+        {
+          "title": "Visual place recognition: A tutorial",
+          "year": 2023,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2406.02776v2#bib.bib50",
+          "edge": "pair-7a1dd6b1997b28ad91ee9414",
+          "referenceTextSha256": "7a668013ee07c48190a621b4c63bb2c0f214776497e774c709f86688b4655709",
+          "candidate": "candidate-478bd5f39e8d0ab5",
+          "existingPaperId": null
+        },
+        {
+          "title": "Divide&classify: Fine-grained classification for city-wide visual geo-localization",
+          "year": 2023,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2406.02776v2#bib.bib64",
+          "edge": "pair-1eeb3858c486b8b96a018b45",
+          "referenceTextSha256": "628647cb713e0daccca2b8cd333aa65c313498a01e62c2b1ef069923d291b03b",
+          "candidate": "candidate-4d56df93a75126f1",
+          "existingPaperId": null
+        },
+        {
+          "title": "Danish airs and grounds: A dataset for aerial-to-street-level place recognition and localization",
+          "year": 2022,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2406.02776v2#bib.bib65",
+          "edge": "pair-54b7501c1735de0470c87cb0",
+          "referenceTextSha256": "eeb7f9183fcf856c2edc705cbb374e46ff1b41826d9f777613cfeae354395d93",
+          "candidate": "candidate-91cabd6b375f34d0",
+          "existingPaperId": null
+        }
+      ],
+      "reviewedSectionEvidence": [
+        {
+          "heading": "2 Related work",
+          "characters": 3286,
+          "sha256": "2e07fa57716b755e3548a5d751bade147b0526f7ef1ee77873900820e59bfb87"
+        },
+        {
+          "heading": "5 Experiments",
+          "characters": 11832,
+          "sha256": "dc46ced2b28b809549618e7e64ec26effc86247b3d24a6af25480a494e10f680"
+        },
+        {
+          "heading": "5.3 How 3D mesh quality affects results",
+          "characters": 2062,
+          "sha256": "0a6d8c824dadc0795554036255f0cf0482b179d21a4461173a9453e3a1a9daf2"
+        }
+      ],
+      "tableEvidence": [
+        {
+          "characters": 1038,
+          "sha256": "f1e778e8dd5260bf71ca52951fc4f1dd14e40490503142a3a30912f8717ed42a"
+        },
+        {
+          "characters": 1222,
+          "sha256": "5ff5517908ca4118be9654500dc041b28f24ed2ab8f94c76bb4159bc71c79e70"
+        }
+      ]
+    },
+    "2306.05407": {
+      "arxiv": "2306.05407",
+      "candidate": "candidate-168b5b980d133253",
+      "title": "SNAP: Self-Supervised Neural Maps for Visual Positioning and Semantic Understanding",
+      "source": "https://arxiv.org/html/2306.05407v2",
+      "checkedAt": "2026-12-07T01:44:13+00:00",
+      "downloadedPdf": false,
+      "status": "primary-bibliography-parsed",
+      "sourceSha256": "02eddd08954ffb040b26c4c7895af94f37b29841e547f7bebc9cc5e65f682861",
+      "bibliographyCount": 119,
+      "parsedBibliographyTitles": 119,
+      "references": [
+        {
+          "title": "A Geometric Approach to Obtain a Bird’s Eye View From an Image",
+          "year": 2019,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2306.05407v2#bib.bib1",
+          "edge": "pair-c427e2e436138c1c5b024255",
+          "referenceTextSha256": "fa1866c22a360891d89e133375249cd37b62cf954cf8a8c69e2de4e92046f6e3"
+        },
+        {
+          "title": "Bundle Adjustment in the Large",
+          "year": 2010,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2306.05407v2#bib.bib2",
+          "edge": "pair-adba43122a64aefd84d548b3",
+          "referenceTextSha256": "94e6ab9814283a5f701146c4a0b356c2bf28e807cea8f1481129272e908b5eda"
+        },
+        {
+          "title": "Mapillary Planet-Scale Depth Dataset",
+          "year": 2020,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2306.05407v2#bib.bib3",
+          "edge": "pair-7336f75369b145f2159f61a9",
+          "referenceTextSha256": "2b145c1f1a750f4d2a7d1159b30f1b7eadf0508fa279aab9986e02d8c5830a27"
+        },
+        {
+          "title": "Three things everyone should know to improve object retrieval",
+          "year": 2012,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2306.05407v2#bib.bib4",
+          "edge": "pair-20bea8d41acebe65e63b84ba",
+          "referenceTextSha256": "6a95026247f4aa82abe54bdefbc6dba4ac5293a7047177036d035f756c497867"
+        },
+        {
+          "title": "MAGSAC++, a Fast, Reliable and Accurate Robust Estimator",
+          "year": 2020,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2306.05407v2#bib.bib5",
+          "edge": "pair-c83ae8e6860c6a027f5631de",
+          "referenceTextSha256": "df441fcf09091dfa827e9c65c6a954e136b89aa37f124df1e62c346bbdd6f6b6"
+        },
+        {
+          "title": "Learning to Localize Using a LiDAR Intensity Map",
+          "year": 2018,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2306.05407v2#bib.bib6",
+          "edge": "pair-1f23848f87af0366ad645491",
+          "referenceTextSha256": "c7fc4fd185fd2d3b04df690b984a011332a0c0d47ea3a9fbf8da4cbcbe6aec4a"
+        },
+        {
+          "title": "SemanticKITTI: A Dataset for Semantic Scene Understanding of LiDAR\nSequences",
+          "year": 2019,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2306.05407v2#bib.bib7",
+          "edge": "pair-93c411be8029d11428eda33b",
+          "referenceTextSha256": "57a297517ccfcd9933b841c99ffe905615b4cbcdfdd595e39f68862bf285fe76"
+        },
+        {
+          "title": "Reinforced Feature Points: Optimizing Feature Detection and\nDescription for a High-Level Task",
+          "year": 2020,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2306.05407v2#bib.bib8",
+          "edge": "pair-48adfc2535611640f97887c0",
+          "referenceTextSha256": "5872421e741c869d644166396dbd4afa9f697ea70d803ce05e2a11e685958831"
+        },
+        {
+          "title": "TransformerFusion: Monocular RGB Scene Reconstruction using\nTransformers",
+          "year": 2021,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2306.05407v2#bib.bib9",
+          "edge": "pair-899132502a5fa9a82b2eb303",
+          "referenceTextSha256": "d726cf847cd5543c09e7a91574c9a95b3923adbad5dccff8fb8c8c8d83a2cac4"
+        },
+        {
+          "title": "Neural-Guided RANSAC: Learning Where to Sample Model Hypotheses",
+          "year": 2019,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2306.05407v2#bib.bib10",
+          "edge": "pair-7ae2e9f79f744d6206494dc5",
+          "referenceTextSha256": "22f5c47459693725cfe35c89c98aab94a53325615b39135bc675dfc18b40af3e"
+        },
+        {
+          "title": "JAX: composable transformations of Python+NumPy programs",
+          "year": 2018,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2306.05407v2#bib.bib11",
+          "edge": "pair-8304a2eaacc48b6b57aa25ea",
+          "referenceTextSha256": "9e31954318813a3ee378c997e6f91aa06c2d19cf0f7bd2c62181ae93c1f223c7"
+        },
+        {
+          "title": "nuScenes: A Multimodal Dataset for Autonomous Driving",
+          "year": 2020,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2306.05407v2#bib.bib12",
+          "edge": "pair-4efc441e67b109f25a19d537",
+          "referenceTextSha256": "b2ec982f84c81a1f887b4693ca50a2f6c437a18cd8c66030c4b8e81575793446"
+        },
+        {
+          "title": "MonoScene: Monocular 3D Semantic Scene Completion",
+          "year": 2022,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2306.05407v2#bib.bib13",
+          "edge": "pair-299dd9c76f10b8e075eace38",
+          "referenceTextSha256": "efbbe453b8c6c79804c7503754fb1c46f56a28a770674eb6f8674135cde7fdb3"
+        },
+        {
+          "title": "Emerging Properties in Self-Supervised Vision Transformers",
+          "year": 2021,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2306.05407v2#bib.bib14",
+          "edge": "pair-b68bc5ad68af9aa7f74b16b1",
+          "referenceTextSha256": "ecf24ba465df1c002a911bd42e8fcef954cd8fd7c873a04941dc8031cdaede60"
+        },
+        {
+          "title": "AdaLAM: Revisiting Handcrafted Outlier Detection",
+          "year": 2020,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2306.05407v2#bib.bib15",
+          "edge": "pair-24cacd11bc77fc4b732dafbe",
+          "referenceTextSha256": "3d70957dfa4d35f15be4926618b0801021d1940ede1f4e7f0b29c51bd0dabed8"
+        },
+        {
+          "title": "How Privacy-Preserving are Line Clouds? Recovering Scene Details\nfrom 3D Lines",
+          "year": 2021,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2306.05407v2#bib.bib16",
+          "edge": "pair-fe8cbf27c9f04435e895db27",
+          "referenceTextSha256": "b205874ef5c1e566d8d04728c6d8015e69fade313e50b2cda109e922ab462c26"
+        },
+        {
+          "title": "Geometry-Aware Recurrent Neural Networks for Active Visual\nRecognition",
+          "year": 2018,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2306.05407v2#bib.bib17",
+          "edge": "pair-f5c21db3125a0ddf610fbb99",
+          "referenceTextSha256": "4fdcaa3f9c3c2edf82499cde2ebc8b09baf94ab1ae1bcf73555bcd3df02f873b"
+        },
+        {
+          "title": "Mapping stories with a new Street View Trekker",
+          "year": 2018,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2306.05407v2#bib.bib18",
+          "edge": "pair-fd544240a05fcf4612e57803",
+          "referenceTextSha256": "4a72a21312fe9ebed3def6fc019608c95b20860b27b2797f17415051e20e883c"
+        },
+        {
+          "title": "Matching with PROSAC – Progressive Sample Consensus",
+          "year": 2005,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2306.05407v2#bib.bib19",
+          "edge": "pair-a4b743ab71550717b9fd40e9",
+          "referenceTextSha256": "ba002a8ce60d0f94c81a441e34e0c57eb52080d140c0eb104d1de122d2069a77"
+        },
+        {
+          "title": "Locally Optimized RANSAC",
+          "year": 2003,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2306.05407v2#bib.bib20",
+          "edge": "pair-4d506601853c6ea084df0ee7",
+          "referenceTextSha256": "ecf312597f6b73a7bdb8f253053a625424e8989515f4862c3a6aead08209a683"
+        },
+        {
+          "title": "Two-view geometry estimation unaffected by a dominant plane",
+          "year": 2005,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2306.05407v2#bib.bib21",
+          "edge": "pair-1066825619137d3c9aaa2813",
+          "referenceTextSha256": "1977b097bfd45b8f568e90b7ee483a801f34aade71abfad56e118ed715631b58"
+        },
+        {
+          "title": "Scenic: A JAX Library for Computer Vision Research and Beyond",
+          "year": 2022,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2306.05407v2#bib.bib22",
+          "edge": "pair-0b2de8ad9c3f3437fb86e690",
+          "referenceTextSha256": "5939f3d381426e58caf5cc73644b400927d33b5a6f4dbdbda0eee2bf470f0f1a"
+        },
+        {
+          "title": "SuperPoint: Self-Supervised Interest Point Detection and\nDescription",
+          "year": 2018,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2306.05407v2#bib.bib23",
+          "edge": "pair-83b91a53f805f637b3e40072",
+          "referenceTextSha256": "aed9a135f9d65c0dbf35edca6ebe7c557e3e834cee5361cb3e9484d03720ca4e"
+        },
+        {
+          "title": "D2-Net: A Trainable CNN for Joint Detection and Description of Local\nFeatures",
+          "year": 2019,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2306.05407v2#bib.bib24",
+          "edge": "pair-5d03b36f5ce95af6b90964ef",
+          "referenceTextSha256": "9855f54378c190c2997b33d560039b14c0dbb2dd2f61b66befd4fec68b89f4dd"
+        },
+        {
+          "title": "Cross-Descriptor Visual Localization and Mapping",
+          "year": 2021,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2306.05407v2#bib.bib25",
+          "edge": "pair-b6c4aa053f7a6d45d68b6aa2",
+          "referenceTextSha256": "0abb0ce1ef1aafe9a5310040e16532c3a5e32e1dc5ad52bd9589bc7a9ba83437"
+        },
+        {
+          "title": "Beyond Cartesian Representations for Local Descriptors",
+          "year": 2019,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2306.05407v2#bib.bib26",
+          "edge": "pair-7cb1744b56ac4dc63c67fa2d",
+          "referenceTextSha256": "1d71c385c1f97861a395970ce58397307551df594966a091cab50fd74321b330"
+        },
+        {
+          "title": "Introduction to Ortho Mapping - ArcGIS Pro documentation",
+          "year": 2023,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2306.05407v2#bib.bib27",
+          "edge": "pair-753ad92449295d44736401ce",
+          "referenceTextSha256": "96186ba27b750984d8065c61160d9a3a0b22e189508b91d93939acbfd3c6092a"
+        },
+        {
+          "title": "Uncertainty-aware Vision-based Metric Cross-view Geolocalization",
+          "year": 2023,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2306.05407v2#bib.bib28",
+          "edge": "pair-6ce03f86833bb0391094cb88",
+          "referenceTextSha256": "c99c1d8523107f1dc5a89360ec49eed9f6e4f149b7ec415c464b593336590f96"
+        },
+        {
+          "title": "Random Sample Consensus: A Paradigm for Model Fitting with\nApplications to Image Analysis and Automated Cartography",
+          "year": 1981,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2306.05407v2#bib.bib29",
+          "edge": "pair-d6e70e99967ca52e162e99df",
+          "referenceTextSha256": "95aa5556d4f9ffd4fe7ba72c7efe949f322a98ec3c0f6fb8fbf718004b19413c"
+        },
+        {
+          "title": "Learning 3D Semantic Segmentation with only 2D Image Supervision",
+          "year": 2021,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2306.05407v2#bib.bib30",
+          "edge": "pair-f1b3350585c494c37229634a",
+          "referenceTextSha256": "9e312806a9eddb65bde5571902d9f33817e27ca98a4bfa30ced42552baa6bbb0"
+        },
+        {
+          "title": "Privacy Preserving Structure-from-Motion",
+          "year": 2020,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2306.05407v2#bib.bib31",
+          "edge": "pair-ff223f4d635b3a0b4c3c245d",
+          "referenceTextSha256": "2e3159a391e2a3dec57084a8afa62f29a40282e1385d23abf22c6805352d58b0"
+        },
+        {
+          "title": "Privacy Preserving Partial Localization",
+          "year": 2022,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2306.05407v2#bib.bib32",
+          "edge": "pair-a0cad4b45bfffe4a39d78887",
+          "referenceTextSha256": "dfc8d5f12539831f303109ba857ab78beb0b41928bcdf1d7bb7d1f71a64e1a45"
+        },
+        {
+          "title": "3D Semantic Segmentation with Submanifold Sparse Convolutional\nNetworks",
+          "year": 2018,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2306.05407v2#bib.bib33",
+          "edge": "pair-9300b648b3fc3eced7689030",
+          "referenceTextSha256": "b255ca346ab4a74bdbf378c574d97b5853938ffc81dac237934a079ce3d235d4"
+        },
+        {
+          "title": "Simple-BEV: What Really Matters for Multi-Sensor BEV Perception?",
+          "year": 2023,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2306.05407v2#bib.bib34",
+          "edge": "pair-ffd12f32ab083ea0db3440e2",
+          "referenceTextSha256": "a0969c1f84ae3941238930dd778dbd02011fd90ac1111e8704613363584cb91b"
+        },
+        {
+          "title": "Momentum Contrast for Unsupervised Visual Representation Learning",
+          "year": 2020,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2306.05407v2#bib.bib35",
+          "edge": "pair-e9e2b0aa0aa090356dff3511",
+          "referenceTextSha256": "6e6d523abce337a452233c627307b58532a9365ec25c8ac1f0f30895e68c8b4b"
+        },
+        {
+          "title": "Masked Autoencoders Are Scalable Vision Learners",
+          "year": 2022,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2306.05407v2#bib.bib36",
+          "edge": "pair-59c2711cc9dc2ef16b354054",
+          "referenceTextSha256": "180e24f62179cc6a27901ba823f60d7560944ec4dce8408eb38c10f70de907a5"
+        },
+        {
+          "title": "Reconstructing the World* in Six Days *(As Captured by the Yahoo 100\nMillion Image Dataset)",
+          "year": 2015,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2306.05407v2#bib.bib37",
+          "edge": "pair-2a6d8d429142d7620140f5d7",
+          "referenceTextSha256": "024fb9f8500b363f612e95973c261a9d7a82bd9b8fb9b3d010f33196599f378c"
+        },
+        {
+          "title": "MapNet: An Allocentric Spatial Memory for Mapping Environments",
+          "year": 2018,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2306.05407v2#bib.bib38",
+          "edge": "pair-4b2b873ce006936a5334a7d5",
+          "referenceTextSha256": "179a4a8de74cb200a91f1d750ee1c50a2ff927b7e13d692111f1e6556a1b504e"
+        },
+        {
+          "title": "Robust Image Retrieval-based Visual Localization using Kapture",
+          "year": 2020,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2306.05407v2#bib.bib39",
+          "edge": "pair-0603ea8a4494393e6d126e63",
+          "referenceTextSha256": "928dca0a7ab987e458662cf9fdb3cd0280d74d8ca878789631814392b006ade2"
+        },
+        {
+          "title": "From Structure-from-Motion Point Clouds to Fast Location\nRecognition",
+          "year": 2009,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2306.05407v2#bib.bib40",
+          "edge": "pair-a1fdbab68a5081e578f47e7e",
+          "referenceTextSha256": "03ec0347add9888e3dd7d47fda3b8afa23c671506f729c2fc9538b00a8ce202f"
+        },
+        {
+          "title": "COTR: Correspondence Transformer for Matching Across Images",
+          "year": 2021,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2306.05407v2#bib.bib41",
+          "edge": "pair-04b9cf6cd34a9fc5cb363101",
+          "referenceTextSha256": "45fd1ac1c57a7b4b81bdb7092f126d9adbeccc3e135379f71bdb500327b595d8"
+        },
+        {
+          "title": "Image Matching across Wide Baselines: From Paper to Practice",
+          "year": 2021,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2306.05407v2#bib.bib42",
+          "edge": "pair-181dd96d9b82ced2e423c123",
+          "referenceTextSha256": "64a9d4bbfb70199188e7a7ea26704dcd7b88c5b9ae21f0ba483591823cfdeedd"
+        },
+        {
+          "title": "A solution for the best rotation to relate two sets of vectors",
+          "year": 1976,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2306.05407v2#bib.bib43",
+          "edge": "pair-9d9f0016af84ad46be29833e",
+          "referenceTextSha256": "882498f51030fb3ece0a29769b3b24fb21e5fcb46237bc85c7e57c0db8ccf422"
+        },
+        {
+          "title": "Adam: A Method for Stochastic Optimization",
+          "year": 2014,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2306.05407v2#bib.bib44",
+          "edge": "pair-b261fc697c1c4d577f1344cc",
+          "referenceTextSha256": "ba57c43996f5d59d5bfce902b328705c945c9989c2be701f038ca9cacd319a68"
+        },
+        {
+          "title": "Street View Motion-from-Structure-from-Motion",
+          "year": 2013,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2306.05407v2#bib.bib45",
+          "edge": "pair-c2875c600b5f6b4e2e54affa",
+          "referenceTextSha256": "e1a6dc8b7ea299edade6cf5b999dd654df5dfd9aacde4e78dcc6c053dd26734a"
+        },
+        {
+          "title": "Big Transfer (BiT): General Visual Representation Learning",
+          "year": 2020,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2306.05407v2#bib.bib46",
+          "edge": "pair-f7797bfd46a99a90545cc28e",
+          "referenceTextSha256": "953ff90e5db296273a1381e9e557622c8b99c0a0a2cb753253182688cbabc9ee"
+        },
+        {
+          "title": "Quantifying the Carbon Emissions of Machine Learning",
+          "year": 2019,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2306.05407v2#bib.bib47",
+          "edge": "pair-4027d777ad8786bc3db95d8f",
+          "referenceTextSha256": "104adf2f4942d08b314bcb061669ef6c1a9226f2a1f628c9c0dbe0892b6bc66b"
+        },
+        {
+          "title": "CoCoNets: Continuous Contrastive 3D Scene Representations",
+          "year": 2021,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2306.05407v2#bib.bib48",
+          "edge": "pair-fddbb040860bd5118b13b3d6",
+          "referenceTextSha256": "614c527edacd41a5c951bed84a422e9b979bb63bc0f487bc5e1306311cfb518b"
+        },
+        {
+          "title": "Fine-Grained Segmentation Networks: Self-Supervised Segmentation for\nImproved Long-Term Visual Localization",
+          "year": 2019,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2306.05407v2#bib.bib49",
+          "edge": "pair-7456ecfac741c8e89821221b",
+          "referenceTextSha256": "6cd0407b915c4d7d3902af92ef57e81ecb50e891ecb3d5c2682d2d28b94d766f"
+        },
+        {
+          "title": "BEVFormer: Learning Bird’s-Eye-View Representation From\nMulti-Camera Images Via Spatiotemporal Transformers",
+          "year": 2022,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2306.05407v2#bib.bib50",
+          "edge": "pair-7615bee70fb601da0ab72b4e",
+          "referenceTextSha256": "1bf399845e42eae4c74fd07cc72341d35ae4cee3a10faf0709dcee2099062d7d"
+        },
+        {
+          "title": "Feature Pyramid Networks for Object Detection",
+          "year": 2017,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2306.05407v2#bib.bib51",
+          "edge": "pair-f837c7d480eb82ed1fea779c",
+          "referenceTextSha256": "8c7ce769c5177df064c875c80e86dbf417ee77be4507713fc283c60fe3d845a8"
+        },
+        {
+          "title": "Pixel-Perfect Structure-from-Motion with Featuremetric Refinement",
+          "year": 2021,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2306.05407v2#bib.bib52",
+          "edge": "pair-b004c595967844fdb5de78b4",
+          "referenceTextSha256": "9e4fa765e86d276e2b84d89d6894a63ef5ac93deb6db3d35adeb58d1191995b5"
+        },
+        {
+          "title": "LightGlue: Local Feature Matching at Light Speed",
+          "year": 2023,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2306.05407v2#bib.bib53",
+          "edge": "pair-7a2336b53d992051a4dab233",
+          "referenceTextSha256": "3f2c640449bd16ce4ccc9aaa097c2b7245a4a5eef67af9546f6c3ab0e03718d5"
+        },
+        {
+          "title": "Distinctive Image Features from Scale-Invariant Keypoints",
+          "year": 2004,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2306.05407v2#bib.bib54",
+          "edge": "pair-2a3b42cc1c8e59445ae60e95",
+          "referenceTextSha256": "a6d65797c76aa023c1007512acadba27ae9f3539487cbd711d4b71708b78abf2"
+        },
+        {
+          "title": "ASLFeat: Learning Local Features of Accurate Shape and\nLocalization",
+          "year": 2020,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2306.05407v2#bib.bib55",
+          "edge": "pair-6d901d3e4b3d87c3b99b7d30",
+          "referenceTextSha256": "dc6654d0f793f15fc68316b160611462f0b979bc0596a3c0fe83e852a4d4f0db"
+        },
+        {
+          "title": "Large-scale, real-time visual-inertial localization revisited",
+          "year": 2020,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2306.05407v2#bib.bib56",
+          "edge": "pair-d561b029cd7f2d964a274034",
+          "referenceTextSha256": "754d4f6ac79d0a47a5487f329762a637828b4bfd52134d2b9bc3ecd317b239d4"
+        },
+        {
+          "title": "NeRF: Representing Scenes as Neural Radiance Fields for View\nSynthesis",
+          "year": 2020,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2306.05407v2#bib.bib57",
+          "edge": "pair-dd2cfd25f858b9207ffbed9f",
+          "referenceTextSha256": "5be90d645b2556ba711ff488069be14832586ff4105b1dd34f35830e69dff7a1"
+        },
+        {
+          "title": "Working hard to know your neighbor’s margins: Local descriptor\nlearning loss",
+          "year": 2017,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2306.05407v2#bib.bib58",
+          "edge": "pair-edb0ac0752c4111ab13ceed9",
+          "referenceTextSha256": "96bcadf96cd306d922a6d9517695dec76da277c92ee6b7fd6af0a7b7cb2cd415"
+        },
+        {
+          "title": "Instant Neural Graphics Primitives with a Multiresolution Hash\nEncoding",
+          "year": 2022,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2306.05407v2#bib.bib59",
+          "edge": "pair-565513a26fe680e79e5dc1f7",
+          "referenceTextSha256": "45ac223cbcb8ef226cfaca734ce6434e6ae44b18607fcd8632b4db8540bfe73a"
+        },
+        {
+          "title": "Atlas: End-to-End 3D Scene Reconstruction from Posed Images",
+          "year": 2020,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2306.05407v2#bib.bib60",
+          "edge": "pair-c77610e00ee292cbe042df3c",
+          "referenceTextSha256": "99243ad7afe09ec077bc1b9f7970ad35329fd902e6cdc56bd064ccfeff634a57"
+        },
+        {
+          "title": "NinjaDesc: Content-Concealing Visual Descriptors via Adversarial\nLearning",
+          "year": 2022,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2306.05407v2#bib.bib61",
+          "edge": "pair-3ce0bf95c8e08b50b4e26dba",
+          "referenceTextSha256": "98ed55f89172b5083efdd8193eb6b84e2118e10baad2a73d427717d21461ad6a"
+        },
+        {
+          "title": "Unsupervised Learning of Dense Visual Representations",
+          "year": 2020,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2306.05407v2#bib.bib62",
+          "edge": "pair-55f4f3af1d6ada77fe390f92",
+          "referenceTextSha256": "b251e4e2d68de2343ebeda16dfe7e6333f7b88345cece1335814f28ad2668ca8"
+        },
+        {
+          "title": "Representation Learning with Contrastive Predictive Coding",
+          "year": 2018,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2306.05407v2#bib.bib63",
+          "edge": "pair-e18744bd2f233b4798c1a0ec",
+          "referenceTextSha256": "e48329cf8a8f46f8f8cf3c86c4ee9d564220430d554f7e459db4cdd9293508f6"
+        },
+        {
+          "title": "DINOv2: Learning Robust Visual Features without Supervision",
+          "year": 2023,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2306.05407v2#bib.bib64",
+          "edge": "pair-66a5370c4eade23ecb3ff9a6",
+          "referenceTextSha256": "3bc634a269d46c341762daf000000ffdb9c063c1b4d58788cbd205ef1fdcbbaa"
+        },
+        {
+          "title": "MegLoc: A Robust and Accurate Visual Localization Pipeline",
+          "year": 2021,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2306.05407v2#bib.bib65",
+          "edge": "pair-0db14815cb749d8fdd3e60ce",
+          "referenceTextSha256": "80546f8ddbca12452ee3091fd8483e28a323a0dfe846bb647632f44255f5b02a"
+        },
+        {
+          "title": "Convolutional Occupancy Networks",
+          "year": 2020,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2306.05407v2#bib.bib66",
+          "edge": "pair-8d8cdbd37cd2bde2738e71af",
+          "referenceTextSha256": "b308e03ced518f04fdb701c5e9c5b98515df9fd0c1beea61141da11be7168d3d"
+        },
+        {
+          "title": "Lift, Splat, Shoot: Encoding Images From Arbitrary Camera Rigs by\nImplicitly Unprojecting to 3D",
+          "year": 2020,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2306.05407v2#bib.bib67",
+          "edge": "pair-729e7573a28c79e0c53e4c48",
+          "referenceTextSha256": "698ca4373cebdff371eca4a3177e8be56a0665b60ba955ef1a7de343e9240d4e"
+        },
+        {
+          "title": "Revealing Scenes by Inverting Structure from Motion\nReconstructions",
+          "year": 2019,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2306.05407v2#bib.bib68",
+          "edge": "pair-0d048da6cb11641d504b5c8f",
+          "referenceTextSha256": "011f157a08825aca88b1510443c150e8c18875cb4ef7dd12537c9ff24e7e2ff7"
+        },
+        {
+          "title": "R2D2: Repeatable and Reliable Detector and Descriptor",
+          "year": 2019,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2306.05407v2#bib.bib69",
+          "edge": "pair-043dad831651192fd9ad6b46",
+          "referenceTextSha256": "f7c314a302ceda353356a1cbeadbaa5ad41e049ce365d1cbcb7cd6984a12b7d9"
+        },
+        {
+          "title": "Orthographic Feature Transform for Monocular 3D Object Detection",
+          "year": 2019,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2306.05407v2#bib.bib70",
+          "edge": "pair-3f18414a3d4f52f86bbee251",
+          "referenceTextSha256": "97d818b717c7790cb298a1a063b131af1232e4ef2a4508c0fffe5baeed7c7c9a"
+        },
+        {
+          "title": "U-Net: Convolutional networks for biomedical image segmentation",
+          "year": 2015,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2306.05407v2#bib.bib71",
+          "edge": "pair-6bceaf419584de8817de49e8",
+          "referenceTextSha256": "0b25a021409adf743c913594999ac2607c444887655767b249698847d3d6a157"
+        },
+        {
+          "title": "Translating Images into Maps",
+          "year": 2022,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2306.05407v2#bib.bib72",
+          "edge": "pair-90a9dfb5106e8c5fc4f2bd99",
+          "referenceTextSha256": "c9faf94496783cdb0697a48cca6655b73b8a082f8abc03d04217eab6042b321f"
+        },
+        {
+          "title": "Scene Representation Transformer: Geometry-Free Novel View Synthesis\nThrough Set-Latent Scene Representations",
+          "year": 2022,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2306.05407v2#bib.bib73",
+          "edge": "pair-d71cc24e8aa3b242cbb5be0b",
+          "referenceTextSha256": "ebabbf1b4b15aa047fadecdd76052c06ef5d3664827de24f5f1cc71e164487bf"
+        },
+        {
+          "title": "From Coarse to Fine: Robust Hierarchical Localization at Large\nScale",
+          "year": 2019,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2306.05407v2#bib.bib74",
+          "edge": "pair-c4207e8a73661cd662a73def",
+          "referenceTextSha256": "b55f61032383b1580f485624daf88443d8184a55829f44737021a4e4269e64ae"
+        },
+        {
+          "title": "SuperGlue: Learning Feature Matching with Graph Neural Networks",
+          "year": 2020,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2306.05407v2#bib.bib75",
+          "edge": "pair-d2679a9817b0babb6c615e91",
+          "referenceTextSha256": "8edf9c3c007c509f9961f6959f08c95dbc0aebbf9831ae7383ff8b876c88dc46"
+        },
+        {
+          "title": "Back to the Feature: Learning Robust Camera Localization from Pixels\nto Pose",
+          "year": 2021,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2306.05407v2#bib.bib76",
+          "edge": "pair-9f8b44ffa622ba554000c6ed",
+          "referenceTextSha256": "5af95d240bc72e12380ceececa1ef82ff66d23dc473e2884493aecc9d56276e9"
+        },
+        {
+          "title": "LaMAR: Benchmarking Localization and Mapping for Augmented\nReality",
+          "year": 2022,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2306.05407v2#bib.bib77",
+          "edge": "pair-3755e16f0d83cfc3aa431c5d",
+          "referenceTextSha256": "91922e35b2aa7208f3e0dccb03c50abbd98c744f59aef4a0aa400935057d0102"
+        },
+        {
+          "title": "OrienterNet: Visual Localization in 2D Public Maps with Neural\nMatching",
+          "year": 2023,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2306.05407v2#bib.bib78",
+          "edge": "pair-833c988fb174c75d62091eed",
+          "referenceTextSha256": "88b89d185b1a1cff2cc9f2f40efd11b4b8c32976e75488d27a0c4dfc5474fd18"
+        },
+        {
+          "title": "Fast Image-Based Localization using Direct 2D-to-3D Matching",
+          "year": 2011,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2306.05407v2#bib.bib79",
+          "edge": "pair-0dc2bc6dd8488803f69fae6b",
+          "referenceTextSha256": "15d12430be76b1fb65a174a412f3af2ef7f5638c36bc23e799a505a5f0321985"
+        },
+        {
+          "title": "Improving Image-Based Localization by Active Correspondence Search",
+          "year": 2012,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2306.05407v2#bib.bib80",
+          "edge": "pair-e254ffc2e8476c0bf0e76f2c",
+          "referenceTextSha256": "fcd17e954eaf0387ff683df8790f02b6cdff1a957e586a29d35275bed6bc1c8c"
+        },
+        {
+          "title": "Benchmarking 6DOF Outdoor Visual Localization in Changing\nConditions",
+          "year": 2018,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2306.05407v2#bib.bib81",
+          "edge": "pair-2478b88e4cff3a86c41baee6",
+          "referenceTextSha256": "38b7948760ebd5916847513dba39cac32f382045eb28f430cb897728fe381d8a"
+        },
+        {
+          "title": "SimpleRecon: 3D reconstruction without 3D convolutions",
+          "year": 2022,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2306.05407v2#bib.bib82",
+          "edge": "pair-301061763a1dd12863ba85fc",
+          "referenceTextSha256": "4d5728b6b07d927197b9af34887c880cbc7ee17848230516700058cfca46efcc"
+        },
+        {
+          "title": "Structure-from-Motion Revisited",
+          "year": 2016,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2306.05407v2#bib.bib83",
+          "edge": "pair-fd5f6a08db09e87ec06ce5f8",
+          "referenceTextSha256": "831d61c8d3d5f0d717026d01ad558298d93cb9aae7b80c4d3fb5f5993a969976"
+        },
+        {
+          "title": "Semantic Visual Localization",
+          "year": 2018,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2306.05407v2#bib.bib84",
+          "edge": "pair-a940f8003d57be11f9b8c2ff",
+          "referenceTextSha256": "3a34598895a131c5919247857a28c88cbdfbedd87530b650954e5fd175d7212e"
+        },
+        {
+          "title": "Seeing 3D Objects in a Single Image via Self-Supervised\nStatic-Dynamic Disentanglement",
+          "year": 2022,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2306.05407v2#bib.bib85",
+          "edge": "pair-c51d04e1b3dba70578d93f8c",
+          "referenceTextSha256": "0188ed0bded8f7b922c82cc2774c405426555b2df924cf4a42530aec0e3a9511"
+        },
+        {
+          "title": "Beyond Cross-view Image Retrieval: Highly Accurate Vehicle\nLocalization Using Satellite Image",
+          "year": 2022,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2306.05407v2#bib.bib86",
+          "edge": "pair-077247282fbf46ff007ed454",
+          "referenceTextSha256": "b204b35f4c677f8b1675a4ab02f4d8e1feadceb535ba740cb4d8e74ca0dd5bee"
+        },
+        {
+          "title": "Where am I looking at? Joint Location and Orientation Estimation by\nCross-View Matching",
+          "year": 2020,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2306.05407v2#bib.bib87",
+          "edge": "pair-4a9499d4f720c0aca1efa819",
+          "referenceTextSha256": "7d63c44d531dfcfa56d540ad899f1aa5f494fdf4b96e1faef47b33843eaccd7a"
+        },
+        {
+          "title": "Privacy Preserving Image-Based Localization",
+          "year": 2019,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2306.05407v2#bib.bib88",
+          "edge": "pair-94769213d8c0e7e578745dd0",
+          "referenceTextSha256": "03e03866af7f4317bdc823e8a01380d9bb4290d808eab4d05f64a0acc32b6d29"
+        },
+        {
+          "title": "Same Features, Different Day: Weakly Supervised Feature Learning for\nSeasonal Invariance",
+          "year": 2020,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2306.05407v2#bib.bib89",
+          "edge": "pair-8f7ed56488864fbcd68e19f9",
+          "referenceTextSha256": "615540a75c0f319a4d461b90ed3cac862455175e4538c316212e2fbcfce26793"
+        },
+        {
+          "title": "Dropout: A Simple Way to Prevent Neural Networks from Overfitting",
+          "year": 2014,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2306.05407v2#bib.bib90",
+          "edge": "pair-dacb1398751ea860aa01d1c1",
+          "referenceTextSha256": "96a1025eed1ab5fe3e06bad7e904acf9394e49689a56a3ed57a2c5efaa907946"
+        },
+        {
+          "title": "LoFTR: Detector-Free Local Feature Matching with Transformers",
+          "year": null,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2306.05407v2#bib.bib91",
+          "edge": "pair-1e636bd6b7b3c610581b9c43",
+          "referenceTextSha256": "9dc99cfc8836a91b7d9b5eedad9017322e55df0d5c0845403e66b77c79d5ea24"
+        },
+        {
+          "title": "NeuralRecon: Real-Time Coherent 3D Reconstruction from Monocular\nVideo",
+          "year": null,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2306.05407v2#bib.bib92",
+          "edge": "pair-52c310fbe02bc5fa203a9b55",
+          "referenceTextSha256": "0c9a0aaf3d10ca4b1835c4bd4739fecb3ef479e0e401934aeeb859d56fb1d2a9"
+        },
+        {
+          "title": "City-Scale Localization for Cameras with Known Vertical Direction",
+          "year": 2017,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2306.05407v2#bib.bib93",
+          "edge": "pair-df266ea174f438b3c21e2d27",
+          "referenceTextSha256": "7d2df40ebefdb42caee2f552114e5a0f94d9689129f4c250e6fe21d33ac27662"
+        },
+        {
+          "title": "Efficient Computation of Absolute Pose for Gravity-Aware Augmented\nReality",
+          "year": 2015,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2306.05407v2#bib.bib94",
+          "edge": "pair-b54b78438e4257410ce6e5bc",
+          "referenceTextSha256": "f2eb200ad6e47710d03943a453edb0540f82741305adfe34ed73ae6951184257"
+        },
+        {
+          "title": "Neural Geometric Level of Detail: Real-time Rendering with Implicit\n3D Shapes",
+          "year": 2021,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2306.05407v2#bib.bib95",
+          "edge": "pair-a8e38337366ff979f7f32f92",
+          "referenceTextSha256": "1476b3356b88fdd44b28b2cbb3e7356887c2d5c7380da60a9c49fdc7d36f34a9"
+        },
+        {
+          "title": "Block-NeRF: Scalable Large Scene Neural View Synthesis",
+          "year": 2022,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2306.05407v2#bib.bib96",
+          "edge": "pair-b479e2c983ef2d3f5deca995",
+          "referenceTextSha256": "9ce85ea8dff5dfd11a0146dfc92b7d4f6e27944c9beb453f60a3d87825802d44"
+        },
+        {
+          "title": "TensorFlow Datasets, a collection of ready-to-use datasets",
+          "year": 2019,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2306.05407v2#bib.bib97",
+          "edge": "pair-fd37987c6739724bae0db7e0",
+          "referenceTextSha256": "f62869134d07f9c5855739b2f9e6f5f6da114566ed408cb411dc9d16ea3d2b9e"
+        },
+        {
+          "title": "What Makes for Good Views for Contrastive Learning?",
+          "year": 2020,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2306.05407v2#bib.bib98",
+          "edge": "pair-ca18f5f081b6e644dc93b246",
+          "referenceTextSha256": "e837826881ba45fe41eeceeac684f12538a8f6502af9e895642f504ca3321db5"
+        },
+        {
+          "title": "SOSNet: Second Order Similarity Regularization for Local Descriptor\nLearning",
+          "year": 2019,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2306.05407v2#bib.bib99",
+          "edge": "pair-9f823442ff29bd7c70b40417",
+          "referenceTextSha256": "52fd7dcee0c00265cf4c7667bd2d3fc0adb2a2eb15304212063bc5749bd913d6"
+        },
+        {
+          "title": "Semantic Match Consistency for Long-Term Visual Localization",
+          "year": 2018,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2306.05407v2#bib.bib100",
+          "edge": "pair-3e5ef14e57f9a8716a2760e5",
+          "referenceTextSha256": "d6ee2c6a6c5731ae9b5251ae082629d155c0ab2c26bad65d2a06924dc4c90c83"
+        },
+        {
+          "title": "DISK: Learning local features with policy gradient",
+          "year": 2020,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2306.05407v2#bib.bib101",
+          "edge": "pair-e5602de39b8745fcdc004cc6",
+          "referenceTextSha256": "2105c7df62b387a7355d72b1e833d62aaaeb95b97ff0067259c7045049e5c0c4"
+        },
+        {
+          "title": "RayTran: 3D pose estimation and shape reconstruction of multiple\nobjects from videos with ray-traced transformers",
+          "year": 2022,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2306.05407v2#bib.bib102",
+          "edge": "pair-2a32fd047be7ce0b5f69f61a",
+          "referenceTextSha256": "482a24ad29db9e6f2761c014e4d2ffd6eeea11c3497094bda925066b364c0faf"
+        },
+        {
+          "title": "Visualizing data using t-SNE",
+          "year": 2008,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2306.05407v2#bib.bib103",
+          "edge": "pair-5c555d37767ba91712482649",
+          "referenceTextSha256": "f7dea3ae4c3b105370b9fa5b7eab9e0dee0c102ec040fc9c80304fc634a16b2f"
+        },
+        {
+          "title": "GN-Net: The Gauss-Newton loss for multi-weather relocalization",
+          "year": 2020,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2306.05407v2#bib.bib104",
+          "edge": "pair-542019b4c2cac7810117840e",
+          "referenceTextSha256": "f0bd8f343f4b4545613b70f0d1359bbf9448688d37744ac5859a288f18768526"
+        },
+        {
+          "title": "Learning Feature Descriptors using Camera Pose Supervision",
+          "year": 2020,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2306.05407v2#bib.bib105",
+          "edge": "pair-45565193e3348443a6abd0bc",
+          "referenceTextSha256": "d8838376ec6ec25d0a76e6bac6407316c31b4a05edc67fc9f2747f98831a7f0d"
+        },
+        {
+          "title": "IBRNet: Learning Multi-View Image-Based Rendering",
+          "year": 2021,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2306.05407v2#bib.bib106",
+          "edge": "pair-a641fc3c37ffc6522df1803d",
+          "referenceTextSha256": "3d7b862b8f7e525679c17a7de4b9845e5a4df8e6f8f21f6c0e10dfee040b16c0"
+        },
+        {
+          "title": "MatchFormer: Interleaving Attention in Transformers for Feature\nMatching",
+          "year": 2022,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2306.05407v2#bib.bib107",
+          "edge": "pair-52097136167eb96db41575f1",
+          "referenceTextSha256": "db38a90ad82813c1b2f2a490eed161ad9524ca4db87a85c88d03e71e341e27c0"
+        },
+        {
+          "title": "Sampling Matters in Deep Embedding Learning",
+          "year": 2017,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2306.05407v2#bib.bib108",
+          "edge": "pair-ca177f5fe434a19071536119",
+          "referenceTextSha256": "70a99a0e5bfa7bddc8491a05c90e01b9e227f7ea1d327b381b649c9a2f71724a"
+        },
+        {
+          "title": "Visual Cross-View Metric Localization with Dense Uncertainty\nEstimates",
+          "year": 2022,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2306.05407v2#bib.bib109",
+          "edge": "pair-f824a4c0408fd9d3f3c305b0",
+          "referenceTextSha256": "605427a87ecff13b42230a8c832e55c5907ab2634719f76b2f8f069f91a5f214"
+        },
+        {
+          "title": "MVSNet: Depth Inference for Unstructured Multi-view Stereo",
+          "year": 2018,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2306.05407v2#bib.bib110",
+          "edge": "pair-ca660cd9be81ec0cb6b685be",
+          "referenceTextSha256": "6354962a2d8ba0ec2ee927beaf6261cc0e82148dbd87f2cfb98e61ac525d77e0"
+        },
+        {
+          "title": "LIFT: Learned Invariant Feature Transform",
+          "year": 2016,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2306.05407v2#bib.bib111",
+          "edge": "pair-ba4efa93950f2246851d0cd6",
+          "referenceTextSha256": "c2885cd47fc131b84c17a0b47745366f14a34342e7ddee25dbf3b8ba0376bd83"
+        },
+        {
+          "title": "Learning to Find Good Correspondences",
+          "year": 2018,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2306.05407v2#bib.bib112",
+          "edge": "pair-60a43eb998d1eb0fb111d676",
+          "referenceTextSha256": "5222f4a0790ace6259a1f3cfb63f5ec10082d00771fde80f12df6c724dd66113"
+        },
+        {
+          "title": "Camera Pose Voting for Large-Scale Image-Based Localization",
+          "year": 2015,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2306.05407v2#bib.bib113",
+          "edge": "pair-55f39b4e271f5dc59df06fa5",
+          "referenceTextSha256": "f4b1f1d18162c31486d2569b3db733943c34a3261a93ffd56877447807b1201a"
+        },
+        {
+          "title": "Scaling Vision Transformers",
+          "year": 2022,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2306.05407v2#bib.bib114",
+          "edge": "pair-4de004260971fcc9dc82065d",
+          "referenceTextSha256": "37f750f74bf1dce4749eda07aae26235bff6afecbf0b10fb524575fa10b330e8"
+        },
+        {
+          "title": "Learning Two-View Correspondences and Geometry Using Order-Aware\nNetwork",
+          "year": 2019,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2306.05407v2#bib.bib115",
+          "edge": "pair-afa1dcd751db719343c8e3ee",
+          "referenceTextSha256": "7473f7d6c0b17728410300b8336005080f9d8f221e43d9d77a5b37d047d7eac3"
+        },
+        {
+          "title": "Reference Pose Generation for Long-term Visual Localization via\nLearned Features and View Synthesis",
+          "year": 2021,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2306.05407v2#bib.bib116",
+          "edge": "pair-6b2ebabd6a50f71a913d1285",
+          "referenceTextSha256": "c7729da5f4936c40f85211eba1d0577df1096177d568c6c3b7bade37a17dfe94"
+        },
+        {
+          "title": "Progressive Correspondence Pruning by Consensus Learning",
+          "year": 2021,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2306.05407v2#bib.bib117",
+          "edge": "pair-8de01dd782ff2bd2407868d7",
+          "referenceTextSha256": "97e8fb8b4faea7a0553a04d3c1d81eaa16ffa76c295d1679dc5849784a417aa0"
+        },
+        {
+          "title": "Is Geometry Enough for Matching in Visual Localization?",
+          "year": 2022,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2306.05407v2#bib.bib118",
+          "edge": "pair-e1a8c91bfc839f83abf24f09",
+          "referenceTextSha256": "3230b070d709cd9727b93bb857577582df665ead5fd09e2a9d7416a877889f7f"
+        },
+        {
+          "title": "NICE-SLAM: Neural Implicit Scalable Encoding for SLAM",
+          "year": 2022,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2306.05407v2#bib.bib119",
+          "edge": "pair-b9444ae385472e3fb9f1af49",
+          "referenceTextSha256": "d3e127a1b9ab8052902fd17f90e5a63cbde7250368ba9b1a78d4e479c63bc848"
+        }
+      ],
+      "frontierReferenceCandidates": [
+        {
+          "title": "Introduction to Ortho Mapping - ArcGIS Pro documentation",
+          "year": 2023,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2306.05407v2#bib.bib27",
+          "edge": "pair-753ad92449295d44736401ce",
+          "referenceTextSha256": "96186ba27b750984d8065c61160d9a3a0b22e189508b91d93939acbfd3c6092a",
+          "candidate": "candidate-57dc9a8cfba2c6e0",
+          "existingPaperId": null
+        },
+        {
+          "title": "Uncertainty-aware Vision-based Metric Cross-view Geolocalization",
+          "year": 2023,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2306.05407v2#bib.bib28",
+          "edge": "pair-6ce03f86833bb0391094cb88",
+          "referenceTextSha256": "c99c1d8523107f1dc5a89360ec49eed9f6e4f149b7ec415c464b593336590f96",
+          "candidate": "candidate-9b653c923f17787c",
+          "existingPaperId": null
+        },
+        {
+          "title": "BEVFormer: Learning Bird’s-Eye-View Representation From\nMulti-Camera Images Via Spatiotemporal Transformers",
+          "year": 2022,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2306.05407v2#bib.bib50",
+          "edge": "pair-7615bee70fb601da0ab72b4e",
+          "referenceTextSha256": "1bf399845e42eae4c74fd07cc72341d35ae4cee3a10faf0709dcee2099062d7d",
+          "candidate": "candidate-a5648e8817d80379",
+          "existingPaperId": null
+        },
+        {
+          "title": "Translating Images into Maps",
+          "year": 2022,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2306.05407v2#bib.bib72",
+          "edge": "pair-90a9dfb5106e8c5fc4f2bd99",
+          "referenceTextSha256": "c9faf94496783cdb0697a48cca6655b73b8a082f8abc03d04217eab6042b321f",
+          "candidate": "candidate-7a079183786a13bc",
+          "existingPaperId": null
+        },
+        {
+          "title": "LaMAR: Benchmarking Localization and Mapping for Augmented\nReality",
+          "year": 2022,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2306.05407v2#bib.bib77",
+          "edge": "pair-3755e16f0d83cfc3aa431c5d",
+          "referenceTextSha256": "91922e35b2aa7208f3e0dccb03c50abbd98c744f59aef4a0aa400935057d0102",
+          "candidate": "candidate-536b8d8290a04b09",
+          "existingPaperId": null
+        },
+        {
+          "title": "OrienterNet: Visual Localization in 2D Public Maps with Neural\nMatching",
+          "year": 2023,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2306.05407v2#bib.bib78",
+          "edge": "pair-833c988fb174c75d62091eed",
+          "referenceTextSha256": "88b89d185b1a1cff2cc9f2f40efd11b4b8c32976e75488d27a0c4dfc5474fd18",
+          "candidate": "candidate-3a2229c8b5059097",
+          "existingPaperId": null
+        },
+        {
+          "title": "Beyond Cross-view Image Retrieval: Highly Accurate Vehicle\nLocalization Using Satellite Image",
+          "year": 2022,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2306.05407v2#bib.bib86",
+          "edge": "pair-077247282fbf46ff007ed454",
+          "referenceTextSha256": "b204b35f4c677f8b1675a4ab02f4d8e1feadceb535ba740cb4d8e74ca0dd5bee",
+          "candidate": "candidate-1909369b4592eeab",
+          "existingPaperId": "arxiv-2204.04752"
+        },
+        {
+          "title": "Visual Cross-View Metric Localization with Dense Uncertainty\nEstimates",
+          "year": 2022,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2306.05407v2#bib.bib109",
+          "edge": "pair-f824a4c0408fd9d3f3c305b0",
+          "referenceTextSha256": "605427a87ecff13b42230a8c832e55c5907ab2634719f76b2f8f069f91a5f214",
+          "candidate": "candidate-0399a30f9895e0ec",
+          "existingPaperId": null
+        }
+      ],
+      "reviewedSectionEvidence": [
+        {
+          "heading": "4 Related work",
+          "characters": 4020,
+          "sha256": "f2543ad74df90c4339c06a81c54c30323b7b76dc33b83b19494fa3e67b478968"
+        },
+        {
+          "heading": "5 Experiments",
+          "characters": 8752,
+          "sha256": "055255fe617012928622e6a5ac43f51e25edac0e2ca5d654039fba47ba04d9e0"
+        },
+        {
+          "heading": "Appendix C Detailed results",
+          "characters": 906,
+          "sha256": "4ad44d8a350769403aa692ca711cf4c9158cbdba70fe79dd21d8a623413f913e"
+        }
+      ],
+      "tableEvidence": [
+        {
+          "characters": 1199,
+          "sha256": "a6d0b6c072af4e2479b00d2a5773291e87c70a4fbee2c749313ae60a472b6eb6"
+        },
+        {
+          "characters": 1452,
+          "sha256": "62aa099758e647d3999a552d1af90f9e9a2e274a75ce71a133a829c0562848eb"
+        }
+      ]
+    },
+    "2605.19656": {
+      "arxiv": "2605.19656",
+      "candidate": "candidate-ed87cf1fa7ba77cc",
+      "title": "Cross-View Splatter: Feed-Forward View Synthesis with Georeferenced Images",
+      "source": "https://arxiv.org/html/2605.19656v1",
+      "checkedAt": "2026-12-07T01:44:18+00:00",
+      "downloadedPdf": false,
+      "status": "primary-bibliography-parsed",
+      "sourceSha256": "feae4c8d811068e9e4a28e48c60bcd1630244af03c578833ba995f96210d04f4",
+      "bibliographyCount": 108,
+      "parsedBibliographyTitles": 103,
+      "references": [
+        {
+          "title": "Map-free visual relocalization: metric pose relative to a single image",
+          "year": 2022,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2605.19656v1#bib.bib52",
+          "edge": "pair-bfbc4a273bac488753e98317",
+          "referenceTextSha256": "c801db387aeb01c6691e557a894693ca29c6caa2b55d12d1c4f84090c0618065"
+        },
+        {
+          "title": "Scene coordinate reconstruction: posing of image collections via incremental learning of a relocalizer",
+          "year": 2024,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2605.19656v1#bib.bib89",
+          "edge": "pair-71ec4a7db246758a6b4ad6b4",
+          "referenceTextSha256": "3e8940461808cce043d441991610025c8b043b578d1edeb5fbac10802ad67392"
+        },
+        {
+          "title": "Efficient geometry-aware 3d generative adversarial networks",
+          "year": 2022,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2605.19656v1#bib.bib73",
+          "edge": "pair-af20fe1fdbf0dce997695574",
+          "referenceTextSha256": "fb504bced55a12d750b825b6aec14e53ba34ca40965ae8dd72ba15d5a4c2a7ef"
+        },
+        {
+          "title": "PixelSplat: 3d gaussian splats from image pairs for scalable generalizable 3d reconstruction",
+          "year": 2024,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2605.19656v1#bib.bib38",
+          "edge": "pair-c10c562cdc6879a8c699eab0",
+          "referenceTextSha256": "e6469aecf64dac4f65592f1d6292118ee001cf25df49bc82b3171ebf2bc51ce4"
+        },
+        {
+          "title": "MVSNeRF: fast generalizable radiance field reconstruction from multi-view stereo",
+          "year": 2021,
+          "arxiv": "2103.15595",
+          "source": "https://arxiv.org/html/2605.19656v1#bib.bib45",
+          "edge": "pair-8b0adc57aab49417fbcc588a",
+          "referenceTextSha256": "c5644cebe5520957a5786703bd215b348212d7d970e4db77712ccf6dd2242768"
+        },
+        {
+          "title": "MVSplat: efficient 3d gaussian splatting from sparse multi-view images",
+          "year": 2024,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2605.19656v1#bib.bib10",
+          "edge": "pair-bb6cd53dd4b185513d9846c7",
+          "referenceTextSha256": "2ab7635928ee43ea5ed907fcb85101b3d5d0e6402b779207462bfe472f82e5a3"
+        },
+        {
+          "title": "SfM with mrfs: discrete-continuous optimization for large-scale structure from motion",
+          "year": 2013,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2605.19656v1#bib.bib86",
+          "edge": "pair-5703033774a884ed64526c0d",
+          "referenceTextSha256": "8407f503d1ad96a4e95d2c6b246e801f49e8c9c1259932d6f179e0dc2bba21b2"
+        },
+        {
+          "title": "ScanNet: richly-annotated 3d reconstructions of indoor scenes",
+          "year": 2017,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2605.19656v1#bib.bib29",
+          "edge": "pair-83292eea6cae8b179c18c3c2",
+          "referenceTextSha256": "c35eec2a55d05d0ca649451c35d9c5f138a6998cac45da049ca721d3768970ce"
+        },
+        {
+          "title": "FlashAttention: fast and memory-efficient exact attention with IO-awareness",
+          "year": 2022,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2605.19656v1#bib.bib93",
+          "edge": "pair-a0f4afc85f383d82a26db612",
+          "referenceTextSha256": "a0cebf791a2a81980fae6609c09e04a3d1710310a1e353d075c3003a4065acc2"
+        },
+        {
+          "title": "FlashAttention-2: faster attention with better parallelism and work partitioning",
+          "year": 2024,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2605.19656v1#bib.bib94",
+          "edge": "pair-68951dd15d13c4391e9963b1",
+          "referenceTextSha256": "e63f195c0707af59b1ac72a86165ea47c1861140e4add8257f19d79b4630ced9"
+        },
+        {
+          "title": "Vision transformers need registers",
+          "year": 2023,
+          "arxiv": "2309.16588",
+          "source": "https://arxiv.org/html/2605.19656v1#bib.bib72",
+          "edge": "pair-6d81675749aa3061d575edc8",
+          "referenceTextSha256": "6683e3fde18c8aa4e34468599773df14f0ecf1c8f25f6d570c142c02c8f0d262"
+        },
+        {
+          "title": "Streetscapes: large-scale consistent street view generation using autoregressive video diffusion",
+          "year": 2024,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2605.19656v1#bib.bib97",
+          "edge": "pair-907e558694569a89731813a7",
+          "referenceTextSha256": "05125149c69cd075af4645c6887596dcf21cf342ec22bb4cd1d3192f88bb335b"
+        },
+        {
+          "title": "OrthoLoC: UAV 6-dof localization and calibration using orthographic geodata",
+          "year": 2025,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2605.19656v1#bib.bib34",
+          "edge": "pair-2ef0d5db8807d7a01f2d235e",
+          "referenceTextSha256": "4c5a5e10d66143dafa8a7168c617ee055508f06deee900d37fac3d176b3033bf"
+        },
+        {
+          "title": "An Image is Worth 16x16 Words: Transformers for Image Recognition at Scale",
+          "year": 2021,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2605.19656v1#bib.bib24",
+          "edge": "pair-80a28a4949a43fa0012567d4",
+          "referenceTextSha256": "5bc7d1a6d56d87ec8e4b5b290a78fe0792e139b7576fd4d16c503c1f432a411e"
+        },
+        {
+          "title": "Learning to render novel views from wide-baseline stereo pairs",
+          "year": 2023,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2605.19656v1#bib.bib36",
+          "edge": "pair-abd40341e3411da46b6ceebf",
+          "referenceTextSha256": "31463a93886fc070ac08d92d815659705e85fc63020c203dbc486c7daa4bb1f1"
+        },
+        {
+          "title": "MASt3r-sfm: a fully-integrated solution for unconstrained structure-from-motion",
+          "year": 2025,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2605.19656v1#bib.bib3",
+          "edge": "pair-7abfda6bbddefffeacd538fb",
+          "referenceTextSha256": "635f9e1a404e37311d176670e7f964c2709fc22ceb45351399cc4388af865657"
+        },
+        {
+          "title": "Uncertainty-aware vision-based metric cross-view geolocalization",
+          "year": 2023,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2605.19656v1#bib.bib101",
+          "edge": "pair-743a885ff91b97e16773e384",
+          "referenceTextSha256": "d2ca4facf23cfb3bdd8c830e5c2f9c240da4d0a81b23efc86ca893f0b3ece0eb"
+        },
+        {
+          "title": "Statewide visual geolocalization in the wild",
+          "year": 2024,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2605.19656v1#bib.bib100",
+          "edge": "pair-73defc1338a8b7ecd3289eae",
+          "referenceTextSha256": "df0ff23c8f772c64df4360ed9d64144a1a497f5b9d956410aebbf25f5f3d7234"
+        },
+        {
+          "title": "Collection of open nation-scale lidar datasets",
+          "year": 2025,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2605.19656v1#bib.bib54",
+          "edge": "pair-ee27e1c1c0e6fecb5d95c1eb",
+          "referenceTextSha256": "6caa82deb63149cab2fe0323ccbc0cfc9979ab2ae30cfc3faafa2dba25caf683"
+        },
+        {
+          "title": "Virtual worlds as proxy for multi-object tracking analysis",
+          "year": 2016,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2605.19656v1#bib.bib49",
+          "edge": "pair-3e527fb956f181e25d07e333",
+          "referenceTextSha256": "1a5836fedcb80ab7e435b84ecf28ed2c8ca205401948f16c2e81a6a29edafdd3"
+        },
+        {
+          "title": "Massively parallel multiview stereopsis by surface normal diffusion",
+          "year": 2015,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2605.19656v1#bib.bib59",
+          "edge": "pair-6fd07ef7744d77c030d6052e",
+          "referenceTextSha256": "9d06ac1e07bac23034e6994877d78377fef4206a569bdaf0fe805281d5a5d1ad"
+        },
+        {
+          "title": "Skyeyes: ground roaming using aerial view images",
+          "year": 2024,
+          "arxiv": "2409.16685",
+          "source": "https://arxiv.org/html/2605.19656v1#bib.bib68",
+          "edge": "pair-2ad710772425aa8783d4eece",
+          "referenceTextSha256": "d5dc5c8826ddce14e358b65d986c5992e7c523b058b1c6f2e3fdd5d1840783cd"
+        },
+        {
+          "title": "GDAL: geospatial data abstraction library",
+          "year": 2024,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2605.19656v1#bib.bib104",
+          "edge": "pair-45ba44cb48c0cd0174fb67f2",
+          "referenceTextSha256": "a913d7ad2305d259cc1363f9e80f5e03408ba9a5e63742df0d9197138b3b92e6"
+        },
+        {
+          "title": "Vision meets robotics: the kitti dataset",
+          "year": 2013,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2605.19656v1#bib.bib31",
+          "edge": "pair-a9e7e8526f44286754791c8a",
+          "referenceTextSha256": "4ddf0c92c20cac3666ef1d3cf6990257817cd10e033272a27d4c2e6eb195a253"
+        },
+        {
+          "title": "Are we ready for Autonomous Driving? The KITTI Vision Benchmark Suite",
+          "year": 2012,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2605.19656v1#bib.bib30",
+          "edge": "pair-a5456228297401a674feeb5d",
+          "referenceTextSha256": "2a2b8dae6a28fb00de6efdbe274534c342c68edadb1d513689a46e478aa59f07"
+        },
+        {
+          "title": "Google Maps Platform Documentation",
+          "year": 2025,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2605.19656v1#bib.bib12",
+          "edge": "pair-7ce613efb3e8077cd5a5dfd6",
+          "referenceTextSha256": "dba897626be933eb1698c0ac61b0ffe445ae18d7297cb80bbab0f3482d9c141d"
+        },
+        {
+          "title": "Cascade cost volume for high-resolution multi-view stereo and stereo matching",
+          "year": 2020,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2605.19656v1#bib.bib87",
+          "edge": "pair-8ea64b8d2025eaf77f1b8a18",
+          "referenceTextSha256": "ea7bd454d1bba21b5b343ebcf4e0e21ec99e9af07dba7edbfd9e74bcbf1d29cf"
+        },
+        {
+          "title": "SuGaR: surface-aligned gaussian splatting for efficient 3d mesh reconstruction and high-quality mesh rendering",
+          "year": 2024,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2605.19656v1#bib.bib69",
+          "edge": "pair-f4c23229e619d09f53f7fe91",
+          "referenceTextSha256": "8fed6abae39377283398ecb2f8266773b88622c7e907cb7ace327c919b25c05b"
+        },
+        {
+          "title": "Multiple View Geometry in Computer Vision",
+          "year": 2004,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2605.19656v1#bib.bib88",
+          "edge": "pair-bb5cdb3834bd37a115bfe732",
+          "referenceTextSha256": "f9519f4c95570d0fffc88b9749ed343bcd0448783bfcc67e7946911fcbdff30b"
+        },
+        {
+          "title": "PF3plat: pose-free feed-forward 3d gaussian splatting",
+          "year": 2024,
+          "arxiv": "2410.22128",
+          "source": "https://arxiv.org/html/2605.19656v1#bib.bib90",
+          "edge": "pair-3cd2be99e4fb86d5d69dd4b0",
+          "referenceTextSha256": "e455b8af0d8bc9b364f1b132383bee98c5918b5e204eaa3b40cb9720c3c6e8f9"
+        },
+        {
+          "title": "Enhancing monocular height estimation from aerial images with street-view images",
+          "year": 2023,
+          "arxiv": "2311.02121",
+          "source": "https://arxiv.org/html/2605.19656v1#bib.bib22",
+          "edge": "pair-fbf6b30079f2b22a27ff3c58",
+          "referenceTextSha256": "9573d59626910ae3453a99caa234ead8cbbeff234cdd99aa17666e77e6235e70"
+        },
+        {
+          "title": "SkySplat: generalizable 3d gaussian splatting from multi-temporal sparse satellite images",
+          "year": 2025,
+          "arxiv": "2508.09479",
+          "source": "https://arxiv.org/html/2605.19656v1#bib.bib67",
+          "edge": "pair-d9e121b70659f2dfc72d4d65",
+          "referenceTextSha256": "0320e81ef2a1627cf5c7a7e738cf67884683902dc1c5c5bdd9e0cc9d602ca94e"
+        },
+        {
+          "title": "AnySplat: feed-forward 3d gaussian splatting from unconstrained views",
+          "year": 2025,
+          "arxiv": "2505.23716",
+          "source": "https://arxiv.org/html/2605.19656v1#bib.bib9",
+          "edge": "pair-73be1ce910b3cc7cb27b4d10",
+          "referenceTextSha256": "7193369feb5234e5172aff891189bd692e32bffb682edfdbf3c5d2d3f2d3a904"
+        },
+        {
+          "title": "Horizon-gs: unified 3d gaussian splatting for large-scale aerial-to-ground scenes",
+          "year": 2025,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2605.19656v1#bib.bib92",
+          "edge": "pair-2e9cba9a510e5fd67d80c2bd",
+          "referenceTextSha256": "6fe1410f69e194f582facc707677afa23532849402ce9764d77262ce2688599a"
+        },
+        {
+          "title": "Analyzing and improving the image quality of StyleGAN",
+          "year": 2020,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2605.19656v1#bib.bib65",
+          "edge": "pair-055b4d2ed605c4e93f2e9e0c",
+          "referenceTextSha256": "1a15420384aeb670326c1dd7bbcd87dd966da0191cdb0ddd37cea12318f7162b"
+        },
+        {
+          "title": "MapAnything: universal feed-forward metric 3D reconstruction",
+          "year": 2025,
+          "arxiv": "2509.13414",
+          "source": "https://arxiv.org/html/2605.19656v1#bib.bib4",
+          "edge": "pair-514f101a45da53fba597ece4",
+          "referenceTextSha256": "5a496cac509d248d9cec848bcf563398c5054f22cdac8d5ef9bc874c336d8bc0"
+        },
+        {
+          "title": "3D gaussian splatting for real-time radiance field rendering",
+          "year": 2023,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2605.19656v1#bib.bib11",
+          "edge": "pair-05873725d366258e623ff33b",
+          "referenceTextSha256": "4f83dacb42822e6ca696763a58ee0b9ec9078c4b90e1367cad37b931a3f207ad"
+        },
+        {
+          "title": "Adam: a method for stochastic optimization",
+          "year": 2015,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2605.19656v1#bib.bib103",
+          "edge": "pair-029963342f7511f44b864b0c",
+          "referenceTextSha256": "73d57dcb0d951b847bc9b9a264321d3b6ff202dd853b6ff253736cb9306a86da"
+        },
+        {
+          "title": "Tanks and temples: benchmarking large-scale scene reconstruction",
+          "year": 2017,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2605.19656v1#bib.bib60",
+          "edge": "pair-36f282b30a41fa8ac4227edf",
+          "referenceTextSha256": "d4f687fea72661617027a90a288b23aca70c9be93eb15c1381902fb1e1f3d049"
+        },
+        {
+          "title": "Skyfall-gs: synthesizing immersive 3d urban scenes from satellite imagery",
+          "year": 2025,
+          "arxiv": "2510.15869",
+          "source": "https://arxiv.org/html/2605.19656v1#bib.bib66",
+          "edge": "pair-600c43dd168c23b627ee5aa3",
+          "referenceTextSha256": "0eb0f8280bddfdb8dad5418c1349955106954ad3aa9b0214f919601dfafbaa38"
+        },
+        {
+          "title": "Urban Semantic 3D Reconstruction from Multiview Satellite Imagery",
+          "year": 2019,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2605.19656v1#bib.bib18",
+          "edge": "pair-664d90c03db965279f46452b",
+          "referenceTextSha256": "96409e99156e3cd62ad62f7a1535d1099ef0a272b289fb6be9627f701a850c59"
+        },
+        {
+          "title": "MegaDepth: learning single-view depth prediction from internet photos",
+          "year": 2018,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2605.19656v1#bib.bib102",
+          "edge": "pair-88670cd5c695714979f660e2",
+          "referenceTextSha256": "7c47577e2841330a2d09e945162f753b8611959e4edd9bd0b979bb16e7fec1f7"
+        },
+        {
+          "title": "Sat2Scene: 3D urban scene generation from satellite images with diffusion",
+          "year": 2024,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2605.19656v1#bib.bib84",
+          "edge": "pair-02c79f7c5fbc3f83df3120a8",
+          "referenceTextSha256": "e48467d1533a50060eb036b03a7e7087af1c15f02644a6465a54dc07dfcd1a5f"
+        },
+        {
+          "title": "Sat2Vid: street-view panoramic video synthesis from a single satellite image",
+          "year": 2021,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2605.19656v1#bib.bib95",
+          "edge": "pair-bd094d0f64cb6dc1f9926c51",
+          "referenceTextSha256": "fe8998242e8d28fd95847c85a120777b5808586a802889ad9fdae3a05f259957"
+        },
+        {
+          "title": "Sky optimization: semantically aware image processing of skies in low-light photography",
+          "year": 2020,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2605.19656v1#bib.bib17",
+          "edge": "pair-12e56001d0729b71a0bb3942",
+          "referenceTextSha256": "1700d09f0b4ca87156100f35dff7437a45b3d8ccdeff4680f126378fc7d8018b"
+        },
+        {
+          "title": "Dl3dv-10k: a large-scale scene dataset for deep learning-based 3d vision",
+          "year": 2024,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2605.19656v1#bib.bib96",
+          "edge": "pair-edf3b83e8167d3a1e82bf4d0",
+          "referenceTextSha256": "91f30d6f84ab45341f75c815b0f34d4c6c3a2d657a3d295a344c3972103a5d8e"
+        },
+        {
+          "title": "Infinite nature: perpetual view generation of natural scenes from a single image",
+          "year": 2021,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2605.19656v1#bib.bib40",
+          "edge": "pair-3abef901ced54db17e1b36bc",
+          "referenceTextSha256": "4f0547ef3e9629983fe703449a930cf33c07bc488b91f44224b5b600b386f225"
+        },
+        {
+          "title": "WorldMirror: universal 3d world reconstruction with any-prior prompting",
+          "year": 2025,
+          "arxiv": "2510.10726",
+          "source": "https://arxiv.org/html/2605.19656v1#bib.bib46",
+          "edge": "pair-6bbf637f9fc531ebc6756752",
+          "referenceTextSha256": "201cc4775e40b2ea2a57039c77c7c9929abb596b0290a368cd4ab5a99d7c16e5"
+        },
+        {
+          "title": "SLAM3R: real-time dense scene reconstruction from monocular RGB videos",
+          "year": 2025,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2605.19656v1#bib.bib26",
+          "edge": "pair-f7b8cdd2cc9b87e3291075cb",
+          "referenceTextSha256": "dc88f83349de538b714cbd331faff7eaab1eedb02f6359050aa806781f044ba8"
+        },
+        {
+          "title": "Mapillary Metropolis Dataset",
+          "year": 2025,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2605.19656v1#bib.bib50",
+          "edge": "pair-562ece36f7de35908aedd216",
+          "referenceTextSha256": "10bf266dd9d90fc9e2be501084b82e5096276f138cf7306b4d7ed4acda08fbb8"
+        },
+        {
+          "title": "NeRF: representing scenes as neural radiance fields for view synthesis",
+          "year": 2020,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2605.19656v1#bib.bib37",
+          "edge": "pair-37a7c054672e2a53f2133147",
+          "referenceTextSha256": "34d163a91299fc2d3b4d5aee2d67267e1a7017b8d87b6812baefdfc8aedc0d4b"
+        },
+        {
+          "title": "DINOv2: learning robust visual features without supervision",
+          "year": 2023,
+          "arxiv": "2304.07193",
+          "source": "https://arxiv.org/html/2605.19656v1#bib.bib71",
+          "edge": "pair-b937f3d5ee6de243388d56a1",
+          "referenceTextSha256": "4b2de500fe3c99d145222e12727326c75a9ba9628401bb93724c057029caa927"
+        },
+        {
+          "title": "Global Structure-from-Motion Revisited",
+          "year": 2024,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2605.19656v1#bib.bib57",
+          "edge": "pair-6e0d8d0fa4a3effdfb891c32",
+          "referenceTextSha256": "9738221c66fccfc7cc34c709b1e4426c10c199dd1195e33e5b9ff6b0bfe3cd89"
+        },
+        {
+          "title": "PyTorch: an imperative style, high-performance deep learning library",
+          "year": 2019,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2605.19656v1#bib.bib79",
+          "edge": "pair-47de0ce31afcbc33f042b499",
+          "referenceTextSha256": "1329da492cdad2cb1adb3ccc9d4d5abcdd6d8c9cc2d0d895779ef0ee59a7fa07"
+        },
+        {
+          "title": "UniK3D: universal camera monocular 3d estimation",
+          "year": 2025,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2605.19656v1#bib.bib98",
+          "edge": "pair-4dd736f950a24c49a10e938b",
+          "referenceTextSha256": "e78cae6fdaa59fb5fd9c19201a4790f089107a81bef49157495d8f8dfca4459a"
+        },
+        {
+          "title": "Seeing through satellite images at street views",
+          "year": 2025,
+          "arxiv": "2505.17001",
+          "source": "https://arxiv.org/html/2605.19656v1#bib.bib64",
+          "edge": "pair-e08cad821de4bda487085fe8",
+          "referenceTextSha256": "eace4cf68375f2dbbf577d2cca2e194b65fb8d7ece11dd20d1b31cf883a37464"
+        },
+        {
+          "title": "Sat2Density: faithful density learning from satellite-ground image pairs",
+          "year": 2023,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2605.19656v1#bib.bib63",
+          "edge": "pair-bd5c844c3ca6c5bc474409b7",
+          "referenceTextSha256": "229936144db2a299892c6343231e571458273fd1e6d93d98b0d58b2877236b71"
+        },
+        {
+          "title": "RPC Stereo Processor (RSP)–A Software Package for Digital Surface Model and Orthophoto Generation from Satellite Stereo Imagery",
+          "year": 2016,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2605.19656v1#bib.bib19",
+          "edge": "pair-7f42414b2bfcb4b5df51d52b",
+          "referenceTextSha256": "aecfdaf0e304c902aa19b26c0078195453a12fd9378e6e55db0b16e38f2ba6ae"
+        },
+        {
+          "title": "Vision transformers for dense prediction",
+          "year": 2021,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2605.19656v1#bib.bib74",
+          "edge": "pair-436a96ce83538a17d361462d",
+          "referenceTextSha256": "11c10a6618d669c66f7801278fac0bbe3e026c8a774c863deeb031b13fcda338"
+        },
+        {
+          "title": "Common objects in 3d: large-scale learning and evaluation of real-life 3d category reconstruction",
+          "year": 2021,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2605.19656v1#bib.bib33",
+          "edge": "pair-5d713215b60e041c92c8a483",
+          "referenceTextSha256": "7264eebd3b5f46e758af60cf458fb4e1750e66695bed487625857ec9f3590ee2"
+        },
+        {
+          "title": "High-Resolution Image Synthesis with Latent Diffusion Models",
+          "year": 2022,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2605.19656v1#bib.bib82",
+          "edge": "pair-8937e4c10df0bdb2886926bf",
+          "referenceTextSha256": "d8f00ecefd4ab0fc2496b81c5647420e4b9203fcb2775c052165d11cf07c4eea"
+        },
+        {
+          "title": "Pixelwise view selection for unstructured multi-view stereo",
+          "year": 2016,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2605.19656v1#bib.bib58",
+          "edge": "pair-13243db77c03ea033ce7aa41",
+          "referenceTextSha256": "4c0e364020526497059b43e2dd153e31a00174d0781d45948eb07977403de55b"
+        },
+        {
+          "title": "Structure-from-motion revisited",
+          "year": 2016,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2605.19656v1#bib.bib47",
+          "edge": "pair-26cd384dc2cb9ac7c7082c6e",
+          "referenceTextSha256": "3ccb45f6aaa499c01891967316a697bccc390a855bd645c541546f7704c0b2e5"
+        },
+        {
+          "title": "A multi-view stereo benchmark with high-resolution images and multi-camera videos",
+          "year": 2017,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2605.19656v1#bib.bib32",
+          "edge": "pair-9cfc319307fd272e000c0953",
+          "referenceTextSha256": "496eb4a9d1f693fafa0e349ab3125c7707f4c2446b26eec658ad063e03b35bfd"
+        },
+        {
+          "title": "Geometry-guided street-view panorama synthesis from satellite imagery",
+          "year": 2022,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2605.19656v1#bib.bib56",
+          "edge": "pair-3fb3ebef2a2873877ac06ea3",
+          "referenceTextSha256": "ed257f94c050ba28c865cfe75818f2a1f59044e4cff3b9730884e1c6d5f33324"
+        },
+        {
+          "title": "Splatt3R: zero-shot gaussian splatting from uncalibrated image pairs",
+          "year": 2024,
+          "arxiv": "2408.13912",
+          "source": "https://arxiv.org/html/2605.19656v1#bib.bib91",
+          "edge": "pair-179cdd18802a86615cf61a20",
+          "referenceTextSha256": "43ca4e1ccae4103edb6ffd219084cdf39a4acdb5864714b695d915b37e058dca"
+        },
+        {
+          "title": "Pushing the boundaries of view extrapolation with multiplane images",
+          "year": 2019,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2605.19656v1#bib.bib42",
+          "edge": "pair-7391bb8c7109da3f8d98d6d9",
+          "referenceTextSha256": "8aa236887ff8a9fb4a8e49d87e26225adefb4d1860b5c9c4b666c9c9cbc86d8b"
+        },
+        {
+          "title": "Bolt3D: Generating 3D Scenes in Seconds",
+          "year": 2025,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2605.19656v1#bib.bib107",
+          "edge": "pair-460c11e860f1296a10baec5b",
+          "referenceTextSha256": "7e0376efb342a56f44a370469474c4b39a497d028db6695772cc5453d1f9eda1"
+        },
+        {
+          "title": "Nerfstudio: a modular framework for neural radiance field development",
+          "year": 2023,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2605.19656v1#bib.bib78",
+          "edge": "pair-988caddbc76f77b78e272751",
+          "referenceTextSha256": "826fd897fbe4855fba1be0e1230c2909034bf5a9cb2354124896073bde49d2f9"
+        },
+        {
+          "title": "MV-DUSt3R+: single-stage scene reconstruction from sparse views in 2 seconds",
+          "year": 2025,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2605.19656v1#bib.bib25",
+          "edge": "pair-5581726827142925127e8ffa",
+          "referenceTextSha256": "2c551deba377b16c0721c6edc720e38654dc20f062c938a6612b4a3d249e3bff"
+        },
+        {
+          "title": "Coming Down to Earth: Satellite-to-Street View Synthesis for Geo-Localization",
+          "year": 2021,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2605.19656v1#bib.bib85",
+          "edge": "pair-f754ec8e0d0c3c56c470dfb4",
+          "referenceTextSha256": "8e0863bbed28f497beb6ad8a8069baf94b5ba04324a5dbcb5cee09176ff0a015"
+        },
+        {
+          "title": "Single-view view synthesis with multiplane images",
+          "year": 2020,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2605.19656v1#bib.bib41",
+          "edge": "pair-07d229b465aecc3f6ec4147d",
+          "referenceTextSha256": "1aa6d7047ba4f8ef6f307025d2535f373e527c66bb30eda2a1de8801bde2e348"
+        },
+        {
+          "title": "USGS Lidar Explorer Map",
+          "year": 2025,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2605.19656v1#bib.bib53",
+          "edge": "pair-ed0e9ac0c970c51d939411ac",
+          "referenceTextSha256": "98eb7d9e29bf4d47a2392f8a23eeaf53bba29152a5f73a24042a10a961ff4377"
+        },
+        {
+          "title": "Attention is all you need",
+          "year": 2017,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2605.19656v1#bib.bib75",
+          "edge": "pair-4c631a94ae8a54c36482639b",
+          "referenceTextSha256": "4a11b65139e9407fdea7b5f6be674cd8fc16ef4d41f342d7f1305c773916905b"
+        },
+        {
+          "title": "Aerialmegadepth: learning aerial-ground reconstruction and view synthesis",
+          "year": 2025,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2605.19656v1#bib.bib55",
+          "edge": "pair-6f7f980594834e85ec3c655c",
+          "referenceTextSha256": "3031cdda5cabc667927fd637c08a2ad096ca76f4d7e8df529f0f956835038227"
+        },
+        {
+          "title": "VGGT: visual geometry grounded transformer",
+          "year": 2025,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2605.19656v1#bib.bib1",
+          "edge": "pair-09ef77d77d0e9f44f91d23e8",
+          "referenceTextSha256": "45876a095caaf44e01f26b4a79a330ff0c2fdbbeed4916e5f689c97fb2875794"
+        },
+        {
+          "title": "IBRNet: learning multi-view image-based rendering",
+          "year": 2021,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2605.19656v1#bib.bib44",
+          "edge": "pair-cd528c8a488c8c804db362b9",
+          "referenceTextSha256": "1ef4fe2a86a4bdfa402f947e66f69b9f1e24106e9fac18f740ad462470f5ee28"
+        },
+        {
+          "title": "Continuous 3d perception model with persistent state",
+          "year": 2025,
+          "arxiv": "2501.12387",
+          "source": "https://arxiv.org/html/2605.19656v1#bib.bib5",
+          "edge": "pair-fe6ce70f22b309473a4e2f5f",
+          "referenceTextSha256": "fe2003492f10d5c34feea8e7bffbef11c51b221212cc52497bbba0c9c3669173"
+        },
+        {
+          "title": "Moge: unlocking accurate monocular geometry estimation for open-domain images with optimal training supervision",
+          "year": 2025,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2605.19656v1#bib.bib76",
+          "edge": "pair-48f07d73790b0724fada40ad",
+          "referenceTextSha256": "88b76d07564a3242530edbe22009129842f9ac1d685ad360cea9fa990624e1b6"
+        },
+        {
+          "title": "MoGe-2: accurate monocular geometry with metric scale and sharp details",
+          "year": 2025,
+          "arxiv": "2507.02546",
+          "source": "https://arxiv.org/html/2605.19656v1#bib.bib77",
+          "edge": "pair-da54425927c0b36ac29694e8",
+          "referenceTextSha256": "08403f321f552102b900d0ff8f80a4ec4f94e94a5dfb19f33ff1eea15fced09e"
+        },
+        {
+          "title": "DUSt3R: geometric 3d vision made easy",
+          "year": 2024,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2605.19656v1#bib.bib23",
+          "edge": "pair-25af9cd72170252cd6224763",
+          "referenceTextSha256": "8b4e18c98177314a28a3d88f82c2cd0a9c4fb2414715bb789a5c52e9d4a63133"
+        },
+        {
+          "title": "π 3 \\pi^{3} : Scalable permutation-equivariant visual geometry learning",
+          "year": 2025,
+          "arxiv": "2507.13347",
+          "source": "https://arxiv.org/html/2605.19656v1#bib.bib27",
+          "edge": "pair-842e0847dfeeb72099dc3db1",
+          "referenceTextSha256": "ae046e47e270c92515a689b385c0629a0d812222871d13aa799b64057544ee30"
+        },
+        {
+          "title": "FreeSplat: generalizable 3d gaussian splatting towards free-view synthesis of indoor scenes",
+          "year": 2024,
+          "arxiv": "2405.17958",
+          "source": "https://arxiv.org/html/2605.19656v1#bib.bib39",
+          "edge": "pair-8a2bbf521680743c4b664a04",
+          "referenceTextSha256": "37f2a9cd09b0145d97f4287d4c60d35df30ee130a4db641bffc7c467d8bcb993"
+        },
+        {
+          "title": "Image quality assessment: from error visibility to structural similarity",
+          "year": 2004,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2605.19656v1#bib.bib62",
+          "edge": "pair-7ad6f3bd87760347e6d5f3dc",
+          "referenceTextSha256": "d8e51a5c900d20dc6081a147accaf460a6b067b3d1ca8604cf81f17024a99faf"
+        },
+        {
+          "title": "Augmenting depth estimation with geospatial context",
+          "year": 2021,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2605.19656v1#bib.bib21",
+          "edge": "pair-24010d63b55c249df0582a03",
+          "referenceTextSha256": "dbe06913bdbadcc68051e419dd8fd08729c3aa5012b2616ee82a915a495c9b78"
+        },
+        {
+          "title": "DepthSplat: connecting gaussian splatting and depth",
+          "year": 2025,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2605.19656v1#bib.bib8",
+          "edge": "pair-d40a89cfa4a07e22ac4cc9a8",
+          "referenceTextSha256": "b26f7aff39e259a967636f6a26c0d97ba4656e7264471927800f7b26e8496380"
+        },
+        {
+          "title": "Geospecific view generation – geometry-context aware high-resolution ground view inference from satellite views",
+          "year": 2024,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2605.19656v1#bib.bib20",
+          "edge": "pair-4866814e2f4586a7bbf5d3eb",
+          "referenceTextSha256": "15794754f31f3bbedf5f682c98a9135bc3259fe91c1ae0e323a2e5c32c28f030"
+        },
+        {
+          "title": "Satellite to GroundScape: large-scale consistent ground view generation from satellite views",
+          "year": 2025,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2605.19656v1#bib.bib83",
+          "edge": "pair-9a3a423ec4b05f544b6bad07",
+          "referenceTextSha256": "dc26f06345ca8d6f9f5a7d69cc243673abdf1e0cc7d0aaa5988a7fc99e0f8e26"
+        },
+        {
+          "title": "Fast3R: towards 3d reconstruction of 1000+ images in one forward pass",
+          "year": 2025,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2605.19656v1#bib.bib2",
+          "edge": "pair-f48e425a7f89a98b58ca6f8b",
+          "referenceTextSha256": "ef9438b3413e5742b56ae7024ec39831b0d01f432f61107724f7ede55a463897"
+        },
+        {
+          "title": "No pose, no problem: surprisingly simple 3d gaussian splats from sparse unposed images",
+          "year": 2025,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2605.19656v1#bib.bib7",
+          "edge": "pair-95950e1b6e5aa0afd195f0ed",
+          "referenceTextSha256": "48b70b9f4df99f5eac748a673c353e1777fa696f0fd74c0c0f9b5129161f0cfd"
+        },
+        {
+          "title": "Gsplat: an open-source library for gaussian splatting",
+          "year": 2025,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2605.19656v1#bib.bib80",
+          "edge": "pair-bc04d03fcab7721d7d166c14",
+          "referenceTextSha256": "8591a3246d40f7a20eae59fc42bee8a52913464affa4cb6f4e4afae47a549dcd"
+        },
+        {
+          "title": "Scannet++: a high-fidelity dataset of 3d indoor scenes",
+          "year": 2023,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2605.19656v1#bib.bib28",
+          "edge": "pair-a444523b48068ec898f9ba2c",
+          "referenceTextSha256": "753127feda26d9004599414fa9af9cd5c6db3a499e67e15443623c82c762d251"
+        },
+        {
+          "title": "pixelNeRF: neural radiance fields from one or few images",
+          "year": 2021,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2605.19656v1#bib.bib35",
+          "edge": "pair-1526cfdf9b32b1f752b59296",
+          "referenceTextSha256": "683c3b9d9bd2f52893d17314637e8a42d4c515a5ebb38a534b380d48b0978e1f"
+        },
+        {
+          "title": "SatDreamer360: geometry consistent street-view video generation from satellite imagery",
+          "year": 2025,
+          "arxiv": "2506.00600",
+          "source": "https://arxiv.org/html/2605.19656v1#bib.bib81",
+          "edge": "pair-5270072c6e496b35f74d9705",
+          "referenceTextSha256": "761e2367321e2000cb85460b370e271d7370d57e05b9e252ad8caa31d2cfcea5"
+        },
+        {
+          "title": "GS-lrm: large reconstruction model for 3d gaussian splatting",
+          "year": 2024,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2605.19656v1#bib.bib106",
+          "edge": "pair-8c18fd68bb04d04074f9051a",
+          "referenceTextSha256": "11104504432ad6b5255fca879fb0534b2d5f676b773d8edb08a85b31d4ba7d97"
+        },
+        {
+          "title": "Adding conditional control to text-to-image diffusion models",
+          "year": 2023,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2605.19656v1#bib.bib70",
+          "edge": "pair-fce7170ff312618583919c7d",
+          "referenceTextSha256": "875dedf9391284002541d0a9fd8aba9c3a51ecea0192ccd09db6411e5ff4b07b"
+        },
+        {
+          "title": "The unreasonable effectiveness of deep features as a perceptual metric",
+          "year": 2018,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2605.19656v1#bib.bib61",
+          "edge": "pair-295bd0fc070f82279defc8b7",
+          "referenceTextSha256": "ebd1ac68e255190874fe4f771e0a901c502579826b4b1e28bc196659499a8966"
+        },
+        {
+          "title": "FLARE: feed-forward geometry, appearance and camera estimation from uncalibrated sparse views",
+          "year": 2025,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2605.19656v1#bib.bib6",
+          "edge": "pair-7c3e6a0a2351eda8b2f31b5a",
+          "referenceTextSha256": "47136b4899fa7141b8b919c64f0dc6921aee04cc38b34b21e58b9e0d0adfbda2"
+        },
+        {
+          "title": "Stable virtual camera: generative view synthesis with diffusion models",
+          "year": 2025,
+          "arxiv": "2503.14489",
+          "source": "https://arxiv.org/html/2605.19656v1#bib.bib108",
+          "edge": "pair-b62e0688ba6434d71e453301",
+          "referenceTextSha256": "4bd350dda681b4fda12afc08daec57f32a02c23d3f1050b5f88967fc603deab3"
+        },
+        {
+          "title": "Stereo magnification: learning view synthesis using multiplane images",
+          "year": 2018,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2605.19656v1#bib.bib43",
+          "edge": "pair-fd0114de2355eab89dd68cd7",
+          "referenceTextSha256": "9793e52786347a592f858d6ee15bb0387220a72498cb831af0570caffa3a88aa"
+        },
+        {
+          "title": "VIGOR: cross-view image geo-localization beyond one-to-one retrieval",
+          "year": 2021,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2605.19656v1#bib.bib51",
+          "edge": "pair-6e6201a3eaa4dddde2c8e6ad",
+          "referenceTextSha256": "a8f00d33aee911cca72cc0ec18dbb95866fed145eb5aa1574c30862c265f959b"
+        },
+        {
+          "title": "Sky-segmentation-and-post-processing",
+          "year": 2025,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2605.19656v1#bib.bib16",
+          "edge": "pair-89a1b1346af216192221f7fb",
+          "referenceTextSha256": "ee98feefd56fca9c38a9ae9e6367238d69bf9e2adff834359fafd0e60d2dc817"
+        },
+        {
+          "title": "Long-lrm: long-sequence large reconstruction model for wide-coverage gaussian splats",
+          "year": 2025,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2605.19656v1#bib.bib105",
+          "edge": "pair-d1b386692466eabb22301777",
+          "referenceTextSha256": "ac2174baabd0545c57de486ee9e3bd598b5118e3eaf9648c1e82bcb86fddf367"
+        }
+      ],
+      "frontierReferenceCandidates": [
+        {
+          "title": "Map-free visual relocalization: metric pose relative to a single image",
+          "year": 2022,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2605.19656v1#bib.bib52",
+          "edge": "pair-bfbc4a273bac488753e98317",
+          "referenceTextSha256": "c801db387aeb01c6691e557a894693ca29c6caa2b55d12d1c4f84090c0618065",
+          "candidate": "candidate-8d71cddff700a907",
+          "existingPaperId": null
+        },
+        {
+          "title": "Streetscapes: large-scale consistent street view generation using autoregressive video diffusion",
+          "year": 2024,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2605.19656v1#bib.bib97",
+          "edge": "pair-907e558694569a89731813a7",
+          "referenceTextSha256": "05125149c69cd075af4645c6887596dcf21cf342ec22bb4cd1d3192f88bb335b",
+          "candidate": "candidate-311cce88d1b4e7b7",
+          "existingPaperId": null
+        },
+        {
+          "title": "Uncertainty-aware vision-based metric cross-view geolocalization",
+          "year": 2023,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2605.19656v1#bib.bib101",
+          "edge": "pair-743a885ff91b97e16773e384",
+          "referenceTextSha256": "d2ca4facf23cfb3bdd8c830e5c2f9c240da4d0a81b23efc86ca893f0b3ece0eb",
+          "candidate": "candidate-9b653c923f17787c",
+          "existingPaperId": null
+        },
+        {
+          "title": "Statewide visual geolocalization in the wild",
+          "year": 2024,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2605.19656v1#bib.bib100",
+          "edge": "pair-73defc1338a8b7ecd3289eae",
+          "referenceTextSha256": "df0ff23c8f772c64df4360ed9d64144a1a497f5b9d956410aebbf25f5f3d7234",
+          "candidate": "candidate-f99b82294758916f",
+          "existingPaperId": null
+        },
+        {
+          "title": "Skyeyes: ground roaming using aerial view images",
+          "year": 2024,
+          "arxiv": "2409.16685",
+          "source": "https://arxiv.org/html/2605.19656v1#bib.bib68",
+          "edge": "pair-2ad710772425aa8783d4eece",
+          "referenceTextSha256": "d5dc5c8826ddce14e358b65d986c5992e7c523b058b1c6f2e3fdd5d1840783cd",
+          "candidate": "candidate-3e6e2799cae75f62",
+          "existingPaperId": null
+        },
+        {
+          "title": "GDAL: geospatial data abstraction library",
+          "year": 2024,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2605.19656v1#bib.bib104",
+          "edge": "pair-45ba44cb48c0cd0174fb67f2",
+          "referenceTextSha256": "a913d7ad2305d259cc1363f9e80f5e03408ba9a5e63742df0d9197138b3b92e6",
+          "candidate": "candidate-c433aefa986c0879",
+          "existingPaperId": null
+        },
+        {
+          "title": "Google Maps Platform Documentation",
+          "year": 2025,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2605.19656v1#bib.bib12",
+          "edge": "pair-7ce613efb3e8077cd5a5dfd6",
+          "referenceTextSha256": "dba897626be933eb1698c0ac61b0ffe445ae18d7297cb80bbab0f3482d9c141d",
+          "candidate": "candidate-130fdccfdbafa598",
+          "existingPaperId": null
+        },
+        {
+          "title": "Enhancing monocular height estimation from aerial images with street-view images",
+          "year": 2023,
+          "arxiv": "2311.02121",
+          "source": "https://arxiv.org/html/2605.19656v1#bib.bib22",
+          "edge": "pair-fbf6b30079f2b22a27ff3c58",
+          "referenceTextSha256": "9573d59626910ae3453a99caa234ead8cbbeff234cdd99aa17666e77e6235e70",
+          "candidate": "candidate-23fdf7a6adee638f",
+          "existingPaperId": null
+        },
+        {
+          "title": "SkySplat: generalizable 3d gaussian splatting from multi-temporal sparse satellite images",
+          "year": 2025,
+          "arxiv": "2508.09479",
+          "source": "https://arxiv.org/html/2605.19656v1#bib.bib67",
+          "edge": "pair-d9e121b70659f2dfc72d4d65",
+          "referenceTextSha256": "0320e81ef2a1627cf5c7a7e738cf67884683902dc1c5c5bdd9e0cc9d602ca94e",
+          "candidate": "candidate-1b76af7b11541845",
+          "existingPaperId": null
+        },
+        {
+          "title": "Horizon-gs: unified 3d gaussian splatting for large-scale aerial-to-ground scenes",
+          "year": 2025,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2605.19656v1#bib.bib92",
+          "edge": "pair-2e9cba9a510e5fd67d80c2bd",
+          "referenceTextSha256": "6fe1410f69e194f582facc707677afa23532849402ce9764d77262ce2688599a",
+          "candidate": "candidate-29d27edb5b24c568",
+          "existingPaperId": null
+        },
+        {
+          "title": "Skyfall-gs: synthesizing immersive 3d urban scenes from satellite imagery",
+          "year": 2025,
+          "arxiv": "2510.15869",
+          "source": "https://arxiv.org/html/2605.19656v1#bib.bib66",
+          "edge": "pair-600c43dd168c23b627ee5aa3",
+          "referenceTextSha256": "0eb0f8280bddfdb8dad5418c1349955106954ad3aa9b0214f919601dfafbaa38",
+          "candidate": "candidate-dca1b1ada13e04aa",
+          "existingPaperId": "arxiv-2510.15869"
+        },
+        {
+          "title": "Sat2Scene: 3D urban scene generation from satellite images with diffusion",
+          "year": 2024,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2605.19656v1#bib.bib84",
+          "edge": "pair-02c79f7c5fbc3f83df3120a8",
+          "referenceTextSha256": "e48467d1533a50060eb036b03a7e7087af1c15f02644a6465a54dc07dfcd1a5f",
+          "candidate": "candidate-d4d2e9915ec617cb",
+          "existingPaperId": "arxiv-2401.10786"
+        },
+        {
+          "title": "Seeing through satellite images at street views",
+          "year": 2025,
+          "arxiv": "2505.17001",
+          "source": "https://arxiv.org/html/2605.19656v1#bib.bib64",
+          "edge": "pair-e08cad821de4bda487085fe8",
+          "referenceTextSha256": "eace4cf68375f2dbbf577d2cca2e194b65fb8d7ece11dd20d1b31cf883a37464",
+          "candidate": "candidate-352cae6f78440990",
+          "existingPaperId": null
+        },
+        {
+          "title": "Sat2Density: faithful density learning from satellite-ground image pairs",
+          "year": 2023,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2605.19656v1#bib.bib63",
+          "edge": "pair-bd5c844c3ca6c5bc474409b7",
+          "referenceTextSha256": "229936144db2a299892c6343231e571458273fd1e6d93d98b0d58b2877236b71",
+          "candidate": "candidate-e88485ec9c593a4f",
+          "existingPaperId": "arxiv-2303.14672"
+        },
+        {
+          "title": "Geometry-guided street-view panorama synthesis from satellite imagery",
+          "year": 2022,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2605.19656v1#bib.bib56",
+          "edge": "pair-3fb3ebef2a2873877ac06ea3",
+          "referenceTextSha256": "ed257f94c050ba28c865cfe75818f2a1f59044e4cff3b9730884e1c6d5f33324",
+          "candidate": "candidate-3469690d8600fd86",
+          "existingPaperId": null
+        },
+        {
+          "title": "USGS Lidar Explorer Map",
+          "year": 2025,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2605.19656v1#bib.bib53",
+          "edge": "pair-ed0e9ac0c970c51d939411ac",
+          "referenceTextSha256": "98eb7d9e29bf4d47a2392f8a23eeaf53bba29152a5f73a24042a10a961ff4377",
+          "candidate": "candidate-8e338310cba79c41",
+          "existingPaperId": null
+        },
+        {
+          "title": "Aerialmegadepth: learning aerial-ground reconstruction and view synthesis",
+          "year": 2025,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2605.19656v1#bib.bib55",
+          "edge": "pair-6f7f980594834e85ec3c655c",
+          "referenceTextSha256": "3031cdda5cabc667927fd637c08a2ad096ca76f4d7e8df529f0f956835038227",
+          "candidate": "candidate-f9df55f1a1114d37",
+          "existingPaperId": null
+        },
+        {
+          "title": "Geospecific view generation – geometry-context aware high-resolution ground view inference from satellite views",
+          "year": 2024,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2605.19656v1#bib.bib20",
+          "edge": "pair-4866814e2f4586a7bbf5d3eb",
+          "referenceTextSha256": "15794754f31f3bbedf5f682c98a9135bc3259fe91c1ae0e323a2e5c32c28f030",
+          "candidate": "candidate-45d912af0dbb8093",
+          "existingPaperId": "arxiv-2407.08061"
+        },
+        {
+          "title": "Satellite to GroundScape: large-scale consistent ground view generation from satellite views",
+          "year": 2025,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2605.19656v1#bib.bib83",
+          "edge": "pair-9a3a423ec4b05f544b6bad07",
+          "referenceTextSha256": "dc26f06345ca8d6f9f5a7d69cc243673abdf1e0cc7d0aaa5988a7fc99e0f8e26",
+          "candidate": "candidate-3598dc67b71ab2e3",
+          "existingPaperId": "paper-3598dc67b71ab2"
+        },
+        {
+          "title": "SatDreamer360: geometry consistent street-view video generation from satellite imagery",
+          "year": 2025,
+          "arxiv": "2506.00600",
+          "source": "https://arxiv.org/html/2605.19656v1#bib.bib81",
+          "edge": "pair-5270072c6e496b35f74d9705",
+          "referenceTextSha256": "761e2367321e2000cb85460b370e271d7370d57e05b9e252ad8caa31d2cfcea5",
+          "candidate": "candidate-f8b37b4e4d852e83",
+          "existingPaperId": "arxiv-2506.00600"
+        }
+      ],
+      "reviewedSectionEvidence": [
+        {
+          "heading": "2 Related Work",
+          "characters": 5635,
+          "sha256": "49ea2fdf96c246e6d73989c439d4eddcdd38d380b09e25964d5aa1fd3ba5414d"
+        },
+        {
+          "heading": "4 Experiments",
+          "characters": 4296,
+          "sha256": "cbd061728cd54061e67f75599e1aed3fe5fd37a9398275a0f5a31dcd6914ad94"
+        },
+        {
+          "heading": "4.1 Results and Ablations",
+          "characters": 1206,
+          "sha256": "ae7ef7cf55f0eef733759fa058ba2b4a77962bac033a65530a69665e86460db3"
+        },
+        {
+          "heading": "Appendix E More Experimental Analysis",
+          "characters": 810,
+          "sha256": "0b1980bf6d8e403706e37b5b2de78813b7117851cb94a2380fceb24c37da22f1"
+        },
+        {
+          "heading": "E.1 Comparison to Diffusion Based Method",
+          "characters": 262,
+          "sha256": "7597c985650e6fecd19a70ff3238f905994e9ddda76dcd0856c4d10a1bb3e99a"
+        }
+      ],
+      "tableEvidence": [
+        {
+          "characters": 699,
+          "sha256": "5180eac55652405446921d81d1ca7bc8ee3613e2d36b866ed26746688057b424"
+        },
+        {
+          "characters": 1371,
+          "sha256": "6d1ec7af3acee7818c3f51560e604685c02bb4fb6c89a438f5b725e64fa82450"
+        }
+      ]
+    }
+  }
+}

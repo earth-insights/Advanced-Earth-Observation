@@ -104,6 +104,7 @@
 
 ## Biodiversity and Species Distribution Modeling
 
+- Spatial Implicit Neural Representations for Global-Scale Species Mapping. ICML'2023. [[Paper](https://www.alphaxiv.org/abs/2306.02564) | [Code](https://github.com/elijahcole/sinr)]
 - SatBird: a Dataset for Bird Species Distribution Modeling using Remote Sensing and Citizen Science Data. NeurIPS'2023. [[Paper](https://www.alphaxiv.org/abs/2311.00936) | [Code](https://github.com/RolnickLab/SatBird)]
 - Sat-SINR: High-Resolution Species Distribution Models Through Satellite Imagery. ISPRS Annals'2024. [[Paper](https://doi.org/10.5194/isprs-annals-x-2-2024-41-2024) | [Code](https://github.com/ecovision-uzh/sat-sinr)]
 

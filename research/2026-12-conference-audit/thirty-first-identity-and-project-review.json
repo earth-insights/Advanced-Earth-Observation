@@ -1,0 +1,699 @@
+{
+  "papers": {
+    "candidate-e8ce4bfa4de0fe19": {
+      "title": "Learning without Exact Guidance: Updating Large-scale High-resolution Land Cover Maps from Low-resolution Historical Labels",
+      "url": "https://openaccess.thecvf.com/content/CVPR2024/html/Li_Learning_without_Exact_Guidance_Updating_Large-scale_High-resolution_Land_Cover_Maps_CVPR_2024_paper.html",
+      "venue": "CVPR",
+      "year": 2024,
+      "status": "needs-abstract-review",
+      "existingPaperId": null,
+      "discoveredAt": "2026-12-06T15:34:48+00:00",
+      "discoveries": [
+        {
+          "source": "official-proceedings",
+          "index": "https://openaccess.thecvf.com/CVPR2024?day=all",
+          "cell": "cvpr-2024",
+          "paper": "https://openaccess.thecvf.com/content/CVPR2024/html/Li_Learning_without_Exact_Guidance_Updating_Large-scale_High-resolution_Land_Cover_Maps_CVPR_2024_paper.html",
+          "checkedAt": "2026-12-06T15:34:48+00:00",
+          "basis": "title-screen"
+        }
+      ],
+      "keywordGroups": [
+        "earth-observation",
+        "maps-and-cities"
+      ],
+      "possibleExistingMatches": [],
+      "candidate": "candidate-e8ce4bfa4de0fe19",
+      "officialTitle": "Learning without Exact Guidance: Updating Large-scale High-resolution Land Cover Maps from Low-resolution Historical Labels",
+      "officialAuthors": [
+        "Li, Zhuohong",
+        "He, Wei",
+        "Li, Jiepan",
+        "Lu, Fangxiao",
+        "Zhang, Hongyan"
+      ],
+      "officialAbstract": "Large-scale high-resolution (HR) land-cover mapping is a vital task to survey the Earth's surface and resolve many challenges facing humanity. However it is still a non-trivial task hindered by complex ground details various landforms and the scarcity of accurate training labels over a wide-span geographic area. In this paper we propose an efficient weakly supervised framework (Paraformer) to guide large-scale HR land-cover mapping with easy-access historical land-cover data of low resolution (LR). Specifically existing land-cover mapping approaches reveal the dominance of CNNs in preserving local ground details but still suffer from insufficient global modeling in various landforms. Therefore we design a parallel CNN-Transformer feature extractor in Paraformer consisting of a downsampling-free CNN branch and a Transformer branch to jointly capture local and global contextual information. Besides facing the spatial mismatch of training data a pseudo-label-assisted training (PLAT) module is adopted to reasonably refine LR labels for weakly supervised semantic segmentation of HR images. Experiments on two large-scale datasets demonstrate the superiority of Paraformer over other state-of-the-art methods for automatically updating HR land-cover maps from LR historical labels.",
+      "links": [
+        {
+          "text": "pdf",
+          "url": "https://openaccess.thecvf.com/content/CVPR2024/papers/Li_Learning_without_Exact_Guidance_Updating_Large-scale_High-resolution_Land_Cover_Maps_CVPR_2024_paper.pdf"
+        },
+        {
+          "text": "supp",
+          "url": "https://openaccess.thecvf.com/content/CVPR2024/supplemental/Li_Learning_without_Exact_CVPR_2024_supplemental.pdf"
+        },
+        {
+          "text": "arXiv",
+          "url": "http://arxiv.org/abs/2403.02746"
+        }
+      ],
+      "checkedAt": "2026-12-07T01:29:09.918852+00:00",
+      "httpStatus": 200,
+      "responseSha256": "a0967d122045574603c15a7ca30d2b43423f225be9ec9403e33fc0f55b9ecc61",
+      "arxivIds": [
+        "2403.02746"
+      ],
+      "officialUrl": "https://openaccess.thecvf.com/content/CVPR2024/html/Li_Learning_without_Exact_Guidance_Updating_Large-scale_High-resolution_Land_Cover_Maps_CVPR_2024_paper.html",
+      "existingMatches": [],
+      "officialPublished": "2024",
+      "arxivMetadata": {
+        "id": "https://arxiv.org/abs/2403.02746v3",
+        "title": "Learning without Exact Guidance: Updating Large-scale High-resolution Land Cover Maps from Low-resolution Historical Labels",
+        "authors": [
+          "Zhuohong Li",
+          "Wei He",
+          "Jiepan Li",
+          "Fangxiao Lu",
+          "Hongyan Zhang"
+        ],
+        "published": "2024-03-05",
+        "abstract": "Large-scale high-resolution (HR) land-cover mapping is a vital task to survey the Earth's surface and resolve many challenges facing humanity. However, it is still a non-trivial task hindered by complex ground details, various landforms, and the scarcity of accurate training labels over a wide-span geographic area. In this paper, we propose an efficient, weakly supervised framework (Paraformer) to guide large-scale HR land-cover mapping with easy-access historical land-cover data of low resolution (LR). Specifically, existing land-cover mapping approaches reveal the dominance of CNNs in preserving local ground details but still suffer from insufficient global modeling in various landforms. Therefore, we design a parallel CNN-Transformer feature extractor in Paraformer, consisting of a downsampling-free CNN branch and a Transformer branch, to jointly capture local and global contextual information. Besides, facing the spatial mismatch of training data, a pseudo-label-assisted training (PLAT) module is adopted to reasonably refine LR labels for weakly supervised semantic segmentation of HR images. Experiments on two large-scale datasets demonstrate the superiority of Paraformer over other state-of-the-art methods for automatically updating HR land-cover maps from LR historical labels.",
+        "doi": "",
+        "dateProvenance": "arXiv citation_date day resolution; no fabricated time-of-day claim"
+      },
+      "arxivLandingCheck": {
+        "url": "https://arxiv.org/abs/2403.02746",
+        "checkedAt": "2026-12-07T01:32:03.160937+00:00",
+        "title": "Learning without Exact Guidance: Updating Large-scale High-resolution Land Cover Maps from Low-resolution Historical Labels",
+        "authors": [
+          "Zhuohong Li",
+          "Wei He",
+          "Jiepan Li",
+          "Fangxiao Lu",
+          "Hongyan Zhang"
+        ],
+        "withdrawn": false,
+        "sha256": "520f25234ed5ac7f5c43b687e86b96c3261cd7b036a18e3e9ab1cd9fe351b419",
+        "htmlLinks": [
+          "https://arxiv.org/html/2403.02746v3",
+          "https://arxiv.org/html/2403.02746v3"
+        ]
+      },
+      "primaryHtmlProjectEvidence": {
+        "url": "https://arxiv.org/html/2403.02746v3",
+        "httpStatus": 200,
+        "sha256": "dce7353962fc5896dfce8a8dc2ec40a2c562864d540772502d9447d7dadbc6f9",
+        "links": [
+          {
+            "url": "https://github.com/LiZhuoHong/Paraformer",
+            "context": "† footnotetext: ∗ Indicates equal contribution. † Corresponding author. The code and data are released at https://github.com/LiZhuoHong/Paraformer"
+          },
+          {
+            "url": "https://github.com/arXiv/html_feedback/issues",
+            "context": "Our team has already identified the following issues . We appreciate your time reviewing and reporting rendering errors we\n      may not have found yet. Your efforts will help us improve the HTML versions for all readers, because disability\n      should not be a barrier to accessing research. Thank you for your continued support in championing open access for\n      all."
+          },
+          {
+            "url": "https://github.com/brucemiller/LaTeXML/wiki/Porting-LaTeX-packages-for-LaTeXML",
+            "context": "Have a free development cycle? Help support accessibility at arXiv! Our collaborators at LaTeXML maintain a list of packages that need conversion , and welcome developer contributions ."
+          },
+          {
+            "url": "https://github.com/brucemiller/LaTeXML/issues",
+            "context": "Have a free development cycle? Help support accessibility at arXiv! Our collaborators at LaTeXML maintain a list of packages that need conversion , and welcome developer contributions ."
+          }
+        ]
+      },
+      "projectLinkChecks": [
+        {
+          "url": "https://github.com/LiZhuoHong/Paraformer",
+          "status": 200,
+          "checkedAt": "2026-12-07T01:39:05+00:00",
+          "source": "Title-verified primary HTML project footnote, or exact matching alphaXiv paper-page code link",
+          "pageTitle": "GitHub - LiZhuoHong/Paraformer: Paraformer: Updating Large-scale High-resolution Land Cover Maps from Low-resolution Historical Labels · GitHub",
+          "responseSha256": "957fb08e3a9b97a629d4f51877e950681a37ddfcea3dae4b11ea6ef5f46aa9ef",
+          "matchingProjectNameVerified": true
+        }
+      ]
+    },
+    "candidate-f9df55f1a1114d37": {
+      "title": "AerialMegaDepth: Learning Aerial-Ground Reconstruction and View Synthesis",
+      "url": "https://openaccess.thecvf.com/content/CVPR2025/html/Vuong_AerialMegaDepth_Learning_Aerial-Ground_Reconstruction_and_View_Synthesis_CVPR_2025_paper.html",
+      "venue": "CVPR",
+      "year": 2025,
+      "status": "needs-abstract-review",
+      "existingPaperId": null,
+      "discoveredAt": "2026-12-06T15:35:06+00:00",
+      "discoveries": [
+        {
+          "source": "official-proceedings",
+          "index": "https://openaccess.thecvf.com/CVPR2025?day=all",
+          "cell": "cvpr-2025",
+          "paper": "https://openaccess.thecvf.com/content/CVPR2025/html/Vuong_AerialMegaDepth_Learning_Aerial-Ground_Reconstruction_and_View_Synthesis_CVPR_2025_paper.html",
+          "checkedAt": "2026-12-06T15:35:06+00:00",
+          "basis": "title-screen"
+        }
+      ],
+      "keywordGroups": [
+        "earth-observation"
+      ],
+      "possibleExistingMatches": [],
+      "candidate": "candidate-f9df55f1a1114d37",
+      "officialTitle": "AerialMegaDepth: Learning Aerial-Ground Reconstruction and View Synthesis",
+      "officialAuthors": [
+        "Vuong, Khiem",
+        "Ghosh, Anurag",
+        "Ramanan, Deva",
+        "Narasimhan, Srinivasa",
+        "Tulsiani, Shubham"
+      ],
+      "officialAbstract": "We explore the task of geometric reconstruction of images captured from a mixture of ground and aerial views. Current state-of-the-art learning-based approaches fail to handle the extreme viewpoint variation between aerial-ground image pairs. Our hypothesis is that the lack of high-quality, co-registered aerial-ground datasets for training is a key reason for this failure. Such data is difficult to assemble precisely because it is difficult to reconstruct in a scalable way. To overcome this challenge, we propose a scalable framework combining pseudo-synthetic renderings from 3D city-wide meshes (e.g., Google Earth) with real, ground-level crowd-sourced images (e.g., MegaDepth). The pseudo-synthetic data simulates a wide range of aerial viewpoints, while the real, crowd-sourced images help improve visual fidelity for ground-level images where mesh-based renderings lack sufficient detail, effectively bridging the domain gap between real images and pseudo-synthetic renderings. Using this hybrid dataset, we fine-tune several state-of-the-art algorithms and achieve significant improvements on real-world, zero-shot aerial-ground tasks. For example, we observe that baseline DUSt3R localizes fewer than 5% of aerial-ground pairs within 5 degrees of camera rotation error, while fine-tuning with our data raises accuracy to nearly 56%, addressing a major failure point in handling large viewpoint changes. Beyond camera estimation and scene reconstruction, our dataset also improves performance on downstream tasks like novel-view synthesis in challenging aerial-ground scenarios, demonstrating the practical value of our approach in real-world applications.",
+      "links": [
+        {
+          "text": "pdf",
+          "url": "https://openaccess.thecvf.com/content/CVPR2025/papers/Vuong_AerialMegaDepth_Learning_Aerial-Ground_Reconstruction_and_View_Synthesis_CVPR_2025_paper.pdf"
+        },
+        {
+          "text": "supp",
+          "url": "https://openaccess.thecvf.com/content/CVPR2025/supplemental/Vuong_AerialMegaDepth_Learning_Aerial-Ground_CVPR_2025_supplemental.pdf"
+        },
+        {
+          "text": "arXiv",
+          "url": "http://arxiv.org/abs/2504.13157"
+        }
+      ],
+      "checkedAt": "2026-12-07T01:29:11.212271+00:00",
+      "httpStatus": 200,
+      "responseSha256": "68cf3c7ebc74fd1ca56076989c9b29f268a1d315a65d6c0722f58539ce2dc96e",
+      "arxivIds": [
+        "2504.13157"
+      ],
+      "officialUrl": "https://openaccess.thecvf.com/content/CVPR2025/html/Vuong_AerialMegaDepth_Learning_Aerial-Ground_Reconstruction_and_View_Synthesis_CVPR_2025_paper.html",
+      "existingMatches": [],
+      "officialPublished": "2025",
+      "arxivMetadata": {
+        "id": "https://arxiv.org/abs/2504.13157v1",
+        "title": "AerialMegaDepth: Learning Aerial-Ground Reconstruction and View Synthesis",
+        "authors": [
+          "Khiem Vuong",
+          "Anurag Ghosh",
+          "Deva Ramanan",
+          "Srinivasa Narasimhan",
+          "Shubham Tulsiani"
+        ],
+        "published": "2025-04-17",
+        "abstract": "We explore the task of geometric reconstruction of images captured from a mixture of ground and aerial views. Current state-of-the-art learning-based approaches fail to handle the extreme viewpoint variation between aerial-ground image pairs. Our hypothesis is that the lack of high-quality, co-registered aerial-ground datasets for training is a key reason for this failure. Such data is difficult to assemble precisely because it is difficult to reconstruct in a scalable way. To overcome this challenge, we propose a scalable framework combining pseudo-synthetic renderings from 3D city-wide meshes (e.g., Google Earth) with real, ground-level crowd-sourced images (e.g., MegaDepth). The pseudo-synthetic data simulates a wide range of aerial viewpoints, while the real, crowd-sourced images help improve visual fidelity for ground-level images where mesh-based renderings lack sufficient detail, effectively bridging the domain gap between real images and pseudo-synthetic renderings. Using this hybrid dataset, we fine-tune several state-of-the-art algorithms and achieve significant improvements on real-world, zero-shot aerial-ground tasks. For example, we observe that baseline DUSt3R localizes fewer than 5% of aerial-ground pairs within 5 degrees of camera rotation error, while fine-tuning with our data raises accuracy to nearly 56%, addressing a major failure point in handling large viewpoint changes. Beyond camera estimation and scene reconstruction, our dataset also improves performance on downstream tasks like novel-view synthesis in challenging aerial-ground scenarios, demonstrating the practical value of our approach in real-world applications.",
+        "doi": "",
+        "dateProvenance": "arXiv citation_date day resolution; no fabricated time-of-day claim"
+      },
+      "arxivLandingCheck": {
+        "url": "https://arxiv.org/abs/2504.13157",
+        "checkedAt": "2026-12-07T01:32:03.505053+00:00",
+        "title": "AerialMegaDepth: Learning Aerial-Ground Reconstruction and View Synthesis",
+        "authors": [
+          "Khiem Vuong",
+          "Anurag Ghosh",
+          "Deva Ramanan",
+          "Srinivasa Narasimhan",
+          "Shubham Tulsiani"
+        ],
+        "withdrawn": false,
+        "sha256": "850de54ba6864fd9a76d2876755796842fea28143ba3bfa88be9005e1457a074",
+        "htmlLinks": [
+          "https://arxiv.org/html/2504.13157v1",
+          "https://arxiv.org/html/2504.13157v1"
+        ]
+      },
+      "primaryHtmlProjectEvidence": {
+        "url": "https://arxiv.org/html/2504.13157v1",
+        "httpStatus": 200,
+        "sha256": "bf885bc2c630131c3a55c76ae92fb6a76f7d7fcf61fcab1354c142b89229acee",
+        "links": [
+          {
+            "url": "https://github.com/arXiv/html_feedback/issues",
+            "context": "Our team has already identified the following issues . We appreciate your time reviewing and reporting rendering errors we\n      may not have found yet. Your efforts will help us improve the HTML versions for all readers, because disability\n      should not be a barrier to accessing research. Thank you for your continued support in championing open access for\n      all."
+          },
+          {
+            "url": "https://github.com/brucemiller/LaTeXML/wiki/Porting-LaTeX-packages-for-LaTeXML",
+            "context": "Have a free development cycle? Help support accessibility at arXiv! Our collaborators at LaTeXML maintain a list of packages that need conversion , and welcome developer contributions ."
+          },
+          {
+            "url": "https://github.com/brucemiller/LaTeXML/issues",
+            "context": "Have a free development cycle? Help support accessibility at arXiv! Our collaborators at LaTeXML maintain a list of packages that need conversion , and welcome developer contributions ."
+          }
+        ]
+      },
+      "projectLinkChecks": [
+        {
+          "url": "https://aerial-megadepth.github.io",
+          "status": 200,
+          "checkedAt": "2026-12-07T01:39:06+00:00",
+          "source": "Title-verified primary HTML project footnote, or exact matching alphaXiv paper-page code link",
+          "pageTitle": "AerialMegaDepth",
+          "responseSha256": "7ebcc72677e69c5b160c1cd31ac8ebe929f4de64fb7fec5c0a89f7165b4f1d5a",
+          "matchingProjectNameVerified": true
+        }
+      ]
+    },
+    "candidate-55158a7ae077d5ee": {
+      "title": "Spatial Implicit Neural Representations for Global-Scale Species Mapping",
+      "url": "https://proceedings.mlr.press/v202/cole23a.html",
+      "venue": "ICML",
+      "year": 2023,
+      "status": "needs-abstract-review",
+      "existingPaperId": null,
+      "discoveredAt": "2026-12-06T15:36:20+00:00",
+      "discoveries": [
+        {
+          "source": "official-proceedings",
+          "index": "https://proceedings.mlr.press/v202/",
+          "cell": "icml-2023",
+          "paper": "https://proceedings.mlr.press/v202/cole23a.html",
+          "checkedAt": "2026-12-06T15:36:20+00:00",
+          "basis": "title-screen"
+        },
+        {
+          "source": "OpenAlex citation graph",
+          "seed": "candidate-5bc3037502216832",
+          "direction": "references",
+          "depth": 1,
+          "edge": "W4405627510->W4379539703",
+          "checkedAt": "2026-12-06T16:53:11+00:00",
+          "api": "https://api.openalex.org/works/W4405627510"
+        },
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-b4c7c7503f1b63f4",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2506.01297v5#bib.bib11",
+          "checkedAt": "2026-12-06T22:17:17+00:00",
+          "edge": "pair-98e49d2dfeafc84a0f7eee4f",
+          "basis": "Explicit bibliography title; not a related-paper recommendation."
+        },
+        {
+          "source": "Official main PDF bibliography",
+          "seed": "candidate-15d29c4a4e219653",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://isprs-annals.copernicus.org/articles/X-2-2024/41/2024/isprs-annals-X-2-2024-41-2024.pdf#page=8",
+          "checkedAt": "2026-12-07T01:24:30+00:00",
+          "edge": "pair-b4bcbcaf3e0c6f745edbeada",
+          "basis": "Actual selected bibliography entry; separate identity/relevance review required."
+        }
+      ],
+      "keywordGroups": [
+        "maps-and-cities"
+      ],
+      "possibleExistingMatches": [],
+      "openalexId": "https://openalex.org/W4379539703",
+      "candidate": "candidate-55158a7ae077d5ee",
+      "officialTitle": "Spatial Implicit Neural Representations for Global-Scale Species Mapping",
+      "officialAuthors": [
+        "Elijah Cole",
+        "Grant Van Horn",
+        "Christian Lange",
+        "Alexander Shepard",
+        "Patrick Leary",
+        "Pietro Perona",
+        "Scott Loarie",
+        "Oisin Mac Aodha"
+      ],
+      "officialAbstract": "Estimating the geographical range of a species from sparse observations is a challenging and important geospatial prediction problem. Given a set of locations where a species has been observed, the goal is to build a model to predict whether the species is present or absent at any location. This problem has a long history in ecology, but traditional methods struggle to take advantage of emerging large-scale crowdsourced datasets which can include tens of millions of records for hundreds of thousands of species. In this work, we use Spatial Implicit Neural Representations (SINRs) to jointly estimate the geographical range of 47k species simultaneously. We find that our approach scales gracefully, making increasingly better predictions as we increase the number of species and the amount of data per species when training. To make this problem accessible to machine learning researchers, we provide four new benchmarks that measure different aspects of species range estimation and spatial representation learning. Using these benchmarks, we demonstrate that noisy and biased crowdsourced data can be combined with implicit neural representations to approximate expert-developed range maps for many species.",
+      "links": [
+        {
+          "text": "edit",
+          "url": "https://github.com/mlresearch/v202/edit/gh-pages/_posts/2023-07-03-cole23a.md"
+        },
+        {
+          "text": "Download PDF",
+          "url": "https://proceedings.mlr.press/v202/cole23a/cole23a.pdf"
+        },
+        {
+          "text": "Github Account",
+          "url": "https://github.com/mlresearch/v202"
+        }
+      ],
+      "checkedAt": "2026-12-07T01:29:16.222007+00:00",
+      "httpStatus": 200,
+      "responseSha256": "c20fe0e5ee088a61893f9db6415845af8b0a8db153d6b41e25f68d9aa05e838c",
+      "arxivIds": [],
+      "officialUrl": "https://proceedings.mlr.press/v202/cole23a.html",
+      "existingMatches": [],
+      "officialPublished": "2023",
+      "arxivMetadata": {
+        "id": "https://arxiv.org/abs/2306.02564v1",
+        "title": "Spatial Implicit Neural Representations for Global-Scale Species Mapping",
+        "authors": [
+          "Elijah Cole",
+          "Grant Van Horn",
+          "Christian Lange",
+          "Alexander Shepard",
+          "Patrick Leary",
+          "Pietro Perona",
+          "Scott Loarie",
+          "Oisin Mac Aodha"
+        ],
+        "published": "2023-06-05",
+        "abstract": "Estimating the geographical range of a species from sparse observations is a challenging and important geospatial prediction problem. Given a set of locations where a species has been observed, the goal is to build a model to predict whether the species is present or absent at any location. This problem has a long history in ecology, but traditional methods struggle to take advantage of emerging large-scale crowdsourced datasets which can include tens of millions of records for hundreds of thousands of species. In this work, we use Spatial Implicit Neural Representations (SINRs) to jointly estimate the geographical range of 47k species simultaneously. We find that our approach scales gracefully, making increasingly better predictions as we increase the number of species and the amount of data per species when training. To make this problem accessible to machine learning researchers, we provide four new benchmarks that measure different aspects of species range estimation and spatial representation learning. Using these benchmarks, we demonstrate that noisy and biased crowdsourced data can be combined with implicit neural representations to approximate expert-developed range maps for many species.",
+        "doi": "",
+        "dateProvenance": "arXiv citation_date day resolution; no fabricated time-of-day claim"
+      },
+      "arxivLandingCheck": {
+        "url": "https://arxiv.org/abs/2306.02564",
+        "checkedAt": "2026-12-07T01:32:03.856045+00:00",
+        "title": "Spatial Implicit Neural Representations for Global-Scale Species Mapping",
+        "authors": [
+          "Elijah Cole",
+          "Grant Van Horn",
+          "Christian Lange",
+          "Alexander Shepard",
+          "Patrick Leary",
+          "Pietro Perona",
+          "Scott Loarie",
+          "Oisin Mac Aodha"
+        ],
+        "withdrawn": false,
+        "sha256": "d4ebc93ecef9762a5d11e5a51bb7f0cb35eea3de452e33f63a8c70f5783f2328",
+        "htmlLinks": [
+          "https://arxiv.org/html/2306.02564v1",
+          "https://arxiv.org/html/2306.02564v1"
+        ]
+      },
+      "primaryHtmlProjectEvidence": {
+        "url": "https://arxiv.org/html/2306.02564v1",
+        "httpStatus": 200,
+        "sha256": "3cee3dc71797bf39f036f6c6068cc3bb1f0bae6ce119951a6807a1d404c7c100",
+        "links": [
+          {
+            "url": "https://github.com/elijahcole/sinr",
+            "context": "https://github.com/elijahcole/sinr"
+          },
+          {
+            "url": "https://github.com/inaturalist/inaturalist-open-data",
+            "context": "3 3 https://github.com/inaturalist/inaturalist-open-data"
+          },
+          {
+            "url": "https://github.com/elijahcole/sinr",
+            "context": "https://github.com/elijahcole/sinr"
+          },
+          {
+            "url": "https://github.com/arXiv/html_feedback/issues",
+            "context": "Our team has already identified the following issues . We appreciate your time reviewing and reporting rendering errors we\n      may not have found yet. Your efforts will help us improve the HTML versions for all readers, because disability\n      should not be a barrier to accessing research. Thank you for your continued support in championing open access for\n      all."
+          },
+          {
+            "url": "https://github.com/brucemiller/LaTeXML/wiki/Porting-LaTeX-packages-for-LaTeXML",
+            "context": "Have a free development cycle? Help support accessibility at arXiv! Our collaborators at LaTeXML maintain a list of packages that need conversion , and welcome developer contributions ."
+          },
+          {
+            "url": "https://github.com/brucemiller/LaTeXML/issues",
+            "context": "Have a free development cycle? Help support accessibility at arXiv! Our collaborators at LaTeXML maintain a list of packages that need conversion , and welcome developer contributions ."
+          }
+        ]
+      },
+      "projectLinkChecks": [
+        {
+          "url": "https://github.com/elijahcole/sinr",
+          "status": 200,
+          "checkedAt": "2026-12-07T01:39:07+00:00",
+          "source": "Title-verified primary HTML project footnote, or exact matching alphaXiv paper-page code link",
+          "pageTitle": "GitHub - elijahcole/sinr: Spatial Implicit Neural Representations for Global-Scale Species Mapping - ICML 2023 · GitHub",
+          "responseSha256": "843a9ed9877888da580041b2a17c603a217081e9baccc20db93275a583fb0789",
+          "matchingProjectNameVerified": true
+        }
+      ]
+    },
+    "candidate-e46d0f94954a2378": {
+      "title": "Spectrally Distilled Representations Aligned with Instruction-Augmented LLMs for Satellite Imagery",
+      "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Kha_Spectrally_Distilled_Representations_Aligned_with_Instruction-Augmented_LLMs_for_Satellite_Imagery_CVPR_2026_paper.html",
+      "year": 2026,
+      "venue": "CVPR",
+      "status": "needs-abstract-review",
+      "existingPaperId": null,
+      "discoveredAt": "2026-12-06T15:43:32+00:00",
+      "discoveries": [
+        {
+          "source": "OpenAlex citation graph",
+          "seed": "candidate-7882eaa5d6df04b9",
+          "direction": "cited-by",
+          "depth": 1,
+          "edge": "W7131906052->W4413156492",
+          "checkedAt": "2026-12-06T15:43:32+00:00",
+          "api": "https://api.openalex.org/works?filter=cites%3AW4413156492%2Cfrom_publication_date%3A2022-01-01%2Cto_publication_date%3A2026-12-06&per-page=100&sort=publication_date%3Adesc&cursor=%2A"
+        },
+        {
+          "source": "official-proceedings",
+          "index": "https://openaccess.thecvf.com/CVPR2026?day=all",
+          "cell": "cvpr-2026",
+          "paper": "https://openaccess.thecvf.com/content/CVPR2026/html/Kha_Spectrally_Distilled_Representations_Aligned_with_Instruction-Augmented_LLMs_for_Satellite_Imagery_CVPR_2026_paper.html",
+          "checkedAt": "2026-12-06T16:01:43+00:00",
+          "basis": "title-screen"
+        }
+      ],
+      "keywordGroups": [
+        "earth-observation"
+      ],
+      "openalexId": "https://openalex.org/W7131906052",
+      "possibleExistingMatches": [],
+      "candidate": "candidate-e46d0f94954a2378",
+      "officialTitle": "Spectrally Distilled Representations Aligned with Instruction-Augmented LLMs for Satellite Imagery",
+      "officialAuthors": [
+        "Do, Minh Kha",
+        "Xiang, Wei",
+        "Han, Kang",
+        "Wu, Di",
+        "Phan, Khoa",
+        "Chen, Yi-Ping Phoebe",
+        "Liu, Gaowen",
+        "Kompella, Ramana Rao"
+      ],
+      "officialAbstract": "Vision-language foundation models (VLFMs) promise zero-shot and retrieval understanding for Earth observation. While operational satellite systems often lack full multi-spectral coverage, making RGB-only inference highly desirable for scalable deployment, the adoption of VLFMs for satellite imagery remains hindered by two factors: (1) multi-spectral inputs are informative but difficult to exploit consistently due to band redundancy and misalignment; and (2) CLIP-style text encoders limit semantic expressiveness and weaken fine-grained alignment. We present SATtxt, a VLFM that operates with RGB inputs at inference while retaining spectral cues learned during training and producing rich cross-modal representations. Our framework comprises two stages. First, Spectral Representation Distillation transfers spectral priors from a frozen multi-spectral teacher to an RGB student via a lightweight projector. Second, Spectrally Grounded Alignment with Instruction-Augmented LLMs bridges the distilled visual space and an expressive LLM embedding space. Across satellite benchmarks, SATtxt improves zero-shot classification on average by 4.2%, retrieval by 5.9%, linear probing by 2.7%, and open-vocabulary segmentation by 2.8% over baselines, showing an efficient path toward spectrum-aware vision-language learning for Earth observation. Project page: https://ikhado.github.io/sattxt/",
+      "links": [
+        {
+          "text": "pdf",
+          "url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Kha_Spectrally_Distilled_Representations_Aligned_with_Instruction-Augmented_LLMs_for_Satellite_Imagery_CVPR_2026_paper.pdf"
+        },
+        {
+          "text": "supp",
+          "url": "https://openaccess.thecvf.com/content/CVPR2026/supplemental/Kha_Spectrally_Distilled_Representations_CVPR_2026_supplemental.pdf"
+        },
+        {
+          "text": "arXiv",
+          "url": "https://arxiv.org/abs/2602.22613"
+        }
+      ],
+      "checkedAt": "2026-12-07T01:29:17.516933+00:00",
+      "httpStatus": 200,
+      "responseSha256": "a6b8b66e35abc5c705a43de96cab4d5b1229ab86396b091511470adb0aa2a6e6",
+      "arxivIds": [
+        "2602.22613"
+      ],
+      "officialUrl": "https://openaccess.thecvf.com/content/CVPR2026/html/Kha_Spectrally_Distilled_Representations_Aligned_with_Instruction-Augmented_LLMs_for_Satellite_Imagery_CVPR_2026_paper.html",
+      "existingMatches": [],
+      "officialPublished": "2026",
+      "arxivMetadata": {
+        "id": "https://arxiv.org/abs/2602.22613v1",
+        "title": "Spectrally Distilled Representations Aligned with Instruction-Augmented LLMs for Satellite Imagery",
+        "authors": [
+          "Minh Kha Do",
+          "Wei Xiang",
+          "Kang Han",
+          "Di Wu",
+          "Khoa Phan",
+          "Yi-Ping Phoebe Chen",
+          "Gaowen Liu",
+          "Ramana Rao Kompella"
+        ],
+        "published": "2026-02-26",
+        "abstract": "Vision-language foundation models (VLFMs) promise zero-shot and retrieval understanding for Earth observation. While operational satellite systems often lack full multi-spectral coverage, making RGB-only inference highly desirable for scalable deployment, the adoption of VLFMs for satellite imagery remains hindered by two factors: (1) multi-spectral inputs are informative but difficult to exploit consistently due to band redundancy and misalignment; and (2) CLIP-style text encoders limit semantic expressiveness and weaken fine-grained alignment. We present SATtxt, a spectrum-aware VLFM that operates with RGB inputs only at inference while retaining spectral cues learned during training. Our framework comprises two stages. First, Spectral Representation Distillation transfers spectral priors from a frozen multi-spectral teacher to an RGB student via a lightweight projector. Second, Spectrally Grounded Alignment with Instruction-Augmented LLMs bridges the distilled visual space and an expressive LLM embedding space. Across EuroSAT, BigEarthNet, and ForestNet, SATtxt improves zero-shot classification on average by 4.2%, retrieval by 5.9%, and linear probing by 2.7% over baselines, showing an efficient path toward spectrum-aware vision-language learning for Earth observation. Project page: this https URL",
+        "doi": "",
+        "dateProvenance": "arXiv citation_date day resolution; no fabricated time-of-day claim"
+      },
+      "arxivLandingCheck": {
+        "url": "https://arxiv.org/abs/2602.22613",
+        "checkedAt": "2026-12-07T01:32:04.135900+00:00",
+        "title": "Spectrally Distilled Representations Aligned with Instruction-Augmented LLMs for Satellite Imagery",
+        "authors": [
+          "Minh Kha Do",
+          "Wei Xiang",
+          "Kang Han",
+          "Di Wu",
+          "Khoa Phan",
+          "Yi-Ping Phoebe Chen",
+          "Gaowen Liu",
+          "Ramana Rao Kompella"
+        ],
+        "withdrawn": false,
+        "sha256": "901804384ff0ee63b2b942dcf2ec1d3ce6f78629f7c02b329f07698541b8fd30",
+        "htmlLinks": [
+          "https://arxiv.org/html/2602.22613v1",
+          "https://arxiv.org/html/2602.22613v1"
+        ]
+      },
+      "primaryHtmlProjectEvidence": {
+        "url": "https://arxiv.org/html/2602.22613v1",
+        "httpStatus": 200,
+        "sha256": "4c24a39bf986975f3bd882a60c85f4a4ea3c070a92c1b6b95858bbfcc3f9e9c2",
+        "links": [
+          {
+            "url": "https://ikhado.github.io/sattxt/",
+            "context": "Vision-language foundation models (VLFMs) promise zero-shot and retrieval understanding for Earth observation.\nWhile operational satellite systems often lack full multi-spectral coverage, making RGB-only inference highly desirable for scalable deployment, the adoption of VLFMs for satellite imagery remains hindered by two factors: (1) multi-spectral inputs are informative but difficult to exploit "
+          },
+          {
+            "url": "https://github.com/arXiv/html_feedback/issues",
+            "context": "Our team has already identified the following issues . We appreciate your time reviewing and reporting rendering errors we\n      may not have found yet. Your efforts will help us improve the HTML versions for all readers, because disability\n      should not be a barrier to accessing research. Thank you for your continued support in championing open access for\n      all."
+          },
+          {
+            "url": "https://github.com/brucemiller/LaTeXML/wiki/Porting-LaTeX-packages-for-LaTeXML",
+            "context": "Have a free development cycle? Help support accessibility at arXiv! Our collaborators at LaTeXML maintain a list of packages that need conversion , and welcome developer contributions ."
+          },
+          {
+            "url": "https://github.com/brucemiller/LaTeXML/issues",
+            "context": "Have a free development cycle? Help support accessibility at arXiv! Our collaborators at LaTeXML maintain a list of packages that need conversion , and welcome developer contributions ."
+          }
+        ]
+      },
+      "projectLinkChecks": [
+        {
+          "url": "https://ikhado.github.io/sattxt/",
+          "status": 200,
+          "checkedAt": "2026-12-07T01:39:09+00:00",
+          "source": "Title-verified primary HTML project footnote, or exact matching alphaXiv paper-page code link",
+          "pageTitle": "Spectrally Distilled Representations Aligned with Instruction-Augmented LLMs for Satellite Imagery",
+          "responseSha256": "cf388caf762f4e38c2e53d8ddaad2c9407300ffadd28dbf1f03e8ad4e52beb70",
+          "matchingProjectNameVerified": true
+        },
+        {
+          "url": "https://github.com/ikhado/sattxt",
+          "status": 200,
+          "checkedAt": "2026-12-07T01:39:10+00:00",
+          "source": "Title-verified primary HTML project footnote, or exact matching alphaXiv paper-page code link",
+          "pageTitle": "GitHub - ikhado/sattxt: [CVPR 2026] Spectrally Distilled Representations Aligned with Instruction-Augmented LLMs for Satellite Imagery · GitHub",
+          "responseSha256": "0ff4a2eab13d7ad248177ad4d7aad93e18260fcab27914dc8af41f6e2ad61166",
+          "matchingProjectNameVerified": true
+        }
+      ]
+    },
+    "candidate-8e7f092c9fef7d33": {
+      "title": "Brewing Stronger Features: Dual-Teacher Distillation for Multispectral Earth Observation",
+      "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Wolf_Brewing_Stronger_Features_Dual-Teacher_Distillation_for_Multispectral_Earth_Observation_CVPR_2026_paper.html",
+      "year": 2026,
+      "venue": "CVPR",
+      "status": "needs-abstract-review",
+      "existingPaperId": null,
+      "discoveredAt": "2026-12-06T15:43:32+00:00",
+      "discoveries": [
+        {
+          "source": "OpenAlex citation graph",
+          "seed": "candidate-7882eaa5d6df04b9",
+          "direction": "cited-by",
+          "depth": 1,
+          "edge": "W7131375792->W4413156492",
+          "checkedAt": "2026-12-06T15:43:32+00:00",
+          "api": "https://api.openalex.org/works?filter=cites%3AW4413156492%2Cfrom_publication_date%3A2022-01-01%2Cto_publication_date%3A2026-12-06&per-page=100&sort=publication_date%3Adesc&cursor=%2A"
+        },
+        {
+          "source": "official-proceedings",
+          "index": "https://openaccess.thecvf.com/CVPR2026?day=all",
+          "cell": "cvpr-2026",
+          "paper": "https://openaccess.thecvf.com/content/CVPR2026/html/Wolf_Brewing_Stronger_Features_Dual-Teacher_Distillation_for_Multispectral_Earth_Observation_CVPR_2026_paper.html",
+          "checkedAt": "2026-12-06T16:01:43+00:00",
+          "basis": "title-screen"
+        },
+        {
+          "source": "OpenAlex citation graph",
+          "seed": "candidate-534f8bbbe4ef6142",
+          "direction": "cited-by",
+          "depth": 1,
+          "edge": "W7131375792->W4414847475",
+          "checkedAt": "2026-12-06T16:14:19+00:00",
+          "api": "https://api.openalex.org/works?filter=cites%3AW4414847475%2Cfrom_publication_date%3A2022-01-01%2Cto_publication_date%3A2026-12-06&per-page=100&sort=publication_date%3Adesc&cursor=%2A"
+        },
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-0caaa75bb10d5170",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2609.03391v2#bib.bib36",
+          "checkedAt": "2026-12-07T01:00:25+00:00",
+          "edge": "pair-2628053be651ee7998e266cb",
+          "basis": "Explicit bibliography title; not a related-paper recommendation."
+        }
+      ],
+      "keywordGroups": [
+        "earth-observation"
+      ],
+      "openalexId": "https://openalex.org/W7131375792",
+      "possibleExistingMatches": [],
+      "candidate": "candidate-8e7f092c9fef7d33",
+      "officialTitle": "Brewing Stronger Features: Dual-Teacher Distillation for Multispectral Earth Observation",
+      "officialAuthors": [
+        "Wolf, Filip",
+        "Rolih, Blaž",
+        "Zajc, Luka Čehovin"
+      ],
+      "officialAbstract": "Foundation models are transforming Earth Observation (EO), yet the diversity of EO sensors and modalities makes a single universal model unrealistic. Multiple specialized EO foundation models (EOFMs) will likely coexist, making efficient knowledge transfer across modalities essential. Most existing EO pretraining relies on masked image modeling, which emphasizes local reconstruction but provides limited control over global semantic structure. To address this, we propose a dual-teacher contrastive distillation framework for multispectral imagery that aligns the student's pretraining objective with the contrastive self-distillation paradigm of modern optical vision foundation models (VFMs). Our approach combines a multispectral teacher with an optical VFM teacher, enabling coherent cross-modal representation learning. Experiments across diverse optical and multispectral benchmarks show that our model adapts to multispectral data without compromising performance on optical-only inputs, achieving state-of-the-art results in both settings, with average improvements of 3.64 percentage points in semantic segmentation, 1.2 in change detection, and 1.31 in classification. This demonstrates that contrastive distillation provides a principled and efficient approach to scalable representation learning across heterogeneous EO data sources.",
+      "links": [
+        {
+          "text": "pdf",
+          "url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Wolf_Brewing_Stronger_Features_Dual-Teacher_Distillation_for_Multispectral_Earth_Observation_CVPR_2026_paper.pdf"
+        },
+        {
+          "text": "supp",
+          "url": "https://openaccess.thecvf.com/content/CVPR2026/supplemental/Wolf_Brewing_Stronger_Features_CVPR_2026_supplemental.pdf"
+        },
+        {
+          "text": "arXiv",
+          "url": "https://arxiv.org/abs/2602.19863"
+        }
+      ],
+      "checkedAt": "2026-12-07T01:29:18.810235+00:00",
+      "httpStatus": 200,
+      "responseSha256": "05dfde7dfec321f9d2488abdc3f7757915c63b4d9aac563f9e35646a776dadc4",
+      "arxivIds": [
+        "2602.19863"
+      ],
+      "officialUrl": "https://openaccess.thecvf.com/content/CVPR2026/html/Wolf_Brewing_Stronger_Features_Dual-Teacher_Distillation_for_Multispectral_Earth_Observation_CVPR_2026_paper.html",
+      "existingMatches": [],
+      "officialPublished": "2026",
+      "arxivMetadata": {
+        "id": "https://arxiv.org/abs/2602.19863v3",
+        "title": "Brewing Stronger Features: Dual-Teacher Distillation for Multispectral Earth Observation",
+        "authors": [
+          "Filip Wolf",
+          "Blaž Rolih",
+          "Luka Čehovin Zajc"
+        ],
+        "published": "2026-02-23",
+        "abstract": "Foundation models are transforming Earth Observation (EO), yet the diversity of EO sensors and modalities makes a single universal model unrealistic. Multiple specialized EO foundation models (EOFMs) will likely coexist, making efficient knowledge transfer across modalities essential. Most existing EO pretraining relies on masked image modeling, which emphasizes local reconstruction but provides limited control over global semantic structure. To address this, we propose a dual-teacher contrastive distillation framework for multispectral imagery that aligns the student's pretraining objective with the contrastive self-distillation paradigm of modern optical vision foundation models (VFMs). Our approach combines a multispectral teacher with an optical VFM teacher, enabling coherent cross-modal representation learning. Experiments across diverse optical and multispectral benchmarks show that our model adapts to multispectral data without compromising performance on optical-only inputs, achieving state-of-the-art results in both settings, with an average improvement of 3.64 percentage points in semantic segmentation, 1.2 in change detection, and 1.31 in classification tasks. This demonstrates that contrastive distillation provides a principled and efficient approach to scalable representation learning across heterogeneous EO data sources. Project page: \\textcolor{magenta}{ this https URL }.",
+        "doi": "",
+        "dateProvenance": "arXiv citation_date day resolution; no fabricated time-of-day claim"
+      },
+      "arxivLandingCheck": {
+        "url": "https://arxiv.org/abs/2602.19863",
+        "checkedAt": "2026-12-07T01:32:04.427612+00:00",
+        "title": "Brewing Stronger Features: Dual-Teacher Distillation for Multispectral Earth Observation",
+        "authors": [
+          "Filip Wolf",
+          "Blaž Rolih",
+          "Luka Čehovin Zajc"
+        ],
+        "withdrawn": false,
+        "sha256": "647e9623fecf9705b87fecbf62a0eb821fb9b22e602bb5035851e98dc7cc5fe3",
+        "htmlLinks": [
+          "https://arxiv.org/html/2602.19863v3",
+          "https://arxiv.org/html/2602.19863v3"
+        ]
+      },
+      "primaryHtmlProjectEvidence": {
+        "url": "https://arxiv.org/html/2602.19863v3",
+        "httpStatus": 200,
+        "sha256": "e8ec86443baf50595f8acd2ccfada155f2ca2a1cd4c028c703145b93d7286e8a",
+        "links": [
+          {
+            "url": "https://github.com/arXiv/html_feedback/issues",
+            "context": "Our team has already identified the following issues . We appreciate your time reviewing and reporting rendering errors we\n      may not have found yet. Your efforts will help us improve the HTML versions for all readers, because disability\n      should not be a barrier to accessing research. Thank you for your continued support in championing open access for\n      all."
+          },
+          {
+            "url": "https://github.com/brucemiller/LaTeXML/wiki/Porting-LaTeX-packages-for-LaTeXML",
+            "context": "Have a free development cycle? Help support accessibility at arXiv! Our collaborators at LaTeXML maintain a list of packages that need conversion , and welcome developer contributions ."
+          },
+          {
+            "url": "https://github.com/brucemiller/LaTeXML/issues",
+            "context": "Have a free development cycle? Help support accessibility at arXiv! Our collaborators at LaTeXML maintain a list of packages that need conversion , and welcome developer contributions ."
+          }
+        ]
+      },
+      "projectLinkChecks": []
+    }
+  },
+  "scope": "Five primary-identity-verified selected papers. References and method/table passage fingerprints separately recorded. No paper PDFs downloaded."
+}

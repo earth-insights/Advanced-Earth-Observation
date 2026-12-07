@@ -1,54 +1,56 @@
 {
   "updatedAt": "2026-12-07",
-  "batch": "conference-backfill-domain-region-cloud-and-ecology",
+  "batch": "conference-backfill-cross-view-geometry-biodiversity-and-spectral-distillation",
   "addedPaperIds": [
-    "arxiv-2609.03391",
-    "arxiv-2609.02187",
-    "arxiv-2609.01289",
     "paper-ebf9fa516eb13a",
     "paper-222fb4675b57b4",
     "paper-57eff68c5205c3",
-    "paper-15d29c4a4e2196"
+    "paper-15d29c4a4e2196",
+    "arxiv-2403.02746",
+    "arxiv-2504.13157",
+    "arxiv-2306.02564",
+    "arxiv-2602.22613",
+    "arxiv-2602.19863"
   ],
   "papers": [
     {
-      "id": "paper-ebf9fa516eb13a",
-      "label": "Learn beyond dataset style",
+      "id": "arxiv-2403.02746",
+      "label": "Update high-resolution land-cover maps",
       "reason": {
-        "en": "Feature exchange and prediction metrics target unseen-domain recognition.",
-        "zh": "用 feature exchange 与 prediction metrics 改善未见域识别。"
+        "en": "Paraformer combines local–global features with label refinement for historical weak supervision.",
+        "zh": "Paraformer 结合局部与全局特征及标签细化，利用历史弱监督更新高分辨率地表覆盖图。"
       }
     },
     {
-      "id": "paper-222fb4675b57b4",
-      "label": "Let context adapt the local rule",
+      "id": "arxiv-2504.13157",
+      "label": "Connect aerial and ground geometry",
       "reason": {
-        "en": "Point-region co-learning addresses geographic heterogeneity.",
-        "zh": "point-region co-learning 表达地理异质性。"
+        "en": "AerialMegaDepth adapts reconstruction models to large viewpoint changes between aerial and ground imagery.",
+        "zh": "AerialMegaDepth 使重建模型适应航拍与地面影像之间的大视角变化。"
       }
     },
     {
-      "id": "paper-57eff68c5205c3",
-      "label": "Learn clouds from dynamics",
+      "id": "arxiv-2306.02564",
+      "label": "Model species across geographic space",
       "reason": {
-        "en": "Space-time relationships supervise masks without training labels.",
-        "zh": "利用时空关系学习云掩膜，无需训练标签。"
+        "en": "SINR learns shared spatial representations from presence-only species observations.",
+        "zh": "SINR 从 presence-only 物种观测中学习共享空间表征。"
       }
     },
     {
-      "id": "paper-15d29c4a4e2196",
-      "label": "Fuse images with species priors",
+      "id": "arxiv-2602.22613",
+      "label": "Retain spectral cues in RGB models",
       "reason": {
-        "en": "Sentinel-2 context complements presence-only distribution models.",
-        "zh": "Sentinel-2 context 补充 presence-only 分布模型。"
+        "en": "SATtxt combines spectral distillation and LLM embedding alignment for satellite understanding.",
+        "zh": "SATtxt 结合光谱蒸馏与 LLM embedding 对齐进行卫星影像理解。"
       }
     },
     {
-      "id": "arxiv-2609.03391",
-      "label": "Align multisensor imagery and language",
+      "id": "arxiv-2602.19863",
+      "label": "Combine complementary visual teachers",
       "reason": {
-        "en": "Contrastive alignment explores shared representations across sensor types.",
-        "zh": "contrastive alignment 探索多传感器共享表示。"
+        "en": "Dual-teacher distillation brings optical and multispectral representations together.",
+        "zh": "Dual-teacher distillation 融合光学与多光谱表征。"
       }
     }
   ]

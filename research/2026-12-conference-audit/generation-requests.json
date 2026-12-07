@@ -56,6 +56,54 @@
       "requestedAt": "2026-12-07T01:02:00.393Z",
       "observation": "Matching title/identifier verified. Normal Generate overview UI showed queued progress and five-minute notice.",
       "importBatch": 29
+    },
+    "2403.02746": {
+      "url": "https://www.alphaxiv.org/abs/2403.02746",
+      "candidate": "candidate-e8ce4bfa4de0fe19",
+      "preparedAt": "2026-12-07T01:32:40+00:00",
+      "state": "complete",
+      "method": "Signed-in normal Generate overview UI",
+      "nextAction": "Verify matching page and UI receipt; never repeat submission while running.",
+      "downloadedPdf": false,
+      "requestedAt": "2026-12-07T01:34:54Z",
+      "observation": "Matching title/identifier verified. Normal Generate overview UI showed queued progress and five-minute notice.",
+      "completedAt": "2026-12-07T01:43:23.646351+00:00",
+      "bilingualSourceHashes": {
+        "en": "df2a895302a53bcd68e4201229a11c2345178fdbeb05dd0c0e64188d34042591",
+        "zh": "95a187476a784cafb07e6a4fef642c12cfc24a41df6e21c1646b93147b38475f"
+      }
+    },
+    "2306.02564": {
+      "url": "https://www.alphaxiv.org/abs/2306.02564",
+      "candidate": "candidate-55158a7ae077d5ee",
+      "preparedAt": "2026-12-07T01:36:31+00:00",
+      "state": "complete",
+      "method": "Signed-in normal Generate overview UI",
+      "nextAction": "Verify matching page and UI receipt; never repeat submission while running.",
+      "downloadedPdf": false,
+      "requestedAt": "2026-12-07T01:37:03Z",
+      "observation": "Matching title/identifier verified. Normal Generate overview UI showed queued progress and five-minute notice.",
+      "completedAt": "2026-12-07T01:46:00.168360+00:00",
+      "bilingualSourceHashes": {
+        "en": "82f904faf5c5dd49dd16840b8a8c1a9e10bbe7a16dc6be1741059d8f30815d66",
+        "zh": "ad0a5131686cd8c87112459e1b46ffd689a2cd3de7708eb129303c11b7ce555e"
+      }
+    },
+    "2602.22613": {
+      "url": "https://www.alphaxiv.org/abs/2602.22613",
+      "candidate": "candidate-e46d0f94954a2378",
+      "preparedAt": "2026-12-07T01:38:40+00:00",
+      "state": "complete",
+      "method": "Signed-in normal Generate overview UI",
+      "nextAction": "Verify matching page and UI receipt; never repeat submission while running.",
+      "downloadedPdf": false,
+      "requestedAt": "2026-12-07T01:39:02.099003+00:00",
+      "observation": "Matching title/identifier verified. Normal Generate overview UI showed queued progress and five-minute notice.",
+      "completedAt": "2026-12-07T01:46:00.168397+00:00",
+      "bilingualSourceHashes": {
+        "en": "99161db5a62a8d54b6a06477f05b86a06d4b6804a2589a812f0211e9702b3131",
+        "zh": "5b6d64aae18c28f5771a67fbada33fef8ea942028a88828fb098ae1a9fb79d8f"
+      }
     }
   },
   "spacingAudit": {
@@ -71,5 +119,5 @@
     "requiredSeconds": 95,
     "finding": "First interval was shorter than the established 95-second preference. No rate-limit notice appeared. Use persisted UTC gate before each further request."
   },
-  "nextAllowedSubmissionUtc": "2026-12-07T01:03:24+00:00"
+  "nextAllowedSubmissionUtc": "2026-12-07T01:40:15+00:00"
 }

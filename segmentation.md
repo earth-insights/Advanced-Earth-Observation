@@ -120,3 +120,7 @@
 ## One-Class and Anomaly Segmentation
 
 - Anomaly Segmentation for High-Resolution Remote Sensing Images Based on Pixel Descriptors. AAAI'2023. [[Paper](https://www.alphaxiv.org/abs/2301.13422) | [Code](https://github.com/Jingtao-Li-CVer/ASD)]
+
+## Weakly Supervised High-Resolution Mapping
+
+- Learning without Exact Guidance: Updating Large-scale High-resolution Land Cover Maps from Low-resolution Historical Labels. CVPR'2024. [[Paper](https://www.alphaxiv.org/abs/2403.02746) | [Code](https://github.com/LiZhuoHong/Paraformer)]
