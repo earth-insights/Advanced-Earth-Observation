@@ -19,6 +19,8 @@ Related model-specific evaluations are also listed under [vision-language models
 - How Much of a Model Do We Need? Redundancy and Slimmability in Remote Sensing Foundation Models. NeurIPS'2026. [[Paper](https://www.alphaxiv.org/abs/2601.22841)]
 - Cryo-Bench: Benchmarking Foundation Models for Cryosphere Mapping. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2603.01576)]
 - Pretrain Where? Investigating How Pretraining Data Diversity Impacts Geospatial Foundation Model Performance. CVPRW'2026. [[Paper](https://www.alphaxiv.org/abs/2604.21104) | [Project](https://github.com/kerner-lab/pretrain-where)]
+- How Usable Are Geospatial Foundation Models? A Systematic Evaluation of 89 Models. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2608.03804)]
+- Multi-Modal, Multi-Temporal Geospatial Foundation Models Improve Global Above-Ground Biomass Estimation. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2608.04792)]
 - Beyond Accuracy: Assessing Calibration of Geospatial Foundation Models and Their Sensitivity to Distribution Shifts. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2608.16614)]
 - When GeoFMs Meet VHR: Benchmarking Foundation Models on Very High Resolution Earth Observation Imagery. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2611.08003)]
 - FM4SAR-Bench 1.0: Towards A Fair Benchmark for Evaluating Foundation Models for SAR Image Interpretation. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2611.27158)]
@@ -116,3 +118,7 @@ Related model-specific evaluations are also listed under [vision-language models
 ## Geographic Domain Generalization
 
 - The Auto Arborist Dataset: A Large-Scale Benchmark for Multiview Urban Forest Monitoring Under Domain Shift. CVPR'2022. [[Paper](https://openaccess.thecvf.com/content/CVPR2022/html/Beery_The_Auto_Arborist_Dataset_A_Large-Scale_Benchmark_for_Multiview_Urban_CVPR_2022_paper.html) | [Project](https://google.github.io/auto-arborist/)]
+
+## Geographic Generalization and Representation
+
+- GeoDiv: Framework For Measuring Geographical Diversity In Text-To-Image Models. ICLR'2026. [[Paper](https://www.alphaxiv.org/abs/2602.22120) | [Project](https://abhipsabasu.github.io/geodiv) | [Code](https://github.com/moha23/geodiv)]

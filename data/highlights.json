@@ -1,65 +1,55 @@
 {
   "updatedAt": "2026-12-07",
-  "batch": "cvpr-iccv-interactive-segmentation-restoration-and-grounding",
+  "batch": "geospatial-evaluation-reconstruction-and-interactive-geolocation",
   "addedPaperIds": [
-    "arxiv-2311.03721",
-    "arxiv-2307.01909",
-    "arxiv-2402.00712",
-    "arxiv-2410.23278",
-    "arxiv-2406.04230",
-    "arxiv-2410.23891",
-    "arxiv-2309.15599",
     "arxiv-2503.12006",
     "arxiv-2503.09131",
-    "arxiv-2504.07836"
+    "arxiv-2504.07836",
+    "arxiv-2608.04792",
+    "arxiv-2608.03804",
+    "arxiv-2611.07575",
+    "arxiv-2412.08907",
+    "arxiv-2602.22120"
   ],
   "papers": [
     {
-      "id": "arxiv-2503.12006",
-      "label": "Segment small targets interactively",
+      "id": "arxiv-2608.04792",
+      "label": "Test foundation features against biomass supervision",
       "reason": {
-        "en": "ROS-SAM adapts a general segmentation model to fine boundaries in remote-sensing video.",
-        "zh": "ROS-SAM 将通用分割模型适配到遥感视频小目标的精细边界。"
+        "en": "Thirteen geospatial models are compared on quantitative biomass regression.",
+        "zh": "比较十三个 geospatial models 在定量生物量回归上的表现。"
       }
     },
     {
-      "id": "arxiv-2503.09131",
-      "label": "Restore diverse hyperspectral observations",
+      "id": "arxiv-2608.03804",
+      "label": "Ask whether released models are usable",
       "reason": {
-        "en": "MP-HSIR combines spectral, visual and textual prompts across restoration tasks.",
-        "zh": "MP-HSIR 将光谱、视觉和文本 prompt 融合到多种高光谱重建任务。"
+        "en": "An audit examines deployment, transparency and support across eighty-nine GeoFMs.",
+        "zh": "从部署、透明度和支持等维度审计八十九个 GeoFMs。"
       }
     },
     {
-      "id": "arxiv-2504.07836",
-      "label": "Ground aerial descriptions through relations",
+      "id": "arxiv-2611.07575",
+      "label": "Place reconstructed geometry on the map",
       "reason": {
-        "en": "AerialVG tests how spatial relations distinguish similar targets in aerial imagery.",
-        "zh": "AerialVG 检验空间关系如何帮助区分空中影像中的相似目标。"
+        "en": "X-VGGT joins ground-view 3D reconstruction to satellite georegistration.",
+        "zh": "X-VGGT 将地面视角三维重建与卫星地理配准连接起来。"
       }
     },
     {
-      "id": "arxiv-2406.04230",
-      "label": "Learn from richer radar observations",
+      "id": "arxiv-2412.08907",
+      "label": "Refine geolocation through interaction",
       "reason": {
-        "en": "M3LEO connects interferometric and coherence SAR with multispectral data.",
-        "zh": "M3LEO 将干涉、相干 SAR 与多光谱数据连接起来。"
+        "en": "GaGA incorporates user clues and corrections into geographic reasoning.",
+        "zh": "GaGA 在地理推理中结合用户线索与纠正。"
       }
     },
     {
-      "id": "arxiv-2311.03721",
-      "label": "Emulate multiple climate models",
+      "id": "arxiv-2602.22120",
+      "label": "Measure geographic diversity in generation",
       "reason": {
-        "en": "ClimateSet supports shared emulators across diverse climate models.",
-        "zh": "ClimateSet 支持跨多种气候模型的共享仿真研究。"
-      }
-    },
-    {
-      "id": "arxiv-2309.15599",
-      "label": "Recover ocean dynamics from sparse sensing",
-      "reason": {
-        "en": "OceanBench evaluates sea-surface reconstruction using physical spectral diagnostics.",
-        "zh": "OceanBench 以物理谱域指标评估稀疏观测下的海表重建。"
+        "en": "GeoDiv separates visual variation from socioeconomic portrayal in generated images.",
+        "zh": "GeoDiv 区分生成图像中的视觉多样性与社会经济呈现。"
       }
     }
   ]

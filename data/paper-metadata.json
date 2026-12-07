@@ -27811,6 +27811,332 @@
           "basis": "Explicit project URL in official conference abstract."
         }
       ]
+    },
+    "arxiv-2608.04792": {
+      "title": "Multi-Modal, Multi-Temporal Geospatial Foundation Models Improve Global Above-Ground Biomass Estimation",
+      "arxiv": "2608.04792",
+      "arxivVersion": 2,
+      "year": 2026,
+      "venue": "arXiv",
+      "authors": [
+        "Ghjulia Sialelli",
+        "Linus Scheibenreif",
+        "Jan Dirk Wegner",
+        "Konrad Schindler"
+      ],
+      "published": "2026-08-05T12:57:18Z",
+      "publicationDate": "2026-08",
+      "doi": "",
+      "abstract": "Accurate estimation of above-ground biomass (AGB) from satellite imagery is essential for the large-scale monitoring of carbon stocks, yet it remains a challenging regression task at global scale. Geospatial Foundation Models (GFMs) have recently emerged as a promising machine learning paradigm to derive general-purpose representations from Earth observation (EO) data, but their utility for quantitative regression tasks like biomass estimation remains largely unexplored, as most benchmarks focus on classification and segmentation. Here, we benchmark 13 GFMs for above-ground biomass estimation, specifically GEDI L4A biomass values. We compare them against a fully supervised state-of-the-art (SOTA) baseline trained on A Global-scale Biomass Dataset (AGBD), a machine learning-ready benchmark spanning diverse biomes and geographies. Most of the GFMs evaluated substantially underperform with respect to the supervised baseline, whether frozen or fine-tuned; only TESSERA and AlphaEarth Foundations (AEF) features with certain prediction heads yield a better performance. Our SOTA model trained on AEF embeddings and selected raw EO features achieves the best overall result (RMSE of 50.79 Mg/ha vs. 53.73 Mg/ha on AGBD features). This feature combination also generalizes better than AGBD features: it reduces RMSE by up to 25% in selected regions excluded from training, and, trained on single-year data alone, it outperforms the model trained on multi-year AGBD features. With labels from only 11 regions around the world, the AEF-based model also performs on par with the globally calibrated ESA CCI biomass product on independent reference plots. These findings indicate that GFM features can be highly informative for biomass estimation, when the underlying model is trained on rich multi-modal data.",
+      "abstractSource": "arXiv metadata (CC0)",
+      "metadataSource": "https://arxiv.org/abs/2608.04792",
+      "venueSource": "https://arxiv.org/abs/2608.04792",
+      "authorSource": "https://arxiv.org/abs/2608.04792",
+      "identityUrls": [
+        "https://arxiv.org/abs/2608.04792",
+        "https://arxiv.org/abs/2608.04792",
+        "https://www.alphaxiv.org/abs/2608.04792"
+      ],
+      "verifiedAt": "2026-12-07",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2608.04792",
+      "alphaXivVerifiedAt": "2026-12-07",
+      "publicationType": "preprint",
+      "officialDateProvenance": {
+        "raw": "2026-08-05T12:57:18Z",
+        "normalized": "2026-08-05",
+        "source": "https://arxiv.org/abs/2608.04792",
+        "note": "Original arXiv submission; no inferred conference year."
+      },
+      "officialPublicationDate": "2026-08-05",
+      "officialStatus": "arXiv preprint; no formal venue independently verified"
+    },
+    "arxiv-2608.03804": {
+      "title": "How Usable Are Geospatial Foundation Models? A Systematic Evaluation of 89 Models",
+      "arxiv": "2608.03804",
+      "arxivVersion": 2,
+      "year": 2026,
+      "venue": "arXiv",
+      "authors": [
+        "Robin Young",
+        "Artyom Gabtraupov",
+        "Kenzy Soror",
+        "Srinivasan Keshav"
+      ],
+      "published": "2026-08-04T15:16:22Z",
+      "publicationDate": "2026-08",
+      "doi": "",
+      "abstract": "Geospatial foundation models (GeoFMs) offer transformative potential for environmental monitoring, yet adoption among ecologists is uneven. Most evaluations are model-centric, focusing on architecture and benchmark accuracy, which overlooks whether the systems are usable by their intended audiences. To address this gap, we first conducted a pilot expert elicitation survey with ecology and conservation scientists that helped us identify misalignments between current GeoFM development priorities and their needs. Informed by these findings and based on HCI theory, we created a seven-dimension evaluation covering Access & Deployment, Interaction & Customization, Trust & Transparency, Community & Support, Scientific Permanence, Multilingual Support, and Offline Usability. Then, two raters applied this rubric to 89 GeoFMs. We found distinct accessibility gaps where nearly a third provide no support to practitioners beyond their source code. Dimensions along which ratings were highly consistent function as field-level diagnostics, revealing where there is room for improvement for current GeoFMs.",
+      "abstractSource": "arXiv metadata (CC0)",
+      "metadataSource": "https://arxiv.org/abs/2608.03804",
+      "venueSource": "https://arxiv.org/abs/2608.03804",
+      "authorSource": "https://arxiv.org/abs/2608.03804",
+      "identityUrls": [
+        "https://arxiv.org/abs/2608.03804",
+        "https://arxiv.org/abs/2608.03804",
+        "https://www.alphaxiv.org/abs/2608.03804"
+      ],
+      "verifiedAt": "2026-12-07",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2608.03804",
+      "alphaXivVerifiedAt": "2026-12-07",
+      "publicationType": "preprint",
+      "officialDateProvenance": {
+        "raw": "2026-08-04T15:16:22Z",
+        "normalized": "2026-08-04",
+        "source": "https://arxiv.org/abs/2608.03804",
+        "note": "Original arXiv submission; no inferred conference year."
+      },
+      "officialPublicationDate": "2026-08-04",
+      "officialStatus": "arXiv preprint; no formal venue independently verified"
+    },
+    "arxiv-2611.07575": {
+      "title": "Georeferenced Cross-View 3D Reconstruction from Ground and Satellite Images",
+      "arxiv": "2611.07575",
+      "arxivVersion": 1,
+      "year": 2026,
+      "venue": "NeurIPS",
+      "conferenceName": "NeurIPS",
+      "authors": [
+        "David G Shatwell",
+        "Mubarak Shah"
+      ],
+      "published": "2026-11-05T07:26:29Z",
+      "publicationDate": "2026",
+      "doi": "",
+      "abstract": "Georeferenced 3D reconstruction from ground images requires recovering not only the local scene geometry, but also localizing every camera center and 3D point in a geographic coordinate frame. Existing cross-view geo-localization methods are able to estimate the GPS coordinate of a single ground camera, but do not reconstruct dense 3D geometry, while recent feed-forward multi-view 3D reconstruction models predict point maps and camera poses only in a local coordinate frame. We introduce X-VGGT, a feed-forward cross-view geometry transformer that unifies these tasks by jointly processing a set of ground-level images and a georeferenced satellite image to predict ground-view camera poses, dense 3D point maps, and a scene-level transform parameterized by gravity, scale, yaw and translation. This transform projects the local reconstruction into the satellite plane, resulting in the geo-registration of all ground images with the georeferenced satellite image. We further propose an evaluation protocol for this joint task and show that, across multiple cross-view datasets, X-VGGT produces accurate georeferenced reconstructions and outperforms prior cross-view geo-localization and multi-view 3D reconstruction models.",
+      "abstractSource": "arXiv metadata (CC0)",
+      "metadataSource": "https://arxiv.org/abs/2611.07575",
+      "venueSource": "https://neurips.cc/virtual/2026/loc/sydney/poster/150592",
+      "authorSource": "https://neurips.cc/virtual/2026/loc/sydney/poster/150592",
+      "identityUrls": [
+        "https://neurips.cc/virtual/2026/loc/sydney/poster/150592",
+        "https://arxiv.org/abs/2611.07575",
+        "https://www.alphaxiv.org/abs/2611.07575"
+      ],
+      "verifiedAt": "2026-12-07",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2611.07575",
+      "alphaXivVerifiedAt": "2026-12-07",
+      "publicationType": "conference-paper",
+      "officialDateProvenance": {
+        "raw": "2026",
+        "normalized": "2026",
+        "source": "https://neurips.cc/virtual/2026/loc/sydney/poster/150592",
+        "conferenceYear": 2026,
+        "scheduledEventText": [
+          "Tue, Dec 8, 2026 • 10:00 AM – 1:00 PM AEDT",
+          "Hall 1 - 4 #S3417",
+          ""
+        ],
+        "note": "Conference year from official program; scheduled presentation is not treated as completed or a publication date."
+      },
+      "officialPublicationDate": "2026",
+      "officialStatus": "Accepted and listed on official conference program",
+      "presentationType": "Poster",
+      "authorVersionProvenance": {
+        "conferenceAuthors": [
+          "David G Shatwell",
+          "Mubarak Shah"
+        ],
+        "conferenceSource": "https://neurips.cc/virtual/2026/loc/sydney/poster/150592",
+        "arxivAuthors": [
+          "David G. Shatwell",
+          "Mubarak Shah"
+        ],
+        "arxivSource": "http://arxiv.org/abs/2611.07575v1",
+        "note": "Official bibliography retained; source-version and orthographic differences remain explicit."
+      },
+      "projectLinkProvenance": [
+        {
+          "url": "https://dshatwell23.github.io/xvggt-page/",
+          "status": 200,
+          "checkedAt": "2026-12-07T03:52:24+00:00",
+          "source": "https://arxiv.org/html/2611.07575v1"
+        }
+      ]
+    },
+    "arxiv-2412.08907": {
+      "title": "Towards Interactive Global Geolocation Assistant",
+      "arxiv": "2412.08907",
+      "arxivVersion": 3,
+      "year": 2026,
+      "venue": "ECCV",
+      "conferenceName": "ECCV",
+      "authors": [
+        "Zhiyang Dou",
+        "Zipeng Wang",
+        "Xumeng Han",
+        "Guorong Li",
+        "Zhenjun Han",
+        "Zhipei Huang"
+      ],
+      "published": "2024-12-12T03:39:44Z",
+      "publicationDate": "2026",
+      "doi": "",
+      "abstract": "Global geolocation, which seeks to predict the geographical location of images captured anywhere in the world, is one of the most challenging tasks in the field of computer vision. In this paper, we introduce an innovative interactive global geolocation assistant named GaGA, built upon the flourishing large vision-language models (LVLMs). GaGA uncovers geographical clues within images and combines them with the extensive world knowledge embedded in LVLMs to determine the geolocations while also providing justifications and explanations for the prediction results. We further designed a novel interactive geolocation method that surpasses traditional static inference approaches. It allows users to intervene, correct, or provide clues for the predictions, making the model more flexible and practical. The development of GaGA relies on the newly proposed Multi-modal Global Geolocation (MG-Geo) dataset, a comprehensive collection of 5 million high-quality image-text pairs. GaGA achieves state-of-the-art performance on the GWS15k dataset, improving accuracy by 4.57% at the country level and 2.92% at the city level, setting a new benchmark. These advancements represent a significant leap forward in developing highly accurate, interactive geolocation systems with global applicability.",
+      "abstractSource": "arXiv metadata (CC0)",
+      "metadataSource": "https://arxiv.org/abs/2412.08907",
+      "venueSource": "https://eccv.ecva.net/virtual/2026/poster/3263",
+      "authorSource": "https://eccv.ecva.net/virtual/2026/poster/3263",
+      "identityUrls": [
+        "https://eccv.ecva.net/virtual/2026/poster/3263",
+        "https://arxiv.org/abs/2412.08907",
+        "https://www.alphaxiv.org/abs/2412.08907"
+      ],
+      "verifiedAt": "2026-12-07",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2412.08907",
+      "alphaXivVerifiedAt": "2026-12-07",
+      "publicationType": "conference-paper",
+      "versionScaleCaution": "The arXiv metadata abstract describes approximately five million image-text pairs, whereas the title-verified arXiv v3 main HTML and official ECCV abstract report 4.87M Meta entries, 70K Clue and 73K Dialog samples. Literal source descriptions are retained; dataset populations must not be conflated.",
+      "officialDateProvenance": {
+        "raw": "2026",
+        "normalized": "2026",
+        "source": "https://eccv.ecva.net/virtual/2026/poster/3263",
+        "conferenceYear": 2026,
+        "scheduledEventText": [
+          "Sat, Sep 12, 2026 • 3:00 PM – 5:00 PM CEST",
+          "ExHall # 105",
+          ""
+        ],
+        "note": "Conference year from official program; scheduled presentation is not treated as completed or a publication date."
+      },
+      "officialPublicationDate": "2026",
+      "officialStatus": "Accepted and listed on official conference program",
+      "presentationType": "Poster",
+      "authorIdentityReview": {
+        "officialSource": "https://eccv.ecva.net/virtual/2026/poster/3263",
+        "arxivSource": "https://arxiv.org/abs/2412.08907",
+        "differences": [
+          {
+            "position": 5,
+            "official": "Zhenjun Han",
+            "arxiv": "Zhipei Huang"
+          },
+          {
+            "position": 6,
+            "official": "Zhipei Huang",
+            "arxiv": "Zhenjun Han"
+          }
+        ],
+        "note": "Exact distinctive title and same six authors; official ECCV program reverses final two authors relative to arXiv v3. Source-specific ordered lists retained."
+      },
+      "authorVersionProvenance": {
+        "conferenceAuthors": [
+          "Zhiyang Dou",
+          "Zipeng Wang",
+          "Xumeng Han",
+          "Guorong Li",
+          "Zhenjun Han",
+          "Zhipei Huang"
+        ],
+        "conferenceSource": "https://eccv.ecva.net/virtual/2026/poster/3263",
+        "arxivAuthors": [
+          "Zhiyang Dou",
+          "Zipeng Wang",
+          "Xumeng Han",
+          "Guorong Li",
+          "Zhipei Huang",
+          "Zhenjun Han"
+        ],
+        "arxivSource": "http://arxiv.org/abs/2412.08907v3",
+        "note": "Official bibliography retained; source-version and orthographic differences remain explicit."
+      },
+      "projectLinkProvenance": [
+        {
+          "url": "https://huggingface.co/datasets/kendouvg/MG-Geo",
+          "status": 200,
+          "checkedAt": "2026-12-07T03:52:26+00:00",
+          "source": "https://arxiv.org/html/2412.08907v3"
+        }
+      ]
+    },
+    "arxiv-2602.22120": {
+      "title": "GeoDiv: Framework For Measuring Geographical Diversity In Text-To-Image Models",
+      "arxiv": "2602.22120",
+      "arxivVersion": 1,
+      "year": 2026,
+      "venue": "ICLR",
+      "conferenceName": "ICLR",
+      "authors": [
+        "Abhipsa Basu",
+        "Mohana Singh",
+        "Shashank Agnihotri",
+        "Margret Keuper",
+        "Venkatesh Babu Radhakrishnan"
+      ],
+      "published": "2026-02-25T17:08:43Z",
+      "publicationDate": "2026",
+      "doi": "",
+      "abstract": "Text-to-image (T2I) models are rapidly gaining popularity, yet their outputs often lack geographical diversity, reinforce stereotypes, and misrepresent regions. Given their broad reach, it is critical to rigorously evaluate how these models portray the world. Existing diversity metrics either rely on curated datasets or focus on surface-level visual similarity, limiting interpretability. We introduce GeoDiv, a framework leveraging large language and vision-language models to assess geographical diversity along two complementary axes: the Socio-Economic Visual Index (SEVI), capturing economic and condition-related cues, and the Visual Diversity Index (VDI), measuring variation in primary entities and backgrounds. Applied to images generated by models such as Stable Diffusion and FLUX.1-dev across $10$ entities and $16$ countries, GeoDiv reveals a consistent lack of diversity and identifies fine-grained attributes where models default to biased portrayals. Strikingly, depictions of countries like India, Nigeria, and Colombia are disproportionately impoverished and worn, reflecting underlying socio-economic biases. These results highlight the need for greater geographical nuance in generative models. GeoDiv provides the first systematic, interpretable framework for measuring such biases, marking a step toward fairer and more inclusive generative systems. Project page: https://abhipsabasu.github.io/geodiv",
+      "abstractSource": "arXiv metadata (CC0)",
+      "metadataSource": "https://arxiv.org/abs/2602.22120",
+      "venueSource": "https://iclr.cc/virtual/2026/poster/10009024",
+      "authorSource": "https://iclr.cc/virtual/2026/poster/10009024",
+      "identityUrls": [
+        "https://iclr.cc/virtual/2026/poster/10009024",
+        "https://arxiv.org/abs/2602.22120",
+        "https://www.alphaxiv.org/abs/2602.22120"
+      ],
+      "verifiedAt": "2026-12-07",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2602.22120",
+      "alphaXivVerifiedAt": "2026-12-07",
+      "publicationType": "conference-paper",
+      "officialDateProvenance": {
+        "raw": "2026",
+        "normalized": "2026",
+        "source": "https://iclr.cc/virtual/2026/poster/10009024",
+        "conferenceYear": 2026,
+        "scheduledEventText": [
+          ""
+        ],
+        "note": "Conference year from official program; scheduled presentation is not treated as completed or a publication date."
+      },
+      "officialPublicationDate": "2026",
+      "officialStatus": "Accepted and listed on official conference program",
+      "presentationType": "Poster",
+      "authorIdentityReview": {
+        "officialSource": "https://iclr.cc/virtual/2026/poster/10009024",
+        "arxivSource": "https://arxiv.org/abs/2602.22120",
+        "differences": [
+          {
+            "position": 5,
+            "official": "Venkatesh Babu Radhakrishnan",
+            "arxiv": "R. Venkatesh Babu"
+          }
+        ],
+        "note": "Exact distinctive title, same ordered first four authors and matching abstract; official ICLR author profile expands/reorders the final arXiv short-name string. Both literal bibliographic strings retained."
+      },
+      "authorVersionProvenance": {
+        "conferenceAuthors": [
+          "Abhipsa Basu",
+          "Mohana Singh",
+          "Shashank Agnihotri",
+          "Margret Keuper",
+          "Venkatesh Babu Radhakrishnan"
+        ],
+        "conferenceSource": "https://iclr.cc/virtual/2026/poster/10009024",
+        "arxivAuthors": [
+          "Abhipsa Basu",
+          "Mohana Singh",
+          "Shashank Agnihotri",
+          "Margret Keuper",
+          "R. Venkatesh Babu"
+        ],
+        "arxivSource": "http://arxiv.org/abs/2602.22120v1",
+        "note": "Official bibliography retained; source-version and orthographic differences remain explicit."
+      },
+      "projectLinkProvenance": [
+        {
+          "url": "https://abhipsabasu.github.io/geodiv",
+          "status": 200,
+          "checkedAt": "2026-12-07T03:52:27+00:00",
+          "source": "https://arxiv.org/html/2602.22120v1"
+        },
+        {
+          "url": "https://github.com/moha23/geodiv",
+          "status": 200,
+          "checkedAt": "2026-12-07T03:52:28+00:00",
+          "source": "https://arxiv.org/html/2602.22120v1"
+        }
+      ]
     }
   }
 }

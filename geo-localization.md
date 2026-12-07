@@ -15,6 +15,7 @@
 - GeoDistill: Geometry-Guided Self-Distillation for Weakly Supervised Cross-View Localization. ICCV'2025. [[Paper](https://www.alphaxiv.org/abs/2507.10935) | [Code](https://github.com/tongshw/GeoDistill)]
 - SatCLIP: Global, General-Purpose Location Embeddings with Satellite Imagery. AAAI'2025. [[Paper](https://ojs.aaai.org/index.php/AAAI/article/view/32457) | [Code](https://github.com/microsoft/satclip)]
 - Multi-Modal Aerial-Ground Cross-View Place Recognition with Neural ODEs. CVPR'2025. [[Paper](https://openaccess.thecvf.com/content/CVPR2025/html/Wang_Multi-Modal_Aerial-Ground_Cross-View_Place_Recognition_with_Neural_ODEs_CVPR_2025_paper.html) | [Code](https://github.com/sijieaaa/AGPlace)]
+- Georeferenced Cross-View 3D Reconstruction from Ground and Satellite Images. NeurIPS'2026. [[Paper](https://www.alphaxiv.org/abs/2611.07575) | [Project](https://dshatwell23.github.io/xvggt-page/)]
 
 ## Vision-Language Cross-View Localization
 
@@ -64,6 +65,7 @@
 ## Geolocation Reasoning and Evidence
 
 - Img2Loc: Revisiting Image Geolocalization using Multi-modality Foundation Models and Image-based Retrieval-Augmented Generation. SIGIR'2024. [[Paper](https://www.alphaxiv.org/abs/2403.19584)]
+- Towards Interactive Global Geolocation Assistant. ECCV'2026. [[Paper](https://www.alphaxiv.org/abs/2412.08907) | [Project](https://huggingface.co/datasets/kendouvg/MG-Geo)]
 - From Pixels to Places: A Systematic Benchmark for Evaluating Image Geolocalization Ability in Large Language Models. EMNLP'2026. [[Paper](https://www.alphaxiv.org/abs/2508.01608) | [Code](https://github.com/Lingyao1219/benchmark-reverse-geocoding)]
 - GeoRC: A Benchmark for Geolocation Reasoning Chains. ACL'2026. [[Paper](https://www.alphaxiv.org/abs/2601.21278) | [Code](https://github.com/talrejamohit03/GeoRC)]
 

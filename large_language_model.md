@@ -103,6 +103,7 @@
 - TurnBack: A Geospatial Route Cognition Benchmark for Large Language Models through Reverse Route. EMNLP'2025. [[Paper](https://www.alphaxiv.org/abs/2509.18173)]
 - Answering Complex Geographic Questions by Adaptive Reasoning with Visual Context and External Commonsense Knowledge. ACL'2025. [[Paper](https://aclanthology.org/2025.acl-long.1239/)]
 - GER-LLM: Efficient and Effective Geospatial Entity Resolution with Large Language Model. EMNLP'2025. [[Paper](https://aclanthology.org/2025.emnlp-main.1186/)]
+- Towards Interactive Global Geolocation Assistant. ECCV'2026. [[Paper](https://www.alphaxiv.org/abs/2412.08907) | [Project](https://huggingface.co/datasets/kendouvg/MG-Geo)]
 - Spatial-RAG: Spatial Retrieval Augmented Generation for Real-World Geospatial Reasoning Questions. Findings of ACL'2026. [[Paper](https://www.alphaxiv.org/abs/2502.18470)]
 - GeoGR²: Zero-Shot Geospatial Inference via Geostatistically-Guided Iterative Refinement with LLMs. EMNLP Findings'2026. [[Paper](https://www.alphaxiv.org/abs/2508.04080)]
 - AeroVerifier: A Typed Spatial Verifier for Frozen Vision-Language Models in Aerial Visual Question Answering. EMNLP Findings'2026. [[Paper](https://aclanthology.org/2026.findings-emnlp.1125/)]
