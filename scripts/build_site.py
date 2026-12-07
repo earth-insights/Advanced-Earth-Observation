@@ -90,9 +90,12 @@ def paper_page(p, topics):
         provenance = f'<p class="guide-provenance"><span data-i18n="guideNote">AI-generated reading guide, independently based on the source below.</span><br>Source: <a href="{esc(source.get("url") or p.get("guideSource") or p["metadataSource"])}" target="_blank" rel="noopener noreferrer">{esc(source.get("name") or p["abstractSource"])}</a></p>'
     abstract_label = "Paper abstract" if p.get("abstractSource", "").startswith("arXiv") else "Research brief"
     topic_links = " / ".join(f'<a href="../../?topic={esc(t)}#library">{esc(topics[t]["name"])}</a>' for t in p["topics"])
+    affiliations = ''
+    if p.get('affiliations'):
+        affiliations = f'<div class="paper-affiliations"><p class="affiliation-list">{esc(" · ".join(p["affiliations"]))}</p><a class="affiliation-source" href="{esc(p["affiliationSource"]["url"])}" target="_blank" rel="noopener noreferrer" data-i18n="affiliationSource">Affiliation source ↗</a></div>'
     content = f'''<article class="paper-detail standalone"><a class="back-link" href="../../#library" data-i18n="back">← Back to the collection</a>
 <div class="detail-meta"><span class="year-badge">{p["year"]}</span><span>{esc(p["venue"])}</span><span>·</span>{topic_links}</div>
-<h1>{esc(p["title"])}</h1><p class="author-list">{esc(" · ".join(p["authors"]))}</p><div class="detail-links">{"".join(links)}</div>
+<h1>{esc(p["title"])}</h1><p class="author-list">{esc(" · ".join(p["authors"]))}</p>{affiliations}<div class="detail-links">{"".join(links)}</div>
 <section class="detail-section"><h2>{abstract_label}</h2><p class="abstract-text">{esc(abstract_text(p["abstract"]))}</p></section>
 <section class="detail-section"><div class="detail-section-header"><h2 data-i18n="guide">AI field notes</h2><div class="guide-languages" aria-label="Guide language"><button type="button" data-guide-lang="en" aria-pressed="true">EN</button><button type="button" data-guide-lang="zh" aria-pressed="false">中文</button></div></div>
 {"".join(guide_sections)}{provenance}</section>
@@ -133,8 +136,13 @@ def build(output, allow_incomplete=False):
     # A complete index works without JavaScript and makes every paper discoverable.
     sections = []
     for topic in catalog["topics"]:
-        items = "".join(f'<li><span class="year-badge">{p["year"]}</span> <a href="{esc(p["id"])}/">{esc(p["title"])}</a></li>' for p in catalog["papers"] if topic["id"] in p["topics"])
-        sections.append(f'<section><h2 id="{esc(topic["id"])}">{esc(topic["name"])} / {esc(topic["nameZh"])}</h2><ol>{items}</ol></section>')
+        subset = [p for p in catalog["papers"] if topic["id"] in p["topics"]]
+        resource_ids = {p['id'] for p in subset if any(m['topic'] == topic['id'] and m['section'] == 'Datasets & Benchmarks' for m in p['memberships'])}
+        row = lambda p: f'<li><span class="year-badge">{p["year"]}</span> <a href="{esc(p["id"])}/">{esc(p["title"])}</a></li>'
+        items = ''.join(row(p) for p in subset if p['id'] not in resource_ids)
+        resources = ''.join(row(p) for p in subset if p['id'] in resource_ids)
+        resource_section = '<h3>Datasets &amp; Benchmarks / 数据集与基准</h3><ol>' + resources + '</ol>' if resources else ''
+        sections.append(f'<section><h2 id="{esc(topic["id"])}">{esc(topic["name"])} / {esc(topic["nameZh"])}</h2><ol>{items}</ol>{resource_section}</section>')
     content = '<div class="paper-index"><a class="back-link" href="../#library">← Search and filter</a><h1>The complete research index</h1><p>' + str(len(catalog["papers"])) + ' papers · ' + str(len(catalog["topics"])) + ' research themes · oldest first</p>' + "".join(sections) + '</div>'
     (output / "papers/index.html").write_text(shell("The complete research index", "Browse all papers by topic and year.", content, "../", BASE_URL + "papers/"), encoding="utf-8")
     urls = [BASE_URL, BASE_URL + "papers/"] + [BASE_URL + "papers/" + p["id"] + "/" for p in catalog["papers"]]

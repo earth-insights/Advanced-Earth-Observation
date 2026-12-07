@@ -1,6 +1,6 @@
 # Advanced Agent
 
-See also [agent evaluation](benchmarks.md#open-vocabulary-and-agent-evaluation).
+See also [agent evaluation](#datasets--benchmarks).
 
 ## Tool Use and Geospatial Workflows
 
@@ -22,7 +22,7 @@ See also [agent evaluation](benchmarks.md#open-vocabulary-and-agent-evaluation).
 - Multi-Agent Geospatial Copilots for Remote Sensing Workflows. arXiv'2025. [[Paper](https://www.alphaxiv.org/abs/2501.16254)]
 - Geo-OLM: Enabling Sustainable Earth Observation Studies with Cost-Efficient Open Language Models & State-Driven Workflows. COMPASS'2025. [[Paper](https://www.alphaxiv.org/abs/2504.04319) | [Code](https://github.com/dstamoulis/geo-olms)]
 - Towards LLM Agents for Earth Observation. ICMLW'2025. [[Paper](https://www.alphaxiv.org/abs/2504.12110)]
-- ThinkGeo: Evaluating Tool-Augmented Agents for Remote Sensing Tasks. arXiv'2025. [[Paper](https://www.alphaxiv.org/abs/2505.23752) | [Code](https://github.com/mbzuai-oryx/ThinkGeo)]
+
 - SPOT: Bridging Natural Language and Geospatial Search for Investigative Journalism. ACL System Demonstrations'2025. [[Paper](https://www.alphaxiv.org/abs/2506.13188)]
 - RingMo-Agent: A Unified Remote Sensing Foundation Model for Multi-Platform and Multi-Modal Reasoning. arXiv'2025. [[Paper](https://www.alphaxiv.org/abs/2507.20776)]
 - Designing Domain-Specific Agents via Hierarchical Task Abstraction Mechanism. arXiv'2025. [[Paper](https://www.alphaxiv.org/abs/2511.17198) | [Code](https://github.com/earth-insights/GeoPlan-bench)]
@@ -32,13 +32,13 @@ See also [agent evaluation](benchmarks.md#open-vocabulary-and-agent-evaluation).
 - Spatial-RAG: Spatial Retrieval Augmented Generation for Real-World Geospatial Reasoning Questions. Findings of ACL'2026. [[Paper](https://www.alphaxiv.org/abs/2502.18470)]
 - Earth-Agent: Unlocking the Full Landscape of Earth Observation with Agents. ICLR'2026. [[Paper](https://www.alphaxiv.org/abs/2509.23141) | [Code](https://github.com/opendatalab/Earth-Agent)]
 - Empowering LLM Agents with Geospatial Awareness: Toward Grounded Reasoning for Wildfire Response. EMNLP Findings'2026. [[Paper](https://www.alphaxiv.org/abs/2510.12061)]
-- Foundation Model Selection for Remote Sensing via a Constraint-Aware Agent. ECCV'2026. [[Paper](https://www.alphaxiv.org/abs/2511.17442) | [Project](https://github.com/be-chen/REMSA)]
+
 - Spatial-Agent: Agentic Geo-spatial Reasoning with Scientific Core Concepts. ACL'2026. [[Paper](https://www.alphaxiv.org/abs/2601.16965)]
 - IC-EO: Interpretable Code-based assistant for Earth Observation. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2602.00117)]
 - OpenEarthAgent: A Unified Framework for Tool-Augmented Geospatial Agents. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2602.17665) | [Project](https://github.com/mbzuai-oryx/OpenEarthAgent)]
 - OpenEarth-Agent: From Tool Calling to Tool Creation for Open-Environment Earth Observation. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2603.22148)]
-- GeoBrowse: A Geolocation Benchmark for Agentic Tool Use with Expert-Annotated Reasoning Traces. ECCV'2026. [[Paper](https://www.alphaxiv.org/abs/2604.04017)]
-- EVGeoQA: Benchmarking LLMs on Dynamic, Multi-Objective Geo-Spatial Exploration. ACL Findings'2026. [[Paper](https://www.alphaxiv.org/abs/2604.07070) | [Code](https://github.com/kg-bnu/EVGeoQA)]
+
+
 - RemoteAgent: Bridging Vague Human Intents and Earth Observation with RL-based Agentic MLLMs. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2604.07765)]
 - RS-Claw: Progressive Active Tool Exploration via Hierarchical Skill Trees for Remote Sensing Agents. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2605.13391)]
 - DisasterLex: An Expert Concept-to-Schema Knowledge Graph for Geospatial Reasoning in Disaster Analytics. EMNLP Findings'2026. [[Paper](https://www.alphaxiv.org/abs/2605.30538) | [Code](https://github.com/YimingXiao98/DisasterLex)]
@@ -69,16 +69,49 @@ See also [agent evaluation](benchmarks.md#open-vocabulary-and-agent-evaluation).
 ## Embodied Geospatial Navigation
 
 - Aerial Vision-and-Dialog Navigation. Findings of ACL'2023. [[Paper](https://www.alphaxiv.org/abs/2205.12219)]
-- AerialVLN: Vision-and-Language Navigation for UAVs. ICCV'2023. [[Paper](https://www.alphaxiv.org/abs/2308.06735)]
+
 - VELMA: Verbalization Embodiment of LLM Agents for Vision and Language Navigation in Street View. AAAI'2024. [[Paper](https://www.alphaxiv.org/abs/2307.06082)]
 - GOMAA-Geo: GOal Modality Agnostic Active Geo-localization. NeurIPS'2024. [[Paper](https://www.alphaxiv.org/abs/2406.01917)]
-- CityNav: A Large-Scale Dataset for Real-World Aerial Navigation. ICCV'2025. [[Paper](https://www.alphaxiv.org/abs/2406.14240)]
+
 - CityNavAgent: Aerial Vision-and-Language Navigation with Hierarchical Semantic Planning and Global Memory. ACL'2025. [[Paper](https://www.alphaxiv.org/abs/2505.05622)]
-- NeSy-Route: A Neural-Symbolic Benchmark for Constrained Route Planning in Remote Sensing. ECCV'2026. [[Paper](https://www.alphaxiv.org/abs/2603.16307)]
-- SatNav: A Scalable Benchmark for Long-Horizon UAV Vision-Language Navigation from Satellite Imagery. NeurIPS'2026. [[Paper](https://www.alphaxiv.org/abs/2609.31507)]
+
 
 ## Urban Simulation and Mobility
 
 - Large Language Models as Urban Residents: An LLM Agent Framework for Personal Mobility Generation. NeurIPS'2024. [[Paper](https://www.alphaxiv.org/abs/2402.14744) | [Code](https://github.com/Wangjw6/LLMob/)]
 - MobileCity: An Efficient Framework for Large-Scale Urban Behavior Simulation. arXiv'2025. [[Paper](https://www.alphaxiv.org/abs/2504.16946) | [Code](https://github.com/Tony-Yip/MobileCity)]
 - CitySim: Modeling Urban Behaviors and City Dynamics with Large-Scale LLM-Driven Agent Simulation. EMNLP Industry'2025. [[Paper](https://www.alphaxiv.org/abs/2506.21805)]
+
+## Datasets & Benchmarks
+
+### Agent Evaluation and Navigation
+
+- AerialVLN: Vision-and-Language Navigation for UAVs. ICCV'2023. [[Paper](https://www.alphaxiv.org/abs/2308.06735)]
+- UrbanVideo-Bench: Benchmarking Vision-Language Models on Embodied Intelligence with Video Data in Urban Spaces. ACL'2025. [[Paper](https://www.alphaxiv.org/abs/2503.06157)]
+- NeSy-Route: A Neural-Symbolic Benchmark for Constrained Route Planning in Remote Sensing. ECCV'2026. [[Paper](https://www.alphaxiv.org/abs/2603.16307)]
+- GeoMMBench and GeoMMAgent: Toward Expert-Level Multimodal Intelligence in Geoscience and Remote Sensing. CVPR'2026. [[Paper](https://www.alphaxiv.org/abs/2604.08896)]
+- EO-Gym: A Multimodal, Interactive Environment for Earth Observation Agents. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2605.01250)]
+- Can LLM Agents Respond to Disasters? Benchmarking Heterogeneous Geospatial Reasoning in Emergency Operations. NeurIPS'2026. [[Paper](https://www.alphaxiv.org/abs/2605.11633) | [Project](https://github.com/Junjue-Wang/DORA)]
+- SatNav: A Scalable Benchmark for Long-Horizon UAV Vision-Language Navigation from Satellite Imagery. NeurIPS'2026. [[Paper](https://www.alphaxiv.org/abs/2609.31507)]
+- PhiLiveBench: Benchmarking LLMs in Agentic Frameworks for Earth Observation. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2612.03735)]
+
+### Embodied Aerial Navigation
+
+- CityNav: A Large-Scale Dataset for Real-World Aerial Navigation. ICCV'2025. [[Paper](https://www.alphaxiv.org/abs/2406.14240)]
+- Beyond Matching to Tiles: Bridging Unaligned Aerial and Satellite Views for Vision-Only UAV Navigation. CVPR'2026. [[Paper](https://www.alphaxiv.org/abs/2603.22153)]
+
+### Foundation Model Evaluation
+
+- Foundation Model Selection for Remote Sensing via a Constraint-Aware Agent. ECCV'2026. [[Paper](https://www.alphaxiv.org/abs/2511.17442) | [Project](https://github.com/be-chen/REMSA)]
+
+### Geographic Knowledge and Bias Evaluation
+
+- GeoBrowse: A Geolocation Benchmark for Agentic Tool Use with Expert-Annotated Reasoning Traces. ECCV'2026. [[Paper](https://www.alphaxiv.org/abs/2604.04017)]
+
+### Geographic Reasoning and Reliability
+
+- EVGeoQA: Benchmarking LLMs on Dynamic, Multi-Objective Geo-Spatial Exploration. ACL Findings'2026. [[Paper](https://www.alphaxiv.org/abs/2604.07070) | [Code](https://github.com/kg-bnu/EVGeoQA)]
+
+### Tool Use and Geospatial Workflows
+
+- ThinkGeo: Evaluating Tool-Augmented Agents for Remote Sensing Tasks. arXiv'2025. [[Paper](https://www.alphaxiv.org/abs/2505.23752) | [Code](https://github.com/mbzuai-oryx/ThinkGeo)]

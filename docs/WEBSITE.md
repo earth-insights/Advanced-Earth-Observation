@@ -22,6 +22,10 @@ No account credentials are stored in the site.
 
 - `*.md`: curated paper titles, publication years, sections, and links.
 - `data/topics.json`: English and Chinese display names for the topic files.
+- `data/paper-affiliations.json`: verified paper-time institution names, paper
+  source URLs, extraction method, and verification dates. Missing information is
+  omitted in the UI. Institutions are searchable and appear on cards and both
+  kinds of paper detail page. Do not substitute current profile affiliations.
 - `data/paper-metadata.json`: stable paper IDs, author metadata, sourced
   abstracts or original briefs, provenance, and verified alphaXiv links.
 - `data/guides/<paper-id>.json`: complete alphaXiv overviews and Chinese versions when available; sourced original notes for papers without an overview.
@@ -42,6 +46,22 @@ Its coverage matrix distinguishes title scanning from completed abstract and
 citation review; candidate hits are not automatically added to the library.
 The temporary expansion schedule is separate from weekly maintenance.
 
+Datasets and benchmarks belong under `## Datasets & Benchmarks` in the relevant
+research topic, with `###` headings for finer groupings. The browser retains
+both levels and supports selecting either the whole resource group or one
+subsection. `benchmarks.md` and `large_dataset.md` are compatibility indexes,
+not independent research topics. Their former website query links open the
+combined resource view. Keep the stable paper IDs and guide hashes unchanged
+when reorganizing memberships.
+
+To populate institution names without retaining PDFs or paper bodies, run
+`python scripts/sync_affiliations.py`. This resumable network task needs
+`requests` and `beautifulsoup4`; the ordinary build remains offline. It accepts
+explicit affiliation elements and affiliation statements in author front matter,
+checks the paper title, and records unresolved cases in
+`research/affiliation-audit.json`. Review extracted names before publication;
+unresolved papers need first-party HTML or publisher front-matter review.
+
 1. Verify the paper's identity and relevance to the repository scope. Add it to
    the appropriate Markdown section in chronological order. Retain memberships
    in more than one topic when useful.
@@ -49,6 +69,9 @@ The temporary expansion schedule is separate from weekly maintenance.
    use `arxiv-<identifier>` as their ID. Keep an existing record's ID stable when
    adding a newly discovered arXiv version. `identityUrls` maps its original
    paper links back to that stable ID. Avoid a second record for the same paper.
+   Add verified paper-time institutions to `data/paper-affiliations.json`, with
+   their paper source and verification date. Resume unresolved institution
+   records from `research/affiliation-audit.json` when maintaining existing papers.
 3. Obtain an abstract from a source with redistribution rights, or write a
    short original research brief from the paper or first-party author material.
    Record `abstractSource` and `metadataSource`. Use `published` only for a known
@@ -105,6 +128,7 @@ Python 3.10 or later is sufficient; the build and tests use the standard library
 ```sh
 python -m pip install "beautifulsoup4>=4.12,<5"  # HTML-parser regression tests only
 python -m unittest discover -s tests -v
+node --test tests/test_browser_helpers.cjs
 python scripts/build_site.py
 python -m http.server 8000 --directory _site
 ```

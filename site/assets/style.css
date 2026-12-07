@@ -21,3 +21,7 @@
 @media(max-width:1150px){.about-section.has-visitor-map{grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 32px}.about-section.has-visitor-map .visitor-section{grid-column:1/-1;grid-row:2}}
 @media(max-width:650px){.visitor-section{padding:22px 23px}.about-section.has-visitor-map .visitor-section{margin:0 0 24px}.visitor-map-panel{max-width:320px;padding:10px 10px 8px}.visitor-map-status{min-height:80px;font-size:11px}}
 .overview-content img{background:#fff}
+
+/* Paper-time institutions and nested resource navigation. */
+.card-affiliations{font-size:11px;line-height:1.6;color:var(--green);margin:0 0 13px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;overflow-wrap:anywhere}.paper-affiliations{margin:-5px 0 24px}.affiliation-list{font-size:13px;line-height:1.8;color:#b3c7ce;margin:0 0 5px;overflow-wrap:anywhere}.affiliation-source{font-size:10px;color:var(--muted)}.affiliation-source:hover{color:var(--green)}.topic-button.topic-child{font-size:10px;padding-left:20px;min-height:36px;color:#9cb8c5}.topic-child .topic-icon{font-size:12px}.topic-child.selected{color:var(--green)}
+@media(max-width:700px){.topic-button.topic-child{grid-column:1/-1;padding-left:22px}.affiliation-list{font-size:12px}.card-affiliations{font-size:10px}}

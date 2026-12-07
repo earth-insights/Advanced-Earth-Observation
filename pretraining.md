@@ -4,7 +4,7 @@ See also [surveys](surveys.md), [benchmarks](benchmarks.md), and [Earth observat
 
 ## Semi- / Supervised Learning
 
-- SatlasPretrain: A Large-Scale Dataset for Remote Sensing Image Understanding. ICCV'2023. [[Paper](https://www.alphaxiv.org/abs/2211.15660) | [Code](https://github.com/allenai/satlas)]
+
 - MTP: Advancing Remote Sensing Foundation Model via Multi-Task Pretraining. JSTARS'2024. [[Paper](https://www.alphaxiv.org/abs/2403.13430) | [Code](https://github.com/ViTAE-Transformer/MTP)]
 - MoSAiC: Multi-Modal Multi-Label Supervision-Aware Contrastive Learning for Remote Sensing. arXiv'2025. [[Paper](https://www.alphaxiv.org/abs/2507.08683)]
 - S5: Scalable Semi-Supervised Semantic Segmentation in Remote Sensing. arXiv'2025. [[Paper](https://www.alphaxiv.org/abs/2508.12409) | [Code](https://github.com/MiliLab/S5)]
@@ -92,15 +92,15 @@ See also [surveys](surveys.md), [benchmarks](benchmarks.md), and [Earth observat
 - GIVL: Improving Geographical Inclusivity of Vision-Language Models With Pre-Training Methods. CVPR'2023. [[Paper](https://www.alphaxiv.org/abs/2301.01893)]
 - S-CLIP: Semi-supervised Vision-Language Learning using Few Specialist Captions. NeurIPS'2023. [[Paper](https://www.alphaxiv.org/abs/2305.14095)]
 - RemoteCLIP: A Vision Language Foundation Model for Remote Sensing. TGRS'2024. [[Paper](https://www.alphaxiv.org/abs/2306.11029) | [Code](https://github.com/ChenDelong1999/RemoteCLIP)]
-- RS5M and GeoRSCLIP: A Large Scale Vision-Language Dataset and A Vision-Language Foundation Model for Remote Sensing. TGRS'2024. [[Paper](https://www.alphaxiv.org/abs/2306.11300) | [Code](https://github.com/om-ai-lab/RS5M)]
-- SkyScript: A Large and Semantically Diverse Vision-Language Dataset for Remote Sensing. AAAI'2024. [[Paper](https://www.alphaxiv.org/abs/2312.12856) | [Code](https://github.com/wangzhecheng/SkyScript)]
+
+
 - Incorporating Geo-Diverse Knowledge into Prompting for Increased Geographical Robustness in Object Recognition. CVPR'2024. [[Paper](https://www.alphaxiv.org/abs/2401.01482)]
 - Mind the Modality Gap: Towards a Remote Sensing Vision-Language Model via Cross-modal Alignment. arXiv'2024. [[Paper](https://www.alphaxiv.org/abs/2402.09816) | [Project](https://github.com/Orion-AI-Lab/MindTheModalityGap)]
 - Contrastive ground-level image and remote sensing pre-training improves representation learning for natural world imagery. ECCV'2024. [[Paper](https://www.alphaxiv.org/abs/2409.19439)]
 - Remote Sensing Vision-Language Foundation Models without Annotations via Ground Remote Alignment. ICLR'2024. [[Paper](https://graft.cs.cornell.edu/static/pdfs/graft_paper.pdf) | [Code](https://github.com/utkarshmall13/GRAFT)]
-- Rethinking Remote Sensing CLIP: Leveraging Multimodal Large Language Models for High-Quality Vision-Language Dataset. ICONIP'2024. [[Paper](https://openreview.net/pdf?id=2MBdy5Nshz)]
+
 - SenCLIP: Enhancing zero-shot land-use mapping for Sentinel-2 with ground-level prompting. WACV'2025. [[Paper](https://www.alphaxiv.org/abs/2412.08536) | [Code](https://github.com/pallavijain-pj/SenCLIP)]
-- Text2Earth: Unlocking Text-driven Remote Sensing Image Generation with a Global-Scale Dataset and a Foundation Model. GRSM'2025. [[Paper](https://www.alphaxiv.org/abs/2501.00895) | [Code](https://github.com/Chen-Yang-Liu/Git-RSCLIP)]
+
 - FLAVARS: A Multimodal Foundational Language and Vision Alignment Model for Remote Sensing. arXiv'2025. [[Paper](https://www.alphaxiv.org/abs/2501.08490)]
 - A Vision-Language Framework for Multispectral Scene Representation Using Language-Grounded Features. arXiv'2025. [[Paper](https://www.alphaxiv.org/abs/2501.10144)]
 - DOFA-CLIP: Multimodal Vision-Language Foundation Models for Earth Observation. arXiv'2025. [[Paper](https://www.alphaxiv.org/abs/2503.06312) | [Code](https://github.com/xiong-zhitong/DOFA-CLIP)]
@@ -108,8 +108,8 @@ See also [surveys](surveys.md), [benchmarks](benchmarks.md), and [Earth observat
 - Beyond the Visible: Multispectral Vision-Language Learning for Earth Observation. ECML PKDD'2025. [[Paper](https://www.alphaxiv.org/abs/2503.15969) | [Code](https://github.com/IBM/MS-CLIP)]
 - LRSCLIP: A Vision-Language Foundation Model for Aligning Remote Sensing Image with Longer Text. arXiv'2025. [[Paper](https://www.alphaxiv.org/abs/2503.19311)]
 - CLOSP: A Unified Semantic Space for SAR, MSI, and Text in Remote Sensing. arXiv'2025. [[Paper](https://www.alphaxiv.org/abs/2507.10403)]
-- Enhancing Remote Sensing Vision-Language Models Through MLLM and LLM-Based High-Quality Image-Text Dataset Generation. arXiv'2025. [[Paper](https://www.alphaxiv.org/abs/2507.16716) | [Code](https://github.com/YiguoHe/HQRS-210K-and-HQRS-CLIP)]
-- SAR-TEXT: A Large-Scale SAR Image-Text Dataset Built with SAR-Narrator and A Progressive Learning Strategy for Downstream Tasks. arXiv'2025. [[Paper](https://www.alphaxiv.org/abs/2507.18743) | [Code](https://github.com/YiguoHe/SAR-TEXT)]
+
+
 - TimeSenCLIP: A Vision-Language Model for Remote Sensing Using Single-Pixel Time Series. arXiv'2025. [[Paper](https://www.alphaxiv.org/abs/2508.11919) | [Code](https://github.com/pallavijain-pj/TimeSenCLIP)]
 - Annotation-Free Open-Vocabulary Segmentation for Remote-Sensing Images. arXiv'2025. [[Paper](https://www.alphaxiv.org/abs/2508.18067) | [Code](https://github.com/earth-insights/SegEarth-OV-2)]
 - Beyond AlphaEarth: Toward Human-Centered Spatial Representation via POI-Guided Contrastive Learning. arXiv'2025. [[Paper](https://www.alphaxiv.org/abs/2510.09894) | [Code](https://github.com/inwind0212/AETHER)]
@@ -185,7 +185,7 @@ See [Earth observation embeddings](embeddings.md) for TESSERA, VLM2GeoVec, Geo-E
 - Parameter Efficient Self-Supervised Geospatial Domain Adaptation. CVPR'2024. [[Paper](https://openaccess.thecvf.com/content/CVPR2024/html/Scheibenreif_Parameter_Efficient_Self-Supervised_Geospatial_Domain_Adaptation_CVPR_2024_paper.html)]
 - Parameter-Efficient Adaptation of Geospatial Foundation Models through Embedding Deflection. ICCV'2025. [[Paper](https://www.alphaxiv.org/abs/2503.09493)]
 - Fine-tune Smarter, Not Harder: Parameter-Efficient Fine-Tuning for Geospatial Foundation Models. arXiv'2025. [[Paper](https://www.alphaxiv.org/abs/2504.17397) | [Project](https://github.com/IBM/peft-geofm)]
-- How Much of a Model Do We Need? Redundancy and Slimmability in Remote Sensing Foundation Models. NeurIPS'2026. [[Paper](https://www.alphaxiv.org/abs/2601.22841)]
+
 - Brewing Stronger Features: Dual-Teacher Distillation for Multispectral Earth Observation. CVPR'2026. [[Paper](https://www.alphaxiv.org/abs/2602.19863)]
 - Spectrally Distilled Representations Aligned with Instruction-Augmented LLMs for Satellite Imagery. CVPR'2026. [[Paper](https://www.alphaxiv.org/abs/2602.22613) | [Project](https://ikhado.github.io/sattxt/) | [Code](https://github.com/ikhado/sattxt)]
 - SIMPLER: Efficient Foundation Model Adaptation via Similarity-Guided Layer Pruning for Earth Observation. ECCV'2026. [[Paper](https://www.alphaxiv.org/abs/2603.19873)]
@@ -234,3 +234,50 @@ See [Earth observation embeddings](embeddings.md) for TESSERA, VLM2GeoVec, Geo-E
 ## Generative Map Foundation Models
 
 - MARS - A Foundational Map Auto-Regressor. ICLR'2026. [[Paper](https://www.alphaxiv.org/abs/2610.20843)]
+
+## Datasets & Benchmarks
+
+### Pretraining Corpora
+
+- SSL4EO-S12: A Large-Scale Multi-Modal, Multi-Temporal Dataset for Self-Supervised Learning in Earth Observation. arXiv'2022. [[Paper](https://www.alphaxiv.org/abs/2211.07044) | [Project](https://github.com/zhu-xlab/SSL4EO-S12)]
+- SatlasPretrain: A Large-Scale Dataset for Remote Sensing Image Understanding. ICCV'2023. [[Paper](https://www.alphaxiv.org/abs/2211.15660) | [Code](https://github.com/allenai/satlas)]
+- SSL4EO-L: Datasets and Foundation Models for Landsat Imagery. arXiv'2023. [[Paper](https://www.alphaxiv.org/abs/2306.09424) | [Project](https://github.com/torchgeo/torchgeo)]
+- From LAION-5B to LAION-EO: Filtering Billions of Images Using Anchor Datasets for Satellite Image Extraction. arXiv'2023. [[Paper](https://www.alphaxiv.org/abs/2309.15535)]
+- Major TOM: Expandable Datasets for Earth Observation. arXiv'2024. [[Paper](https://www.alphaxiv.org/abs/2402.12095)]
+- M3LEO: A Multi-Modal, Multi-Label Earth Observation Dataset Integrating Interferometric SAR and Multispectral Data. NeurIPS'2024. [[Paper](https://www.alphaxiv.org/abs/2406.04230) | [Code](https://github.com/spaceml-org/M3LEO)]
+- SeeFar: Satellite Agnostic Multi-Resolution Dataset for Geospatial Foundation Models. arXiv'2024. [[Paper](https://www.alphaxiv.org/abs/2406.06776)]
+- SSL4EO-S12 v1.1: A Multimodal, Multiseasonal Dataset for Pretraining, Updated. arXiv'2025. [[Paper](https://www.alphaxiv.org/abs/2503.00168)]
+- TerraMesh: A Planetary Mosaic of Multimodal Earth Observation Data. CVPRW'2025. [[Paper](https://openaccess.thecvf.com/content/CVPR2025W/EarthVision/html/Blumenstiel_TerraMesh_A_Planetary_Mosaic_of_Multimodal_Earth_Observation_Data_CVPRW_2025_paper.html)]
+
+### Foundation Model Evaluation
+
+- Revisiting pre-trained remote sensing model benchmarks: resizing and normalization matters. arXiv'2023. [[Paper](https://www.alphaxiv.org/abs/2305.13456)]
+- GEO-Bench: Toward Foundation Models for Earth Monitoring. arXiv'2023. [[Paper](https://www.alphaxiv.org/abs/2306.03831)]
+- PhilEO Bench: Evaluating Geo-Spatial Foundation Models. arXiv'2024. [[Paper](https://www.alphaxiv.org/abs/2401.04464)]
+- Evaluating and Benchmarking Foundation Models for Earth Observation and Geospatial AI. arXiv'2024. [[Paper](https://www.alphaxiv.org/abs/2406.18295)]
+- PANGAEA: A Global and Inclusive Benchmark for Geospatial Foundation Models. arXiv'2024. [[Paper](https://www.alphaxiv.org/abs/2412.04204) | [Project](https://github.com/VMarsocci/pangaea-bench)]
+- How Does the Spatial Distribution of Pre-training Data Affect Geospatial Foundation Models? arXiv'2025. [[Paper](https://www.alphaxiv.org/abs/2501.12535)]
+- REOBench: Benchmarking Robustness of Earth Observation Foundation Models. NeurIPS'2025. [[Paper](https://www.alphaxiv.org/abs/2505.16793) | [Project](https://github.com/lx709/REOBench)]
+- Scaling Laws for Geospatial Foundation Models: A case study on PhilEO Bench. arXiv'2025. [[Paper](https://www.alphaxiv.org/abs/2506.14765)]
+- GEO-Bench-2: From Performance to Capability, Rethinking Evaluation in Geospatial AI. arXiv'2025. [[Paper](https://www.alphaxiv.org/abs/2511.15658)]
+- Foundation Model Selection for Remote Sensing via a Constraint-Aware Agent. ECCV'2026. [[Paper](https://www.alphaxiv.org/abs/2511.17442)]
+- How Much of a Model Do We Need? Redundancy and Slimmability in Remote Sensing Foundation Models. NeurIPS'2026. [[Paper](https://www.alphaxiv.org/abs/2601.22841)]
+- Cryo-Bench: Benchmarking Foundation Models for Cryosphere Mapping. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2603.01576)]
+- Pretrain Where? Investigating How Pretraining Data Diversity Impacts Geospatial Foundation Model Performance. CVPRW'2026. [[Paper](https://www.alphaxiv.org/abs/2604.21104) | [Project](https://github.com/kerner-lab/pretrain-where)]
+- Benchmarking Geospatial Foundation Models for Agriculture Applications. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2606.29664)]
+- How Usable Are Geospatial Foundation Models? A Systematic Evaluation of 89 Models. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2608.03804)]
+- Multi-Modal, Multi-Temporal Geospatial Foundation Models Improve Global Above-Ground Biomass Estimation. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2608.04792)]
+- Beyond Accuracy: Assessing Calibration of Geospatial Foundation Models and Their Sensitivity to Distribution Shifts. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2608.16614)]
+- When GeoFMs Meet VHR: Benchmarking Foundation Models on Very High Resolution Earth Observation Imagery. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2611.08003)]
+- FM4SAR-Bench 1.0: Towards A Fair Benchmark for Evaluating Foundation Models for SAR Image Interpretation. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2611.27158)]
+- geo-eval-harness: An Evaluation Harness for Geospatial Foundation Models. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2611.33990) | [Project](https://github.com/torchgeo/geo-eval-harness)]
+- Analemma $\infty$: A Temporal Benchmark for Geospatial Foundation Models. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2611.34240)]
+
+### Image-Text Contrastive Learning
+
+- RS5M and GeoRSCLIP: A Large Scale Vision-Language Dataset and A Vision-Language Foundation Model for Remote Sensing. TGRS'2024. [[Paper](https://www.alphaxiv.org/abs/2306.11300) | [Code](https://github.com/om-ai-lab/RS5M)]
+- SkyScript: A Large and Semantically Diverse Vision-Language Dataset for Remote Sensing. AAAI'2024. [[Paper](https://www.alphaxiv.org/abs/2312.12856) | [Code](https://github.com/wangzhecheng/SkyScript)]
+- Rethinking Remote Sensing CLIP: Leveraging Multimodal Large Language Models for High-Quality Vision-Language Dataset. ICONIP'2024. [[Paper](https://openreview.net/pdf?id=2MBdy5Nshz)]
+- Text2Earth: Unlocking Text-driven Remote Sensing Image Generation with a Global-Scale Dataset and a Foundation Model. GRSM'2025. [[Paper](https://www.alphaxiv.org/abs/2501.00895) | [Code](https://github.com/Chen-Yang-Liu/Git-RSCLIP)]
+- Enhancing Remote Sensing Vision-Language Models Through MLLM and LLM-Based High-Quality Image-Text Dataset Generation. arXiv'2025. [[Paper](https://www.alphaxiv.org/abs/2507.16716) | [Code](https://github.com/YiguoHe/HQRS-210K-and-HQRS-CLIP)]
+- SAR-TEXT: A Large-Scale SAR Image-Text Dataset Built with SAR-Narrator and A Progressive Learning Strategy for Downstream Tasks. arXiv'2025. [[Paper](https://www.alphaxiv.org/abs/2507.18743) | [Code](https://github.com/YiguoHe/SAR-TEXT)]

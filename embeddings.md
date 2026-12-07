@@ -21,10 +21,10 @@ Reusable satellite embeddings, aligned multimodal representations, and studies o
 
 ## Interpretability and Transfer
 
-- On the Generalization of Representation Uncertainty in Earth Observation. ICCV'2025. [[Paper](https://www.alphaxiv.org/abs/2503.07082)]
+
 - From Pixels to Patches: Pooling Strategies for Earth Embeddings. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2603.02080)]
 - Earth Embeddings Reveal Diverse Urban Signals from Space. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2604.03456)]
-- Textual Supervision Enhances Geospatial Representations in Vision-Language Models. ICML'2026. [[Paper](https://www.alphaxiv.org/abs/2606.07172)]
+
 - When local gains fail to transfer: Frozen Earth-observation embeddings across wildfires. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2609.34602)]
 - Decomposing Earth Embeddings with Sparse Autoencoders. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2611.11398) | [Project](https://github.com/EarthyScience/geosae)]
 - How, Not What: Attributing Downstream Predictions to Named Concepts in Geospatial Foundation Model Embeddings. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2612.03331)]
@@ -55,6 +55,17 @@ Reusable satellite embeddings, aligned multimodal representations, and studies o
 
 - Sat2Flow: A Structure-Aware Diffusion Framework for Human Flow Generation from Satellite Imagery. AAAI'2026. [[Paper](https://www.alphaxiv.org/abs/2508.19499)]
 
-## Multigranularity Geographic Embeddings
+
+## Datasets & Benchmarks
+
+### Robustness and Uncertainty
+
+- On the Generalization of Representation Uncertainty in Earth Observation. ICCV'2025. [[Paper](https://www.alphaxiv.org/abs/2503.07082)]
+
+### Geographic Knowledge and Bias Evaluation
+
+- Textual Supervision Enhances Geospatial Representations in Vision-Language Models. ICML'2026. [[Paper](https://www.alphaxiv.org/abs/2606.07172)]
+
+### Multigranularity Geographic Embeddings
 
 - Unifying Knowledge from Diverse Datasets to Enhance Spatial-Temporal Modeling: A Granularity-Adaptive Geographical Embedding Approach. ICML'2025. [[Paper](https://proceedings.mlr.press/v267/wang25cu.html)]

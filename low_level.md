@@ -28,7 +28,7 @@
 - DiffCR: A Fast Conditional Diffusion Framework for Cloud Removal from Optical Satellite Images. arXiv'2023. [[Paper](https://www.alphaxiv.org/abs/2308.04417) | [Project](https://github.com/XavierJiezou/DiffCR)]
 - Auto-CM: Unsupervised Deep Learning for Satellite Imagery Composition and Cloud Masking Using Spatio-Temporal Dynamics. AAAI'2023. [[Paper](https://ojs.aaai.org/index.php/AAAI/article/view/26704)]
 - Seeing Through the Clouds: Cloud Gap Imputation with Prithvi Foundation Model. arXiv'2024. [[Paper](https://www.alphaxiv.org/abs/2404.19609)]
-- AllClear: A Comprehensive Dataset and Benchmark for Cloud Removal in Satellite Imagery. NeurIPS'2024. [[Paper](https://www.alphaxiv.org/abs/2410.23891) | [Project](https://allclear.cs.cornell.edu) | [Code](https://github.com/Zhou-Hangyu/allclear)]
+
 - Multimodal Diffusion Bridge with Attention-Based SAR Fusion for Satellite Image Cloud Removal. arXiv'2025. [[Paper](https://www.alphaxiv.org/abs/2504.03607)]
 - DC4CR: When Cloud Removal Meets Diffusion Control in Remote Sensing. arXiv'2025. [[Paper](https://www.alphaxiv.org/abs/2504.14785)]
 
@@ -43,3 +43,17 @@
 - Fourier-enhanced Implicit Neural Fusion Network for Multispectral and Hyperspectral Image Fusion. NeurIPS'2024. [[Paper](https://www.alphaxiv.org/abs/2404.15174)]
 - MFTN: A Multi-scale Feature Transfer Network Based on IMatchFormer for Hyperspectral Image Super-Resolution. ICML'2024. [[Paper](https://proceedings.mlr.press/v235/huang24s.html)]
 - Hyperspectral Pansharpening via Diffusion Models with Iteratively Zero-Shot Guidance. CVPR'2025. [[Paper](https://openaccess.thecvf.com/content/CVPR2025/html/Xiao_Hyperspectral_Pansharpening_via_Diffusion_Models_with_Iteratively_Zero-Shot_Guidance_CVPR_2025_paper.html)]
+
+## Datasets & Benchmarks
+
+### Earth-System Observation Benchmarks
+
+- RainNet: A Large-Scale Imagery Dataset and Benchmark for Spatial Precipitation Downscaling. NeurIPS'2022. [[Paper](https://www.alphaxiv.org/abs/2012.09700) | [Project](https://neuralchen.github.io/RainNet/)]
+
+### Vision-Language Understanding and Reasoning
+
+- SenseBench: A Benchmark for Remote Sensing Low-Level Visual Perception and Description in Large Vision-Language Models. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2605.10576) | [Project](https://github.com/Zhong-Chenchen/SenseBench)]
+
+### Cloud Removal
+
+- AllClear: A Comprehensive Dataset and Benchmark for Cloud Removal in Satellite Imagery. NeurIPS'2024. [[Paper](https://www.alphaxiv.org/abs/2410.23891) | [Project](https://allclear.cs.cornell.edu) | [Code](https://github.com/Zhou-Hangyu/allclear)]

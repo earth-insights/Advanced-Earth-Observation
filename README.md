@@ -12,7 +12,7 @@ We prioritize research that directly advances remote sensing and Earth observati
 
 ## Research Atlas
 
-Explore the collection through 21 research themes, full-text search, year and code filters, and an optional reading list stored in your browser. Every paper has a permanent page, a sourced abstract or original research brief, English and Chinese reading guides, and a copyable BibTeX citation. Papers appear from oldest to newest by default.
+Explore the collection through 19 research themes, full-text search, year and code filters, and an optional reading list stored in your browser. Every paper has a permanent page, a sourced abstract or original research brief, English and Chinese reading guides, and a copyable BibTeX citation. Papers appear from oldest to newest by default.
 
 已有 alphaXiv 完整概述的论文保留其英文原文与对应中文版本，并注明转载来源。尚未匹配到 alphaXiv 的论文采用单独标注的独立导读；每篇均保留依据和论文入口。
 
@@ -21,7 +21,6 @@ The Markdown topic files remain the editorial source of truth. See [website main
 ## Topics
 
 - [Surveys and Perspectives](surveys.md)
-- [Benchmarks and Evaluation](benchmarks.md)
 - [Foundation Models and Pretraining](pretraining.md)
 - [Earth Observation Embeddings](embeddings.md)
 - [Agents](agent.md)
@@ -31,7 +30,6 @@ The Markdown topic files remain the editorial source of truth. See [website main
 - [Change Detection and Understanding](change_detection.md)
 - [Classification](classification.md)
 - [Cross-Modal Retrieval](retrieval.md)
-- [Large-Scale Datasets](large_dataset.md)
 - [Image Generation and World Models](image_generation.md)
 - [Image Restoration and Super-Resolution](low_level.md)
 - [3D Reconstruction and Perception](3D.md)
@@ -41,6 +39,8 @@ The Markdown topic files remain the editorial source of truth. See [website main
 - [Agriculture and Forestry](agriculture.md)
 - [Data Augmentation](data_augmentation.md)
 - [Earth System Modeling](earth_systems.md)
+
+Datasets and benchmarks are grouped under each relevant topic in a **Datasets & Benchmarks** subsection. [Dataset index](large_dataset.md) · [Evaluation index](benchmarks.md).
 
 ## Contributing
 

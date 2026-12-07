@@ -66,9 +66,6 @@
 
 - GeoPixel: Pixel Grounding Large Multimodal Model in Remote Sensing. ICML'2025. [[Paper](https://www.alphaxiv.org/abs/2501.13925) | [Code](https://github.com/mbzuai-oryx/GeoPixel)]
 
-## Multi-sensor
-
-- UAVScenes: A Multi-Modal Dataset for UAVs. ICCV'2025. [[Paper](https://www.alphaxiv.org/abs/2507.22412) | [Code](https://github.com/sijieaaa/UAVScenes)]
 
 ## Parameter-efficient Fine-tuning
 
@@ -127,3 +124,23 @@
 ## Weakly Supervised High-Resolution Mapping
 
 - Learning without Exact Guidance: Updating Large-scale High-resolution Land Cover Maps from Low-resolution Historical Labels. CVPR'2024. [[Paper](https://www.alphaxiv.org/abs/2403.02746) | [Code](https://github.com/LiZhuoHong/Paraformer)]
+
+## Datasets & Benchmarks
+
+### Vision-Language and Open-Vocabulary Data
+
+- SAMRS: Scaling-up Remote Sensing Segmentation Dataset with Segment Anything Model. arXiv'2023. [[Paper](https://www.alphaxiv.org/abs/2305.02034) | [Project](https://github.com/ViTAE-Transformer/SAMRS)]
+- OpenEarth-OVS44: A Multimodal Remote Sensing Dataset for Open-Vocabulary Segmentation. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2610.29642)]
+
+### Synthetic-to-Real Aerial Understanding
+
+- SkyScenes: A Synthetic Dataset for Aerial Scene Understanding. ECCV'2024. [[Paper](https://www.alphaxiv.org/abs/2312.06719)]
+
+### Open-Vocabulary Evaluation
+
+- OVEarth-Bench: Evaluating Category Breadth and Query Diversity for Open-Vocabulary Earth Observation. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2607.27278) | [Project](https://earth-insights.github.io/OVEarth-bench/)]
+- SciOVS: Benchmarking Open-Vocabulary Segmentation for Scientific Applications in Earth Observation. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2612.03538)]
+
+### Multi-sensor
+
+- UAVScenes: A Multi-Modal Dataset for UAVs. ICCV'2025. [[Paper](https://www.alphaxiv.org/abs/2507.22412) | [Code](https://github.com/sijieaaa/UAVScenes)]

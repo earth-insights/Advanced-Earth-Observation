@@ -26,6 +26,7 @@ sys.path.insert(0, str(ROOT / "scripts"))
 import build_site  # noqa: E402
 import sync_catalog  # noqa: E402
 import guide_content  # noqa: E402
+import sync_affiliations  # noqa: E402
 
 
 class ParsedHTML(HTMLParser):
@@ -89,6 +90,35 @@ def sample_paper(pid="arxiv-2401.00001"):
 
 
 class SafetyAndOrderingTests(unittest.TestCase):
+    def test_affiliations_are_escaped_and_linked_to_paper_source(self):
+        paper = sample_paper()
+        paper['affiliations'] = ['Research Institute <script id="attack">x</script> & University']
+        paper['affiliationSource'] = {'url': 'https://arxiv.org/html/2401.00001'}
+        page = build_site.paper_page(paper, {'sample': {'name': 'Sample'}})
+        parsed = ParsedHTML(page)
+        self.assertNotIn('attack', parsed.ids)
+        self.assertIn('affiliation-list', page)
+        self.assertIn('&amp; University', page)
+        self.assertIn(('a', 'href', 'https://arxiv.org/html/2401.00001'), parsed.references)
+
+    def test_affiliation_extraction_excludes_funders_contacts_and_author_names(self):
+        html = '''<h1 class="ltx_title_document">Paper<span class="ltx_note"><span class="ltx_note_content">A. Author is with the Example University (e-mail: a@example.org).</span></span></h1>
+        <div class="ltx_authors"><span class="ltx_role_affiliation">Another University<a href="https://project.org">Project</a> https://project.org</span>
+        <span class="ltx_role_affiliation">First Author, Second Author</span>
+        <span class="ltx_note_content">This work was funded by the Research Council.</span></div>'''
+        names, digest = sync_affiliations.extract_affiliations(html)
+        self.assertEqual(names, ['Another University', 'Example University'])
+        self.assertRegex(digest, r'^[0-9a-f]{64}$')
+
+    def test_numbered_institution_rows_are_separated_from_authors(self):
+        html = '<div class="ltx_authors"><span class="ltx_personname">First Author<sup>1</sup> Second Author<sup>2</sup><br/><sup>1</sup>Example University <sup>2</sup>Another Research Institute</span></div>'
+        names, _ = sync_affiliations.extract_affiliations(html, ['First Author','Second Author'])
+        self.assertEqual(names, ['Example University','Another Research Institute'])
+
+    def test_ieee_notes_separate_multiple_author_affiliation_statements(self):
+        html = '<div class="ltx_authors">Authors<span class="ltx_note_content">First Author is with the Example University; Second Author is with Another Research Institute, Third Author is with Third University.</span></div>'
+        names, _ = sync_affiliations.extract_affiliations(html)
+        self.assertEqual(names, ['Example University','Another Research Institute','Third University'])
     def test_abstract_display_unwraps_prose_formatting_and_keeps_source_safe(self):
         source = r"We introduce \textit{CityGPT} and \textbf{nested \emph{SWFT}}; $x_{t}$ <script>x</script>."
         display = build_site.abstract_text(source)
@@ -196,6 +226,19 @@ class StrictCatalogFixtureTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "Missing bilingual guide"):
             self.catalog()
 
+    def test_resource_subsection_retains_parent_and_topic(self):
+        (self.root / 'sample.md').write_text("## Datasets & Benchmarks\n### Navigation\n- A small remote sensing study. arXiv'24. [[Paper](https://arxiv.org/abs/2401.00001)]\n", encoding='utf-8')
+        catalog, errors = self.catalog()
+        self.assertEqual(errors, [])
+        membership = catalog['papers'][0]['memberships'][0]
+        self.assertEqual((membership['topic'],membership['section'],membership['subsection']), ('sample','Datasets & Benchmarks','Navigation'))
+
+    def test_affiliation_provenance_is_required(self):
+        path = self.root / 'data/paper-affiliations.json'
+        path.write_text(json.dumps({'papers': {self.pid: {'names':['Example University'], 'source':{}}}}), encoding='utf-8')
+        with self.assertRaisesRegex(ValueError, 'Missing affiliation provenance'):
+            self.catalog()
+
     def test_blank_translation_fails_closed(self):
         self.paper["guide"]["zh"]["method"] = "  "
         self.write_fixture()
@@ -287,7 +330,7 @@ class RepositoryAndStaticSiteTests(unittest.TestCase):
         topics = self.catalog["topics"]
         declared = {topic["id"] for topic in topics}
         self.assertEqual(len(topics), len(declared))
-        maintained = {path.stem for path in ROOT.glob("*.md") if path.name != "README.md"}
+        maintained = {path.stem for path in ROOT.glob("*.md") if path.name not in ("README.md", "benchmarks.md", "large_dataset.md")}
         self.assertEqual(declared, maintained)
         source_rows = []
         for topic in topics:
@@ -301,6 +344,18 @@ class RepositoryAndStaticSiteTests(unittest.TestCase):
         for paper in papers:
             self.assertEqual(set(paper["topics"]), {m["topic"] for m in paper["memberships"]})
             self.assertTrue(set(paper["topics"]) <= declared)
+
+    def test_resources_are_nested_and_affiliations_have_paper_sources(self):
+        topics = {t['id'] for t in self.catalog['topics']}
+        self.assertNotIn('benchmarks', topics)
+        self.assertNotIn('large_dataset', topics)
+        report = json.loads((ROOT / 'research/2026-12-taxonomy-migration.json').read_text(encoding='utf-8'))
+        resources = {p['id'] for p in self.catalog['papers'] if any(m['section'] == 'Datasets & Benchmarks' for m in p['memberships'])}
+        self.assertTrue(set(report['migratedPaperIds']) <= resources)
+        for paper in self.catalog['papers']:
+            if paper.get('affiliations'):
+                self.assertTrue(sync_catalog.public_url(paper['affiliationSource']['url']))
+                self.assertIn('affiliation-list', (self.output/'papers'/paper['id']/'index.html').read_text(encoding='utf-8'))
 
     def test_every_paper_has_sourced_metadata_and_complete_bilingual_guide(self):
         today = datetime.now(timezone.utc).date()

@@ -66,6 +66,8 @@ def make_catalog(allow_incomplete=False):
     metadata_doc = read_json(ROOT / "data/paper-metadata.json")
     metadata = metadata_doc["papers"]
     topics = read_json(ROOT / "data/topics.json")
+    affiliations_path = ROOT / "data/paper-affiliations.json"
+    affiliations = read_json(affiliations_path).get("papers", {}) if affiliations_path.exists() else {}
     by_arxiv = {p["arxiv"]: key for key, p in metadata.items() if p.get("arxiv")}
     by_title = {normalize(p["title"]): key for key, p in metadata.items()}
     by_url = {url: key for key, p in metadata.items() for url in p.get("identityUrls", [])}
@@ -73,10 +75,13 @@ def make_catalog(allow_incomplete=False):
     row_count = 0
     for topic in topics:
         filename = topic["id"] + ".md"
-        section, section_order = "General", 0
+        section, subsection, section_order = "General", "", 0
         for line_no, line in enumerate((ROOT / filename).read_text(encoding="utf-8").splitlines(), 1):
             if line.startswith("## "):
                 section, section_order = line[3:].strip(), section_order + 1
+                subsection = ""
+            elif line.startswith("### "):
+                subsection = line[4:].strip()
             if not line.startswith("- "):
                 continue
             links = [{"label": label, "url": url} for label, url in re.findall(r"\[([^\[\]]+)\]\((https?://[^\s)]+)\)", line)]
@@ -100,6 +105,8 @@ def make_catalog(allow_incomplete=False):
             year = year or meta.get("year") or (2000 + int(arxiv[:2]) if arxiv else None)
             membership = {"topic": topic["id"], "section": section, "sectionOrder": section_order,
                           "file": filename, "line": line_no, "year": year, "venue": venue["venue"].strip() if venue else ""}
+            if subsection:
+                membership["subsection"] = subsection
             if key not in papers:
                 paper = {k: v for k, v in meta.items() if k not in ("identityUrls", "verifiedAt")}
                 paper.update(id=key, title=title, year=year, venue=membership["venue"] or meta.get("venue") or "Research",
@@ -120,8 +127,24 @@ def make_catalog(allow_incomplete=False):
                 if link not in paper["links"]:
                     paper["links"].append(link)
     today = datetime.now(timezone.utc).date()
+    for pid in set(affiliations) - set(papers):
+        errors.append(f"Affiliations for unknown paper: {pid}")
     for paper in papers.values():
         pid = paper["id"]
+        if pid in affiliations:
+            row = affiliations[pid]
+            names, source = row.get("names", []), row.get("source", {})
+            if not isinstance(names, list) or not names or any(not isinstance(n, str) or not n.strip() for n in names) or len(names) != len(set(n.casefold() for n in names)):
+                errors.append(f"Invalid paper affiliations: {pid}")
+            if not source.get("name") or not public_url(source.get("url")) or not source.get("method"):
+                errors.append(f"Missing affiliation provenance: {pid}")
+            try:
+                if datetime.fromisoformat(source.get("checkedAt", "").replace("Z", "+00:00")).date() > today:
+                    errors.append(f"Future affiliation verification: {pid}")
+            except (TypeError, ValueError):
+                errors.append(f"Invalid affiliation verification date: {pid}")
+            paper["affiliations"] = names
+            paper["affiliationSource"] = source
         if not paper.get("year") or not paper.get("abstract") or not paper.get("metadataSource"):
             errors.append(f"Incomplete year/abstract/provenance: {pid}")
         if paper.get("published") and date.fromisoformat(paper["published"][:10]) > today:

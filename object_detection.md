@@ -6,7 +6,7 @@
 - Toward Open Vocabulary Aerial Object Detection with CLIP-Activated Student-Teacher Learning. ECCV'2024. [[Paper](https://link.springer.com/chapter/10.1007/978-3-031-73016-0_25) | [Code](https://github.com/VisionXLab/CastDet)]
 - OpenRSD: Towards Open-prompts for Object Detection in Remote Sensing Images. ICCV'2025. [[Paper](https://www.alphaxiv.org/abs/2503.06146) | [Code](https://github.com/floatingstarZ/OpenRSD)]
 - InstructSAM: A Training-Free Framework for Instruction-Oriented Remote Sensing Object Recognition. arXiv'2025. [[Paper](https://www.alphaxiv.org/abs/2505.15818) | [Code](https://github.com/VoyagerXvoyagerx/InstructSAM)]
-- Cross-Modal Enhancement and Benchmark for UAV-based Open-Vocabulary Object Detection. arXiv'2025. [[Paper](https://www.alphaxiv.org/abs/2509.06011)]
+
 - Cross-View Open-Vocabulary Object Detection in Aerial Imagery. arXiv'2025. [[Paper](https://www.alphaxiv.org/abs/2510.03858)]
 - Locate anything on earth: Advancing open-vocabulary object detection for remote sensing community. AAAI'2025. [[Paper](https://ojs.aaai.org/index.php/AAAI/article/view/32672) | [Code](https://github.com/jaychempan/LAE-DINO)]
 - LLaMA-Unidetector: A LLaMA-Based Universal Framework for Open-Vocabulary Object Detection in Remote Sensing Imagery. TGRS'2025. [[Paper](https://ieeexplore.ieee.org/abstract/document/10976651) | [Code](https://github.com/ChloeeGrace/LLaMA-Unidetector)]
@@ -33,11 +33,11 @@
 
 ## Language-Guided Grounding and Counting
 
-- AerialVG: A Challenging Benchmark for Aerial Visual Grounding by Exploring Positional Relations. ICCV'2025. [[Paper](https://www.alphaxiv.org/abs/2504.07836) | [Code](https://github.com/Ideal-ljl/AerialVG)]
+
 - Language-Guided Hybrid Representation Learning for Visual Grounding on Remote Sensing Images. IJCAI'2025. [[Paper](https://ijcai.org/proceedings/2025/174)]
 - RSGround-R1: Rethinking Remote Sensing Visual Grounding through Spatial Reasoning. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2601.21634)]
 - RS-OVC: Open-Vocabulary Counting for Remote-Sensing Data. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2604.08704)]
-- A Unified Framework and Dataset for Oriented Object Visual Grounding in Remote Sensing. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2609.28230) | [Project](https://github.com/wokaikaixinxin/ai4rs)]
+
 
 ## Task-Specific Detection Pretraining
 
@@ -51,9 +51,6 @@
 
 - MethaneMapper: Spectral Absorption Aware Hyperspectral Transformer for Methane Detection. CVPR'2023. [[Paper](https://www.alphaxiv.org/abs/2304.02767)]
 
-## Multiview and Semi-Supervised Aerial Detection
-
-- Multiview Aerial Visual RECognition (MAVREC): Can Multi-view Improve Aerial Visual Perception?. CVPR'2024. [[Paper](https://www.alphaxiv.org/abs/2312.04548)]
 
 ## Context-Aware Detection Backbones
 
@@ -71,3 +68,29 @@
 ## Continual and Domain-Incremental Detection
 
 - Dual Domain Control via Active Learning for Remote Sensing Domain Incremental Object Detection. ICCV'2025. [[Paper](https://openaccess.thecvf.com/content/ICCV2025/html/Sun_Dual_Domain_Control_via_Active_Learning_for_Remote_Sensing_Domain_ICCV_2025_paper.html)]
+
+## Datasets & Benchmarks
+
+### Multiview Aerial Perception
+
+- Multiview Aerial Visual RECognition (MAVREC): Can Multi-view Improve Aerial Visual Perception?. CVPR'2024. [[Paper](https://www.alphaxiv.org/abs/2312.04548)]
+
+### Robustness and Uncertainty
+
+- Benchmarking Object Detectors under Real-World Distribution Shifts in Satellite Imagery. CVPR'2025. [[Paper](https://www.alphaxiv.org/abs/2503.19202)]
+
+### Vision-Language and Open-Vocabulary Data
+
+- AerialVG: A Challenging Benchmark for Aerial Visual Grounding by Exploring Positional Relations. ICCV'2025. [[Paper](https://www.alphaxiv.org/abs/2504.07836) | [Code](https://github.com/Ideal-ljl/AerialVG)]
+
+### Open-Vocabulary Evaluation
+
+- OVEarth-Bench: Evaluating Category Breadth and Query Diversity for Open-Vocabulary Earth Observation. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2607.27278) | [Project](https://earth-insights.github.io/OVEarth-bench/)]
+
+### Open-Vocabulary
+
+- Cross-Modal Enhancement and Benchmark for UAV-based Open-Vocabulary Object Detection. arXiv'2025. [[Paper](https://www.alphaxiv.org/abs/2509.06011)]
+
+### Language-Guided Grounding and Counting
+
+- A Unified Framework and Dataset for Oriented Object Visual Grounding in Remote Sensing. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2609.28230) | [Project](https://github.com/wokaikaixinxin/ai4rs)]

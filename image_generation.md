@@ -7,10 +7,10 @@
 - CRS-Diff: Controllable Remote Sensing Image Generation with Diffusion Model. TGRS'2024. [[Paper](https://www.alphaxiv.org/abs/2403.11614) | [Code](https://github.com/Sonettoo/CRS-Diff)]
 - Metaearth: A generative foundation model for global-scale remote sensing image generation. TPAMI'2024. [[Paper](https://www.alphaxiv.org/abs/2405.13570)]
 - CC-Diff: enhancing contextual coherence in remote sensing image synthesis. arXiv'2024. [[Paper](https://www.alphaxiv.org/abs/2412.08464) | [Code](https://github.com/AZZMM/CC-Diff)]
-- A Multi-modal, Multi-GSD, Multi-scene Remote Sensing Dataset and Benchmark for Text-to-Image Generation. NeurIPS'2024. [[Paper](https://proceedings.neurips.cc/paper_files/paper/2024/hash/1697e3fb412da11dc9488249f9e7bbc9-Abstract-Datasets_and_Benchmarks_Track.html) | [Code](https://github.com/ljl5261/MMM-RS)]
+
 - Leveraging BEV Paradigm for Ground-to-Aerial Image Synthesis. ICCV'2025. [[Paper](https://www.alphaxiv.org/abs/2408.01812) | [Code](https://github.com/opendatalab/skydiffusion)]
 - AeroGen: Enhancing Remote Sensing Object Detection with Diffusion-Driven Data Generation. CVPR'2025. [[Paper](https://www.alphaxiv.org/abs/2411.15497) | [Code](https://github.com/Sonettoo/AeroGen)]
-- Text2Earth: Unlocking Text-driven Remote Sensing Image Generation with a Global-Scale Dataset and a Foundation Model. GRSM'2025. [[Paper](https://www.alphaxiv.org/abs/2501.00895) | [Code](https://github.com/chen-yang-liu/Text2Earth)]
+
 - EarthMapper: Visual Autoregressive Models for Controllable Bidirectional Satellite-Map Translation. arXiv'2025. [[Paper](https://www.alphaxiv.org/abs/2504.19432) | [Code](https://github.com/HIT-SIRS/EarthMapper)]
 - EarthSynth: Generating Informative Earth Observation with Diffusion Models. arXiv'2025. [[Paper](https://www.alphaxiv.org/abs/2505.12108) | [Code](https://github.com/jaychempan/EarthSynth/)]
 - Object Fidelity Diffusion for Remote Sensing Image Generation. arXiv'2025. [[Paper](https://www.alphaxiv.org/abs/2508.10801) | [Code](https://github.com/VisionXLab/OF-Diff)]
@@ -59,8 +59,24 @@
 - Controllable Satellite-to-Street-View Synthesis with Precise Pose Alignment and Zero-Shot Environmental Control. ICLR'2025. [[Paper](https://www.alphaxiv.org/abs/2502.03498)]
 - EcoMapper: Generative Modeling for Climate-Aware Satellite Imagery. ICML'2025. [[Paper](https://proceedings.mlr.press/v267/goktepe25a.html)] [[Code](https://github.com/maltevb/ecomapper)]
 - SatDreamer360: Multiview-Consistent Generation of Ground-Level Scenes from Satellite Imagery. ICLR'2026. [[Paper](https://www.alphaxiv.org/abs/2506.00600)]
-- GeoDiv: Framework For Measuring Geographical Diversity In Text-To-Image Models. ICLR'2026. [[Paper](https://www.alphaxiv.org/abs/2602.22120) | [Project](https://abhipsabasu.github.io/geodiv) | [Code](https://github.com/moha23/geodiv)]
+
 
 ## Climate Impact Visualization
 
 - ClimateGAN: Raising Climate Change Awareness by Generating Images of Floods. ICLR'2022. [[Paper](https://www.alphaxiv.org/abs/2110.02871)]
+
+## Datasets & Benchmarks
+
+### Geographic Knowledge and Bias Evaluation
+
+- Inspecting the Geographical Representativeness of Images from Text-to-Image Models. ICCV'2023. [[Paper](https://www.alphaxiv.org/abs/2305.11080)]
+- DIG In: Evaluating Disparities in Image Generations with Indicators for Geographic Diversity. ICLR'2024. [[Paper](https://www.alphaxiv.org/abs/2308.06198) | [Code](https://github.com/facebookresearch/DIG-In)]
+
+### Geographic Generalization and Representation
+
+- GeoDiv: Framework For Measuring Geographical Diversity In Text-To-Image Models. ICLR'2026. [[Paper](https://www.alphaxiv.org/abs/2602.22120) | [Project](https://abhipsabasu.github.io/geodiv) | [Code](https://github.com/moha23/geodiv)]
+
+### Optical Image Generation
+
+- A Multi-modal, Multi-GSD, Multi-scene Remote Sensing Dataset and Benchmark for Text-to-Image Generation. NeurIPS'2024. [[Paper](https://proceedings.neurips.cc/paper_files/paper/2024/hash/1697e3fb412da11dc9488249f9e7bbc9-Abstract-Datasets_and_Benchmarks_Track.html) | [Code](https://github.com/ljl5261/MMM-RS)]
+- Text2Earth: Unlocking Text-driven Remote Sensing Image Generation with a Global-Scale Dataset and a Foundation Model. GRSM'2025. [[Paper](https://www.alphaxiv.org/abs/2501.00895) | [Code](https://github.com/chen-yang-liu/Text2Earth)]
