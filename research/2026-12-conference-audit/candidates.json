@@ -16240,7 +16240,7 @@
       "url": "https://openaccess.thecvf.com/content/ICCV2025/html/Wang_TopicGeo_An_Efficient_Unified_Framework_for_Geolocation_ICCV_2025_paper.html",
       "venue": "ICCV",
       "year": 2025,
-      "status": "needs-abstract-review",
+      "status": "published",
       "existingPaperId": null,
       "discoveredAt": "2026-12-06T15:35:57+00:00",
       "discoveries": [
@@ -16256,7 +16256,25 @@
       "keywordGroups": [
         "geographic-reasoning"
       ],
-      "possibleExistingMatches": []
+      "possibleExistingMatches": [],
+      "paperId": "paper-47d8858d944483",
+      "review": {
+        "checkedAt": "2026-12-07T03:58:57+00:00",
+        "decision": "include",
+        "reason": "Distills category and attribute prompts into cacheable topic features and unifies asymmetric remote-image retrieval with geometry-verified fine matching.",
+        "sources": [
+          "https://openaccess.thecvf.com/content/ICCV2025/html/Wang_TopicGeo_An_Efficient_Unified_Framework_for_Geolocation_ICCV_2025_paper.html",
+          "https://openaccess.thecvf.com/content/ICCV2025/papers/Wang_TopicGeo_An_Efficient_Unified_Framework_for_Geolocation_ICCV_2025_paper.pdf"
+        ],
+        "basis": "Primary main-paper methods, experimental setup, actual tables and method figure reviewed; actual selected bibliography references recorded. Full independently attributed EN/ZH guide.",
+        "memberships": [
+          {
+            "file": "geo-localization.md",
+            "section": "Geometry-Guided and Weakly Supervised Localization"
+          }
+        ],
+        "paperSha256": "c7a350e87d10dc3301fffde8be65b71ff54e264669f98fa7a960205b4be09f60"
+      }
     },
     "candidate-27632d4706e1bab9": {
       "title": "Active Learning Meets Foundation Models: Fast Remote Sensing Data Annotation for Object Detection",
@@ -43648,7 +43666,7 @@
       "track": "Proceedings; individual track requires review",
       "venue": "IJCAI",
       "year": 2025,
-      "status": "needs-abstract-review",
+      "status": "published",
       "existingPaperId": null,
       "discoveredAt": "2026-12-06T15:59:26+00:00",
       "discoveries": [
@@ -43664,7 +43682,30 @@
       "keywordGroups": [
         "earth-observation"
       ],
-      "possibleExistingMatches": []
+      "possibleExistingMatches": [],
+      "paperId": "paper-038b4a958ac741",
+      "review": {
+        "checkedAt": "2026-12-07T03:58:57+00:00",
+        "decision": "include",
+        "reason": "Builds a remote-sensing composed-retrieval benchmark with grounded query generation, and sequentially trains self-masking text projections and image filtering without paired triplet supervision.",
+        "sources": [
+          "https://ijcai.org/proceedings/2025/171",
+          "https://ijcai.org/proceedings/2025/0171.pdf"
+        ],
+        "basis": "Primary main-paper methods, experimental setup, actual tables and method figure reviewed; actual selected bibliography references recorded. Full independently attributed EN/ZH guide.",
+        "memberships": [
+          {
+            "file": "retrieval.md",
+            "section": "Composed and Temporal Retrieval"
+          },
+          {
+            "file": "large_dataset.md",
+            "section": "Vision-Language and Open-Vocabulary Data"
+          }
+        ],
+        "primaryHtmlSha256": "fbab82eb1b94c11f7eba1c194d8d8bf374b362cad0ccbbf8bc48c539548a6224",
+        "referenceJsonSha256": "72c586482c918f2c8e3ed14d31ce832d90a606b585b54039c508a302db0fd59e"
+      }
     },
     "candidate-ac93c31d0696da37": {
       "title": "Language-Guided Hybrid Representation Learning for Visual Grounding on Remote Sensing Images",
@@ -91689,6 +91730,26 @@
           "checkedAt": "2026-12-07T02:57:57+00:00",
           "edge": "pair-5ec48894cf5430d439a6dc82",
           "basis": "Actual bibliography entry; not a related recommendation."
+        },
+        {
+          "source": "Official main-paper bibliography",
+          "seed": "candidate-47d8858d9444836b",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://openaccess.thecvf.com/content/ICCV2025/papers/Wang_TopicGeo_An_Efficient_Unified_Framework_for_Geolocation_ICCV_2025_paper.pdf#page=10",
+          "referenceNumber": 25,
+          "edge": "pair-9364bff4bc4afcf5d440a96f",
+          "checkedAt": "2026-12-07T03:58:57+00:00"
+        },
+        {
+          "source": "Official main-paper bibliography",
+          "seed": "candidate-038b4a958ac7419e",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://ijcai.org/proceedings/2025/171.json",
+          "referenceNumber": 16,
+          "edge": "pair-98cf40e2ac4fb94b736f4cba",
+          "checkedAt": "2026-12-07T03:58:57+00:00"
         }
       ],
       "keywordGroups": [
@@ -128085,5 +128146,5 @@
       "discoveredAt": "2026-12-07T03:53:27+00:00"
     }
   },
-  "updatedAt": "2026-12-07T03:53:27+00:00"
+  "updatedAt": "2026-12-07T03:58:57+00:00"
 }

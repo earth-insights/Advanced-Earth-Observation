@@ -24,6 +24,7 @@
 - AerialVG: A Challenging Benchmark for Aerial Visual Grounding by Exploring Positional Relations. ICCV'2025. [[Paper](https://www.alphaxiv.org/abs/2504.07836) | [Code](https://github.com/Ideal-ljl/AerialVG)]
 - HyperCap: Hyperspectral Land Cover Captioning Dataset for Vision Language Models. arXiv'2025. [[Paper](https://www.alphaxiv.org/abs/2505.12217) | [Project](https://github.com/arya-domain/HyperCap)]
 - DisasterM3: A Remote Sensing Vision-Language Dataset for Disaster Damage Assessment and Response. arXiv'2025. [[Paper](https://www.alphaxiv.org/abs/2505.21089) | [Project](https://github.com/Junjue-Wang/DisasterM3)]
+- PatternCIR Benchmark and TisCIR: Advancing Zero-Shot Composed Image Retrieval in Remote Sensing. IJCAI'2025. [[Paper](https://ijcai.org/proceedings/2025/171)]
 - OpenEarth-OVS44: A Multimodal Remote Sensing Dataset for Open-Vocabulary Segmentation. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2610.29642)]
 
 ## Geolocation and Cross-View Data

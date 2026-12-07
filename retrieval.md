@@ -15,6 +15,7 @@
 
 - Composed Image Retrieval for Remote Sensing. arXiv'2024. [[Paper](https://www.alphaxiv.org/abs/2405.15587) | [Project](https://github.com/billpsomas/rscir)]
 - Self-Supervised Cross-Modal Text-Image Time Series Retrieval in Remote Sensing. arXiv'2025. [[Paper](https://www.alphaxiv.org/abs/2501.19043)]
+- PatternCIR Benchmark and TisCIR: Advancing Zero-Shot Composed Image Retrieval in Remote Sensing. IJCAI'2025. [[Paper](https://ijcai.org/proceedings/2025/171)]
 
 ## Predictive and Foundation Model Retrieval
 

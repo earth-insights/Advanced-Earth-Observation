@@ -1,0 +1,90 @@
+{
+  "checkedAt": "2026-12-07T03:58:57+00:00",
+  "papers": [
+    {
+      "candidate": "candidate-47d8858d9444836b",
+      "paperId": "paper-47d8858d944483",
+      "checkedAt": "2026-12-07T03:58:57+00:00",
+      "decision": "include",
+      "reason": "Distills category and attribute prompts into cacheable topic features and unifies asymmetric remote-image retrieval with geometry-verified fine matching.",
+      "sources": [
+        "https://openaccess.thecvf.com/content/ICCV2025/html/Wang_TopicGeo_An_Efficient_Unified_Framework_for_Geolocation_ICCV_2025_paper.html",
+        "https://openaccess.thecvf.com/content/ICCV2025/papers/Wang_TopicGeo_An_Efficient_Unified_Framework_for_Geolocation_ICCV_2025_paper.pdf"
+      ],
+      "basis": "Primary main-paper methods, experimental setup, actual tables and method figure reviewed; actual selected bibliography references recorded. Full independently attributed EN/ZH guide.",
+      "memberships": [
+        {
+          "file": "geo-localization.md",
+          "section": "Geometry-Guided and Weakly Supervised Localization"
+        }
+      ],
+      "paperSha256": "c7a350e87d10dc3301fffde8be65b71ff54e264669f98fa7a960205b4be09f60"
+    },
+    {
+      "candidate": "candidate-038b4a958ac7419e",
+      "paperId": "paper-038b4a958ac741",
+      "checkedAt": "2026-12-07T03:58:57+00:00",
+      "decision": "include",
+      "reason": "Builds a remote-sensing composed-retrieval benchmark with grounded query generation, and sequentially trains self-masking text projections and image filtering without paired triplet supervision.",
+      "sources": [
+        "https://ijcai.org/proceedings/2025/171",
+        "https://ijcai.org/proceedings/2025/0171.pdf"
+      ],
+      "basis": "Primary main-paper methods, experimental setup, actual tables and method figure reviewed; actual selected bibliography references recorded. Full independently attributed EN/ZH guide.",
+      "memberships": [
+        {
+          "file": "retrieval.md",
+          "section": "Composed and Temporal Retrieval"
+        },
+        {
+          "file": "large_dataset.md",
+          "section": "Vision-Language and Open-Vocabulary Data"
+        }
+      ],
+      "primaryHtmlSha256": "fbab82eb1b94c11f7eba1c194d8d8bf374b362cad0ccbbf8bc48c539548a6224",
+      "referenceJsonSha256": "72c586482c918f2c8e3ed14d31ce832d90a606b585b54039c508a302db0fd59e",
+      "paperSha256": "e806863d989035ecebdb55c24baabd6a2c7e1760a1a428329c17a1462440d381"
+    }
+  ],
+  "addedPaperIds": [
+    "paper-47d8858d944483",
+    "paper-038b4a958ac741"
+  ],
+  "metadataUpgradedIds": [],
+  "deduplication": {
+    "candidate-47d8858d9444836b": {
+      "paperId": "paper-47d8858d944483",
+      "normalizedTitle": "topicgeoanefficientunifiedframeworkforgeolocation",
+      "doi": "",
+      "existingMatches": []
+    },
+    "candidate-038b4a958ac7419e": {
+      "paperId": "paper-038b4a958ac741",
+      "normalizedTitle": "patterncirbenchmarkandtisciradvancingzeroshotcomposedimageretrievalinremotesensing",
+      "doi": "10.24963/ijcai.2025/171",
+      "existingMatches": []
+    }
+  },
+  "preservedExistingGuides": 819,
+  "independentMainPapers": 2,
+  "temporaryFulltextCleanup": "pending public validation",
+  "explicitBibliographyEdges": 13,
+  "validation": {
+    "checkedAt": "2026-12-07T04:03:20+00:00",
+    "unitTests": {
+      "passed": 54,
+      "failed": 0
+    },
+    "strictBuild": {
+      "papers": 821,
+      "memberships": 934,
+      "topics": 21,
+      "warnings": 0
+    },
+    "preservedCatalogRecords": 819,
+    "oldMetadataExact": true,
+    "oldTrackedGuideDiffs": 0,
+    "citationGraphOldRecordsPreserved": true,
+    "browserQa": "pending deployed bilingual body and image verification"
+  }
+}

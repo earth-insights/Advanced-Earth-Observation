@@ -28137,6 +28137,75 @@
           "source": "https://arxiv.org/html/2602.22120v1"
         }
       ]
+    },
+    "paper-47d8858d944483": {
+      "title": "TopicGeo: An Efficient Unified Framework for Geolocation",
+      "year": 2025,
+      "venue": "ICCV",
+      "conferenceName": "ICCV",
+      "publicationType": "conference-paper",
+      "officialStatus": "Published official main-conference paper",
+      "authors": [
+        "Xin Wang",
+        "Xinlin Wang",
+        "Shuiping Gou"
+      ],
+      "published": "",
+      "publicationDate": "2025",
+      "doi": "",
+      "abstract": "Vision-based geolocation techniques that establish spatial correspondences between smaller query images and larger georeferenced images have gained significant attention. Existing approaches typically employ a separate \"retrieve-then-match\" paradigm, whereas such paradigms suffer from computational inefficiency or precision limitations. To this end, we propose TopicGeo, a unified framework for direct and precise query-to-reference image matching via three key innovations. The textual object semantics, called topics, distilled from CLIP prompt learning are embedded into the geolocation framework to eliminate intra-class and inter-class distribution discrepancies while also enhancing processing efficiency. Center-based adaptive label assignment and outlier rejection mechanisms as a joint retrieval-matching optimization strategy ensure task-coherent feature learning and precise spatial correspondences. A multi-level fine matching pipeline is introduced to refine matching from quality and quantity. Evaluations on large-scale synthetic and real-world datasets illustrate that TopicGeo achieves state-of-the-art performance in retrieval recall and matching accuracy while maintaining a balance in computational efficiency.",
+      "abstractSource": "ICCV official proceedings abstract",
+      "metadataSource": "https://openaccess.thecvf.com/content/ICCV2025/html/Wang_TopicGeo_An_Efficient_Unified_Framework_for_Geolocation_ICCV_2025_paper.html",
+      "venueSource": "https://openaccess.thecvf.com/content/ICCV2025/html/Wang_TopicGeo_An_Efficient_Unified_Framework_for_Geolocation_ICCV_2025_paper.html",
+      "authorSource": "https://openaccess.thecvf.com/content/ICCV2025/html/Wang_TopicGeo_An_Efficient_Unified_Framework_for_Geolocation_ICCV_2025_paper.html",
+      "guideSource": "https://openaccess.thecvf.com/content/ICCV2025/html/Wang_TopicGeo_An_Efficient_Unified_Framework_for_Geolocation_ICCV_2025_paper.html",
+      "identityUrls": [
+        "https://openaccess.thecvf.com/content/ICCV2025/html/Wang_TopicGeo_An_Efficient_Unified_Framework_for_Geolocation_ICCV_2025_paper.html"
+      ],
+      "verifiedAt": "2026-12-07",
+      "pages": "8241-8251"
+    },
+    "paper-038b4a958ac741": {
+      "title": "PatternCIR Benchmark and TisCIR: Advancing Zero-Shot Composed Image Retrieval in Remote Sensing",
+      "year": 2025,
+      "venue": "IJCAI",
+      "conferenceName": "IJCAI",
+      "publicationType": "conference-paper",
+      "officialStatus": "Published official main-conference paper",
+      "authors": [
+        "Zhechun Liang",
+        "Tao Huang",
+        "Fangfang Wu",
+        "Shiwen Xue",
+        "Zhenyu Wang",
+        "Weisheng Dong",
+        "Xin Li",
+        "Guangming Shi"
+      ],
+      "published": "",
+      "publicationDate": "2025-08",
+      "doi": "10.24963/ijcai.2025/171",
+      "abstract": "Remote sensing composed image retrieval (RSCIR) is a new vision-language task that takes a composed query of an image and text, aiming to search for a target remote sensing image satisfying two conditions from intricate remote sensing imagery. However, the existing attribute-based benchmark Patterncom in RSCIR has significant flaws, including the lack of query text sentences and paired triplets, thus making it unable to evaluate the latest methods. To address this, we propose the Zero-Shot Query Text Generator (ZS-QTG) that can generate full query text sentences based on attributes, and then, by capitalizing on ZS-QTG, we develop the PatternCIR benchmark. PatternCIR rectifies Patterncom’s deficiencies and enables the evaluation of existing methods. Additionally, we explore zero-shot composed image retrieval methods that do not rely on massive pre-collected triplets for training. Existing methods use only the text during retrieval, performing poorly in RSCIR. To improve this, we propose Text-image Sequential Training of Composed Image Retrieval (TisCIR). TisCIR undergoes sequential training of multiple self-masking projection and fine-grained image attention modules, which endows it with the capacity to filter out conflicting information between the image and text, enhancing the retrieval by utilizing both modalities in harmony. TisCIR outperforms existing methods by 12.40% to 62.03% on PatternCIR, achieving state-of-the-art performance in RSCIR. The data and code are available here.",
+      "abstractSource": "IJCAI official proceedings abstract",
+      "metadataSource": "https://ijcai.org/proceedings/2025/171",
+      "venueSource": "https://ijcai.org/proceedings/2025/171",
+      "authorSource": "https://ijcai.org/proceedings/2025/171",
+      "guideSource": "https://ijcai.org/proceedings/2025/171",
+      "identityUrls": [
+        "https://ijcai.org/proceedings/2025/171"
+      ],
+      "verifiedAt": "2026-12-07",
+      "pages": "1530-1538",
+      "conferenceTrack": "Main Track",
+      "abstractNormalization": {
+        "source": "https://ijcai.org/proceedings/2025/171.json",
+        "rawSha256": "6ab05a48b56cff4daa38115e5c6553e3f8d5a5601d01f9f4f0acf067defaa33f",
+        "transformations": [
+          "Removed OCR control character U+0002 joining split words.",
+          "Collapsed line-break whitespace."
+        ],
+        "normalizedSha256": "33b45b62616b116ed79be77ff145bce7339f3eae20654951f548c2d190ed8278"
+      }
     }
   }
 }
