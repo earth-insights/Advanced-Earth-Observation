@@ -52,6 +52,7 @@
 
 ## Geographic Generative Models
 
+- GlobalMapper: Arbitrary-Shaped Urban Layout Generation. ICCV'2023. [[Paper](https://www.alphaxiv.org/abs/2307.09693)]
 - SatSynth: Augmenting Image-Mask Pairs through Diffusion Models for Aerial Semantic Segmentation. CVPR'2024. [[Paper](https://www.alphaxiv.org/abs/2403.16605)]
 - Geospecific View Generation - Geometry-Context Aware High-resolution Ground View Inference from Satellite Views. ECCV'2024. [[Paper](https://www.alphaxiv.org/abs/2407.08061)]
 - Around the World in 80 Timesteps: A Generative Approach to Global Visual Geolocation. CVPR'2025. [[Paper](https://www.alphaxiv.org/abs/2412.06781)]

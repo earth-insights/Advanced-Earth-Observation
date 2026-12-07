@@ -76,3 +76,7 @@ See also [agent evaluation](benchmarks.md#open-vocabulary-and-agent-evaluation).
 - CityNavAgent: Aerial Vision-and-Language Navigation with Hierarchical Semantic Planning and Global Memory. ACL'2025. [[Paper](https://www.alphaxiv.org/abs/2505.05622)]
 - NeSy-Route: A Neural-Symbolic Benchmark for Constrained Route Planning in Remote Sensing. ECCV'2026. [[Paper](https://www.alphaxiv.org/abs/2603.16307)]
 - SatNav: A Scalable Benchmark for Long-Horizon UAV Vision-Language Navigation from Satellite Imagery. NeurIPS'2026. [[Paper](https://www.alphaxiv.org/abs/2609.31507)]
+
+## Urban Simulation and Mobility
+
+- Large Language Models as Urban Residents: An LLM Agent Framework for Personal Mobility Generation. NeurIPS'2024. [[Paper](https://www.alphaxiv.org/abs/2402.14744) | [Code](https://github.com/Wangjw6/LLMob/)]

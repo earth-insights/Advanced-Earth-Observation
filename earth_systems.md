@@ -87,11 +87,13 @@
 
 ## Weather Forecast Quality and Interpretation
 
+- WXImpactBench: A Disruptive Weather Impact Understanding Benchmark for Evaluating Large Language Models. ACL Findings'2025. [[Paper](https://www.alphaxiv.org/abs/2505.20249) | [Code](https://github.com/Michaelyya/WXImpactBench)]
 - RadarQA: Multi-modal Quality Analysis of Weather Radar Forecasts. NeurIPS'2025. [[Paper](https://www.alphaxiv.org/abs/2508.12291)]
 
 ## Federated and Parameter-Efficient Weather Adaptation
 
 - Federated Prompt Learning for Weather Foundation Models on Devices. IJCAI'2024. [[Paper](https://www.alphaxiv.org/abs/2305.14244) | [Code](https://github.com/shengchaochen82/FedPoD)]
+- VA-MoE: Variables-Adaptive Mixture of Experts for Incremental Weather Forecasting. ICCV'2025. [[Paper](https://www.alphaxiv.org/abs/2412.02503) | [Code](https://github.com/chenhao-zju/VAMoE)]
 
 ## Metadata-Conditioned Environmental Modeling
 

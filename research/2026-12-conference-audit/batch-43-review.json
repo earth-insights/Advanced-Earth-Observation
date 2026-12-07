@@ -1,0 +1,179 @@
+{
+  "checkedAt": "2026-12-07T04:35:23+00:00",
+  "papers": [
+    {
+      "candidate": "candidate-da419940810144b7",
+      "paperId": "arxiv-2505.20249",
+      "checkedAt": "2026-12-07T04:35:23+00:00",
+      "decision": "include",
+      "reason": "Builds a geographically situated historical-and-modern newspaper benchmark for disruptive weather impact understanding, testing multi-label impact classification and ranking-based questions rather than treating forecasting accuracy as societal understanding.",
+      "sources": [
+        "https://aclanthology.org/2025.findings-acl.207/",
+        "https://arxiv.org/abs/2505.20249"
+      ],
+      "basis": "Official conference or preprint identity, source-specific author correspondence and dates; verified arXiv identity and non-withdrawal; substantive method or evaluation contribution; full alphaXiv EN/ZH bodies. Parsed bibliography coverage is separately reported, not presumed complete.",
+      "memberships": [
+        {
+          "file": "earth_systems.md",
+          "section": "Weather Forecast Quality and Interpretation"
+        },
+        {
+          "file": "benchmarks.md",
+          "section": "Expert Meteorological Reasoning"
+        }
+      ]
+    },
+    {
+      "candidate": "candidate-686b50a99df023de",
+      "paperId": "arxiv-2402.14744",
+      "checkedAt": "2026-12-07T04:35:23+00:00",
+      "decision": "include",
+      "reason": "Uses semantic activity motivations, memory and self-consistent reasoning to generate personal urban mobility, evaluating normal and abnormal behavior and the relation between historical data and population-level trajectory statistics.",
+      "sources": [
+        "https://proceedings.neurips.cc/paper_files/paper/2024/hash/e142fd2b70f10db2543c64bca1417de8-Abstract-Conference.html",
+        "https://arxiv.org/abs/2402.14744"
+      ],
+      "basis": "Official conference or preprint identity, source-specific author correspondence and dates; verified arXiv identity and non-withdrawal; substantive method or evaluation contribution; full alphaXiv EN/ZH bodies. Parsed bibliography coverage is separately reported, not presumed complete.",
+      "memberships": [
+        {
+          "file": "agent.md",
+          "section": "Urban Simulation and Mobility"
+        }
+      ]
+    },
+    {
+      "candidate": "candidate-0be41cbd6d500027",
+      "paperId": "arxiv-2307.09693",
+      "checkedAt": "2026-12-07T04:35:23+00:00",
+      "decision": "include",
+      "reason": "Canonicalizes irregular city blocks through medial-axis geometry and learns graph-attention-based structured building-layout generation, handling arbitrary block shapes and controllable priors across multiple cities.",
+      "sources": [
+        "https://openaccess.thecvf.com/content/ICCV2023/html/He_GlobalMapper_Arbitrary-Shaped_Urban_Layout_Generation_ICCV_2023_paper.html",
+        "https://arxiv.org/abs/2307.09693"
+      ],
+      "basis": "Official conference or preprint identity, source-specific author correspondence and dates; verified arXiv identity and non-withdrawal; substantive method or evaluation contribution; full alphaXiv EN/ZH bodies. Parsed bibliography coverage is separately reported, not presumed complete.",
+      "memberships": [
+        {
+          "file": "image_generation.md",
+          "section": "Geographic Generative Models"
+        }
+      ]
+    },
+    {
+      "candidate": "candidate-0126f2e756c77a4b",
+      "paperId": "arxiv-2412.02503",
+      "checkedAt": "2026-12-07T04:35:23+00:00",
+      "decision": "include",
+      "reason": "Introduces channel-adaptive and shared experts for adding forecast variables incrementally while retaining prior weather knowledge; the efficiency comparison concerns incremental-variable training, not a universal claim of best performance on all weather variables.",
+      "sources": [
+        "https://openaccess.thecvf.com/content/ICCV2025/html/Chen_VA-MoE_Variables-Adaptive_Mixture_of_Experts_for_Incremental_Weather_Forecasting_ICCV_2025_paper.html",
+        "https://arxiv.org/abs/2412.02503"
+      ],
+      "basis": "Official conference or preprint identity, source-specific author correspondence and dates; verified arXiv identity and non-withdrawal; substantive method or evaluation contribution; full alphaXiv EN/ZH bodies. Parsed bibliography coverage is separately reported, not presumed complete.",
+      "memberships": [
+        {
+          "file": "earth_systems.md",
+          "section": "Federated and Parameter-Efficient Weather Adaptation"
+        }
+      ]
+    },
+    {
+      "candidate": "candidate-55054e47f132da24",
+      "paperId": "arxiv-2307.11914",
+      "checkedAt": "2026-12-07T04:35:23+00:00",
+      "decision": "include",
+      "reason": "Creates an aerial-LiDAR urban building benchmark with point clouds, meshes and wireframes, enabling supervised and self-supervised roof-structure learning and evaluating structured geometry beyond unstructured object classification.",
+      "sources": [
+        "https://openaccess.thecvf.com/content/ICCV2023/html/Wang_Building3D_A_Urban-Scale_Dataset_and_Benchmarks_for_Learning_Roof_Structures_ICCV_2023_paper.html",
+        "https://arxiv.org/abs/2307.11914"
+      ],
+      "basis": "Official conference or preprint identity, source-specific author correspondence and dates; verified arXiv identity and non-withdrawal; substantive method or evaluation contribution; full alphaXiv EN/ZH bodies. Parsed bibliography coverage is separately reported, not presumed complete.",
+      "memberships": [
+        {
+          "file": "3D.md",
+          "section": "Aerial 3D Scene Parsing"
+        },
+        {
+          "file": "large_dataset.md",
+          "section": "Multiview Aerial Perception"
+        }
+      ]
+    }
+  ],
+  "addedPaperIds": [
+    "arxiv-2505.20249",
+    "arxiv-2402.14744",
+    "arxiv-2307.09693",
+    "arxiv-2412.02503",
+    "arxiv-2307.11914"
+  ],
+  "metadataUpgradedIds": [],
+  "deduplication": {
+    "candidate-da419940810144b7": {
+      "paperId": "arxiv-2505.20249",
+      "normalizedTitles": [
+        "wximpactbenchadisruptiveweatherimpactunderstandingbenchmarkforevaluatinglargelanguagemodels"
+      ],
+      "doi": "10.18653/v1/2025.findings-acl.207",
+      "existingMatches": []
+    },
+    "candidate-686b50a99df023de": {
+      "paperId": "arxiv-2402.14744",
+      "normalizedTitles": [
+        "largelanguagemodelsasurbanresidentsanllmagentframeworkforpersonalmobilitygeneration"
+      ],
+      "doi": "10.52202/079017-3957",
+      "existingMatches": []
+    },
+    "candidate-0be41cbd6d500027": {
+      "paperId": "arxiv-2307.09693",
+      "normalizedTitles": [
+        "globalmapperarbitraryshapedurbanlayoutgeneration"
+      ],
+      "doi": "",
+      "existingMatches": []
+    },
+    "candidate-0126f2e756c77a4b": {
+      "paperId": "arxiv-2412.02503",
+      "normalizedTitles": [
+        "vamoevariablesadaptivemixtureofexpertsforincrementalweatherforecasting"
+      ],
+      "doi": "",
+      "existingMatches": []
+    },
+    "candidate-55054e47f132da24": {
+      "paperId": "arxiv-2307.11914",
+      "normalizedTitles": [
+        "building3danurbanscaledatasetandbenchmarksforlearningroofstructuresfrompointclouds",
+        "building3daurbanscaledatasetandbenchmarksforlearningroofstructuresfrompointclouds"
+      ],
+      "doi": "",
+      "existingMatches": []
+    }
+  },
+  "preservedExistingGuides": 825,
+  "cacheCleanup": {
+    "files": 10,
+    "bytes": 107524
+  },
+  "downloadedPdfs": 0,
+  "bibliographyAudit": "forty-third-primary-reference-review.json",
+  "validation": {
+    "checkedAt": "2026-12-07T04:37:16+00:00",
+    "unitTests": {
+      "passed": 54,
+      "failed": 0
+    },
+    "strictBuild": {
+      "papers": 830,
+      "memberships": 946,
+      "topics": 21,
+      "warnings": 0
+    },
+    "preservedCatalogRecords": 825,
+    "oldMetadataExact": true,
+    "oldTrackedGuideDiffs": 0,
+    "citationGraphOldRecordsPreserved": true,
+    "browserQa": "pending deployed bilingual body and image verification"
+  }
+}

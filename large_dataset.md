@@ -40,6 +40,7 @@
 
 ## Multiview Aerial Perception
 
+- Building3D: A Urban-Scale Dataset and Benchmarks for Learning Roof Structures from Point Clouds. ICCV'2023. [[Paper](https://www.alphaxiv.org/abs/2307.11914)]
 - Multiview Aerial Visual RECognition (MAVREC): Can Multi-view Improve Aerial Visual Perception?. CVPR'2024. [[Paper](https://www.alphaxiv.org/abs/2312.04548)]
 
 ## Synthetic-to-Real Aerial Understanding
