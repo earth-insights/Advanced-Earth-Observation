@@ -10,6 +10,7 @@
 - Can SAM recognize crops? Quantifying the zero-shot performance of a semantic segmentation foundation model on generating crop-type maps using satellite imagery for precision agriculture. arXiv'2023. [[Paper](https://www.alphaxiv.org/abs/2311.15138)]
 - Depth Any Canopy: Leveraging Depth Foundation Models for Canopy Height Estimation. arXiv'2024. [[Paper](https://www.alphaxiv.org/abs/2408.04523) | [Project](https://github.com/DarthReca/depth-any-canopy)]
 - AgriFM: A Multi-source Temporal Remote Sensing Foundation Model for Agriculture Mapping. arXiv'2025. [[Paper](https://www.alphaxiv.org/abs/2505.21357) | [Project](https://github.com/flyakon/AgriFM)]
+- Benchmarking Geospatial Foundation Models for Agriculture Applications. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2606.29664)]
 - Multi-Modal, Multi-Temporal Geospatial Foundation Models Improve Global Above-Ground Biomass Estimation. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2608.04792)]
 
 ## Vegetation Dynamics Forecasting

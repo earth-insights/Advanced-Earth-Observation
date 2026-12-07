@@ -19,6 +19,7 @@ Related model-specific evaluations are also listed under [vision-language models
 - How Much of a Model Do We Need? Redundancy and Slimmability in Remote Sensing Foundation Models. NeurIPS'2026. [[Paper](https://www.alphaxiv.org/abs/2601.22841)]
 - Cryo-Bench: Benchmarking Foundation Models for Cryosphere Mapping. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2603.01576)]
 - Pretrain Where? Investigating How Pretraining Data Diversity Impacts Geospatial Foundation Model Performance. CVPRW'2026. [[Paper](https://www.alphaxiv.org/abs/2604.21104) | [Project](https://github.com/kerner-lab/pretrain-where)]
+- Benchmarking Geospatial Foundation Models for Agriculture Applications. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2606.29664)]
 - How Usable Are Geospatial Foundation Models? A Systematic Evaluation of 89 Models. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2608.03804)]
 - Multi-Modal, Multi-Temporal Geospatial Foundation Models Improve Global Above-Ground Biomass Estimation. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2608.04792)]
 - Beyond Accuracy: Assessing Calibration of Geospatial Foundation Models and Their Sensitivity to Distribution Shifts. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2608.16614)]
@@ -124,4 +125,5 @@ Related model-specific evaluations are also listed under [vision-language models
 
 ## Geographic Generalization and Representation
 
+- Deep Visual Geo-Localization Benchmark. CVPR'2022. [[Paper](https://www.alphaxiv.org/abs/2204.03444)]
 - GeoDiv: Framework For Measuring Geographical Diversity In Text-To-Image Models. ICLR'2026. [[Paper](https://www.alphaxiv.org/abs/2602.22120) | [Project](https://abhipsabasu.github.io/geodiv) | [Code](https://github.com/moha23/geodiv)]

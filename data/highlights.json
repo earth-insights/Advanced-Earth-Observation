@@ -1,6 +1,6 @@
 {
   "updatedAt": "2026-12-07",
-  "batch": "compact-geographic-retrieval-and-scalable-urban-behavior",
+  "batch": "controlled-geographic-and-agricultural-transfer-benchmarks",
   "addedPaperIds": [
     "arxiv-2603.22153",
     "arxiv-2512.08503",
@@ -17,31 +17,33 @@
     "arxiv-2505.14481",
     "arxiv-2506.21805",
     "arxiv-2204.02287",
-    "arxiv-2504.16946"
+    "arxiv-2504.16946",
+    "arxiv-2204.03444",
+    "arxiv-2606.29664"
   ],
   "papers": [
     {
-      "id": "arxiv-2204.02287",
-      "label": "Learn compact place descriptors at city scale",
+      "id": "arxiv-2606.29664",
+      "label": "Test transfer beyond the training region",
       "reason": {
-        "en": "CosPlace trains with separated geographic groups and tests by retrieval.",
-        "zh": "CosPlace 通过分隔的地理类别组训练，以检索完成定位。"
+        "en": "An agricultural benchmark examines unseen-region performance and input adaptation.",
+        "zh": "农业评测检验未见区域性能与输入适配的影响。"
       }
     },
     {
-      "id": "arxiv-2504.16946",
-      "label": "Scale urban behavior simulation",
+      "id": "arxiv-2204.03444",
+      "label": "Compare entire geo-localization pipelines",
       "reason": {
-        "en": "MobileCity combines constrained choices and asynchronous scheduling.",
-        "zh": "MobileCity 结合受约束的行为选择与异步调度。"
+        "en": "A controlled benchmark separates architectural and engineering choices.",
+        "zh": "受控评测分别考察架构选择与工程设置。"
       }
     },
     {
-      "id": "arxiv-2505.14481",
-      "label": "Interpret urban planning maps",
+      "id": "arxiv-2604.11122",
+      "label": "Compress high-resolution visual tokens",
       "reason": {
-        "en": "PlanGPT-VL adapts vision-language reasoning to planning maps.",
-        "zh": "PlanGPT-VL 将视觉语言推理适配至城市规划图。"
+        "en": "DualComp combines semantic and geometric compression.",
+        "zh": "DualComp 联合语义与几何 token 压缩。"
       }
     },
     {
@@ -53,11 +55,11 @@
       }
     },
     {
-      "id": "arxiv-2602.00392",
-      "label": "Represent localized geographic detail",
+      "id": "arxiv-2604.09041",
+      "label": "Build probabilistic weather forecasts",
       "reason": {
-        "en": "Slepian functions support localized geographic representations.",
-        "zh": "Slepian functions 支持局部地理表征。"
+        "en": "U-Cast combines a U-Net with a probabilistic training curriculum.",
+        "zh": "U-Cast 结合 U-Net 与概率训练课程。"
       }
     }
   ]

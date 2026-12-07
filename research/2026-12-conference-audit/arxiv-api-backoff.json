@@ -1,0 +1,11 @@
+{
+  "service": "export.arxiv.org API",
+  "observedAt": "2026-12-07T05:10:14.685120+00:00",
+  "httpStatus": 429,
+  "retryNotBefore": "2026-12-07T05:15:14.685120+00:00",
+  "affectedCandidates": [
+    "candidate-767c9b0b0c6308f4",
+    "candidate-27a6789d4ab6d0ac"
+  ],
+  "action": "Pause all export API requests for five minutes; do not interpret rate limit as paper absence. Existing public landing pages and already captured source material remain usable."
+}

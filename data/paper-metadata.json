@@ -29616,6 +29616,95 @@
           "sha256": "29965761bf1744976e6f2679d425faad435cffc86fd26f513eeed7bab1d1b226"
         }
       ]
+    },
+    "arxiv-2204.03444": {
+      "title": "Deep Visual Geo-Localization Benchmark",
+      "arxiv": "2204.03444",
+      "arxivVersion": 2,
+      "year": 2022,
+      "venue": "CVPR",
+      "conferenceName": "CVPR",
+      "authors": [
+        "Gabriele Berton",
+        "Riccardo Mereu",
+        "Gabriele Trivigno",
+        "Carlo Masone",
+        "Gabriela Csurka",
+        "Torsten Sattler",
+        "Barbara Caputo"
+      ],
+      "published": "2022-04-07T13:47:49Z",
+      "publicationDate": "2022",
+      "doi": "",
+      "abstract": "In this paper, we propose a new open-source benchmarking framework for Visual Geo-localization (VG) that allows to build, train, and test a wide range of commonly used architectures, with the flexibility to change individual components of a geo-localization pipeline. The purpose of this framework is twofold: i) gaining insights into how different components and design choices in a VG pipeline impact the final results, both in terms of performance (recall@N metric) and system requirements (such as execution time and memory consumption); ii) establish a systematic evaluation protocol for comparing different methods. Using the proposed framework, we perform a large suite of experiments which provide criteria for choosing backbone, aggregation and negative mining depending on the use-case and requirements. We also assess the impact of engineering techniques like pre/post-processing, data augmentation and image resizing, showing that better performance can be obtained through somewhat simple procedures: for example, downscaling the images' resolution to 80% can lead to similar results with a 36% savings in extraction time and dataset storage requirement. Code and trained models are available at https://deep-vg-bench.herokuapp.com/.",
+      "abstractSource": "arXiv metadata (CC0)",
+      "metadataSource": "https://arxiv.org/abs/2204.03444",
+      "venueSource": "https://openaccess.thecvf.com/content/CVPR2022/html/Berton_Deep_Visual_Geo-Localization_Benchmark_CVPR_2022_paper.html",
+      "authorSource": "https://openaccess.thecvf.com/content/CVPR2022/html/Berton_Deep_Visual_Geo-Localization_Benchmark_CVPR_2022_paper.html",
+      "identityUrls": [
+        "https://openaccess.thecvf.com/content/CVPR2022/html/Berton_Deep_Visual_Geo-Localization_Benchmark_CVPR_2022_paper.html",
+        "https://arxiv.org/abs/2204.03444",
+        "https://www.alphaxiv.org/abs/2204.03444"
+      ],
+      "verifiedAt": "2026-12-07",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2204.03444",
+      "alphaXivVerifiedAt": "2026-12-07",
+      "publicationType": "conference-paper",
+      "officialDateProvenance": {
+        "raw": "2022",
+        "normalized": "2022",
+        "source": "https://openaccess.thecvf.com/content/CVPR2022/html/Berton_Deep_Visual_Geo-Localization_Benchmark_CVPR_2022_paper.html",
+        "conferenceYear": 2022
+      },
+      "officialPublicationDate": "2022",
+      "officialStatus": "Published official conference paper",
+      "pages": "5396-5407",
+      "officialAuthorStrings": [
+        "Berton, Gabriele",
+        "Mereu, Riccardo",
+        "Trivigno, Gabriele",
+        "Masone, Carlo",
+        "Csurka, Gabriela",
+        "Sattler, Torsten",
+        "Caputo, Barbara"
+      ]
+    },
+    "arxiv-2606.29664": {
+      "title": "Benchmarking Geospatial Foundation Models for Agriculture Applications",
+      "arxiv": "2606.29664",
+      "arxivVersion": 1,
+      "year": 2026,
+      "venue": "arXiv",
+      "authors": [
+        "Zhuocheng Shang",
+        "Sanmay Das",
+        "Ahmed Eldawy"
+      ],
+      "published": "2026-06-29T00:00:00Z",
+      "publicationDate": "2026-06",
+      "doi": "",
+      "abstract": "Geospatial foundation models pretrained on satellite imagery promise broad generalization across remote sensing tasks and regions, but their geographic transferability has not been systematically tested, especially in agriculture applications. This paper presents a controlled benchmark that evaluates three models, Prithvi, SpectralGPT, and SatMAE, on multi-temporal crop segmentation and change detection across four U.S. states, Iowa, North Carolina, California, and Minnesota. By assigning each train, validation, and test split to a separate region, we measure how well each model transfers to land it has not seen. All three degrade sharply under regional distribution shift, predicting only the most common crops while missing rare ones. We further find that fitting these models to a shared input format affects each one differently, which complicates direct architectural comparison. These results expose key limitations of current geospatial foundation models for agriculture and point to region aware evaluation as a necessary standard.",
+      "abstractSource": "arXiv metadata (CC0)",
+      "metadataSource": "https://arxiv.org/abs/2606.29664",
+      "venueSource": "https://arxiv.org/abs/2606.29664",
+      "authorSource": "https://arxiv.org/abs/2606.29664",
+      "identityUrls": [
+        "https://arxiv.org/abs/2606.29664",
+        "https://arxiv.org/abs/2606.29664",
+        "https://www.alphaxiv.org/abs/2606.29664"
+      ],
+      "verifiedAt": "2026-12-07",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2606.29664",
+      "alphaXivVerifiedAt": "2026-12-07",
+      "publicationType": "preprint",
+      "officialDateProvenance": {
+        "raw": "2026-06-29",
+        "normalized": "2026-06-29",
+        "source": "https://arxiv.org/abs/2606.29664",
+        "basis": "arXiv citation_date metadata, date precision only; midnight in published value is not a verified submission time"
+      },
+      "officialPublicationDate": "2026-06-29",
+      "officialStatus": "arXiv preprint; no top-conference acceptance asserted"
     }
   }
 }

@@ -2010,7 +2010,7 @@
       "url": "https://openaccess.thecvf.com/content/CVPR2022/html/Berton_Deep_Visual_Geo-Localization_Benchmark_CVPR_2022_paper.html",
       "venue": "CVPR",
       "year": 2022,
-      "status": "needs-abstract-review",
+      "status": "published",
       "existingPaperId": null,
       "discoveredAt": "2026-12-06T15:34:21+00:00",
       "discoveries": [
@@ -2046,7 +2046,25 @@
       "keywordGroups": [
         "geographic-reasoning"
       ],
-      "possibleExistingMatches": []
+      "possibleExistingMatches": [],
+      "paperId": "arxiv-2204.03444",
+      "arxiv": "2204.03444",
+      "review": {
+        "checkedAt": "2026-12-07T05:16:36+00:00",
+        "decision": "include",
+        "reason": "Establishes a modular, controlled visual geo-localization benchmark that isolates backbones, aggregation, mining and engineering choices while reporting accuracy, memory and computation.",
+        "sources": [
+          "https://openaccess.thecvf.com/content/CVPR2022/html/Berton_Deep_Visual_Geo-Localization_Benchmark_CVPR_2022_paper.html",
+          "https://arxiv.org/abs/2204.03444"
+        ],
+        "basis": "Official conference or preprint identity, source-specific author correspondence and dates; verified arXiv identity and non-withdrawal; substantive method or evaluation contribution; full alphaXiv EN/ZH bodies. Parsed bibliography coverage is separately reported, not presumed complete.",
+        "memberships": [
+          {
+            "file": "benchmarks.md",
+            "section": "Geographic Generalization and Representation"
+          }
+        ]
+      }
     },
     "candidate-57fd97e1be70559a": {
       "title": "TubeDETR: Spatio-Temporal Video Grounding With Transformers",
@@ -12848,6 +12866,16 @@
           "checkedAt": "2026-12-07T04:08:25+00:00",
           "edge": "pair-2c60984a8ab751f20df663ba",
           "basis": "Actual bibliography entry; not a related recommendation."
+        },
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-7868cf5bc02e3cc6",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2606.29664v1#bib.bib3",
+          "checkedAt": "2026-12-07T05:10:56+00:00",
+          "edge": "pair-10793fc19939d8f72add85a1",
+          "basis": "Actual bibliography entry; not a related recommendation."
         }
       ],
       "keywordGroups": [
@@ -22121,6 +22149,16 @@
           "checkedAt": "2026-12-07T04:08:25+00:00",
           "edge": "pair-00c04b3f87ca611a2e518687",
           "basis": "Actual bibliography entry; not a related recommendation."
+        },
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-7868cf5bc02e3cc6",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2606.29664v1#bib.bib2",
+          "checkedAt": "2026-12-07T05:10:56+00:00",
+          "edge": "pair-ec81f86a6e4744475ed7b869",
+          "basis": "Actual bibliography entry; not a related recommendation."
         }
       ],
       "keywordGroups": [
@@ -30371,6 +30409,16 @@
           "checkedAt": "2026-12-07T03:40:53+00:00",
           "edge": "pair-8b9a371e5eb53535bc819657",
           "basis": "Actual bibliography entry; not a related recommendation."
+        },
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-7868cf5bc02e3cc6",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2606.29664v1#bib.bib4",
+          "checkedAt": "2026-12-07T05:10:56+00:00",
+          "edge": "pair-4dd88f5e56c9dade68d66ba9",
+          "basis": "Actual bibliography entry; not a related recommendation."
         }
       ],
       "keywordGroups": [
@@ -35796,8 +35844,8 @@
       "url": "https://doi.org/10.48550/arxiv.2402.01444",
       "year": 2024,
       "venue": "unverified",
-      "status": "needs-abstract-review",
-      "existingPaperId": null,
+      "status": "already-in-library",
+      "existingPaperId": "arxiv-2402.01444",
       "discoveredAt": "2026-12-06T15:49:51+00:00",
       "discoveries": [
         {
@@ -35823,7 +35871,17 @@
       "keywordGroups": [
         "earth-observation"
       ],
-      "openalexId": "https://openalex.org/W4391556074"
+      "openalexId": "https://openalex.org/W4391556074",
+      "queueIdentityReview": {
+        "checkedAt": "2026-12-07T05:11:39+00:00",
+        "paperId": "arxiv-2402.01444",
+        "method": "exact-normalized-title-or-explicit-canonical-arxiv-URL",
+        "titleMatched": true,
+        "canonicalArxivMatched": false,
+        "existingMetadataSource": "https://arxiv.org/abs/2402.01444",
+        "previousStatus": "needs-abstract-review",
+        "note": "Queue deduplication only. Existing library record, guide, memberships and all original discovery/citation evidence retained. No DOI landing-page or bibliography-source URL was interpreted as a paper identity."
+      }
     },
     "candidate-e69338f2186bb320": {
       "title": "Breaking Data Bottlenecks in Hyperspectral Remote Sensing: The OFA-HSI Dataset",
@@ -59297,6 +59355,16 @@
           "checkedAt": "2026-12-07T03:40:53+00:00",
           "edge": "pair-ec218cb8360e05f1d2e83777",
           "basis": "Actual bibliography entry; not a related recommendation."
+        },
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-7868cf5bc02e3cc6",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2606.29664v1#bib.bib1",
+          "checkedAt": "2026-12-07T05:10:56+00:00",
+          "edge": "pair-4aeefcdc677465bcfe6b8453",
+          "basis": "Actual bibliography entry; not a related recommendation."
         }
       ],
       "keywordGroups": [
@@ -75225,7 +75293,7 @@
       "url": "https://arxiv.org/abs/2606.29664",
       "year": 2026,
       "venue": "unverified",
-      "status": "needs-abstract-review",
+      "status": "published",
       "existingPaperId": null,
       "discoveredAt": "2026-12-06T16:27:49+00:00",
       "discoveries": [
@@ -75266,6 +75334,27 @@
         "snippet": "Geospatial foundation models pretrained on satellite imagery promise broad generalization across remote sensing tasks and regions, but their geographic transferability has not been systematically tested, especially in agriculture applications. This paper presents a controlled benchmark that evaluates three models, Prithvi, SpectralGPT, and SatMAE, on multi-temporal crop segmentation and change detection across four U.S. states, Iowa, North Carolina, California, and Minnesota. By assigning each train, validation, and test split to a separate region, we measure how well each model transfers to l",
         "sha256": "96cad1b8601ffccf13f4bf93d004e7caeb4191ec8dedfe11af4af5ff125c2c80",
         "checkedAt": "2026-12-06T16:27:49+00:00"
+      },
+      "paperId": "arxiv-2606.29664",
+      "review": {
+        "checkedAt": "2026-12-07T05:16:36+00:00",
+        "decision": "include",
+        "reason": "Tests spatially held-out agricultural transfer of three multispectral foundation models with explicit geographic splits, rare-class failures and input/decoder/optimization confounds; retained as a preprint rather than an asserted conference paper.",
+        "sources": [
+          "https://arxiv.org/abs/2606.29664",
+          "https://arxiv.org/abs/2606.29664"
+        ],
+        "basis": "Official conference or preprint identity, source-specific author correspondence and dates; verified arXiv identity and non-withdrawal; substantive method or evaluation contribution; full alphaXiv EN/ZH bodies. Parsed bibliography coverage is separately reported, not presumed complete.",
+        "memberships": [
+          {
+            "file": "benchmarks.md",
+            "section": "Foundation Model Evaluation"
+          },
+          {
+            "file": "agriculture.md",
+            "section": "Agricultural and Forest Foundation Models"
+          }
+        ]
       }
     },
     "candidate-b9b98cbe4ea7b3d6": {
@@ -105609,8 +105698,8 @@
       "url": "https://arxiv.org/abs/2204.02287",
       "venue": "Reference citation; venue unverified",
       "year": 2022,
-      "status": "needs-abstract-review",
-      "existingPaperId": null,
+      "status": "already-in-library",
+      "existingPaperId": "arxiv-2204.02287",
       "discoveredAt": "2026-12-06T19:22:26+00:00",
       "discoveries": [
         {
@@ -105626,7 +105715,17 @@
       ],
       "keywordGroups": [
         "geographic-reasoning"
-      ]
+      ],
+      "queueIdentityReview": {
+        "checkedAt": "2026-12-07T05:11:39+00:00",
+        "paperId": "arxiv-2204.02287",
+        "method": "exact-normalized-title-or-explicit-canonical-arxiv-URL",
+        "titleMatched": false,
+        "canonicalArxivMatched": true,
+        "existingMetadataSource": "https://arxiv.org/abs/2204.02287",
+        "previousStatus": "needs-abstract-review",
+        "note": "Queue deduplication only. Existing library record, guide, memberships and all original discovery/citation evidence retained. No DOI landing-page or bibliography-source URL was interpreted as a paper identity."
+      }
     },
     "candidate-c84b8048a6941e02": {
       "title": "Where We Are and What We’re Looking At: Query Based Worldwide Image Geo-localization Using Hierarchies and Scenes, 2023",
@@ -107937,8 +108036,8 @@
       "url": "https://arxiv.org/abs/2409.19058",
       "venue": "Reference citation; venue unverified",
       "year": 2024,
-      "status": "needs-abstract-review",
-      "existingPaperId": null,
+      "status": "already-in-library",
+      "existingPaperId": "arxiv-2409.19058",
       "discoveredAt": "2026-12-06T19:48:42+00:00",
       "discoveries": [
         {
@@ -107954,7 +108053,17 @@
       ],
       "keywordGroups": [
         "earth-systems"
-      ]
+      ],
+      "queueIdentityReview": {
+        "checkedAt": "2026-12-07T05:11:39+00:00",
+        "paperId": "arxiv-2409.19058",
+        "method": "exact-normalized-title-or-explicit-canonical-arxiv-URL",
+        "titleMatched": false,
+        "canonicalArxivMatched": true,
+        "existingMetadataSource": "https://arxiv.org/abs/2409.19058",
+        "previousStatus": "needs-abstract-review",
+        "note": "Queue deduplication only. Existing library record, guide, memberships and all original discovery/citation evidence retained. No DOI landing-page or bibliography-source URL was interpreted as a paper identity."
+      }
     },
     "candidate-c5d4d6ff2518c081": {
       "title": "A survey of uncertainty quantification in machine learning for space weather prediction",
@@ -111101,8 +111210,8 @@
       "url": "https://arxiv.org/abs/2208.05424",
       "venue": "Reference citation; venue unverified",
       "year": 2022,
-      "status": "needs-abstract-review",
-      "existingPaperId": null,
+      "status": "already-in-library",
+      "existingPaperId": "arxiv-2208.05424",
       "discoveredAt": "2026-12-06T20:42:09+00:00",
       "discoveries": [
         {
@@ -111118,7 +111227,17 @@
       ],
       "keywordGroups": [
         "earth-systems"
-      ]
+      ],
+      "queueIdentityReview": {
+        "checkedAt": "2026-12-07T05:11:39+00:00",
+        "paperId": "arxiv-2208.05424",
+        "method": "exact-normalized-title-or-explicit-canonical-arxiv-URL",
+        "titleMatched": false,
+        "canonicalArxivMatched": true,
+        "existingMetadataSource": "https://arxiv.org/abs/2208.05424",
+        "previousStatus": "needs-abstract-review",
+        "note": "Queue deduplication only. Existing library record, guide, memberships and all original discovery/citation evidence retained. No DOI landing-page or bibliography-source URL was interpreted as a paper identity."
+      }
     },
     "candidate-76f5dfc581f8d252": {
       "title": "Downscaling Earth System Models with Deep Learning. In proc. of the ACM International Conference on Knowledge Discovery and Data Mining (SIGKDD) ",
@@ -111744,8 +111863,8 @@
       "url": "https://arxiv.org/abs/2412.08907",
       "venue": "Reference citation; venue unverified",
       "year": 2025,
-      "status": "needs-abstract-review",
-      "existingPaperId": null,
+      "status": "already-in-library",
+      "existingPaperId": "arxiv-2412.08907",
       "discoveredAt": "2026-12-06T21:21:07+00:00",
       "discoveries": [
         {
@@ -111791,7 +111910,17 @@
       ],
       "keywordGroups": [
         "geographic-reasoning"
-      ]
+      ],
+      "queueIdentityReview": {
+        "checkedAt": "2026-12-07T05:11:39+00:00",
+        "paperId": "arxiv-2412.08907",
+        "method": "exact-normalized-title-or-explicit-canonical-arxiv-URL",
+        "titleMatched": false,
+        "canonicalArxivMatched": true,
+        "existingMetadataSource": "https://arxiv.org/abs/2412.08907",
+        "previousStatus": "needs-abstract-review",
+        "note": "Queue deduplication only. Existing library record, guide, memberships and all original discovery/citation evidence retained. No DOI landing-page or bibliography-source URL was interpreted as a paper identity."
+      }
     },
     "candidate-76a174f4ce6d9ba6": {
       "title": "SeekWorld: Geolocation is a natural RL task for o3-like visual clue-tracking",
@@ -112734,6 +112863,16 @@
           "checkedAt": "2026-12-07T03:22:31+00:00",
           "edge": "pair-a135b942823858b074606f83",
           "basis": "Actual bibliography entry; not a related recommendation."
+        },
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-7868cf5bc02e3cc6",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2606.29664v1#bib.bib5",
+          "checkedAt": "2026-12-07T05:10:56+00:00",
+          "edge": "pair-46adada04486f8e6aaf7e2a8",
+          "basis": "Actual bibliography entry; not a related recommendation."
         }
       ],
       "keywordGroups": [
@@ -112986,8 +113125,8 @@
       "url": "https://arxiv.org/abs/2406.09838",
       "venue": "Reference citation; venue unverified",
       "year": 2024,
-      "status": "needs-abstract-review",
-      "existingPaperId": null,
+      "status": "already-in-library",
+      "existingPaperId": "arxiv-2406.09838",
       "discoveredAt": "2026-12-06T21:21:38+00:00",
       "discoveries": [
         {
@@ -113013,7 +113152,17 @@
       ],
       "keywordGroups": [
         "earth-systems"
-      ]
+      ],
+      "queueIdentityReview": {
+        "checkedAt": "2026-12-07T05:11:39+00:00",
+        "paperId": "arxiv-2406.09838",
+        "method": "exact-normalized-title-or-explicit-canonical-arxiv-URL",
+        "titleMatched": false,
+        "canonicalArxivMatched": true,
+        "existingMetadataSource": "https://arxiv.org/abs/2406.09838",
+        "previousStatus": "needs-abstract-review",
+        "note": "Queue deduplication only. Existing library record, guide, memberships and all original discovery/citation evidence retained. No DOI landing-page or bibliography-source URL was interpreted as a paper identity."
+      }
     },
     "candidate-9e811a8b3bd3bb8a": {
       "title": "Digital Typhoon: Long-term Satellite Image Dataset for the Spatio-Temporal Modeling of Tropical Cyclones",
@@ -121491,6 +121640,16 @@
           "checkedAt": "2026-12-07T01:38:14+00:00",
           "edge": "pair-6a29fcea0401ef35ab8e773e",
           "basis": "Actual bibliography entry; not a related recommendation."
+        },
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-7868cf5bc02e3cc6",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2606.29664v1#bib.bib7",
+          "checkedAt": "2026-12-07T05:10:56+00:00",
+          "edge": "pair-51fc12415d23cd1cd97b6430",
+          "basis": "Actual bibliography entry; not a related recommendation."
         }
       ],
       "keywordGroups": [
@@ -121574,8 +121733,8 @@
       "url": "https://arxiv.org/html/2602.19863v3#bib.bib52",
       "venue": "Reference citation; venue unverified",
       "year": 2025,
-      "status": "needs-abstract-review",
-      "existingPaperId": null,
+      "status": "already-in-library",
+      "existingPaperId": "arxiv-2405.13063",
       "discoveredAt": "2026-12-07T01:38:16+00:00",
       "discoveries": [
         {
@@ -121601,7 +121760,17 @@
       ],
       "keywordGroups": [
         "earth-systems"
-      ]
+      ],
+      "queueIdentityReview": {
+        "checkedAt": "2026-12-07T05:11:39+00:00",
+        "paperId": "arxiv-2405.13063",
+        "method": "exact-normalized-title-or-explicit-canonical-arxiv-URL",
+        "titleMatched": true,
+        "canonicalArxivMatched": false,
+        "existingMetadataSource": "https://arxiv.org/abs/2405.13063",
+        "previousStatus": "needs-abstract-review",
+        "note": "Queue deduplication only. Existing library record, guide, memberships and all original discovery/citation evidence retained. No DOI landing-page or bibliography-source URL was interpreted as a paper identity."
+      }
     },
     "candidate-ed27fb3c632b33f1": {
       "title": "Crossearth: geospatial vision foundation model for domain generalizable remote sensing semantic segmentation",
@@ -131552,7 +131721,105 @@
         }
       ],
       "discoveredAt": "2026-12-07T05:02:16+00:00"
+    },
+    "candidate-61b0a590b250341c": {
+      "title": "PhilEO bench: evaluating geo-spatial foundation models",
+      "url": "https://arxiv.org/html/2606.29664v1#bib.bib11",
+      "venue": "Reference citation; venue unverified",
+      "year": 2024,
+      "status": "already-in-library",
+      "existingPaperId": "arxiv-2401.04464",
+      "discoveredAt": "2026-12-07T05:10:56+00:00",
+      "discoveries": [
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-7868cf5bc02e3cc6",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2606.29664v1#bib.bib11",
+          "checkedAt": "2026-12-07T05:10:56+00:00",
+          "edge": "pair-a17451f4342077e8a99831d9",
+          "basis": "Actual bibliography entry; not a related recommendation."
+        }
+      ],
+      "keywordGroups": [
+        "geographic-reasoning"
+      ]
+    },
+    "candidate-cf450919adb3dcae": {
+      "title": "TerraTorch: the geospatial foundation models toolkit",
+      "url": "https://arxiv.org/html/2606.29664v1#bib.bib14",
+      "venue": "Reference citation; venue unverified",
+      "year": 2025,
+      "status": "needs-abstract-review",
+      "existingPaperId": null,
+      "discoveredAt": "2026-12-07T05:10:56+00:00",
+      "discoveries": [
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-7868cf5bc02e3cc6",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2606.29664v1#bib.bib14",
+          "checkedAt": "2026-12-07T05:10:56+00:00",
+          "edge": "pair-aecf57ccd22bba0c50786a98",
+          "basis": "Actual bibliography entry; not a related recommendation."
+        }
+      ],
+      "keywordGroups": [
+        "geographic-reasoning"
+      ]
+    },
+    "candidate-f4e866142f3b261b": {
+      "title": "Can SAM recognize crops? quantifying the zero-shot performance of a semantic segmentation foundation model on generating crop-type maps using satellite imagery for precision agriculture",
+      "url": "https://arxiv.org/html/2606.29664v1#bib.bib21",
+      "venue": "Reference citation; venue unverified",
+      "year": 2023,
+      "status": "already-in-library",
+      "existingPaperId": "arxiv-2311.15138",
+      "discoveredAt": "2026-12-07T05:10:56+00:00",
+      "discoveries": [
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-7868cf5bc02e3cc6",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2606.29664v1#bib.bib21",
+          "checkedAt": "2026-12-07T05:10:56+00:00",
+          "edge": "pair-dd610aa3e3f2960938147115",
+          "basis": "Actual bibliography entry; not a related recommendation."
+        }
+      ],
+      "keywordGroups": [
+        "earth-observation",
+        "maps-and-cities"
+      ]
+    },
+    "candidate-67737671fb1eff0f": {
+      "title": "Advancements in crop mapping through remote sensing: a comprehensive review of concept, data sources, and procedures over four decades",
+      "url": "https://arxiv.org/html/2606.29664v1#bib.bib19",
+      "venue": "Reference citation; venue unverified",
+      "year": 2025,
+      "status": "needs-abstract-review",
+      "existingPaperId": null,
+      "discoveredAt": "2026-12-07T05:10:56+00:00",
+      "discoveries": [
+        {
+          "source": "Primary arXiv HTML bibliography",
+          "seed": "candidate-7868cf5bc02e3cc6",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://arxiv.org/html/2606.29664v1#bib.bib19",
+          "checkedAt": "2026-12-07T05:10:56+00:00",
+          "edge": "pair-4c99c781b9e968edc3b7a7d3",
+          "basis": "Actual bibliography entry; not a related recommendation."
+        }
+      ],
+      "keywordGroups": [
+        "earth-observation",
+        "maps-and-cities"
+      ]
     }
   },
-  "updatedAt": "2026-12-07T05:03:20+00:00"
+  "updatedAt": "2026-12-07T05:16:36+00:00"
 }

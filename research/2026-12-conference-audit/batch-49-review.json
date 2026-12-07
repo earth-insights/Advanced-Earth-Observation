@@ -1,0 +1,93 @@
+{
+  "checkedAt": "2026-12-07T05:16:36+00:00",
+  "papers": [
+    {
+      "candidate": "candidate-b450e49a16c5ee71",
+      "paperId": "arxiv-2204.03444",
+      "checkedAt": "2026-12-07T05:16:36+00:00",
+      "decision": "include",
+      "reason": "Establishes a modular, controlled visual geo-localization benchmark that isolates backbones, aggregation, mining and engineering choices while reporting accuracy, memory and computation.",
+      "sources": [
+        "https://openaccess.thecvf.com/content/CVPR2022/html/Berton_Deep_Visual_Geo-Localization_Benchmark_CVPR_2022_paper.html",
+        "https://arxiv.org/abs/2204.03444"
+      ],
+      "basis": "Official conference or preprint identity, source-specific author correspondence and dates; verified arXiv identity and non-withdrawal; substantive method or evaluation contribution; full alphaXiv EN/ZH bodies. Parsed bibliography coverage is separately reported, not presumed complete.",
+      "memberships": [
+        {
+          "file": "benchmarks.md",
+          "section": "Geographic Generalization and Representation"
+        }
+      ]
+    },
+    {
+      "candidate": "candidate-7868cf5bc02e3cc6",
+      "paperId": "arxiv-2606.29664",
+      "checkedAt": "2026-12-07T05:16:36+00:00",
+      "decision": "include",
+      "reason": "Tests spatially held-out agricultural transfer of three multispectral foundation models with explicit geographic splits, rare-class failures and input/decoder/optimization confounds; retained as a preprint rather than an asserted conference paper.",
+      "sources": [
+        "https://arxiv.org/abs/2606.29664",
+        "https://arxiv.org/abs/2606.29664"
+      ],
+      "basis": "Official conference or preprint identity, source-specific author correspondence and dates; verified arXiv identity and non-withdrawal; substantive method or evaluation contribution; full alphaXiv EN/ZH bodies. Parsed bibliography coverage is separately reported, not presumed complete.",
+      "memberships": [
+        {
+          "file": "benchmarks.md",
+          "section": "Foundation Model Evaluation"
+        },
+        {
+          "file": "agriculture.md",
+          "section": "Agricultural and Forest Foundation Models"
+        }
+      ]
+    }
+  ],
+  "addedPaperIds": [
+    "arxiv-2204.03444",
+    "arxiv-2606.29664"
+  ],
+  "metadataUpgradedIds": [],
+  "deduplication": {
+    "candidate-b450e49a16c5ee71": {
+      "paperId": "arxiv-2204.03444",
+      "normalizedTitles": [
+        "deepvisualgeolocalizationbenchmark"
+      ],
+      "doi": "",
+      "existingMatches": []
+    },
+    "candidate-7868cf5bc02e3cc6": {
+      "paperId": "arxiv-2606.29664",
+      "normalizedTitles": [
+        "benchmarkinggeospatialfoundationmodelsforagricultureapplications"
+      ],
+      "doi": "",
+      "existingMatches": []
+    }
+  },
+  "preservedExistingGuides": 846,
+  "cacheCleanup": {
+    "files": 4,
+    "bytes": 32339
+  },
+  "downloadedPdfs": 0,
+  "bibliographyAudit": "forty-ninth-primary-reference-review.json",
+  "validation": {
+    "checkedAt": "2026-12-07T05:17:47+00:00",
+    "unitTests": {
+      "passed": 54,
+      "failed": 0
+    },
+    "strictBuild": {
+      "papers": 848,
+      "memberships": 971,
+      "topics": 21,
+      "warnings": 0
+    },
+    "preservedCatalogRecords": 846,
+    "oldMetadataExact": true,
+    "oldTrackedGuideDiffs": 0,
+    "citationGraphOldRecordsPreserved": true,
+    "browserQa": "pending deployed bilingual body and image verification"
+  }
+}
