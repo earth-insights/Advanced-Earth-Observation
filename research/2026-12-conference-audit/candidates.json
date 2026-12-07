@@ -5017,6 +5017,16 @@
           "paper": "https://openaccess.thecvf.com/content/CVPR2024/html/Liu_Rotated_Multi-Scale_Interaction_Network_for_Referring_Remote_Sensing_Image_Segmentation_CVPR_2024_paper.html",
           "checkedAt": "2026-12-06T15:34:48+00:00",
           "basis": "title-screen"
+        },
+        {
+          "source": "Official main PDF bibliography",
+          "seed": "candidate-8af7f20c1082ba2a",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://aclanthology.org/2026.findings-emnlp.1026.pdf#page=10",
+          "checkedAt": "2026-12-07T00:15:47+00:00",
+          "edge": "pair-16ed1a2300b1a58030812921",
+          "basis": "Actual selected bibliography entry; separate identity/relevance review required."
         }
       ],
       "keywordGroups": [
@@ -10150,6 +10160,16 @@
           "checkedAt": "2026-12-07T00:02:27+00:00",
           "edge": "pair-3531708f8468ca1565802e59",
           "basis": "Explicit bibliography title; not a related-paper recommendation."
+        },
+        {
+          "source": "Official main PDF bibliography",
+          "seed": "candidate-529e49afeeef9fec",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://aclanthology.org/2026.emnlp-main.2269.pdf#page=11",
+          "checkedAt": "2026-12-07T00:15:47+00:00",
+          "edge": "pair-e57e96dec87960965c66a79a",
+          "basis": "Actual selected bibliography entry; separate identity/relevance review required."
         }
       ],
       "keywordGroups": [
@@ -18215,6 +18235,16 @@
           "checkedAt": "2026-12-07T00:02:27+00:00",
           "edge": "pair-f232f65ef52708980f2f15b9",
           "basis": "Explicit bibliography title; not a related-paper recommendation."
+        },
+        {
+          "source": "Official main PDF bibliography",
+          "seed": "candidate-529e49afeeef9fec",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://aclanthology.org/2026.emnlp-main.2269.pdf#page=10",
+          "checkedAt": "2026-12-07T00:15:47+00:00",
+          "edge": "pair-7e01351652ba66a95ee2112f",
+          "basis": "Actual selected bibliography entry; separate identity/relevance review required."
         }
       ],
       "keywordGroups": [
@@ -51734,6 +51764,16 @@
           "paper": "https://iclr.cc/virtual/2026/poster/10007698",
           "checkedAt": "2026-12-06T16:02:37+00:00",
           "basis": "title-screen"
+        },
+        {
+          "source": "Official main PDF bibliography",
+          "seed": "candidate-529e49afeeef9fec",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://aclanthology.org/2026.emnlp-main.2269.pdf#page=10",
+          "checkedAt": "2026-12-07T00:15:47+00:00",
+          "edge": "pair-c4c19772c8a2436ef2c3400e",
+          "basis": "Actual selected bibliography entry; separate identity/relevance review required."
         }
       ],
       "keywordGroups": [
@@ -54622,7 +54662,7 @@
       "track": "Main conference",
       "venue": "EMNLP",
       "year": 2026,
-      "status": "needs-abstract-review",
+      "status": "published",
       "existingPaperId": null,
       "discoveredAt": "2026-12-06T16:03:10+00:00",
       "discoveries": [
@@ -54638,7 +54678,25 @@
       "keywordGroups": [
         "earth-observation"
       ],
-      "possibleExistingMatches": []
+      "possibleExistingMatches": [],
+      "paperId": "paper-529e49afeeef9f",
+      "review": {
+        "checkedAt": "2026-12-07T00:16:19+00:00",
+        "decision": "include",
+        "reason": "Parseable box-grounded traces and evidence-aware GRPO mask incompatible evidence-span advantages while retaining outcome-based optimization across remote-sensing tasks.",
+        "sources": [
+          "https://aclanthology.org/2026.emnlp-main.2269/",
+          "https://aclanthology.org/2026.emnlp-main.2269.pdf"
+        ],
+        "basis": "Official full main-paper text, method figure, experimental tables and selected explicit bibliography references reviewed; independently attributed bilingual long-form guide.",
+        "memberships": [
+          {
+            "file": "large_language_model.md",
+            "section": "Grounded Reasoning and Reinforcement Learning"
+          }
+        ],
+        "paperSha256": "20e45fa6300942c4831fc8ffa94563f571fca22b8434b51e875b0e97dddda104"
+      }
     },
     "candidate-dbc44530160c147f": {
       "title": "How broad is that claim? Mapping Generalisation in NLP Research",
@@ -54855,7 +54913,7 @@
       "track": "Findings",
       "venue": "EMNLP",
       "year": 2026,
-      "status": "needs-abstract-review",
+      "status": "published",
       "existingPaperId": null,
       "discoveredAt": "2026-12-06T16:03:10+00:00",
       "discoveries": [
@@ -54871,7 +54929,25 @@
       "keywordGroups": [
         "earth-observation"
       ],
-      "possibleExistingMatches": []
+      "possibleExistingMatches": [],
+      "paperId": "paper-8af7f20c1082ba",
+      "review": {
+        "checkedAt": "2026-12-07T00:16:19+00:00",
+        "decision": "include",
+        "reason": "Language-conditioned receptive-field routing and gated late-decoder text residuals improve referring remote-sensing segmentation while exposing separate scale, compute and text-perturbation behavior.",
+        "sources": [
+          "https://aclanthology.org/2026.findings-emnlp.1026/",
+          "https://aclanthology.org/2026.findings-emnlp.1026.pdf"
+        ],
+        "basis": "Official full main-paper text, method figure, experimental tables and selected explicit bibliography references reviewed; independently attributed bilingual long-form guide.",
+        "memberships": [
+          {
+            "file": "segmentation.md",
+            "section": "Language-Guided Multi-Scale Segmentation"
+          }
+        ],
+        "paperSha256": "930da084d83f203b4d0972528b21a8a42221eeeabb9e0b8288682f6e4684b4d2"
+      }
     },
     "candidate-67ffcc5f383813ff": {
       "title": "AeroVerifier: A Typed Spatial Verifier for Frozen Vision-Language Models in Aerial Visual Question Answering",
@@ -55354,6 +55430,16 @@
           "paper": "https://ojs.aaai.org/index.php/AAAI/article/view/38175",
           "checkedAt": "2026-12-06T16:26:23.643Z",
           "basis": "Rendered issue titles; retained for abstract review, not a relevance decision"
+        },
+        {
+          "source": "Official main PDF bibliography",
+          "seed": "candidate-529e49afeeef9fec",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://aclanthology.org/2026.emnlp-main.2269.pdf#page=11",
+          "checkedAt": "2026-12-07T00:15:47+00:00",
+          "edge": "pair-69453b06c4b7f6d57d4b49c4",
+          "basis": "Actual selected bibliography entry; separate identity/relevance review required."
         }
       ],
       "keywordGroups": [
@@ -82579,6 +82665,16 @@
           "paper": "https://ojs.aaai.org/index.php/AAAI/article/view/37828",
           "checkedAt": "2026-12-06T16:29:47.075Z",
           "basis": "Rendered issue titles; retained for abstract review, not a relevance decision"
+        },
+        {
+          "source": "Official main PDF bibliography",
+          "seed": "candidate-8af7f20c1082ba2a",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://aclanthology.org/2026.findings-emnlp.1026.pdf#page=10",
+          "checkedAt": "2026-12-07T00:15:47+00:00",
+          "edge": "pair-f61e9cb650051602fb45682a",
+          "basis": "Actual selected bibliography entry; separate identity/relevance review required."
         }
       ],
       "keywordGroups": [
@@ -85660,6 +85756,16 @@
           "paper": "https://eccv.ecva.net/virtual/2026/poster/3860",
           "checkedAt": "2026-12-06T16:35:22+00:00",
           "basis": "title-screen"
+        },
+        {
+          "source": "Official main PDF bibliography",
+          "seed": "candidate-529e49afeeef9fec",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://aclanthology.org/2026.emnlp-main.2269.pdf#page=11",
+          "checkedAt": "2026-12-07T00:15:47+00:00",
+          "edge": "pair-c81c0f2d62609b139bd576df",
+          "basis": "Actual selected bibliography entry; separate identity/relevance review required."
         }
       ],
       "keywordGroups": [
@@ -103741,6 +103847,16 @@
           "checkedAt": "2026-12-06T20:41:15+00:00",
           "edge": "pair-3412f5365ee1a60cbededf67",
           "basis": "Explicit bibliography title; not a related-paper recommendation."
+        },
+        {
+          "source": "Official main PDF bibliography",
+          "seed": "candidate-8af7f20c1082ba2a",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://aclanthology.org/2026.findings-emnlp.1026.pdf#page=11",
+          "checkedAt": "2026-12-07T00:15:47+00:00",
+          "edge": "pair-2a238c694475b4b9c3c71808",
+          "basis": "Actual selected bibliography entry; separate identity/relevance review required."
         }
       ],
       "keywordGroups": [
@@ -112559,7 +112675,127 @@
       "keywordGroups": [
         "geographic-reasoning"
       ]
+    },
+    "candidate-9a153bcb27b363ad": {
+      "title": "Geovlm-r1: Reinforcement fine-tuning for improved remote sensing reasoning",
+      "url": "https://arxiv.org/abs/2509.25026",
+      "venue": "Reference citation; venue unverified",
+      "year": 2025,
+      "status": "already-in-library",
+      "existingPaperId": "arxiv-2509.25026",
+      "discoveredAt": "2026-12-07T00:15:47+00:00",
+      "discoveries": [
+        {
+          "source": "Official main PDF bibliography",
+          "seed": "candidate-529e49afeeef9fec",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://aclanthology.org/2026.emnlp-main.2269.pdf#page=10",
+          "checkedAt": "2026-12-07T00:15:47+00:00",
+          "edge": "pair-164472e6c2d97392758a9595",
+          "basis": "Actual selected bibliography entry; separate identity/relevance review required."
+        }
+      ],
+      "keywordGroups": [
+        "earth-observation"
+      ]
+    },
+    "candidate-b51e8d528fecfd83": {
+      "title": "Rsrefseg 2: Decoupling referring remote sensing image segmentation with foundation models",
+      "url": "https://aclanthology.org/2026.findings-emnlp.1026.pdf#page=9",
+      "venue": "Reference citation; venue unverified",
+      "year": 2026,
+      "status": "already-in-library",
+      "existingPaperId": "arxiv-2507.06231",
+      "discoveredAt": "2026-12-07T00:15:47+00:00",
+      "discoveries": [
+        {
+          "source": "Official main PDF bibliography",
+          "seed": "candidate-8af7f20c1082ba2a",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://aclanthology.org/2026.findings-emnlp.1026.pdf#page=9",
+          "checkedAt": "2026-12-07T00:15:47+00:00",
+          "edge": "pair-0cfaff073bb282115046dcad",
+          "basis": "Actual selected bibliography entry; separate identity/relevance review required."
+        }
+      ],
+      "keywordGroups": [
+        "earth-observation"
+      ]
+    },
+    "candidate-c44388602d382874": {
+      "title": "Cross-modal bidirectional interaction model for referring remote sensing image segmentation",
+      "url": "https://arxiv.org/abs/2410.08613",
+      "venue": "Reference citation; venue unverified",
+      "year": 2024,
+      "status": "needs-abstract-review",
+      "existingPaperId": null,
+      "discoveredAt": "2026-12-07T00:15:47+00:00",
+      "discoveries": [
+        {
+          "source": "Official main PDF bibliography",
+          "seed": "candidate-8af7f20c1082ba2a",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://aclanthology.org/2026.findings-emnlp.1026.pdf#page=9",
+          "checkedAt": "2026-12-07T00:15:47+00:00",
+          "edge": "pair-53c3eeb4c889555ec5292828",
+          "basis": "Actual selected bibliography entry; separate identity/relevance review required."
+        }
+      ],
+      "keywordGroups": [
+        "earth-observation"
+      ]
+    },
+    "candidate-93ca035102c5f0a1": {
+      "title": "Exploring fine-grained image-text alignment for referring remote sensing image segmentation",
+      "url": "https://aclanthology.org/2026.findings-emnlp.1026.pdf#page=10",
+      "venue": "Reference citation; venue unverified",
+      "year": 2025,
+      "status": "needs-abstract-review",
+      "existingPaperId": null,
+      "discoveredAt": "2026-12-07T00:15:47+00:00",
+      "discoveries": [
+        {
+          "source": "Official main PDF bibliography",
+          "seed": "candidate-8af7f20c1082ba2a",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://aclanthology.org/2026.findings-emnlp.1026.pdf#page=10",
+          "checkedAt": "2026-12-07T00:15:47+00:00",
+          "edge": "pair-631b4bb989f1c187b8992c08",
+          "basis": "Actual selected bibliography entry; separate identity/relevance review required."
+        }
+      ],
+      "keywordGroups": [
+        "earth-observation"
+      ]
+    },
+    "candidate-0559208175785f9b": {
+      "title": "Cadformer: Fine-grained cross-modal alignment and decoding transformer for referring remote sensing image segmentation",
+      "url": "https://aclanthology.org/2026.findings-emnlp.1026.pdf#page=10",
+      "venue": "Reference citation; venue unverified",
+      "year": 2025,
+      "status": "needs-abstract-review",
+      "existingPaperId": null,
+      "discoveredAt": "2026-12-07T00:15:47+00:00",
+      "discoveries": [
+        {
+          "source": "Official main PDF bibliography",
+          "seed": "candidate-8af7f20c1082ba2a",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://aclanthology.org/2026.findings-emnlp.1026.pdf#page=10",
+          "checkedAt": "2026-12-07T00:15:47+00:00",
+          "edge": "pair-b15fa5d9b29319bae4e384e2",
+          "basis": "Actual selected bibliography entry; separate identity/relevance review required."
+        }
+      ],
+      "keywordGroups": [
+        "earth-observation"
+      ]
     }
   },
-  "updatedAt": "2026-12-07T00:07:51+00:00"
+  "updatedAt": "2026-12-07T00:16:19+00:00"
 }

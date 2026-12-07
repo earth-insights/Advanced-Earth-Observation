@@ -111,6 +111,7 @@
 ## Language-Guided Multi-Scale Segmentation
 
 - Rotated Multi-Scale Interaction Network for Referring Remote Sensing Image Segmentation. CVPR'2024. [[Paper](https://www.alphaxiv.org/abs/2312.12470)]
+- DLSA: Dual-Level Semantic Alignment with Adaptive Multi-Scale Modeling for Referring Remote Sensing Image Segmentation. EMNLP Findings'2026. [[Paper](https://aclanthology.org/2026.findings-emnlp.1026/) | [Code](https://github.com/young-qkl/DLSA)]
 
 ## Adaptive Context and Scale Selection
 

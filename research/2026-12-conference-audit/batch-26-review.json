@@ -1,0 +1,106 @@
+{
+  "checkedAt": "2026-12-07T00:16:19+00:00",
+  "papers": [
+    {
+      "candidate": "candidate-529e49afeeef9fec",
+      "paperId": "paper-529e49afeeef9f",
+      "checkedAt": "2026-12-07T00:16:19+00:00",
+      "decision": "include",
+      "reason": "Parseable box-grounded traces and evidence-aware GRPO mask incompatible evidence-span advantages while retaining outcome-based optimization across remote-sensing tasks.",
+      "sources": [
+        "https://aclanthology.org/2026.emnlp-main.2269/",
+        "https://aclanthology.org/2026.emnlp-main.2269.pdf"
+      ],
+      "basis": "Official full main-paper text, method figure, experimental tables and selected explicit bibliography references reviewed; independently attributed bilingual long-form guide.",
+      "memberships": [
+        {
+          "file": "large_language_model.md",
+          "section": "Grounded Reasoning and Reinforcement Learning"
+        }
+      ],
+      "paperSha256": "20e45fa6300942c4831fc8ffa94563f571fca22b8434b51e875b0e97dddda104"
+    },
+    {
+      "candidate": "candidate-8af7f20c1082ba2a",
+      "paperId": "paper-8af7f20c1082ba",
+      "checkedAt": "2026-12-07T00:16:19+00:00",
+      "decision": "include",
+      "reason": "Language-conditioned receptive-field routing and gated late-decoder text residuals improve referring remote-sensing segmentation while exposing separate scale, compute and text-perturbation behavior.",
+      "sources": [
+        "https://aclanthology.org/2026.findings-emnlp.1026/",
+        "https://aclanthology.org/2026.findings-emnlp.1026.pdf"
+      ],
+      "basis": "Official full main-paper text, method figure, experimental tables and selected explicit bibliography references reviewed; independently attributed bilingual long-form guide.",
+      "memberships": [
+        {
+          "file": "segmentation.md",
+          "section": "Language-Guided Multi-Scale Segmentation"
+        }
+      ],
+      "paperSha256": "930da084d83f203b4d0972528b21a8a42221eeeabb9e0b8288682f6e4684b4d2"
+    }
+  ],
+  "addedPaperIds": [
+    "paper-529e49afeeef9f",
+    "paper-8af7f20c1082ba"
+  ],
+  "metadataUpgradedIds": [],
+  "deduplication": {
+    "candidate-529e49afeeef9fec": {
+      "paperId": "paper-529e49afeeef9f",
+      "normalizedTitles": [
+        "groundingwhatmattersevidenceawarecreditassignmentforremotesensingreasoning"
+      ],
+      "doi": "10.18653/2026.emnlp-main.2269",
+      "existingMatches": []
+    },
+    "candidate-8af7f20c1082ba2a": {
+      "paperId": "paper-8af7f20c1082ba",
+      "normalizedTitles": [
+        "dlsaduallevelsemanticalignmentwithadaptivemultiscalemodelingforreferringremotesensingimagesegmentation"
+      ],
+      "doi": "10.18653/2026.findings-emnlp.1026",
+      "existingMatches": []
+    }
+  },
+  "preservedExistingGuides": 754,
+  "cacheCleanup": {
+    "files": 0,
+    "bytes": 0
+  },
+  "independentMainPapers": 2,
+  "temporaryFulltextCleanup": "pending public validation",
+  "explicitBibliographyEdges": 13,
+  "validation": {
+    "checkedAt": "2026-12-07T00:17:26+00:00",
+    "unitTests": {
+      "passed": 52,
+      "failed": 0
+    },
+    "strictBuild": {
+      "papers": 756,
+      "memberships": 845,
+      "topics": 21,
+      "warnings": 0
+    },
+    "preservedCatalogRecords": 754,
+    "oldMetadataExact": true,
+    "oldTrackedGuideDiffs": 0,
+    "citationGraphOldRecordsExact": true,
+    "methodFigures": [
+      {
+        "id": "paper-529e49afeeef9f",
+        "bytes": 285424,
+        "sha256": "02bc1eead52c3b1f58c4a2370ec2c2115304e840326118fa9628a0c82a589d18",
+        "sourceFigureVisuallyInspected": true
+      },
+      {
+        "id": "paper-8af7f20c1082ba",
+        "bytes": 105398,
+        "sha256": "24a028df25b401a398b4277d9f44e90fced1a04c5f14fa068f6ca4b14d40edcf",
+        "sourceFigureVisuallyInspected": true
+      }
+    ],
+    "browserQa": "Pending deployed-page and method-image verification; full bilingual static bodies validated by strict build."
+  }
+}

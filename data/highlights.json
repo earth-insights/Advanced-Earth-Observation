@@ -1,52 +1,52 @@
 {
   "updatedAt": "2026-12-07",
-  "batch": "conference-backfill-geographic-reasoning-and-multisensor-representations",
+  "batch": "conference-backfill-grounded-reasoning-and-semantic-routing",
   "addedPaperIds": [
-    "paper-82e00814e55e73",
-    "paper-bee1a0ce7ff419",
     "arxiv-2601.21278",
     "arxiv-2609.08391",
-    "arxiv-2510.12061"
+    "arxiv-2510.12061",
+    "paper-529e49afeeef9f",
+    "paper-8af7f20c1082ba"
   ],
   "papers": [
     {
-      "id": "arxiv-2601.21278",
-      "label": "Audit the evidence behind a location guess",
+      "id": "paper-529e49afeeef9f",
+      "label": "Assign learning credit to grounded evidence",
       "reason": {
-        "en": "Expert reasoning chains reveal whether a correct geolocation prediction is supported by the image.",
-        "zh": "以专家推理链检验正确的地理定位预测是否真正受到图像证据支持。"
+        "en": "Evidence-aware span masking separates faithful visual support from final-answer success.",
+        "zh": "以 evidence-aware span masking 区分可信视觉支持与最终答案是否正确。"
+      }
+    },
+    {
+      "id": "paper-8af7f20c1082ba",
+      "label": "Let language route spatial scale",
+      "reason": {
+        "en": "Semantic kernel routing and controlled decoder residuals refine referring masks.",
+        "zh": "通过 semantic kernel routing 与受控 decoder residual 细化 referring masks。"
+      }
+    },
+    {
+      "id": "arxiv-2601.21278",
+      "label": "Audit a location guess",
+      "reason": {
+        "en": "Expert reasoning chains test the image evidence behind geolocation predictions.",
+        "zh": "用专家推理链检查地理定位预测背后的图像证据。"
       }
     },
     {
       "id": "arxiv-2609.08391",
-      "label": "Select regions to locate temporal change",
+      "label": "Select regions across time",
       "reason": {
-        "en": "Spatial-temporal region tokens let a multimodal LLM select changed areas across observations.",
-        "zh": "让多模态 LLM 通过时空 region tokens 选择多次观测中的变化区域。"
+        "en": "Spatial-temporal candidates support multimodal change localization.",
+        "zh": "以时空候选区域支持多模态变化定位。"
       }
     },
     {
       "id": "arxiv-2510.12061",
-      "label": "Ground wildfire reasoning in Earth data",
+      "label": "Ground hazard reasoning in Earth data",
       "reason": {
-        "en": "A geospatial awareness layer assembles measurable environmental context for agent reasoning.",
-        "zh": "以 geospatial awareness layer 整合可度量的环境上下文，支持 agent 推理。"
-      }
-    },
-    {
-      "id": "paper-82e00814e55e73",
-      "label": "Learn from less spatial traversal",
-      "reason": {
-        "en": "Patch selection and cross-sensor fusion turn dense satellite sequences into regional representations.",
-        "zh": "通过 patch 选择与跨传感器融合，将密集卫星序列转为区域表征。"
-      }
-    },
-    {
-      "id": "paper-bee1a0ce7ff419",
-      "label": "Retain representations when a sensor is missing",
-      "reason": {
-        "en": "Shared-specific reconstruction and local diffusion support classification with subsets of known sensors.",
-        "zh": "结合 shared-specific 重建与 local diffusion，支持已知传感器子集下的分类。"
+        "en": "Structured environmental context supports geospatial agent reasoning.",
+        "zh": "以结构化环境上下文支持地理空间 agent 推理。"
       }
     }
   ]

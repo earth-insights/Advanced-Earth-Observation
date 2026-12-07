@@ -78,6 +78,7 @@
 - GeoArbiter: Verifiability-Guided Grounding for Remote-Sensing Multimodal LLMs. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2608.00877)]
 - LongEarth-R1: Benchmarking and Aligning Vision-Language Models for Long-Horizon Earth Observation Reasoning. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2608.13344)]
 - ReDiS: Reasoning-Diagnosis Self-Evolution for Multimodal Reasoning in Remote Sensing. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2610.18388)]
+- Grounding What Matters: Evidence-Aware Credit Assignment for Remote Sensing Reasoning. EMNLP'2026. [[Paper](https://aclanthology.org/2026.emnlp-main.2269/)]
 
 ## Geographic Knowledge and Spatial Reasoning
 

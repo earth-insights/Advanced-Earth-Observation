@@ -1,0 +1,177 @@
+{
+  "checkedAt": "2026-12-07T00:16:46+00:00",
+  "papers": [
+    {
+      "candidate": "candidate-05551e3ea89d2420",
+      "title": "UrbanGeoEval: A City-Scale Benchmark for Evaluating Large Language Models in Geospatial Reasoning",
+      "recordedAt": "2026-12-07T00:16:46+00:00",
+      "observationContext": "Normal signed-in browser 2 searches observed in the immediately preceding task segment; this record does not claim a fresh repeated search.",
+      "officialUrl": "https://aclanthology.org/2026.acl-long.1867/",
+      "arxivTitleSearch": {
+        "queryUrl": "https://export.arxiv.org/api/query?search_query=ti%3A%22UrbanGeoEval%3A+A+City-Scale+Benchmark+for+Evaluating+Large+Language+Models+in+Geospatial+Reasoning%22&max_results=5",
+        "checkedAt": "2026-12-06T23:53:24+00:00",
+        "httpStatus": 200,
+        "responseSha256": "7d1cda386f9d6a50f50f798ea9bf0a1dd92638d6d3f66871633b20bd6fc27f0a",
+        "results": []
+      },
+      "focusedArxivLookup": {
+        "query": "all:\"UrbanGeoEval\"",
+        "url": "https://export.arxiv.org/api/query?search_query=all%3A%22UrbanGeoEval%22&max_results=8",
+        "status": 200,
+        "checkedAt": "2026-12-06T23:55:57+00:00",
+        "results": [],
+        "sha256": "6dc9f56507ddba1ba313930fefef5206c793f2e84e2fafc1b0cdc5e14bea751b"
+      },
+      "alphaXivSearchUrl": "https://www.alphaxiv.org/?query=UrbanGeoEval",
+      "observedResultLabels": [
+        "Mind the Spatial Gap: A Benchmark for Geospatial Reasoning and Constrained Spatial Editing",
+        "MultiGlobeQA"
+      ],
+      "exactAlphaXivIdentityFound": false,
+      "decision": "independent-guide-permitted-after-primary-fulltext-review",
+      "note": "Search assistant incorrectly attached UrbanGeoEval to 2610.12881. The actual result is Mind the Spatial Gap, with a different title and authors. Explicitly reject this identity mapping; search-generated citations are not identity evidence."
+    },
+    {
+      "candidate": "candidate-4a029d73a66c183c",
+      "title": "GR1: Reinforcement-Enhanced LLM for Geoscience Reasoning",
+      "recordedAt": "2026-12-07T00:16:46+00:00",
+      "observationContext": "Normal signed-in browser 2 searches observed in the immediately preceding task segment; this record does not claim a fresh repeated search.",
+      "officialUrl": "https://aclanthology.org/2026.findings-acl.1140/",
+      "arxivTitleSearch": {
+        "queryUrl": "https://export.arxiv.org/api/query?search_query=ti%3A%22GR1%3A+Reinforcement-Enhanced+LLM+for+Geoscience+Reasoning%22&max_results=5",
+        "checkedAt": "2026-12-06T23:53:38+00:00",
+        "httpStatus": 200,
+        "responseSha256": "a4e265cdd5a969e897a469d48baf4a1b50eda32f1bc1add12e2d020dc74c131a",
+        "results": []
+      },
+      "focusedArxivLookup": {
+        "query": "all:GR1 AND all:geoscience",
+        "url": "https://export.arxiv.org/api/query?search_query=all%3AGR1+AND+all%3Ageoscience&max_results=8",
+        "status": 200,
+        "checkedAt": "2026-12-06T23:56:03+00:00",
+        "results": [],
+        "sha256": "e8a08c1850a55c8cba3f2ff96416ff982d8a32f0e88a6e1a5cc4e27002d62f4d"
+      },
+      "alphaXivSearchUrl": "https://www.alphaxiv.org/?query=GR1%20geoscience",
+      "observedResultLabels": [
+        "K2",
+        "GeoGalactica",
+        "RAG for Geoscience",
+        "GeoR-Bench",
+        "Neutrino Geoscience",
+        "GeoRSMLLM",
+        "GeoMMBench",
+        "When Geoscience Meets Foundation Models",
+        "FormationEval",
+        "StefaLand"
+      ],
+      "exactAlphaXivIdentityFound": false,
+      "decision": "independent-guide-permitted-after-primary-fulltext-review",
+      "note": "No result with the target title or method identity in the observed normal GUI search."
+    },
+    {
+      "candidate": "candidate-529e49afeeef9fec",
+      "title": "Grounding What Matters: Evidence-Aware Credit Assignment for Remote Sensing Reasoning",
+      "recordedAt": "2026-12-07T00:16:46+00:00",
+      "observationContext": "Normal signed-in browser 2 searches observed in the immediately preceding task segment; this record does not claim a fresh repeated search.",
+      "officialUrl": "https://aclanthology.org/2026.emnlp-main.2269/",
+      "arxivTitleSearch": {
+        "queryUrl": "https://export.arxiv.org/api/query?search_query=ti%3A%22Grounding+What+Matters%3A+Evidence-Aware+Credit+Assignment+for+Remote+Sensing+Reasoning%22&max_results=5",
+        "checkedAt": "2026-12-06T23:53:45+00:00",
+        "httpStatus": 200,
+        "responseSha256": "7061171d44d609d1b47062145dd9b2f616cdc3708c79d78f97baa2df3f768bdf",
+        "results": []
+      },
+      "focusedArxivLookup": {
+        "query": "ti:\"Grounding What Matters\"",
+        "url": "https://export.arxiv.org/api/query?search_query=ti%3A%22Grounding+What+Matters%22&max_results=8",
+        "status": 200,
+        "checkedAt": "2026-12-06T23:56:09+00:00",
+        "results": [],
+        "sha256": "b7c49daa52b37ccf51e11e0deac174ca607fa8f9a597d5fb3e3197121a9fdcbb"
+      },
+      "alphaXivSearchUrl": "https://www.alphaxiv.org/?query=Grounding%20What%20Matters%20remote%20sensing",
+      "observedResultLabels": [
+        "RSVG-ZeroOV",
+        "Benchmarking Answer-Grounding Consistency",
+        "RSVG",
+        "GeoSearcher",
+        "StableVG",
+        "ProVG",
+        "GeoPixel",
+        "GeoArbiter",
+        "Think and Answer ME",
+        "GeoViS"
+      ],
+      "exactAlphaXivIdentityFound": false,
+      "decision": "independent-guide-permitted-after-primary-fulltext-review",
+      "note": "No result with the target title or RsEvi identity in the observed normal GUI search."
+    },
+    {
+      "candidate": "candidate-8af7f20c1082ba2a",
+      "title": "DLSA: Dual-Level Semantic Alignment with Adaptive Multi-Scale Modeling for Referring Remote Sensing Image Segmentation",
+      "recordedAt": "2026-12-07T00:16:46+00:00",
+      "observationContext": "Normal signed-in browser 2 searches observed in the immediately preceding task segment; this record does not claim a fresh repeated search.",
+      "officialUrl": "https://aclanthology.org/2026.findings-emnlp.1026/",
+      "arxivTitleSearch": {
+        "queryUrl": "https://export.arxiv.org/api/query?search_query=ti%3A%22DLSA%3A+Dual-Level+Semantic+Alignment+with+Adaptive+Multi-Scale+Modeling+for+Referring+Remote+Sensing+Image+Segmentation%22&max_results=5",
+        "checkedAt": "2026-12-06T23:53:58+00:00",
+        "httpStatus": 200,
+        "responseSha256": "db1c3f634541b7c37d33d8bf9a756f286e85aa154bd571beab68eec947f867c5",
+        "results": []
+      },
+      "focusedArxivLookup": {
+        "query": "all:DLSA AND all:\"remote sensing\"",
+        "url": "https://export.arxiv.org/api/query?search_query=all%3ADLSA+AND+all%3A%22remote+sensing%22&max_results=8",
+        "status": 200,
+        "checkedAt": "2026-12-06T23:56:15+00:00",
+        "results": [],
+        "sha256": "f50016f576c15fb318d0bea3fb3ab000b6968b94070b08dbb7e7fb1c88f4814a"
+      },
+      "alphaXivSearchUrl": "https://www.alphaxiv.org/?query=DLSA%20remote%20sensing",
+      "observedResultLabels": [
+        "GRAFT",
+        "RSGPT",
+        "UniTS",
+        "Remote Sensing-Oriented World Model",
+        "RSPrompter",
+        "Remote Sensing ChatGPT",
+        "VLM2GeoVec",
+        "RSRefSeg",
+        "Transformers in Remote Sensing",
+        "Any2Any"
+      ],
+      "exactAlphaXivIdentityFound": false,
+      "decision": "independent-guide-permitted-after-primary-fulltext-review",
+      "note": "No DLSA result in the observed normal GUI search."
+    },
+    {
+      "candidate": "candidate-67ffcc5f383813ff",
+      "title": "AeroVerifier: A Typed Spatial Verifier for Frozen Vision-Language Models in Aerial Visual Question Answering",
+      "recordedAt": "2026-12-07T00:16:46+00:00",
+      "observationContext": "Normal signed-in browser 2 searches observed in the immediately preceding task segment; this record does not claim a fresh repeated search.",
+      "officialUrl": "https://aclanthology.org/2026.findings-emnlp.1125/",
+      "arxivTitleSearch": {
+        "queryUrl": "https://export.arxiv.org/api/query?search_query=ti%3A%22AeroVerifier%3A+A+Typed+Spatial+Verifier+for+Frozen+Vision-Language+Models+in+Aerial+Visual+Question+Answering%22&max_results=5",
+        "checkedAt": "2026-12-06T23:54:12+00:00",
+        "httpStatus": 200,
+        "responseSha256": "39d9e489a207bac741276b21cb701f6f7c462daa72b439d77642966b46699e3c",
+        "results": []
+      },
+      "focusedArxivLookup": {
+        "query": "all:\"AeroVerifier\"",
+        "url": "https://export.arxiv.org/api/query?search_query=all%3A%22AeroVerifier%22&max_results=8",
+        "status": 200,
+        "checkedAt": "2026-12-06T23:56:36+00:00",
+        "results": [],
+        "sha256": "cebfdb743017bef867b9458837f929c9cdc418a411f99b3f882a35757b26c222"
+      },
+      "alphaXivSearchUrl": "https://www.alphaxiv.org/?query=AeroVerifier",
+      "observedResultLabels": [],
+      "exactAlphaXivIdentityFound": false,
+      "decision": "independent-guide-permitted-after-primary-fulltext-review",
+      "note": "Normal search opened an assistant result which cited the original ACL Anthology page. No alphaXiv /abs/ identity was found; an assistant-generated description is not an alphaXiv paper overview."
+    }
+  ],
+  "scope": "No matching identity discovered in official proceedings, exact and focused public arXiv queries, and normal GUI search. This is not a universal absence claim."
+}

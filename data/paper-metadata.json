@@ -23455,6 +23455,86 @@
       "officialPublicationDate": "2026-10",
       "pages": "31104–31120",
       "proceedingsVolume": "Findings of the Association for Computational Linguistics: EMNLP 2026"
+    },
+    "paper-529e49afeeef9f": {
+      "title": "Grounding What Matters: Evidence-Aware Credit Assignment for Remote Sensing Reasoning",
+      "year": 2026,
+      "venue": "EMNLP",
+      "conferenceName": "EMNLP",
+      "authors": [
+        "Miao Ziqi",
+        "Zhanxu Xie",
+        "Liangzhe Han",
+        "Yuan Xiong",
+        "Chen Qian",
+        "Lijun Li",
+        "Weifeng Lv",
+        "Leilei Sun"
+      ],
+      "published": "",
+      "publicationDate": "2026-10",
+      "doi": "10.18653/2026.emnlp-main.2269",
+      "abstract": "Remote sensing has emerged as an important domain for multimodal large language models (MLLMs), where reliable understanding requires locating small, dense, and spatially subtle visual evidence. However, our diagnostic analysis shows that current MLLMs often fail because their reasoning is not grounded to the correct visual evidence, leading to wrong-region attention or missed task-relevant objects. To address this issue, we introduce RsEvi-8B, an evidence-aware remote sensing MLLM that reasons with parseable bounding-box-grounded evidence. To enable this capability, we construct RsEvi-248K, a large-scale supervised dataset spanning VQA, visual grounding, object detection, object counting, and scene classification. The dataset provides verified bounding-box-grounded reasoning traces, where each intermediate visual claim is aligned with supporting evidence regions and filtered for both answer correctness and evidence faithfulness. To improve evidence-faithful reasoning, we further propose the evidence-aware GRPO, which uses an evidence verifier to regulate learning on generated evidence spans while preserving task-level outcome optimization. Extensive experiments across five remote-sensing task families show that RsEvi-8B improves the dataset-balanced average score by 17.15 points over Qwen3-VL-8B-Instruct, establishing explicit visual grounding as a key ingredient for reliable remote-sensing reasoning.",
+      "abstractSource": "EMNLP official proceedings abstract",
+      "metadataSource": "https://aclanthology.org/2026.emnlp-main.2269/",
+      "venueSource": "https://aclanthology.org/2026.emnlp-main.2269/",
+      "authorSource": "https://aclanthology.org/2026.emnlp-main.2269/",
+      "guideSource": "https://aclanthology.org/2026.emnlp-main.2269/",
+      "identityUrls": [
+        "https://aclanthology.org/2026.emnlp-main.2269/"
+      ],
+      "verifiedAt": "2026-12-07",
+      "conferenceTrack": "Main conference long paper",
+      "proceedingsVolume": "Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing",
+      "authorNameOrderProvenance": {
+        "conferenceAuthor": "Miao Ziqi",
+        "mainPdfAuthor": "Ziqi Miao",
+        "position": 1,
+        "decision": "Retain official Anthology bibliography form; PDF displays reversed given/family name order for the same first author in the same source record."
+      },
+      "officialPublicationDate": "2026-10",
+      "pages": "51598–51627"
+    },
+    "paper-8af7f20c1082ba": {
+      "title": "DLSA: Dual-Level Semantic Alignment with Adaptive Multi-Scale Modeling for Referring Remote Sensing Image Segmentation",
+      "year": 2026,
+      "venue": "EMNLP Findings",
+      "conferenceName": "EMNLP",
+      "authors": [
+        "Wei Qu",
+        "Wei Wei",
+        "Shihao Zou",
+        "Zian Cao"
+      ],
+      "published": "",
+      "publicationDate": "2026-10",
+      "doi": "10.18653/2026.findings-emnlp.1026",
+      "abstract": "Referring Remote Sensing Image Segmentation (RRSIS) aims to segment the corresponding target region in a remote sensing image according to a natural-language expression. Compared with conventional referring image segmentation, RRSIS faces more significant scale variations, complex spatial layouts, and visual distractions, placing higher demands on vision–language alignment and multi-scale modeling. To address these challenges, we propose DLSA, a dual-level semantic alignment framework for RRSIS. DLSA introduces semantic alignment at two complementary levels, namely encoding and decoding. At the encoder level, we design Semantic-guided Adaptive Multi-scale Convolution (SgAMC), which explicitly introduces linguistic semantics into receptive-field selection, enabling language-guided adaptive scale modeling. At the decoder level, we introduce Adaptive Late-stage Text Injection (ALTI), which adaptively injects textual semantics into late decoding stages to refine mask reconstruction while preserving the stability of the decoding pathway. Experiments on RRSIS-D and RefSegRS demonstrate that DLSA achieves strong performance, validating the effectiveness of dual-level semantic alignment in remote sensing image scenarios. The source code is publicly available at https://github.com/young-qkl/DLSA .",
+      "abstractSource": "EMNLP official proceedings abstract",
+      "metadataSource": "https://aclanthology.org/2026.findings-emnlp.1026/",
+      "venueSource": "https://aclanthology.org/2026.findings-emnlp.1026/",
+      "authorSource": "https://aclanthology.org/2026.findings-emnlp.1026/",
+      "guideSource": "https://aclanthology.org/2026.findings-emnlp.1026/",
+      "identityUrls": [
+        "https://aclanthology.org/2026.findings-emnlp.1026/"
+      ],
+      "verifiedAt": "2026-12-07",
+      "conferenceTrack": "Findings",
+      "proceedingsVolume": "Findings of the Association for Computational Linguistics: EMNLP 2026",
+      "officialPublicationDate": "2026-10",
+      "pages": "21687–21704",
+      "projectLinkProvenance": [
+        {
+          "url": "https://github.com/young-qkl/DLSA",
+          "resolvedUrl": "https://github.com/young-qkl/DLSA",
+          "httpStatus": 200,
+          "label": "Code",
+          "checkedAt": "2026-12-07T00:15:44+00:00",
+          "sha256": "9ad592ce0d3139ba0b8156e1be6f702f7cbcfb85a03edcc0129cd4b79657dbfb",
+          "titleOrPaperMention": true,
+          "source": "Official paper author-linked repository; exact method title checked in rendered README content."
+        }
+      ]
     }
   }
 }
