@@ -58,14 +58,6 @@ Reusable satellite embeddings, aligned multimodal representations, and studies o
 
 ## Datasets & Benchmarks
 
-### Robustness and Uncertainty
-
 - On the Generalization of Representation Uncertainty in Earth Observation. ICCV'2025. [[Paper](https://www.alphaxiv.org/abs/2503.07082)]
-
-### Geographic Knowledge and Bias Evaluation
-
-- Textual Supervision Enhances Geospatial Representations in Vision-Language Models. ICML'2026. [[Paper](https://www.alphaxiv.org/abs/2606.07172)]
-
-### Multigranularity Geographic Embeddings
-
 - Unifying Knowledge from Diverse Datasets to Enhance Spatial-Temporal Modeling: A Granularity-Adaptive Geographical Embedding Approach. ICML'2025. [[Paper](https://proceedings.mlr.press/v267/wang25cu.html)]
+- Textual Supervision Enhances Geospatial Representations in Vision-Language Models. ICML'2026. [[Paper](https://www.alphaxiv.org/abs/2606.07172)]

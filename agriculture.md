@@ -28,16 +28,8 @@
 
 ## Datasets & Benchmarks
 
-### Geographic Domain Generalization
-
 - The Auto Arborist Dataset: A Large-Scale Benchmark for Multiview Urban Forest Monitoring Under Domain Shift. CVPR'2022. [[Paper](https://openaccess.thecvf.com/content/CVPR2022/html/Beery_The_Auto_Arborist_Dataset_A_Large-Scale_Benchmark_for_Multiview_Urban_CVPR_2022_paper.html) | [Project](https://google.github.io/auto-arborist/)]
-
-### Foundation Model Evaluation
-
-- Benchmarking Geospatial Foundation Models for Agriculture Applications. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2606.29664)]
-- Multi-Modal, Multi-Temporal Geospatial Foundation Models Improve Global Above-Ground Biomass Estimation. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2608.04792)]
-
-### General
-
 - Can Large Multimodal Models Understand Agricultural Scenes? Benchmarking with AgroMind. arXiv'2025. [[Paper](https://www.alphaxiv.org/abs/2505.12207) | [Code](https://github.com/rssysu/AgroMind)]
 - GTPBD: A Fine-Grained Global Terraced Parcel and Boundary Dataset. NeurIPS'2025. [[Paper](https://www.alphaxiv.org/abs/2507.14697) | [Code](https://github.com/Z-ZW-WXQ/GTPBD)]
+- Benchmarking Geospatial Foundation Models for Agriculture Applications. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2606.29664)]
+- Multi-Modal, Multi-Temporal Geospatial Foundation Models Improve Global Above-Ground Biomass Estimation. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2608.04792)]

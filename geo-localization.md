@@ -82,38 +82,18 @@
 
 ## Datasets & Benchmarks
 
-### Geographic Generalization and Representation
-
 - Deep Visual Geo-Localization Benchmark. CVPR'2022. [[Paper](https://www.alphaxiv.org/abs/2204.03444)]
-
-### Geolocation and Cross-View Data
-
 - OpenStreetView-5M: The Many Roads to Global Visual Geolocation. CVPR'2024. [[Paper](https://www.alphaxiv.org/abs/2404.18873)]
-- Pixel-wise Geo-registration of Drone and Satellite Images. ECCV'2026. [[Paper](https://www.alphaxiv.org/abs/2608.28891)]
-
-### Geolocation Privacy and Responsible Use
-
 - Granular Privacy Control for Geolocation with Vision Language Models. EMNLP'2024. [[Paper](https://www.alphaxiv.org/abs/2407.04952)]
-- AI Knows Where You Are: Exposure, Bias, and Inference in Multimodal Geolocation with KoreaGEO. EMNLP'2025. [[Paper](https://www.alphaxiv.org/abs/2506.03371)]
-- GeoShield: Safeguarding Geolocation Privacy from Vision-Language Models via Adversarial Perturbations. AAAI Philosophy and Ethics of AI'2026. [[Paper](https://www.alphaxiv.org/abs/2508.03209)]
-- Disrupting Hierarchical Reasoning: Adversarial Protection for Geographic Privacy in Multimodal Reasoning Models. ICLR'2026. [[Paper](https://www.alphaxiv.org/abs/2512.08503)]
-
-### Geographic Reasoning and Reliability
-
 - GRE Suite: Geo-localization Inference via Fine-Tuned Vision-Language Models and Enhanced Reasoning Chains. NeurIPS'2025. [[Paper](https://www.alphaxiv.org/abs/2505.18700)]
-- GeoArena: Evaluating Open-World Geographic Reasoning in Large Vision-Language Models. ACL'2026. [[Paper](https://www.alphaxiv.org/abs/2509.04334)]
-- GeoRC: A Benchmark for Geolocation Reasoning Chains. ACL'2026. [[Paper](https://www.alphaxiv.org/abs/2601.21278) | [Code](https://github.com/talrejamohit03/GeoRC)]
-
-### Geographic Knowledge and Bias Evaluation
-
+- AI Knows Where You Are: Exposure, Bias, and Inference in Multimodal Geolocation with KoreaGEO. EMNLP'2025. [[Paper](https://www.alphaxiv.org/abs/2506.03371)]
 - From Pixels to Places: A Systematic Benchmark for Evaluating Image Geolocalization Ability in Large Language Models. EMNLP'2026. [[Paper](https://www.alphaxiv.org/abs/2508.01608) | [Code](https://github.com/Lingyao1219/benchmark-reverse-geocoding)]
-- The Sonar Moment: An Audio Geo-Localization Benchmark for Audio-Language Models. ACL Findings'2026. [[Paper](https://www.alphaxiv.org/abs/2601.03227) | [Code](https://github.com/Rising0321/AGL1K)]
-- GeoBrowse: A Geolocation Benchmark for Agentic Tool Use with Expert-Annotated Reasoning Traces. ECCV'2026. [[Paper](https://www.alphaxiv.org/abs/2604.04017)]
-
-### Cross-View Geolocation and Pose Evaluation
-
+- GeoShield: Safeguarding Geolocation Privacy from Vision-Language Models via Adversarial Perturbations. AAAI Philosophy and Ethics of AI'2026. [[Paper](https://www.alphaxiv.org/abs/2508.03209)]
+- GeoArena: Evaluating Open-World Geographic Reasoning in Large Vision-Language Models. ACL'2026. [[Paper](https://www.alphaxiv.org/abs/2509.04334)]
 - GeoX-Bench: Benchmarking Cross-View Geo-Localization and Pose Estimation Capabilities of Large Multimodal Models. AAAI'2026. [[Paper](https://www.alphaxiv.org/abs/2511.13259) | [Code](https://github.com/IntMeGroup/GeoX-Bench)]
-
-### Embodied Aerial Navigation
-
+- Disrupting Hierarchical Reasoning: Adversarial Protection for Geographic Privacy in Multimodal Reasoning Models. ICLR'2026. [[Paper](https://www.alphaxiv.org/abs/2512.08503)]
+- The Sonar Moment: An Audio Geo-Localization Benchmark for Audio-Language Models. ACL Findings'2026. [[Paper](https://www.alphaxiv.org/abs/2601.03227) | [Code](https://github.com/Rising0321/AGL1K)]
+- GeoRC: A Benchmark for Geolocation Reasoning Chains. ACL'2026. [[Paper](https://www.alphaxiv.org/abs/2601.21278) | [Code](https://github.com/talrejamohit03/GeoRC)]
 - Beyond Matching to Tiles: Bridging Unaligned Aerial and Satellite Views for Vision-Only UAV Navigation. CVPR'2026. [[Paper](https://www.alphaxiv.org/abs/2603.22153)]
+- GeoBrowse: A Geolocation Benchmark for Agentic Tool Use with Expert-Annotated Reasoning Traces. ECCV'2026. [[Paper](https://www.alphaxiv.org/abs/2604.04017)]
+- Pixel-wise Geo-registration of Drone and Satellite Images. ECCV'2026. [[Paper](https://www.alphaxiv.org/abs/2608.28891)]

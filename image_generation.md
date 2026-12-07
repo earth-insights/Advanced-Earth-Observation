@@ -67,16 +67,8 @@
 
 ## Datasets & Benchmarks
 
-### Geographic Knowledge and Bias Evaluation
-
 - Inspecting the Geographical Representativeness of Images from Text-to-Image Models. ICCV'2023. [[Paper](https://www.alphaxiv.org/abs/2305.11080)]
 - DIG In: Evaluating Disparities in Image Generations with Indicators for Geographic Diversity. ICLR'2024. [[Paper](https://www.alphaxiv.org/abs/2308.06198) | [Code](https://github.com/facebookresearch/DIG-In)]
-
-### Geographic Generalization and Representation
-
-- GeoDiv: Framework For Measuring Geographical Diversity In Text-To-Image Models. ICLR'2026. [[Paper](https://www.alphaxiv.org/abs/2602.22120) | [Project](https://abhipsabasu.github.io/geodiv) | [Code](https://github.com/moha23/geodiv)]
-
-### Optical Image Generation
-
 - A Multi-modal, Multi-GSD, Multi-scene Remote Sensing Dataset and Benchmark for Text-to-Image Generation. NeurIPS'2024. [[Paper](https://proceedings.neurips.cc/paper_files/paper/2024/hash/1697e3fb412da11dc9488249f9e7bbc9-Abstract-Datasets_and_Benchmarks_Track.html) | [Code](https://github.com/ljl5261/MMM-RS)]
 - Text2Earth: Unlocking Text-driven Remote Sensing Image Generation with a Global-Scale Dataset and a Foundation Model. GRSM'2025. [[Paper](https://www.alphaxiv.org/abs/2501.00895) | [Code](https://github.com/chen-yang-liu/Text2Earth)]
+- GeoDiv: Framework For Measuring Geographical Diversity In Text-To-Image Models. ICLR'2026. [[Paper](https://www.alphaxiv.org/abs/2602.22120) | [Project](https://abhipsabasu.github.io/geodiv) | [Code](https://github.com/moha23/geodiv)]

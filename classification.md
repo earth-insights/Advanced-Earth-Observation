@@ -41,10 +41,5 @@
 
 ## Datasets & Benchmarks
 
-### Geographic Knowledge and Bias Evaluation
-
 - GeoDE: a Geographically Diverse Evaluation Dataset for Object Recognition. NeurIPS'2023. [[Paper](https://www.alphaxiv.org/abs/2301.02560)]
-
-### Efficient Architecture Search
-
 - HyTAS: A Hyperspectral Image Transformer Architecture Search Benchmark and Analysis. ECCV'2024. [[Paper](https://www.alphaxiv.org/abs/2407.16269)]

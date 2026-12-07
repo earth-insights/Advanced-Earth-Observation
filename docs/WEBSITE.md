@@ -47,8 +47,10 @@ citation review; candidate hits are not automatically added to the library.
 The temporary expansion schedule is separate from weekly maintenance.
 
 Datasets and benchmarks belong under `## Datasets & Benchmarks` in the relevant
-research topic, with `###` headings for finer groupings. Treat this as an ordinary
-subtopic, using the same subtopic selector and nested paths as other sections.
+research topic, without finer groupings or `###` headings inside this section.
+Merge its paper entries in chronological order. Treat this as an ordinary
+subtopic, using the same subtopic selector as other sections, and keep the label
+`Datasets & Benchmarks` in English in both language modes.
 Do not add a dedicated sidebar entry, a global dataset-only filter or a separate
 dataset block in the complete paper index. `benchmarks.md` and `large_dataset.md`
 are compatibility indexes, not independent research topics. Their former website

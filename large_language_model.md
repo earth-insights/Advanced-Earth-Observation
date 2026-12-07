@@ -132,35 +132,37 @@
 
 ## Datasets & Benchmarks
 
-### Geographic Knowledge and Bias Evaluation
-
+- RSGPT: A Remote Sensing Vision Language Model and Benchmark. arXiv'2023. [[Paper](https://www.alphaxiv.org/abs/2307.15266) | [Code](https://github.com/Lavender105/RSGPT)]
 - Geographical Erasure in Language Generation. Findings of EMNLP'2023. [[Paper](https://www.alphaxiv.org/abs/2310.14777)]
+- Good at captioning, bad at counting: Benchmarking GPT-4V on Earth observation data. CVPRW'2024. [[Paper](https://www.alphaxiv.org/abs/2401.17600) | [Code](https://vleo.danielz.ch/)]
 - Large Language Models are Geographically Biased. ICML'2024. [[Paper](https://www.alphaxiv.org/abs/2402.02680)]
-- MapEval: A Map-Based Evaluation of Geo-Spatial Reasoning in Foundation Models. ICML'2025. [[Paper](https://www.alphaxiv.org/abs/2501.00316)]
-
-### Vision-Language and Open-Vocabulary Data
-
 - ChatEarthNet: A Global-Scale Image-Text Dataset Empowering Vision-Language Geo-Foundation Models. arXiv'2024. [[Paper](https://www.alphaxiv.org/abs/2402.11325)]
+- VRSBench: A Versatile Vision-Language Benchmark Dataset for Remote Sensing Image Understanding. arXiv'2024. [[Paper](https://www.alphaxiv.org/abs/2406.12384) | [Code](https://vrsbench.github.io/)]
+- RS-GPT4V: A Unified Multimodal Instruction-Following Dataset for Remote Sensing Image Understanding. arXiv'2024. [[Paper](https://www.alphaxiv.org/abs/2406.12479) | [Project](https://github.com/GeoX-Lab/RS-GPT4V)]
+- STBench: Assessing the Ability of Large Language Models in Spatio-Temporal Analysis. arXiv'2024. [[Paper](https://www.alphaxiv.org/abs/2406.19065) | [Code](https://github.com/LwbXc/STBench)]
+- UrBench: A Comprehensive Benchmark for Evaluating Large Multimodal Models in Multi-View Urban Scenarios. arXiv'2024. [[Paper](https://www.alphaxiv.org/abs/2408.17267)]
+- ClimateIQA: A New Dataset and Benchmark to Advance Vision-Language Models in Meteorology Anomalies Analysis. KDD'2025. [[Paper](https://www.alphaxiv.org/abs/2406.09838) | [Code](https://github.com/AlexJJJChen/Climate-Zoo)]
+- SkySenseGPT: A Fine-Grained Instruction Tuning Dataset and Model for Remote Sensing Vision-Language Understanding. arXiv'2025. [[Paper](https://www.alphaxiv.org/abs/2406.10100) | [Code](https://github.com/Luo-Z13/SkySenseGPT)]
+- MAPWise: Evaluating Vision-Language Models for Advanced Map Queries. NAACL'2025. [[Paper](https://www.alphaxiv.org/abs/2409.00255)]
+- CLLMate: A Multimodal Benchmark for Weather and Climate Events Forecasting. EMNLP'2025. [[Paper](https://www.alphaxiv.org/abs/2409.19058)]
+- GEOBench-VLM: Benchmarking Vision-Language Models for Geospatial Tasks. ICCV'2025. [[Paper](https://www.alphaxiv.org/abs/2411.19325) | [Code](https://github.com/The-AI-Alliance/GEO-Bench-VLM)]
+- MapEval: A Map-Based Evaluation of Geo-Spatial Reasoning in Foundation Models. ICML'2025. [[Paper](https://www.alphaxiv.org/abs/2501.00316)]
 - SARChat-Bench-2M: A Multi-Task Vision-Language Benchmark for SAR Image Interpretation. arXiv'2025. [[Paper](https://www.alphaxiv.org/abs/2502.08168) | [Project](https://github.com/JimmyMa99/SARChat)]
 - GAIA: A Global, Multi-modal, Multi-scale Vision-Language Dataset for Remote Sensing Image Analysis. arXiv'2025. [[Paper](https://www.alphaxiv.org/abs/2502.09598) | [Project](https://github.com/Orion-AI-Lab/GAIA)]
+- A Vision Centric Remote Sensing Benchmark. arXiv'2025. [[Paper](https://www.alphaxiv.org/abs/2503.15816)]
 - SARLANG-1M: A Benchmark for Vision-Language Modeling in SAR Image Understanding. arXiv'2025. [[Paper](https://www.alphaxiv.org/abs/2504.03254) | [Project](https://github.com/Jimmyxichen/SARLANG-1M)]
+- Remote Sensing Retrieval-Augmented Generation: Bridging Remote Sensing Imagery and Comprehensive Knowledge with a Multi-Modal Dataset and Retrieval-Augmented Generation Model. arXiv'2025. [[Paper](https://www.alphaxiv.org/abs/2504.04988)]
+- Towards Efficient Benchmarking of Foundation Models in Remote Sensing: A Capabilities Encoding Approach. CVPRW'2025. [[Paper](https://openaccess.thecvf.com/content/CVPR2025W/MORSE/html/Adorni_Towards_Efficient_Benchmarking_of_Foundation_Models_in_Remote_Sensing_A_CVPRW_2025_paper.html) | [Code](https://github.com/pierreadorni/capabilities-encoding)]
+- Can Large Multimodal Models Understand Agricultural Scenes? Benchmarking with AgroMind. arXiv'2025. [[Paper](https://www.alphaxiv.org/abs/2505.12207) | [Code](https://github.com/rssysu/AgroMind)]
 - HyperCap: Hyperspectral Land Cover Captioning Dataset for Vision Language Models. arXiv'2025. [[Paper](https://www.alphaxiv.org/abs/2505.12217) | [Project](https://github.com/arya-domain/HyperCap)]
 - DisasterM3: A Remote Sensing Vision-Language Dataset for Disaster Damage Assessment and Response. arXiv'2025. [[Paper](https://www.alphaxiv.org/abs/2505.21089) | [Project](https://github.com/Junjue-Wang/DisasterM3)]
-
-### Geographic Reasoning and Reliability
-
-- STBench: Assessing the Ability of Large Language Models in Spatio-Temporal Analysis. arXiv'2024. [[Paper](https://www.alphaxiv.org/abs/2406.19065) | [Code](https://github.com/LwbXc/STBench)]
+- A2Seek: Towards Reasoning-Centric Benchmark for Aerial Anomaly Understanding. NeurIPS'2025. [[Paper](https://www.alphaxiv.org/abs/2505.21962) | [Project](https://2-mo.github.io/A2Seek/)]
 - GeoChain: Multimodal Chain-of-Thought for Geographic Reasoning. Findings of EMNLP'2025. [[Paper](https://www.alphaxiv.org/abs/2506.00785)]
+- Landsat-Bench: Datasets and Benchmarks for Landsat Foundation Models. arXiv'2025. [[Paper](https://www.alphaxiv.org/abs/2506.08780) | [Code](https://github.com/isaaccorley/landsatbench)]
 - MapIQ: Evaluating Multimodal Large Language Models for Map Question Answering. COLM'2025. [[Paper](https://www.alphaxiv.org/abs/2507.11625)]
+- MONITRS: Multimodal Observations of Natural Incidents Through Remote Sensing. NeurIPS'2025. [[Paper](https://www.alphaxiv.org/abs/2507.16228) | [Code](https://github.com/ShreelekhaR/MONITRS)]
 - Mitigating Geospatial Knowledge Hallucination in Large Language Models: Benchmarking and Dynamic Factuality Aligning. Findings of EMNLP'2025. [[Paper](https://www.alphaxiv.org/abs/2507.19586)]
 - TurnBack: A Geospatial Route Cognition Benchmark for Large Language Models through Reverse Route. EMNLP'2025. [[Paper](https://www.alphaxiv.org/abs/2509.18173)]
-
-### Vision-Language Understanding and Reasoning
-
-- UrBench: A Comprehensive Benchmark for Evaluating Large Multimodal Models in Multi-View Urban Scenarios. arXiv'2024. [[Paper](https://www.alphaxiv.org/abs/2408.17267)]
-- MAPWise: Evaluating Vision-Language Models for Advanced Map Queries. NAACL'2025. [[Paper](https://www.alphaxiv.org/abs/2409.00255)]
-- A Vision Centric Remote Sensing Benchmark. arXiv'2025. [[Paper](https://www.alphaxiv.org/abs/2503.15816)]
-- MONITRS: Multimodal Observations of Natural Incidents Through Remote Sensing. NeurIPS'2025. [[Paper](https://www.alphaxiv.org/abs/2507.16228) | [Code](https://github.com/ShreelekhaR/MONITRS)]
 - A Benchmark for Ultra-High-Resolution Remote Sensing MLLMs. arXiv'2025. [[Paper](https://www.alphaxiv.org/abs/2512.17319) | [Project](https://github.com/Yunkaidang/RSHR)]
 - Answering Complex Geographic Questions by Adaptive Reasoning with Visual Context and External Commonsense Knowledge. ACL'2025. [[Paper](https://aclanthology.org/2025.acl-long.1239/)]
 - CityLens: Evaluating Large Vision-Language Models for Urban Socioeconomic Sensing. ICLR'2026. [[Paper](https://www.alphaxiv.org/abs/2506.00530) | [Project](https://github.com/tsinghua-fib-lab/CityLens)]
@@ -170,45 +172,14 @@
 - EarthSpatialBench: Benchmarking Spatial Reasoning Capabilities of Multimodal LLMs on Earth Imagery. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2602.15918)]
 - OmniEarth: A Benchmark for Evaluating Vision-Language Models in Geospatial Tasks. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2603.09471)]
 - GeoHeight-Bench: Towards Height-Aware Multimodal Reasoning in Remote Sensing. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2603.25565)]
+- GeoMMBench and GeoMMAgent: Toward Expert-Level Multimodal Intelligence in Geoscience and Remote Sensing. CVPR'2026. [[Paper](https://www.alphaxiv.org/abs/2604.08896)]
+- K-MetBench: A Multi-Dimensional Benchmark for Fine-Grained Evaluation of Expert Reasoning, Locality, and Multimodality in Meteorology. ACL Findings'2026. [[Paper](https://www.alphaxiv.org/abs/2604.24645) | [Code](https://github.com/kmetbench/kmetbench-release) | [Project](https://kmetbench.github.io/)]
 - SenseBench: A Benchmark for Remote Sensing Low-Level Visual Perception and Description in Large Vision-Language Models. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2605.10576) | [Project](https://github.com/Zhong-Chenchen/SenseBench)]
 - MMClima: A Framework for Multimodal Climate Science Data and Evaluation. ICML Poster'2026. [[Paper](https://www.alphaxiv.org/abs/2606.10194)]
 - Evaluating and Enhancing Negation Comprehension in Remote Sensing MLLMs. ECCV'2026. [[Paper](https://www.alphaxiv.org/abs/2606.20177)]
 - TerraLogic: A Benchmark for Hierarchical Geospatial Reasoning in Earth Observation. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2607.12497) | [Project](https://github.com/Ireliya/TerraLogic)]
+- LongEarth-R1: Benchmarking and Aligning Vision-Language Models for Long-Horizon Earth Observation Reasoning. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2608.13344)]
 - Benchmarking Answer-Grounding Consistency in Remote Sensing Visual Question Answering. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2610.13636) | [Project](https://github.com/pingggg516/AESP-Evaluation)]
 - RICapBench: A Fine-Grained Visual Understanding Benchmark Dataset for Vision-Language Models in Remote Sensing. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2611.16413) | [Project](https://github.com/Xldln/RICapBench)]
 - SARFACT: Benchmarking Task Answers and Visual Evidence for SAR Vision-Language Understanding. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2612.03378)]
-
-### Open-Vocabulary Evaluation
-
-- GeoMMBench and GeoMMAgent: Toward Expert-Level Multimodal Intelligence in Geoscience and Remote Sensing. CVPR'2026. [[Paper](https://www.alphaxiv.org/abs/2604.08896)]
-
-### General
-
-- RSGPT: A Remote Sensing Vision Language Model and Benchmark. arXiv'2023. [[Paper](https://www.alphaxiv.org/abs/2307.15266) | [Code](https://github.com/Lavender105/RSGPT)]
-- Good at captioning, bad at counting: Benchmarking GPT-4V on Earth observation data. CVPRW'2024. [[Paper](https://www.alphaxiv.org/abs/2401.17600) | [Code](https://vleo.danielz.ch/)]
-- VRSBench: A Versatile Vision-Language Benchmark Dataset for Remote Sensing Image Understanding. arXiv'2024. [[Paper](https://www.alphaxiv.org/abs/2406.12384) | [Code](https://vrsbench.github.io/)]
-- SkySenseGPT: A Fine-Grained Instruction Tuning Dataset and Model for Remote Sensing Vision-Language Understanding. arXiv'2025. [[Paper](https://www.alphaxiv.org/abs/2406.10100) | [Code](https://github.com/Luo-Z13/SkySenseGPT)]
-- GEOBench-VLM: Benchmarking Vision-Language Models for Geospatial Tasks. ICCV'2025. [[Paper](https://www.alphaxiv.org/abs/2411.19325) | [Code](https://github.com/The-AI-Alliance/GEO-Bench-VLM)]
-- Towards Efficient Benchmarking of Foundation Models in Remote Sensing: A Capabilities Encoding Approach. CVPRW'2025. [[Paper](https://openaccess.thecvf.com/content/CVPR2025W/MORSE/html/Adorni_Towards_Efficient_Benchmarking_of_Foundation_Models_in_Remote_Sensing_A_CVPRW_2025_paper.html) | [Code](https://github.com/pierreadorni/capabilities-encoding)]
-- Can Large Multimodal Models Understand Agricultural Scenes? Benchmarking with AgroMind. arXiv'2025. [[Paper](https://www.alphaxiv.org/abs/2505.12207) | [Code](https://github.com/rssysu/AgroMind)]
-- Landsat-Bench: Datasets and Benchmarks for Landsat Foundation Models. arXiv'2025. [[Paper](https://www.alphaxiv.org/abs/2506.08780) | [Code](https://github.com/isaaccorley/landsatbench)]
-
-### Generalist and Multisensor Models
-
-- RS-GPT4V: A Unified Multimodal Instruction-Following Dataset for Remote Sensing Image Understanding. arXiv'2024. [[Paper](https://www.alphaxiv.org/abs/2406.12479) | [Project](https://github.com/GeoX-Lab/RS-GPT4V)]
-- Remote Sensing Retrieval-Augmented Generation: Bridging Remote Sensing Imagery and Comprehensive Knowledge with a Multi-Modal Dataset and Retrieval-Augmented Generation Model. arXiv'2025. [[Paper](https://www.alphaxiv.org/abs/2504.04988)]
-
-### Earth System and Ocean Language Models
-
-- ClimateIQA: A New Dataset and Benchmark to Advance Vision-Language Models in Meteorology Anomalies Analysis. KDD'2025. [[Paper](https://www.alphaxiv.org/abs/2406.09838) | [Code](https://github.com/AlexJJJChen/Climate-Zoo)]
-- CLLMate: A Multimodal Benchmark for Weather and Climate Events Forecasting. EMNLP'2025. [[Paper](https://www.alphaxiv.org/abs/2409.19058)]
-- K-MetBench: A Multi-Dimensional Benchmark for Fine-Grained Evaluation of Expert Reasoning, Locality, and Multimodality in Meteorology. ACL Findings'2026. [[Paper](https://www.alphaxiv.org/abs/2604.24645) | [Code](https://github.com/kmetbench/kmetbench-release) | [Project](https://kmetbench.github.io/)]
-
-### Grounded Reasoning and Reinforcement Learning
-
-- A2Seek: Towards Reasoning-Centric Benchmark for Aerial Anomaly Understanding. NeurIPS'2025. [[Paper](https://www.alphaxiv.org/abs/2505.21962) | [Project](https://2-mo.github.io/A2Seek/)]
-- LongEarth-R1: Benchmarking and Aligning Vision-Language Models for Long-Horizon Earth Observation Reasoning. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2608.13344)]
-
-### Geographic Knowledge and Spatial Reasoning
-
 - UrbanGeoEval: A City-Scale Benchmark for Evaluating Large Language Models in Geospatial Reasoning. ACL'2026. [[Paper](https://aclanthology.org/2026.acl-long.1867/) | [Code](https://github.com/mtskyyy/UrbanGeoEval)]

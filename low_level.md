@@ -46,14 +46,6 @@
 
 ## Datasets & Benchmarks
 
-### Earth-System Observation Benchmarks
-
 - RainNet: A Large-Scale Imagery Dataset and Benchmark for Spatial Precipitation Downscaling. NeurIPS'2022. [[Paper](https://www.alphaxiv.org/abs/2012.09700) | [Project](https://neuralchen.github.io/RainNet/)]
-
-### Vision-Language Understanding and Reasoning
-
-- SenseBench: A Benchmark for Remote Sensing Low-Level Visual Perception and Description in Large Vision-Language Models. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2605.10576) | [Project](https://github.com/Zhong-Chenchen/SenseBench)]
-
-### Cloud Removal
-
 - AllClear: A Comprehensive Dataset and Benchmark for Cloud Removal in Satellite Imagery. NeurIPS'2024. [[Paper](https://www.alphaxiv.org/abs/2410.23891) | [Project](https://allclear.cs.cornell.edu) | [Code](https://github.com/Zhou-Hangyu/allclear)]
+- SenseBench: A Benchmark for Remote Sensing Low-Level Visual Perception and Description in Large Vision-Language Models. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2605.10576) | [Project](https://github.com/Zhong-Chenchen/SenseBench)]

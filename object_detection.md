@@ -71,26 +71,9 @@
 
 ## Datasets & Benchmarks
 
-### Multiview Aerial Perception
-
 - Multiview Aerial Visual RECognition (MAVREC): Can Multi-view Improve Aerial Visual Perception?. CVPR'2024. [[Paper](https://www.alphaxiv.org/abs/2312.04548)]
-
-### Robustness and Uncertainty
-
 - Benchmarking Object Detectors under Real-World Distribution Shifts in Satellite Imagery. CVPR'2025. [[Paper](https://www.alphaxiv.org/abs/2503.19202)]
-
-### Vision-Language and Open-Vocabulary Data
-
 - AerialVG: A Challenging Benchmark for Aerial Visual Grounding by Exploring Positional Relations. ICCV'2025. [[Paper](https://www.alphaxiv.org/abs/2504.07836) | [Code](https://github.com/Ideal-ljl/AerialVG)]
-
-### Open-Vocabulary Evaluation
-
-- OVEarth-Bench: Evaluating Category Breadth and Query Diversity for Open-Vocabulary Earth Observation. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2607.27278) | [Project](https://earth-insights.github.io/OVEarth-bench/)]
-
-### Open-Vocabulary
-
 - Cross-Modal Enhancement and Benchmark for UAV-based Open-Vocabulary Object Detection. arXiv'2025. [[Paper](https://www.alphaxiv.org/abs/2509.06011)]
-
-### Language-Guided Grounding and Counting
-
+- OVEarth-Bench: Evaluating Category Breadth and Query Diversity for Open-Vocabulary Earth Observation. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2607.27278) | [Project](https://earth-insights.github.io/OVEarth-bench/)]
 - A Unified Framework and Dataset for Oriented Object Visual Grounding in Remote Sensing. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2609.28230) | [Project](https://github.com/wokaikaixinxin/ai4rs)]

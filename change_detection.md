@@ -68,27 +68,13 @@
 
 ## Datasets & Benchmarks
 
-### Temporal and Change Monitoring
-
 - DynamicEarthNet: Daily Multi-Spectral Satellite Dataset for Semantic Change Segmentation. CVPR'2022. [[Paper](https://www.alphaxiv.org/abs/2203.12560)]
-- MONITRS: Multimodal Observations of Natural Incidents Through Remote Sensing. NeurIPS'2025. [[Paper](https://www.alphaxiv.org/abs/2507.16228) | [Code](https://github.com/ShreelekhaR/MONITRS)]
-- RSCC: A Large-Scale Remote Sensing Change Caption Dataset for Disaster Events. NeurIPS'2025. [[Paper](https://www.alphaxiv.org/abs/2509.01907) | [Code](https://github.com/Bili-Sakura/RSCC)]
-
-### Vision-Language Understanding and Reasoning
-
-- RSRCC: A Remote Sensing Regional Change Comprehension Benchmark Constructed via Retrieval-Augmented Best-of-𝑁 Ranking. NeurIPS'2026. [[Paper](https://www.alphaxiv.org/abs/2604.20623)]
-
-### Change Detection Data Generation
-
 - Syntheworld: A large-scale synthetic dataset for land cover mapping and building change detection. WACV'2024. [[Paper](https://openaccess.thecvf.com/content/WACV2024/html/Song_SyntheWorld_A_Large-Scale_Synthetic_Dataset_for_Land_Cover_Mapping_and_WACV_2024_paper.html) | [Code](https://github.com/JTRNEO/SyntheWorld)]
-- Open-vocabulary generative vision-language models for creating a large-scale remote sensing change detection dataset. [[Paper](https://www.sciencedirect.com/science/article/pii/S0924271625001595?ref=pdf_download&fr=RR-2&rr=9dc7a1840bc03dbd) | [Code](http://gpcv.whu.edu.cn/data)]
-
-### Language-Guided Change Understanding
-
 - CCExpert: Advancing MLLM Capability in Remote Sensing Change Captioning with Difference-Aware Integration and a Foundational Dataset. arXiv'2024. [[Paper](https://www.alphaxiv.org/abs/2411.11360) | [Project](https://github.com/Meize0729/CCExpert)]
-
-### LLM-based Change Detection
-
 - CHOICE: Benchmarking the Remote Sensing Capabilities of Large Vision-Language Models. arXiv'2025. [[Paper](https://www.alphaxiv.org/abs/2411.18145) | [Code](https://github.com/ShawnAn-WHU/CHOICE)]
 - DynamicVL: Benchmarking Multimodal Large Language Models for Dynamic City Understanding. arXiv'2025. [[Paper](https://www.alphaxiv.org/abs/2505.21076)]
+- MONITRS: Multimodal Observations of Natural Incidents Through Remote Sensing. NeurIPS'2025. [[Paper](https://www.alphaxiv.org/abs/2507.16228) | [Code](https://github.com/ShreelekhaR/MONITRS)]
+- RSCC: A Large-Scale Remote Sensing Change Caption Dataset for Disaster Events. NeurIPS'2025. [[Paper](https://www.alphaxiv.org/abs/2509.01907) | [Code](https://github.com/Bili-Sakura/RSCC)]
 - Towards Comprehensive Interactive Change Understanding in Remote Sensing: A Large-scale Dataset and Dual-granularity Enhanced VLM. [[Paper](https://www.alphaxiv.org/abs/2509.23105)]
+- Open-vocabulary generative vision-language models for creating a large-scale remote sensing change detection dataset. [[Paper](https://www.sciencedirect.com/science/article/pii/S0924271625001595?ref=pdf_download&fr=RR-2&rr=9dc7a1840bc03dbd) | [Code](http://gpcv.whu.edu.cn/data)]
+- RSRCC: A Remote Sensing Regional Change Comprehension Benchmark Constructed via Retrieval-Augmented Best-of-𝑁 Ranking. NeurIPS'2026. [[Paper](https://www.alphaxiv.org/abs/2604.20623)]

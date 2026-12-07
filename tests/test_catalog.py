@@ -269,12 +269,12 @@ class StrictCatalogFixtureTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "Missing bilingual guide"):
             self.catalog()
 
-    def test_resource_subsection_retains_parent_and_topic(self):
-        (self.root / 'sample.md').write_text("## Datasets & Benchmarks\n### Navigation\n- A small remote sensing study. arXiv'24. [[Paper](https://arxiv.org/abs/2401.00001)]\n", encoding='utf-8')
+    def test_subsection_retains_parent_and_topic(self):
+        (self.root / 'sample.md').write_text("## Tool Use\n### Navigation\n- A small remote sensing study. arXiv'24. [[Paper](https://arxiv.org/abs/2401.00001)]\n", encoding='utf-8')
         catalog, errors = self.catalog()
         self.assertEqual(errors, [])
         membership = catalog['papers'][0]['memberships'][0]
-        self.assertEqual((membership['topic'],membership['section'],membership['subsection']), ('sample','Datasets & Benchmarks','Navigation'))
+        self.assertEqual((membership['topic'],membership['section'],membership['subsection']), ('sample','Tool Use','Navigation'))
 
     def test_affiliation_provenance_is_required(self):
         path = self.root / 'data/paper-affiliations.json'
@@ -395,6 +395,13 @@ class RepositoryAndStaticSiteTests(unittest.TestCase):
         report = json.loads((ROOT / 'research/2026-12-taxonomy-migration.json').read_text(encoding='utf-8'))
         resources = {p['id'] for p in self.catalog['papers'] if any(m['section'] == 'Datasets & Benchmarks' for m in p['memberships'])}
         self.assertTrue(set(report['migratedPaperIds']) <= resources)
+        for topic in topics:
+            memberships = [(p, m) for p in self.catalog['papers'] for m in p['memberships']
+                           if m['topic'] == topic and m['section'] == 'Datasets & Benchmarks']
+            self.assertTrue(all(not m.get('subsection') for _, m in memberships))
+            in_source_order = sorted(memberships, key=lambda item: item[1]['line'])
+            self.assertEqual([p['id'] for p, _ in in_source_order],
+                             [p['id'] for p, _ in sorted(in_source_order, key=lambda item: sync_catalog.chrono(item[0]))])
         for paper in self.catalog['papers']:
             if paper.get('affiliations'):
                 self.assertTrue(sync_catalog.public_url(paper['affiliationSource']['url']))

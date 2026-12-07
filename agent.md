@@ -84,34 +84,17 @@ See also [agent evaluation](#datasets--benchmarks).
 
 ## Datasets & Benchmarks
 
-### Agent Evaluation and Navigation
-
 - AerialVLN: Vision-and-Language Navigation for UAVs. ICCV'2023. [[Paper](https://www.alphaxiv.org/abs/2308.06735)]
+- CityNav: A Large-Scale Dataset for Real-World Aerial Navigation. ICCV'2025. [[Paper](https://www.alphaxiv.org/abs/2406.14240)]
 - UrbanVideo-Bench: Benchmarking Vision-Language Models on Embodied Intelligence with Video Data in Urban Spaces. ACL'2025. [[Paper](https://www.alphaxiv.org/abs/2503.06157)]
+- ThinkGeo: Evaluating Tool-Augmented Agents for Remote Sensing Tasks. arXiv'2025. [[Paper](https://www.alphaxiv.org/abs/2505.23752) | [Code](https://github.com/mbzuai-oryx/ThinkGeo)]
+- Foundation Model Selection for Remote Sensing via a Constraint-Aware Agent. ECCV'2026. [[Paper](https://www.alphaxiv.org/abs/2511.17442) | [Project](https://github.com/be-chen/REMSA)]
 - NeSy-Route: A Neural-Symbolic Benchmark for Constrained Route Planning in Remote Sensing. ECCV'2026. [[Paper](https://www.alphaxiv.org/abs/2603.16307)]
+- Beyond Matching to Tiles: Bridging Unaligned Aerial and Satellite Views for Vision-Only UAV Navigation. CVPR'2026. [[Paper](https://www.alphaxiv.org/abs/2603.22153)]
+- GeoBrowse: A Geolocation Benchmark for Agentic Tool Use with Expert-Annotated Reasoning Traces. ECCV'2026. [[Paper](https://www.alphaxiv.org/abs/2604.04017)]
+- EVGeoQA: Benchmarking LLMs on Dynamic, Multi-Objective Geo-Spatial Exploration. ACL Findings'2026. [[Paper](https://www.alphaxiv.org/abs/2604.07070) | [Code](https://github.com/kg-bnu/EVGeoQA)]
 - GeoMMBench and GeoMMAgent: Toward Expert-Level Multimodal Intelligence in Geoscience and Remote Sensing. CVPR'2026. [[Paper](https://www.alphaxiv.org/abs/2604.08896)]
 - EO-Gym: A Multimodal, Interactive Environment for Earth Observation Agents. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2605.01250)]
 - Can LLM Agents Respond to Disasters? Benchmarking Heterogeneous Geospatial Reasoning in Emergency Operations. NeurIPS'2026. [[Paper](https://www.alphaxiv.org/abs/2605.11633) | [Project](https://github.com/Junjue-Wang/DORA)]
 - SatNav: A Scalable Benchmark for Long-Horizon UAV Vision-Language Navigation from Satellite Imagery. NeurIPS'2026. [[Paper](https://www.alphaxiv.org/abs/2609.31507)]
 - PhiLiveBench: Benchmarking LLMs in Agentic Frameworks for Earth Observation. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2612.03735)]
-
-### Embodied Aerial Navigation
-
-- CityNav: A Large-Scale Dataset for Real-World Aerial Navigation. ICCV'2025. [[Paper](https://www.alphaxiv.org/abs/2406.14240)]
-- Beyond Matching to Tiles: Bridging Unaligned Aerial and Satellite Views for Vision-Only UAV Navigation. CVPR'2026. [[Paper](https://www.alphaxiv.org/abs/2603.22153)]
-
-### Foundation Model Evaluation
-
-- Foundation Model Selection for Remote Sensing via a Constraint-Aware Agent. ECCV'2026. [[Paper](https://www.alphaxiv.org/abs/2511.17442) | [Project](https://github.com/be-chen/REMSA)]
-
-### Geographic Knowledge and Bias Evaluation
-
-- GeoBrowse: A Geolocation Benchmark for Agentic Tool Use with Expert-Annotated Reasoning Traces. ECCV'2026. [[Paper](https://www.alphaxiv.org/abs/2604.04017)]
-
-### Geographic Reasoning and Reliability
-
-- EVGeoQA: Benchmarking LLMs on Dynamic, Multi-Objective Geo-Spatial Exploration. ACL Findings'2026. [[Paper](https://www.alphaxiv.org/abs/2604.07070) | [Code](https://github.com/kg-bnu/EVGeoQA)]
-
-### Tool Use and Geospatial Workflows
-
-- ThinkGeo: Evaluating Tool-Augmented Agents for Remote Sensing Tasks. arXiv'2025. [[Paper](https://www.alphaxiv.org/abs/2505.23752) | [Code](https://github.com/mbzuai-oryx/ThinkGeo)]

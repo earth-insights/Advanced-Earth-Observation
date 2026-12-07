@@ -131,35 +131,18 @@
 
 ## Datasets & Benchmarks
 
-### Earth-System Observation Benchmarks
-
 - RainNet: A Large-Scale Imagery Dataset and Benchmark for Spatial Precipitation Downscaling. NeurIPS'2022. [[Paper](https://www.alphaxiv.org/abs/2012.09700) | [Project](https://neuralchen.github.io/RainNet/)]
-
-### Geographic Knowledge and Bias Evaluation
-
+- The Auto Arborist Dataset: A Large-Scale Benchmark for Multiview Urban Forest Monitoring Under Domain Shift. CVPR'2022. [[Paper](https://openaccess.thecvf.com/content/CVPR2022/html/Beery_The_Auto_Arborist_Dataset_A_Large-Scale_Benchmark_for_Multiview_Urban_CVPR_2022_paper.html) | [Project](https://google.github.io/auto-arborist/)]
 - Fairness and Representation in Satellite-Based Poverty Maps: Evidence of Urban-Rural Disparities and Their Impacts on Downstream Policy. IJCAI AI for Good'2023. [[Paper](https://www.alphaxiv.org/abs/2305.01783)]
-
-### Expert Meteorological Reasoning
-
+- ClimSim: A large multi-scale dataset for hybrid physics-ML climate emulation. NeurIPS'2023. [[Paper](https://www.alphaxiv.org/abs/2306.08754v4) | [Project](https://leap-stc.github.io/ClimSim)]
+- ClimateLearn: Benchmarking Machine Learning for Weather and Climate Modeling. NeurIPS'2023. [[Paper](https://www.alphaxiv.org/abs/2307.01909) | [Code](https://github.com/aditya-grover/climate-learn)]
+- ClimateLearn: Benchmarking Machine Learning for Weather and Climate Modeling. NeurIPS'2023. [[Paper](https://www.alphaxiv.org/abs/2307.01909) | [Code](https://github.com/aditya-grover/climate-learn)]
+- SatBird: a Dataset for Bird Species Distribution Modeling using Remote Sensing and Citizen Science Data. NeurIPS'2023. [[Paper](https://www.alphaxiv.org/abs/2311.00936) | [Code](https://github.com/RolnickLab/SatBird)]
+- ClimateSet: A Large-Scale Climate Model Dataset for Machine Learning. NeurIPS'2023. [[Paper](https://www.alphaxiv.org/abs/2311.03721) | [Project](https://climateset.github.io)]
+- ChaosBench: A Multi-Channel, Physics-Based Benchmark for Subseasonal-to-Seasonal Climate Prediction. NeurIPS'2024. [[Paper](https://www.alphaxiv.org/abs/2402.00712) | [Project](https://leap-stc.github.io/ChaosBench) | [Code](https://github.com/leap-stc/ChaosBench)]
 - WeatherQA: Can Multimodal Language Models Reason about Severe Weather?. arXiv'2024. [[Paper](https://www.alphaxiv.org/abs/2406.11217) | [Code](https://github.com/chengqianma/WeatherQA)]
 - ClimateIQA: A New Dataset and Benchmark to Advance Vision-Language Models in Meteorology Anomalies Analysis. KDD'2025. [[Paper](https://www.alphaxiv.org/abs/2406.09838) | [Code](https://github.com/AlexJJJChen/Climate-Zoo)]
+- CLLMate: A Multimodal Benchmark for Weather and Climate Events Forecasting. EMNLP'2025. [[Paper](https://www.alphaxiv.org/abs/2409.19058)]
 - AtmosSci-Bench: Evaluating the Recent Advance of Large Language Model for Atmospheric Science. NeurIPS'2025. [[Paper](https://www.alphaxiv.org/abs/2502.01159) | [Code](https://github.com/Relaxed-System-Lab/AtmosSci-Bench)]
 - WXImpactBench: A Disruptive Weather Impact Understanding Benchmark for Evaluating Large Language Models. ACL Findings'2025. [[Paper](https://www.alphaxiv.org/abs/2505.20249) | [Code](https://github.com/Michaelyya/WXImpactBench)]
 - K-MetBench: A Multi-Dimensional Benchmark for Fine-Grained Evaluation of Expert Reasoning, Locality, and Multimodality in Meteorology. ACL Findings'2026. [[Paper](https://www.alphaxiv.org/abs/2604.24645) | [Code](https://github.com/kmetbench/kmetbench-release) | [Project](https://kmetbench.github.io/)]
-
-### Biodiversity and Species Distribution Modeling
-
-- The Auto Arborist Dataset: A Large-Scale Benchmark for Multiview Urban Forest Monitoring Under Domain Shift. CVPR'2022. [[Paper](https://openaccess.thecvf.com/content/CVPR2022/html/Beery_The_Auto_Arborist_Dataset_A_Large-Scale_Benchmark_for_Multiview_Urban_CVPR_2022_paper.html) | [Project](https://google.github.io/auto-arborist/)]
-- SatBird: a Dataset for Bird Species Distribution Modeling using Remote Sensing and Citizen Science Data. NeurIPS'2023. [[Paper](https://www.alphaxiv.org/abs/2311.00936) | [Code](https://github.com/RolnickLab/SatBird)]
-
-### Climate Science Data and Evaluation
-
-- ClimSim: A large multi-scale dataset for hybrid physics-ML climate emulation. NeurIPS'2023. [[Paper](https://www.alphaxiv.org/abs/2306.08754v4) | [Project](https://leap-stc.github.io/ClimSim)]
-- ClimateLearn: Benchmarking Machine Learning for Weather and Climate Modeling. NeurIPS'2023. [[Paper](https://www.alphaxiv.org/abs/2307.01909) | [Code](https://github.com/aditya-grover/climate-learn)]
-- ClimateSet: A Large-Scale Climate Model Dataset for Machine Learning. NeurIPS'2023. [[Paper](https://www.alphaxiv.org/abs/2311.03721) | [Project](https://climateset.github.io)]
-- ChaosBench: A Multi-Channel, Physics-Based Benchmark for Subseasonal-to-Seasonal Climate Prediction. NeurIPS'2024. [[Paper](https://www.alphaxiv.org/abs/2402.00712) | [Project](https://leap-stc.github.io/ChaosBench) | [Code](https://github.com/leap-stc/ChaosBench)]
-- CLLMate: A Multimodal Benchmark for Weather and Climate Events Forecasting. EMNLP'2025. [[Paper](https://www.alphaxiv.org/abs/2409.19058)]
-
-### Climate Downscaling
-
-- ClimateLearn: Benchmarking Machine Learning for Weather and Climate Modeling. NeurIPS'2023. [[Paper](https://www.alphaxiv.org/abs/2307.01909) | [Code](https://github.com/aditya-grover/climate-learn)]

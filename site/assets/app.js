@@ -24,7 +24,6 @@
     zh:{library:'论文库',about:'关于本站',heroDescription:'探索地球观测的研究前沿。',collectionLabel:'探索论文库',browseTopics:'按主题浏览',readingList:'我的阅读清单',sidebarNote:'立足地球，连接新的研究视野。',searchLabel:'搜索论文库',searchPlaceholder:'搜索论文、方法、作者或中文导读…',year:'年份',subtopic:'子主题',allYears:'全部年份',allSubtopics:'全部子主题',withCode:'含代码',sort:'排序',oldest:'时间升序',newest:'最新优先',az:'标题 A–Z',allResearch:'全部研究',reset:'重置筛选 ↺',noResults:'没有找到相关论文',trySearch:'试试更宽泛的关键词，或选择其他研究主题。',aboutLabel:'关于研究地图',aboutTitle:'拓宽研究视野，<br><em>深入每篇论文。</em>',aboutCopy:'浏览地球观测研究中的方法、数据集与应用。',contribute:'一起完善这份研究地图',footer:'开放知识，连接我们共同的地球。',readGuide:'阅读导读',paper:'论文',code:'代码',question:'研究问题',method:'核心方法',contribution:'研究价值',guide:'AI 论文导读',abstract:'论文摘要',researchBrief:'研究简介',originalOverview:'alphaXiv 原文入口',viewPaper:'阅读论文',save:'加入阅读清单',unsave:'移出阅读清单',savedToast:'已加入阅读清单',removedToast:'已移出阅读清单',copied:'已复制 BibTeX',copyFail:'暂时无法复制，请复制下方引用文本。',copyCitation:'复制 BibTeX',permalink:'打开独立详情页 ↗',source:'来源',guideNote:'AI 导读，依据以下来源独立生成。',showing:(a,b,n)=>`共 ${n} 篇，当前显示 ${a}–${b} 篇`,page:(p,n)=>`第 ${p} / ${n} 页`,prev:'← 上一页',next:'下一页 →',allTopics:'全部主题',loadError:'论文库暂时加载失败。请刷新页面，或前往 GitHub 仓库浏览。',limitedBasis:'依据作者项目材料',arxivBasis:'依据论文摘要',updated:'更新于',back:'← 返回论文库',skipPapers:'跳转到论文',skipPaper:'跳转到论文正文',home:'Advanced Earth Observation 首页',mainNav:'主导航',topicNav:'主题导航',researchTopics:'研究主题',resultsPages:'结果分页',guideLanguage:'导读语言',switchLanguage:'Switch to English',closeDetails:'关闭论文详情',expandTopics:'展开主题',collapseTopics:'收起主题',loading:'正在加载论文库…',citePaper:'引用本文',fieldNotes:'论文导读',authorMaterials:'作者材料'}
   };
   Object.assign(i18n.en, {
-    datasetsBenchmarks:'Datasets & Benchmarks',
     highlightsNav:'Update picks', updateLabel:'THE LATEST REPOSITORY UPDATE',
     highlightsTitle:'A few papers to start with.', highlightsDescription:'latest papers',
     globeLabel:'Interactive Earth. Drag or use left and right arrow keys to rotate.',
@@ -34,7 +33,6 @@
     visitorUnavailable:'Open the visitor map on MapMyVisitors.'
   });
   Object.assign(i18n.zh, {
-    datasetsBenchmarks:'数据集与基准',
     highlightsNav:'更新精选', updateLabel:'本次更新精选',
     highlightsTitle:'从这几篇开始探索。', highlightsDescription:'最新论文',
     globeLabel:'交互地球。拖动鼠标或使用左右方向键旋转。',
@@ -48,7 +46,6 @@
   const href = p => new URL(`papers/${encodeURIComponent(p.id)}/`, base).href;
   const topicFor = id => catalog.topics.find(x => x.id === id);
   const sectionPath = m => m.section + (m.subsection ? ' / ' + m.subsection : '');
-  const sectionLabel = value => value.replace('Datasets & Benchmarks', t('datasetsBenchmarks'));
   function tagKey(value){return String(value).normalize('NFKC').toLowerCase().replace(/[^a-z0-9\u4e00-\u9fff]/g,'').replace(/^agents$/,'agent').replace(/^foundationmodels?$/,'foundationmodel').replace(/^embeddings$/,'embedding');}
   function displayTags(p,topic){
     const seen=new Set([tagKey(topicName(topic)),...({agent:['agent'],pretraining:['foundationmodel'],embeddings:['embedding']}[topic.id]||[])]);
@@ -159,7 +156,7 @@
     }).join('');
     $('#saved-count').textContent=[...saved].filter(id=>catalog.papers.some(p=>p.id===id)).length;
   }
-  function fillSections(){const el=$('#section-filter');if(!el)return;const sections=state.topic?[...new Set(catalog.papers.flatMap(p=>p.memberships.filter(m=>m.topic===state.topic)).sort((a,b)=>a.sectionOrder-b.sectionOrder||a.line-b.line).flatMap(m=>m.subsection?[m.section,sectionPath(m)]:[m.section]))]:[];el.innerHTML=`<option value="">${esc(t('allSubtopics'))}</option>`+sections.filter(s=>s!=='General').map(s=>`<option value="${esc(s)}">${s.includes(' / ')?'↳ ':''}${esc(sectionLabel(s))}</option>`).join('');if(!sections.includes(state.section))state.section='';el.value=state.section;el.disabled=!state.topic;}
+  function fillSections(){const el=$('#section-filter');if(!el)return;const sections=state.topic?[...new Set(catalog.papers.flatMap(p=>p.memberships.filter(m=>m.topic===state.topic)).sort((a,b)=>a.sectionOrder-b.sectionOrder||a.line-b.line).flatMap(m=>m.subsection?[m.section,sectionPath(m)]:[m.section]))]:[];el.innerHTML=`<option value="">${esc(t('allSubtopics'))}</option>`+sections.filter(s=>s!=='General').map(s=>`<option value="${esc(s)}">${s.includes(' / ')?'↳ ':''}${esc(s)}</option>`).join('');if(state.section.startsWith('Datasets & Benchmarks / ')&&sections.includes('Datasets & Benchmarks'))state.section='Datasets & Benchmarks';if(!sections.includes(state.section))state.section='';el.value=state.section;el.disabled=!state.topic;}
   function searchData(p){return [p.title,...p.authors,...(p.affiliations||[]),...(p.aliases||[]),p.abstract,...(p.tags||[]),...p.topics.map(x=>{const a=topicFor(x);return `${a.name} ${a.nameZh}`;}),...p.memberships.map(m=>sectionPath(m)),...Object.values(p.guide?.en||{}),...Object.values(p.guide?.zh||{})].join(' ').normalize('NFKC').toLowerCase();}
   function filtered(){const terms=state.query.normalize('NFKC').toLowerCase().trim().split(/\s+/).filter(Boolean);let papers=catalog.papers.filter(p=>(!state.topic||p.topics.includes(state.topic))&&(!state.year||String(p.year)===state.year)&&(!state.section||p.memberships.some(m=>(!state.topic||m.topic===state.topic)&&(m.section===state.section||sectionPath(m)===state.section)))&&(!state.code||codeLink(p))&&(!state.saved||saved.has(p.id))&&terms.every(term=>p.searchText.includes(term)));papers.sort(comparePapers);return papers;}
   function card(p){const topic=topicFor(state.topic||p.topics[0]);const summary=guidePreview(p);return `<article class="paper-card">${bookmark(p)}<div class="card-meta"><span class="year-badge">${esc(p.year||'—')}</span><span class="venue-badge">${esc(p.venue||'Research')}</span></div><h3><a href="${esc(href(p))}" data-open="${esc(p.id)}">${esc(p.title)}</a></h3>${affiliationHTML(p,true)}<p class="card-description">${esc(summary)}</p><div class="card-tags"><span class="tag">${esc(topicName(topic))}</span>${displayTags(p,topic).map(tag=>`<span class="tag">${esc(tag)}</span>`).join('')}</div><div class="card-footer"><button class="guide-button" data-open="${esc(p.id)}" type="button">${esc(t('readGuide'))} <span aria-hidden="true">↗</span></button><div class="external-links"><a href="${safe(paperLink(p))}" target="_blank" rel="noopener noreferrer">${esc(isAlphaXiv(paperLink(p))?'alphaXiv':t('paper'))} ↗</a>${codeLink(p)?`<a href="${safe(codeLink(p).url)}" target="_blank" rel="noopener noreferrer">${esc(t('code'))} ↗</a>`:''}</div></div></article>`;}

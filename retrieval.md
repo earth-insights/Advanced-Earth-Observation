@@ -24,6 +24,4 @@
 
 ## Datasets & Benchmarks
 
-### Vision-Language and Open-Vocabulary Data
-
 - PatternCIR Benchmark and TisCIR: Advancing Zero-Shot Composed Image Retrieval in Remote Sensing. IJCAI'2025. [[Paper](https://ijcai.org/proceedings/2025/171)]

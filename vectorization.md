@@ -15,15 +15,7 @@
 
 ## Datasets & Benchmarks
 
-### Geolocation and Cross-View Data
-
 - OpenSatMap: A Fine-grained High-resolution Satellite Dataset for Large-scale Map Construction. NeurIPS'2024. [[Paper](https://www.alphaxiv.org/abs/2410.23278) | [Project](https://opensatmap.github.io)]
-
-### Building and Mapping Data
-
-- GlobalBuildingAtlas: An Open Global and Complete Dataset of Building Polygons, Heights and LoD1 3D Models. arXiv'2025. [[Paper](https://www.alphaxiv.org/abs/2506.04106) | [Code](https://github.com/zhu-xlab/GlobalBuildingAtlas)]
-
-### Vector Mapping and Structured Extraction
-
 - Towards Satellite Image Road Graph Extraction: A Global-Scale Dataset and A Novel Method. CVPR'2025. [[Paper](https://www.alphaxiv.org/abs/2411.16733)]
+- GlobalBuildingAtlas: An Open Global and Complete Dataset of Building Polygons, Heights and LoD1 3D Models. arXiv'2025. [[Paper](https://www.alphaxiv.org/abs/2506.04106) | [Code](https://github.com/zhu-xlab/GlobalBuildingAtlas)]
 - IRSAMAP: A Large-Scale, High-Resolution, Multi-Class Vector Map Dataset for Remote Sensing. TGRS'2025. [[Paper](https://ieeexplore.ieee.org/document/11129926) | [Dataset](https://github.com/ucas-dlg/IRSAMap)]
