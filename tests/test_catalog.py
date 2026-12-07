@@ -89,6 +89,13 @@ def sample_paper(pid="arxiv-2401.00001"):
 
 
 class SafetyAndOrderingTests(unittest.TestCase):
+    def test_abstract_display_unwraps_prose_formatting_and_keeps_source_safe(self):
+        source = r"We introduce \textit{CityGPT} and \textbf{nested \emph{SWFT}}; $x_{t}$ <script>x</script>."
+        display = build_site.abstract_text(source)
+        self.assertEqual(display, 'We introduce CityGPT and nested SWFT; $x_{t}$ <script>x</script>.')
+        self.assertIn(r'\textit{CityGPT}', source)
+        self.assertNotIn('<script>', build_site.esc(display))
+
     def test_public_urls_reject_active_local_and_credential_schemes(self):
         rejected = [None, "", "javascript:alert(1)", "data:text/html,<script>x</script>",
                     "file:///etc/passwd", "//example.org/paper", "https:///paper",

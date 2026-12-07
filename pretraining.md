@@ -117,6 +117,7 @@ See also [surveys](surveys.md), [benchmarks](benchmarks.md), and [Earth observat
 - RSTeller: Scaling up visual language modeling in remote sensing with rich linguistic semantics from openly available data and large language models. ISPRS P&RS'2025. [[Paper](https://doi.org/10.1016/j.isprsjprs.2025.05.002) | [Code](https://github.com/SlytherinGe/RSTeller)]
 - SLIP-RS: Structured-Attribute Language-Image Pre-Training for Remote Sensing Object Detection. ICML'2026. [[Paper](https://www.alphaxiv.org/abs/2605.23144)]
 - AlignJEPA: Predictive Vision-Language Alignment for Remote Sensing Foundation Models. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2608.15456)]
+- Exploring the Potential of Contrastive Language-Image Pre-training for Multi-Source Remote Sensing Data. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2609.03391)]
 - SARCLIP: a multimodal foundation framework for SAR imagery via contrastive language-image pre-training. ISPRS P&RS'2026. [[Paper](https://doi.org/10.1016/j.isprsjprs.2025.10.017) | [Code](https://github.com/CAESAR-Radi/SARCLIP)]
 
 ## Multimodal Embeddings

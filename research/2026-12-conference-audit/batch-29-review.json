@@ -1,0 +1,131 @@
+{
+  "checkedAt": "2026-12-07T01:07:52+00:00",
+  "papers": [
+    {
+      "candidate": "candidate-0caaa75bb10d5170",
+      "paperId": "arxiv-2609.03391",
+      "checkedAt": "2026-12-07T01:07:52+00:00",
+      "decision": "include",
+      "reason": "Spectral-spatial basis decomposition adapts CLIP patch embeddings to arbitrary spectral channels and jointly aligns RGB, SAR, MSI and HSI in a shared language-image space.",
+      "sources": [
+        "https://arxiv.org/abs/2609.03391",
+        "https://arxiv.org/abs/2609.03391"
+      ],
+      "basis": "Official proceedings identity, ordered authors, date and track; verified arXiv identity and non-withdrawal; substantive method or evaluation contribution; full alphaXiv EN/ZH bodies. Bibliography parsing is separately audited.",
+      "memberships": [
+        {
+          "file": "pretraining.md",
+          "section": "Image-Text Contrastive Learning"
+        }
+      ]
+    },
+    {
+      "candidate": "candidate-3eee276084d375f4",
+      "paperId": "arxiv-2609.02187",
+      "checkedAt": "2026-12-07T01:07:52+00:00",
+      "decision": "include",
+      "reason": "A native multi-image interface, joint vision-language LoRA and evidence-consistency preference optimization adapt general-purpose VLMs to multispectral and SAR interpretation.",
+      "sources": [
+        "https://arxiv.org/abs/2609.02187",
+        "https://arxiv.org/abs/2609.02187"
+      ],
+      "basis": "Official proceedings identity, ordered authors, date and track; verified arXiv identity and non-withdrawal; substantive method or evaluation contribution; full alphaXiv EN/ZH bodies. Bibliography parsing is separately audited.",
+      "memberships": [
+        {
+          "file": "large_language_model.md",
+          "section": "Generalist and Multisensor Models"
+        }
+      ]
+    },
+    {
+      "candidate": "candidate-777839e2a3a28369",
+      "paperId": "arxiv-2609.01289",
+      "checkedAt": "2026-12-07T01:07:52+00:00",
+      "decision": "include",
+      "reason": "An algorithm-agnostic LVLM agent inspects spectral-library and abundance-map evidence, then merges or discards endmembers and re-estimates abundances to refine numerical unmixing pipelines.",
+      "sources": [
+        "https://arxiv.org/abs/2609.01289",
+        "https://arxiv.org/abs/2609.01289"
+      ],
+      "basis": "Official proceedings identity, ordered authors, date and track; verified arXiv identity and non-withdrawal; substantive method or evaluation contribution; full alphaXiv EN/ZH bodies. Bibliography parsing is separately audited.",
+      "memberships": [
+        {
+          "file": "agent.md",
+          "section": "Tool Use and Geospatial Workflows"
+        }
+      ]
+    }
+  ],
+  "addedPaperIds": [
+    "arxiv-2609.03391",
+    "arxiv-2609.02187",
+    "arxiv-2609.01289"
+  ],
+  "metadataUpgradedIds": [],
+  "deduplication": {
+    "candidate-0caaa75bb10d5170": {
+      "paperId": "arxiv-2609.03391",
+      "normalizedTitles": [
+        "exploringthepotentialofcontrastivelanguageimagepretrainingformultisourceremotesensingdata"
+      ],
+      "doi": "",
+      "existingMatches": []
+    },
+    "candidate-3eee276084d375f4": {
+      "paperId": "arxiv-2609.02187",
+      "normalizedTitles": [
+        "lightweightadaptationofgeneralpurposevlmsformultispectralandsarimageunderstanding"
+      ],
+      "doi": "",
+      "existingMatches": []
+    },
+    "candidate-777839e2a3a28369": {
+      "paperId": "arxiv-2609.01289",
+      "normalizedTitles": [
+        "agenticmultimodalmodelsforenvironmentalhyperspectralunmixing"
+      ],
+      "doi": "",
+      "existingMatches": []
+    }
+  },
+  "preservedExistingGuides": 765,
+  "cacheCleanup": {
+    "files": 6,
+    "bytes": 59147
+  },
+  "downloadedPdfs": 0,
+  "bibliographyAudit": "twenty-ninth-primary-reference-review.json",
+  "identityAndProjectsAudit": "twenty-ninth-identity-and-project-review.json",
+  "validation": {
+    "checkedAt": "2026-12-07T01:09:15+00:00",
+    "unitTests": {
+      "passed": 53,
+      "failed": 0
+    },
+    "strictBuild": {
+      "papers": 768,
+      "memberships": 857,
+      "topics": 21,
+      "warnings": 0
+    },
+    "preservedCatalogRecords": 765,
+    "oldMetadataExact": true,
+    "oldTrackedGuideDiffs": 0,
+    "catalogPositionNote": "Only sourceOrder and membership line positions differ where new entries are inserted; all prior IDs, semantic fields and memberships remain exact.",
+    "citationGraphPreservation": {
+      "oldNodes": 5859,
+      "newNodes": 5909,
+      "oldEdges": 7880,
+      "newEdges": 7936,
+      "oldNodesExact": true,
+      "allOldObservationsRetained": true
+    },
+    "parsedReferenceTitles": 121,
+    "bibliographyParserScope": "Verified document identity and actual bibliography anchors; quote, author-colon and multi-block layouts handled separately. Parsed reference title strings still require independent target identity/relevance review before inclusion. No claim of full-paper close reading."
+  },
+  "abstractDisplayFix": {
+    "rawSourcePreserved": true,
+    "scope": "Unwrap known TeX prose formatting commands at static and dynamic display only. Math and imported alphaXiv bodies remain untouched.",
+    "tests": 53
+  }
+}

@@ -41,6 +41,7 @@ See also [agent evaluation](benchmarks.md#open-vocabulary-and-agent-evaluation).
 - RS-Claw: Progressive Active Tool Exploration via Hierarchical Skill Trees for Remote Sensing Agents. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2605.13391)]
 - Bringing Agentic Search to Earth Observation Data Discovery. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2607.02387)]
 - HiRS-Agent: A Hierarchical Multi-Agent System for Reliable Long-Horizon Remote Sensing Task Solving. ACMMM'2026. [[Paper](https://www.alphaxiv.org/abs/2608.30672) | [Project](https://github.com/IntelliSensing/HiRS-Agent)]
+- Agentic Multimodal Models for Environmental Hyperspectral Unmixing. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2609.01289)]
 - Earth-Agent-Pro: Towards Real-World Full-Chain Earth Observation with Agents. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2609.12533)]
 - CitySTAR: Agent-Driven Structured and Topology-Aware Reasoning for Open-Vocabulary Urban 3D Grounding. NeurIPS Poster'2026. [[Paper](https://www.alphaxiv.org/abs/2609.19911)]
 - WeaveAgent: A Two-Stage Tool-Routing Agent for Ultra-High-Resolution Remote Sensing Imagery. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2609.31234)]

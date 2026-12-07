@@ -55,6 +55,7 @@
 - Uni-RS: A Spatially Faithful Unified Understanding and Generation Model for Remote Sensing. IJCAI'2026. [[Paper](https://www.alphaxiv.org/abs/2601.17673)]
 - SkyNative: A Native Multimodal Architecture for Remote Sensing Vision-Language Understanding. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2605.17949)]
 - Earth-OneVision: Extending Remote Sensing Multimodal Large Language Models to More Sensor Modalities and Tasks. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2606.10819)]
+- Lightweight Adaptation of General-Purpose VLMs for Multispectral and SAR Image Understanding. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2609.02187)]
 - Towards True Multispectral Vision-Language Models for Earth Observation. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2611.40970)]
 
 ## Grounded Reasoning and Reinforcement Learning

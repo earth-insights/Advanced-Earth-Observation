@@ -1,0 +1,377 @@
+{
+  "checkedAt": "2026-12-07T01:08:43+00:00",
+  "papers": {
+    "candidate-0caaa75bb10d5170": {
+      "title": "Exploring the Potential of Contrastive Language-Image Pre-training for Multi-Source Remote Sensing Data",
+      "url": "https://arxiv.org/abs/2609.03391",
+      "venue": "arXiv",
+      "year": 2026,
+      "status": "needs-abstract-review",
+      "existingPaperId": null,
+      "discoveries": [
+        {
+          "source": "Google Scholar cited-by GUI",
+          "sourceUrl": "https://scholar.google.com/scholar?start=160&hl=en&scisbd=1&as_sdt=2005&sciodt=0,5&cites=11844459546479019649&scipsc=",
+          "seed": "SpectralGPT",
+          "direction": "cited-by",
+          "depth": 1,
+          "paper": "https://arxiv.org/abs/2609.03391",
+          "edge": "scholar-edge-3a5aa905ff11709a5ec8e475",
+          "checkedAt": "2026-12-07T00:50:34+00:00"
+        }
+      ],
+      "discoveredAt": "2026-12-07T00:50:34+00:00",
+      "candidate": "candidate-0caaa75bb10d5170",
+      "arxivTitleSearch": {
+        "queryUrl": "https://export.arxiv.org/api/query?id_list=2609.03391",
+        "checkedAt": "2026-12-07T00:58:14+00:00",
+        "results": [
+          {
+            "id": "http://arxiv.org/abs/2609.03391v2",
+            "title": "Exploring the Potential of Contrastive Language-Image Pre-training for Multi-Source Remote Sensing Data",
+            "authors": [
+              "Xiangyang Miao",
+              "Kelu Yao",
+              "Yekai Huang",
+              "Xiaogang Xu",
+              "Junxiao Xue",
+              "Minjun Shen",
+              "Chenghui Lv",
+              "Shanji Liu",
+              "Yaying Chen",
+              "Chao Li"
+            ],
+            "published": "2026-09-03T05:45:31Z",
+            "updated": "2026-09-16T02:04:14Z",
+            "abstract": "Contrastive language-image learning (CLIP) has become a key paradigm for remote sensing vision-language understanding. However, existing remote sensing contrastive learning methods are mostly built on RGB-oriented CLIP architectures, making it difficult to exploit heterogeneous sensors such as SAR, multi-spectral imaging (MSI), and hyperspectral imaging (HSI). To address this limitation, we propose OmniRSCLIP, an end-to-end contrastive learning framework that supports multi-source sensor inputs for remote sensing vision-language modeling. The key idea is to extend CLIP beyond its fixed RGB input interface without breaking the pretrained visual knowledge. To this end, OmniRSCLIP introduces Spectral-Spatial Basis Decomposition (SSBD), which formulates arbitrary-channel adaptation as a basis recomposition problem: pretrained CLIP patch embeddings provide transferable spatial bases, while wavelength-conditioned coefficients span sensor-specific embedding kernels within a constrained visual prior space. This design avoids forcing heterogeneous sensors into a fixed-channel input space, while aligning them in a unified image-text semantic space. We further introduce a spectral-context-aware mask-based contrastive learning scheme to suppress modality-specific redundant features and enhance fine-grained image-text alignment. Finally, to support multi-modal training, we construct OmniRS5M, the first large-scale remote sensing image-text corpus covering RGB, SAR, MSI, and HSI. Experiments on retrieval, zero-shot classification, and semantic localization show that OmniRSCLIP preserves strong RGB-domain performance while effectively extending CLIP to heterogeneous remote sensing modalities.",
+            "doi": "",
+            "journalRef": "",
+            "comment": "9 pages, 4 figures, 5 tables",
+            "existingMatches": []
+          }
+        ]
+      },
+      "arxivMetadata": {
+        "id": "http://arxiv.org/abs/2609.03391v2",
+        "title": "Exploring the Potential of Contrastive Language-Image Pre-training for Multi-Source Remote Sensing Data",
+        "authors": [
+          "Xiangyang Miao",
+          "Kelu Yao",
+          "Yekai Huang",
+          "Xiaogang Xu",
+          "Junxiao Xue",
+          "Minjun Shen",
+          "Chenghui Lv",
+          "Shanji Liu",
+          "Yaying Chen",
+          "Chao Li"
+        ],
+        "published": "2026-09-03T05:45:31Z",
+        "updated": "2026-09-16T02:04:14Z",
+        "abstract": "Contrastive language-image learning (CLIP) has become a key paradigm for remote sensing vision-language understanding. However, existing remote sensing contrastive learning methods are mostly built on RGB-oriented CLIP architectures, making it difficult to exploit heterogeneous sensors such as SAR, multi-spectral imaging (MSI), and hyperspectral imaging (HSI). To address this limitation, we propose OmniRSCLIP, an end-to-end contrastive learning framework that supports multi-source sensor inputs for remote sensing vision-language modeling. The key idea is to extend CLIP beyond its fixed RGB input interface without breaking the pretrained visual knowledge. To this end, OmniRSCLIP introduces Spectral-Spatial Basis Decomposition (SSBD), which formulates arbitrary-channel adaptation as a basis recomposition problem: pretrained CLIP patch embeddings provide transferable spatial bases, while wavelength-conditioned coefficients span sensor-specific embedding kernels within a constrained visual prior space. This design avoids forcing heterogeneous sensors into a fixed-channel input space, while aligning them in a unified image-text semantic space. We further introduce a spectral-context-aware mask-based contrastive learning scheme to suppress modality-specific redundant features and enhance fine-grained image-text alignment. Finally, to support multi-modal training, we construct OmniRS5M, the first large-scale remote sensing image-text corpus covering RGB, SAR, MSI, and HSI. Experiments on retrieval, zero-shot classification, and semantic localization show that OmniRSCLIP preserves strong RGB-domain performance while effectively extending CLIP to heterogeneous remote sensing modalities.",
+        "doi": "",
+        "journalRef": "",
+        "comment": "9 pages, 4 figures, 5 tables",
+        "existingMatches": []
+      },
+      "officialTitle": "Exploring the Potential of Contrastive Language-Image Pre-training for Multi-Source Remote Sensing Data",
+      "officialAuthors": [
+        "Xiangyang Miao",
+        "Kelu Yao",
+        "Yekai Huang",
+        "Xiaogang Xu",
+        "Junxiao Xue",
+        "Minjun Shen",
+        "Chenghui Lv",
+        "Shanji Liu",
+        "Yaying Chen",
+        "Chao Li"
+      ],
+      "officialAbstract": "Contrastive language-image learning (CLIP) has become a key paradigm for remote sensing vision-language understanding. However, existing remote sensing contrastive learning methods are mostly built on RGB-oriented CLIP architectures, making it difficult to exploit heterogeneous sensors such as SAR, multi-spectral imaging (MSI), and hyperspectral imaging (HSI). To address this limitation, we propose OmniRSCLIP, an end-to-end contrastive learning framework that supports multi-source sensor inputs for remote sensing vision-language modeling. The key idea is to extend CLIP beyond its fixed RGB input interface without breaking the pretrained visual knowledge. To this end, OmniRSCLIP introduces Spectral-Spatial Basis Decomposition (SSBD), which formulates arbitrary-channel adaptation as a basis recomposition problem: pretrained CLIP patch embeddings provide transferable spatial bases, while wavelength-conditioned coefficients span sensor-specific embedding kernels within a constrained visual prior space. This design avoids forcing heterogeneous sensors into a fixed-channel input space, while aligning them in a unified image-text semantic space. We further introduce a spectral-context-aware mask-based contrastive learning scheme to suppress modality-specific redundant features and enhance fine-grained image-text alignment. Finally, to support multi-modal training, we construct OmniRS5M, the first large-scale remote sensing image-text corpus covering RGB, SAR, MSI, and HSI. Experiments on retrieval, zero-shot classification, and semantic localization show that OmniRSCLIP preserves strong RGB-domain performance while effectively extending CLIP to heterogeneous remote sensing modalities.",
+      "existingMatches": [],
+      "officialPublished": "2026-09-03",
+      "track": "Preprint",
+      "officialUrl": "https://arxiv.org/abs/2609.03391",
+      "arxivLandingCheck": {
+        "checkedAt": "2026-12-07T00:58:41+00:00",
+        "url": "https://arxiv.org/abs/2609.03391",
+        "title": "Exploring the Potential of Contrastive Language-Image Pre-training for Multi-Source Remote Sensing Data",
+        "authors": [
+          "Xiangyang Miao",
+          "Kelu Yao",
+          "Yekai Huang",
+          "Xiaogang Xu",
+          "Junxiao Xue",
+          "Minjun Shen",
+          "Chenghui Lv",
+          "Shanji Liu",
+          "Yaying Chen",
+          "Chao Li"
+        ],
+        "withdrawn": false,
+        "sha256": "af6e8d33a850e50f5a515865a0bf408490ffd18d6b668a9c5d59b247933c3738",
+        "htmlLinks": [
+          "https://arxiv.org/html/2609.03391v2",
+          "https://arxiv.org/html/2609.03391v2"
+        ]
+      },
+      "primaryHtmlProjectEvidence": {
+        "url": "https://arxiv.org/html/2609.03391v2",
+        "sha256": "6c595ecb56c16d9db281ef1eb6f0fef6592003170f6e2c7ecb40a03aea8772f8",
+        "links": [
+          "https://github.com/arXiv/html_feedback/issues",
+          "https://github.com/brucemiller/LaTeXML/wiki/Porting-LaTeX-packages-for-LaTeXML",
+          "https://github.com/brucemiller/LaTeXML/issues"
+        ]
+      },
+      "projectLinkChecks": []
+    },
+    "candidate-3eee276084d375f4": {
+      "title": "Lightweight Adaptation of General-Purpose VLMs for Multispectral and SAR Image Understanding",
+      "url": "https://arxiv.org/abs/2609.02187",
+      "venue": "arXiv",
+      "year": 2026,
+      "status": "needs-abstract-review",
+      "existingPaperId": null,
+      "discoveries": [
+        {
+          "source": "Google Scholar cited-by GUI",
+          "sourceUrl": "https://scholar.google.com/scholar?start=160&hl=en&scisbd=1&as_sdt=2005&sciodt=0,5&cites=11844459546479019649&scipsc=",
+          "seed": "SpectralGPT",
+          "direction": "cited-by",
+          "depth": 1,
+          "paper": "https://arxiv.org/abs/2609.02187",
+          "edge": "scholar-edge-bee77b0293610c5d99ee6cb8",
+          "checkedAt": "2026-12-07T00:50:34+00:00"
+        }
+      ],
+      "discoveredAt": "2026-12-07T00:50:34+00:00",
+      "candidate": "candidate-3eee276084d375f4",
+      "arxivTitleSearch": {
+        "queryUrl": "https://export.arxiv.org/api/query?id_list=2609.02187",
+        "checkedAt": "2026-12-07T00:58:18+00:00",
+        "results": [
+          {
+            "id": "http://arxiv.org/abs/2609.02187v2",
+            "title": "Lightweight Adaptation of General-Purpose VLMs for Multispectral and SAR Image Understanding",
+            "authors": [
+              "Shanji Liu",
+              "kelu Yao",
+              "Junxiao Xue",
+              "Chenchen Sun",
+              "Yekai Huang",
+              "Hongkun Pan",
+              "Chenghui Lv",
+              "Xiangyang Miao",
+              "Yaying Chen",
+              "Chao Li"
+            ],
+            "published": "2026-09-02T06:50:36Z",
+            "updated": "2026-12-02T16:29:25Z",
+            "abstract": "Adapting general-purpose vision-language models (VLMs) to multispectral imagery (MSI) and synthetic aperture radar (SAR) requires more than compatible inputs: rendered sensor patterns differ from natural images, and predicted classes can contradict stated evidence. We propose Multiview Sensor Adaptation (MVSA), a lightweight framework that retains the pretrained architecture and its native multi-image interface. MVSA renders aligned observations into six three-channel views, with physical names identifying their spectral or radar content in the prompt. Joint visual and language low-rank adaptation (LoRA) trains the model to predict classes and supporting evidence from these views. To target class omissions despite supporting evidence, evidence-consistency direct preference optimization (EC-DPO) contrasts complete responses with alternatives that omit one true class while retaining identical evidence. On BigEarthNet-v2, adaptation improves Qwen3-VL micro F1 from 0.5921 to 0.8526 under the same six-view interface; EC-DPO increases exact match from 0.4288 to 0.4720 over joint supervised fine-tuning. Controlled experiments show that shared bands can mask reliance on derived views, while sensor interventions reveal greater SAR reliance under clouds. Experiments across six VLM backbones, flood verification, and dense captioning evaluate the interface's broader applicability.",
+            "doi": "",
+            "journalRef": "",
+            "comment": "22 pages, including supplementary material",
+            "existingMatches": []
+          }
+        ]
+      },
+      "arxivMetadata": {
+        "id": "http://arxiv.org/abs/2609.02187v2",
+        "title": "Lightweight Adaptation of General-Purpose VLMs for Multispectral and SAR Image Understanding",
+        "authors": [
+          "Shanji Liu",
+          "kelu Yao",
+          "Junxiao Xue",
+          "Chenchen Sun",
+          "Yekai Huang",
+          "Hongkun Pan",
+          "Chenghui Lv",
+          "Xiangyang Miao",
+          "Yaying Chen",
+          "Chao Li"
+        ],
+        "published": "2026-09-02T06:50:36Z",
+        "updated": "2026-12-02T16:29:25Z",
+        "abstract": "Adapting general-purpose vision-language models (VLMs) to multispectral imagery (MSI) and synthetic aperture radar (SAR) requires more than compatible inputs: rendered sensor patterns differ from natural images, and predicted classes can contradict stated evidence. We propose Multiview Sensor Adaptation (MVSA), a lightweight framework that retains the pretrained architecture and its native multi-image interface. MVSA renders aligned observations into six three-channel views, with physical names identifying their spectral or radar content in the prompt. Joint visual and language low-rank adaptation (LoRA) trains the model to predict classes and supporting evidence from these views. To target class omissions despite supporting evidence, evidence-consistency direct preference optimization (EC-DPO) contrasts complete responses with alternatives that omit one true class while retaining identical evidence. On BigEarthNet-v2, adaptation improves Qwen3-VL micro F1 from 0.5921 to 0.8526 under the same six-view interface; EC-DPO increases exact match from 0.4288 to 0.4720 over joint supervised fine-tuning. Controlled experiments show that shared bands can mask reliance on derived views, while sensor interventions reveal greater SAR reliance under clouds. Experiments across six VLM backbones, flood verification, and dense captioning evaluate the interface's broader applicability.",
+        "doi": "",
+        "journalRef": "",
+        "comment": "22 pages, including supplementary material",
+        "existingMatches": []
+      },
+      "officialTitle": "Lightweight Adaptation of General-Purpose VLMs for Multispectral and SAR Image Understanding",
+      "officialAuthors": [
+        "Shanji Liu",
+        "kelu Yao",
+        "Junxiao Xue",
+        "Chenchen Sun",
+        "Yekai Huang",
+        "Hongkun Pan",
+        "Chenghui Lv",
+        "Xiangyang Miao",
+        "Yaying Chen",
+        "Chao Li"
+      ],
+      "officialAbstract": "Adapting general-purpose vision-language models (VLMs) to multispectral imagery (MSI) and synthetic aperture radar (SAR) requires more than compatible inputs: rendered sensor patterns differ from natural images, and predicted classes can contradict stated evidence. We propose Multiview Sensor Adaptation (MVSA), a lightweight framework that retains the pretrained architecture and its native multi-image interface. MVSA renders aligned observations into six three-channel views, with physical names identifying their spectral or radar content in the prompt. Joint visual and language low-rank adaptation (LoRA) trains the model to predict classes and supporting evidence from these views. To target class omissions despite supporting evidence, evidence-consistency direct preference optimization (EC-DPO) contrasts complete responses with alternatives that omit one true class while retaining identical evidence. On BigEarthNet-v2, adaptation improves Qwen3-VL micro F1 from 0.5921 to 0.8526 under the same six-view interface; EC-DPO increases exact match from 0.4288 to 0.4720 over joint supervised fine-tuning. Controlled experiments show that shared bands can mask reliance on derived views, while sensor interventions reveal greater SAR reliance under clouds. Experiments across six VLM backbones, flood verification, and dense captioning evaluate the interface's broader applicability.",
+      "existingMatches": [],
+      "officialPublished": "2026-09-02",
+      "track": "Preprint",
+      "officialUrl": "https://arxiv.org/abs/2609.02187",
+      "arxivLandingCheck": {
+        "checkedAt": "2026-12-07T00:58:41+00:00",
+        "url": "https://arxiv.org/abs/2609.02187",
+        "title": "Lightweight Adaptation of General-Purpose VLMs for Multispectral and SAR Image Understanding",
+        "authors": [
+          "Shanji Liu",
+          "kelu Yao",
+          "Junxiao Xue",
+          "Chenchen Sun",
+          "Yekai Huang",
+          "Hongkun Pan",
+          "Chenghui Lv",
+          "Xiangyang Miao",
+          "Yaying Chen",
+          "Chao Li"
+        ],
+        "withdrawn": false,
+        "sha256": "07b4f86c983b12c39ddaad07cfefc9e7351da9fe36dd05bd74df29f853fb3cc8",
+        "htmlLinks": [
+          "https://arxiv.org/html/2609.02187v2",
+          "https://arxiv.org/html/2609.02187v2"
+        ]
+      },
+      "primaryHtmlProjectEvidence": {
+        "url": "https://arxiv.org/html/2609.02187v2",
+        "sha256": "6c019c785857c49062a81857d9588ece6d285b55a6fff23e2c894b85970fa9dc",
+        "links": [
+          "https://github.com/arXiv/html_feedback/issues",
+          "https://github.com/brucemiller/LaTeXML/wiki/Porting-LaTeX-packages-for-LaTeXML",
+          "https://github.com/brucemiller/LaTeXML/issues"
+        ]
+      },
+      "projectLinkChecks": []
+    },
+    "candidate-777839e2a3a28369": {
+      "candidate": "candidate-777839e2a3a28369",
+      "title": "Agentic Multimodal Models for Environmental Hyperspectral Unmixing",
+      "venue": "arXiv",
+      "year": 2026,
+      "officialUrl": "https://arxiv.org/abs/2609.01289",
+      "officialHttpStatus": 200,
+      "checkedAt": "2026-12-07T01:03:42+00:00",
+      "officialTitle": "Agentic Multimodal Models for Environmental Hyperspectral Unmixing",
+      "officialAuthors": [
+        "Michał Cholewa",
+        "Luca Ciampi",
+        "Nicola Messina",
+        "Przemysław Głomb",
+        "Giuseppe Amato"
+      ],
+      "officialDoi": "",
+      "officialPublished": "2026-09-01",
+      "officialPdf": "https://arxiv.org/pdf/2609.01289",
+      "officialSha256": "b88bdf82ed718ea2b516ce6540c985f2f61fab7a709422c884d5a694e7a0c1fa",
+      "documentTitle": "[2609.01289] Agentic Multimodal Models for Environmental Hyperspectral Unmixing",
+      "officialAbstract": "Hyperspectral unmixing is a key task in remote sensing that aims to decompose mixed pixels in hyperspectral images into their constituent material signatures, or endmembers, and their fractional abundances. Conventional modular approaches estimate the scene composition through successive model-order estimation, endmember extraction, and abundance estimation stages, whose errors can lead to redundant or ambiguous candidate components and ultimately affect the recovered decomposition. We introduce an algorithm-agnostic, large vision-language model (LVLM)-driven agentic framework that refines the outputs of such pipelines rather than replacing their underlying numerical algorithms. Starting from an initial decomposition, the agent iteratively gathers complementary spectral and spatial evidence through dedicated tools, including spectral-library retrieval and abundance-map visualization, and modifies the active endmember set through merge and discard operations followed by abundance re-estimation. We apply the same refinement procedure to several modular pipelines combining different model-order, extraction, and abundance-estimation methods, and evaluate it on HYDICE Urban, Jasper Ridge, and Stonewall Playa. Experiments show that the proposed agent consistently improves endmember cardinality and generally improves the recovered spectral signatures and abundance maps across heterogeneous modular pipelines, while remaining competitive with integrated end-to-end unmixing methods, including CNN-AE, uDAS, and R-CoNMF. These results highlight the potential of tool-using LVLM agents to combine spectral and spatial evidence for algorithm-agnostic refinement of physically grounded hyperspectral unmixing decompositions. Code is publicly available at https://anonymous.4open.science/r/agentic-hu.",
+      "projectLinks": [
+        "https://arxiv.org/IgnoreMe",
+        "https://arxiv.org/",
+        "https://arxiv.org/search",
+        "https://arxiv.org/submit",
+        "https://info.arxiv.org/about/donate.html",
+        "https://arxiv.org/login",
+        "https://arxiv.org/search/advanced",
+        "https://arxiv.org/search/cs?searchtype=author&query=Cholewa,+M",
+        "https://arxiv.org/search/cs?searchtype=author&query=Ciampi,+L",
+        "https://arxiv.org/search/cs?searchtype=author&query=Messina,+N",
+        "https://arxiv.org/search/cs?searchtype=author&query=G%C5%82omb,+P",
+        "https://arxiv.org/search/cs?searchtype=author&query=Amato,+G",
+        "https://arxiv.org/html/2609.01289v1",
+        "https://arxiv.org/abs/2609.01289",
+        "https://arxiv.org/abs/2609.01289v1",
+        "http://www.bibsonomy.org/BibtexHandler?requTask=upload&url=https://arxiv.org/abs/2609.01289&description=Agentic Multimodal Models for Environmental Hyperspectral Unmixing",
+        "https://reddit.com/submit?url=https://arxiv.org/abs/2609.01289&title=Agentic Multimodal Models for Environmental Hyperspectral Unmixing",
+        "https://info.arxiv.org/labs/showcase.html#arxiv-bibliographic-explorer",
+        "https://info.arxiv.org/labs/index.html",
+        "https://info.arxiv.org/help/mathjax.html",
+        "https://info.arxiv.org/about/ourmembers.html",
+        "https://info.arxiv.org/about",
+        "https://info.arxiv.org/help",
+        "https://info.arxiv.org/help/contact.html",
+        "https://info.arxiv.org/help/subscribe.html",
+        "https://info.arxiv.org/help/license/index.html",
+        "https://info.arxiv.org/help/policies/privacy_policy.html",
+        "https://info.arxiv.org/help/web_accessibility.html",
+        "https://status.arxiv.org/"
+      ],
+      "trackEvidence": [],
+      "arxivTitleSearch": {
+        "queryUrl": "https://export.arxiv.org/api/query?search_query=ti%3A%22Agentic+Multimodal+Models+for+Environmental+Hyperspectral+Unmixing%22&max_results=5",
+        "checkedAt": "2026-12-07T01:03:56+00:00",
+        "httpStatus": 200,
+        "responseSha256": "224b44d87faffb23dc7d24a0941e4e605b6b07c842426c1701ff0420328a635c",
+        "results": [
+          {
+            "title": "Agentic Multimodal Models for Environmental Hyperspectral Unmixing",
+            "id": "http://arxiv.org/abs/2609.01289v1",
+            "authors": [
+              "Michał Cholewa",
+              "Luca Ciampi",
+              "Nicola Messina",
+              "Przemysław Głomb",
+              "Giuseppe Amato"
+            ],
+            "published": "2026-09-01T14:24:35Z",
+            "updated": "2026-09-01T14:24:35Z",
+            "abstract": "Hyperspectral unmixing is a key task in remote sensing that aims to decompose mixed pixels in hyperspectral images into their constituent material signatures, or endmembers, and their fractional abundances. Conventional modular approaches estimate the scene composition through successive model-order estimation, endmember extraction, and abundance estimation stages, whose errors can lead to redundant or ambiguous candidate components and ultimately affect the recovered decomposition. We introduce an algorithm-agnostic, large vision-language model (LVLM)-driven agentic framework that refines the outputs of such pipelines rather than replacing their underlying numerical algorithms. Starting from an initial decomposition, the agent iteratively gathers complementary spectral and spatial evidence through dedicated tools, including spectral-library retrieval and abundance-map visualization, and modifies the active endmember set through merge and discard operations followed by abundance re-estimation. We apply the same refinement procedure to several modular pipelines combining different model-order, extraction, and abundance-estimation methods, and evaluate it on HYDICE Urban, Jasper Ridge, and Stonewall Playa. Experiments show that the proposed agent consistently improves endmember cardinality and generally improves the recovered spectral signatures and abundance maps across heterogeneous modular pipelines, while remaining competitive with integrated end-to-end unmixing methods, including CNN-AE, uDAS, and R-CoNMF. These results highlight the potential of tool-using LVLM agents to combine spectral and spatial evidence for algorithm-agnostic refinement of physically grounded hyperspectral unmixing decompositions. Code is publicly available at https://anonymous.4open.science/r/agentic-hu.",
+            "doi": "",
+            "journalRef": "",
+            "comment": "",
+            "exactTitle": true,
+            "existingMatches": []
+          }
+        ]
+      },
+      "arxivMetadata": {
+        "title": "Agentic Multimodal Models for Environmental Hyperspectral Unmixing",
+        "id": "http://arxiv.org/abs/2609.01289v1",
+        "authors": [
+          "Michał Cholewa",
+          "Luca Ciampi",
+          "Nicola Messina",
+          "Przemysław Głomb",
+          "Giuseppe Amato"
+        ],
+        "published": "2026-09-01T14:24:35Z",
+        "updated": "2026-09-01T14:24:35Z",
+        "abstract": "Hyperspectral unmixing is a key task in remote sensing that aims to decompose mixed pixels in hyperspectral images into their constituent material signatures, or endmembers, and their fractional abundances. Conventional modular approaches estimate the scene composition through successive model-order estimation, endmember extraction, and abundance estimation stages, whose errors can lead to redundant or ambiguous candidate components and ultimately affect the recovered decomposition. We introduce an algorithm-agnostic, large vision-language model (LVLM)-driven agentic framework that refines the outputs of such pipelines rather than replacing their underlying numerical algorithms. Starting from an initial decomposition, the agent iteratively gathers complementary spectral and spatial evidence through dedicated tools, including spectral-library retrieval and abundance-map visualization, and modifies the active endmember set through merge and discard operations followed by abundance re-estimation. We apply the same refinement procedure to several modular pipelines combining different model-order, extraction, and abundance-estimation methods, and evaluate it on HYDICE Urban, Jasper Ridge, and Stonewall Playa. Experiments show that the proposed agent consistently improves endmember cardinality and generally improves the recovered spectral signatures and abundance maps across heterogeneous modular pipelines, while remaining competitive with integrated end-to-end unmixing methods, including CNN-AE, uDAS, and R-CoNMF. These results highlight the potential of tool-using LVLM agents to combine spectral and spatial evidence for algorithm-agnostic refinement of physically grounded hyperspectral unmixing decompositions. Code is publicly available at https://anonymous.4open.science/r/agentic-hu.",
+        "doi": "",
+        "journalRef": "",
+        "comment": "",
+        "exactTitle": true,
+        "existingMatches": []
+      },
+      "existingMatches": [],
+      "track": "Preprint",
+      "arxivLandingCheck": {
+        "checkedAt": "2026-12-07T01:04:37+00:00",
+        "url": "https://arxiv.org/abs/2609.01289",
+        "title": "Agentic Multimodal Models for Environmental Hyperspectral Unmixing",
+        "authors": [
+          "Michał Cholewa",
+          "Luca Ciampi",
+          "Nicola Messina",
+          "Przemysław Głomb",
+          "Giuseppe Amato"
+        ],
+        "withdrawn": false,
+        "sha256": "b88bdf82ed718ea2b516ce6540c985f2f61fab7a709422c884d5a694e7a0c1fa",
+        "htmlLinks": [
+          "https://arxiv.org/html/2609.01289v1",
+          "https://arxiv.org/html/2609.01289v1"
+        ]
+      }
+    }
+  },
+  "note": "arXiv landing identity and ordered authors cross-checked against API; no conference acceptance inferred for these preprints. arXiv HTML platform feedback links excluded as project links."
+}

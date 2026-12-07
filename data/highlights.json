@@ -2,55 +2,55 @@
   "updatedAt": "2026-12-07",
   "batch": "conference-backfill-geographic-reasoning-and-multisensor-representations",
   "addedPaperIds": [
-    "paper-67ffcc5f383813",
-    "paper-05551e3ea89d24",
-    "paper-4a029d73a66c18",
     "arxiv-2306.05064",
     "arxiv-2406.13948",
     "arxiv-2407.11014",
     "arxiv-2406.19065",
     "arxiv-2507.11625",
-    "arxiv-2401.00434"
+    "arxiv-2401.00434",
+    "arxiv-2609.03391",
+    "arxiv-2609.02187",
+    "arxiv-2609.01289"
   ],
   "papers": [
     {
-      "id": "arxiv-2406.13948",
-      "label": "Learn the spatial structure of cities",
+      "id": "arxiv-2609.03391",
+      "label": "Align remote sensing across sensors",
       "reason": {
-        "en": "City-scale instruction data and self-weighted fine-tuning improve urban spatial cognition.",
-        "zh": "以城市尺度 instruction 数据与 self-weighted fine-tuning 改善城市空间认知。"
+        "en": "OmniRSCLIP recomposes spatial and spectral bases for heterogeneous image-text alignment.",
+        "zh": "OmniRSCLIP 重组空间与光谱基，在异构传感器间进行图文对齐。"
+      }
+    },
+    {
+      "id": "arxiv-2609.02187",
+      "label": "Adapt VLMs through sensor views",
+      "reason": {
+        "en": "MVSA combines sensor-aware views, LoRA and evidence-consistency preference learning.",
+        "zh": "MVSA 结合传感器视图、LoRA 与证据一致性偏好学习。"
       }
     },
     {
       "id": "arxiv-2507.11625",
       "label": "Read maps beyond familiar place names",
       "reason": {
-        "en": "MapIQ compares multimodal models and humans across three map types and changing visual designs.",
-        "zh": "MapIQ 在三类地图及不同视觉设计中比较多模态模型与人类表现。"
+        "en": "MapIQ tests multimodal map reading and sensitivity to visualization design.",
+        "zh": "MapIQ 评估多模态地图阅读及其对可视化设计的敏感性。"
+      }
+    },
+    {
+      "id": "arxiv-2406.13948",
+      "label": "Learn the spatial structure of cities",
+      "reason": {
+        "en": "CityInstruction and self-weighted fine-tuning improve urban spatial cognition.",
+        "zh": "CityInstruction 与 self-weighted fine-tuning 改善城市空间认知。"
       }
     },
     {
       "id": "arxiv-2306.05064",
       "label": "Adapt a language model to geoscience",
       "reason": {
-        "en": "K2 combines domain pretraining, instruction data and a geoscience evaluation suite.",
-        "zh": "K2 结合领域预训练、instruction 数据与地学评估集。"
-      }
-    },
-    {
-      "id": "paper-67ffcc5f383813",
-      "label": "Execute and inspect aerial spatial answers",
-      "reason": {
-        "en": "Typed programs separate spatial evidence, coordinate frames and answer revision.",
-        "zh": "以 typed program 分开检查空间证据、坐标系与答案修订。"
-      }
-    },
-    {
-      "id": "paper-4a029d73a66c18",
-      "label": "Train verifiable geoscience reasoning",
-      "reason": {
-        "en": "A factual reward and multimodal-to-text pipeline support reinforcement learning for geoscience.",
-        "zh": "以 factual reward 和多模态转文本流程支持地学强化学习。"
+        "en": "K2 combines domain pretraining, instruction data and geoscience evaluation.",
+        "zh": "K2 结合领域预训练、instruction 数据与地学评估。"
       }
     }
   ]

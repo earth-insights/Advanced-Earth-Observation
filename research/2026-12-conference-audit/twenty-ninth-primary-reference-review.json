@@ -1,0 +1,1356 @@
+{
+  "schemaVersion": 1,
+  "papers": {
+    "2609.03391": {
+      "arxiv": "2609.03391",
+      "candidate": "candidate-0caaa75bb10d5170",
+      "title": "Exploring the Potential of Contrastive Language-Image Pre-training for Multi-Source Remote Sensing Data",
+      "source": "https://arxiv.org/html/2609.03391v2",
+      "checkedAt": "2026-12-07T01:00:25+00:00",
+      "downloadedPdf": false,
+      "status": "primary-bibliography-parsed",
+      "resolvedUrl": "https://arxiv.org/html/2609.03391v2",
+      "sourceSha256": "6c595ecb56c16d9db281ef1eb6f0fef6592003170f6e2c7ecb40a03aea8772f8",
+      "sectionHeadings": [
+        "Introduction",
+        "Related Work",
+        "Contrastive Language-Image Pre-training",
+        "Channel-Adaptive Embedding",
+        "Method",
+        "Architecture Overview",
+        "Motivation",
+        "Spatial Basis Generation",
+        "Wavelength-Conditioned Coefficient Generation",
+        "Dynamic Spectral-Spatial Patch Embedding",
+        "Spectral-Context-Aware Mask-Based Alignment",
+        "Dataset Construction",
+        "Experiment",
+        "Implementation Details",
+        "Cross-Modal Retrieval",
+        "Zero-shot Classification",
+        "Semantic Localization",
+        "Ablation Study",
+        "Effect of Core Components",
+        "Effect of CLIP Prior",
+        "Effect of the Number of Spatial Bases",
+        "Conclusion",
+        "References",
+        "Instructions for reporting errors"
+      ],
+      "bibliographyCount": 37,
+      "parsedBibliographyTitles": 37,
+      "tableCount": 5,
+      "figureCount": 6,
+      "references": [
+        {
+          "title": "FineLIP: extending clip’s reach via fine-grained alignment with longer text inputs ",
+          "year": 2025,
+          "source": "https://arxiv.org/html/2609.03391v2#bib.bib5",
+          "referenceTextSha256": "d9c04878e00064e2da2706ba9985d1e8f7563ce708032ccc51a058ec1869a570"
+        },
+        {
+          "title": "DGTRSD and dgtrsclip: a dual-granularity remote sensing image–text dataset and vision–language foundation model for alignment ",
+          "year": 2025,
+          "source": "https://arxiv.org/html/2609.03391v2#bib.bib10",
+          "referenceTextSha256": "f92525506e199fd25eec4c50b7eb1a41f35436ad1f55cd3e12cd8c829c61e0b8"
+        },
+        {
+          "title": "Adaptclip: adapting clip for universal visual anomaly detection ",
+          "year": 2026,
+          "source": "https://arxiv.org/html/2609.03391v2#bib.bib34",
+          "referenceTextSha256": "0c294f8233efcef3b536e46b91f3280bd4679f938713550d34ab5558541b4145"
+        },
+        {
+          "title": "Bridging hsi and lidar data with frequency-domain hierarchical fusion for enhanced classification ",
+          "year": 2025,
+          "source": "https://arxiv.org/html/2609.03391v2#bib.bib26",
+          "referenceTextSha256": "c66b0fc84cfb43cf4543ad5a818f2c9a5a94d1b7298682250b87c3911c9334b8"
+        },
+        {
+          "title": "SpectralGPT: spectral remote sensing foundation model ",
+          "year": 2024,
+          "source": "https://arxiv.org/html/2609.03391v2#bib.bib20",
+          "referenceTextSha256": "6d4413e6a7943a730cd8befec8d7468b86ec5f38c25261f42a2a58176880a7bf"
+        },
+        {
+          "title": "LLM2CLIP: powerful language model unlocks richer cross-modality representation ",
+          "year": 2026,
+          "source": "https://arxiv.org/html/2609.03391v2#bib.bib17",
+          "referenceTextSha256": "2472adace565d2e03ea97cf012dcd8907dc7e3efe1b941ce1a54b3910b486cb0"
+        },
+        {
+          "title": "TimeSenCLIP: a time series vision–language model for remote sensing ",
+          "year": 2026,
+          "source": "https://arxiv.org/html/2609.03391v2#bib.bib2",
+          "referenceTextSha256": "f37ef7ef6facfaef5deca143972cf51637de09fec99a8192f68515146be188ab"
+        },
+        {
+          "title": "Exploring efficient open-vocabulary segmentation in the remote sensing ",
+          "year": 2026,
+          "source": "https://arxiv.org/html/2609.03391v2#bib.bib16",
+          "referenceTextSha256": "0ddb8a078ac0e965fdfc70b57fb51246a141a8e812d9bf15fae8f695dfc372fb"
+        },
+        {
+          "title": "HyperFree: a channel-adaptive and tuning-free foundation model for hyperspectral remote sensing imagery ",
+          "year": 2025,
+          "source": "https://arxiv.org/html/2609.03391v2#bib.bib24",
+          "referenceTextSha256": "3af78ea51086520ec3c754b6a381f31bff1040a104d7cec89f38d4c6a3c58bae"
+        },
+        {
+          "title": "Any-optical-model: a universal foundation model for optical remote sensing ",
+          "year": 2026,
+          "source": "https://arxiv.org/html/2609.03391v2#bib.bib18",
+          "referenceTextSha256": "06ab4f0e259234c4ea6af9396874a09da90df2eee36be4c0a8f4a9b0ba86cdd1"
+        },
+        {
+          "title": "Remoteclip: a vision language foundation model for remote sensing ",
+          "year": 2024,
+          "source": "https://arxiv.org/html/2609.03391v2#bib.bib9",
+          "referenceTextSha256": "8a84eef6e0a2db5d529d5b6cb294d950b48b830dbd52332e8dff82b3eb120595"
+        },
+        {
+          "title": "Unveiling the knowledge of clip for training-free open-vocabulary semantic segmentation ",
+          "year": 2025,
+          "source": "https://arxiv.org/html/2609.03391v2#bib.bib19",
+          "referenceTextSha256": "e705cdd14b85b069fdd585922651d35dafa3118dc4167d9db96d7833e77e504b"
+        },
+        {
+          "title": "Exploring models and data for remote sensing image caption generation ",
+          "year": 2017,
+          "source": "https://arxiv.org/html/2609.03391v2#bib.bib21",
+          "referenceTextSha256": "1cf57275d2db8a500e2fdf7d9dbb8a8e3b5c19ab830ce4c38a1e5b04db9b6adf"
+        },
+        {
+          "title": "Aa-clip: enhancing zero-shot anomaly detection via anomaly-aware clip ",
+          "year": 2025,
+          "source": "https://arxiv.org/html/2609.03391v2#bib.bib35",
+          "referenceTextSha256": "14c2d983162809f6c74e5ddfd501d6804199c3853aa801e89f01d08b41eb2ae3"
+        },
+        {
+          "title": "Beyond the visible: multispectral vision-language learning for earth observation ",
+          "year": 2025,
+          "source": "https://arxiv.org/html/2609.03391v2#bib.bib13",
+          "referenceTextSha256": "2cce5f6ac62d3848d7cc9201094cac51679ab09ae84a98d2556947b0e7475ebb"
+        },
+        {
+          "title": "Clip is almost all you need: towards parameter-efficient scene text retrieval without ocr ",
+          "year": 2025,
+          "source": "https://arxiv.org/html/2609.03391v2#bib.bib14",
+          "referenceTextSha256": "808660f72caa42ebe700a18724a3c30f229138699c99cac1253db6fd8b25764a"
+        },
+        {
+          "title": "Deep semantic understanding of high resolution remote sensing image ",
+          "year": 2016,
+          "source": "https://arxiv.org/html/2609.03391v2#bib.bib22",
+          "referenceTextSha256": "c416231d7d06e2ee66d4d494579255a55225e7ae6533740d5d469c567027b56b"
+        },
+        {
+          "title": "Learning transferable visual models from natural language supervision ",
+          "year": 2021,
+          "source": "https://arxiv.org/html/2609.03391v2#bib.bib1",
+          "referenceTextSha256": "3d3f980a719943a38a2b9a25486b644b110b4d505b4eeb40e102c9af9fe7ec20"
+        },
+        {
+          "title": "Earthdial: turning multi-sensory earth observations to interactive dialogues ",
+          "year": 2025,
+          "source": "https://arxiv.org/html/2609.03391v2#bib.bib25",
+          "referenceTextSha256": "27224d0d01b16e315709e9c0e5ce7ee423d4b2f27005ac9634a7fa2093208b4b"
+        },
+        {
+          "title": "Siglip 2: multilingual vision-language encoders with improved semantic understanding, localization, and dense features ",
+          "year": 2025,
+          "source": "https://arxiv.org/html/2609.03391v2#bib.bib15",
+          "referenceTextSha256": "c9ca236b88238d5a493822762f4665bd91270cc5e682115d7af09a13f2114957",
+          "arxiv": "2502.14786"
+        },
+        {
+          "title": "Scene classification with recurrent attention of vhr remote sensing images ",
+          "year": 2018,
+          "source": "https://arxiv.org/html/2609.03391v2#bib.bib29",
+          "referenceTextSha256": "82b7ee8b484c31312c3c6d3661e591cdb7fc1362c605a336862887f3b50ce6f7"
+        },
+        {
+          "title": "Skyscript: a large and semantically diverse vision-language dataset for remote sensing ",
+          "year": 2024,
+          "source": "https://arxiv.org/html/2609.03391v2#bib.bib7",
+          "referenceTextSha256": "747917a7b8291a34190c68d7a396d47d5046d7ee56d6406b47db7e3271019cca"
+        },
+        {
+          "title": "Brewing stronger features: dual-teacher distillation for multispectral earth observation ",
+          "year": 2026,
+          "source": "https://arxiv.org/html/2609.03391v2#bib.bib36",
+          "referenceTextSha256": "72b34907a3c4e070c3e3f27466922ccd5d43537b2e56b289ed5eb3a0dd870f1c"
+        },
+        {
+          "title": "HiMo-clip: modeling semantic hierarchy and monotonicity in vision-language alignment ",
+          "year": 2026,
+          "source": "https://arxiv.org/html/2609.03391v2#bib.bib6",
+          "referenceTextSha256": "f4a03f2820723b2ef350e4db55a19ddc1d5bfb9dcbb919c6606bfb0938a285d8"
+        },
+        {
+          "title": "AID: a benchmark data set for performance evaluation of aerial scene classification ",
+          "year": 2017,
+          "source": "https://arxiv.org/html/2609.03391v2#bib.bib28",
+          "referenceTextSha256": "0f0db757ecd8f4e981bef351e9fea5e6994d718585297441d18349ae197e3d10"
+        },
+        {
+          "title": "Structural high-resolution satellite image indexing ",
+          "year": 2010,
+          "source": "https://arxiv.org/html/2609.03391v2#bib.bib31",
+          "referenceTextSha256": "a27b2ccae3e99416e178569b2034fc684c590eb072e0d9146d587aa2ec32824a"
+        },
+        {
+          "title": "FG-clip: fine-grained visual and textual alignment ",
+          "year": 2025,
+          "source": "https://arxiv.org/html/2609.03391v2#bib.bib4",
+          "referenceTextSha256": "a0149c06f78b32b70789f20e030b893d925b7108704294e6c1ac8676f2fa3ad8"
+        },
+        {
+          "title": "Smartclip: modular vision-language alignment with identification guarantees ",
+          "year": 2025,
+          "source": "https://arxiv.org/html/2609.03391v2#bib.bib8",
+          "referenceTextSha256": "1b43a6c8b78ecdadffe7d03f964080068ffd4a0b88755dcfc3800537ae10d20b"
+        },
+        {
+          "title": "Neural plasticity-inspired multimodal foundation model for earth observation ",
+          "year": 2024,
+          "source": "https://arxiv.org/html/2609.03391v2#bib.bib23",
+          "referenceTextSha256": "23a3dd1f1bbb541be54d99b6246bbd433335e301c842878c09a3726c897cd259",
+          "arxiv": "2403.15356"
+        },
+        {
+          "title": "Geoalignclip: enhancing fine-grained vision-language alignment in remote sensing via multi-granular consistency learning ",
+          "year": 2026,
+          "source": "https://arxiv.org/html/2609.03391v2#bib.bib11",
+          "referenceTextSha256": "54927d2ceabffde41e7a470cf63db729dab7bad1633b0e6581bd04ac0ed2c48e",
+          "arxiv": "2603.09566"
+        },
+        {
+          "title": "Sar-disentdm: a semantic-disentangled diffusion model for limited-data sar image synthesis ",
+          "year": 2026,
+          "source": "https://arxiv.org/html/2609.03391v2#bib.bib37",
+          "referenceTextSha256": "f54ad0feeb7dec4b9c13738318632cb57555601caacd1e7d48ce15ee12369cd5"
+        },
+        {
+          "title": "Exploring a fine-grained multiscale method for cross-modal remote sensing image retrieval ",
+          "year": 2021,
+          "source": "https://arxiv.org/html/2609.03391v2#bib.bib33",
+          "referenceTextSha256": "e34480441efd5fefde740be81d22bba752048cc89a5a784924c2394bd0765014"
+        },
+        {
+          "title": "Learning to evaluate performance of multimodal semantic localization ",
+          "year": 2022,
+          "source": "https://arxiv.org/html/2609.03391v2#bib.bib32",
+          "referenceTextSha256": "1a7dac5955ab3039d1ce2388a005a2ad0bb9557c8567801ade2407d701c2df6b"
+        },
+        {
+          "title": "Long-clip: unlocking the long-text capability of clip ",
+          "year": 2024,
+          "source": "https://arxiv.org/html/2609.03391v2#bib.bib3",
+          "referenceTextSha256": "a2baf14ac700882bae639476cb85ba8fdb3c9d973616f5751d9d4798094cbb6d"
+        },
+        {
+          "title": "RS5M and georsclip: a large-scale vision-language dataset and a large vision-language model for remote sensing ",
+          "year": 2024,
+          "source": "https://arxiv.org/html/2609.03391v2#bib.bib12",
+          "referenceTextSha256": "a247e5959c8fb45f1f66f771a9a4a326da47776b698d100d3162842ffa334114"
+        },
+        {
+          "title": "Feature significance-based multibag-of-visual-words model for remote sensing image scene classification ",
+          "year": 2016,
+          "source": "https://arxiv.org/html/2609.03391v2#bib.bib30",
+          "referenceTextSha256": "cf8bbb79e574835d74a60a30b477b50dfcab307d763850f9464c14302a811337"
+        },
+        {
+          "title": "Dynamic frequency feature fusion network for multi-source remote sensing data classification ",
+          "year": 2025,
+          "source": "https://arxiv.org/html/2609.03391v2#bib.bib27",
+          "referenceTextSha256": "33bc548707a90e3d526272df53c63be20e032ad5d3d190cb41d50e7043949d59"
+        }
+      ],
+      "frontierReferenceCandidates": [
+        {
+          "candidate": "candidate-6935794feb78dea3",
+          "title": "DGTRSD and dgtrsclip: a dual-granularity remote sensing image–text dataset and vision–language foundation model for alignment ",
+          "year": 2025,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2609.03391v2#bib.bib10",
+          "existingPaperId": null
+        },
+        {
+          "candidate": "candidate-43bbcd04a8afb7ff",
+          "title": "SpectralGPT: spectral remote sensing foundation model ",
+          "year": 2024,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2609.03391v2#bib.bib20",
+          "existingPaperId": "arxiv-2311.07113"
+        },
+        {
+          "candidate": "candidate-dcc2dc486e41da45",
+          "title": "TimeSenCLIP: a time series vision–language model for remote sensing ",
+          "year": 2026,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2609.03391v2#bib.bib2",
+          "existingPaperId": null
+        },
+        {
+          "candidate": "candidate-7c62edd6ff8f240e",
+          "title": "Exploring efficient open-vocabulary segmentation in the remote sensing ",
+          "year": 2026,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2609.03391v2#bib.bib16",
+          "existingPaperId": "arxiv-2509.12040"
+        },
+        {
+          "candidate": "candidate-3b9b14fc0655b5d1",
+          "title": "HyperFree: a channel-adaptive and tuning-free foundation model for hyperspectral remote sensing imagery ",
+          "year": 2025,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2609.03391v2#bib.bib24",
+          "existingPaperId": "paper-3b9b14fc0655b5"
+        },
+        {
+          "candidate": "candidate-3513a5d0e4f26ec4",
+          "title": "Any-optical-model: a universal foundation model for optical remote sensing ",
+          "year": 2026,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2609.03391v2#bib.bib18",
+          "existingPaperId": null
+        },
+        {
+          "candidate": "candidate-6ec604c7f142bc3e",
+          "title": "Remoteclip: a vision language foundation model for remote sensing ",
+          "year": 2024,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2609.03391v2#bib.bib9",
+          "existingPaperId": "arxiv-2306.11029"
+        },
+        {
+          "candidate": "candidate-9cc4265e10a71a62",
+          "title": "Beyond the visible: multispectral vision-language learning for earth observation ",
+          "year": 2025,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2609.03391v2#bib.bib13",
+          "existingPaperId": "arxiv-2503.15969"
+        },
+        {
+          "candidate": "candidate-7051c4d15407582e",
+          "title": "Earthdial: turning multi-sensory earth observations to interactive dialogues ",
+          "year": 2025,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2609.03391v2#bib.bib25",
+          "existingPaperId": "arxiv-2412.15190"
+        },
+        {
+          "candidate": "candidate-cf39dabe3c69b378",
+          "title": "Skyscript: a large and semantically diverse vision-language dataset for remote sensing ",
+          "year": 2024,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2609.03391v2#bib.bib7",
+          "existingPaperId": "arxiv-2312.12856"
+        },
+        {
+          "candidate": "candidate-8e7f092c9fef7d33",
+          "title": "Brewing stronger features: dual-teacher distillation for multispectral earth observation ",
+          "year": 2026,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2609.03391v2#bib.bib36",
+          "existingPaperId": null
+        },
+        {
+          "candidate": "candidate-dd5fe201eb74a11c",
+          "title": "Neural plasticity-inspired multimodal foundation model for earth observation ",
+          "year": 2024,
+          "arxiv": "2403.15356",
+          "source": "https://arxiv.org/html/2609.03391v2#bib.bib23",
+          "existingPaperId": "arxiv-2403.15356"
+        },
+        {
+          "candidate": "candidate-4d34c6b498f8af46",
+          "title": "Geoalignclip: enhancing fine-grained vision-language alignment in remote sensing via multi-granular consistency learning ",
+          "year": 2026,
+          "arxiv": "2603.09566",
+          "source": "https://arxiv.org/html/2609.03391v2#bib.bib11",
+          "existingPaperId": null
+        },
+        {
+          "candidate": "candidate-176908cd291fd730",
+          "title": "RS5M and georsclip: a large-scale vision-language dataset and a large vision-language model for remote sensing ",
+          "year": 2024,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2609.03391v2#bib.bib12",
+          "existingPaperId": null
+        },
+        {
+          "candidate": "candidate-6c4a60ffa2c3aa27",
+          "title": "Dynamic frequency feature fusion network for multi-source remote sensing data classification ",
+          "year": 2025,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2609.03391v2#bib.bib27",
+          "existingPaperId": null
+        }
+      ],
+      "reviewedSectionEvidence": [
+        {
+          "heading": "Related Work",
+          "sha256": "7c9563b26f8261f965685a46ca7a736428667faa4df785fe67000a359fb829ca",
+          "excerptCharacters": 1500
+        },
+        {
+          "heading": "Experiment",
+          "sha256": "e981bc6667d3290b98f13f1102784c4e983e0673e4f96b397967eb78c8d23561",
+          "excerptCharacters": 1500
+        }
+      ]
+    },
+    "2609.02187": {
+      "arxiv": "2609.02187",
+      "candidate": "candidate-3eee276084d375f4",
+      "title": "Lightweight Adaptation of General-Purpose VLMs for Multispectral and SAR Image Understanding",
+      "source": "https://arxiv.org/html/2609.02187v2",
+      "checkedAt": "2026-12-07T01:00:29+00:00",
+      "downloadedPdf": false,
+      "status": "primary-bibliography-parsed",
+      "resolvedUrl": "https://arxiv.org/html/2609.02187v2",
+      "sourceSha256": "6c019c785857c49062a81857d9588ece6d285b55a6fff23e2c894b85970fa9dc",
+      "sectionHeadings": [
+        "1 Introduction",
+        "2 Related Work",
+        "Remote-sensing foundation models and VLMs.",
+        "Multi-view multispectral interfaces.",
+        "Preference optimization and evidence consistency.",
+        "3 Method",
+        "3.1 Rendering Aligned Sensor Observations",
+        "3.2 Class and Evidence Outputs with Joint Adaptation",
+        "3.3 Evidence Consistency through EC-DPO",
+        "4 Experiments",
+        "4.1 Experimental Setup",
+        "4.2 Main Results and Architecture Transfer",
+        "4.3 Multi-View Rendering Design Space and Precision–Recall Trade-Offs",
+        "4.4 Joint Vision-Language Tuning and EC-DPO",
+        "4.5 Counterfactual Sensor Interventions and All-Weather Resilience",
+        "4.6 Cross-Task Generalization: Flood Verification and Dense Captioning",
+        "5 Conclusion",
+        "LLM Usage Statement",
+        "References",
+        "Appendix A Supplemental Material Overview",
+        "A.1 Dataset Splits and Optimization Setup",
+        "A.2 Label Taxonomy and Sampling",
+        "A.3 Canonical Class Parsing",
+        "A.4 Multi-View Rendering Protocol",
+        "A.5 Evidence Target Construction",
+        "A.6 Evidence Dictionaries and Lexical Audit",
+        "Automated lexical audit ( 𝒜 \\mathcal{A} ).",
+        "A.7 Double-Blind Human Audit",
+        "A.8 Primary Validation Results",
+        "A.9 Controlled Three-Seed LoRA Suite",
+        "A.10 View Naming and Ordering",
+        "A.11 Leave-One-View-Out Ablation",
+        "A.12 Visual Feature PCA and Cloud Saliency",
+        "A.13 Extended Qualitative Comparisons",
+        "A.14 Cross-Task Transfer: Flood Verification and Captioning",
+        "A.15 Counterfactual Sensor Interventions",
+        "A.16 EC-DPO Preference Controls",
+        "A.17 Baseline Provenance and Prompt Interfaces",
+        "Single-View and Native Multi-View Prompts ( P-RGB , P-ED ).",
+        "Canonical Six-View Prompt ( P2 ).",
+        "Instructions for reporting errors"
+      ],
+      "bibliographyCount": 38,
+      "parsedBibliographyTitles": 38,
+      "tableCount": 15,
+      "figureCount": 13,
+      "references": [
+        {
+          "title": "Flamingo: A visual language model for few-shot learning",
+          "year": 2022,
+          "source": "https://arxiv.org/html/2609.02187v2#bib.bib1",
+          "referenceTextSha256": "659bbe678fb2cd1755352cca9f3034a540006ac84e5683b411cddebf7045b311"
+        },
+        {
+          "title": "AnySat: One earth observation model for many resolutions, scales,\nand modalities",
+          "year": 2025,
+          "source": "https://arxiv.org/html/2609.02187v2#bib.bib2",
+          "referenceTextSha256": "3119c0116cd90d27fd306e953ee1c712a7aedb75a4c6dc2f46036209744f3303"
+        },
+        {
+          "title": "Qwen3-VL technical report",
+          "year": 2025,
+          "source": "https://arxiv.org/html/2609.02187v2#bib.bib3",
+          "referenceTextSha256": "ec1ec1602d19a4f2a3eea3a91ba64f2ed7f171612eadfeae65d3dc217a927a8c",
+          "arxiv": "2511.21631"
+        },
+        {
+          "title": "Qwen2.5-VL technical report",
+          "year": 2025,
+          "source": "https://arxiv.org/html/2609.02187v2#bib.bib4",
+          "referenceTextSha256": "6b6468bf79151d601c17a163260ec70587b44071742caaa2f3fb0e3cd600ba5a",
+          "arxiv": "2502.13923"
+        },
+        {
+          "title": "Sen1Floods11: A georeferenced dataset to train and test deep\nlearning flood algorithms for Sentinel-1",
+          "year": 2020,
+          "source": "https://arxiv.org/html/2609.02187v2#bib.bib5",
+          "referenceTextSha256": "875e44f80c6c5218c354338d571e49167a7b5afc18205353740b032f5d4bdf03"
+        },
+        {
+          "title": "Earth-OneVision: Extending remote sensing multimodal large language\nmodels to more sensor modalities and tasks",
+          "year": 2026,
+          "source": "https://arxiv.org/html/2609.02187v2#bib.bib6",
+          "referenceTextSha256": "52c774d3d07d6583641d5f377e8750857be4fb774c997c3807120df559695afa",
+          "arxiv": "2606.10819"
+        },
+        {
+          "title": "On domain-adaptive post-training for multimodal large language\nmodels",
+          "year": 2025,
+          "source": "https://arxiv.org/html/2609.02187v2#bib.bib7",
+          "referenceTextSha256": "2c286312492c85effe3e7c64a9c5b6a7d9481be69a6972068983d4a79dfbef20"
+        },
+        {
+          "title": "reBEN: Refined BigEarthNet dataset for remote sensing image\nanalysis",
+          "year": 2025,
+          "source": "https://arxiv.org/html/2609.02187v2#bib.bib8",
+          "referenceTextSha256": "e45b034a49bb0fd6a1aea419d1f51b6bad8aa6e5ec5b2b8baea84c039763ea3d"
+        },
+        {
+          "title": "SatMAE: Pre-training transformers for temporal and multi-spectral\nsatellite imagery",
+          "year": 2022,
+          "source": "https://arxiv.org/html/2609.02187v2#bib.bib9",
+          "referenceTextSha256": "4d4210185db3583f1e6d371b66a17a4f1b10b6a7d73880c5f86ecaca16cbe2bb"
+        },
+        {
+          "title": "InstructBLIP: Towards general-purpose vision-language models with\ninstruction tuning",
+          "year": 2023,
+          "source": "https://arxiv.org/html/2609.02187v2#bib.bib10",
+          "referenceTextSha256": "4b0b630f97351ee5c4eb1d8e26b1ca4ac31afd1d887f5c295529e4126f799e76"
+        },
+        {
+          "title": "TerraFM: A scalable foundation model for unified multisensor earth\nobservation",
+          "year": 2025,
+          "source": "https://arxiv.org/html/2609.02187v2#bib.bib11",
+          "referenceTextSha256": "7799b8dbf4e630c378e2024ad6c6379b8a28c0a266023058a814dfc5effe1e72",
+          "arxiv": "2506.06281"
+        },
+        {
+          "title": "CROMA: Remote sensing representations with contrastive\nradar-optical masked autoencoders",
+          "year": 2023,
+          "source": "https://arxiv.org/html/2609.02187v2#bib.bib12",
+          "referenceTextSha256": "b402434fc4936cb66999aaa7a9a56c208aac7ee770933983c824ee4aea331049"
+        },
+        {
+          "title": "SkySense: A multi-modal remote sensing foundation model towards\nuniversal interpretation for earth observation imagery",
+          "year": 2024,
+          "source": "https://arxiv.org/html/2609.02187v2#bib.bib13",
+          "referenceTextSha256": "fb78d5764eff291c4b3457156469a8045ae5aed2a4623d5d4d3e4e43af337362"
+        },
+        {
+          "title": "Deep residual learning for image recognition",
+          "year": 2016,
+          "source": "https://arxiv.org/html/2609.02187v2#bib.bib14",
+          "referenceTextSha256": "b13647cde6c46f9d374eb772550fec2efdcae99b0e21464996cec7fae1524a54"
+        },
+        {
+          "title": "BigEarthNet.txt: A large-scale multi-sensor image-text dataset and\nbenchmark for earth observation",
+          "year": 2026,
+          "source": "https://arxiv.org/html/2609.02187v2#bib.bib15",
+          "referenceTextSha256": "053e1a0f8ccb5955e58c31144d368a1a13c3cd8327ed4ceca1bcaa09269da5b0",
+          "arxiv": "2603.29630"
+        },
+        {
+          "title": "SpectralGPT: Spectral remote sensing foundation model",
+          "year": 2024,
+          "source": "https://arxiv.org/html/2609.02187v2#bib.bib16",
+          "referenceTextSha256": "80a14860605318a6061e51d9863f8222c85b0131e0e531294726dbea235043c3"
+        },
+        {
+          "title": "LoRA: Low-rank adaptation of large language models",
+          "year": 2022,
+          "source": "https://arxiv.org/html/2609.02187v2#bib.bib17",
+          "referenceTextSha256": "d1b8efa43fb92dcd51f17ce978282e50b3a6d2e2ac9058061a49f45adef10b1e"
+        },
+        {
+          "title": "Unlocking multi-spectral data for multi-modal models with guided\ninputs and chain-of-thought reasoning",
+          "year": 2026,
+          "source": "https://arxiv.org/html/2609.02187v2#bib.bib18",
+          "referenceTextSha256": "ace9df27acde6c96bfe7b132388ad5d5febb166dfbdc09557dea501fbccf8771",
+          "arxiv": "2604.21032"
+        },
+        {
+          "title": "GeoChat: Grounded large vision-language model for remote sensing",
+          "year": 2024,
+          "source": "https://arxiv.org/html/2609.02187v2#bib.bib19",
+          "referenceTextSha256": "558789a3f268b414d2bb4c0750f0f75c97e25dcc59bdf9f379eeb4087c078738"
+        },
+        {
+          "title": "Building and better understanding vision-language models: Insights\nand future directions",
+          "year": 2024,
+          "source": "https://arxiv.org/html/2609.02187v2#bib.bib20",
+          "referenceTextSha256": "7ec43972feef9105eb57a51db6ff816a11ff993ee071682eb074b81f8b7b25b2",
+          "arxiv": "2408.12637"
+        },
+        {
+          "title": "RemoteCLIP: A vision language foundation model for remote sensing",
+          "year": 2024,
+          "source": "https://arxiv.org/html/2609.02187v2#bib.bib21",
+          "referenceTextSha256": "27f194521eac4a8b8c618aa64008cb1e63d1dc14c3364d50d820de197c9287d1"
+        },
+        {
+          "title": "Visual instruction tuning",
+          "year": 2023,
+          "source": "https://arxiv.org/html/2609.02187v2#bib.bib22",
+          "referenceTextSha256": "5e95b7f24dfee5c73f621e34394119b781328da6d7c4f456fda40747940a195e"
+        },
+        {
+          "title": "SkySenseGPT: A fine-grained instruction tuning dataset and model\nfor remote sensing vision-language understanding",
+          "year": 2024,
+          "source": "https://arxiv.org/html/2609.02187v2#bib.bib23",
+          "referenceTextSha256": "973be3287c01fcdd536eae4b4ef9a25543a83ed0f2363006ce96ed793f0af962",
+          "arxiv": "2406.10100"
+        },
+        {
+          "title": "Zero-shot multi-spectral learning: Reimagining a generalist\nmultimodal Gemini 2.5 model for remote sensing applications",
+          "year": 2025,
+          "source": "https://arxiv.org/html/2609.02187v2#bib.bib24",
+          "referenceTextSha256": "ebddf923e391fcb4da8b01fdbd620e536bf9e2366625a9807f5246528d172c40",
+          "arxiv": "2509.19087"
+        },
+        {
+          "title": "Seasonal contrast: Unsupervised pre-training from uncurated remote\nsensing data",
+          "year": 2021,
+          "source": "https://arxiv.org/html/2609.02187v2#bib.bib25",
+          "referenceTextSha256": "a3660d4cbfaa85ced1f2e358dc3dd384bb26e119add73166caea6176ff6b2abe"
+        },
+        {
+          "title": "SmolVLM: Redefining small and efficient multimodal models",
+          "year": 2025,
+          "source": "https://arxiv.org/html/2609.02187v2#bib.bib26",
+          "referenceTextSha256": "1b52d0cfea42113b2d904e63d5eeb06df0da6185036c9aea88c4b5bc860d5e88",
+          "arxiv": "2504.05299"
+        },
+        {
+          "title": "Beyond the visible: Multispectral vision-language learning for earth\nobservation",
+          "year": 2025,
+          "source": "https://arxiv.org/html/2609.02187v2#bib.bib27",
+          "referenceTextSha256": "5a78937a692aa8f2d1fb305ae05116ffbd4049369a1078c41d37a3266a3095fe"
+        },
+        {
+          "title": "Direct preference optimization: Your language model is secretly a\nreward model",
+          "year": 2023,
+          "source": "https://arxiv.org/html/2609.02187v2#bib.bib28",
+          "referenceTextSha256": "c26363ed7e6ad279e1ea500372ba66c3a11e57bcbbc222db3603d6c877af07b9"
+        },
+        {
+          "title": "Scale-MAE: A scale-aware masked autoencoder for multiscale\ngeospatial representation learning",
+          "year": 2023,
+          "source": "https://arxiv.org/html/2609.02187v2#bib.bib29",
+          "referenceTextSha256": "2a1a485a8668adabad919400326957a39ef31498e95f547ba69b2d1d97b114cb"
+        },
+        {
+          "title": "EarthMind: Leveraging cross-sensor data for advanced earth\nobservation interpretation with a unified multimodal LLM",
+          "year": 2025,
+          "source": "https://arxiv.org/html/2609.02187v2#bib.bib30",
+          "referenceTextSha256": "1e55548cd724cd7ce021bb495f138c89c02528140179e740e67080aef2276914",
+          "arxiv": "2506.01667"
+        },
+        {
+          "title": "EarthDial: Turning multi-sensory earth observations to interactive\ndialogues",
+          "year": 2025,
+          "source": "https://arxiv.org/html/2609.02187v2#bib.bib31",
+          "referenceTextSha256": "dae25a671484af6c267b79e288fa66726958ee63d8e97efd60ca4970edd6afb9"
+        },
+        {
+          "title": "BigEarthNet-MM: A large-scale, multimodal, multilabel benchmark\narchive for remote sensing image classification and retrieval",
+          "year": 2021,
+          "source": "https://arxiv.org/html/2609.02187v2#bib.bib32",
+          "referenceTextSha256": "f9d766beaddc837e3f1b8030a1be746e60b7c32f95aac9135947410de7faa756"
+        },
+        {
+          "title": "Prithvi-EO-2.0: A versatile multitemporal foundation model for\nearth observation applications",
+          "year": 2026,
+          "source": "https://arxiv.org/html/2609.02187v2#bib.bib33",
+          "referenceTextSha256": "bd0dda4ffa14d704d9d0d23cf7b9ac037e90986b49835d2d8bea1a30440365a8"
+        },
+        {
+          "title": "Sentinel2Cap: A human-annotated benchmark dataset for multimodal\nremote sensing image captioning",
+          "year": 2026,
+          "source": "https://arxiv.org/html/2609.02187v2#bib.bib34",
+          "referenceTextSha256": "a948df29ba6120ae2a8f600cdb4e7e75b9562eb3884f6ad0d5a7580c0a21ce02",
+          "arxiv": "2605.03189"
+        },
+        {
+          "title": "mDPO: Conditional preference optimization for multimodal large\nlanguage models",
+          "year": 2024,
+          "source": "https://arxiv.org/html/2609.02187v2#bib.bib35",
+          "referenceTextSha256": "30c6a09f04a786adfb622af7c55ac79f18bb14846c32df8020cd1cc62dd4f640"
+        },
+        {
+          "title": "InternVL3.5: Advancing open-source multimodal models in\nversatility, reasoning, and efficiency",
+          "year": 2025,
+          "source": "https://arxiv.org/html/2609.02187v2#bib.bib36",
+          "referenceTextSha256": "0eff92bf57e048fbbba2c2175a0ef2aa139d35a5842729b77bd77437654ecb9b",
+          "arxiv": "2508.18265"
+        },
+        {
+          "title": "SSL4EO-S12: A large-scale multimodal, multitemporal dataset for\nself-supervised learning in earth observation",
+          "year": 2023,
+          "source": "https://arxiv.org/html/2609.02187v2#bib.bib37",
+          "referenceTextSha256": "c2e099c633a4824884aae950e7b0e62d9f40e17d34020ab5a4e65ed970754952"
+        },
+        {
+          "title": "RS5M and GeoRSCLIP: A large-scale vision-language dataset and a\nlarge vision-language model for remote sensing",
+          "year": 2024,
+          "source": "https://arxiv.org/html/2609.02187v2#bib.bib38",
+          "referenceTextSha256": "95c3f8e900655e6868622e50e916430dd40065034e0db69b820de7227c8f0b53"
+        }
+      ],
+      "frontierReferenceCandidates": [
+        {
+          "candidate": "candidate-387b92644ac2f3c7",
+          "title": "AnySat: One earth observation model for many resolutions, scales,\nand modalities",
+          "year": 2025,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2609.02187v2#bib.bib2",
+          "existingPaperId": "arxiv-2412.14123"
+        },
+        {
+          "candidate": "candidate-dcebf27c5c004711",
+          "title": "Earth-OneVision: Extending remote sensing multimodal large language\nmodels to more sensor modalities and tasks",
+          "year": 2026,
+          "arxiv": "2606.10819",
+          "source": "https://arxiv.org/html/2609.02187v2#bib.bib6",
+          "existingPaperId": "arxiv-2606.10819"
+        },
+        {
+          "candidate": "candidate-35cc38e7be025834",
+          "title": "reBEN: Refined BigEarthNet dataset for remote sensing image\nanalysis",
+          "year": 2025,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2609.02187v2#bib.bib8",
+          "existingPaperId": null
+        },
+        {
+          "candidate": "candidate-6f3864255c75e69a",
+          "title": "SatMAE: Pre-training transformers for temporal and multi-spectral\nsatellite imagery",
+          "year": 2022,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2609.02187v2#bib.bib9",
+          "existingPaperId": "arxiv-2207.08051"
+        },
+        {
+          "candidate": "candidate-f826213fa85f883e",
+          "title": "CROMA: Remote sensing representations with contrastive\nradar-optical masked autoencoders",
+          "year": 2023,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2609.02187v2#bib.bib12",
+          "existingPaperId": "arxiv-2311.00566"
+        },
+        {
+          "candidate": "candidate-b91b6241bcab0d62",
+          "title": "SkySense: A multi-modal remote sensing foundation model towards\nuniversal interpretation for earth observation imagery",
+          "year": 2024,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2609.02187v2#bib.bib13",
+          "existingPaperId": "arxiv-2312.10115"
+        },
+        {
+          "candidate": "candidate-647df15120cba367",
+          "title": "BigEarthNet.txt: A large-scale multi-sensor image-text dataset and\nbenchmark for earth observation",
+          "year": 2026,
+          "arxiv": "2603.29630",
+          "source": "https://arxiv.org/html/2609.02187v2#bib.bib15",
+          "existingPaperId": null
+        },
+        {
+          "candidate": "candidate-43bbcd04a8afb7ff",
+          "title": "SpectralGPT: Spectral remote sensing foundation model",
+          "year": 2024,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2609.02187v2#bib.bib16",
+          "existingPaperId": "arxiv-2311.07113"
+        },
+        {
+          "candidate": "candidate-83feaa2a9d85fa19",
+          "title": "GeoChat: Grounded large vision-language model for remote sensing",
+          "year": 2024,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2609.02187v2#bib.bib19",
+          "existingPaperId": "arxiv-2311.15826"
+        },
+        {
+          "candidate": "candidate-6ec604c7f142bc3e",
+          "title": "RemoteCLIP: A vision language foundation model for remote sensing",
+          "year": 2024,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2609.02187v2#bib.bib21",
+          "existingPaperId": "arxiv-2306.11029"
+        },
+        {
+          "candidate": "candidate-44b79b61f867eb50",
+          "title": "SkySenseGPT: A fine-grained instruction tuning dataset and model\nfor remote sensing vision-language understanding",
+          "year": 2024,
+          "arxiv": "2406.10100",
+          "source": "https://arxiv.org/html/2609.02187v2#bib.bib23",
+          "existingPaperId": "arxiv-2406.10100"
+        },
+        {
+          "candidate": "candidate-115f7e59e73c1855",
+          "title": "Zero-shot multi-spectral learning: Reimagining a generalist\nmultimodal Gemini 2.5 model for remote sensing applications",
+          "year": 2025,
+          "arxiv": "2509.19087",
+          "source": "https://arxiv.org/html/2609.02187v2#bib.bib24",
+          "existingPaperId": "arxiv-2509.19087"
+        },
+        {
+          "candidate": "candidate-9cc4265e10a71a62",
+          "title": "Beyond the visible: Multispectral vision-language learning for earth\nobservation",
+          "year": 2025,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2609.02187v2#bib.bib27",
+          "existingPaperId": "arxiv-2503.15969"
+        },
+        {
+          "candidate": "candidate-8950ccd4c4ed4985",
+          "title": "Scale-MAE: A scale-aware masked autoencoder for multiscale\ngeospatial representation learning",
+          "year": 2023,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2609.02187v2#bib.bib29",
+          "existingPaperId": "arxiv-2212.14532"
+        },
+        {
+          "candidate": "candidate-7051c4d15407582e",
+          "title": "EarthDial: Turning multi-sensory earth observations to interactive\ndialogues",
+          "year": 2025,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2609.02187v2#bib.bib31",
+          "existingPaperId": "arxiv-2412.15190"
+        },
+        {
+          "candidate": "candidate-85fa8f388e7d74fa",
+          "title": "Prithvi-EO-2.0: A versatile multitemporal foundation model for\nearth observation applications",
+          "year": 2026,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2609.02187v2#bib.bib33",
+          "existingPaperId": "arxiv-2412.02732"
+        },
+        {
+          "candidate": "candidate-c9ef8082e3057d15",
+          "title": "Sentinel2Cap: A human-annotated benchmark dataset for multimodal\nremote sensing image captioning",
+          "year": 2026,
+          "arxiv": "2605.03189",
+          "source": "https://arxiv.org/html/2609.02187v2#bib.bib34",
+          "existingPaperId": null
+        },
+        {
+          "candidate": "candidate-242fb99a7c35019a",
+          "title": "SSL4EO-S12: A large-scale multimodal, multitemporal dataset for\nself-supervised learning in earth observation",
+          "year": 2023,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2609.02187v2#bib.bib37",
+          "existingPaperId": "arxiv-2211.07044"
+        },
+        {
+          "candidate": "candidate-176908cd291fd730",
+          "title": "RS5M and GeoRSCLIP: A large-scale vision-language dataset and a\nlarge vision-language model for remote sensing",
+          "year": 2024,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2609.02187v2#bib.bib38",
+          "existingPaperId": null
+        }
+      ],
+      "reviewedSectionEvidence": [
+        {
+          "heading": "2 Related Work",
+          "sha256": "a6552b1953f0c7ea2f74c0c64e70023e4d16bb6883921e5b59ef0472e9c5cd33",
+          "excerptCharacters": 1500
+        },
+        {
+          "heading": "3.2 Class and Evidence Outputs with Joint Adaptation",
+          "sha256": "1b8aa27001dae9914b6d9f0047226dd1b4ea00f182fff6492658a41b6b89c747",
+          "excerptCharacters": 1500
+        },
+        {
+          "heading": "4 Experiments",
+          "sha256": "b8b2b2256f11804a556fea9c4c25a559059b0cc45fae069a1a182d90796dc11d",
+          "excerptCharacters": 1500
+        },
+        {
+          "heading": "4.1 Experimental Setup",
+          "sha256": "0ee57e5ef8d4803065bf8a22dec82a678d345d6e165e5c57a6bbcd54515ddf07",
+          "excerptCharacters": 1317
+        },
+        {
+          "heading": "4.2 Main Results and Architecture Transfer",
+          "sha256": "794a1cad6628cdc3305599ca24edf75e969c18fa4a0ce25333671c67efd118bf",
+          "excerptCharacters": 1162
+        }
+      ]
+    },
+    "2609.01289": {
+      "arxiv": "2609.01289",
+      "candidate": "candidate-777839e2a3a28369",
+      "title": "Agentic Multimodal Models for Environmental Hyperspectral Unmixing",
+      "source": "https://arxiv.org/html/2609.01289v1",
+      "checkedAt": "2026-12-07T01:05:07+00:00",
+      "downloadedPdf": false,
+      "status": "primary-bibliography-parsed",
+      "resolvedUrl": "https://arxiv.org/html/2609.01289v1",
+      "sourceSha256": "ffb83b881b5901d44d9f5a82a45d8ce982313d7409aebcd876ec59e92c3b6eb4",
+      "sectionHeadings": [
+        "1 Introduction",
+        "2 Related Work",
+        "2.1 Hyperspectral unmixing for Earth observation",
+        "2.2 Large Vision-Language Models and Agentic AI in Remote Sensing",
+        "3 Methodology",
+        "3.1 Notation and Linear Mixing Model",
+        "3.2 Initial Modular Unmixing Pipelines",
+        "Model-order estimation.",
+        "Endmember extraction.",
+        "Abundance estimation.",
+        "Pipeline configurations.",
+        "3.3 LVLM-driven Agentic Refinement",
+        "Spectral-library retrieval.",
+        "Spatial abundance inspection.",
+        "Agentic Endmember refinement.",
+        "4 Experimental Setting",
+        "Setup and Implementation Details.",
+        "Datasets.",
+        "Evaluation Metrics.",
+        "4.1 Results and Discussion",
+        "To what extent does agent refinement improve the initial pipelines?",
+        "How does the proposed approach compare with end-to-end unmixing methods?",
+        "Computational demands and practical trade-offs.",
+        "Agent Trajectories Visualized.",
+        "4.2 Ablation Study",
+        "Effect of the underlying controller.",
+        "Contribution of agent tools.",
+        "5 Conclusion",
+        "References",
+        "Appendix A Evaluation Metrics",
+        "Cardinality error.",
+        "Set-level spectral agreement.",
+        "Cardinality-aware abundance error.",
+        "Correspondence-conditioned reconstruction error.",
+        "Appendix B Tool-Call Statistics",
+        "Appendix C Additional Results on Samson Dataset",
+        "Agentic refinement of the initial modular pipelines.",
+        "Comparison with end-to-end unmixing methods.",
+        "Appendix D Additional Ablations",
+        "Effect of the merge strategy.",
+        "Appendix E Qualitative Analysis of Recovered Endmembers",
+        "Appendix F Detailed System Prompt and Agent Outputs",
+        "Instructions for reporting errors"
+      ],
+      "bibliographyCount": 47,
+      "parsedBibliographyTitles": 46,
+      "tableCount": 8,
+      "figureCount": 16,
+      "references": [
+        {
+          "title": "Autoencoder-based hyperspectral unmixing with simultaneous number-of-endmembers estimation",
+          "year": 2025,
+          "source": "https://arxiv.org/html/2609.01289v1#bib.bib1",
+          "referenceTextSha256": "2b8abba0740e7e2fc91a6de5d10b8231aeaaeda9d3ce398fb615e49b2b3cf690"
+        },
+        {
+          "title": "The use of hyperspectral remote sensing for mineral exploration: A review",
+          "year": 2017,
+          "source": "https://arxiv.org/html/2609.01289v1#bib.bib2",
+          "referenceTextSha256": "2950e98dcf5276003b89d4555b051afc842b8c3094dc179a5126f15171373148"
+        },
+        {
+          "title": "Survey on number of endmembers estimation techniques for hyperspectral data unmixing",
+          "year": 2014,
+          "source": "https://arxiv.org/html/2609.01289v1#bib.bib3",
+          "referenceTextSha256": "d3b33a70e4e0b5582af9715cb336b1a0d1869a49ea32ffd27a09790d18bda2b8"
+        },
+        {
+          "title": "Hyperspectral unmixing on gpus and multi-core processors: A comparison",
+          "year": 2013,
+          "source": "https://arxiv.org/html/2609.01289v1#bib.bib4",
+          "referenceTextSha256": "32da19d7f44649fc72efcc9edf4cbcbef01e743a92dc6dacd2efd05b7f7cfa2e"
+        },
+        {
+          "title": "A variable splitting augmented lagrangian approach to linear spectral unmixing",
+          "year": 2009,
+          "source": "https://arxiv.org/html/2609.01289v1#bib.bib5",
+          "referenceTextSha256": "45732a340c187d97f1239f5c63706768746fb09dfd333a713d3a08d5d136b888"
+        },
+        {
+          "title": "Hyperspectral subspace identification",
+          "year": 2008,
+          "source": "https://arxiv.org/html/2609.01289v1#bib.bib6",
+          "referenceTextSha256": "757a2c40060921d83e116a4890c5bea8a686c49dfe7788e65a2036a53c5dfc77"
+        },
+        {
+          "title": "Hyperspectral unmixing overview: Geometrical, statistical, and sparse regression-based approaches",
+          "year": 2012,
+          "source": "https://arxiv.org/html/2609.01289v1#bib.bib7",
+          "referenceTextSha256": "4d53b70c750cb82b0c16bfd15777a85d9818e81e151a5dc57bd2753988d4772a"
+        },
+        {
+          "title": "Estimation of number of spectrally distinct signal sources in hyperspectral imagery",
+          "year": 2004,
+          "source": "https://arxiv.org/html/2609.01289v1#bib.bib8",
+          "referenceTextSha256": "d7a710787b233849e0586abed1d7f86fae2760b2097979d767177ecf1431a2cd"
+        },
+        {
+          "title": "Hypercap: A hyperspectral land-cover captioning dataset for vision–language models",
+          "year": 2026,
+          "source": "https://arxiv.org/html/2609.01289v1#bib.bib9",
+          "referenceTextSha256": "d61ccbbbc790c1794767607960611cd73767619b9c0faa2c04eab948b38b560c"
+        },
+        {
+          "title": "The role of remote sensing in land degradation assessments: opportunities and challenges",
+          "year": 2017,
+          "source": "https://arxiv.org/html/2609.01289v1#bib.bib10",
+          "referenceTextSha256": "7237663c0dd3e1886b19087c9ac2d52c264e27ef72879bc19e1c8aed5a9f2ff9"
+        },
+        {
+          "title": "Semiblind hyperspectral unmixing in the presence of spectral library mismatches",
+          "year": 2016,
+          "source": "https://arxiv.org/html/2609.01289v1#bib.bib11",
+          "referenceTextSha256": "48d2dc88c3867e0b19e0626d981f9f984a4f3417d431985f510b9a174e40df03"
+        },
+        {
+          "title": "Understanding unmixed AVIRIS images in cuprite, NV, using coincident HYDICE data",
+          "year": 1996,
+          "source": "https://arxiv.org/html/2609.01289v1#bib.bib12",
+          "referenceTextSha256": "f69eed7da927f1873071d7a7c61633ef05ad4ca27b7802c7a213624e04eaa728"
+        },
+        {
+          "title": "Imaging spectrometry for earth remote sensing",
+          "year": 1985,
+          "source": "https://arxiv.org/html/2609.01289v1#bib.bib13",
+          "referenceTextSha256": "7caaae244f70b314fa7974027126091643ebb92d3df5bf7a71176f24fd4a488e"
+        },
+        {
+          "title": "Google earth engine: Planetary-scale geospatial analysis for everyone",
+          "year": 2017,
+          "source": "https://arxiv.org/html/2609.01289v1#bib.bib14",
+          "referenceTextSha256": "dcaef4d6ffab5897346279f290564ffa2d7c4b1ffbcc17e1e5cf252e9d95d703"
+        },
+        {
+          "title": "Bayesian nonparametric unmixing of hyperspectral images",
+          "year": 2017,
+          "source": "https://arxiv.org/html/2609.01289v1#bib.bib15",
+          "referenceTextSha256": "5c117d0c99533f7103377f191dc6be7915626b5711b3b329ab5625fa61ebc507"
+        },
+        {
+          "title": "Fully constrained least squares linear spectral mixture analysis method for material quantification in hyperspectral imagery",
+          "year": 2001,
+          "source": "https://arxiv.org/html/2609.01289v1#bib.bib16",
+          "referenceTextSha256": "83c017bb7ea0a9f1cf860b41555673d3d91761be2b8eccc0c4b6587a7e0d9937"
+        },
+        {
+          "title": "Spectralgpt: Spectral remote sensing foundation model",
+          "year": 2024,
+          "source": "https://arxiv.org/html/2609.01289v1#bib.bib17",
+          "referenceTextSha256": "b8e2a6bfc64cb2db5f31571cfa1fb40bfd4e8db53e5aa51d700504883bebdc05"
+        },
+        {
+          "title": "Sparse unmixing of hyperspectral data",
+          "year": 2014,
+          "source": "https://arxiv.org/html/2609.01289v1#bib.bib18",
+          "referenceTextSha256": "664c6baf8cf5c0fcf02d19bf6e1633830bfdcdce04c6075373140dab7d110a68"
+        },
+        {
+          "title": "Total variation spatial regularization for sparse hyperspectral unmixing",
+          "year": 2012,
+          "source": "https://arxiv.org/html/2609.01289v1#bib.bib19",
+          "referenceTextSha256": "660c7798127e571e1f6b4519f9a0355debca8d7afc5db9b769e833fa96d6e5f6"
+        },
+        {
+          "title": "Music-csr: Hyperspectral unmixing via multiple signal classification and collaborative sparse regression",
+          "year": 2014,
+          "source": "https://arxiv.org/html/2609.01289v1#bib.bib20",
+          "referenceTextSha256": "0f20458270e650b1c115f21382b7d27811522dd8f5efeb7330b14b55536021b4"
+        },
+        {
+          "title": "Early detection of bark beetle (Ips typographus) infestations by remote sensing: A critical review of recent research",
+          "year": 2024,
+          "source": "https://arxiv.org/html/2609.01289v1#bib.bib21",
+          "referenceTextSha256": "3ccb14477d0ec83092d0deb36485b5344928a0c0178d1423ff634b5212949f4f"
+        },
+        {
+          "title": "A meta-analysis of remote sensing research on supervised pixel-based land-cover image classification processes: General guidelines for practitioners and future research",
+          "year": 2016,
+          "source": "https://arxiv.org/html/2609.01289v1#bib.bib23",
+          "referenceTextSha256": "9b3827ac6f190041346180ada113d6a6007b140793747a375565f6532df44518"
+        },
+        {
+          "title": "Usgs spectral library version 7",
+          "year": 2017,
+          "source": "https://arxiv.org/html/2609.01289v1#bib.bib24",
+          "referenceTextSha256": "9f98a9bfbc664eaf507bd96ddbe8424e2e76a3ef9fe9a646e29c871f4d761809"
+        },
+        {
+          "title": "Geochat:grounded large vision-language model for remote sensing",
+          "year": 2024,
+          "source": "https://arxiv.org/html/2609.01289v1#bib.bib25",
+          "referenceTextSha256": "085dee29659a971f0b1d35dc4f2ef567c1189a8386089828fd160d8ba460475a"
+        },
+        {
+          "title": "The hungarian method for the assignment problem",
+          "year": 1955,
+          "source": "https://arxiv.org/html/2609.01289v1#bib.bib26",
+          "referenceTextSha256": "52f9d13725535b92e6d2de91f4610432c84ab091c5cb75668b05325815fdde4c"
+        },
+        {
+          "title": "Robust collaborative nonnegative matrix factorization for hyperspectral unmixing",
+          "year": 2016,
+          "source": "https://arxiv.org/html/2609.01289v1#bib.bib27",
+          "referenceTextSha256": "8e59736ac259c60c250a4c3067d5d043e652dedad2a02d397c4d914f6b80afd9"
+        },
+        {
+          "title": "A signal processing perspective on hyperspectral unmixing: Insights from remote sensing",
+          "year": 2014,
+          "source": "https://arxiv.org/html/2609.01289v1#bib.bib28",
+          "referenceTextSha256": "ecc3ccdf0701f3884cb18a63030e42d6629826986766f975974df352a6776d5d"
+        },
+        {
+          "title": "Vertex component analysis: a fast algorithm to unmix hyperspectral data",
+          "year": 2005,
+          "source": "https://arxiv.org/html/2609.01289v1#bib.bib29",
+          "referenceTextSha256": "a74444b490ed8e2a106883a354f6d6c49fea089776987f5a0151149b2c337fab"
+        },
+        {
+          "title": "Remote sensing of inland waters: Challenges, progress and future directions",
+          "year": 2015,
+          "source": "https://arxiv.org/html/2609.01289v1#bib.bib30",
+          "referenceTextSha256": "0b5eca687b7b5be37c8632477f6629962c7353035dc11830ca1aafa5de5fc6e6"
+        },
+        {
+          "title": "Convolutional autoencoder for spectral-spatial hyperspectral unmixing",
+          "year": 2021,
+          "source": "https://arxiv.org/html/2609.01289v1#bib.bib31",
+          "referenceTextSha256": "e607380e3420f8243d33c81afbad847dfc344f0179581c1e443fe894d500afa6"
+        },
+        {
+          "title": "Benchmark for hyperspectral unmixing algorithm evaluation",
+          "year": 2023,
+          "source": "https://arxiv.org/html/2609.01289v1#bib.bib32",
+          "referenceTextSha256": "9482483cdd8ceda7ac35533c4e26958d2a4ea7ef93bf5f97e74d3bfaead8f2c4"
+        },
+        {
+          "title": "Hyper-spectral imaging technique in the cultural heritage field: New possible scenarios",
+          "year": 2020,
+          "source": "https://arxiv.org/html/2609.01289v1#bib.bib33",
+          "referenceTextSha256": "c8d0f6f9383e0e1623c0847402bb6d0288154d36d336a1c99e802347036536e4"
+        },
+        {
+          "title": "Hyperspectral unmixing using iterative, sparse and ensambling approaches for large spectral libraries applied to soils and minerals",
+          "year": 2025,
+          "source": "https://arxiv.org/html/2609.01289v1#bib.bib34",
+          "referenceTextSha256": "f44b83c385f444943a315f2f0b91d30f5fdae8f90f08f4582fdead3400ef2631"
+        },
+        {
+          "title": "Hyperspectral unmixing via l1/2 sparsity-constrained nonnegative matrix factorization",
+          "year": 2011,
+          "source": "https://arxiv.org/html/2609.01289v1#bib.bib35",
+          "referenceTextSha256": "8f1564ca7082e4636176cd40ce150624cf4a4b3ca169d4be8bc9e9f3108a725c"
+        },
+        {
+          "title": "uDAS: An untied denoising autoencoder with sparsity for spectral unmixing",
+          "year": 2019,
+          "source": "https://arxiv.org/html/2609.01289v1#bib.bib36",
+          "referenceTextSha256": "ca8ee32ae269775788e63fad68c9f42bbe2076d81b39b8ddef7d4a77686e86f8"
+        },
+        {
+          "title": "Undip: Hyperspectral unmixing using deep image prior",
+          "year": 2022,
+          "source": "https://arxiv.org/html/2609.01289v1#bib.bib37",
+          "referenceTextSha256": "ff7ee28c8a2777faeef9e9763c9517a723558e9e29b0b442029185ebad058116"
+        },
+        {
+          "title": "Thinkgeo: Evaluating tool-augmented agents for remote sensing tasks",
+          "year": 2025,
+          "source": "https://arxiv.org/html/2609.01289v1#bib.bib38",
+          "referenceTextSha256": "6b448c91da7e6b5df3d8788dbc482eb85d404d02f04e0de8f5c23fe45d822258"
+        },
+        {
+          "title": "Evaluating tool-augmented agents in remote sensing platforms",
+          "year": 2024,
+          "source": "https://arxiv.org/html/2609.01289v1#bib.bib39",
+          "referenceTextSha256": "10873b3c4c9a1a2a3174582cb55fe990a2e184c460149df92727192a5ccd92f8"
+        },
+        {
+          "title": "A hybrid CPU-GPU real-time hyperspectral unmixing chain",
+          "year": 2016,
+          "source": "https://arxiv.org/html/2609.01289v1#bib.bib40",
+          "referenceTextSha256": "f5904684bf75c3500215f2e0256d9f8ea55081b1e5aebe671097331e217c3ad7"
+        },
+        {
+          "title": "Hypersigma: Hyperspectral intelligence comprehension foundation model",
+          "year": 2025,
+          "source": "https://arxiv.org/html/2609.01289v1#bib.bib41",
+          "referenceTextSha256": "ee62299de93e45675c2c6c5c3316fc3177452451975adf9fe965f180158d8137"
+        },
+        {
+          "title": "N-FINDR: an algorithm for fast autonomous spectral end-member determination in hyperspectral data",
+          "year": 1999,
+          "source": "https://arxiv.org/html/2609.01289v1#bib.bib42",
+          "referenceTextSha256": "78559408c4d4440cf822d4964cdf592d03020a0f65ada93402fd60254f172acf"
+        },
+        {
+          "title": "Rs-agent: Automating remote sensing tasks through intelligent agents",
+          "year": 2024,
+          "source": "https://arxiv.org/html/2609.01289v1#bib.bib43",
+          "referenceTextSha256": "0ef843a6d2175d3c20e5615833eb29cca2232ebcbf7d64dbad35dc1ec7465f16"
+        },
+        {
+          "title": "React: Synergizing reasoning and acting in language models",
+          "year": 2023,
+          "source": "https://arxiv.org/html/2609.01289v1#bib.bib44",
+          "referenceTextSha256": "fab5cd6f06c8db8405d120674d6e05394ee061b841f9b6b697aa3d45963ac739"
+        },
+        {
+          "title": "Hm-bench: A comprehensive benchmark for multimodal large language models in hyperspectral remote sensing",
+          "year": 2026,
+          "source": "https://arxiv.org/html/2609.01289v1#bib.bib45",
+          "referenceTextSha256": "914ffa31ff3a64d167d211f8ca6e5f22e8d83f4d00a9131a7891b08e11a10a58"
+        },
+        {
+          "title": "Hyperspectral unmixing: Ground truth labeling, datasets, benchmark performances and survey",
+          "year": 2017,
+          "source": "https://arxiv.org/html/2609.01289v1#bib.bib46",
+          "referenceTextSha256": "98483dc031fd44b69668113e8735738e2b0d960dd3707493750542449dc987cf",
+          "arxiv": "1708.05125"
+        },
+        {
+          "title": "Structured sparse method for hyperspectral unmixing",
+          "year": 2014,
+          "source": "https://arxiv.org/html/2609.01289v1#bib.bib47",
+          "referenceTextSha256": "81ef00ca7baf59281ce267e8b5af0802d54ccbcc23414fee7d0d7a71f3d108c7"
+        }
+      ],
+      "frontierReferenceCandidates": [
+        {
+          "candidate": "candidate-9f2a182c4c53716f",
+          "title": "Autoencoder-based hyperspectral unmixing with simultaneous number-of-endmembers estimation",
+          "year": 2025,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2609.01289v1#bib.bib1",
+          "existingPaperId": null
+        },
+        {
+          "candidate": "candidate-da18d5e8c44b011f",
+          "title": "Hypercap: A hyperspectral land-cover captioning dataset for vision–language models",
+          "year": 2026,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2609.01289v1#bib.bib9",
+          "existingPaperId": null
+        },
+        {
+          "candidate": "candidate-43bbcd04a8afb7ff",
+          "title": "Spectralgpt: Spectral remote sensing foundation model",
+          "year": 2024,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2609.01289v1#bib.bib17",
+          "existingPaperId": "arxiv-2311.07113"
+        },
+        {
+          "candidate": "candidate-e210f5c3eda67964",
+          "title": "Early detection of bark beetle (Ips typographus) infestations by remote sensing: A critical review of recent research",
+          "year": 2024,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2609.01289v1#bib.bib21",
+          "existingPaperId": null
+        },
+        {
+          "candidate": "candidate-83feaa2a9d85fa19",
+          "title": "Geochat:grounded large vision-language model for remote sensing",
+          "year": 2024,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2609.01289v1#bib.bib25",
+          "existingPaperId": "arxiv-2311.15826"
+        },
+        {
+          "candidate": "candidate-69182ba224c0f0e8",
+          "title": "Benchmark for hyperspectral unmixing algorithm evaluation",
+          "year": 2023,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2609.01289v1#bib.bib32",
+          "existingPaperId": null
+        },
+        {
+          "candidate": "candidate-29667d9ec313093d",
+          "title": "Hyperspectral unmixing using iterative, sparse and ensambling approaches for large spectral libraries applied to soils and minerals",
+          "year": 2025,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2609.01289v1#bib.bib34",
+          "existingPaperId": null
+        },
+        {
+          "candidate": "candidate-3b906a6d59f79ece",
+          "title": "Undip: Hyperspectral unmixing using deep image prior",
+          "year": 2022,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2609.01289v1#bib.bib37",
+          "existingPaperId": null
+        },
+        {
+          "candidate": "candidate-94e13afcf41d2e4c",
+          "title": "Thinkgeo: Evaluating tool-augmented agents for remote sensing tasks",
+          "year": 2025,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2609.01289v1#bib.bib38",
+          "existingPaperId": "arxiv-2505.23752"
+        },
+        {
+          "candidate": "candidate-10e4421fa0e58175",
+          "title": "Evaluating tool-augmented agents in remote sensing platforms",
+          "year": 2024,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2609.01289v1#bib.bib39",
+          "existingPaperId": "arxiv-2405.00709"
+        },
+        {
+          "candidate": "candidate-df326ab62ee3677b",
+          "title": "Hypersigma: Hyperspectral intelligence comprehension foundation model",
+          "year": 2025,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2609.01289v1#bib.bib41",
+          "existingPaperId": "arxiv-2406.11519"
+        },
+        {
+          "candidate": "candidate-02dce049449cb02e",
+          "title": "Rs-agent: Automating remote sensing tasks through intelligent agents",
+          "year": 2024,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2609.01289v1#bib.bib43",
+          "existingPaperId": null
+        },
+        {
+          "candidate": "candidate-2e59ffe2f1f2241f",
+          "title": "Hm-bench: A comprehensive benchmark for multimodal large language models in hyperspectral remote sensing",
+          "year": 2026,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2609.01289v1#bib.bib45",
+          "existingPaperId": null
+        }
+      ],
+      "reviewedSectionEvidence": [
+        {
+          "heading": "2 Related Work",
+          "sha256": "dc81f53f676e7a5f7d510f9813e4e26455670b04af1670215affff95197de189",
+          "excerptCharacters": 1500
+        },
+        {
+          "heading": "3.2 Initial Modular Unmixing Pipelines",
+          "sha256": "e4e930b19dcc05604b1d2da777f90e918941681b473f5419dba06726bbc35e5a",
+          "excerptCharacters": 1500
+        },
+        {
+          "heading": "4 Experimental Setting",
+          "sha256": "0957f05c34eef7e02395b02fca7f0a9ce4fae3459625b8d11673cac49818f3d9",
+          "excerptCharacters": 1500
+        },
+        {
+          "heading": "4.2 Ablation Study",
+          "sha256": "a53320821fc751ef9e68613f333553ea52748654078389682a27c1e8e775744a",
+          "excerptCharacters": 1038
+        }
+      ]
+    }
+  }
+}

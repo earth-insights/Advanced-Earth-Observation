@@ -32,6 +32,30 @@
       "nextAction": "Verify full EN and ZH bodies before publication; do not repeat while running.",
       "importBatch": 28,
       "downloadedPdf": false
+    },
+    "2609.03391": {
+      "url": "https://www.alphaxiv.org/abs/2609.03391",
+      "candidate": "candidate-0caaa75bb10d5170",
+      "preparedAt": "2026-12-07T01:00:06+00:00",
+      "state": "full-bilingual-imported",
+      "method": "Signed-in normal Generate overview UI",
+      "nextAction": "Verify public full EN and ZH bodies after exact-SHA Pages success.",
+      "downloadedPdf": false,
+      "requestedAt": "2026-12-07T01:00:12.164Z",
+      "observation": "Matching title/identifier verified. Normal Generate overview UI showed queued progress and five-minute notice.",
+      "importBatch": 29
+    },
+    "2609.02187": {
+      "url": "https://www.alphaxiv.org/abs/2609.02187",
+      "candidate": "candidate-3eee276084d375f4",
+      "preparedAt": "2026-12-07T01:01:49+00:00",
+      "state": "full-bilingual-imported",
+      "method": "Signed-in normal Generate overview UI",
+      "nextAction": "Verify public full EN and ZH bodies after exact-SHA Pages success.",
+      "downloadedPdf": false,
+      "requestedAt": "2026-12-07T01:02:00.393Z",
+      "observation": "Matching title/identifier verified. Normal Generate overview UI showed queued progress and five-minute notice.",
+      "importBatch": 29
     }
   },
   "spacingAudit": {
@@ -46,5 +70,6 @@
     ],
     "requiredSeconds": 95,
     "finding": "First interval was shorter than the established 95-second preference. No rate-limit notice appeared. Use persisted UTC gate before each further request."
-  }
+  },
+  "nextAllowedSubmissionUtc": "2026-12-07T01:03:24+00:00"
 }

@@ -4,6 +4,7 @@ from __future__ import annotations
 import argparse
 import html
 import json
+import re
 import shutil
 from pathlib import Path
 from xml.sax.saxutils import escape as xml_escape
@@ -21,6 +22,16 @@ LABELS = {
 
 def esc(value):
     return html.escape(str(value or ""), quote=True)
+
+
+def abstract_text(value):
+    # arXiv CC0 metadata can retain TeX prose formatting. Keep the source raw,
+    # and unwrap only known text commands when displaying it.
+    value = str(value or "")
+    pattern = r"\\(?:textit|textbf|textrm|textsf|texttt|emph)\{([^{}]*)\}"
+    while re.search(pattern, value):
+        value = re.sub(pattern, r"\1", value)
+    return value
 
 
 def link(url, label, primary=False):
@@ -82,7 +93,7 @@ def paper_page(p, topics):
     content = f'''<article class="paper-detail standalone"><a class="back-link" href="../../#library" data-i18n="back">← Back to the collection</a>
 <div class="detail-meta"><span class="year-badge">{p["year"]}</span><span>{esc(p["venue"])}</span><span>·</span>{topic_links}</div>
 <h1>{esc(p["title"])}</h1><p class="author-list">{esc(" · ".join(p["authors"]))}</p><div class="detail-links">{"".join(links)}</div>
-<section class="detail-section"><h2>{abstract_label}</h2><p class="abstract-text">{esc(p["abstract"])}</p></section>
+<section class="detail-section"><h2>{abstract_label}</h2><p class="abstract-text">{esc(abstract_text(p["abstract"]))}</p></section>
 <section class="detail-section"><div class="detail-section-header"><h2 data-i18n="guide">AI field notes</h2><div class="guide-languages" aria-label="Guide language"><button type="button" data-guide-lang="en" aria-pressed="true">EN</button><button type="button" data-guide-lang="zh" aria-pressed="false">中文</button></div></div>
 {"".join(guide_sections)}{provenance}</section>
 <section class="detail-section"><h2>Cite this paper</h2><pre id="citation-text" class="citation-text">{esc(bibtex(p))}</pre><div class="detail-bottom"><button type="button" data-copy="{esc(p["id"])}" data-i18n="copyCitation">Copy BibTeX</button><button type="button" data-save="{esc(p["id"])}" data-i18n="save">Save to reading list</button></div></section></article>'''
