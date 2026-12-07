@@ -1,56 +1,52 @@
 {
   "updatedAt": "2026-12-07",
-  "batch": "conference-backfill-efficient-and-missing-sensor-representations",
+  "batch": "conference-backfill-geographic-reasoning-and-multisensor-representations",
   "addedPaperIds": [
-    "arxiv-2301.13422",
-    "arxiv-2111.08900",
-    "arxiv-2305.01783",
-    "arxiv-2402.15659",
-    "arxiv-2403.05521",
-    "arxiv-2308.15081",
-    "arxiv-2204.04752",
     "paper-82e00814e55e73",
-    "paper-bee1a0ce7ff419"
+    "paper-bee1a0ce7ff419",
+    "arxiv-2601.21278",
+    "arxiv-2609.08391",
+    "arxiv-2510.12061"
   ],
   "papers": [
     {
-      "id": "paper-82e00814e55e73",
-      "label": "Budgeted multisensor time-series fusion",
+      "id": "arxiv-2601.21278",
+      "label": "Audit the evidence behind a location guess",
       "reason": {
-        "en": "Learned spatial traversal and sensor alignment retain temporal information for regional monitoring.",
-        "zh": "以学习式空间遍历与传感器对齐保留时间信息，支持区域监测。"
+        "en": "Expert reasoning chains reveal whether a correct geolocation prediction is supported by the image.",
+        "zh": "以专家推理链检验正确的地理定位预测是否真正受到图像证据支持。"
+      }
+    },
+    {
+      "id": "arxiv-2609.08391",
+      "label": "Select regions to locate temporal change",
+      "reason": {
+        "en": "Spatial-temporal region tokens let a multimodal LLM select changed areas across observations.",
+        "zh": "让多模态 LLM 通过时空 region tokens 选择多次观测中的变化区域。"
+      }
+    },
+    {
+      "id": "arxiv-2510.12061",
+      "label": "Ground wildfire reasoning in Earth data",
+      "reason": {
+        "en": "A geospatial awareness layer assembles measurable environmental context for agent reasoning.",
+        "zh": "以 geospatial awareness layer 整合可度量的环境上下文，支持 agent 推理。"
+      }
+    },
+    {
+      "id": "paper-82e00814e55e73",
+      "label": "Learn from less spatial traversal",
+      "reason": {
+        "en": "Patch selection and cross-sensor fusion turn dense satellite sequences into regional representations.",
+        "zh": "通过 patch 选择与跨传感器融合，将密集卫星序列转为区域表征。"
       }
     },
     {
       "id": "paper-bee1a0ce7ff419",
-      "label": "Learning through missing modalities",
+      "label": "Retain representations when a sensor is missing",
       "reason": {
-        "en": "Local diffusion and cross-modal reconstruction support classification from available sensor subsets.",
-        "zh": "结合 local diffusion 与跨模态重建，从可用传感器子集完成分类。"
-      }
-    },
-    {
-      "id": "arxiv-2403.05521",
-      "label": "Traffic distributions from overhead imagery",
-      "reason": {
-        "en": "Geotemporal conditioning and probabilistic modeling connect aerial appearance with urban mobility.",
-        "zh": "通过 geotemporal conditioning 与概率建模连接空中影像和城市交通。"
-      }
-    },
-    {
-      "id": "arxiv-2204.04752",
-      "label": "Precise cross-view pose refinement",
-      "reason": {
-        "en": "Geometry refines local position and orientation after coarse candidate selection.",
-        "zh": "通过几何约束在粗候选区域内细化位置和朝向。"
-      }
-    },
-    {
-      "id": "arxiv-2301.13422",
-      "label": "One-class anomaly segmentation",
-      "reason": {
-        "en": "Learn compact normal pixel descriptors while preserving sensitivity to virtual anomalies.",
-        "zh": "学习紧凑的正常像素描述符，同时保留对 virtual anomalies 的敏感性。"
+        "en": "Shared-specific reconstruction and local diffusion support classification with subsets of known sensors.",
+        "zh": "结合 shared-specific 重建与 local diffusion，支持已知传感器子集下的分类。"
       }
     }
   ]

@@ -108,3 +108,7 @@
 ## Image-Driven Urban Traffic Modeling
 
 - Probabilistic Image-Driven Traffic Modeling via Remote Sensing. ECCV'2024. [[Paper](https://www.alphaxiv.org/abs/2403.05521)]
+
+## Geospatial Hazard Reasoning
+
+- Empowering LLM Agents with Geospatial Awareness: Toward Grounded Reasoning for Wildfire Response. EMNLP Findings'2026. [[Paper](https://www.alphaxiv.org/abs/2510.12061)]

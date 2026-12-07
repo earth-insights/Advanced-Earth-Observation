@@ -23289,6 +23289,172 @@
           "identityExcerpt": "LDS $^2$ AE The python code implementation of the AAAI 2024 paper \"LDS$^2$AE: Local Diffusion Shared-Specific Autoencoder for Multimodal Remote Sensing Image Classification with Arbitrary Missing Modalities\" Requirements Ubuntu 20.04   cuda 11.0 Python 3.7  Pytorch 1.7 Usage We have presented test cases of the proposed model in config.py file. More details are commented in the code. Hyperparameters The windowsize is set to 11 for Trento and Berlin，and is set to 27 for Houston2013！ The train_num_perclass is set to 40. The optimizer is Adam. The more detailed training settings are shown in exper"
         }
       ]
+    },
+    "arxiv-2601.21278": {
+      "title": "GeoRC: A Benchmark for Geolocation Reasoning Chains",
+      "arxiv": "2601.21278",
+      "arxivVersion": 3,
+      "year": 2026,
+      "venue": "ACL",
+      "conferenceName": "ACL",
+      "authors": [
+        "Mohit Talreja",
+        "Joshua Diao",
+        "Jim James",
+        "Radu Casapu",
+        "Tejas Santanam",
+        "Ethan Mendes",
+        "Alan Ritter",
+        "Wei Xu",
+        "James Hays"
+      ],
+      "published": "2026-01-29T05:18:40Z",
+      "publicationDate": "2026-07",
+      "doi": "10.18653/v1/2026.acl-long.1883",
+      "abstract": "Vision Language Models (VLMs) are good at recognizing the global location of a photograph -- their geolocation prediction accuracy rivals the best human experts. But many VLMs are startlingly bad at explaining which image evidence led to their prediction, even when their location prediction is correct. In this paper, we introduce GeoRC, the first benchmark for geolocation reasoning chains sourced directly from Champion-tier GeoGuessr experts, including the reigning world champion. This benchmark consists of 800 ground truth reasoning chains across 500 query scenes from GeoGuessr maps, with expert chains addressing hundreds of different discriminative attributes, such as soil properties, architecture, and license plate shapes. We evaluate LLM-as-a-judge and VLM-as-a-judge strategies for scoring VLM-generated reasoning chains against our expert reasoning chains and find that Qwen 3 LLM-as-a-judge correlates best with human-expert scoring. Our benchmark reveals that while large, closed-source VLMs such as Gemini and GPT 5 rival human experts at predicting locations, they still lag behind human experts when it comes to producing auditable reasoning chains. Small open-weight VLMs such as Llama and Qwen catastrophically fail on our benchmark -- they perform only slightly better than a baseline in which an LLM hallucinates a reasoning chain with oracle knowledge of the photo location but no visual information at all. We believe the gap between human experts and VLMs on this task points to VLM limitations at extracting fine-grained visual attributes from high resolution images. We open source our benchmark for the community to use.",
+      "abstractSource": "arXiv metadata (CC0)",
+      "metadataSource": "https://arxiv.org/abs/2601.21278",
+      "venueSource": "https://aclanthology.org/2026.acl-long.1883/",
+      "authorSource": "https://aclanthology.org/2026.acl-long.1883/",
+      "identityUrls": [
+        "https://aclanthology.org/2026.acl-long.1883/",
+        "https://arxiv.org/abs/2601.21278",
+        "https://www.alphaxiv.org/abs/2601.21278"
+      ],
+      "verifiedAt": "2026-12-07",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2601.21278",
+      "alphaXivVerifiedAt": "2026-12-07",
+      "conferenceTrack": "Main conference long paper",
+      "officialPublicationDate": "2026-07",
+      "pages": "40540–40564",
+      "authorIdentityReview": {
+        "decision": "verified-middle-name-variant",
+        "conferenceName": "Jim James",
+        "arxivName": "Jim Thannikary James",
+        "position": 3,
+        "evidence": "Same ordered nine-author list, exact paper title and explicit same ACL DOI. Official author form retained."
+      },
+      "proceedingsVolume": "Proceedings of the 64th Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)",
+      "authorVersionProvenance": {
+        "conferenceAuthors": [
+          "Mohit Talreja",
+          "Joshua Diao",
+          "Jim James",
+          "Radu Casapu",
+          "Tejas Santanam",
+          "Ethan Mendes",
+          "Alan Ritter",
+          "Wei Xu",
+          "James Hays"
+        ],
+        "conferenceSource": "https://aclanthology.org/2026.acl-long.1883/",
+        "arxivAuthors": [
+          "Mohit Talreja",
+          "Joshua Diao",
+          "Jim Thannikary James",
+          "Radu Casapu",
+          "Tejas Santanam",
+          "Ethan Mendes",
+          "Alan Ritter",
+          "Wei Xu",
+          "James Hays"
+        ],
+        "arxivSource": "http://arxiv.org/abs/2601.21278v3",
+        "note": "Official bibliography retained; source-version and orthographic differences remain explicit."
+      },
+      "projectLinkProvenance": [
+        {
+          "url": "https://github.com/talrejamohit03/GeoRC",
+          "resolvedUrl": "https://github.com/talrejamohit03/GeoRC",
+          "status": 200,
+          "checkedAt": "2026-12-07T00:07:31+00:00",
+          "sha256": "80eac7b99f60bca85b6440676a8cfa0da5b1c148c257e30ac046f2dc566f75fa",
+          "titleOrPaperMention": true,
+          "source": "Author-linked repository from paper or rendered alphaXiv page; HTTP and paper mention checked separately."
+        }
+      ]
+    },
+    "arxiv-2609.08391": {
+      "title": "From Coordinates to Candidate Regions: Temporal Change Localization via Region Selection in Remote Sensing Multimodal LLMs",
+      "arxiv": "2609.08391",
+      "arxivVersion": 1,
+      "year": 2026,
+      "venue": "EMNLP Findings",
+      "conferenceName": "EMNLP",
+      "authors": [
+        "Juwan Chung",
+        "Sungjune Park",
+        "Yeongyun Kim",
+        "Yong Man Ro"
+      ],
+      "published": "2026-09-08T07:59:21Z",
+      "publicationDate": "2026-10",
+      "doi": "10.18653/2026.findings-emnlp.555",
+      "abstract": "Remote sensing multimodal large language models (RS-MLLMs) have advanced scene understanding and visual question answering over satellite imagery, yet localizing specific objects or changed regions remains challenging. Existing approaches rely on generating bounding box coordinates as token sequences, which is fragile for the small, densely packed objects common in remote sensing and increasingly error-prone when multiple targets must be localized simultaneously. In this work, we present an RS-specific formulation of the region selection paradigm, previously explored in natural-image MLLMs, and extend it to temporal change localization over multi-image sequences. Our framework employs a text-conditioned region proposal module, encodes each candidate as special tokens carrying per-frame visual features enriched with spatial and temporal cues, and lets the LLM localize targets by selecting region tokens in its response. We construct a multi-task training and evaluation suite spanning localization, referring expression, visual grounding, and understanding tasks across single-image and multi-temporal settings. Experiments show that our approach substantially outperforms coordinate-generation baselines on temporal change localization, while improving single-image visual grounding and maintaining competitive understanding performance. Oracle analysis decomposes the contributions of the region proposer and the LLM selector, providing diagnostic insight unique to this framework. Our code will be available at https://github.com/juwan-kr/RS-RegionSelect.",
+      "abstractSource": "arXiv metadata (CC0)",
+      "metadataSource": "https://arxiv.org/abs/2609.08391",
+      "venueSource": "https://aclanthology.org/2026.findings-emnlp.555/",
+      "authorSource": "https://aclanthology.org/2026.findings-emnlp.555/",
+      "identityUrls": [
+        "https://aclanthology.org/2026.findings-emnlp.555/",
+        "https://arxiv.org/abs/2609.08391",
+        "https://www.alphaxiv.org/abs/2609.08391"
+      ],
+      "verifiedAt": "2026-12-07",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2609.08391",
+      "alphaXivVerifiedAt": "2026-12-07",
+      "conferenceTrack": "Findings",
+      "officialPublicationDate": "2026-10",
+      "pages": "11706–11723",
+      "proceedingsVolume": "Findings of the Association for Computational Linguistics: EMNLP 2026",
+      "projectLinkProvenance": [
+        {
+          "url": "https://github.com/juwan-kr/RS-RegionSelect",
+          "resolvedUrl": "https://github.com/juwan-kr/RS-RegionSelect",
+          "status": 200,
+          "checkedAt": "2026-12-07T00:07:31+00:00",
+          "sha256": "911dbfb7c84c5eeffd65599d7786859bc2912f87393ed94234ef106d80a2eb2f",
+          "titleOrPaperMention": true,
+          "source": "Author-linked repository from paper or rendered alphaXiv page; HTTP and paper mention checked separately."
+        }
+      ]
+    },
+    "arxiv-2510.12061": {
+      "title": "Empowering LLM Agents with Geospatial Awareness: Toward Grounded Reasoning for Wildfire Response",
+      "arxiv": "2510.12061",
+      "arxivVersion": 2,
+      "year": 2026,
+      "venue": "EMNLP Findings",
+      "conferenceName": "EMNLP",
+      "authors": [
+        "Yiheng Chen",
+        "Lingyao Li",
+        "Zihui Ma",
+        "Qikai Hu",
+        "Yilun Zhu",
+        "Min Deng",
+        "Runlong Yu"
+      ],
+      "published": "2025-10-14T01:59:02Z",
+      "publicationDate": "2026-10",
+      "doi": "10.18653/2026.findings-emnlp.1461",
+      "abstract": "Effective disaster response is essential for safeguarding lives and property. Existing statistical approaches often lack semantic context, generalize poorly across events, and offer limited interpretability. While Large language models (LLMs) provide few-shot generalization, they remain text-bound and blind to geography. To bridge this gap, we introduce a Geospatial Awareness Layer (GAL) that grounds LLM agents in structured earth data. Starting from raw wildfire detections, GAL automatically retrieves and integrates infrastructure, demographic, terrain, and weather information from external geodatabases, assembling them into a concise, unit-annotated perception script. This enriched context enables agents to produce evidence-based resource-allocation recommendations (e.g., personnel assignments, budget allocations), further reinforced by historical analogs and daily change signals for incremental updates. We evaluate the framework in real wildfire scenarios across multiple LLM models, showing that geospatially grounded agents can outperform baselines. The proposed framework can generalize to other hazards such as floods and hurricanes.",
+      "abstractSource": "arXiv metadata (CC0)",
+      "metadataSource": "https://arxiv.org/abs/2510.12061",
+      "venueSource": "https://aclanthology.org/2026.findings-emnlp.1461/",
+      "authorSource": "https://aclanthology.org/2026.findings-emnlp.1461/",
+      "identityUrls": [
+        "https://aclanthology.org/2026.findings-emnlp.1461/",
+        "https://arxiv.org/abs/2510.12061",
+        "https://www.alphaxiv.org/abs/2510.12061"
+      ],
+      "verifiedAt": "2026-12-07",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2510.12061",
+      "alphaXivVerifiedAt": "2026-12-07",
+      "conferenceTrack": "Findings",
+      "officialPublicationDate": "2026-10",
+      "pages": "31104–31120",
+      "proceedingsVolume": "Findings of the Association for Computational Linguistics: EMNLP 2026"
     }
   }
 }

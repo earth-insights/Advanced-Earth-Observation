@@ -73,7 +73,84 @@
     "bytes": 0
   },
   "independentMainPapers": 2,
-  "temporaryFulltextCleanup": "pending public validation",
+  "temporaryFulltextCleanup": {
+    "checkedAt": "2026-12-07T00:07:31+00:00",
+    "files": 14,
+    "bytes": 9961632,
+    "scope": "Exact task-only main PDFs, derived text, previews and duplicate staging method images. Formal site assets retained.",
+    "records": [
+      {
+        "path": "candidate-82e00814e55e73c8/main.pdf",
+        "bytes": 648366,
+        "sha256": "a8f0baf3115d653ab08b7082d1fc23c0d3e79f773c7f3c545842f483a87e98b9"
+      },
+      {
+        "path": "candidate-82e00814e55e73c8/main.txt",
+        "bytes": 60540,
+        "sha256": "960ddfb6f97a55f29831b4bf2d50f93135353bd12d7856d22dec94e9751b49de"
+      },
+      {
+        "path": "candidate-82e00814e55e73c8/manifest.json",
+        "bytes": 1477,
+        "sha256": "a483cd51c13d10ebb66e9691c831cd1e716d870d7d97c65dc1eb307ff125ae4d"
+      },
+      {
+        "path": "candidate-82e00814e55e73c8/method.webp",
+        "bytes": 74338,
+        "sha256": "720a7d516af3fd21e0f706cefcd1ba198297b51525a803f2c21478f06ecefc6a"
+      },
+      {
+        "path": "candidate-82e00814e55e73c8/preview-4.png",
+        "bytes": 246990,
+        "sha256": "aca863e017568e7c60384ae7a8dc6a21f55944a2f37a6a72cdc226bf3ff4aa55"
+      },
+      {
+        "path": "candidate-82e00814e55e73c8/reading.txt",
+        "bytes": 47213,
+        "sha256": "50caf699e7040e3a1c88a63c29227ee71a817f86d811ea06ffdb0b8833fd2237"
+      },
+      {
+        "path": "candidate-82e00814e55e73c8/verified-main.json",
+        "bytes": 1324,
+        "sha256": "9ab86be04ed1a8f9b57075dc95577d45968608ac805a32fb5701515d0f10f7c3"
+      },
+      {
+        "path": "candidate-bee1a0ce7ff4193d/main.pdf",
+        "bytes": 8268307,
+        "sha256": "afcfab645589d452d8ed3f757136f4cc8be93fc9ea8921d7a359841d916a0559"
+      },
+      {
+        "path": "candidate-bee1a0ce7ff4193d/main.txt",
+        "bytes": 57840,
+        "sha256": "4acf162e7e916fd61be40498d6a7f85ba809a9a2ac1858ac43ad6fa9d47cb110"
+      },
+      {
+        "path": "candidate-bee1a0ce7ff4193d/manifest.json",
+        "bytes": 1546,
+        "sha256": "4fafd186bb033d7facca7d06ed184c21c3085221750e243c5f0801a92c1d0f9d"
+      },
+      {
+        "path": "candidate-bee1a0ce7ff4193d/method.webp",
+        "bytes": 177752,
+        "sha256": "e7a81640efe8ff5f1697d38d2f7f16a98254c454935cec5c8c43ff25e73f125e"
+      },
+      {
+        "path": "candidate-bee1a0ce7ff4193d/preview-3.png",
+        "bytes": 330454,
+        "sha256": "e388028b58c991cf28be4c0835910e772b6d252f0cdb9399d4f8fae78ac57a29"
+      },
+      {
+        "path": "candidate-bee1a0ce7ff4193d/reading.txt",
+        "bytes": 44137,
+        "sha256": "e984893ce4d0180f948377994c9f85115ef4cbb570beeaed8403e34ac4d20e56"
+      },
+      {
+        "path": "candidate-bee1a0ce7ff4193d/verified-main.json",
+        "bytes": 1348,
+        "sha256": "1f86206ce4606699aca8c510edd6daf42d053d3df38cd5907d6f288f09d5da00"
+      }
+    ]
+  },
   "explicitBibliographyEdges": 12,
   "validation": {
     "checkedAt": "2026-12-07T00:02:55+00:00",
@@ -105,6 +182,28 @@
         "sourceFigureVisuallyInspected": true
       }
     ],
-    "browserQa": "pending deployed-image verification; local complete bilingual bodies inspected"
+    "browserQa": {
+      "checkedAt": "2026-12-07T00:06:19+00:00",
+      "publicBothLanguages": true,
+      "methodImageNaturalWidths": [
+        1521,
+        1521
+      ],
+      "viewport": 1280,
+      "scrollWidth": 1265,
+      "screenshotsInspected": true
+    }
+  },
+  "publicationVerification": {
+    "checkedAt": "2026-12-07T00:04:13.288163+00:00",
+    "sha": "4a3255dd530affeed2ca745f3146a2d0e0252e17",
+    "papers": 751,
+    "alphaXivGuides": 697,
+    "newGuidesVerified": 2,
+    "publicCatalogMatchesLocal": true,
+    "responseCacheFiles": 0,
+    "exactShaVerified": true,
+    "pagesRun": 47719844916,
+    "pagesConclusion": "success"
   }
 }

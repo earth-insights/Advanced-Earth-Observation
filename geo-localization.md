@@ -58,3 +58,7 @@
 - Beyond Cross-View Image Retrieval: Highly Accurate Vehicle Localization Using Satellite Image. CVPR'2022. [[Paper](https://www.alphaxiv.org/abs/2204.04752) | [Code](https://github.com/shiyujiao/HighlyAccurate)]
 - Boosting 3-DoF Ground-to-Satellite Camera Localization Accuracy via Geometry-Guided Cross-View Transformer. ICCV'2023. [[Paper](https://www.alphaxiv.org/abs/2307.08015) | [Code](https://github.com/shiyujiao/Boosting3DoFAccuracy.git)]
 - Weakly-supervised Camera Localization by Ground-to-satellite Image Registration. ECCV'2024. [[Paper](https://www.alphaxiv.org/abs/2409.06471) | [Code](https://github.com/YujiaoShi/G2SWeakly.git)]
+
+## Geolocation Reasoning and Evidence
+
+- GeoRC: A Benchmark for Geolocation Reasoning Chains. ACL'2026. [[Paper](https://www.alphaxiv.org/abs/2601.21278) | [Code](https://github.com/talrejamohit03/GeoRC)]

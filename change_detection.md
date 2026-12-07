@@ -58,6 +58,7 @@
 - CCExpert: Advancing MLLM Capability in Remote Sensing Change Captioning with Difference-Aware Integration and a Foundational Dataset. arXiv'2024. [[Paper](https://www.alphaxiv.org/abs/2411.11360) | [Project](https://github.com/Meize0729/CCExpert)]
 - BTCChat: Advancing Remote Sensing Bi-temporal Change Captioning with Multimodal Large Language Model. arXiv'2025. [[Paper](https://www.alphaxiv.org/abs/2509.05895) | [Project](https://github.com/IntelliSensing/BTCChat)]
 - Referring Change Detection in Remote Sensing Imagery. arXiv'2025. [[Paper](https://www.alphaxiv.org/abs/2512.11719) | [Project](https://yilmazkorkmaz1.github.io/RCD/)]
+- From Coordinates to Candidate Regions: Temporal Change Localization via Region Selection in Remote Sensing Multimodal LLMs. EMNLP Findings'2026. [[Paper](https://www.alphaxiv.org/abs/2609.08391) | [Code](https://github.com/juwan-kr/RS-RegionSelect)]
 
 ## Street-View and Urban Change
 

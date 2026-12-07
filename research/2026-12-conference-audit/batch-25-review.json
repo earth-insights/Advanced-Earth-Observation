@@ -1,0 +1,158 @@
+{
+  "checkedAt": "2026-12-07T00:07:51+00:00",
+  "papers": [
+    {
+      "candidate": "candidate-6e2cb1d43bbf88ac",
+      "paperId": "arxiv-2601.21278",
+      "checkedAt": "2026-12-07T00:07:51+00:00",
+      "decision": "include",
+      "reason": "Expert-authored ground-level geolocation reasoning chains distinguish correct location guesses from visually supported, auditable explanations; not satellite-image data.",
+      "sources": [
+        "https://aclanthology.org/2026.acl-long.1883/",
+        "https://arxiv.org/abs/2601.21278"
+      ],
+      "basis": "Official proceedings identity, ordered authors, date and track; verified arXiv identity and non-withdrawal; substantive method or evaluation contribution; full alphaXiv EN/ZH bodies. Bibliography parsing is separately audited.",
+      "memberships": [
+        {
+          "file": "benchmarks.md",
+          "section": "Geographic Reasoning and Reliability"
+        },
+        {
+          "file": "geo-localization.md",
+          "section": "Geolocation Reasoning and Evidence"
+        }
+      ]
+    },
+    {
+      "candidate": "candidate-07410f4419e618d4",
+      "paperId": "arxiv-2609.08391",
+      "checkedAt": "2026-12-07T00:07:51+00:00",
+      "decision": "include",
+      "reason": "Text-conditioned region proposals and spatial-temporal region tokens reformulate remote-sensing temporal change localization as selection, with proposer-versus-selector diagnostics.",
+      "sources": [
+        "https://aclanthology.org/2026.findings-emnlp.555/",
+        "https://arxiv.org/abs/2609.08391"
+      ],
+      "basis": "Official proceedings identity, ordered authors, date and track; verified arXiv identity and non-withdrawal; substantive method or evaluation contribution; full alphaXiv EN/ZH bodies. Bibliography parsing is separately audited.",
+      "memberships": [
+        {
+          "file": "change_detection.md",
+          "section": "Language-Guided Change Understanding"
+        }
+      ]
+    },
+    {
+      "candidate": "candidate-a8f4479d455d30ce",
+      "paperId": "arxiv-2510.12061",
+      "checkedAt": "2026-12-07T00:07:51+00:00",
+      "decision": "include",
+      "reason": "A geospatial awareness layer structures terrain, weather, infrastructure and population evidence for LLM wildfire-response reasoning, evaluated as research recommendations rather than field deployment.",
+      "sources": [
+        "https://aclanthology.org/2026.findings-emnlp.1461/",
+        "https://arxiv.org/abs/2510.12061"
+      ],
+      "basis": "Official proceedings identity, ordered authors, date and track; verified arXiv identity and non-withdrawal; substantive method or evaluation contribution; full alphaXiv EN/ZH bodies. Bibliography parsing is separately audited.",
+      "memberships": [
+        {
+          "file": "agent.md",
+          "section": "Tool Use and Geospatial Workflows"
+        },
+        {
+          "file": "earth_systems.md",
+          "section": "Geospatial Hazard Reasoning"
+        }
+      ]
+    }
+  ],
+  "addedPaperIds": [
+    "arxiv-2601.21278",
+    "arxiv-2609.08391",
+    "arxiv-2510.12061"
+  ],
+  "metadataUpgradedIds": [],
+  "deduplication": {
+    "candidate-6e2cb1d43bbf88ac": {
+      "paperId": "arxiv-2601.21278",
+      "normalizedTitles": [
+        "georcabenchmarkforgeolocationreasoningchains"
+      ],
+      "doi": "10.18653/v1/2026.acl-long.1883",
+      "existingMatches": []
+    },
+    "candidate-07410f4419e618d4": {
+      "paperId": "arxiv-2609.08391",
+      "normalizedTitles": [
+        "fromcoordinatestocandidateregionstemporalchangelocalizationviaregionselectioninremotesensingmultimodalllms"
+      ],
+      "doi": "10.18653/2026.findings-emnlp.555",
+      "existingMatches": []
+    },
+    "candidate-a8f4479d455d30ce": {
+      "paperId": "arxiv-2510.12061",
+      "normalizedTitles": [
+        "empoweringllmagentswithgeospatialawarenesstowardgroundedreasoningforwildfireresponse"
+      ],
+      "doi": "10.18653/2026.findings-emnlp.1461",
+      "existingMatches": []
+    }
+  },
+  "preservedExistingGuides": 751,
+  "cacheCleanup": {
+    "files": 6,
+    "bytes": 59492
+  },
+  "downloadedPdfs": 0,
+  "bibliographyAudit": "twenty-fifth-primary-reference-review.json",
+  "identityAndProjectsAudit": "twenty-fifth-identity-and-project-review.json",
+  "validation": {
+    "checkedAt": "2026-12-07T00:09:20+00:00",
+    "unitTests": {
+      "passed": 52,
+      "failed": 0
+    },
+    "strictBuild": {
+      "papers": 754,
+      "memberships": 843,
+      "topics": 21,
+      "warnings": 0
+    },
+    "preservedCatalogRecords": 751,
+    "oldMetadataExact": true,
+    "oldTrackedGuideDiffs": 0,
+    "catalogPositionNote": "Only sourceOrder and membership line positions differ where new entries are inserted; all prior IDs, semantic fields and memberships remain exact.",
+    "citationGraphPreservation": {
+      "oldNodes": 5585,
+      "newNodes": 5585,
+      "oldEdges": 7466,
+      "newEdges": 7466,
+      "oldNodesExact": true,
+      "allOldObservationsRetained": true
+    },
+    "parsedReferenceTitles": 143,
+    "bibliographyParserScope": "Verified document identity and actual bibliography anchors; quote, author-colon and multi-block layouts handled separately. Parsed reference title strings still require independent target identity/relevance review before inclusion. No claim of full-paper close reading.",
+    "browserQa": {
+      "checkedAt": "2026-12-07T00:11:02+00:00",
+      "localBothLanguages": true,
+      "viewport": 1280,
+      "scrollWidth": 1265,
+      "screenshotsInspected": true,
+      "imageNaturalWidths": {
+        "arxiv-2601.21278": [
+          1465,
+          2917,
+          3081
+        ],
+        "arxiv-2609.08391": [
+          1246,
+          1336
+        ],
+        "arxiv-2510.12061": [
+          2000,
+          1338
+        ]
+      },
+      "lazyImages": "Visible images loaded after ordinary scrolling; hidden duplicate-language copies may remain deferred.",
+      "findingsLabelsVerified": true
+    }
+  }
+}

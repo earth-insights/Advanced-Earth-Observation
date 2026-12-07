@@ -85,6 +85,7 @@ Related model-specific evaluations are also listed under [vision-language models
 - Mitigating Geospatial Knowledge Hallucination in Large Language Models: Benchmarking and Dynamic Factuality Aligning. Findings of EMNLP'2025. [[Paper](https://www.alphaxiv.org/abs/2507.19586)]
 - TurnBack: A Geospatial Route Cognition Benchmark for Large Language Models through Reverse Route. EMNLP'2025. [[Paper](https://www.alphaxiv.org/abs/2509.18173)]
 - GeoArena: Evaluating Open-World Geographic Reasoning in Large Vision-Language Models. ACL'2026. [[Paper](https://www.alphaxiv.org/abs/2509.04334)]
+- GeoRC: A Benchmark for Geolocation Reasoning Chains. ACL'2026. [[Paper](https://www.alphaxiv.org/abs/2601.21278) | [Code](https://github.com/talrejamohit03/GeoRC)]
 
 ## Robustness and Uncertainty
 

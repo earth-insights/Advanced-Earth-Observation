@@ -30,6 +30,7 @@ See also [agent evaluation](benchmarks.md#open-vocabulary-and-agent-evaluation).
 - CoAlign: Uncertainty Calibration of LLM for Geospatial Repartition. ACL Industry Track'2025. [[Paper](https://aclanthology.org/2025.acl-industry.19/)]
 - Spatial-RAG: Spatial Retrieval Augmented Generation for Real-World Geospatial Reasoning Questions. Findings of ACL'2026. [[Paper](https://www.alphaxiv.org/abs/2502.18470)]
 - Earth-Agent: Unlocking the Full Landscape of Earth Observation with Agents. ICLR'2026. [[Paper](https://www.alphaxiv.org/abs/2509.23141) | [Code](https://github.com/opendatalab/Earth-Agent)]
+- Empowering LLM Agents with Geospatial Awareness: Toward Grounded Reasoning for Wildfire Response. EMNLP Findings'2026. [[Paper](https://www.alphaxiv.org/abs/2510.12061)]
 - Foundation Model Selection for Remote Sensing via a Constraint-Aware Agent. ECCV'2026. [[Paper](https://www.alphaxiv.org/abs/2511.17442) | [Project](https://github.com/be-chen/REMSA)]
 - IC-EO: Interpretable Code-based assistant for Earth Observation. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2602.00117)]
 - OpenEarthAgent: A Unified Framework for Tool-Augmented Geospatial Agents. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2602.17665) | [Project](https://github.com/mbzuai-oryx/OpenEarthAgent)]
