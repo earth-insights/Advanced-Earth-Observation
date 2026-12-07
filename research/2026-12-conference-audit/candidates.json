@@ -32553,7 +32553,7 @@
       "url": "https://icml.cc/virtual/2026/poster/61581",
       "year": 2026,
       "venue": "ICML",
-      "status": "needs-abstract-review",
+      "status": "published",
       "existingPaperId": null,
       "discoveredAt": "2026-12-06T15:43:39+00:00",
       "discoveries": [
@@ -32580,7 +32580,29 @@
       ],
       "openalexId": "https://openalex.org/W4414384249",
       "track": "Official conference downloads; individual track requires review",
-      "possibleExistingMatches": []
+      "possibleExistingMatches": [],
+      "paperId": "arxiv-2505.18726",
+      "arxiv": "2505.18726",
+      "review": {
+        "checkedAt": "2026-12-07T04:40:54+00:00",
+        "decision": "include",
+        "reason": "Uses species distribution priors and audio-to-location retrieval to test global bioacoustic geolocation, distinguishing oracle species checklists from realistic noisy recordings and evaluating multimodal and temporal aggregation.",
+        "sources": [
+          "https://icml.cc/virtual/2026/poster/61581",
+          "https://arxiv.org/abs/2505.18726"
+        ],
+        "basis": "Official conference or preprint identity, source-specific author correspondence and dates; verified arXiv identity and non-withdrawal; substantive method or evaluation contribution; full alphaXiv EN/ZH bodies. Parsed bibliography coverage is separately reported, not presumed complete.",
+        "memberships": [
+          {
+            "file": "geo-localization.md",
+            "section": "Audio-Language Geolocation"
+          },
+          {
+            "file": "earth_systems.md",
+            "section": "Biodiversity and Species Distribution Modeling"
+          }
+        ]
+      }
     },
     "candidate-99a970f8c7b70709": {
       "title": "Must All Negatives Be Pushed Away Equally? Uncertainty-Aware Cross-View Geo-Localization via Normal Inverse Gamma Distribution",
@@ -33066,7 +33088,7 @@
       "url": "https://eccv.ecva.net/virtual/2026/poster/5574",
       "year": 2026,
       "venue": "ECCV",
-      "status": "needs-abstract-review",
+      "status": "published",
       "existingPaperId": null,
       "discoveredAt": "2026-12-06T15:43:39+00:00",
       "discoveries": [
@@ -33093,7 +33115,29 @@
       ],
       "openalexId": "https://openalex.org/W7204915002",
       "track": "Main conference accepted list",
-      "possibleExistingMatches": []
+      "possibleExistingMatches": [],
+      "paperId": "arxiv-2608.28891",
+      "arxiv": "2608.28891",
+      "review": {
+        "checkedAt": "2026-12-07T04:40:54+00:00",
+        "decision": "include",
+        "reason": "Advances image-level localization to dense drone-to-satellite geo-registration using feed-forward 3D reconstruction and pixel-wise geographic supervision, with held-out urban and suburban geographic evaluation.",
+        "sources": [
+          "https://eccv.ecva.net/virtual/2026/poster/5574",
+          "https://arxiv.org/abs/2608.28891"
+        ],
+        "basis": "Official conference or preprint identity, source-specific author correspondence and dates; verified arXiv identity and non-withdrawal; substantive method or evaluation contribution; full alphaXiv EN/ZH bodies. Parsed bibliography coverage is separately reported, not presumed complete.",
+        "memberships": [
+          {
+            "file": "geo-localization.md",
+            "section": "Geometry-Guided and Weakly Supervised Localization"
+          },
+          {
+            "file": "large_dataset.md",
+            "section": "Geolocation and Cross-View Data"
+          }
+        ]
+      }
     },
     "candidate-d8b6d8280d2e1a58": {
       "title": "Directional Spike Feature Learning with Progressive Reweighting for Energy-Efficient Cross-View Geo-Localization",
@@ -41423,7 +41467,7 @@
       "track": "Main conference",
       "venue": "ICLR",
       "year": 2026,
-      "status": "needs-abstract-review",
+      "status": "published",
       "existingPaperId": null,
       "discoveredAt": "2026-12-06T15:59:03+00:00",
       "discoveries": [
@@ -41439,7 +41483,25 @@
       "keywordGroups": [
         "geographic-reasoning"
       ],
-      "possibleExistingMatches": []
+      "possibleExistingMatches": [],
+      "paperId": "arxiv-2512.08503",
+      "arxiv": "2512.08503",
+      "review": {
+        "checkedAt": "2026-12-07T04:40:54+00:00",
+        "decision": "include",
+        "reason": "Studies adversarial privacy protection against hierarchical geographic reasoning in multimodal reasoning models, introducing concept-aware disruption and geographically granular evaluation across multiple model families.",
+        "sources": [
+          "https://iclr.cc/virtual/2026/poster/10011464",
+          "https://arxiv.org/abs/2512.08503"
+        ],
+        "basis": "Official conference or preprint identity, source-specific author correspondence and dates; verified arXiv identity and non-withdrawal; substantive method or evaluation contribution; full alphaXiv EN/ZH bodies. Parsed bibliography coverage is separately reported, not presumed complete.",
+        "memberships": [
+          {
+            "file": "benchmarks.md",
+            "section": "Geolocation Privacy and Responsible Use"
+          }
+        ]
+      }
     },
     "candidate-c1a7733536240a9b": {
       "title": "DMAP: A Distribution Map for Text",
@@ -47450,7 +47512,7 @@
       "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Liu_Beyond_Matching_to_Tiles_Bridging_Unaligned_Aerial_and_Satellite_Views_CVPR_2026_paper.html",
       "venue": "CVPR",
       "year": 2026,
-      "status": "needs-abstract-review",
+      "status": "published",
       "existingPaperId": null,
       "discoveredAt": "2026-12-06T16:01:43+00:00",
       "discoveries": [
@@ -47466,7 +47528,29 @@
       "keywordGroups": [
         "earth-observation"
       ],
-      "possibleExistingMatches": []
+      "possibleExistingMatches": [],
+      "paperId": "arxiv-2603.22153",
+      "arxiv": "2603.22153",
+      "review": {
+        "checkedAt": "2026-12-07T04:40:54+00:00",
+        "decision": "include",
+        "reason": "Jointly predicts UAV position and heading from unaligned aerial and satellite views, with explicit spatial cues and a multi-city localization/navigation benchmark rather than aligned-tile retrieval alone.",
+        "sources": [
+          "https://openaccess.thecvf.com/content/CVPR2026/html/Liu_Beyond_Matching_to_Tiles_Bridging_Unaligned_Aerial_and_Satellite_Views_CVPR_2026_paper.html",
+          "https://arxiv.org/abs/2603.22153"
+        ],
+        "basis": "Official conference or preprint identity, source-specific author correspondence and dates; verified arXiv identity and non-withdrawal; substantive method or evaluation contribution; full alphaXiv EN/ZH bodies. Parsed bibliography coverage is separately reported, not presumed complete.",
+        "memberships": [
+          {
+            "file": "geo-localization.md",
+            "section": "Geometry-Guided and Weakly Supervised Localization"
+          },
+          {
+            "file": "large_dataset.md",
+            "section": "Embodied Aerial Navigation"
+          }
+        ]
+      }
     },
     "candidate-6c7b267efb107128": {
       "title": "LiDAR Prompted Spatio-Temporal Multi-View Stereo for Autonomous Driving",
@@ -131031,5 +131115,5 @@
       "discoveredAt": "2026-12-07T04:36:06+00:00"
     }
   },
-  "updatedAt": "2026-12-07T04:36:06+00:00"
+  "updatedAt": "2026-12-07T04:40:54+00:00"
 }

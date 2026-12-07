@@ -31,6 +31,7 @@
 
 - OpenStreetView-5M: The Many Roads to Global Visual Geolocation. CVPR'2024. [[Paper](https://www.alphaxiv.org/abs/2404.18873)]
 - OpenSatMap: A Fine-grained High-resolution Satellite Dataset for Large-scale Map Construction. NeurIPS'2024. [[Paper](https://www.alphaxiv.org/abs/2410.23278) | [Project](https://opensatmap.github.io)]
+- Pixel-wise Geo-registration of Drone and Satellite Images. ECCV'2026. [[Paper](https://www.alphaxiv.org/abs/2608.28891)]
 
 ## Temporal and Change Monitoring
 
@@ -51,6 +52,7 @@
 ## Embodied Aerial Navigation
 
 - CityNav: A Large-Scale Dataset for Real-World Aerial Navigation. ICCV'2025. [[Paper](https://www.alphaxiv.org/abs/2406.14240)]
+- Beyond Matching to Tiles: Bridging Unaligned Aerial and Satellite Views for Vision-Only UAV Navigation. CVPR'2026. [[Paper](https://www.alphaxiv.org/abs/2603.22153)]
 
 ## Earth-System Observation Benchmarks
 

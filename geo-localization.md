@@ -62,6 +62,8 @@
 - Boosting 3-DoF Ground-to-Satellite Camera Localization Accuracy via Geometry-Guided Cross-View Transformer. ICCV'2023. [[Paper](https://www.alphaxiv.org/abs/2307.08015) | [Code](https://github.com/shiyujiao/Boosting3DoFAccuracy.git)]
 - Weakly-supervised Camera Localization by Ground-to-satellite Image Registration. ECCV'2024. [[Paper](https://www.alphaxiv.org/abs/2409.06471) | [Code](https://github.com/YujiaoShi/G2SWeakly.git)]
 - TopicGeo: An Efficient Unified Framework for Geolocation. ICCV'2025. [[Paper](https://openaccess.thecvf.com/content/ICCV2025/html/Wang_TopicGeo_An_Efficient_Unified_Framework_for_Geolocation_ICCV_2025_paper.html)]
+- Beyond Matching to Tiles: Bridging Unaligned Aerial and Satellite Views for Vision-Only UAV Navigation. CVPR'2026. [[Paper](https://www.alphaxiv.org/abs/2603.22153)]
+- Pixel-wise Geo-registration of Drone and Satellite Images. ECCV'2026. [[Paper](https://www.alphaxiv.org/abs/2608.28891)]
 
 ## Geolocation Reasoning and Evidence
 
@@ -77,4 +79,5 @@
 
 ## Audio-Language Geolocation
 
+- Bioacoustic Geolocation: Species Sounds as Geographic Signals. ICML'2026. [[Paper](https://www.alphaxiv.org/abs/2505.18726)]
 - The Sonar Moment: An Audio Geo-Localization Benchmark for Audio-Language Models. ACL Findings'2026. [[Paper](https://www.alphaxiv.org/abs/2601.03227) | [Code](https://github.com/Rising0321/AGL1K)]

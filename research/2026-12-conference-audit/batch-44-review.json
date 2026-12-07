@@ -1,0 +1,155 @@
+{
+  "checkedAt": "2026-12-07T04:40:54+00:00",
+  "papers": [
+    {
+      "candidate": "candidate-10983069b88534c4",
+      "paperId": "arxiv-2603.22153",
+      "checkedAt": "2026-12-07T04:40:54+00:00",
+      "decision": "include",
+      "reason": "Jointly predicts UAV position and heading from unaligned aerial and satellite views, with explicit spatial cues and a multi-city localization/navigation benchmark rather than aligned-tile retrieval alone.",
+      "sources": [
+        "https://openaccess.thecvf.com/content/CVPR2026/html/Liu_Beyond_Matching_to_Tiles_Bridging_Unaligned_Aerial_and_Satellite_Views_CVPR_2026_paper.html",
+        "https://arxiv.org/abs/2603.22153"
+      ],
+      "basis": "Official conference or preprint identity, source-specific author correspondence and dates; verified arXiv identity and non-withdrawal; substantive method or evaluation contribution; full alphaXiv EN/ZH bodies. Parsed bibliography coverage is separately reported, not presumed complete.",
+      "memberships": [
+        {
+          "file": "geo-localization.md",
+          "section": "Geometry-Guided and Weakly Supervised Localization"
+        },
+        {
+          "file": "large_dataset.md",
+          "section": "Embodied Aerial Navigation"
+        }
+      ]
+    },
+    {
+      "candidate": "candidate-61bdb896688bede9",
+      "paperId": "arxiv-2512.08503",
+      "checkedAt": "2026-12-07T04:40:54+00:00",
+      "decision": "include",
+      "reason": "Studies adversarial privacy protection against hierarchical geographic reasoning in multimodal reasoning models, introducing concept-aware disruption and geographically granular evaluation across multiple model families.",
+      "sources": [
+        "https://iclr.cc/virtual/2026/poster/10011464",
+        "https://arxiv.org/abs/2512.08503"
+      ],
+      "basis": "Official conference or preprint identity, source-specific author correspondence and dates; verified arXiv identity and non-withdrawal; substantive method or evaluation contribution; full alphaXiv EN/ZH bodies. Parsed bibliography coverage is separately reported, not presumed complete.",
+      "memberships": [
+        {
+          "file": "benchmarks.md",
+          "section": "Geolocation Privacy and Responsible Use"
+        }
+      ]
+    },
+    {
+      "candidate": "candidate-722f6032a088c5d2",
+      "paperId": "arxiv-2505.18726",
+      "checkedAt": "2026-12-07T04:40:54+00:00",
+      "decision": "include",
+      "reason": "Uses species distribution priors and audio-to-location retrieval to test global bioacoustic geolocation, distinguishing oracle species checklists from realistic noisy recordings and evaluating multimodal and temporal aggregation.",
+      "sources": [
+        "https://icml.cc/virtual/2026/poster/61581",
+        "https://arxiv.org/abs/2505.18726"
+      ],
+      "basis": "Official conference or preprint identity, source-specific author correspondence and dates; verified arXiv identity and non-withdrawal; substantive method or evaluation contribution; full alphaXiv EN/ZH bodies. Parsed bibliography coverage is separately reported, not presumed complete.",
+      "memberships": [
+        {
+          "file": "geo-localization.md",
+          "section": "Audio-Language Geolocation"
+        },
+        {
+          "file": "earth_systems.md",
+          "section": "Biodiversity and Species Distribution Modeling"
+        }
+      ]
+    },
+    {
+      "candidate": "candidate-28b72c37de1cd89d",
+      "paperId": "arxiv-2608.28891",
+      "checkedAt": "2026-12-07T04:40:54+00:00",
+      "decision": "include",
+      "reason": "Advances image-level localization to dense drone-to-satellite geo-registration using feed-forward 3D reconstruction and pixel-wise geographic supervision, with held-out urban and suburban geographic evaluation.",
+      "sources": [
+        "https://eccv.ecva.net/virtual/2026/poster/5574",
+        "https://arxiv.org/abs/2608.28891"
+      ],
+      "basis": "Official conference or preprint identity, source-specific author correspondence and dates; verified arXiv identity and non-withdrawal; substantive method or evaluation contribution; full alphaXiv EN/ZH bodies. Parsed bibliography coverage is separately reported, not presumed complete.",
+      "memberships": [
+        {
+          "file": "geo-localization.md",
+          "section": "Geometry-Guided and Weakly Supervised Localization"
+        },
+        {
+          "file": "large_dataset.md",
+          "section": "Geolocation and Cross-View Data"
+        }
+      ]
+    }
+  ],
+  "addedPaperIds": [
+    "arxiv-2603.22153",
+    "arxiv-2512.08503",
+    "arxiv-2505.18726",
+    "arxiv-2608.28891"
+  ],
+  "metadataUpgradedIds": [],
+  "deduplication": {
+    "candidate-10983069b88534c4": {
+      "paperId": "arxiv-2603.22153",
+      "normalizedTitles": [
+        "beyondmatchingtotilesbridgingunalignedaerialandsatelliteviewsforvisiononlyuavnavigation"
+      ],
+      "doi": "",
+      "existingMatches": []
+    },
+    "candidate-61bdb896688bede9": {
+      "paperId": "arxiv-2512.08503",
+      "normalizedTitles": [
+        "disruptinghierarchicalreasoningadversarialprotectionforgeographicprivacyinmultimodalreasoningmodels"
+      ],
+      "doi": "",
+      "existingMatches": []
+    },
+    "candidate-722f6032a088c5d2": {
+      "paperId": "arxiv-2505.18726",
+      "normalizedTitles": [
+        "bioacousticgeolocationspeciessoundsasgeographicsignals"
+      ],
+      "doi": "",
+      "existingMatches": []
+    },
+    "candidate-28b72c37de1cd89d": {
+      "paperId": "arxiv-2608.28891",
+      "normalizedTitles": [
+        "pixelwisegeoregistrationofdroneandsatelliteimages"
+      ],
+      "doi": "",
+      "existingMatches": []
+    }
+  },
+  "preservedExistingGuides": 830,
+  "cacheCleanup": {
+    "files": 8,
+    "bytes": 143545
+  },
+  "downloadedPdfs": 0,
+  "bibliographyAudit": "forty-fourth-primary-reference-review.json",
+  "validation": {
+    "checkedAt": "2026-12-07T04:42:00+00:00",
+    "unitTests": {
+      "passed": 54,
+      "failed": 0
+    },
+    "strictBuild": {
+      "papers": 834,
+      "memberships": 953,
+      "topics": 21,
+      "warnings": 0
+    },
+    "preservedCatalogRecords": 830,
+    "oldMetadataExact": true,
+    "oldTrackedGuideDiffs": 0,
+    "citationGraphOldRecordsPreserved": true,
+    "browserQa": "pending deployed bilingual body and image verification"
+  }
+}

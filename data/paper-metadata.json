@@ -28811,6 +28811,260 @@
         "Huang, Shangfeng",
         "Yang, Hongxin"
       ]
+    },
+    "arxiv-2603.22153": {
+      "title": "Beyond Matching to Tiles: Bridging Unaligned Aerial and Satellite Views for Vision-Only UAV Navigation",
+      "arxiv": "2603.22153",
+      "arxivVersion": 3,
+      "year": 2026,
+      "venue": "CVPR",
+      "conferenceName": "CVPR",
+      "authors": [
+        "Kejia Liu",
+        "Haoyang Zhou",
+        "Ruoyu Xu",
+        "Peicheng Wang",
+        "Mingli Song",
+        "Haofei Zhang"
+      ],
+      "published": "2026-03-23T16:17:39Z",
+      "publicationDate": "2026",
+      "doi": "",
+      "abstract": "Recent advances in cross-view geo-localization (CVGL) methods have shown strong potential for supporting unmanned aerial vehicle (UAV) navigation in GNSS-denied environments. However, existing work predominantly focuses on matching UAV views to onboard map tiles, which introduces an inherent trade-off between accuracy and storage overhead, and overlooks the importance of the UAV's heading during navigation. Moreover, the substantial discrepancies and varying overlaps in cross-view scenarios have been insufficiently considered, limiting their generalization to real-world scenarios. In this paper, we present Bearing-UAV, a purely vision-driven cross-view navigation method that jointly predicts UAV absolute location and heading from neighboring features, enabling accurate, lightweight, and robust navigation in the wild. Our method leverages global and local structural features and explicitly encodes relative spatial relationships, making it robust to cross-view variations, misalignment, and feature-sparse conditions. We also present Bearing-UAV-90k, a multi-city benchmark for evaluating cross-view localization and navigation. Extensive experiments show encouraging results that Bearing-UAV yields lower localization error than previous matching/retrieval paradigm across diverse terrains. Our code and dataset will be made publicly available.",
+      "abstractSource": "arXiv metadata (CC0)",
+      "metadataSource": "https://arxiv.org/abs/2603.22153",
+      "venueSource": "https://openaccess.thecvf.com/content/CVPR2026/html/Liu_Beyond_Matching_to_Tiles_Bridging_Unaligned_Aerial_and_Satellite_Views_CVPR_2026_paper.html",
+      "authorSource": "https://openaccess.thecvf.com/content/CVPR2026/html/Liu_Beyond_Matching_to_Tiles_Bridging_Unaligned_Aerial_and_Satellite_Views_CVPR_2026_paper.html",
+      "identityUrls": [
+        "https://openaccess.thecvf.com/content/CVPR2026/html/Liu_Beyond_Matching_to_Tiles_Bridging_Unaligned_Aerial_and_Satellite_Views_CVPR_2026_paper.html",
+        "https://arxiv.org/abs/2603.22153",
+        "https://www.alphaxiv.org/abs/2603.22153"
+      ],
+      "verifiedAt": "2026-12-07",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2603.22153",
+      "alphaXivVerifiedAt": "2026-12-07",
+      "publicationType": "conference-paper",
+      "officialDateProvenance": {
+        "raw": "2026",
+        "normalized": "2026",
+        "source": "https://openaccess.thecvf.com/content/CVPR2026/html/Liu_Beyond_Matching_to_Tiles_Bridging_Unaligned_Aerial_and_Satellite_Views_CVPR_2026_paper.html",
+        "conferenceYear": 2026
+      },
+      "officialPublicationDate": "2026",
+      "officialStatus": "Published official conference paper",
+      "pages": "5359-5368",
+      "officialAuthorStrings": [
+        "Liu, Kejia",
+        "Zhou, Haoyang",
+        "Xu, Ruoyu",
+        "Wang, Peicheng",
+        "Song, Mingli",
+        "Zhang, Haofei"
+      ]
+    },
+    "arxiv-2512.08503": {
+      "title": "Disrupting Hierarchical Reasoning: Adversarial Protection for Geographic Privacy in Multimodal Reasoning Models",
+      "arxiv": "2512.08503",
+      "arxivVersion": 2,
+      "year": 2026,
+      "venue": "ICLR",
+      "conferenceName": "ICLR",
+      "authors": [
+        "Jiaming Zhang",
+        "CHE WANG",
+        "Yang Cao",
+        "Longtao Huang",
+        "Wei Yang Bryan Lim"
+      ],
+      "published": "2025-12-09T11:35:51Z",
+      "publicationDate": "2026",
+      "doi": "",
+      "abstract": "Multi-modal large reasoning models (MLRMs) pose significant privacy risks by inferring precise geographic locations from personal images through hierarchical chain-of-thought reasoning. Existing privacy protection techniques, primarily designed for perception-based models, prove ineffective against MLRMs' sophisticated multi-step reasoning processes that analyze environmental cues. We introduce \\textbf{ReasonBreak}, a novel adversarial framework specifically designed to disrupt hierarchical reasoning in MLRMs through concept-aware perturbations. Our approach is founded on the key insight that effective disruption of geographic reasoning requires perturbations aligned with conceptual hierarchies rather than uniform noise. ReasonBreak strategically targets critical conceptual dependencies within reasoning chains, generating perturbations that invalidate specific inference steps and cascade through subsequent reasoning stages. To facilitate this approach, we contribute \\textbf{GeoPrivacy-6K}, a comprehensive dataset comprising 6,341 ultra-high-resolution images ($\\geq$2K) with hierarchical concept annotations. Extensive evaluation across seven state-of-the-art MLRMs (including GPT-o3, GPT-5, Gemini 2.5 Pro) demonstrates ReasonBreak's superior effectiveness, achieving a 14.4\\% improvement in tract-level protection (33.8\\% vs 19.4\\%) and nearly doubling block-level protection (33.5\\% vs 16.8\\%). This work establishes a new paradigm for privacy protection against reasoning-based threats.",
+      "abstractSource": "arXiv metadata (CC0)",
+      "metadataSource": "https://arxiv.org/abs/2512.08503",
+      "venueSource": "https://iclr.cc/virtual/2026/poster/10011464",
+      "authorSource": "https://iclr.cc/virtual/2026/poster/10011464",
+      "identityUrls": [
+        "https://iclr.cc/virtual/2026/poster/10011464",
+        "https://arxiv.org/abs/2512.08503",
+        "https://www.alphaxiv.org/abs/2512.08503"
+      ],
+      "verifiedAt": "2026-12-07",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2512.08503",
+      "alphaXivVerifiedAt": "2026-12-07",
+      "publicationType": "conference-paper",
+      "officialDateProvenance": {
+        "raw": "2026",
+        "normalized": "2026",
+        "source": "https://iclr.cc/virtual/2026/poster/10011464",
+        "conferenceYear": 2026
+      },
+      "officialPublicationDate": "2026",
+      "officialStatus": "Published official conference paper",
+      "pages": "-",
+      "authorVersionProvenance": {
+        "conferenceAuthors": [
+          "Jiaming Zhang",
+          "CHE WANG",
+          "Yang Cao",
+          "Longtao Huang",
+          "Wei Yang Bryan Lim"
+        ],
+        "conferenceSource": "https://iclr.cc/virtual/2026/poster/10011464",
+        "arxivAuthors": [
+          "Jiaming Zhang",
+          "Che Wang",
+          "Yang Cao",
+          "Longtao Huang",
+          "Wei Yang Bryan Lim"
+        ],
+        "arxivSource": "http://arxiv.org/abs/2512.08503v2",
+        "note": "Official bibliography retained; source-version and orthographic differences remain explicit."
+      }
+    },
+    "arxiv-2505.18726": {
+      "title": "Bioacoustic Geolocation: Species Sounds as Geographic Signals",
+      "arxiv": "2505.18726",
+      "arxivVersion": 3,
+      "year": 2026,
+      "venue": "ICML",
+      "conferenceName": "ICML",
+      "authors": [
+        "Mustafa Chasmai",
+        "Wuao Liu",
+        "Subhransu Maji",
+        "Grant Horn"
+      ],
+      "published": "2025-05-24T14:49:49Z",
+      "publicationDate": "2026",
+      "doi": "",
+      "abstract": "Can we determine someone's geographic location solely from the sounds they hear? Are acoustic signals enough to localize within a country, state, or even city? In this work, we tackle the challenge of global-scale audio geolocation, with a particular focus on wildlife and natural sounds. We posit that bioacoustic signals contain informative geolocation cues because of well-defined geographic ranges of species. To test this hypothesis, we benchmark image geolocation and soundscape mapping methods, design oracles and species-centric baselines, and propose a hybrid approach that combines species range prediction with retrieval-based geolocation. We further ask whether geolocation improves with species-diverse recordings and spatiotemporal aggregation across neighboring samples. Finally, we extend our study to multimodal geolocation with case studies from movies that combine both audio and visual content. Our results highlight the potential of incorporating bioacoustic signals into geospatial tasks, motivating future work on species recognition and audio geolocation.",
+      "abstractSource": "arXiv metadata (CC0)",
+      "metadataSource": "https://arxiv.org/abs/2505.18726",
+      "venueSource": "https://icml.cc/virtual/2026/poster/61581",
+      "authorSource": "https://icml.cc/virtual/2026/poster/61581",
+      "identityUrls": [
+        "https://icml.cc/virtual/2026/poster/61581",
+        "https://arxiv.org/abs/2505.18726",
+        "https://www.alphaxiv.org/abs/2505.18726"
+      ],
+      "verifiedAt": "2026-12-07",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2505.18726",
+      "alphaXivVerifiedAt": "2026-12-07",
+      "publicationType": "conference-paper",
+      "officialDateProvenance": {
+        "raw": "2026",
+        "normalized": "2026",
+        "source": "https://icml.cc/virtual/2026/poster/61581",
+        "conferenceYear": 2026
+      },
+      "officialPublicationDate": "2026",
+      "officialStatus": "Published official conference paper",
+      "pages": "-",
+      "authorIdentityReview": {
+        "decision": "verified-source-name-variation",
+        "differences": [
+          {
+            "position": 4,
+            "official": "Grant Horn",
+            "arxiv": "Grant Van Horn"
+          }
+        ],
+        "basis": "All other ordered authors and exact paper title agree. Official source and arXiv landing page cross-check; name-particle omission or literal given/family order retained separately."
+      },
+      "authorVersionProvenance": {
+        "conferenceAuthors": [
+          "Mustafa Chasmai",
+          "Wuao Liu",
+          "Subhransu Maji",
+          "Grant Horn"
+        ],
+        "conferenceSource": "https://icml.cc/virtual/2026/poster/61581",
+        "arxivAuthors": [
+          "Mustafa Chasmai",
+          "Wuao Liu",
+          "Subhransu Maji",
+          "Grant Van Horn"
+        ],
+        "arxivSource": "http://arxiv.org/abs/2505.18726v3",
+        "note": "Official bibliography retained; source-version and orthographic differences remain explicit."
+      }
+    },
+    "arxiv-2608.28891": {
+      "title": "Pixel-wise Geo-registration of Drone and Satellite Images",
+      "arxiv": "2608.28891",
+      "arxivVersion": 1,
+      "year": 2026,
+      "venue": "ECCV",
+      "conferenceName": "ECCV",
+      "authors": [
+        "Qingyang Liu",
+        "David G Shatwell",
+        "Parth Parag Kulkarni",
+        "Shah Mubarak"
+      ],
+      "published": "2026-08-28T21:50:29Z",
+      "publicationDate": "2026",
+      "doi": "",
+      "abstract": "Pixel-level cross-view geo-registration aims to align a query image (e.g., drone) to a geo-referenced satellite map so that every query pixel can be mapped to real-world GPS coordinates. Despite strong progress in cross-view geo-localization, existing benchmarks largely provide only GPS labels, limiting evaluation to a single coordinate per image and leaving dense geodetic alignment underexplored. We introduce SkyReg, a dataset and standardized benchmark for pixel-level drone-to-satellite geo-registration, providing dense per-pixel geo-location supervision across diverse settings (orthographic and perspective), scene types (urban, landmark-centric, suburban/rural), and camera configurations. Using SkyReg, we evaluate a broad set of baselines spanning retrieval, feature matching, homography-based alignment, and feed-forward 3D reconstruction. Finally, cross-view pairs from SkyReg, we train a geometry-aware reconstruction pipeline that achieves state-of-the-art results,improving performance by a significant margin.",
+      "abstractSource": "arXiv metadata (CC0)",
+      "metadataSource": "https://arxiv.org/abs/2608.28891",
+      "venueSource": "https://eccv.ecva.net/virtual/2026/poster/5574",
+      "authorSource": "https://eccv.ecva.net/virtual/2026/poster/5574",
+      "identityUrls": [
+        "https://eccv.ecva.net/virtual/2026/poster/5574",
+        "https://arxiv.org/abs/2608.28891",
+        "https://www.alphaxiv.org/abs/2608.28891"
+      ],
+      "verifiedAt": "2026-12-07",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2608.28891",
+      "alphaXivVerifiedAt": "2026-12-07",
+      "publicationType": "conference-paper",
+      "officialDateProvenance": {
+        "raw": "2026",
+        "normalized": "2026",
+        "source": "https://eccv.ecva.net/virtual/2026/poster/5574",
+        "conferenceYear": 2026
+      },
+      "officialPublicationDate": "2026",
+      "officialStatus": "Published official conference paper",
+      "pages": "-",
+      "authorIdentityReview": {
+        "decision": "verified-source-name-variation",
+        "differences": [
+          {
+            "position": 4,
+            "official": "Shah Mubarak",
+            "arxiv": "Mubarak Shah"
+          }
+        ],
+        "basis": "All other ordered authors and exact paper title agree. Official source and arXiv landing page cross-check; name-particle omission or literal given/family order retained separately."
+      },
+      "htmlTitleAliasReview": {
+        "htmlTitle": "Pixel-wise Geo-registration of Drone Images",
+        "metadataTitle": "Pixel-wise Geo-registration of Drone and Satellite Images",
+        "decision": "verified-primary-html-title-variation",
+        "basis": "Same arXiv version, all four ordered authors, exact SkyReg method and paired SkyReg-Train/SkyReg-Bench datasets, and author project agree with official conference abstract. HTML omits and Satellite; canonical official/arXiv metadata title retained.",
+        "url": "https://arxiv.org/html/2608.28891v1",
+        "sourceSha256": "47140eb6cefd0ca117641cfc94b6f0716eacbe7ad234cd260099fd7ccfd8c32e"
+      },
+      "authorVersionProvenance": {
+        "conferenceAuthors": [
+          "Qingyang Liu",
+          "David G Shatwell",
+          "Parth Parag Kulkarni",
+          "Shah Mubarak"
+        ],
+        "conferenceSource": "https://eccv.ecva.net/virtual/2026/poster/5574",
+        "arxivAuthors": [
+          "Qingyang Liu",
+          "David G Shatwell",
+          "Parth Parag Kulkarni",
+          "Mubarak Shah"
+        ],
+        "arxivSource": "http://arxiv.org/abs/2608.28891v1",
+        "note": "Official bibliography retained; source-version and orthographic differences remain explicit."
+      }
     }
   }
 }

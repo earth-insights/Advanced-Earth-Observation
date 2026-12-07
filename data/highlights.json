@@ -1,56 +1,56 @@
 {
   "updatedAt": "2026-12-07",
-  "batch": "urban-generation-structured-geometry-and-weather-understanding",
+  "batch": "cross-modal-dense-geolocation-and-geographic-privacy",
   "addedPaperIds": [
-    "arxiv-2012.09700",
-    "arxiv-2211.15521",
-    "arxiv-2411.00210",
-    "arxiv-2210.00828",
     "arxiv-2505.20249",
     "arxiv-2402.14744",
     "arxiv-2307.09693",
     "arxiv-2412.02503",
-    "arxiv-2307.11914"
+    "arxiv-2307.11914",
+    "arxiv-2603.22153",
+    "arxiv-2512.08503",
+    "arxiv-2505.18726",
+    "arxiv-2608.28891"
   ],
   "papers": [
+    {
+      "id": "arxiv-2603.22153",
+      "label": "Navigate with unaligned aerial and satellite views",
+      "reason": {
+        "en": "Bearing-UAV jointly estimates position and heading for cross-view navigation.",
+        "zh": "Bearing-UAV 联合估计位置与航向，处理未对齐的跨视角导航。"
+      }
+    },
+    {
+      "id": "arxiv-2608.28891",
+      "label": "Map every visible pixel to geographic coordinates",
+      "reason": {
+        "en": "SkyReg combines 3D scene geometry with dense geodetic evaluation.",
+        "zh": "SkyReg 将 3D 场景几何与逐像素地理配准评测连接起来。"
+      }
+    },
+    {
+      "id": "arxiv-2512.08503",
+      "label": "Protect location privacy from multimodal reasoning",
+      "reason": {
+        "en": "ReasonBreak tests disruption of geographic inference at multiple scales.",
+        "zh": "ReasonBreak 评测对多尺度地理推理的隐私保护。"
+      }
+    },
+    {
+      "id": "arxiv-2505.18726",
+      "label": "Locate soundscapes through species distributions",
+      "reason": {
+        "en": "Bioacoustic signals connect learned representations with geographic range priors.",
+        "zh": "用物种分布先验连接生物声音表征与地理定位。"
+      }
+    },
     {
       "id": "arxiv-2412.02503",
       "label": "Extend weather models one variable group at a time",
       "reason": {
-        "en": "Adaptive experts retain prior forecasting knowledge during variable expansion.",
-        "zh": "通过 adaptive experts 增量加入气象变量并保留已有知识。"
-      }
-    },
-    {
-      "id": "arxiv-2505.20249",
-      "label": "Measure how models understand weather impacts",
-      "reason": {
-        "en": "WXImpactBench probes societal impacts in historical and modern reports.",
-        "zh": "用历史与现代报道评测对天气社会影响的理解。"
-      }
-    },
-    {
-      "id": "arxiv-2402.14744",
-      "label": "Generate mobility with activity motivations",
-      "reason": {
-        "en": "An urban-resident framework models trajectories through semantic activities.",
-        "zh": "从活动语义与动机生成城市居民出行轨迹。"
-      }
-    },
-    {
-      "id": "arxiv-2307.09693",
-      "label": "Generate layouts inside irregular city blocks",
-      "reason": {
-        "en": "GlobalMapper connects canonical geometry with structured urban generation.",
-        "zh": "GlobalMapper 将几何规范化与城市布局生成连接起来。"
-      }
-    },
-    {
-      "id": "arxiv-2307.11914",
-      "label": "Learn the structure of urban roofs",
-      "reason": {
-        "en": "Building3D pairs aerial point clouds with meshes and wireframes.",
-        "zh": "Building3D 对齐航空点云、mesh 与建筑 wireframes。"
+        "en": "Adaptive experts retain forecasting knowledge during variable expansion.",
+        "zh": "Adaptive experts 在增量扩充气象变量时保留预测知识。"
       }
     }
   ]
