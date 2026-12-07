@@ -2,14 +2,14 @@
 
 The first pass left 204 papers pending because extraction and follow-up were incomplete. Pending is not a statement that a paper has no institution.
 
-| Initial cause | Initial papers | First recovery | Alternative-source follow-up | Still pending |
-| --- | ---: | ---: | ---: | ---: |
-| Author/address/footer extraction needed review | 118 | 113 | 4 | 1 |
-| Publisher sources had not been processed | 69 | 58 | 11 | 0 |
-| arXiv HTML route returned 404 | 9 | 9 | 0 | 0 |
-| Title/author identity needed review | 8 | 8 | 0 | 0 |
+| Initial cause | Initial papers | First recovery | Alternative-source follow-up | User confirmation | Still pending |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Author/address/footer extraction needed review | 118 | 113 | 4 | 1 | 0 |
+| Publisher sources had not been processed | 69 | 58 | 11 | 0 | 0 |
+| arXiv HTML route returned 404 | 9 | 9 | 0 | 0 | 0 |
+| Title/author identity needed review | 8 | 8 | 0 | 0 | 0 |
 
-**Current result: 203 of the original 204 gaps recovered; 847 / 848 papers have sourced institution information; 1 remains unresolved.** The first recovery added 188 records (644 → 832); the alternative-source follow-up added another 15 (832 → 847). All original 832 affiliation records were preserved exactly during the follow-up.
+**Current result: 848 / 848 papers have institution information; no empty institution records remain.** Of these, 847 records have public-source evidence and one (ControlEarth) was explicitly confirmed by the user. Among the original 204 gaps, 203 were recovered from public sources and the final one was supplied by the user. The first recovery added 188 records (644 → 832); the alternative-source follow-up added another 15 (832 → 847); user confirmation completed the last record (847 → 848). All original 832 affiliation records were preserved exactly during the follow-up.
 
 Sources were paper-time author-affiliation statements in arXiv HTML, official publisher metadata, publisher-deposited Crossref author affiliations, and paper PDF pages. PDF bytes were processed in memory; no PDFs were saved. Previously verified affiliation records, paper IDs, topic memberships, and existing guides were preserved.
 
@@ -39,8 +39,8 @@ The follow-up checked publisher author lists via a public text renderer, author-
 
 Every added record retains its actual source URL, retrieval method, verification date and response/PDF hash. Renderer hashes are identified as response hashes, never PDF hashes. Downloaded PDFs and source archives were processed in memory; temporary response bodies and extracted text were removed after verification. Necessary provenance and source-check outcomes remain in `affiliation-audit.json` and `paper-affiliations.json`.
 
-## Remaining source-specific work (1)
+## User-confirmed completion
 
-The Wednesday/Saturday maintenance reads `affiliation-audit.json`. Every unresolved row now includes sources actually tried, a reason, a verification date, and a next action. Retry a source failure later; for missing metadata, move to the official paper/author-hosted accepted version instead of repeating an empty metadata response.
+On 7 December 2026, the user explicitly confirmed **Shanghai Innovation Institute** for **ControlEarth: Controllable Ultra-High-Resolution Image Generation for Earth Observation** (`arxiv-2612.06315`). The website now displays that institution. Provenance is `explicit-user-confirmation`, with audit status `confirmed-by-user`; it is not labeled as independently verified publisher front matter or an affiliation map covering all 18 authors.
 
-**ControlEarth: Controllable Ultra-High-Resolution Image Generation for Earth Observation** (`arxiv-2612.06315`) remains unfilled. As checked on 7 December 2026, arXiv exposes only v1. The paper PDF, author-submitted source, official project page and official README list the authors but provide no explicit author-to-institution mapping. The statement about VisionXLab at Shanghai Jiao Tong University and Shanghai Innovation Institute concerns data and computing resources, so it was not converted into author affiliations. This gap is not an outstanding rate limit or HTTP error. Check a future paper revision or explicit project byline during maintenance; no author contact is scheduled or implied.
+Earlier checks found only arXiv v1. Its PDF, author-submitted source, official project page and README listed the authors without an explicit author-to-institution mapping. The paper's data/computing-resource acknowledgement alone was not treated as affiliation evidence. Those source-check results remain in the audit history; the later explicit user confirmation resolves the empty display record. Future source verification may supplement this provenance without silently recasting the current confirmation as published evidence.
