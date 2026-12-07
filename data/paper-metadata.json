@@ -25158,6 +25158,443 @@
           "pageTitle": "Cross-View Splatter: Feed-Forward View Synthesis with Georeferenced Images"
         }
       ]
+    },
+    "arxiv-2601.16965": {
+      "title": "Spatial-Agent: Agentic Geo-spatial Reasoning with Scientific Core Concepts",
+      "arxiv": "2601.16965",
+      "arxivVersion": 1,
+      "year": 2026,
+      "venue": "ACL",
+      "conferenceName": "ACL",
+      "authors": [
+        "Riyang Bao",
+        "Cheng Yang",
+        "Dazhou Yu",
+        "Zhexiang Tang",
+        "Gengchen Mai",
+        "Liang Zhao"
+      ],
+      "published": "2026-01-23",
+      "publicationDate": "2026-07",
+      "doi": "10.18653/v1/2026.acl-long.679",
+      "abstract": "Geospatial reasoning is essential for real-world applications such as urban analytics, transportation planning, and disaster response. However, existing LLM-based agents often fail at genuine geospatial computation, relying instead on web search or pattern matching while hallucinating spatial relationships. We present Spatial-Agent, an AI agent grounded in foundational theories of spatial information science. Our approach formalizes geo-analytical question answering as a concept transformation problem, where natural-language questions are parsed into executable workflows represented as GeoFlow Graphs -- directed acyclic graphs with nodes corresponding to spatial concepts and edges representing transformations. Drawing on spatial information theory, Spatial-Agent extracts spatial concepts, assigns functional roles with principled ordering constraints, and composes transformation sequences through template-based generation. Extensive experiments on MapEval-API and MapQA benchmarks demonstrate that Spatial-Agent significantly outperforms existing baselines including ReAct and Reflexion, while producing interpretable and executable geospatial workflows.",
+      "abstractSource": "arXiv metadata (CC0)",
+      "metadataSource": "https://arxiv.org/abs/2601.16965",
+      "venueSource": "https://aclanthology.org/2026.acl-long.679/",
+      "authorSource": "https://aclanthology.org/2026.acl-long.679/",
+      "identityUrls": [
+        "https://aclanthology.org/2026.acl-long.679/",
+        "https://arxiv.org/abs/2601.16965",
+        "https://www.alphaxiv.org/abs/2601.16965"
+      ],
+      "verifiedAt": "2026-12-07",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2601.16965",
+      "alphaXivVerifiedAt": "2026-12-07",
+      "conferenceTrack": "Main conference",
+      "officialDateProvenance": {
+        "raw": "2026-7",
+        "normalized": "2026-07",
+        "resolution": "month",
+        "source": "https://aclanthology.org/2026.acl-long.679/"
+      },
+      "officialPublicationDate": "2026-07",
+      "pages": "14896–14911"
+    },
+    "arxiv-2604.07070": {
+      "title": "EVGeoQA: Benchmarking LLMs on Dynamic, Multi-Objective Geo-Spatial Exploration",
+      "arxiv": "2604.07070",
+      "arxivVersion": 2,
+      "year": 2026,
+      "venue": "ACL Findings",
+      "conferenceName": "ACL",
+      "authors": [
+        "Jianfei Wu",
+        "Zhichun Wang (王志春)",
+        "Zhensheng Wang",
+        "Zhiyu He"
+      ],
+      "published": "2026-04-08",
+      "publicationDate": "2026-07",
+      "doi": "10.18653/v1/2026.findings-acl.186",
+      "abstract": "While Large Language Models (LLMs) demonstrate remarkable reasoning capabilities, their potential for purpose-driven exploration in dynamic geo-spatial environments remains under-investigated. Existing Geo-Spatial Question Answering (GSQA) benchmarks predominantly focus on static retrieval, failing to capture the complexity of real-world planning that involves dynamic user locations and compound constraints. To bridge this gap, we introduce EVGeoQA, a novel benchmark built upon Electric Vehicle (EV) charging scenarios that features a distinct location-anchored and dual-objective design. Specifically, each query in EVGeoQA is explicitly bound to a user's real-time coordinate and integrates the dual objectives of a charging necessity and a co-located activity preference. To systematically assess models in such complex settings, we further propose GeoRover, a general evaluation framework based on a tool-augmented agent architecture to evaluate the LLMs' capacity for dynamic, multi-objective exploration. Our experiments reveal that while LLMs successfully utilize tools to address sub-tasks, they struggle with long-range spatial exploration. Notably, we observe an emergent capability: LLMs can summarize historical exploration trajectories to enhance exploration efficiency. These findings establish EVGeoQA as a challenging testbed for future geo-spatial intelligence. The dataset and prompts are available at this https URL .",
+      "abstractSource": "arXiv metadata (CC0)",
+      "metadataSource": "https://arxiv.org/abs/2604.07070",
+      "venueSource": "https://aclanthology.org/2026.findings-acl.186/",
+      "authorSource": "https://aclanthology.org/2026.findings-acl.186/",
+      "identityUrls": [
+        "https://aclanthology.org/2026.findings-acl.186/",
+        "https://arxiv.org/abs/2604.07070",
+        "https://www.alphaxiv.org/abs/2604.07070"
+      ],
+      "verifiedAt": "2026-12-07",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2604.07070",
+      "alphaXivVerifiedAt": "2026-12-07",
+      "conferenceTrack": "Findings",
+      "officialDateProvenance": {
+        "raw": "2026-7",
+        "normalized": "2026-07",
+        "resolution": "month",
+        "source": "https://aclanthology.org/2026.findings-acl.186/"
+      },
+      "officialPublicationDate": "2026-07",
+      "pages": "3809–3821",
+      "authorVersionProvenance": {
+        "conferenceAuthors": [
+          "Jianfei Wu",
+          "Zhichun Wang (王志春)",
+          "Zhensheng Wang",
+          "Zhiyu He"
+        ],
+        "conferenceSource": "https://aclanthology.org/2026.findings-acl.186/",
+        "arxivAuthors": [
+          "Jianfei Wu",
+          "Zhichun Wang",
+          "Zhensheng Wang",
+          "Zhiyu He"
+        ],
+        "arxivSource": "https://arxiv.org/abs/2604.07070v2",
+        "note": "Official bibliography retained; source-version and orthographic differences remain explicit."
+      },
+      "projectLinkProvenance": [
+        {
+          "url": "https://github.com/kg-bnu/EVGeoQA",
+          "resolvedUrl": "https://github.com/kg-bnu/EVGeoQA",
+          "status": 200,
+          "title": "GitHub - kg-bnu/EVGeoQA · GitHub",
+          "checkedAt": "2026-12-07T02:04:47.986131+00:00",
+          "source": "https://arxiv.org/html/2604.07070v2"
+        }
+      ]
+    },
+    "arxiv-2601.03227": {
+      "title": "The Sonar Moment: An Audio Geo-Localization Benchmark for Audio-Language Models",
+      "arxiv": "2601.03227",
+      "arxivVersion": 1,
+      "year": 2026,
+      "venue": "ACL Findings",
+      "conferenceName": "ACL",
+      "authors": [
+        "Ruixing Zhang",
+        "Zihan Liu",
+        "Leilei Sun",
+        "Tongyu Zhu",
+        "Weifeng Lv"
+      ],
+      "published": "2026-01-06",
+      "publicationDate": "2026-07",
+      "doi": "10.18653/v1/2026.findings-acl.1297",
+      "abstract": "Geo-localization aims to infer the geographic origin of a given signal. In computer vision, geo-localization has served as a demanding benchmark for compositional reasoning and is relevant to public safety. In contrast, progress on audio geo-localization has been constrained by the lack of high-quality audio-location pairs. To address this gap, we introduce AGL1K, the first audio geo-localization benchmark for audio language models (ALMs), spanning 72 countries and territories. To extract reliably localizable samples from a crowd-sourced platform, we propose the Audio Localizability metric that quantifies the informativeness of each recording, yielding 1,444 curated audio clips. Evaluations on 16 ALMs show that ALMs have emerged with audio geo-localization capability. We find that closed-source models substantially outperform open-source models, and that linguistic clues often dominate as a scaffold for prediction. We further analyze ALMs' reasoning traces, regional bias, error causes, and the interpretability of the localizability metric. Overall, AGL1K establishes a benchmark for audio geo-localization and may advance ALMs with better geospatial reasoning capability.",
+      "abstractSource": "arXiv metadata (CC0)",
+      "metadataSource": "https://arxiv.org/abs/2601.03227",
+      "venueSource": "https://aclanthology.org/2026.findings-acl.1297/",
+      "authorSource": "https://aclanthology.org/2026.findings-acl.1297/",
+      "identityUrls": [
+        "https://aclanthology.org/2026.findings-acl.1297/",
+        "https://arxiv.org/abs/2601.03227",
+        "https://www.alphaxiv.org/abs/2601.03227"
+      ],
+      "verifiedAt": "2026-12-07",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2601.03227",
+      "alphaXivVerifiedAt": "2026-12-07",
+      "conferenceTrack": "Findings",
+      "officialDateProvenance": {
+        "raw": "2026-7",
+        "normalized": "2026-07",
+        "resolution": "month",
+        "source": "https://aclanthology.org/2026.findings-acl.1297/"
+      },
+      "officialPublicationDate": "2026-07",
+      "pages": "26045–26065",
+      "aliases": [
+        "The Sonar Moment: Benchmarking Audio-Language Models in Audio Geo-Localization"
+      ],
+      "identityAliasReview": {
+        "decision": "verified-title-alias",
+        "conferenceTitle": "The Sonar Moment: An Audio Geo-Localization Benchmark for Audio-Language Models",
+        "arxivTitle": "The Sonar Moment: Benchmarking Audio-Language Models in Audio Geo-Localization",
+        "conferenceSource": "https://aclanthology.org/2026.findings-acl.1297/",
+        "arxivSource": "https://arxiv.org/abs/2601.03227",
+        "basis": "Same complete ordered five-author list and identical AGL1K benchmark identity, 72 countries/territories and 1,444 clips. Conference changes subtitle; no unrelated Sonar paper inferred."
+      },
+      "projectLinkProvenance": [
+        {
+          "url": "https://github.com/Rising0321/AGL1K",
+          "resolvedUrl": "https://github.com/Rising0321/AGL1K",
+          "status": 200,
+          "title": "GitHub - Rising0321/AGL1K: Audio-GeoLocalization Benchmark · GitHub",
+          "checkedAt": "2026-12-07T02:04:50.026753+00:00",
+          "source": "https://arxiv.org/html/2601.03227v1"
+        }
+      ]
+    },
+    "arxiv-2508.01608": {
+      "title": "From Pixels to Places: A Systematic Benchmark for Evaluating Image Geolocalization Ability in Large Language Models",
+      "arxiv": "2508.01608",
+      "arxivVersion": 2,
+      "year": 2026,
+      "venue": "EMNLP",
+      "conferenceName": "EMNLP",
+      "authors": [
+        "Lingyao Li",
+        "Runlong Yu",
+        "Qikai Hu",
+        "Bowei Li",
+        "Min Deng",
+        "Yang Zhou",
+        "Xiaowei Jia"
+      ],
+      "published": "2025-08-03",
+      "publicationDate": "2026-10",
+      "doi": "10.18653/2026.emnlp-main.1818",
+      "abstract": "Image geolocalization, the task of identifying the geographic location depicted in an image, is important for applications in crisis response, digital forensics, and location-based intelligence. While recent advances in large language models (LLMs) offer new opportunities for visual reasoning, their ability to perform image geolocalization remains underexplored. In this study, we introduce a benchmark called IMAGEO-Bench that systematically evaluates accuracy, distance error, geospatial bias, and reasoning process. Our benchmark includes three diverse datasets covering global street scenes, points of interest (POIs) in the United States, and a private collection of unseen images. Through experiments on 10 state-of-the-art LLMs, including both open- and closed-source models, we reveal clear performance disparities, with closed-source models generally showing stronger reasoning. Importantly, we uncover geospatial biases as LLMs tend to perform better in high-resource regions (e.g., North America, Western Europe, and California) while exhibiting degraded performance in underrepresented areas. Regression diagnostics demonstrate that successful geolocalization is primarily dependent on recognizing urban settings, outdoor environments, street-level imagery, and identifiable landmarks. Overall, IMAGEO-Bench provides a rigorous lens into the spatial reasoning capabilities of LLMs and offers implications for building geolocation-aware AI systems.",
+      "abstractSource": "arXiv metadata (CC0)",
+      "metadataSource": "https://arxiv.org/abs/2508.01608",
+      "venueSource": "https://aclanthology.org/2026.emnlp-main.1818/",
+      "authorSource": "https://aclanthology.org/2026.emnlp-main.1818/",
+      "identityUrls": [
+        "https://aclanthology.org/2026.emnlp-main.1818/",
+        "https://arxiv.org/abs/2508.01608",
+        "https://www.alphaxiv.org/abs/2508.01608"
+      ],
+      "verifiedAt": "2026-12-07",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2508.01608",
+      "alphaXivVerifiedAt": "2026-12-07",
+      "conferenceTrack": "Main conference",
+      "officialDateProvenance": {
+        "raw": "2026-10",
+        "normalized": "2026-10",
+        "resolution": "month",
+        "source": "https://aclanthology.org/2026.emnlp-main.1818/"
+      },
+      "officialPublicationDate": "2026-10",
+      "pages": "41432–41457",
+      "projectLinkProvenance": [
+        {
+          "url": "https://github.com/Lingyao1219/benchmark-reverse-geocoding",
+          "resolvedUrl": "https://github.com/Lingyao1219/benchmark-reverse-geocoding",
+          "status": 200,
+          "title": "GitHub - Lingyao1219/benchmark-reverse-geocoding · GitHub",
+          "checkedAt": "2026-12-07T02:04:52.037854+00:00",
+          "source": "https://arxiv.org/html/2508.01608v2"
+        }
+      ]
+    },
+    "arxiv-2508.04080": {
+      "title": "GeoGR²: Zero-Shot Geospatial Inference via Geostatistically-Guided Iterative Refinement with LLMs",
+      "arxiv": "2508.04080",
+      "arxivVersion": 2,
+      "year": 2026,
+      "venue": "EMNLP Findings",
+      "conferenceName": "EMNLP",
+      "authors": [
+        "Jinfan Tang",
+        "Kunming Wu",
+        "Xieruifeng Gong",
+        "Yuya He",
+        "Hu Jie",
+        "Wu Junhui",
+        "Yuankai Wu"
+      ],
+      "published": "2025-08-06",
+      "publicationDate": "2026-10",
+      "doi": "10.18653/2026.findings-emnlp.310",
+      "abstract": "Standard large language model prompting treats geospatial inference as independent, instance-wise prediction, ignoring the fundamental spatial dependencies that govern geographic reality. Consequently, even advanced models struggle with spatial consistency and exhibit severe biases toward populous regions. To bridge this gap, we propose GeoGR^2 (Geospatial Graph Refine Reasoning), a framework that formalizes zero-shot geospatial prediction as an iterative message-passing process on a dynamically constructed graph. Unlike static retrieval methods, GeoGR^2 instantiates three dynamic operators via collaborating operators: (1) a Topology Operator that constructs graph topology to enforce the Spatial Markov property; (2) a Feature Operator that enriches nodes with task-relevant semantic covariates; and (3) an Update Operator that performs natural language message passing to iteratively minimize spatial discrepancy. Theoretically, we frame this refinement as a contraction mapping that approximates the fixed point of a global consistency equation. Empirically, we validate GeoGR^2 on diverse physical and socioeconomic tasks. Results demonstrate that by explicitly embedding geostatistical inductive biases, GeoGR^2 significantly outperforms standard prompting baselines, while effectively mitigating systematic geographic bias. Our framework leverages large language models' intrinsic capacity for understanding spatial correlations through explicit topological scaffolding, without resorting to general graph reasoning paradigms. The code of GeoGR^2 is available at this https URL .",
+      "abstractSource": "arXiv metadata (CC0)",
+      "metadataSource": "https://arxiv.org/abs/2508.04080",
+      "venueSource": "https://aclanthology.org/2026.findings-emnlp.310/",
+      "authorSource": "https://aclanthology.org/2026.findings-emnlp.310/",
+      "identityUrls": [
+        "https://aclanthology.org/2026.findings-emnlp.310/",
+        "https://arxiv.org/abs/2508.04080",
+        "https://www.alphaxiv.org/abs/2508.04080"
+      ],
+      "verifiedAt": "2026-12-07",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2508.04080",
+      "alphaXivVerifiedAt": "2026-12-07",
+      "conferenceTrack": "Findings",
+      "officialDateProvenance": {
+        "raw": "2026-10",
+        "normalized": "2026-10",
+        "resolution": "month",
+        "source": "https://aclanthology.org/2026.findings-emnlp.310/"
+      },
+      "officialPublicationDate": "2026-10",
+      "pages": "6560–6580",
+      "authorVersionProvenance": {
+        "conferenceAuthors": [
+          "Jinfan Tang",
+          "Kunming Wu",
+          "Xieruifeng Gong",
+          "Yuya He",
+          "Hu Jie",
+          "Wu Junhui",
+          "Yuankai Wu"
+        ],
+        "conferenceSource": "https://aclanthology.org/2026.findings-emnlp.310/",
+        "arxivAuthors": [
+          "Jinfan Tang",
+          "Kunming Wu",
+          "Xieruifeng Gong",
+          "Yuya He",
+          "HuJie",
+          "Wu Junhui",
+          "Yuankai Wu"
+        ],
+        "arxivSource": "https://arxiv.org/abs/2508.04080v2",
+        "note": "Official bibliography retained; source-version and orthographic differences remain explicit."
+      }
+    },
+    "arxiv-2605.30538": {
+      "title": "DisasterLex: An Expert Concept-to-Schema Knowledge Graph for Geospatial Reasoning in Disaster Analytics",
+      "arxiv": "2605.30538",
+      "arxivVersion": 1,
+      "year": 2026,
+      "venue": "EMNLP Findings",
+      "conferenceName": "EMNLP",
+      "authors": [
+        "Yiming Xiao",
+        "Ankit Basu",
+        "Kai Yin",
+        "Sahil Rohit Vartak",
+        "Christian Swords",
+        "Ali Mostafavi"
+      ],
+      "published": "2026-05-28",
+      "publicationDate": "2026-10",
+      "doi": "10.18653/2026.findings-emnlp.1961",
+      "abstract": "Disasters are inevitable and increasingly costly, and effective response depends on querying structured tabular data: precise, information-dense records of hazard, exposure, vulnerability, and lifeline infrastructure that underpin disaster management. Current text-to-SQL methods enable natural-language access to such tables but transfer poorly to the disaster domain, where queries span heterogeneous geospatial schemas and require reasoning over causal relations. We introduce DisasterLex, a knowledge-graph-mediated framework that inserts an Expert Knowledge Graph (EKG) of curated concepts and typed causal edges between the user query and the database, bridged to schema by concept-to-table links. The orchestration runs four stages (identifying query entities, routing to the operational domain, planning over causal edges, and grounding the SQL), restricting the schema passed to the model at each step. We instantiate it on a disaster-analytics database (36 geospatial tables, 150 columns) with an EKG of 107 concepts, 117 causal edges, and 52 concept-to-schema links, evaluated on a 75-query test set. On all seven base models spanning proprietary and open-weight families, DisasterLex beats four state-of-the-art baselines (LightRAG, HippoRAG 2, ReFoRCE, CHESS) by 1.4x to 2.75x, with absolute scores of 1.65 to 3.56 (of 5.0). Error analysis shows baseline failures cluster in routing and multi-table SQL composition, the operations our orchestration explicitly addresses. Code, data, and the EKG artifact are available at this https URL and on Zenodo at this https URL .",
+      "abstractSource": "arXiv metadata (CC0)",
+      "metadataSource": "https://arxiv.org/abs/2605.30538",
+      "venueSource": "https://aclanthology.org/2026.findings-emnlp.1961/",
+      "authorSource": "https://aclanthology.org/2026.findings-emnlp.1961/",
+      "identityUrls": [
+        "https://aclanthology.org/2026.findings-emnlp.1961/",
+        "https://arxiv.org/abs/2605.30538",
+        "https://www.alphaxiv.org/abs/2605.30538"
+      ],
+      "verifiedAt": "2026-12-07",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2605.30538",
+      "alphaXivVerifiedAt": "2026-12-07",
+      "conferenceTrack": "Findings",
+      "officialDateProvenance": {
+        "raw": "2026-10",
+        "normalized": "2026-10",
+        "resolution": "month",
+        "source": "https://aclanthology.org/2026.findings-emnlp.1961/"
+      },
+      "officialPublicationDate": "2026-10",
+      "pages": "41818–41836",
+      "authorVersionProvenance": {
+        "conferenceAuthors": [
+          "Yiming Xiao",
+          "Ankit Basu",
+          "Kai Yin",
+          "Sahil Rohit Vartak",
+          "Christian Swords",
+          "Ali Mostafavi"
+        ],
+        "conferenceSource": "https://aclanthology.org/2026.findings-emnlp.1961/",
+        "arxivAuthors": [
+          "Yiming Xiao",
+          "Ankit Basu",
+          "Kai Yin",
+          "Sahil Vartak",
+          "Christian Swords",
+          "Ali Mostafavi"
+        ],
+        "arxivSource": "https://arxiv.org/abs/2605.30538v1",
+        "note": "Official bibliography retained; source-version and orthographic differences remain explicit."
+      },
+      "projectLinkProvenance": [
+        {
+          "url": "https://github.com/YimingXiao98/DisasterLex",
+          "resolvedUrl": "https://github.com/YimingXiao98/DisasterLex",
+          "status": 200,
+          "title": "GitHub - YimingXiao98/DisasterLex: The repository of DisasterLex · GitHub",
+          "checkedAt": "2026-12-07T02:04:54.807416+00:00",
+          "source": "https://arxiv.org/html/2605.30538v1"
+        }
+      ]
+    },
+    "arxiv-2604.24645": {
+      "title": "K-MetBench: A Multi-Dimensional Benchmark for Fine-Grained Evaluation of Expert Reasoning, Locality, and Multimodality in Meteorology",
+      "arxiv": "2604.24645",
+      "arxivVersion": 1,
+      "year": 2026,
+      "venue": "ACL Findings",
+      "conferenceName": "ACL",
+      "authors": [
+        "Soyeon Kim",
+        "Cheongwoong Kang",
+        "Myeongjin Lee",
+        "Eun-Chul Chang",
+        "Lee Jaedeok",
+        "Jaesik Choi"
+      ],
+      "published": "2026-04-27",
+      "publicationDate": "2026-07",
+      "doi": "10.18653/v1/2026.findings-acl.275",
+      "abstract": "The development of practical (multimodal) large language model assistants for Korean weather forecasters is hindered by the absence of a multidimensional, expert-level evaluation framework grounded in authoritative sources. To address this, we introduce K-MetBench, a diagnostic benchmark grounded in national qualification exams. It exposes critical gaps across four dimensions: expert visual reasoning of charts, logical validity via expert-verified rationales, Korean-specific geo-cultural comprehension, and fine-grained domain analysis. Our evaluation of 55 models reveals a profound modality gap in interpreting specialized diagrams and a reasoning gap where models hallucinate logic despite correct predictions. Crucially, Korean models outperform significantly larger global models in local contexts, demonstrating that parameter scaling alone cannot resolve cultural dependencies. K-MetBench serves as a roadmap for developing reliable, culturally aware expert AI agents. The dataset is available at this https URL .",
+      "abstractSource": "arXiv metadata (CC0)",
+      "metadataSource": "https://arxiv.org/abs/2604.24645",
+      "venueSource": "https://aclanthology.org/2026.findings-acl.275/",
+      "authorSource": "https://aclanthology.org/2026.findings-acl.275/",
+      "identityUrls": [
+        "https://aclanthology.org/2026.findings-acl.275/",
+        "https://arxiv.org/abs/2604.24645",
+        "https://www.alphaxiv.org/abs/2604.24645"
+      ],
+      "verifiedAt": "2026-12-07",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2604.24645",
+      "alphaXivVerifiedAt": "2026-12-07",
+      "conferenceTrack": "Findings",
+      "officialDateProvenance": {
+        "raw": "2026-7",
+        "normalized": "2026-07",
+        "resolution": "month",
+        "source": "https://aclanthology.org/2026.findings-acl.275/"
+      },
+      "officialPublicationDate": "2026-07",
+      "pages": "5574–5612",
+      "authorVersionProvenance": {
+        "conferenceAuthors": [
+          "Soyeon Kim",
+          "Cheongwoong Kang",
+          "Myeongjin Lee",
+          "Eun-Chul Chang",
+          "Lee Jaedeok",
+          "Jaesik Choi"
+        ],
+        "conferenceSource": "https://aclanthology.org/2026.findings-acl.275/",
+        "arxivAuthors": [
+          "Soyeon Kim",
+          "Cheongwoong Kang",
+          "Myeongjin Lee",
+          "Eun-Chul Chang",
+          "Jaedeok Lee",
+          "Jaesik Choi"
+        ],
+        "arxivSource": "https://arxiv.org/abs/2604.24645v1",
+        "note": "Official bibliography retained; source-version and orthographic differences remain explicit."
+      },
+      "projectLinkProvenance": [
+        {
+          "url": "https://github.com/kmetbench/kmetbench-release",
+          "resolvedUrl": "https://github.com/kmetbench/kmetbench-release",
+          "status": 200,
+          "title": "GitHub - kmetbench/kmetbench-release: [ACL 2026 Findings] K-MetBench: A Multi-Dimensional Benchmark for Fine-Grained Evaluation of Expert Reasoning, Locality, and Multimodality in Meteorology · GitHub",
+          "checkedAt": "2026-12-07T02:04:57.222735+00:00",
+          "source": "https://arxiv.org/html/2604.24645v1"
+        },
+        {
+          "url": "https://kmetbench.github.io/",
+          "resolvedUrl": "https://kmetbench.github.io/",
+          "status": 200,
+          "title": "K-MetBench Leaderboard",
+          "checkedAt": "2026-12-07T02:04:58.677468+00:00",
+          "source": "https://arxiv.org/html/2604.24645v1"
+        }
+      ]
     }
   }
 }

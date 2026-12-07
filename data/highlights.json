@@ -1,64 +1,66 @@
 {
   "updatedAt": "2026-12-07",
-  "batch": "conference-backfill-neural-maps-and-cross-view-scene-modeling",
+  "batch": "conference-backfill-geographic-reasoning-audio-and-meteorology",
   "addedPaperIds": [
-    "arxiv-2403.02746",
-    "arxiv-2504.13157",
-    "arxiv-2306.02564",
-    "arxiv-2602.22613",
-    "arxiv-2602.19863",
     "arxiv-2412.01745",
     "arxiv-2406.02776",
     "arxiv-2306.05407",
-    "arxiv-2605.19656"
+    "arxiv-2605.19656",
+    "arxiv-2601.16965",
+    "arxiv-2604.07070",
+    "arxiv-2601.03227",
+    "arxiv-2508.01608",
+    "arxiv-2508.04080",
+    "arxiv-2605.30538",
+    "arxiv-2604.24645"
   ],
   "papers": [
     {
-      "id": "arxiv-2412.01745",
-      "label": "Unify aerial and ground reconstruction",
+      "id": "arxiv-2604.24645",
+      "label": "Read expert meteorological evidence",
       "reason": {
-        "en": "Horizon-GS balances aerial and street-view evidence in a shared Gaussian scene.",
-        "zh": "Horizon-GS 平衡航拍与街景证据，重建统一的 Gaussian 场景。"
+        "en": "K-MetBench tests meteorological knowledge, charts and expert-verified rationales.",
+        "zh": "K-MetBench 评测气象专业知识、图表理解与专家核验的推理依据。"
       }
     },
     {
-      "id": "arxiv-2306.05407",
-      "label": "Learn maps from images and poses",
+      "id": "arxiv-2601.03227",
+      "label": "Locate places through sound",
       "reason": {
-        "en": "SNAP aligns overhead and ground neural maps for positioning and scene understanding.",
-        "zh": "SNAP 对齐俯视与地面神经地图，用于定位与场景理解。"
+        "en": "AGL1K measures audio-language geolocation and its dependence on speech and regional coverage.",
+        "zh": "AGL1K 衡量 audio-language 地理定位，以及对语音线索和区域覆盖的依赖。"
       }
     },
     {
-      "id": "arxiv-2605.19656",
-      "label": "Reconstruct with georeferenced views",
+      "id": "arxiv-2508.04080",
+      "label": "Reason over geographic dependencies",
       "reason": {
-        "en": "Cross-View Splatter combines satellite coverage and ground-level detail in feed-forward reconstruction.",
-        "zh": "Cross-View Splatter 在前馈重建中结合卫星覆盖与地面细节。"
+        "en": "GeoGR² incorporates geographic neighborhoods into training-free spatial predictions.",
+        "zh": "GeoGR² 将地理邻域关系引入无需训练的空间预测。"
       }
     },
     {
-      "id": "arxiv-2403.02746",
-      "label": "Update high-resolution land-cover maps",
+      "id": "arxiv-2605.30538",
+      "label": "Ground disaster analytics in data",
       "reason": {
-        "en": "Paraformer uses historical weak labels with local–global modeling and label refinement.",
-        "zh": "Paraformer 结合历史弱标签、局部与全局建模及标签细化。"
+        "en": "DisasterLex connects expert knowledge with routed queries over geospatial tables.",
+        "zh": "DisasterLex 将专家知识与地理空间多表查询相连接。"
       }
     },
     {
-      "id": "arxiv-2306.02564",
-      "label": "Model species across geographic space",
+      "id": "arxiv-2604.07070",
+      "label": "Explore competing spatial constraints",
       "reason": {
-        "en": "SINR learns shared spatial representations from presence-only species observations.",
-        "zh": "SINR 从 presence-only 物种观测中学习共享空间表征。"
+        "en": "EVGeoQA evaluates multi-objective exploration with charging and nearby activities.",
+        "zh": "EVGeoQA 通过充电与周边活动需求评估多目标空间探索。"
       }
     },
     {
-      "id": "arxiv-2602.22613",
-      "label": "Retain spectral cues in RGB models",
+      "id": "arxiv-2508.01608",
+      "label": "Audit image geolocation reasoning",
       "reason": {
-        "en": "SATtxt combines spectral distillation and LLM embedding alignment for satellite understanding.",
-        "zh": "SATtxt 结合光谱蒸馏与 LLM embedding 对齐进行卫星影像理解。"
+        "en": "IMAGEO-Bench compares geographic precision, bias, reasoning and inference cost.",
+        "zh": "IMAGEO-Bench 对比地理定位精度、偏差、推理过程与推理成本。"
       }
     }
   ]

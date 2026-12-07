@@ -69,6 +69,8 @@ Related model-specific evaluations are also listed under [vision-language models
 - DIG In: Evaluating Disparities in Image Generations with Indicators for Geographic Diversity. ICLR'2024. [[Paper](https://www.alphaxiv.org/abs/2308.06198) | [Code](https://github.com/facebookresearch/DIG-In)]
 - Large Language Models are Geographically Biased. ICML'2024. [[Paper](https://www.alphaxiv.org/abs/2402.02680)]
 - MapEval: A Map-Based Evaluation of Geo-Spatial Reasoning in Foundation Models. ICML'2025. [[Paper](https://www.alphaxiv.org/abs/2501.00316)]
+- From Pixels to Places: A Systematic Benchmark for Evaluating Image Geolocalization Ability in Large Language Models. EMNLP'2026. [[Paper](https://www.alphaxiv.org/abs/2508.01608) | [Code](https://github.com/Lingyao1219/benchmark-reverse-geocoding)]
+- The Sonar Moment: An Audio Geo-Localization Benchmark for Audio-Language Models. ACL Findings'2026. [[Paper](https://www.alphaxiv.org/abs/2601.03227) | [Code](https://github.com/Rising0321/AGL1K)]
 - GeoBrowse: A Geolocation Benchmark for Agentic Tool Use with Expert-Annotated Reasoning Traces. ECCV'2026. [[Paper](https://www.alphaxiv.org/abs/2604.04017)]
 - Textual Supervision Enhances Geospatial Representations in Vision-Language Models. ICML'2026. [[Paper](https://www.alphaxiv.org/abs/2606.07172)]
 
@@ -88,6 +90,7 @@ Related model-specific evaluations are also listed under [vision-language models
 - TurnBack: A Geospatial Route Cognition Benchmark for Large Language Models through Reverse Route. EMNLP'2025. [[Paper](https://www.alphaxiv.org/abs/2509.18173)]
 - GeoArena: Evaluating Open-World Geographic Reasoning in Large Vision-Language Models. ACL'2026. [[Paper](https://www.alphaxiv.org/abs/2509.04334)]
 - GeoRC: A Benchmark for Geolocation Reasoning Chains. ACL'2026. [[Paper](https://www.alphaxiv.org/abs/2601.21278) | [Code](https://github.com/talrejamohit03/GeoRC)]
+- EVGeoQA: Benchmarking LLMs on Dynamic, Multi-Objective Geo-Spatial Exploration. ACL Findings'2026. [[Paper](https://www.alphaxiv.org/abs/2604.07070) | [Code](https://github.com/kg-bnu/EVGeoQA)]
 
 ## Robustness and Uncertainty
 
@@ -101,3 +104,7 @@ Related model-specific evaluations are also listed under [vision-language models
 ## Cross-View Geolocation and Pose Evaluation
 
 - GeoX-Bench: Benchmarking Cross-View Geo-Localization and Pose Estimation Capabilities of Large Multimodal Models. AAAI'2026. [[Paper](https://www.alphaxiv.org/abs/2511.13259) | [Code](https://github.com/IntMeGroup/GeoX-Bench)]
+
+## Expert Meteorological Reasoning
+
+- K-MetBench: A Multi-Dimensional Benchmark for Fine-Grained Evaluation of Expert Reasoning, Locality, and Multimodality in Meteorology. ACL Findings'2026. [[Paper](https://www.alphaxiv.org/abs/2604.24645) | [Code](https://github.com/kmetbench/kmetbench-release) | [Project](https://kmetbench.github.io/)]

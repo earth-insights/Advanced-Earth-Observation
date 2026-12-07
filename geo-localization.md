@@ -62,8 +62,13 @@
 
 ## Geolocation Reasoning and Evidence
 
+- From Pixels to Places: A Systematic Benchmark for Evaluating Image Geolocalization Ability in Large Language Models. EMNLP'2026. [[Paper](https://www.alphaxiv.org/abs/2508.01608) | [Code](https://github.com/Lingyao1219/benchmark-reverse-geocoding)]
 - GeoRC: A Benchmark for Geolocation Reasoning Chains. ACL'2026. [[Paper](https://www.alphaxiv.org/abs/2601.21278) | [Code](https://github.com/talrejamohit03/GeoRC)]
 
 ## Synthetic-to-Real Place Recognition
 
 - MeshVPR: Citywide Visual Place Recognition Using 3D Meshes. ECCV'2024. [[Paper](https://www.alphaxiv.org/abs/2406.02776) | [Project](https://meshvpr.github.io/)]
+
+## Audio-Language Geolocation
+
+- The Sonar Moment: An Audio Geo-Localization Benchmark for Audio-Language Models. ACL Findings'2026. [[Paper](https://www.alphaxiv.org/abs/2601.03227) | [Code](https://github.com/Rising0321/AGL1K)]

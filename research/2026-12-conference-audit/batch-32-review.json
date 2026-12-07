@@ -138,7 +138,64 @@
     "oldMetadataExact": true,
     "oldTrackedGuideDiffs": 0,
     "citationGraphOldRecordsPreserved": true,
-    "browserQa": "pending deployed bilingual body and image verification"
+    "browserQa": {
+      "checkedAt": "2026-12-07T02:05:22.932146+00:00",
+      "publicPages": 4,
+      "languageControls": "EN and Chinese inspected",
+      "viewport": 1280,
+      "documentScrollWidth": 1265,
+      "allEnglishImagesLoaded": true,
+      "imageNaturalWidths": {
+        "arxiv-2412.01745": [
+          1370,
+          1353,
+          1357,
+          1356,
+          641,
+          1366
+        ],
+        "arxiv-2406.02776": [
+          476,
+          962,
+          991,
+          964,
+          994
+        ],
+        "arxiv-2306.05407": [
+          1064,
+          1122,
+          1111,
+          1119,
+          1119
+        ],
+        "arxiv-2605.19656": [
+          699,
+          848,
+          518
+        ]
+      },
+      "screenshotsInspected": 4,
+      "result": "passed"
+    }
   },
-  "identityAndProjectsAudit": "thirty-second-identity-and-project-review.json"
+  "identityAndProjectsAudit": "thirty-second-identity-and-project-review.json",
+  "publicationVerification": {
+    "checkedAt": "2026-12-07T02:03:08.040972+00:00",
+    "sha": "1b7d57d7eed61d5948b63925d12a9f93199e2279",
+    "papers": 781,
+    "alphaXivGuides": 718,
+    "newGuidesVerified": 4,
+    "publicCatalogMatchesLocal": true,
+    "responseCacheFiles": 0,
+    "exactShaVerified": true,
+    "pagesRun": 47732515343,
+    "pagesConclusion": "success"
+  },
+  "temporaryResponseCleanup": {
+    "checkedAt": "2026-12-07T02:05:22.797406+00:00",
+    "files": 0,
+    "bytes": 0,
+    "deletedExactFiles": [],
+    "retained": "Compact source checks, reference records and production guide assets. No PDFs downloaded."
+  }
 }
