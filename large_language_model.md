@@ -57,6 +57,7 @@
 - Earth-OneVision: Extending Remote Sensing Multimodal Large Language Models to More Sensor Modalities and Tasks. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2606.10819)]
 - Lightweight Adaptation of General-Purpose VLMs for Multispectral and SAR Image Understanding. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2609.02187)]
 - Towards True Multispectral Vision-Language Models for Earth Observation. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2611.40970)]
+- Unified Sequence Modeling for Remote Sensing: A Parameter-Efficient Foundation Model via Prompt-Driven Granularity Alignment. IJCAI'2026. [[Paper](https://ijcai.org/proceedings/2026/162)]
 
 ## Grounded Reasoning and Reinforcement Learning
 

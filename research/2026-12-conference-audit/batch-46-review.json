@@ -1,0 +1,88 @@
+{
+  "checkedAt": "2026-12-07T04:54:08+00:00",
+  "papers": [
+    {
+      "candidate": "candidate-1ca6a62706791a3d",
+      "paperId": "paper-1ca6a62706791a",
+      "checkedAt": "2026-12-07T04:54:08+00:00",
+      "decision": "include",
+      "reason": "Reconstructs CLIP attention by separating patch relationships, global-reference construction and global-to-local mixing for training-free open-vocabulary remote-sensing segmentation.",
+      "sources": [
+        "https://openaccess.thecvf.com/content/CVPR2026/html/Niu_ReAttnCLIP_Training-Free_Open-Vocabulary_Remote_Sensing_Image_Segmentation_via_Re-defined_Attention_CVPR_2026_paper.html",
+        "https://openaccess.thecvf.com/content/CVPR2026/papers/Niu_ReAttnCLIP_Training-Free_Open-Vocabulary_Remote_Sensing_Image_Segmentation_via_Re-defined_Attention_CVPR_2026_paper.pdf"
+      ],
+      "basis": "Primary main-paper methods, experimental setup, actual tables and method figure reviewed; actual selected bibliography references recorded. Full independently attributed EN/ZH guide.",
+      "memberships": [
+        {
+          "file": "segmentation.md",
+          "section": "Open-Vocabulary Segmentation"
+        }
+      ],
+      "paperSha256": "59222301697b0075f70f2109cb5a5eff3e206b98aaccff92252ebebef309620d"
+    },
+    {
+      "candidate": "candidate-85f34d34c339b8fc",
+      "paperId": "paper-85f34d34c339b8",
+      "checkedAt": "2026-12-07T04:54:08+00:00",
+      "decision": "include",
+      "reason": "Adapts Florence-2 to a compact shared language-and-geometry sequence interface for remote-sensing classification, VQA, captioning and instance segmentation, with controlled multitask comparisons.",
+      "sources": [
+        "https://ijcai.org/proceedings/2026/162",
+        "https://ijcai.org/proceedings/2026/0162.pdf"
+      ],
+      "basis": "Primary main-paper methods, experimental setup, actual tables and method figure reviewed; actual selected bibliography references recorded. Full independently attributed EN/ZH guide.",
+      "memberships": [
+        {
+          "file": "large_language_model.md",
+          "section": "Generalist and Multisensor Models"
+        },
+        {
+          "file": "segmentation.md",
+          "section": "Foundation Models for Referring and Instance Segmentation"
+        }
+      ],
+      "paperSha256": "70115f76d9ee6af2ede5c3fce174fee39e02414db68635368e7d0956e0ee9e61"
+    }
+  ],
+  "addedPaperIds": [
+    "paper-1ca6a62706791a",
+    "paper-85f34d34c339b8"
+  ],
+  "metadataUpgradedIds": [],
+  "deduplication": {
+    "candidate-1ca6a62706791a3d": {
+      "paperId": "paper-1ca6a62706791a",
+      "normalizedTitle": "reattncliptrainingfreeopenvocabularyremotesensingimagesegmentationviaredefinedattentioninclip",
+      "doi": "",
+      "existingMatches": []
+    },
+    "candidate-85f34d34c339b8fc": {
+      "paperId": "paper-85f34d34c339b8",
+      "normalizedTitle": "unifiedsequencemodelingforremotesensingaparameterefficientfoundationmodelviapromptdrivengranularityalignment",
+      "doi": "10.24963/ijcai.2026/162",
+      "existingMatches": []
+    }
+  },
+  "preservedExistingGuides": 840,
+  "independentMainPapers": 2,
+  "temporaryFulltextCleanup": "pending public validation",
+  "explicitBibliographyEdges": 10,
+  "validation": {
+    "checkedAt": "2026-12-07T04:55:07+00:00",
+    "unitTests": {
+      "passed": 54,
+      "failed": 0
+    },
+    "strictBuild": {
+      "papers": 842,
+      "memberships": 964,
+      "topics": 21,
+      "warnings": 0
+    },
+    "preservedCatalogRecords": 840,
+    "oldMetadataExact": true,
+    "oldTrackedGuideDiffs": 0,
+    "citationGraphOldRecordsPreserved": true,
+    "browserQa": "pending deployed bilingual body and image verification"
+  }
+}

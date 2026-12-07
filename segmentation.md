@@ -30,6 +30,7 @@
 - PhraseSAM: Phrase Selection and Class Correction for Open-Vocabulary Remote Sensing Segmentation. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2611.36989)]
 - AdaSeg: Image-Adaptive Configuration for Open-Vocabulary Remote Sensing Semantic Segmentation. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2611.37175)]
 - Reducing semantic ambiguity in open-vocabulary remote sensing image segmentation via knowledge graph-enhanced class representations. ISPRS P&RS'2026. [[Paper](https://www.sciencedirect.com/science/article/pii/S0924271625004666) | [Code](https://github.com/HuangWBill/KG-OVRSeg)]
+- ReAttnCLIP: Training-Free Open-Vocabulary Remote Sensing Image Segmentation via Re-defined Attention in CLIP. CVPR'2026. [[Paper](https://openaccess.thecvf.com/content/CVPR2026/html/Niu_ReAttnCLIP_Training-Free_Open-Vocabulary_Remote_Sensing_Image_Segmentation_via_Re-defined_Attention_CVPR_2026_paper.html)]
 
 ## Reasoning Segmentation
 
@@ -82,6 +83,7 @@
 - RSRefSeg: Referring Remote Sensing Image Segmentation with Foundation Models. arXiv'2025. [[Paper](https://www.alphaxiv.org/abs/2501.06809) | [Project](https://github.com/KyanChen/RSRefSeg)]
 - RS2-SAM2: Customized SAM2 for Referring Remote Sensing Image Segmentation. arXiv'2025. [[Paper](https://www.alphaxiv.org/abs/2503.07266)]
 - ViRefSAM: Visual Reference-Guided Segment Anything Model for Remote Sensing Segmentation. arXiv'2025. [[Paper](https://www.alphaxiv.org/abs/2507.02294)]
+- Unified Sequence Modeling for Remote Sensing: A Parameter-Efficient Foundation Model via Prompt-Driven Granularity Alignment. IJCAI'2026. [[Paper](https://ijcai.org/proceedings/2026/162)]
 
 ## Foundation Models for Spectral Segmentation
 

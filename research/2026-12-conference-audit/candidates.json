@@ -7089,6 +7089,16 @@
           "checkedAt": "2026-12-07T04:29:54+00:00",
           "edge": "pair-96910a4aa9c225ad8ae0921c",
           "basis": "Actual bibliography entry; not a related recommendation."
+        },
+        {
+          "source": "Official main-paper bibliography",
+          "seed": "candidate-85f34d34c339b8fc",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://ijcai.org/proceedings/2026/0162.pdf",
+          "referenceNumber": "Kuckreja et al., 2024",
+          "edge": "pair-c3f92fd41d34fc1c8ff93ec8",
+          "checkedAt": "2026-12-07T04:54:08+00:00"
         }
       ],
       "keywordGroups": [
@@ -10106,6 +10116,26 @@
           "edge": "pair-8b9afa658d8d9b7a3cfa7614",
           "referenceLabel": "17",
           "basis": "Explicit reference entry, not a related recommendation; target identity and scope require independent review."
+        },
+        {
+          "source": "Official main-paper bibliography",
+          "seed": "candidate-1ca6a62706791a3d",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://openaccess.thecvf.com/content/CVPR2026/papers/Niu_ReAttnCLIP_Training-Free_Open-Vocabulary_Remote_Sensing_Image_Segmentation_via_Re-defined_Attention_CVPR_2026_paper.pdf",
+          "referenceNumber": 20,
+          "edge": "pair-443500f47200413292abe262",
+          "checkedAt": "2026-12-07T04:54:08+00:00"
+        },
+        {
+          "source": "Official main-paper bibliography",
+          "seed": "candidate-85f34d34c339b8fc",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://ijcai.org/proceedings/2026/0162.pdf",
+          "referenceNumber": "Li et al., 2025",
+          "edge": "pair-901eab687c2f53e1604c1733",
+          "checkedAt": "2026-12-07T04:54:08+00:00"
         }
       ],
       "keywordGroups": [
@@ -45772,7 +45802,7 @@
       "track": "Proceedings; individual track requires review",
       "venue": "IJCAI",
       "year": 2026,
-      "status": "needs-abstract-review",
+      "status": "published",
       "existingPaperId": null,
       "discoveredAt": "2026-12-06T15:59:34+00:00",
       "discoveries": [
@@ -45788,7 +45818,29 @@
       "keywordGroups": [
         "earth-observation"
       ],
-      "possibleExistingMatches": []
+      "possibleExistingMatches": [],
+      "paperId": "paper-85f34d34c339b8",
+      "review": {
+        "checkedAt": "2026-12-07T04:54:08+00:00",
+        "decision": "include",
+        "reason": "Adapts Florence-2 to a compact shared language-and-geometry sequence interface for remote-sensing classification, VQA, captioning and instance segmentation, with controlled multitask comparisons.",
+        "sources": [
+          "https://ijcai.org/proceedings/2026/162",
+          "https://ijcai.org/proceedings/2026/0162.pdf"
+        ],
+        "basis": "Primary main-paper methods, experimental setup, actual tables and method figure reviewed; actual selected bibliography references recorded. Full independently attributed EN/ZH guide.",
+        "memberships": [
+          {
+            "file": "large_language_model.md",
+            "section": "Generalist and Multisensor Models"
+          },
+          {
+            "file": "segmentation.md",
+            "section": "Foundation Models for Referring and Instance Segmentation"
+          }
+        ],
+        "paperSha256": "70115f76d9ee6af2ede5c3fce174fee39e02414db68635368e7d0956e0ee9e61"
+      }
     },
     "candidate-840c461b9166aabf": {
       "title": "Beyond the Clouds: Reliable and Cloud-Aware Spatiotemporal Fusion via Adversarial Regression Wavelets",
@@ -47283,7 +47335,7 @@
       "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Niu_ReAttnCLIP_Training-Free_Open-Vocabulary_Remote_Sensing_Image_Segmentation_via_Re-defined_Attention_CVPR_2026_paper.html",
       "venue": "CVPR",
       "year": 2026,
-      "status": "needs-abstract-review",
+      "status": "published",
       "existingPaperId": null,
       "discoveredAt": "2026-12-06T16:01:43+00:00",
       "discoveries": [
@@ -47299,7 +47351,25 @@
       "keywordGroups": [
         "earth-observation"
       ],
-      "possibleExistingMatches": []
+      "possibleExistingMatches": [],
+      "paperId": "paper-1ca6a62706791a",
+      "review": {
+        "checkedAt": "2026-12-07T04:54:08+00:00",
+        "decision": "include",
+        "reason": "Reconstructs CLIP attention by separating patch relationships, global-reference construction and global-to-local mixing for training-free open-vocabulary remote-sensing segmentation.",
+        "sources": [
+          "https://openaccess.thecvf.com/content/CVPR2026/html/Niu_ReAttnCLIP_Training-Free_Open-Vocabulary_Remote_Sensing_Image_Segmentation_via_Re-defined_Attention_CVPR_2026_paper.html",
+          "https://openaccess.thecvf.com/content/CVPR2026/papers/Niu_ReAttnCLIP_Training-Free_Open-Vocabulary_Remote_Sensing_Image_Segmentation_via_Re-defined_Attention_CVPR_2026_paper.pdf"
+        ],
+        "basis": "Primary main-paper methods, experimental setup, actual tables and method figure reviewed; actual selected bibliography references recorded. Full independently attributed EN/ZH guide.",
+        "memberships": [
+          {
+            "file": "segmentation.md",
+            "section": "Open-Vocabulary Segmentation"
+          }
+        ],
+        "paperSha256": "59222301697b0075f70f2109cb5a5eff3e206b98aaccff92252ebebef309620d"
+      }
     },
     "candidate-f0882ce739a18f02": {
       "title": "CaptionFormer: Unified Segmentation, Tracking, and Captioning for Spatio-Temporal Objects",
@@ -96623,6 +96693,16 @@
           "paper": "https://ojs.aaai.org/index.php/AAAI/article/view/33022",
           "checkedAt": "2026-12-06T17:14:59.679Z",
           "basis": "Rendered title only. Scope, paper identity and individual track separately reviewed."
+        },
+        {
+          "source": "Official main-paper bibliography",
+          "seed": "candidate-1ca6a62706791a3d",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://openaccess.thecvf.com/content/CVPR2026/papers/Niu_ReAttnCLIP_Training-Free_Open-Vocabulary_Remote_Sensing_Image_Segmentation_via_Re-defined_Attention_CVPR_2026_paper.pdf",
+          "referenceNumber": 41,
+          "edge": "pair-24bc0cebe744ebe41932d6be",
+          "checkedAt": "2026-12-07T04:54:08+00:00"
         }
       ],
       "keywordGroups": [
@@ -97828,6 +97908,16 @@
           "paper": "https://ojs.aaai.org/index.php/AAAI/article/view/28357",
           "checkedAt": "2026-12-06T17:34:52.451Z",
           "basis": "Rendered title only. Scope, paper identity and individual track separately reviewed."
+        },
+        {
+          "source": "Official main-paper bibliography",
+          "seed": "candidate-85f34d34c339b8fc",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://ijcai.org/proceedings/2026/0162.pdf",
+          "referenceNumber": "Wang et al., 2024",
+          "edge": "pair-3fded842287420045b501427",
+          "checkedAt": "2026-12-07T04:54:08+00:00"
         }
       ],
       "keywordGroups": [
@@ -121127,6 +121217,16 @@
           "checkedAt": "2026-12-07T02:57:59+00:00",
           "edge": "pair-2ee8f26552c7568426d263d6",
           "basis": "Actual bibliography entry; not a related recommendation."
+        },
+        {
+          "source": "Official main-paper bibliography",
+          "seed": "candidate-1ca6a62706791a3d",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://openaccess.thecvf.com/content/CVPR2026/papers/Niu_ReAttnCLIP_Training-Free_Open-Vocabulary_Remote_Sensing_Image_Segmentation_via_Re-defined_Attention_CVPR_2026_paper.pdf",
+          "referenceNumber": 37,
+          "edge": "pair-3bc3fa422d6ecd1bc72d0c4f",
+          "checkedAt": "2026-12-07T04:54:08+00:00"
         }
       ],
       "keywordGroups": [
@@ -131265,5 +131365,5 @@
       ]
     }
   },
-  "updatedAt": "2026-12-07T04:50:12+00:00"
+  "updatedAt": "2026-12-07T04:54:08+00:00"
 }

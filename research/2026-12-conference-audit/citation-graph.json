@@ -97355,6 +97355,76 @@
       "identityState": "primary-bibliography-title-only",
       "bibliographySource": "https://arxiv.org/html/2506.21805v1#bib.bib30",
       "landingPages": []
+    },
+    "https://openaccess.thecvf.com/content/CVPR2026/html/Niu_ReAttnCLIP_Training-Free_Open-Vocabulary_Remote_Sensing_Image_Segmentation_via_Re-defined_Attention_CVPR_2026_paper.html": {
+      "id": "https://openaccess.thecvf.com/content/CVPR2026/html/Niu_ReAttnCLIP_Training-Free_Open-Vocabulary_Remote_Sensing_Image_Segmentation_via_Re-defined_Attention_CVPR_2026_paper.html",
+      "title": "ReAttnCLIP: Training-Free Open-Vocabulary Remote Sensing Image Segmentation via Re-defined Attention in CLIP",
+      "year": 2026,
+      "authors": [
+        "Xin Niu",
+        "Manqi Zhao",
+        "Dongsheng Jiang",
+        "Yingying Wu",
+        "Bing Su"
+      ],
+      "ids": {},
+      "landingPages": [
+        "https://openaccess.thecvf.com/content/CVPR2026/html/Niu_ReAttnCLIP_Training-Free_Open-Vocabulary_Remote_Sensing_Image_Segmentation_via_Re-defined_Attention_CVPR_2026_paper.html"
+      ]
+    },
+    "bibliography-5bdcf9050f9a5e11": {
+      "id": "bibliography-5bdcf9050f9a5e11",
+      "title": "Towards open-vocabulary remote sensing image semantic segmentation",
+      "year": 2025,
+      "ids": {},
+      "identityState": "primary-bibliography-title-only",
+      "bibliographySource": "https://openaccess.thecvf.com/content/CVPR2026/papers/Niu_ReAttnCLIP_Training-Free_Open-Vocabulary_Remote_Sensing_Image_Segmentation_via_Re-defined_Attention_CVPR_2026_paper.pdf",
+      "landingPages": []
+    },
+    "bibliography-d5cb245b9bee412b": {
+      "id": "bibliography-d5cb245b9bee412b",
+      "title": "ResCLIP: Residual attention for training-free dense vision-language inference",
+      "year": 2025,
+      "ids": {},
+      "identityState": "primary-bibliography-title-only",
+      "bibliographySource": "https://openaccess.thecvf.com/content/CVPR2026/papers/Niu_ReAttnCLIP_Training-Free_Open-Vocabulary_Remote_Sensing_Image_Segmentation_via_Re-defined_Attention_CVPR_2026_paper.pdf",
+      "landingPages": []
+    },
+    "https://ijcai.org/proceedings/2026/162": {
+      "id": "https://ijcai.org/proceedings/2026/162",
+      "title": "Unified Sequence Modeling for Remote Sensing: A Parameter-Efficient Foundation Model via Prompt-Driven Granularity Alignment",
+      "year": 2026,
+      "authors": [
+        "Yang Liu",
+        "Weixing Luo",
+        "Huaizhou Qi",
+        "Suisui Jia",
+        "Yongjing Guo"
+      ],
+      "ids": {
+        "doi": "10.24963/ijcai.2026/162"
+      },
+      "landingPages": [
+        "https://ijcai.org/proceedings/2026/162"
+      ]
+    },
+    "bibliography-fa9980c6ca6215b8": {
+      "id": "bibliography-fa9980c6ca6215b8",
+      "title": "RSAdapter: Parameter-efficient adaptation of vision-language models for remote sensing visual question answering",
+      "year": 2024,
+      "ids": {},
+      "identityState": "primary-bibliography-title-only",
+      "bibliographySource": "https://ijcai.org/proceedings/2026/0162.pdf",
+      "landingPages": []
+    },
+    "bibliography-49ce2ccfed3df077": {
+      "id": "bibliography-49ce2ccfed3df077",
+      "title": "EarthVQA: Towards queryable earth via relational reasoning-based remote sensing visual question answering",
+      "year": 2024,
+      "ids": {},
+      "identityState": "primary-bibliography-title-only",
+      "bibliographySource": "https://ijcai.org/proceedings/2026/0162.pdf",
+      "landingPages": []
     }
   },
   "edges": {
@@ -279027,6 +279097,166 @@
           "evidence": "Explicit bibliography entry in title-verified primary HTML. Title from semantic bib_title or separately checked title block; conference/arXiv subtitle aliases independently verified. Identity and inclusion separately reviewed."
         }
       ]
+    },
+    "pair-443500f47200413292abe262": {
+      "citing": "https://openaccess.thecvf.com/content/CVPR2026/html/Niu_ReAttnCLIP_Training-Free_Open-Vocabulary_Remote_Sensing_Image_Segmentation_via_Re-defined_Attention_CVPR_2026_paper.html",
+      "cited": "bibliography-90123dfced3aec8c",
+      "observations": [
+        {
+          "seed": "candidate-1ca6a62706791a3d",
+          "direction": "references",
+          "depth": 1,
+          "checkedAt": "2026-12-07T04:54:08+00:00",
+          "source": "https://openaccess.thecvf.com/content/CVPR2026/papers/Niu_ReAttnCLIP_Training-Free_Open-Vocabulary_Remote_Sensing_Image_Segmentation_via_Re-defined_Attention_CVPR_2026_paper.pdf",
+          "referenceNumber": 20,
+          "referenceTextSha256": "3c59dc6dcff14553628aace970e251247cfa4b34182ff043adc6a598860f3621",
+          "evidence": "Explicit selected bibliography entry reviewed in official main PDF or publisher structured reference JSON; editorial inclusion separately evaluated."
+        }
+      ]
+    },
+    "pair-3bc3fa422d6ecd1bc72d0c4f": {
+      "citing": "https://openaccess.thecvf.com/content/CVPR2026/html/Niu_ReAttnCLIP_Training-Free_Open-Vocabulary_Remote_Sensing_Image_Segmentation_via_Re-defined_Attention_CVPR_2026_paper.html",
+      "cited": "bibliography-27293b60cfa3df5b",
+      "observations": [
+        {
+          "seed": "candidate-1ca6a62706791a3d",
+          "direction": "references",
+          "depth": 1,
+          "checkedAt": "2026-12-07T04:54:08+00:00",
+          "source": "https://openaccess.thecvf.com/content/CVPR2026/papers/Niu_ReAttnCLIP_Training-Free_Open-Vocabulary_Remote_Sensing_Image_Segmentation_via_Re-defined_Attention_CVPR_2026_paper.pdf",
+          "referenceNumber": 37,
+          "referenceTextSha256": "9b0c5100af0119db019b5a91ce400d8ad9a587ed53970bc230e9ca9c5a96ce80",
+          "evidence": "Explicit selected bibliography entry reviewed in official main PDF or publisher structured reference JSON; editorial inclusion separately evaluated."
+        }
+      ]
+    },
+    "pair-24bc0cebe744ebe41932d6be": {
+      "citing": "https://openaccess.thecvf.com/content/CVPR2026/html/Niu_ReAttnCLIP_Training-Free_Open-Vocabulary_Remote_Sensing_Image_Segmentation_via_Re-defined_Attention_CVPR_2026_paper.html",
+      "cited": "bibliography-5bdcf9050f9a5e11",
+      "observations": [
+        {
+          "seed": "candidate-1ca6a62706791a3d",
+          "direction": "references",
+          "depth": 1,
+          "checkedAt": "2026-12-07T04:54:08+00:00",
+          "source": "https://openaccess.thecvf.com/content/CVPR2026/papers/Niu_ReAttnCLIP_Training-Free_Open-Vocabulary_Remote_Sensing_Image_Segmentation_via_Re-defined_Attention_CVPR_2026_paper.pdf",
+          "referenceNumber": 41,
+          "referenceTextSha256": "bcdbfa3214987070e4d30c0448882ee8a51356d60bb5b7a9deaf74770366ac5e",
+          "evidence": "Explicit selected bibliography entry reviewed in official main PDF or publisher structured reference JSON; editorial inclusion separately evaluated."
+        }
+      ]
+    },
+    "pair-197e2a114df87470ec688da0": {
+      "citing": "https://openaccess.thecvf.com/content/CVPR2026/html/Niu_ReAttnCLIP_Training-Free_Open-Vocabulary_Remote_Sensing_Image_Segmentation_via_Re-defined_Attention_CVPR_2026_paper.html",
+      "cited": "bibliography-566b9043216ba1fe",
+      "observations": [
+        {
+          "seed": "candidate-1ca6a62706791a3d",
+          "direction": "references",
+          "depth": 1,
+          "checkedAt": "2026-12-07T04:54:08+00:00",
+          "source": "https://openaccess.thecvf.com/content/CVPR2026/papers/Niu_ReAttnCLIP_Training-Free_Open-Vocabulary_Remote_Sensing_Image_Segmentation_via_Re-defined_Attention_CVPR_2026_paper.pdf",
+          "referenceNumber": 18,
+          "referenceTextSha256": "440e2e02ff84bea3126593a46f97d216550531650666d1286398004482371130",
+          "evidence": "Explicit selected bibliography entry reviewed in official main PDF or publisher structured reference JSON; editorial inclusion separately evaluated."
+        }
+      ]
+    },
+    "pair-8e0c36e9b83430e723571c51": {
+      "citing": "https://openaccess.thecvf.com/content/CVPR2026/html/Niu_ReAttnCLIP_Training-Free_Open-Vocabulary_Remote_Sensing_Image_Segmentation_via_Re-defined_Attention_CVPR_2026_paper.html",
+      "cited": "bibliography-d5cb245b9bee412b",
+      "observations": [
+        {
+          "seed": "candidate-1ca6a62706791a3d",
+          "direction": "references",
+          "depth": 1,
+          "checkedAt": "2026-12-07T04:54:08+00:00",
+          "source": "https://openaccess.thecvf.com/content/CVPR2026/papers/Niu_ReAttnCLIP_Training-Free_Open-Vocabulary_Remote_Sensing_Image_Segmentation_via_Re-defined_Attention_CVPR_2026_paper.pdf",
+          "referenceNumber": 40,
+          "referenceTextSha256": "5aeec28426a1fd45d778c4410bf0e313504ea7196281b34a8c4fde71ed5d8907",
+          "evidence": "Explicit selected bibliography entry reviewed in official main PDF or publisher structured reference JSON; editorial inclusion separately evaluated."
+        }
+      ]
+    },
+    "pair-901eab687c2f53e1604c1733": {
+      "citing": "https://ijcai.org/proceedings/2026/162",
+      "cited": "bibliography-90123dfced3aec8c",
+      "observations": [
+        {
+          "seed": "candidate-85f34d34c339b8fc",
+          "direction": "references",
+          "depth": 1,
+          "checkedAt": "2026-12-07T04:54:08+00:00",
+          "source": "https://ijcai.org/proceedings/2026/0162.pdf",
+          "referenceNumber": "Li et al., 2025",
+          "referenceTextSha256": "862d765216ef308d916fb984558b9b4a7676270e59bc2860bd1889e2335aadc1",
+          "evidence": "Explicit selected bibliography entry reviewed in official main PDF or publisher structured reference JSON; editorial inclusion separately evaluated."
+        }
+      ]
+    },
+    "pair-c3f92fd41d34fc1c8ff93ec8": {
+      "citing": "https://ijcai.org/proceedings/2026/162",
+      "cited": "bibliography-83feaa2a9d85fa19",
+      "observations": [
+        {
+          "seed": "candidate-85f34d34c339b8fc",
+          "direction": "references",
+          "depth": 1,
+          "checkedAt": "2026-12-07T04:54:08+00:00",
+          "source": "https://ijcai.org/proceedings/2026/0162.pdf",
+          "referenceNumber": "Kuckreja et al., 2024",
+          "referenceTextSha256": "c54c98a6eed7667454b875f0a997d678c9048bdea54488983a3c1c8749ef5204",
+          "evidence": "Explicit selected bibliography entry reviewed in official main PDF or publisher structured reference JSON; editorial inclusion separately evaluated."
+        }
+      ]
+    },
+    "pair-92112f7a3c2d86e330076e21": {
+      "citing": "https://ijcai.org/proceedings/2026/162",
+      "cited": "bibliography-fa9980c6ca6215b8",
+      "observations": [
+        {
+          "seed": "candidate-85f34d34c339b8fc",
+          "direction": "references",
+          "depth": 1,
+          "checkedAt": "2026-12-07T04:54:08+00:00",
+          "source": "https://ijcai.org/proceedings/2026/0162.pdf",
+          "referenceNumber": "Wang and Ghamisi, 2024",
+          "referenceTextSha256": "630c48950fdf59c0d79be3391baffbebd8af331f09a9d5cc484a2a7b6828ece1",
+          "evidence": "Explicit selected bibliography entry reviewed in official main PDF or publisher structured reference JSON; editorial inclusion separately evaluated."
+        }
+      ]
+    },
+    "pair-3fded842287420045b501427": {
+      "citing": "https://ijcai.org/proceedings/2026/162",
+      "cited": "bibliography-49ce2ccfed3df077",
+      "observations": [
+        {
+          "seed": "candidate-85f34d34c339b8fc",
+          "direction": "references",
+          "depth": 1,
+          "checkedAt": "2026-12-07T04:54:08+00:00",
+          "source": "https://ijcai.org/proceedings/2026/0162.pdf",
+          "referenceNumber": "Wang et al., 2024",
+          "referenceTextSha256": "4955b4f4107c56e7387e7f96334f9173a71abf423b7c35ca3f29b3b267ff84b6",
+          "evidence": "Explicit selected bibliography entry reviewed in official main PDF or publisher structured reference JSON; editorial inclusion separately evaluated."
+        }
+      ]
+    },
+    "pair-c1e8a16293eaff311464f02f": {
+      "citing": "https://ijcai.org/proceedings/2026/162",
+      "cited": "bibliography-0fa953f0c9410c4f",
+      "observations": [
+        {
+          "seed": "candidate-85f34d34c339b8fc",
+          "direction": "references",
+          "depth": 1,
+          "checkedAt": "2026-12-07T04:54:08+00:00",
+          "source": "https://ijcai.org/proceedings/2026/0162.pdf",
+          "referenceNumber": "Xiao et al., 2024",
+          "referenceTextSha256": "232ec674e1916a639c5b99447912135ea3ad1b43fd60482ef324ffaeb62ec799",
+          "evidence": "Explicit selected bibliography entry reviewed in official main PDF or publisher structured reference JSON; editorial inclusion separately evaluated."
+        }
+      ]
     }
   },
   "expansions": [
@@ -282124,6 +282354,26 @@
       "referenceTitles": 29,
       "frontierCandidates": 1,
       "downloadedPdf": false
+    },
+    {
+      "seed": "candidate-1ca6a62706791a3d",
+      "direction": "references",
+      "depth": 1,
+      "source": "https://openaccess.thecvf.com/content/CVPR2026/html/Niu_ReAttnCLIP_Training-Free_Open-Vocabulary_Remote_Sensing_Image_Segmentation_via_Re-defined_Attention_CVPR_2026_paper.html",
+      "checkedAt": "2026-12-07T04:54:08+00:00",
+      "method": "Selected explicit primary bibliography entries",
+      "selectedCount": 5,
+      "fullBibliographyCoverage": false
+    },
+    {
+      "seed": "candidate-85f34d34c339b8fc",
+      "direction": "references",
+      "depth": 1,
+      "source": "https://ijcai.org/proceedings/2026/162",
+      "checkedAt": "2026-12-07T04:54:08+00:00",
+      "method": "Selected explicit primary bibliography entries",
+      "selectedCount": 5,
+      "fullBibliographyCoverage": false
     }
   ],
   "sourceErrors": [
@@ -282145,5 +282395,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-07T04:50:12+00:00"
+  "updatedAt": "2026-12-07T04:54:08+00:00"
 }

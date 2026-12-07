@@ -1,0 +1,194 @@
+{
+  "checkedAt": "2026-12-07T04:54:08+00:00",
+  "papers": {
+    "candidate-1ca6a62706791a3d": {
+      "paperId": "paper-1ca6a62706791a",
+      "title": "ReAttnCLIP: Training-Free Open-Vocabulary Remote Sensing Image Segmentation via Re-defined Attention in CLIP",
+      "officialUrl": "https://openaccess.thecvf.com/content/CVPR2026/html/Niu_ReAttnCLIP_Training-Free_Open-Vocabulary_Remote_Sensing_Image_Segmentation_via_Re-defined_Attention_CVPR_2026_paper.html",
+      "officialPdf": "https://openaccess.thecvf.com/content/CVPR2026/papers/Niu_ReAttnCLIP_Training-Free_Open-Vocabulary_Remote_Sensing_Image_Segmentation_via_Re-defined_Attention_CVPR_2026_paper.pdf",
+      "focusedIdentityLookup": {
+        "decision": "no-matching-alphaXiv-identity-found",
+        "checkedAt": "2026-12-07T04:31:16.833481+00:00",
+        "evidence": {
+          "exactTitleArxiv": {
+            "query": "ti:\"ReAttnCLIP: Training-Free Open-Vocabulary Remote Sensing Image Segmentation via Re-defined Attention in CLIP\"",
+            "url": "https://export.arxiv.org/api/query?search_query=ti%3A%22ReAttnCLIP%3A+Training-Free+Open-Vocabulary+Remote+Sensing+Image+Segmentation+via+Re-defined+Attention+in+CLIP%22&max_results=8",
+            "httpStatus": 200,
+            "results": [],
+            "checkedAt": "2026-12-07T04:31:15.334428+00:00"
+          },
+          "normalAlphaXivGui": {
+            "query": "ReAttnCLIP",
+            "checkedAt": "2026-12-07T04:31:15.334443+00:00",
+            "matchingPaperLinks": [],
+            "observation": "Normal signed-in title search showed related papers and a search synthesis, but no matching paper identity. Search synthesis is not imported as the paper overview."
+          },
+          "officialAndAuthorSources": [
+            {
+              "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Niu_ReAttnCLIP_Training-Free_Open-Vocabulary_Remote_Sensing_Image_Segmentation_via_Re-defined_Attention_CVPR_2026_paper.html",
+              "status": 200,
+              "sha256": "e7fdd830cf1eb9ed43b3ecc400d586abc9d5a7ef6c8125bc38404640ecba5b0a",
+              "paperLinks": [
+                {
+                  "text": "pdf",
+                  "url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Niu_ReAttnCLIP_Training-Free_Open-Vocabulary_Remote_Sensing_Image_Segmentation_via_Re-defined_Attention_CVPR_2026_paper.pdf"
+                },
+                {
+                  "text": "supp",
+                  "url": "https://openaccess.thecvf.com/content/CVPR2026/supplemental/Niu_ReAttnCLIP_Training-Free_Open-Vocabulary_CVPR_2026_supplemental.pdf"
+                }
+              ]
+            }
+          ]
+        },
+        "caution": "Search non-discovery is time-bounded evidence, not a claim of permanent absence."
+      },
+      "checkedAt": "2026-12-07T04:43:00+00:00",
+      "readPages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "mainMethodPages": [
+        3,
+        4,
+        5
+      ],
+      "experimentalPages": [
+        6,
+        7,
+        8
+      ],
+      "bibliographyPages": [
+        9,
+        10
+      ],
+      "paperSha256": "59222301697b0075f70f2109cb5a5eff3e206b98aaccff92252ebebef309620d",
+      "figureVisuallyInspected": true,
+      "figureSource": {
+        "pdfPage": 4,
+        "rect": [
+          105.0,
+          65.0,
+          510.0,
+          265.0
+        ]
+      },
+      "scope": "Main text, actual numerical tables and references read; no supplementary file downloaded.",
+      "numericCautions": [
+        "Training-free adaptation reuses a trained SimFeatUp upsampler.",
+        "Main Table 2 WHUSAT.II 29.7 differs from 29.5 in ablation tables.",
+        "Latency 52.3ms exceeds SegEarth-OV 22.8ms."
+      ],
+      "temporaryFilesToDeleteAfterValidation": [
+        "C:\\Users\\liky1\\Documents\\Codex\\2026-12-06\\new-chat\\work\\conference-expansion-staging\\reattnclip-main\\PDFs\\ReAttnCLIP_Training-Free_Open-Vocabulary_Remote_Sensing_Image_Segmentation_via_Re-defined_Attention_in_CLIP.pdf",
+        "C:\\Users\\liky1\\Documents\\Codex\\2026-12-06\\new-chat\\work\\conference-expansion-staging\\reattnclip-main\\main-text.txt",
+        "C:\\Users\\liky1\\Documents\\Codex\\2026-12-06\\new-chat\\work\\conference-expansion-staging\\reattnclip-main\\preview-1.png",
+        "C:\\Users\\liky1\\Documents\\Codex\\2026-12-06\\new-chat\\work\\conference-expansion-staging\\reattnclip-main\\preview-3.png",
+        "C:\\Users\\liky1\\Documents\\Codex\\2026-12-06\\new-chat\\work\\conference-expansion-staging\\reattnclip-main\\preview-4.png",
+        "C:\\Users\\liky1\\Documents\\Codex\\2026-12-06\\new-chat\\work\\conference-expansion-staging\\reattnclip-main\\preview-5.png",
+        "C:\\Users\\liky1\\Documents\\Codex\\2026-12-06\\new-chat\\work\\conference-expansion-staging\\reattnclip-main\\preview-6.png",
+        "C:\\Users\\liky1\\Documents\\Codex\\2026-12-06\\new-chat\\work\\conference-expansion-staging\\forty-sixth-independent\\candidate-1ca6a62706791a3d\\method.webp"
+      ]
+    },
+    "candidate-85f34d34c339b8fc": {
+      "paperId": "paper-85f34d34c339b8",
+      "title": "Unified Sequence Modeling for Remote Sensing: A Parameter-Efficient Foundation Model via Prompt-Driven Granularity Alignment",
+      "officialUrl": "https://ijcai.org/proceedings/2026/162",
+      "officialPdf": "https://ijcai.org/proceedings/2026/0162.pdf",
+      "focusedIdentityLookup": {
+        "decision": "no-matching-alphaXiv-identity-found",
+        "checkedAt": "2026-12-07T04:31:40.063403+00:00",
+        "evidence": {
+          "exactTitleArxiv": {
+            "query": "ti:\"Unified Sequence Modeling for Remote Sensing: A Parameter-Efficient Foundation Model via Prompt-Driven Granularity Alignment\"",
+            "url": "https://export.arxiv.org/api/query?search_query=ti%3A%22Unified+Sequence+Modeling+for+Remote+Sensing%3A+A+Parameter-Efficient+Foundation+Model+via+Prompt-Driven+Granularity+Alignment%22&max_results=8",
+            "httpStatus": 200,
+            "results": [],
+            "checkedAt": "2026-12-07T04:31:38.523226+00:00"
+          },
+          "normalAlphaXivGui": {
+            "query": "Unified Sequence Modeling for Remote Sensing",
+            "checkedAt": "2026-12-07T04:31:38.523246+00:00",
+            "matchingPaperLinks": [],
+            "observation": "Normal signed-in title search showed related papers and a search synthesis, but no matching paper identity. Search synthesis is not imported as the paper overview."
+          },
+          "officialAndAuthorSources": [
+            {
+              "url": "https://ijcai.org/proceedings/2026/162",
+              "status": 200,
+              "sha256": "6c738631007637e6c949655e381f030cb26275f787be46f63178104cf0291fe0",
+              "paperLinks": [
+                {
+                  "text": "PDF Download",
+                  "url": "https://ijcai.org/proceedings/2026/0162.pdf"
+                }
+              ]
+            }
+          ]
+        },
+        "caution": "Search non-discovery is time-bounded evidence, not a claim of permanent absence."
+      },
+      "checkedAt": "2026-12-07T04:43:00+00:00",
+      "readPages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "mainMethodPages": [
+        3,
+        4,
+        5
+      ],
+      "experimentalPages": [
+        5,
+        6,
+        7
+      ],
+      "bibliographyPages": [
+        8,
+        9
+      ],
+      "paperSha256": "70115f76d9ee6af2ede5c3fce174fee39e02414db68635368e7d0956e0ee9e61",
+      "figureVisuallyInspected": true,
+      "figureSource": {
+        "pdfPage": 4,
+        "rect": [
+          45.0,
+          50.0,
+          565.0,
+          310.0
+        ]
+      },
+      "scope": "Main text, actual numerical tables and references read; no supplementary file downloaded.",
+      "numericCautions": [
+        "Section 4.1 says seven quantitative benchmarks but lists eight; WHU-RS19 is qualitative only.",
+        "0.23B is compact relative to 7B/13B VLMs, not smaller than all task specialists.",
+        "GZSRI mAP 10.65 is lower than ZoRI 15.53; caption CIDEr is not universally best."
+      ],
+      "temporaryFilesToDeleteAfterValidation": [
+        "C:\\Users\\liky1\\Documents\\Codex\\2026-12-06\\new-chat\\work\\conference-expansion-staging\\unified-sequence-main\\PDFs\\Unified_Sequence_Modeling_for_Remote_Sensing_A_Parameter-Efficient_Foundation_Model_via_Prompt-Driven_Granularity_Alignment.pdf",
+        "C:\\Users\\liky1\\Documents\\Codex\\2026-12-06\\new-chat\\work\\conference-expansion-staging\\unified-sequence-main\\main-text.txt",
+        "C:\\Users\\liky1\\Documents\\Codex\\2026-12-06\\new-chat\\work\\conference-expansion-staging\\unified-sequence-main\\preview-1.png",
+        "C:\\Users\\liky1\\Documents\\Codex\\2026-12-06\\new-chat\\work\\conference-expansion-staging\\unified-sequence-main\\preview-3.png",
+        "C:\\Users\\liky1\\Documents\\Codex\\2026-12-06\\new-chat\\work\\conference-expansion-staging\\unified-sequence-main\\preview-4.png",
+        "C:\\Users\\liky1\\Documents\\Codex\\2026-12-06\\new-chat\\work\\conference-expansion-staging\\unified-sequence-main\\preview-5.png",
+        "C:\\Users\\liky1\\Documents\\Codex\\2026-12-06\\new-chat\\work\\conference-expansion-staging\\unified-sequence-main\\preview-6.png",
+        "C:\\Users\\liky1\\Documents\\Codex\\2026-12-06\\new-chat\\work\\conference-expansion-staging\\forty-sixth-independent\\candidate-85f34d34c339b8fc\\method.webp"
+      ]
+    }
+  }
+}

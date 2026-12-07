@@ -29350,6 +29350,64 @@
         "arxivSource": "http://arxiv.org/abs/2603.19873v3",
         "note": "Official bibliography retained; source-version and orthographic differences remain explicit."
       }
+    },
+    "paper-1ca6a62706791a": {
+      "title": "ReAttnCLIP: Training-Free Open-Vocabulary Remote Sensing Image Segmentation via Re-defined Attention in CLIP",
+      "year": 2026,
+      "venue": "CVPR",
+      "conferenceName": "CVPR",
+      "publicationType": "conference-paper",
+      "officialStatus": "Published official main-conference paper",
+      "authors": [
+        "Xin Niu",
+        "Manqi Zhao",
+        "Dongsheng Jiang",
+        "Yingying Wu",
+        "Bing Su"
+      ],
+      "published": "",
+      "publicationDate": "2026",
+      "doi": "",
+      "abstract": "Remote sensing image segmentation is critical for a range of applications, including natural disaster monitoring and precision agriculture. Open-vocabulary segmentation enhances flexibility by removing fixed category constraints, enabling more fine-grained and adaptive scene understanding. Unlike CLIP's original pretraining objective, which emphasizes global image-text alignment, segmentation tasks require accurate and discriminative patch-level representations to support precise pixel-wise predictions. As a result, the quality of attention maps--particularly those generated in the final transformer layers--plays a pivotal role in guiding inter-region interactions. However, current methods generate suboptimal representations when capturing the complex spatial hierarchies in remote sensing. We address this gap by optimizing CLIP's 197x197 attention matrix through three key modifications: (1) substituting the 196x196 patch-to-patch submatrix with intermediate-layer feature similarities to preserve spatial structures; (2) prioritizing intermediate-layer attention for global-to-local (class-to-patch) token alignment to reduce classification interference; (3) disabling the \\texttt [CLS]  token's self-attention to mitigate bias. Extensive experiments on eight remote sensing benchmarks and two building/road extraction datasets demonstrate that our method achieves state-of-the-art performance among existing training-free approaches.",
+      "abstractSource": "CVPR official proceedings abstract",
+      "metadataSource": "https://openaccess.thecvf.com/content/CVPR2026/html/Niu_ReAttnCLIP_Training-Free_Open-Vocabulary_Remote_Sensing_Image_Segmentation_via_Re-defined_Attention_CVPR_2026_paper.html",
+      "venueSource": "https://openaccess.thecvf.com/content/CVPR2026/html/Niu_ReAttnCLIP_Training-Free_Open-Vocabulary_Remote_Sensing_Image_Segmentation_via_Re-defined_Attention_CVPR_2026_paper.html",
+      "authorSource": "https://openaccess.thecvf.com/content/CVPR2026/html/Niu_ReAttnCLIP_Training-Free_Open-Vocabulary_Remote_Sensing_Image_Segmentation_via_Re-defined_Attention_CVPR_2026_paper.html",
+      "guideSource": "https://openaccess.thecvf.com/content/CVPR2026/html/Niu_ReAttnCLIP_Training-Free_Open-Vocabulary_Remote_Sensing_Image_Segmentation_via_Re-defined_Attention_CVPR_2026_paper.html",
+      "identityUrls": [
+        "https://openaccess.thecvf.com/content/CVPR2026/html/Niu_ReAttnCLIP_Training-Free_Open-Vocabulary_Remote_Sensing_Image_Segmentation_via_Re-defined_Attention_CVPR_2026_paper.html"
+      ],
+      "verifiedAt": "2026-12-07",
+      "pages": "24980-24989"
+    },
+    "paper-85f34d34c339b8": {
+      "title": "Unified Sequence Modeling for Remote Sensing: A Parameter-Efficient Foundation Model via Prompt-Driven Granularity Alignment",
+      "year": 2026,
+      "venue": "IJCAI",
+      "conferenceName": "IJCAI",
+      "publicationType": "conference-paper",
+      "officialStatus": "Published official main-conference paper",
+      "authors": [
+        "Yang Liu",
+        "Weixing Luo",
+        "Huaizhou Qi",
+        "Suisui Jia",
+        "Yongjing Guo"
+      ],
+      "published": "",
+      "publicationDate": "2026",
+      "doi": "10.24963/ijcai.2026/162",
+      "abstract": "Abstract Current remote sensing (RS) perception systems suffer from task heterogeneity, necessitating distinct architectures for classification, localization, and reasoning. While vision--language models (VLMs) offer a route toward unification, their computational cost can hinder deployment. In this work, we propose RS-Florence, a compact unified model that addresses these tasks through a Prompt-Driven Sequence-to-Sequence framework. Unlike traditional approaches that segregate semantic understanding and geometric localization, RS-Florence maps images and task-specific prompts into a unified sequence of natural language and discrete geometric tokens. This formulation helps bridge high-level semantics and low-level pixel perception. Experiments across 4 task families and 8 benchmarks show that our 0.23B model remains competitive with task-specific specialists. These results also suggest that multitask joint training improves performance on several benchmarks over single-task fine-tuning, indicating that a shared prompt-driven interface can serve both language and geometry tasks.",
+      "abstractSource": "IJCAI official proceedings abstract",
+      "metadataSource": "https://ijcai.org/proceedings/2026/162",
+      "venueSource": "https://ijcai.org/proceedings/2026/162",
+      "authorSource": "https://ijcai.org/proceedings/2026/162",
+      "guideSource": "https://ijcai.org/proceedings/2026/162",
+      "identityUrls": [
+        "https://ijcai.org/proceedings/2026/162"
+      ],
+      "verifiedAt": "2026-12-07",
+      "pages": "1451-1459"
     }
   }
 }
