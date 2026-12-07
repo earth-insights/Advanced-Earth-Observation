@@ -61,9 +61,11 @@
 
 ## Climate Science Data and Evaluation
 
+- ClimSim: A large multi-scale dataset for hybrid physics-ML climate emulation. NeurIPS'2023. [[Paper](https://www.alphaxiv.org/abs/2306.08754v4) | [Project](https://leap-stc.github.io/ClimSim)]
 - Assessing Large Language Models on Climate Information. ICML'2024. [[Paper](https://www.alphaxiv.org/abs/2310.02932)]
 - Validating Climate Models with Spherical Convolutional Wasserstein Distance. NeurIPS'2024. [[Paper](https://www.alphaxiv.org/abs/2401.14657)]
 - CLLMate: A Multimodal Benchmark for Weather and Climate Events Forecasting. EMNLP'2025. [[Paper](https://www.alphaxiv.org/abs/2409.19058)]
+- AtmosSci-Bench: Evaluating the Recent Advance of Large Language Model for Atmospheric Science. NeurIPS'2025. [[Paper](https://www.alphaxiv.org/abs/2502.01159) | [Code](https://github.com/Relaxed-System-Lab/AtmosSci-Bench)]
 - MFogHub: Bridging Multi-Regional and Multi-Satellite Data for Global Marine Fog Detection and Forecasting. CVPR'2025. [[Paper](https://www.alphaxiv.org/abs/2505.10281)]
 - MMClima: A Framework for Multimodal Climate Science Data and Evaluation. ICML Poster'2026. [[Paper](https://www.alphaxiv.org/abs/2606.10194)]
 

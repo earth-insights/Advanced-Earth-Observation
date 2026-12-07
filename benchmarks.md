@@ -30,6 +30,7 @@ Related model-specific evaluations are also listed under [vision-language models
 - UrBench: A Comprehensive Benchmark for Evaluating Large Multimodal Models in Multi-View Urban Scenarios. arXiv'2024. [[Paper](https://www.alphaxiv.org/abs/2408.17267)]
 - MAPWise: Evaluating Vision-Language Models for Advanced Map Queries. NAACL'2025. [[Paper](https://www.alphaxiv.org/abs/2409.00255)]
 - A Vision Centric Remote Sensing Benchmark. arXiv'2025. [[Paper](https://www.alphaxiv.org/abs/2503.15816)]
+- MONITRS: Multimodal Observations of Natural Incidents Through Remote Sensing. NeurIPS'2025. [[Paper](https://www.alphaxiv.org/abs/2507.16228) | [Code](https://github.com/ShreelekhaR/MONITRS)]
 - A Benchmark for Ultra-High-Resolution Remote Sensing MLLMs. arXiv'2025. [[Paper](https://www.alphaxiv.org/abs/2512.17319) | [Project](https://github.com/Yunkaidang/RSHR)]
 - Answering Complex Geographic Questions by Adaptive Reasoning with Visual Context and External Commonsense Knowledge. ACL'2025. [[Paper](https://aclanthology.org/2025.acl-long.1239/)]
 - CityLens: Evaluating Large Vision-Language Models for Urban Socioeconomic Sensing. ICLR'2026. [[Paper](https://www.alphaxiv.org/abs/2506.00530) | [Project](https://github.com/tsinghua-fib-lab/CityLens)]
@@ -109,6 +110,7 @@ Related model-specific evaluations are also listed under [vision-language models
 
 - WeatherQA: Can Multimodal Language Models Reason about Severe Weather?. arXiv'2024. [[Paper](https://www.alphaxiv.org/abs/2406.11217) | [Code](https://github.com/chengqianma/WeatherQA)]
 - ClimateIQA: A New Dataset and Benchmark to Advance Vision-Language Models in Meteorology Anomalies Analysis. KDD'2025. [[Paper](https://www.alphaxiv.org/abs/2406.09838) | [Code](https://github.com/AlexJJJChen/Climate-Zoo)]
+- AtmosSci-Bench: Evaluating the Recent Advance of Large Language Model for Atmospheric Science. NeurIPS'2025. [[Paper](https://www.alphaxiv.org/abs/2502.01159) | [Code](https://github.com/Relaxed-System-Lab/AtmosSci-Bench)]
 - K-MetBench: A Multi-Dimensional Benchmark for Fine-Grained Evaluation of Expert Reasoning, Locality, and Multimodality in Meteorology. ACL Findings'2026. [[Paper](https://www.alphaxiv.org/abs/2604.24645) | [Code](https://github.com/kmetbench/kmetbench-release) | [Project](https://kmetbench.github.io/)]
 
 ## Geographic Domain Generalization

@@ -31,6 +31,8 @@
 ## Temporal and Change Monitoring
 
 - DynamicEarthNet: Daily Multi-Spectral Satellite Dataset for Semantic Change Segmentation. CVPR'2022. [[Paper](https://www.alphaxiv.org/abs/2203.12560)]
+- MONITRS: Multimodal Observations of Natural Incidents Through Remote Sensing. NeurIPS'2025. [[Paper](https://www.alphaxiv.org/abs/2507.16228) | [Code](https://github.com/ShreelekhaR/MONITRS)]
+- RSCC: A Large-Scale Remote Sensing Change Caption Dataset for Disaster Events. NeurIPS'2025. [[Paper](https://www.alphaxiv.org/abs/2509.01907) | [Code](https://github.com/Bili-Sakura/RSCC)]
 
 ## Multiview Aerial Perception
 
@@ -39,6 +41,7 @@
 ## Synthetic-to-Real Aerial Understanding
 
 - SkyScenes: A Synthetic Dataset for Aerial Scene Understanding. ECCV'2024. [[Paper](https://www.alphaxiv.org/abs/2312.06719)]
+- SynRS3D: A Synthetic Dataset for Global 3D Semantic Understanding from Monocular Remote Sensing Imagery. NeurIPS'2024. [[Paper](https://www.alphaxiv.org/abs/2406.18151) | [Code](https://github.com/JTRNEO/SynRS3D)]
 
 ## Embodied Aerial Navigation
 

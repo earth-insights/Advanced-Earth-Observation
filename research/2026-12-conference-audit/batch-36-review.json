@@ -147,5 +147,72 @@
     "oldTrackedGuideDiffs": 0,
     "citationGraphOldRecordsPreserved": true,
     "browserQa": "pending deployed bilingual body and image verification"
+  },
+  "publicationVerification": {
+    "checkedAt": "2026-12-07T02:53:58.631633+00:00",
+    "sha": "feec2e5aa4b693d6f77fd037b39cd2946d14c00d",
+    "papers": 798,
+    "alphaXivGuides": 733,
+    "newGuidesVerified": 4,
+    "publicCatalogMatchesLocal": true,
+    "responseCacheFiles": 0,
+    "exactShaVerified": true,
+    "pagesRun": 47738550346,
+    "pagesConclusion": "success"
+  },
+  "browserQa": {
+    "checkedAt": "2026-12-07T02:55:43.421021+00:00",
+    "languagesVerified": [
+      "en",
+      "zh"
+    ],
+    "width": 1280,
+    "scrollWidth": 1265,
+    "allGuideImagesLoaded": true,
+    "images": {
+      "arxiv-2311.04245": [
+        764,
+        2744,
+        2707
+      ],
+      "arxiv-2306.17624": [
+        3421,
+        3362,
+        3380
+      ],
+      "arxiv-2405.13063": [
+        3187,
+        3230
+      ],
+      "arxiv-2608.06150": [
+        1646,
+        3472,
+        1644
+      ]
+    },
+    "layoutInspected": true
+  },
+  "temporaryResponseCleanup": {
+    "checkedAt": "2026-12-07T02:55:43.436879+00:00",
+    "files": 3,
+    "bytes": 73592,
+    "deletedExactFiles": [
+      {
+        "path": "C:\\Users\\liky1\\Documents\\Codex\\2026-12-06\\new-chat\\work\\conference-expansion-staging\\references36.log",
+        "bytes": 24291,
+        "sha256": "141cd5a7faa8ff19c7285fd94436d8ff26345e7443f6b4e5684ce44a7c569dee"
+      },
+      {
+        "path": "C:\\Users\\liky1\\Documents\\Codex\\2026-12-06\\new-chat\\work\\conference-expansion-staging\\enrich36.log",
+        "bytes": 36147,
+        "sha256": "715610e8f1eef4f8df0637c505b79e726d69a28cd2985a7e7d2179df0ed75194"
+      },
+      {
+        "path": "C:\\Users\\liky1\\Documents\\Codex\\2026-12-06\\new-chat\\work\\conference-expansion-staging\\aurora-repair36.log",
+        "bytes": 13154,
+        "sha256": "1b9bcf9b3c34ac59b3b2d46e8562b78607c87aab07cacd35ebecaa637b1a454b"
+      }
+    ],
+    "retained": "Compact source checks, reference records and production guide assets. No PDFs downloaded."
   }
 }

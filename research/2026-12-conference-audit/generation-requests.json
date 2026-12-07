@@ -245,12 +245,72 @@
       "url": "https://www.alphaxiv.org/abs/2306.08754v4",
       "candidate": "candidate-cb30a691c7fbaef4",
       "preparedAt": "2026-12-07T02:52:17+00:00",
-      "state": "generating",
+      "state": "complete",
       "method": "Signed-in normal Generate overview UI",
       "nextAction": "Verify matching page and UI receipt; never repeat submission while running.",
       "downloadedPdf": false,
       "requestedAt": "2026-12-07T02:52:48+00:00",
-      "observation": "Original ClimSim v4 matching title and abstract verified. Normal Generate overview UI accepted request and showed 14% and five-minute notice. No PDF downloaded."
+      "observation": "Complete title/identifier-verified EN/ZH source bodies retrieved and hashed; no PDF downloaded.",
+      "bilingualSha256": {
+        "en": "f049dc954428118a8c48ae30a074c546d39042c6ea235a4b19182224db554d39",
+        "zh": "4f7f4f1416c6f6429017c9df90d67c67bb27d37c2ba82122db0f6822eb3ac9a8"
+      }
+    },
+    "2502.01159": {
+      "url": "https://www.alphaxiv.org/abs/2502.01159",
+      "candidate": "candidate-c9f1f6e36ff6f13b",
+      "preparedAt": "2026-12-07T02:55:41+00:00",
+      "state": "complete",
+      "method": "Signed-in normal Generate overview UI",
+      "nextAction": "Verify matching page and UI receipt; never repeat submission while running.",
+      "downloadedPdf": false,
+      "requestedAt": "2026-12-07T02:56:14+00:00",
+      "observation": "Complete title/identifier-verified EN/ZH source bodies retrieved and hashed; no PDF downloaded.",
+      "bilingualSha256": {
+        "en": "d2f924567a0ef7695908d627f92f2ba5cebfa5bc8d7a900ec70251c1641f4902",
+        "zh": "3488cd0c25e6b208a17b211e2617cf75e9175d2fb94d7968f376269642e11ac0"
+      }
+    },
+    "2505.21962": {
+      "url": "https://www.alphaxiv.org/abs/2505.21962",
+      "candidate": "candidate-e397102eccd8e8e0",
+      "preparedAt": "2026-12-07T02:58:10+00:00",
+      "state": "complete",
+      "method": "Signed-in normal Generate overview UI",
+      "nextAction": "Verify matching page and UI receipt; never repeat submission while running.",
+      "downloadedPdf": false,
+      "requestedAt": "2026-12-07T02:58:44+00:00",
+      "observation": "Complete title/identifier-verified EN/ZH source bodies retrieved and hashed; no PDF downloaded.",
+      "bilingualSha256": {
+        "en": "ac1968695998cb32ca3f00ff645ee7cd2c138d4086323230f6c1ae0fd22f4da8",
+        "zh": "9ec39e4f094b15ddae605922234f9195b4147b5519c79120523380ebb96138d4"
+      }
+    },
+    "2507.16228": {
+      "url": "https://www.alphaxiv.org/abs/2507.16228",
+      "candidate": "candidate-a472f104400ee6f0",
+      "preparedAt": "2026-12-07T03:00:27+00:00",
+      "state": "complete",
+      "method": "Signed-in normal Generate overview UI",
+      "nextAction": "Verify matching page and UI receipt; never repeat submission while running.",
+      "downloadedPdf": false,
+      "requestedAt": "2026-12-07T03:01:10+00:00",
+      "observation": "Complete title/identifier-verified EN/ZH source bodies retrieved and hashed; no PDF downloaded.",
+      "bilingualSha256": {
+        "en": "8b276b0904a6cedc5cf14a2fe019677ba067dce119f664f80d52f5bf7598b974",
+        "zh": "9a443f6c1e58a1d3803b2b56ddcd0893b5a46bf21bc7b6935ac58b2b3c951259"
+      }
+    },
+    "2311.03721": {
+      "url": "https://www.alphaxiv.org/abs/2311.03721",
+      "candidate": "candidate-30ae1620dd0c32f8",
+      "preparedAt": "2026-12-07T03:05:20+00:00",
+      "state": "generating",
+      "method": "Signed-in normal Generate overview UI",
+      "nextAction": "Verify matching page and UI receipt; never repeat submission while running.",
+      "downloadedPdf": false,
+      "requestedAt": "2026-12-07T03:05:50+00:00",
+      "observation": "Matching ClimateSet title and nine-author identity verified; normal Generate overview UI accepted queued progress. No PDF downloaded."
     }
   },
   "spacingAudit": {
@@ -266,5 +326,5 @@
     "requiredSeconds": 95,
     "finding": "First interval was shorter than the established 95-second preference. No rate-limit notice appeared. Use persisted UTC gate before each further request."
   },
-  "nextAllowedSubmissionUtc": "2026-12-07T02:53:52+00:00"
+  "nextAllowedSubmissionUtc": "2026-12-07T03:06:55+00:00"
 }

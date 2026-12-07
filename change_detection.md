@@ -57,6 +57,7 @@
 - ChangeChat: An Interactive Model for Remote Sensing Change Analysis via Multimodal Instruction Tuning. arXiv'2024. [[Paper](https://www.alphaxiv.org/abs/2409.08582) | [Project](https://github.com/hanlinwu/ChangeChat)]
 - CDChat: A Large Multimodal Model for Remote Sensing Change Description. arXiv'2024. [[Paper](https://www.alphaxiv.org/abs/2409.16261)]
 - CCExpert: Advancing MLLM Capability in Remote Sensing Change Captioning with Difference-Aware Integration and a Foundational Dataset. arXiv'2024. [[Paper](https://www.alphaxiv.org/abs/2411.11360) | [Project](https://github.com/Meize0729/CCExpert)]
+- RSCC: A Large-Scale Remote Sensing Change Caption Dataset for Disaster Events. NeurIPS'2025. [[Paper](https://www.alphaxiv.org/abs/2509.01907) | [Code](https://github.com/Bili-Sakura/RSCC)]
 - BTCChat: Advancing Remote Sensing Bi-temporal Change Captioning with Multimodal Large Language Model. arXiv'2025. [[Paper](https://www.alphaxiv.org/abs/2509.05895) | [Project](https://github.com/IntelliSensing/BTCChat)]
 - Referring Change Detection in Remote Sensing Imagery. arXiv'2025. [[Paper](https://www.alphaxiv.org/abs/2512.11719) | [Project](https://yilmazkorkmaz1.github.io/RCD/)]
 - From Coordinates to Candidate Regions: Temporal Change Localization via Region Selection in Remote Sensing Multimodal LLMs. EMNLP Findings'2026. [[Paper](https://www.alphaxiv.org/abs/2609.08391) | [Code](https://github.com/juwan-kr/RS-RegionSelect)]

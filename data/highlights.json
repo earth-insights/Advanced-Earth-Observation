@@ -1,63 +1,65 @@
 {
   "updatedAt": "2026-12-07",
-  "batch": "citation-backfill-spherical-urban-and-earth-system-models",
+  "batch": "neurips-benchmarks-physical-reasoning-and-temporal-geospatial-data",
   "addedPaperIds": [
-    "arxiv-2403.00813",
-    "arxiv-2403.19584",
-    "arxiv-2406.09838",
-    "arxiv-2406.11217",
     "arxiv-2311.04245",
     "arxiv-2306.17624",
     "arxiv-2405.13063",
-    "arxiv-2608.06150"
+    "arxiv-2608.06150",
+    "arxiv-2306.08754",
+    "arxiv-2502.01159",
+    "arxiv-2509.01907",
+    "arxiv-2505.21962",
+    "arxiv-2507.16228",
+    "arxiv-2406.18151"
   ],
   "papers": [
     {
-      "id": "arxiv-2608.06150",
-      "label": "Reuse temporal evidence across queries",
+      "id": "arxiv-2306.08754",
+      "label": "Learn unresolved climate physics",
       "reason": {
-        "en": "CogVis separates shared change perception from query-specific calibration and region checks.",
-        "zh": "CogVis 将共享变化感知与查询专属校准、区域检查分离。"
+        "en": "ClimSim supplies paired multiscale simulation data for hybrid physics-ML emulation.",
+        "zh": "ClimSim 提供多尺度模拟配对数据，支持物理与 ML 混合仿真。"
       }
     },
     {
-      "id": "arxiv-2405.13063",
-      "label": "Adapt one model across Earth systems",
+      "id": "arxiv-2505.21962",
+      "label": "Seek evidence in aerial video",
       "reason": {
-        "en": "Aurora transfers pretraining to weather, air quality, waves and cyclone tracking.",
-        "zh": "Aurora 将预训练迁移到天气、空气质量、海浪与气旋追踪。"
+        "en": "A2Seek couples structured reasoning and reinforcement learning with region seeking.",
+        "zh": "A2Seek 将结构化推理、强化学习与空中视频区域检索相结合。"
       }
     },
     {
-      "id": "arxiv-2306.17624",
-      "label": "Encode locations on the sphere",
+      "id": "arxiv-2406.18151",
+      "label": "Transfer synthetic scenes to real regions",
       "reason": {
-        "en": "Sphere2Vec studies location representations that preserve spherical geographic structure.",
-        "zh": "Sphere2Vec 研究保留球面地理结构的位置表征。"
+        "en": "SynRS3D supports joint height and semantic understanding through synthetic-to-real adaptation.",
+        "zh": "SynRS3D 通过合成到真实迁移，支持高度与语义联合理解。"
       }
     },
     {
-      "id": "arxiv-2311.04245",
-      "label": "Pretrain reusable urban dynamics",
+      "id": "arxiv-2502.01159",
+      "label": "Test physical reasoning in the atmosphere",
       "reason": {
-        "en": "GPT-ST learns spatial hierarchies and temporal patterns for downstream forecasting.",
-        "zh": "GPT-ST 学习空间层级与时间模式，支持下游预测。"
+        "en": "AtmosSci-Bench probes symbolic robustness and open-ended atmospheric-science reasoning.",
+        "zh": "AtmosSci-Bench 检验符号鲁棒性与开放式大气科学推理。"
       }
     },
     {
-      "id": "arxiv-2403.19584",
-      "label": "Retrieve evidence before locating",
+      "id": "arxiv-2509.01907",
+      "label": "Describe disaster-driven changes",
       "reason": {
-        "en": "Img2Loc grounds multimodal location generation in retrieved geographic anchors.",
-        "zh": "Img2Loc 用检索得到的地理锚点支撑多模态位置生成。"
+        "en": "RSCC grounds detailed disaster descriptions in paired before-and-after satellite observations.",
+        "zh": "RSCC 以灾前灾后卫星影像对支撑细粒度灾害变化描述。"
       }
     },
     {
-      "id": "arxiv-2406.11217",
-      "label": "Read severe-weather ingredients",
+      "id": "arxiv-2507.16228",
+      "label": "Track disasters across observations",
       "reason": {
-        "en": "WeatherQA tests reasoning across multiple charts and expert weather concerns.",
-        "zh": "WeatherQA 检验跨多张图表与专家气象关注事项的推理。"
+        "en": "MONITRS connects satellite sequences, locations, news and event-centered questions.",
+        "zh": "MONITRS 连接卫星影像序列、位置、新闻和事件相关问答。"
       }
     }
   ]

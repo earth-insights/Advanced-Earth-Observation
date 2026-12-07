@@ -8,6 +8,7 @@
 ## Vision-Language Video Understanding
 
 - UrbanVideo-Bench: Benchmarking Vision-Language Models on Embodied Intelligence with Video Data in Urban Spaces. ACL'2025. [[Paper](https://www.alphaxiv.org/abs/2503.06157)]
+- A2Seek: Towards Reasoning-Centric Benchmark for Aerial Anomaly Understanding. NeurIPS'2025. [[Paper](https://www.alphaxiv.org/abs/2505.21962) | [Project](https://2-mo.github.io/A2Seek/)]
 - SkyVLaM: Multimodal Large Language Model for UAV Video Understanding in Remote Sensing. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2607.17386)]
 - RSVideo: Are Your Vision-Language Models Ready for Remote Sensing Videos? arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2608.02039) | [Project](https://github.com/HongjieZhou0329/RSVideo)]
 - ReVA: A Scene-Centric Dataset Beyond Repetition for Remote Sensing Video Question Answering. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2609.35507)]

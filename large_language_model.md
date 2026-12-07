@@ -61,6 +61,7 @@
 ## Grounded Reasoning and Reinforcement Learning
 
 - TinyRS-R1: Compact Multimodal Language Model for Remote Sensing. arXiv'2025. [[Paper](https://www.alphaxiv.org/abs/2505.12099) | [Project](https://github.com/aybora/TinyRS)]
+- A2Seek: Towards Reasoning-Centric Benchmark for Aerial Anomaly Understanding. NeurIPS'2025. [[Paper](https://www.alphaxiv.org/abs/2505.21962) | [Project](https://2-mo.github.io/A2Seek/)]
 - Recognition through Reasoning: Reinforcing Image Geo-localization with Large Vision-Language Models. NeurIPS'2025. [[Paper](https://www.alphaxiv.org/abs/2506.14674)]
 - Towards Faithful Reasoning in Remote Sensing: A Perceptually-Grounded GeoSpatial Chain-of-Thought for Vision-Language Models. arXiv'2025. [[Paper](https://www.alphaxiv.org/abs/2509.22221)]
 - Unlocking Zero-Shot Geospatial Reasoning via Indirect Rewards. arXiv'2025. [[Paper](https://www.alphaxiv.org/abs/2510.00072)]

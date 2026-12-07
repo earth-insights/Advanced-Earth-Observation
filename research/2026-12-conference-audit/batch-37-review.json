@@ -1,0 +1,230 @@
+{
+  "checkedAt": "2026-12-07T03:04:57+00:00",
+  "papers": [
+    {
+      "candidate": "candidate-cb30a691c7fbaef4",
+      "paperId": "arxiv-2306.08754",
+      "checkedAt": "2026-12-07T03:04:57+00:00",
+      "decision": "include",
+      "reason": "Makes hybrid physics-ML climate parameterization accessible through paired multiscale simulations and deterministic/stochastic emulation baselines; original NeurIPS 2023 v4 explicitly separated from the later ClimSim-Online extension.",
+      "sources": [
+        "https://proceedings.neurips.cc/paper_files/paper/2023/hash/45fbcc01349292f5e059a0b8b02c8c3f-Abstract-Datasets_and_Benchmarks.html",
+        "https://arxiv.org/abs/2306.08754v4"
+      ],
+      "basis": "Official NeurIPS Datasets and Benchmarks identity, ordered author correspondence and dates; verified arXiv identity and non-withdrawal; substantive method or evaluation contribution; full alphaXiv EN/ZH bodies. Parsed bibliography coverage is separately reported, not presumed complete.",
+      "memberships": [
+        {
+          "file": "earth_systems.md",
+          "section": "Climate Science Data and Evaluation"
+        }
+      ]
+    },
+    {
+      "candidate": "candidate-c9f1f6e36ff6f13b",
+      "paperId": "arxiv-2502.01159",
+      "checkedAt": "2026-12-07T03:04:57+00:00",
+      "decision": "include",
+      "reason": "Tests atmospheric-science reasoning with symbolic perturbations, multiple-choice and open-ended physical problems and unit-aware/symbolic evaluation, exposing differences between reasoning and domain-specific language models.",
+      "sources": [
+        "https://proceedings.neurips.cc/paper_files/paper/2025/hash/d56d4d7442b88f035a02ebda68283f7f-Abstract-Datasets_and_Benchmarks_Track.html",
+        "https://arxiv.org/abs/2502.01159"
+      ],
+      "basis": "Official NeurIPS Datasets and Benchmarks identity, ordered author correspondence and dates; verified arXiv identity and non-withdrawal; substantive method or evaluation contribution; full alphaXiv EN/ZH bodies. Parsed bibliography coverage is separately reported, not presumed complete.",
+      "memberships": [
+        {
+          "file": "benchmarks.md",
+          "section": "Expert Meteorological Reasoning"
+        },
+        {
+          "file": "earth_systems.md",
+          "section": "Climate Science Data and Evaluation"
+        }
+      ]
+    },
+    {
+      "candidate": "candidate-1804f192e798d94d",
+      "paperId": "arxiv-2509.01907",
+      "checkedAt": "2026-12-07T03:04:57+00:00",
+      "decision": "include",
+      "reason": "Provides real pre/post-disaster image pairs with detailed change captions and a disaster-aware vision-language baseline, extending temporal understanding beyond single-image descriptions and binary masks.",
+      "sources": [
+        "https://proceedings.neurips.cc/paper_files/paper/2025/hash/62867024377cac4233195949b9db0ebd-Abstract-Datasets_and_Benchmarks_Track.html",
+        "https://arxiv.org/abs/2509.01907"
+      ],
+      "basis": "Official NeurIPS Datasets and Benchmarks identity, ordered author correspondence and dates; verified arXiv identity and non-withdrawal; substantive method or evaluation contribution; full alphaXiv EN/ZH bodies. Parsed bibliography coverage is separately reported, not presumed complete.",
+      "memberships": [
+        {
+          "file": "large_dataset.md",
+          "section": "Temporal and Change Monitoring"
+        },
+        {
+          "file": "change_detection.md",
+          "section": "Language-Guided Change Understanding"
+        }
+      ]
+    },
+    {
+      "candidate": "candidate-e397102eccd8e8e0",
+      "paperId": "arxiv-2505.21962",
+      "checkedAt": "2026-12-07T03:04:57+00:00",
+      "decision": "include",
+      "reason": "Combines a reasoning-annotated aerial anomaly benchmark with graph-of-thought SFT, aerial group-relative policy optimization and active region seeking, evaluating both anomaly recognition and grounding.",
+      "sources": [
+        "https://proceedings.neurips.cc/paper_files/paper/2025/hash/de02de513503962e1d21035ab50ce661-Abstract-Datasets_and_Benchmarks_Track.html",
+        "https://arxiv.org/abs/2505.21962"
+      ],
+      "basis": "Official NeurIPS Datasets and Benchmarks identity, ordered author correspondence and dates; verified arXiv identity and non-withdrawal; substantive method or evaluation contribution; full alphaXiv EN/ZH bodies. Parsed bibliography coverage is separately reported, not presumed complete.",
+      "memberships": [
+        {
+          "file": "video_perception.md",
+          "section": "Vision-Language Video Understanding"
+        },
+        {
+          "file": "large_language_model.md",
+          "section": "Grounded Reasoning and Reinforcement Learning"
+        }
+      ]
+    },
+    {
+      "candidate": "candidate-a472f104400ee6f0",
+      "paperId": "arxiv-2507.16228",
+      "checkedAt": "2026-12-07T03:04:57+00:00",
+      "decision": "include",
+      "reason": "Aligns disaster-event satellite time series, geotagged locations, news and QA to evaluate multimodal event classification, temporal grounding and location grounding; reduced-data fine-tuning protocol retained in the source guide.",
+      "sources": [
+        "https://proceedings.neurips.cc/paper_files/paper/2025/hash/bd96a50dfd2314e48787581840a07a1a-Abstract-Datasets_and_Benchmarks_Track.html",
+        "https://arxiv.org/abs/2507.16228"
+      ],
+      "basis": "Official NeurIPS Datasets and Benchmarks identity, ordered author correspondence and dates; verified arXiv identity and non-withdrawal; substantive method or evaluation contribution; full alphaXiv EN/ZH bodies. Parsed bibliography coverage is separately reported, not presumed complete.",
+      "memberships": [
+        {
+          "file": "large_dataset.md",
+          "section": "Temporal and Change Monitoring"
+        },
+        {
+          "file": "benchmarks.md",
+          "section": "Vision-Language Understanding and Reasoning"
+        }
+      ]
+    },
+    {
+      "candidate": "candidate-94ce41476ad778db",
+      "paperId": "arxiv-2406.18151",
+      "checkedAt": "2026-12-07T03:04:57+00:00",
+      "decision": "include",
+      "reason": "Uses procedural synthetic remote-sensing data and multi-task unsupervised domain adaptation with a pretrained DINOv2 encoder to transfer land-cover and height understanding across real regions, rather than only adding a conventional single-task dataset.",
+      "sources": [
+        "https://proceedings.neurips.cc/paper_files/paper/2024/hash/d4f3da38b491b44d40a0d5a5b37134ba-Abstract-Datasets_and_Benchmarks_Track.html",
+        "https://arxiv.org/abs/2406.18151"
+      ],
+      "basis": "Official NeurIPS Datasets and Benchmarks identity, ordered author correspondence and dates; verified arXiv identity and non-withdrawal; substantive method or evaluation contribution; full alphaXiv EN/ZH bodies. Parsed bibliography coverage is separately reported, not presumed complete.",
+      "memberships": [
+        {
+          "file": "large_dataset.md",
+          "section": "Synthetic-to-Real Aerial Understanding"
+        },
+        {
+          "file": "3D.md",
+          "section": "Synthetic-to-Real 3D Understanding"
+        }
+      ]
+    }
+  ],
+  "addedPaperIds": [
+    "arxiv-2306.08754",
+    "arxiv-2502.01159",
+    "arxiv-2509.01907",
+    "arxiv-2505.21962",
+    "arxiv-2507.16228",
+    "arxiv-2406.18151"
+  ],
+  "metadataUpgradedIds": [],
+  "deduplication": {
+    "candidate-cb30a691c7fbaef4": {
+      "paperId": "arxiv-2306.08754",
+      "normalizedTitles": [
+        "climsimalargemultiscaledatasetforhybridphysicsmlclimateemulation"
+      ],
+      "doi": "10.52202/075280-0968",
+      "existingMatches": []
+    },
+    "candidate-c9f1f6e36ff6f13b": {
+      "paperId": "arxiv-2502.01159",
+      "normalizedTitles": [
+        "atmosscibenchevaluatingtherecentadvanceoflargelanguagemodelforatmosphericscience"
+      ],
+      "doi": "10.52202/085713-4850",
+      "existingMatches": []
+    },
+    "candidate-1804f192e798d94d": {
+      "paperId": "arxiv-2509.01907",
+      "normalizedTitles": [
+        "rsccalargescaleremotesensingchangecaptiondatasetfordisasterevents"
+      ],
+      "doi": "10.52202/085713-2290",
+      "existingMatches": []
+    },
+    "candidate-e397102eccd8e8e0": {
+      "paperId": "arxiv-2505.21962",
+      "normalizedTitles": [
+        "a2seektowardsreasoningcentricbenchmarkforaerialanomalyunderstanding"
+      ],
+      "doi": "10.52202/085713-5057",
+      "existingMatches": []
+    },
+    "candidate-a472f104400ee6f0": {
+      "paperId": "arxiv-2507.16228",
+      "normalizedTitles": [
+        "monitrsmultimodalobservationsofnaturalincidentsthroughremotesensing"
+      ],
+      "doi": "10.52202/085713-4355",
+      "existingMatches": []
+    },
+    "candidate-94ce41476ad778db": {
+      "paperId": "arxiv-2406.18151",
+      "normalizedTitles": [
+        "synrs3dasyntheticdatasetforglobal3dsemanticunderstandingfrommonocularremotesensingimagery"
+      ],
+      "doi": "10.52202/079017-3727",
+      "existingMatches": []
+    }
+  },
+  "preservedExistingGuides": 798,
+  "cacheCleanup": {
+    "files": 12,
+    "bytes": 116806
+  },
+  "downloadedPdfs": 0,
+  "bibliographyAudit": "thirty-seventh-primary-reference-review.json",
+  "validation": {
+    "checkedAt": "2026-12-07T03:05:50+00:00",
+    "unitTests": {
+      "passed": 54,
+      "failed": 0
+    },
+    "strictBuild": {
+      "papers": 804,
+      "memberships": 909,
+      "topics": 21,
+      "warnings": 0
+    },
+    "preservedCatalogRecords": 798,
+    "oldMetadataExact": true,
+    "oldTrackedGuideDiffs": 0,
+    "citationGraphOldRecordsPreserved": true,
+    "browserQa": "pending deployed bilingual body and image verification"
+  },
+  "deduplicatedExistingCandidates": [
+    {
+      "candidate": "candidate-6ca8c3a8601ce1b3",
+      "existingPaperId": "paper-6ac69090b0e41d",
+      "arxiv": "2410.22362",
+      "reason": "Official MMM-RS acronym-prefixed title maps to existing exact arXiv ID and ten-author identity."
+    },
+    {
+      "candidate": "candidate-da9aa175c31abcac",
+      "existingPaperId": "arxiv-2311.04245",
+      "reason": "Primary reference title included venue suffix; original raw evidence retained."
+    }
+  ]
+}
