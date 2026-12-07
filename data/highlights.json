@@ -1,52 +1,56 @@
 {
   "updatedAt": "2026-12-07",
-  "batch": "conference-backfill-aerial-urban-and-geoscience-reasoning",
+  "batch": "conference-backfill-geographic-reasoning-and-multisensor-representations",
   "addedPaperIds": [
-    "paper-529e49afeeef9f",
-    "paper-8af7f20c1082ba",
     "paper-67ffcc5f383813",
     "paper-05551e3ea89d24",
-    "paper-4a029d73a66c18"
+    "paper-4a029d73a66c18",
+    "arxiv-2306.05064",
+    "arxiv-2406.13948",
+    "arxiv-2407.11014",
+    "arxiv-2406.19065",
+    "arxiv-2507.11625",
+    "arxiv-2401.00434"
   ],
   "papers": [
     {
-      "id": "paper-67ffcc5f383813",
-      "label": "Execute the spatial evidence",
+      "id": "arxiv-2406.13948",
+      "label": "Learn the spatial structure of cities",
       "reason": {
-        "en": "Typed frames and geometric diagnostics make aerial VQA answers inspectable.",
-        "zh": "以 typed frames 与几何诊断检查航拍 VQA 回答。"
+        "en": "City-scale instruction data and self-weighted fine-tuning improve urban spatial cognition.",
+        "zh": "以城市尺度 instruction 数据与 self-weighted fine-tuning 改善城市空间认知。"
       }
     },
     {
-      "id": "paper-05551e3ea89d24",
-      "label": "Separate city memory from geometry",
+      "id": "arxiv-2507.11625",
+      "label": "Read maps beyond familiar place names",
       "reason": {
-        "en": "Independent knowledge and raw-coordinate reasoning modules locate different failures.",
-        "zh": "分离城市记忆与原始坐标推理，定位不同类型的失败。"
+        "en": "MapIQ compares multimodal models and humans across three map types and changing visual designs.",
+        "zh": "MapIQ 在三类地图及不同视觉设计中比较多模态模型与人类表现。"
+      }
+    },
+    {
+      "id": "arxiv-2306.05064",
+      "label": "Adapt a language model to geoscience",
+      "reason": {
+        "en": "K2 combines domain pretraining, instruction data and a geoscience evaluation suite.",
+        "zh": "K2 结合领域预训练、instruction 数据与地学评估集。"
+      }
+    },
+    {
+      "id": "paper-67ffcc5f383813",
+      "label": "Execute and inspect aerial spatial answers",
+      "reason": {
+        "en": "Typed programs separate spatial evidence, coordinate frames and answer revision.",
+        "zh": "以 typed program 分开检查空间证据、坐标系与答案修订。"
       }
     },
     {
       "id": "paper-4a029d73a66c18",
-      "label": "Train geoscience reasoning with partial factual credit",
+      "label": "Train verifiable geoscience reasoning",
       "reason": {
-        "en": "Visual-to-text conversion and factual reward extend verifiable domain RL.",
-        "zh": "通过视觉转文本与 factual reward 扩展可验证 domain RL。"
-      }
-    },
-    {
-      "id": "paper-8af7f20c1082ba",
-      "label": "Let language route spatial scale",
-      "reason": {
-        "en": "Semantic kernel routing and controlled decoder residuals refine referring masks.",
-        "zh": "通过 semantic kernel routing 与受控 decoder residual 细化 referring masks。"
-      }
-    },
-    {
-      "id": "paper-529e49afeeef9f",
-      "label": "Assign learning credit to grounded evidence",
-      "reason": {
-        "en": "Evidence-aware span masking separates faithful visual support from final-answer success.",
-        "zh": "以 evidence-aware span masking 区分可信视觉支持与最终答案是否正确。"
+        "en": "A factual reward and multimodal-to-text pipeline support reinforcement learning for geoscience.",
+        "zh": "以 factual reward 和多模态转文本流程支持地学强化学习。"
       }
     }
   ]

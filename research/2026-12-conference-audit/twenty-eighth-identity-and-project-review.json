@@ -1,0 +1,779 @@
+{
+  "papers": {
+    "candidate-561c26c5d5c79dbd": {
+      "title": "K2: A Foundation Language Model for Geoscience Knowledge Understanding and Utilization",
+      "venue": "WSDM",
+      "year": 2024,
+      "officialUrl": "https://doi.org/10.1145/3616855.3635772",
+      "officialTitle": "K2: A Foundation Language Model for Geoscience Knowledge Understanding and Utilization",
+      "officialAuthors": [
+        "Cheng Deng",
+        "Tianhang Zhang",
+        "Zhongmou He",
+        "Qiyuan Chen",
+        "Yuanyuan Shi",
+        "Yi Xu",
+        "Luoyi Fu",
+        "Weinan Zhang",
+        "Xinbing Wang",
+        "Chenghu Zhou",
+        "Zhouhan Lin",
+        "Junxian He"
+      ],
+      "officialDoi": "10.1145/3616855.3635772",
+      "officialPublished": "2024-03-04",
+      "track": "Main conference",
+      "officialPages": "161-170",
+      "arxivLandingCheck": {
+        "checkedAt": "2026-12-07T00:40:47+00:00",
+        "url": "https://arxiv.org/abs/2306.05064",
+        "title": "K2: A Foundation Language Model for Geoscience Knowledge Understanding and Utilization",
+        "authors": [
+          "Cheng Deng",
+          "Tianhang Zhang",
+          "Zhongmou He",
+          "Yi Xu",
+          "Qiyuan Chen",
+          "Yuanyuan Shi",
+          "Luoyi Fu",
+          "Weinan Zhang",
+          "Xinbing Wang",
+          "Chenghu Zhou",
+          "Zhouhan Lin",
+          "Junxian He"
+        ],
+        "withdrawn": false,
+        "sha256": "9b9cfe2af35caa90977b7b266453cb0533911142bce78f07c3a1155d0cb6c7ff",
+        "htmlLinks": [
+          "https://arxiv.org/html/2306.05064v2",
+          "https://arxiv.org/html/2306.05064v2"
+        ]
+      },
+      "projectLinkChecks": [
+        {
+          "url": "https://github.com/davendw49/k2",
+          "status": 200,
+          "checkedAt": "2026-12-07T00:43:42+00:00",
+          "source": "Verified arXiv abstract or observed alphaXiv paper page"
+        }
+      ],
+      "authorIdentityReview": {
+        "decision": "verified-publisher-registration",
+        "arxivAuthors": [
+          "Cheng Deng",
+          "Tianhang Zhang",
+          "Zhongmou He",
+          "Yi Xu",
+          "Qiyuan Chen",
+          "Yuanyuan Shi",
+          "Luoyi Fu",
+          "Weinan Zhang",
+          "Xinbing Wang",
+          "Chenghu Zhou",
+          "Zhouhan Lin",
+          "Junxian He"
+        ],
+        "conferenceAuthors": [
+          "Cheng Deng",
+          "Tianhang Zhang",
+          "Zhongmou He",
+          "Qiyuan Chen",
+          "Yuanyuan Shi",
+          "Yi Xu",
+          "Luoyi Fu",
+          "Weinan Zhang",
+          "Xinbing Wang",
+          "Chenghu Zhou",
+          "Zhouhan Lin",
+          "Junxian He"
+        ],
+        "evidence": "Publisher-registered Crossref DOI exact title and same author set; source-specific ordered bibliography retained. ACM direct page security check remains inaccessible."
+      },
+      "crossrefIdentity": {
+        "doi": "10.1145/3616855.3635772",
+        "title": [
+          "K2: A Foundation Language Model for Geoscience Knowledge Understanding and Utilization"
+        ],
+        "authors": [
+          {
+            "ORCID": "https://orcid.org/0000-0002-3171-823X",
+            "authenticated-orcid": false,
+            "given": "Cheng",
+            "family": "Deng",
+            "sequence": "first",
+            "affiliation": [
+              {
+                "name": "Shanghai Jiao Tong University, Shanghai, China"
+              }
+            ],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "ORCID": "https://orcid.org/0009-0006-6234-4409",
+            "authenticated-orcid": false,
+            "given": "Tianhang",
+            "family": "Zhang",
+            "sequence": "additional",
+            "affiliation": [
+              {
+                "name": "Shanghai Jiao Tong University, Shanghai, China"
+              }
+            ],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "ORCID": "https://orcid.org/0000-0002-5863-5370",
+            "authenticated-orcid": false,
+            "given": "Zhongmou",
+            "family": "He",
+            "sequence": "additional",
+            "affiliation": [
+              {
+                "name": "Shanghai Jiao Tong University, Shanghai, China"
+              }
+            ],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "ORCID": "https://orcid.org/0009-0008-7349-4546",
+            "authenticated-orcid": false,
+            "given": "Qiyuan",
+            "family": "Chen",
+            "sequence": "additional",
+            "affiliation": [
+              {
+                "name": "Shanghai Jiao Tong University, Shanghai, China"
+              }
+            ],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "ORCID": "https://orcid.org/0009-0001-0791-015X",
+            "authenticated-orcid": false,
+            "given": "Yuanyuan",
+            "family": "Shi",
+            "sequence": "additional",
+            "affiliation": [
+              {
+                "name": "Shanghai Jiao Tong University, Shanghai, China"
+              }
+            ],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "ORCID": "https://orcid.org/0000-0002-5280-6132",
+            "authenticated-orcid": false,
+            "given": "Yi",
+            "family": "Xu",
+            "sequence": "additional",
+            "affiliation": [
+              {
+                "name": "Shanghai Jiao Tong University, Shanghai, China"
+              }
+            ],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "ORCID": "https://orcid.org/0000-0001-7796-9168",
+            "authenticated-orcid": false,
+            "given": "Luoyi",
+            "family": "Fu",
+            "sequence": "additional",
+            "affiliation": [
+              {
+                "name": "Shanghai Jiao Tong University, Shanghai, China"
+              }
+            ],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "ORCID": "https://orcid.org/0000-0002-0127-2425",
+            "authenticated-orcid": false,
+            "given": "Weinan",
+            "family": "Zhang",
+            "sequence": "additional",
+            "affiliation": [
+              {
+                "name": "Shanghai Jiao Tong University, Shanghai, China"
+              }
+            ],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "ORCID": "https://orcid.org/0000-0002-0357-8356",
+            "authenticated-orcid": false,
+            "given": "Xinbing",
+            "family": "Wang",
+            "sequence": "additional",
+            "affiliation": [
+              {
+                "name": "Shanghai Jiao Tong University, Shanghai, China"
+              }
+            ],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "ORCID": "https://orcid.org/0000-0003-3331-2302",
+            "authenticated-orcid": false,
+            "given": "Chenghu",
+            "family": "Zhou",
+            "sequence": "additional",
+            "affiliation": [
+              {
+                "name": "Shanghai Jiao Tong University &amp; Institute of Geographical Science an Natural Resources Research, Chinese Academy of Sciences, Shanghai, China"
+              }
+            ],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "ORCID": "https://orcid.org/0009-0009-7204-0689",
+            "authenticated-orcid": false,
+            "given": "Zhouhan",
+            "family": "Lin",
+            "sequence": "additional",
+            "affiliation": [
+              {
+                "name": "Shanghai Jiao Tong University, Shanghai, China"
+              }
+            ],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "ORCID": "https://orcid.org/0009-0007-9559-6941",
+            "authenticated-orcid": false,
+            "given": "Junxian",
+            "family": "He",
+            "sequence": "additional",
+            "affiliation": [
+              {
+                "name": "Shanghai Jiao Tong University, Shanghai, China"
+              }
+            ],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          }
+        ],
+        "event": {
+          "name": "WSDM '24: The 17th ACM International Conference on Web Search and Data Mining",
+          "location": "Merida Mexico",
+          "acronym": "WSDM '24",
+          "sponsor": [
+            "SIGMOD ACM Special Interest Group on Management of Data",
+            "SIGWEB ACM Special Interest Group on Hypertext, Hypermedia, and Web",
+            "SIGKDD ACM Special Interest Group on Knowledge Discovery in Data",
+            "SIGIR ACM Special Interest Group on Information Retrieval"
+          ]
+        },
+        "containerTitle": [
+          "Proceedings of the 17th ACM International Conference on Web Search and Data Mining"
+        ],
+        "published": {
+          "date-parts": [
+            [
+              2024,
+              3,
+              4
+            ]
+          ]
+        },
+        "pages": "161-170",
+        "checkedAt": "2026-12-07T00:40:48+00:00"
+      }
+    },
+    "candidate-46dbd8ca5afae0aa": {
+      "title": "CityGPT: Empowering Urban Spatial Cognition of Large Language Models",
+      "venue": "KDD",
+      "year": 2025,
+      "officialUrl": "https://doi.org/10.1145/3711896.3736878",
+      "officialTitle": "CityGPT: Empowering Urban Spatial Cognition of Large Language Models",
+      "officialAuthors": [
+        "Jie Feng",
+        "Tianhui Liu",
+        "Yuwei Du",
+        "Siqi Guo",
+        "Yuming Lin",
+        "Yong Li"
+      ],
+      "officialDoi": "10.1145/3711896.3736878",
+      "officialPublished": "2025-08-03",
+      "track": "Research Track",
+      "officialPages": "591-602",
+      "arxivLandingCheck": {
+        "checkedAt": "2026-12-07T00:40:52+00:00",
+        "url": "https://arxiv.org/abs/2406.13948",
+        "title": "CityGPT: Empowering Urban Spatial Cognition of Large Language Models",
+        "authors": [
+          "Jie Feng",
+          "Tianhui Liu",
+          "Yuwei Du",
+          "Siqi Guo",
+          "Yuming Lin",
+          "Yong Li"
+        ],
+        "withdrawn": false,
+        "sha256": "4b0a1233c75d0f2b9712e5b893154067e4cf2e1698e7a29b8d524d565e4050fb",
+        "htmlLinks": [
+          "https://arxiv.org/html/2406.13948v2",
+          "https://arxiv.org/html/2406.13948v2"
+        ]
+      },
+      "projectLinkChecks": [
+        {
+          "url": "https://github.com/tsinghua-fib-lab/CityGPT",
+          "status": 200,
+          "checkedAt": "2026-12-07T00:43:44+00:00",
+          "source": "Verified arXiv abstract or observed alphaXiv paper page"
+        }
+      ],
+      "authorIdentityReview": {
+        "decision": "verified-publisher-registration",
+        "arxivAuthors": [
+          "Jie Feng",
+          "Tianhui Liu",
+          "Yuwei Du",
+          "Siqi Guo",
+          "Yuming Lin",
+          "Yong Li"
+        ],
+        "conferenceAuthors": [
+          "Jie Feng",
+          "Tianhui Liu",
+          "Yuwei Du",
+          "Siqi Guo",
+          "Yuming Lin",
+          "Yong Li"
+        ],
+        "evidence": "Publisher-registered Crossref DOI exact title and same author set; source-specific ordered bibliography retained. ACM direct page security check remains inaccessible."
+      },
+      "crossrefIdentity": {
+        "doi": "10.1145/3711896.3736878",
+        "title": [
+          "CityGPT: Empowering Urban Spatial Cognition of Large Language Models"
+        ],
+        "authors": [
+          {
+            "ORCID": "https://orcid.org/0000-0003-3279-7117",
+            "authenticated-orcid": false,
+            "given": "Jie",
+            "family": "Feng",
+            "sequence": "first",
+            "affiliation": [
+              {
+                "name": "Department of Electronic Engineering, BNRist, Tsinghua University, Beijing, China"
+              }
+            ],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "ORCID": "https://orcid.org/0009-0005-9729-9700",
+            "authenticated-orcid": false,
+            "given": "Tianhui",
+            "family": "Liu",
+            "sequence": "additional",
+            "affiliation": [
+              {
+                "name": "School of Electronic and Information Engineering, Beijing Jiaotong University, Beijing, China"
+              }
+            ],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "ORCID": "https://orcid.org/0009-0009-7197-4367",
+            "authenticated-orcid": false,
+            "given": "Yuwei",
+            "family": "Du",
+            "sequence": "additional",
+            "affiliation": [
+              {
+                "name": "Department of Electronic Engineering, BNRist, Tsinghua University, Beijing, China"
+              }
+            ],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "ORCID": "https://orcid.org/0009-0009-0837-7498",
+            "authenticated-orcid": false,
+            "given": "Siqi",
+            "family": "Guo",
+            "sequence": "additional",
+            "affiliation": [
+              {
+                "name": "Department of Electronic Engineering, Tsinghua University, Beijing, China"
+              }
+            ],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "ORCID": "https://orcid.org/0000-0003-0442-7071",
+            "authenticated-orcid": false,
+            "given": "Yuming",
+            "family": "Lin",
+            "sequence": "additional",
+            "affiliation": [
+              {
+                "name": "Department of Urban Planning, Tsinghua University, Beijing, China"
+              }
+            ],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "ORCID": "https://orcid.org/0000-0001-5617-1659",
+            "authenticated-orcid": false,
+            "given": "Yong",
+            "family": "Li",
+            "sequence": "additional",
+            "affiliation": [
+              {
+                "name": "Department of Electronic Engineering, BNRist, Tsinghua University, Beijing, China"
+              }
+            ],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          }
+        ],
+        "event": {
+          "name": "KDD '25: The 31st ACM SIGKDD Conference on Knowledge Discovery and Data Mining",
+          "location": "Toronto ON Canada",
+          "acronym": "KDD '25",
+          "sponsor": [
+            "SIGKDD ACM Special Interest Group on Knowledge Discovery in Data",
+            "SIGMOD ACM Special Interest Group on Management of Data"
+          ]
+        },
+        "containerTitle": [
+          "Proceedings of the 31st ACM SIGKDD Conference on Knowledge Discovery and Data Mining V.2"
+        ],
+        "published": {
+          "date-parts": [
+            [
+              2025,
+              8,
+              3
+            ]
+          ]
+        },
+        "pages": "591-602",
+        "checkedAt": "2026-12-07T00:40:53+00:00"
+      }
+    },
+    "candidate-47aef2233398c8bb": {
+      "title": "Geode: A Zero-shot Geospatial Question-Answering Agent with Explicit Reasoning and Precise Spatio-Temporal Retrieval",
+      "venue": "arXiv",
+      "year": 2024,
+      "officialUrl": "https://arxiv.org/abs/2407.11014",
+      "officialTitle": "Geode: A Zero-shot Geospatial Question-Answering Agent with Explicit Reasoning and Precise Spatio-Temporal Retrieval",
+      "officialAuthors": [
+        "Devashish Vikas Gupta",
+        "Azeez Syed Ali Ishaqui",
+        "Divya Kiran Kadiyala"
+      ],
+      "officialDoi": "",
+      "officialPublished": "2024-06-26",
+      "track": "Preprint",
+      "arxivLandingCheck": {
+        "checkedAt": "2026-12-07T00:40:57+00:00",
+        "url": "https://arxiv.org/abs/2407.11014",
+        "title": "Geode: A Zero-shot Geospatial Question-Answering Agent with Explicit Reasoning and Precise Spatio-Temporal Retrieval",
+        "authors": [
+          "Devashish Vikas Gupta",
+          "Azeez Syed Ali Ishaqui",
+          "Divya Kiran Kadiyala"
+        ],
+        "withdrawn": false,
+        "sha256": "baf97a2a8b7b98f720ede37ed375a31c2162650c444b359a41094a95f0a503c5",
+        "htmlLinks": [
+          "https://arxiv.org/html/2407.11014v1",
+          "https://arxiv.org/html/2407.11014v1"
+        ]
+      },
+      "projectLinkChecks": []
+    },
+    "candidate-38a65c5376d2104f": {
+      "title": "STBench: Assessing the Ability of Large Language Models in Spatio-Temporal Analysis",
+      "venue": "arXiv",
+      "year": 2024,
+      "officialUrl": "https://arxiv.org/abs/2406.19065",
+      "officialTitle": "STBench: Assessing the Ability of Large Language Models in Spatio-Temporal Analysis",
+      "officialAuthors": [
+        "Wenbin Li",
+        "Di Yao",
+        "Ruibo Zhao",
+        "Wenjie Chen",
+        "Zijie Xu",
+        "Chengxue Luo",
+        "Chang Gong",
+        "Quanliang Jing",
+        "Haining Tan",
+        "Jingping Bi"
+      ],
+      "officialDoi": "",
+      "officialPublished": "2024-06-27",
+      "track": "Preprint",
+      "arxivLandingCheck": {
+        "checkedAt": "2026-12-07T00:41:01+00:00",
+        "url": "https://arxiv.org/abs/2406.19065",
+        "title": "STBench: Assessing the Ability of Large Language Models in Spatio-Temporal Analysis",
+        "authors": [
+          "Wenbin Li",
+          "Di Yao",
+          "Ruibo Zhao",
+          "Wenjie Chen",
+          "Zijie Xu",
+          "Chengxue Luo",
+          "Chang Gong",
+          "Quanliang Jing",
+          "Haining Tan",
+          "Jingping Bi"
+        ],
+        "withdrawn": false,
+        "sha256": "b21696362763a3a8b528249866e3dfb9156446d3079cb0dae90efa5d8e37f2c5",
+        "htmlLinks": [
+          "https://arxiv.org/html/2406.19065v1",
+          "https://arxiv.org/html/2406.19065v1"
+        ]
+      },
+      "projectLinkChecks": [
+        {
+          "url": "https://github.com/LwbXc/STBench",
+          "status": 200,
+          "checkedAt": "2026-12-07T00:43:47+00:00",
+          "source": "Verified arXiv abstract or observed alphaXiv paper page"
+        }
+      ]
+    },
+    "candidate-bdba0fead3ce6269": {
+      "title": "MapIQ: Evaluating Multimodal Large Language Models for Map Question Answering",
+      "venue": "COLM",
+      "year": 2025,
+      "officialUrl": "https://openreview.net/forum?id=VSwRuGtB5n",
+      "officialTitle": "MapIQ: Evaluating Multimodal Large Language Models for Map Question Answering",
+      "officialAuthors": [
+        "Varun Srivastava",
+        "Fan Lei",
+        "Srija Mukhopadhyay",
+        "Vivek Gupta",
+        "Ross Maciejewski"
+      ],
+      "officialDoi": "",
+      "officialPublished": "2025-07-08",
+      "track": "Main conference",
+      "officialVolume": "Second Conference on Language Modeling",
+      "arxivLandingCheck": {
+        "checkedAt": "2026-12-07T00:41:06+00:00",
+        "url": "https://arxiv.org/abs/2507.11625",
+        "title": "MapIQ: Evaluating Multimodal Large Language Models for Map Question Answering",
+        "authors": [
+          "Varun Srivastava",
+          "Fan Lei",
+          "Srija Mukhopadhyay",
+          "Vivek Gupta",
+          "Ross Maciejewski"
+        ],
+        "withdrawn": false,
+        "sha256": "6b0595dff945e067216741b79e3e23ffa06c250c5c18e7f6c10700ec6c9acf75",
+        "htmlLinks": [
+          "https://arxiv.org/html/2507.11625v2",
+          "https://arxiv.org/html/2507.11625v2"
+        ]
+      },
+      "projectLinkChecks": [],
+      "openreviewIdentity": {
+        "id": "VSwRuGtB5n",
+        "venue": "COLM 2025",
+        "venueid": "colmweb.org/COLM/2025/Conference",
+        "title": "MapIQ: Evaluating Multimodal Large Language Models for Map Question Answering",
+        "authors": [
+          "Varun Srivastava",
+          "Fan Lei",
+          "Srija Mukhopadhyay",
+          "Vivek Gupta",
+          "Ross Maciejewski"
+        ],
+        "pdate": 1751944455160,
+        "source": "https://api2.openreview.net/notes/search?term=MapIQ&limit=5",
+        "sha256": "adea80ed93a75665a868397296722d6712afd050d2ba2cb8eddf9d0159868144",
+        "checkedAt": "2026-12-07T00:46:33+00:00"
+      },
+      "htmlTitleAliasReview": {
+        "htmlTitle": "MapIQ: Benchmarking Multimodal Large Language Models for Map Question Answering",
+        "decision": "verified-rendering-or-title-variant",
+        "evidence": "Exact arXiv version URL, identical ordered authors and substantive abstract. HTML retains earlier Benchmarking title while current landing and conference registration use Evaluating."
+      }
+    },
+    "candidate-40a7a9691d270ee6": {
+      "title": "GeoGalactica: A Scientific Large Language Model in Geoscience",
+      "venue": "arXiv",
+      "year": 2024,
+      "officialUrl": "https://arxiv.org/abs/2401.00434",
+      "officialTitle": "GeoGalactica: A Scientific Large Language Model in Geoscience",
+      "officialAuthors": [
+        "Zhouhan Lin",
+        "Cheng Deng",
+        "Le Zhou",
+        "Tianhang Zhang",
+        "Yi Xu",
+        "Yutong Xu",
+        "Zhongmou He",
+        "Yuanyuan Shi",
+        "Beiya Dai",
+        "Yunchong Song",
+        "Boyi Zeng",
+        "Qiyuan Chen",
+        "Yuxun Miao",
+        "Bo Xue",
+        "Shu Wang",
+        "Luoyi Fu",
+        "Weinan Zhang",
+        "Junxian He",
+        "Yunqiang Zhu",
+        "Xinbing Wang",
+        "Chenghu Zhou"
+      ],
+      "officialDoi": "",
+      "officialPublished": "2023-12-31",
+      "track": "Preprint",
+      "arxivLandingCheck": {
+        "checkedAt": "2026-12-07T00:41:10+00:00",
+        "url": "https://arxiv.org/abs/2401.00434",
+        "title": "GeoGalactica: A Scientific Large Language Model in Geoscience",
+        "authors": [
+          "Zhouhan Lin",
+          "Cheng Deng",
+          "Le Zhou",
+          "Tianhang Zhang",
+          "Yi Xu",
+          "Yutong Xu",
+          "Zhongmou He",
+          "Yuanyuan Shi",
+          "Beiya Dai",
+          "Yunchong Song",
+          "Boyi Zeng",
+          "Qiyuan Chen",
+          "Yuxun Miao",
+          "Bo Xue",
+          "Shu Wang",
+          "Luoyi Fu",
+          "Weinan Zhang",
+          "Junxian He",
+          "Yunqiang Zhu",
+          "Xinbing Wang",
+          "Chenghu Zhou"
+        ],
+        "withdrawn": false,
+        "sha256": "c78f2b266b5f760105f308dd151d9c1ea8a68d316ac30eb54cc10f7852aaa142",
+        "htmlLinks": [
+          "https://arxiv.org/html/2401.00434v2",
+          "https://arxiv.org/html/2401.00434v2"
+        ]
+      },
+      "projectLinkChecks": [
+        {
+          "url": "https://github.com/geobrain-ai/geogalactica",
+          "status": 200,
+          "checkedAt": "2026-12-07T00:43:49+00:00",
+          "source": "Verified arXiv abstract or observed alphaXiv paper page"
+        }
+      ],
+      "htmlTitleAliasReview": {
+        "htmlTitle": "Ge Galactica: A Scientific Large Language Model in Geoscience",
+        "decision": "verified-rendering-or-title-variant",
+        "evidence": "The letter o is rendered as an inline Earth image in the HTML heading. Exact version URL and identical ordered author list verified."
+      },
+      "publicationYearReview": {
+        "firstSubmitted": "2023-12-31T09:22:54Z",
+        "arxivIdentifier": "2401.00434",
+        "displayYear": 2024,
+        "reason": "arXiv paper identifier and source BibTeX use 2024 despite UTC first submission on 2023-12-31."
+      }
+    }
+  },
+  "note": "Source-specific metadata and actual bibliography/Scholar discovery retained. Direct ACM browser access remained under security verification; DOI publisher registration independently checked via Crossref. OpenReview public note-search accepted venue record confirmed."
+}

@@ -23661,6 +23661,781 @@
           "officialPdfPage": 1
         }
       ]
+    },
+    "arxiv-2306.05064": {
+      "title": "K2: A Foundation Language Model for Geoscience Knowledge Understanding and Utilization",
+      "arxiv": "2306.05064",
+      "arxivVersion": 2,
+      "year": 2024,
+      "venue": "WSDM",
+      "conferenceName": "WSDM",
+      "authors": [
+        "Cheng Deng",
+        "Tianhang Zhang",
+        "Zhongmou He",
+        "Qiyuan Chen",
+        "Yuanyuan Shi",
+        "Yi Xu",
+        "Luoyi Fu",
+        "Weinan Zhang",
+        "Xinbing Wang",
+        "Chenghu Zhou",
+        "Zhouhan Lin",
+        "Junxian He"
+      ],
+      "published": "2023-06-08T09:29:05Z",
+      "publicationDate": "2024-03",
+      "doi": "10.1145/3616855.3635772",
+      "abstract": "Large language models (LLMs) have achieved great success in general domains of natural language processing. In this paper, we bring LLMs to the realm of geoscience with the objective of advancing research and applications in this field. To this end, we present the first-ever LLM in geoscience, K2, alongside a suite of resources developed to further promote LLM research within geoscience. For instance, we have curated the first geoscience instruction tuning dataset, GeoSignal, which aims to align LLM responses to geoscience-related user queries. Additionally, we have established the first geoscience benchmark, GeoBench, to evaluate LLMs in the context of geoscience. In this work, we experiment with a complete recipe to adapt a pre-trained general-domain LLM to the geoscience domain. Specifically, we further train the LLaMA-7B model on 5.5B tokens of geoscience text corpus, including over 1 million pieces of geoscience literature, and utilize GeoSignal's supervised data to fine-tune the model. Moreover, we share a protocol that can efficiently gather domain-specific data and construct domain-supervised data, even in situations where manpower is scarce. Meanwhile, we equip K2 with the abilities of using tools to be a naive geoscience aide. Experiments conducted on the GeoBench demonstrate the effectiveness of our approach and datasets on geoscience knowledge understanding and utilization.We open-source all the training data and K2 model checkpoints at https://github.com/davendw49/k2.",
+      "abstractSource": "arXiv metadata (CC0)",
+      "metadataSource": "https://arxiv.org/abs/2306.05064",
+      "venueSource": "https://doi.org/10.1145/3616855.3635772",
+      "authorSource": "https://doi.org/10.1145/3616855.3635772",
+      "identityUrls": [
+        "https://doi.org/10.1145/3616855.3635772",
+        "https://arxiv.org/abs/2306.05064",
+        "https://www.alphaxiv.org/abs/2306.05064"
+      ],
+      "verifiedAt": "2026-12-07",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2306.05064",
+      "alphaXivVerifiedAt": "2026-12-07",
+      "conferenceTrack": "Main conference",
+      "officialPublicationDate": "2024-03-04",
+      "pages": "161-170",
+      "authorIdentityReview": {
+        "decision": "verified-publisher-registration",
+        "arxivAuthors": [
+          "Cheng Deng",
+          "Tianhang Zhang",
+          "Zhongmou He",
+          "Yi Xu",
+          "Qiyuan Chen",
+          "Yuanyuan Shi",
+          "Luoyi Fu",
+          "Weinan Zhang",
+          "Xinbing Wang",
+          "Chenghu Zhou",
+          "Zhouhan Lin",
+          "Junxian He"
+        ],
+        "conferenceAuthors": [
+          "Cheng Deng",
+          "Tianhang Zhang",
+          "Zhongmou He",
+          "Qiyuan Chen",
+          "Yuanyuan Shi",
+          "Yi Xu",
+          "Luoyi Fu",
+          "Weinan Zhang",
+          "Xinbing Wang",
+          "Chenghu Zhou",
+          "Zhouhan Lin",
+          "Junxian He"
+        ],
+        "evidence": "Publisher-registered Crossref DOI exact title and same author set; source-specific ordered bibliography retained. ACM direct page security check remains inaccessible."
+      },
+      "crossrefIdentity": {
+        "doi": "10.1145/3616855.3635772",
+        "title": [
+          "K2: A Foundation Language Model for Geoscience Knowledge Understanding and Utilization"
+        ],
+        "authors": [
+          {
+            "ORCID": "https://orcid.org/0000-0002-3171-823X",
+            "authenticated-orcid": false,
+            "given": "Cheng",
+            "family": "Deng",
+            "sequence": "first",
+            "affiliation": [
+              {
+                "name": "Shanghai Jiao Tong University, Shanghai, China"
+              }
+            ],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "ORCID": "https://orcid.org/0009-0006-6234-4409",
+            "authenticated-orcid": false,
+            "given": "Tianhang",
+            "family": "Zhang",
+            "sequence": "additional",
+            "affiliation": [
+              {
+                "name": "Shanghai Jiao Tong University, Shanghai, China"
+              }
+            ],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "ORCID": "https://orcid.org/0000-0002-5863-5370",
+            "authenticated-orcid": false,
+            "given": "Zhongmou",
+            "family": "He",
+            "sequence": "additional",
+            "affiliation": [
+              {
+                "name": "Shanghai Jiao Tong University, Shanghai, China"
+              }
+            ],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "ORCID": "https://orcid.org/0009-0008-7349-4546",
+            "authenticated-orcid": false,
+            "given": "Qiyuan",
+            "family": "Chen",
+            "sequence": "additional",
+            "affiliation": [
+              {
+                "name": "Shanghai Jiao Tong University, Shanghai, China"
+              }
+            ],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "ORCID": "https://orcid.org/0009-0001-0791-015X",
+            "authenticated-orcid": false,
+            "given": "Yuanyuan",
+            "family": "Shi",
+            "sequence": "additional",
+            "affiliation": [
+              {
+                "name": "Shanghai Jiao Tong University, Shanghai, China"
+              }
+            ],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "ORCID": "https://orcid.org/0000-0002-5280-6132",
+            "authenticated-orcid": false,
+            "given": "Yi",
+            "family": "Xu",
+            "sequence": "additional",
+            "affiliation": [
+              {
+                "name": "Shanghai Jiao Tong University, Shanghai, China"
+              }
+            ],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "ORCID": "https://orcid.org/0000-0001-7796-9168",
+            "authenticated-orcid": false,
+            "given": "Luoyi",
+            "family": "Fu",
+            "sequence": "additional",
+            "affiliation": [
+              {
+                "name": "Shanghai Jiao Tong University, Shanghai, China"
+              }
+            ],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "ORCID": "https://orcid.org/0000-0002-0127-2425",
+            "authenticated-orcid": false,
+            "given": "Weinan",
+            "family": "Zhang",
+            "sequence": "additional",
+            "affiliation": [
+              {
+                "name": "Shanghai Jiao Tong University, Shanghai, China"
+              }
+            ],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "ORCID": "https://orcid.org/0000-0002-0357-8356",
+            "authenticated-orcid": false,
+            "given": "Xinbing",
+            "family": "Wang",
+            "sequence": "additional",
+            "affiliation": [
+              {
+                "name": "Shanghai Jiao Tong University, Shanghai, China"
+              }
+            ],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "ORCID": "https://orcid.org/0000-0003-3331-2302",
+            "authenticated-orcid": false,
+            "given": "Chenghu",
+            "family": "Zhou",
+            "sequence": "additional",
+            "affiliation": [
+              {
+                "name": "Shanghai Jiao Tong University &amp; Institute of Geographical Science an Natural Resources Research, Chinese Academy of Sciences, Shanghai, China"
+              }
+            ],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "ORCID": "https://orcid.org/0009-0009-7204-0689",
+            "authenticated-orcid": false,
+            "given": "Zhouhan",
+            "family": "Lin",
+            "sequence": "additional",
+            "affiliation": [
+              {
+                "name": "Shanghai Jiao Tong University, Shanghai, China"
+              }
+            ],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "ORCID": "https://orcid.org/0009-0007-9559-6941",
+            "authenticated-orcid": false,
+            "given": "Junxian",
+            "family": "He",
+            "sequence": "additional",
+            "affiliation": [
+              {
+                "name": "Shanghai Jiao Tong University, Shanghai, China"
+              }
+            ],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          }
+        ],
+        "event": {
+          "name": "WSDM '24: The 17th ACM International Conference on Web Search and Data Mining",
+          "location": "Merida Mexico",
+          "acronym": "WSDM '24",
+          "sponsor": [
+            "SIGMOD ACM Special Interest Group on Management of Data",
+            "SIGWEB ACM Special Interest Group on Hypertext, Hypermedia, and Web",
+            "SIGKDD ACM Special Interest Group on Knowledge Discovery in Data",
+            "SIGIR ACM Special Interest Group on Information Retrieval"
+          ]
+        },
+        "containerTitle": [
+          "Proceedings of the 17th ACM International Conference on Web Search and Data Mining"
+        ],
+        "published": {
+          "date-parts": [
+            [
+              2024,
+              3,
+              4
+            ]
+          ]
+        },
+        "pages": "161-170",
+        "checkedAt": "2026-12-07T00:40:48+00:00"
+      },
+      "authorVersionProvenance": {
+        "conferenceAuthors": [
+          "Cheng Deng",
+          "Tianhang Zhang",
+          "Zhongmou He",
+          "Qiyuan Chen",
+          "Yuanyuan Shi",
+          "Yi Xu",
+          "Luoyi Fu",
+          "Weinan Zhang",
+          "Xinbing Wang",
+          "Chenghu Zhou",
+          "Zhouhan Lin",
+          "Junxian He"
+        ],
+        "conferenceSource": "https://doi.org/10.1145/3616855.3635772",
+        "arxivAuthors": [
+          "Cheng Deng",
+          "Tianhang Zhang",
+          "Zhongmou He",
+          "Yi Xu",
+          "Qiyuan Chen",
+          "Yuanyuan Shi",
+          "Luoyi Fu",
+          "Weinan Zhang",
+          "Xinbing Wang",
+          "Chenghu Zhou",
+          "Zhouhan Lin",
+          "Junxian He"
+        ],
+        "arxivSource": "http://arxiv.org/abs/2306.05064v2",
+        "note": "Official bibliography retained; source-version and orthographic differences remain explicit."
+      },
+      "projectLinkProvenance": [
+        {
+          "url": "https://github.com/davendw49/k2",
+          "status": 200,
+          "checkedAt": "2026-12-07T00:43:42+00:00",
+          "source": "Verified arXiv abstract or observed alphaXiv paper page"
+        }
+      ]
+    },
+    "arxiv-2406.13948": {
+      "title": "CityGPT: Empowering Urban Spatial Cognition of Large Language Models",
+      "arxiv": "2406.13948",
+      "arxivVersion": 2,
+      "year": 2025,
+      "venue": "KDD",
+      "conferenceName": "KDD",
+      "authors": [
+        "Jie Feng",
+        "Tianhui Liu",
+        "Yuwei Du",
+        "Siqi Guo",
+        "Yuming Lin",
+        "Yong Li"
+      ],
+      "published": "2024-06-20T02:32:16Z",
+      "publicationDate": "2025-08",
+      "doi": "10.1145/3711896.3736878",
+      "abstract": "Large language models(LLMs), with their powerful language generation and reasoning capabilities, have already achieved notable success in many domains, e.g., math and code generation. However, they often fall short when tackling real-life geospatial tasks within urban environments. This limitation stems from a lack of physical world knowledge and relevant data during training. To address this gap, we propose \\textit{CityGPT}, a systematic framework designed to enhance LLMs' understanding of urban space and improve their ability to solve the related urban tasks by integrating a city-scale `world model' into the model. Firstly, we construct a diverse instruction tuning dataset, \\textit{CityInstruction}, for injecting urban knowledge into LLMs and effectively boosting their spatial reasoning capabilities. Using a combination of \\textit{CityInstruction} and open source general instruction data, we introduce a novel and easy-to-use self-weighted fine-tuning method (\\textit{SWFT}) to train various LLMs (including ChatGLM3-6B, Llama3-8B, and Qwen2.5-7B) to enhance their urban spatial capabilities without compromising, or even improving, their general abilities. Finally, to validate the effectiveness of our proposed framework, we develop a comprehensive text-based spatial benchmark \\textit{CityEval} for evaluating the performance of LLMs across a wide range of urban scenarios and geospatial tasks. Extensive evaluation results demonstrate that smaller LLMs trained with \\textit{CityInstruction} by \\textit{SWFT} method can achieve performance that is competitive with, and in some cases superior to, proprietary LLMs when assessed using \\textit{CityEval}.",
+      "abstractSource": "arXiv metadata (CC0)",
+      "metadataSource": "https://arxiv.org/abs/2406.13948",
+      "venueSource": "https://doi.org/10.1145/3711896.3736878",
+      "authorSource": "https://doi.org/10.1145/3711896.3736878",
+      "identityUrls": [
+        "https://doi.org/10.1145/3711896.3736878",
+        "https://arxiv.org/abs/2406.13948",
+        "https://www.alphaxiv.org/abs/2406.13948"
+      ],
+      "verifiedAt": "2026-12-07",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2406.13948",
+      "alphaXivVerifiedAt": "2026-12-07",
+      "conferenceTrack": "Research Track",
+      "officialPublicationDate": "2025-08-03",
+      "pages": "591-602",
+      "authorIdentityReview": {
+        "decision": "verified-publisher-registration",
+        "arxivAuthors": [
+          "Jie Feng",
+          "Tianhui Liu",
+          "Yuwei Du",
+          "Siqi Guo",
+          "Yuming Lin",
+          "Yong Li"
+        ],
+        "conferenceAuthors": [
+          "Jie Feng",
+          "Tianhui Liu",
+          "Yuwei Du",
+          "Siqi Guo",
+          "Yuming Lin",
+          "Yong Li"
+        ],
+        "evidence": "Publisher-registered Crossref DOI exact title and same author set; source-specific ordered bibliography retained. ACM direct page security check remains inaccessible."
+      },
+      "crossrefIdentity": {
+        "doi": "10.1145/3711896.3736878",
+        "title": [
+          "CityGPT: Empowering Urban Spatial Cognition of Large Language Models"
+        ],
+        "authors": [
+          {
+            "ORCID": "https://orcid.org/0000-0003-3279-7117",
+            "authenticated-orcid": false,
+            "given": "Jie",
+            "family": "Feng",
+            "sequence": "first",
+            "affiliation": [
+              {
+                "name": "Department of Electronic Engineering, BNRist, Tsinghua University, Beijing, China"
+              }
+            ],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "ORCID": "https://orcid.org/0009-0005-9729-9700",
+            "authenticated-orcid": false,
+            "given": "Tianhui",
+            "family": "Liu",
+            "sequence": "additional",
+            "affiliation": [
+              {
+                "name": "School of Electronic and Information Engineering, Beijing Jiaotong University, Beijing, China"
+              }
+            ],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "ORCID": "https://orcid.org/0009-0009-7197-4367",
+            "authenticated-orcid": false,
+            "given": "Yuwei",
+            "family": "Du",
+            "sequence": "additional",
+            "affiliation": [
+              {
+                "name": "Department of Electronic Engineering, BNRist, Tsinghua University, Beijing, China"
+              }
+            ],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "ORCID": "https://orcid.org/0009-0009-0837-7498",
+            "authenticated-orcid": false,
+            "given": "Siqi",
+            "family": "Guo",
+            "sequence": "additional",
+            "affiliation": [
+              {
+                "name": "Department of Electronic Engineering, Tsinghua University, Beijing, China"
+              }
+            ],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "ORCID": "https://orcid.org/0000-0003-0442-7071",
+            "authenticated-orcid": false,
+            "given": "Yuming",
+            "family": "Lin",
+            "sequence": "additional",
+            "affiliation": [
+              {
+                "name": "Department of Urban Planning, Tsinghua University, Beijing, China"
+              }
+            ],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "ORCID": "https://orcid.org/0000-0001-5617-1659",
+            "authenticated-orcid": false,
+            "given": "Yong",
+            "family": "Li",
+            "sequence": "additional",
+            "affiliation": [
+              {
+                "name": "Department of Electronic Engineering, BNRist, Tsinghua University, Beijing, China"
+              }
+            ],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          }
+        ],
+        "event": {
+          "name": "KDD '25: The 31st ACM SIGKDD Conference on Knowledge Discovery and Data Mining",
+          "location": "Toronto ON Canada",
+          "acronym": "KDD '25",
+          "sponsor": [
+            "SIGKDD ACM Special Interest Group on Knowledge Discovery in Data",
+            "SIGMOD ACM Special Interest Group on Management of Data"
+          ]
+        },
+        "containerTitle": [
+          "Proceedings of the 31st ACM SIGKDD Conference on Knowledge Discovery and Data Mining V.2"
+        ],
+        "published": {
+          "date-parts": [
+            [
+              2025,
+              8,
+              3
+            ]
+          ]
+        },
+        "pages": "591-602",
+        "checkedAt": "2026-12-07T00:40:53+00:00"
+      },
+      "projectLinkProvenance": [
+        {
+          "url": "https://github.com/tsinghua-fib-lab/CityGPT",
+          "status": 200,
+          "checkedAt": "2026-12-07T00:43:44+00:00",
+          "source": "Verified arXiv abstract or observed alphaXiv paper page"
+        }
+      ]
+    },
+    "arxiv-2407.11014": {
+      "title": "Geode: A Zero-shot Geospatial Question-Answering Agent with Explicit Reasoning and Precise Spatio-Temporal Retrieval",
+      "arxiv": "2407.11014",
+      "arxivVersion": 1,
+      "year": 2024,
+      "venue": "arXiv",
+      "conferenceName": "arXiv",
+      "authors": [
+        "Devashish Vikas Gupta",
+        "Azeez Syed Ali Ishaqui",
+        "Divya Kiran Kadiyala"
+      ],
+      "published": "2024-06-26T21:59:54Z",
+      "publicationDate": "2024-06",
+      "doi": "",
+      "abstract": "Large language models (LLMs) have shown promising results in learning and contextualizing information from different forms of data. Recent advancements in foundational models, particularly those employing self-attention mechanisms, have significantly enhanced our ability to comprehend the semantics of diverse data types. One such area that could highly benefit from multi-modality is in understanding geospatial data, which inherently has multiple modalities. However, current Natural Language Processing (NLP) mechanisms struggle to effectively address geospatial queries. Existing pre-trained LLMs are inadequately equipped to meet the unique demands of geospatial data, lacking the ability to retrieve precise spatio-temporal data in real-time, thus leading to significantly reduced accuracy in answering complex geospatial queries. To address these limitations, we introduce Geode--a pioneering system designed to tackle zero-shot geospatial question-answering tasks with high precision using spatio-temporal data retrieval. Our approach represents a significant improvement in addressing the limitations of current LLM models, demonstrating remarkable improvement in geospatial question-answering abilities compared to existing state-of-the-art pre-trained models.",
+      "abstractSource": "arXiv metadata (CC0)",
+      "metadataSource": "https://arxiv.org/abs/2407.11014",
+      "venueSource": "https://arxiv.org/abs/2407.11014",
+      "authorSource": "https://arxiv.org/abs/2407.11014",
+      "identityUrls": [
+        "https://arxiv.org/abs/2407.11014",
+        "https://arxiv.org/abs/2407.11014",
+        "https://www.alphaxiv.org/abs/2407.11014"
+      ],
+      "verifiedAt": "2026-12-07",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2407.11014",
+      "alphaXivVerifiedAt": "2026-12-07",
+      "conferenceTrack": "Preprint",
+      "officialPublicationDate": "2024-06-26"
+    },
+    "arxiv-2406.19065": {
+      "title": "STBench: Assessing the Ability of Large Language Models in Spatio-Temporal Analysis",
+      "arxiv": "2406.19065",
+      "arxivVersion": 1,
+      "year": 2024,
+      "venue": "arXiv",
+      "conferenceName": "arXiv",
+      "authors": [
+        "Wenbin Li",
+        "Di Yao",
+        "Ruibo Zhao",
+        "Wenjie Chen",
+        "Zijie Xu",
+        "Chengxue Luo",
+        "Chang Gong",
+        "Quanliang Jing",
+        "Haining Tan",
+        "Jingping Bi"
+      ],
+      "published": "2024-06-27T10:34:02Z",
+      "publicationDate": "2024-06",
+      "doi": "",
+      "abstract": "The rapid evolution of large language models (LLMs) holds promise for reforming the methodology of spatio-temporal data mining. However, current works for evaluating the spatio-temporal understanding capability of LLMs are somewhat limited and biased. These works either fail to incorporate the latest language models or only focus on assessing the memorized spatio-temporal knowledge. To address this gap, this paper dissects LLMs' capability of spatio-temporal data into four distinct dimensions: knowledge comprehension, spatio-temporal reasoning, accurate computation, and downstream applications. We curate several natural language question-answer tasks for each category and build the benchmark dataset, namely STBench, containing 13 distinct tasks and over 60,000 QA pairs. Moreover, we have assessed the capabilities of 13 LLMs, such as GPT-4o, Gemma and Mistral. Experimental results reveal that existing LLMs show remarkable performance on knowledge comprehension and spatio-temporal reasoning tasks, with potential for further enhancement on other tasks through in-context learning, chain-of-though prompting, and fine-tuning. The code and datasets of STBench are released on https://github.com/LwbXc/STBench.",
+      "abstractSource": "arXiv metadata (CC0)",
+      "metadataSource": "https://arxiv.org/abs/2406.19065",
+      "venueSource": "https://arxiv.org/abs/2406.19065",
+      "authorSource": "https://arxiv.org/abs/2406.19065",
+      "identityUrls": [
+        "https://arxiv.org/abs/2406.19065",
+        "https://arxiv.org/abs/2406.19065",
+        "https://www.alphaxiv.org/abs/2406.19065"
+      ],
+      "verifiedAt": "2026-12-07",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2406.19065",
+      "alphaXivVerifiedAt": "2026-12-07",
+      "conferenceTrack": "Preprint",
+      "officialPublicationDate": "2024-06-27",
+      "projectLinkProvenance": [
+        {
+          "url": "https://github.com/LwbXc/STBench",
+          "status": 200,
+          "checkedAt": "2026-12-07T00:43:47+00:00",
+          "source": "Verified arXiv abstract or observed alphaXiv paper page"
+        }
+      ]
+    },
+    "arxiv-2507.11625": {
+      "title": "MapIQ: Evaluating Multimodal Large Language Models for Map Question Answering",
+      "arxiv": "2507.11625",
+      "arxivVersion": 2,
+      "year": 2025,
+      "venue": "COLM",
+      "conferenceName": "COLM",
+      "authors": [
+        "Varun Srivastava",
+        "Fan Lei",
+        "Srija Mukhopadhyay",
+        "Vivek Gupta",
+        "Ross Maciejewski"
+      ],
+      "published": "2025-07-15T18:02:57Z",
+      "publicationDate": "2025-07",
+      "doi": "",
+      "abstract": "Recent advancements in multimodal large language models (MLLMs) have driven researchers to explore how well these models read data visualizations, e.g., bar charts, scatter plots. More recently, attention has shifted to visual question answering with maps (Map-VQA). However, Map-VQA research has primarily focused on choropleth maps, which cover only a limited range of thematic categories and visual analytical tasks. To address these gaps, we introduce MapIQ, a benchmark dataset comprising 14,706 question-answer pairs across three map types: choropleth maps, cartograms, and proportional symbol maps spanning topics from six distinct themes (e.g., housing, crime). We evaluate multiple MLLMs using six visual analytical tasks, comparing their performance against one another and a human baseline. An additional experiment examining the impact of map design changes (e.g., altered color schemes, modified legend designs, and removal of map elements) provides insights into the robustness and sensitivity of MLLMs, their reliance on internal geographic knowledge, and potential avenues for improving Map-VQA performance.",
+      "abstractSource": "arXiv metadata (CC0)",
+      "metadataSource": "https://arxiv.org/abs/2507.11625",
+      "venueSource": "https://openreview.net/forum?id=VSwRuGtB5n",
+      "authorSource": "https://openreview.net/forum?id=VSwRuGtB5n",
+      "identityUrls": [
+        "https://openreview.net/forum?id=VSwRuGtB5n",
+        "https://arxiv.org/abs/2507.11625",
+        "https://www.alphaxiv.org/abs/2507.11625"
+      ],
+      "verifiedAt": "2026-12-07",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2507.11625",
+      "alphaXivVerifiedAt": "2026-12-07",
+      "conferenceTrack": "Main conference",
+      "officialPublicationDate": "2025-07-08",
+      "proceedingsVolume": "Second Conference on Language Modeling",
+      "openreviewIdentity": {
+        "id": "VSwRuGtB5n",
+        "venue": "COLM 2025",
+        "venueid": "colmweb.org/COLM/2025/Conference",
+        "title": "MapIQ: Evaluating Multimodal Large Language Models for Map Question Answering",
+        "authors": [
+          "Varun Srivastava",
+          "Fan Lei",
+          "Srija Mukhopadhyay",
+          "Vivek Gupta",
+          "Ross Maciejewski"
+        ],
+        "pdate": 1751944455160,
+        "source": "https://api2.openreview.net/notes/search?term=MapIQ&limit=5",
+        "sha256": "adea80ed93a75665a868397296722d6712afd050d2ba2cb8eddf9d0159868144",
+        "checkedAt": "2026-12-07T00:46:33+00:00"
+      },
+      "htmlTitleAliasReview": {
+        "htmlTitle": "MapIQ: Benchmarking Multimodal Large Language Models for Map Question Answering",
+        "decision": "verified-rendering-or-title-variant",
+        "evidence": "Exact arXiv version URL, identical ordered authors and substantive abstract. HTML retains earlier Benchmarking title while current landing and conference registration use Evaluating."
+      },
+      "aliases": [
+        "MapIQ: Evaluating Multimodal Large Language Models for Map Question Answering"
+      ],
+      "identityAliasReview": {
+        "decision": "verified-title-alias",
+        "bibliographyTitle": "Mapiq: Benchmarking multimodal large language models for map question answering",
+        "primaryTitle": "MapIQ: Evaluating Multimodal Large Language Models for Map Question Answering",
+        "evidence": "Explicit arXiv identifier in the actual cited bibliography; verified landing title and ordered author metadata. Primary title retained."
+      }
+    },
+    "arxiv-2401.00434": {
+      "title": "GeoGalactica: A Scientific Large Language Model in Geoscience",
+      "arxiv": "2401.00434",
+      "arxivVersion": 2,
+      "year": 2024,
+      "venue": "arXiv",
+      "conferenceName": "arXiv",
+      "authors": [
+        "Zhouhan Lin",
+        "Cheng Deng",
+        "Le Zhou",
+        "Tianhang Zhang",
+        "Yi Xu",
+        "Yutong Xu",
+        "Zhongmou He",
+        "Yuanyuan Shi",
+        "Beiya Dai",
+        "Yunchong Song",
+        "Boyi Zeng",
+        "Qiyuan Chen",
+        "Yuxun Miao",
+        "Bo Xue",
+        "Shu Wang",
+        "Luoyi Fu",
+        "Weinan Zhang",
+        "Junxian He",
+        "Yunqiang Zhu",
+        "Xinbing Wang",
+        "Chenghu Zhou"
+      ],
+      "published": "2023-12-31T09:22:54Z",
+      "publicationDate": "2023-12",
+      "doi": "",
+      "abstract": "Large language models (LLMs) have achieved huge success for their general knowledge and ability to solve a wide spectrum of tasks in natural language processing (NLP). Due to their impressive abilities, LLMs have shed light on potential inter-discipline applications to foster scientific discoveries of a specific domain by using artificial intelligence (AI for science, AI4S). In the meantime, utilizing NLP techniques in geoscience research and practice is wide and convoluted, contributing from knowledge extraction and document classification to question answering and knowledge discovery. In this work, we take the initial step to leverage LLM for science, through a rather straightforward approach. We try to specialize an LLM into geoscience, by further pre-training the model with a vast amount of texts in geoscience, as well as supervised fine-tuning (SFT) the resulting model with our custom collected instruction tuning dataset. These efforts result in a model GeoGalactica consisting of 30 billion parameters. To our best knowledge, it is the largest language model for the geoscience domain. More specifically, GeoGalactica is from further pre-training of Galactica. We train GeoGalactica over a geoscience-related text corpus containing 65 billion tokens, preserving as the largest geoscience-specific text corpus. Then we fine-tune the model with 1 million pairs of instruction-tuning data consisting of questions that demand professional geoscience knowledge to answer. In this technical report, we will illustrate in detail all aspects of GeoGalactica, including data collection, data cleaning, base model selection, pre-training, SFT, and evaluation. We open-source our data curation tools and the checkpoints of GeoGalactica during the first 3/4 of pre-training.",
+      "abstractSource": "arXiv metadata (CC0)",
+      "metadataSource": "https://arxiv.org/abs/2401.00434",
+      "venueSource": "https://arxiv.org/abs/2401.00434",
+      "authorSource": "https://arxiv.org/abs/2401.00434",
+      "identityUrls": [
+        "https://arxiv.org/abs/2401.00434",
+        "https://arxiv.org/abs/2401.00434",
+        "https://www.alphaxiv.org/abs/2401.00434"
+      ],
+      "verifiedAt": "2026-12-07",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2401.00434",
+      "alphaXivVerifiedAt": "2026-12-07",
+      "conferenceTrack": "Preprint",
+      "officialPublicationDate": "2023-12-31",
+      "publicationYearReview": {
+        "firstSubmitted": "2023-12-31T09:22:54Z",
+        "arxivIdentifier": "2401.00434",
+        "displayYear": 2024,
+        "reason": "arXiv paper identifier and source BibTeX use 2024 despite UTC first submission on 2023-12-31."
+      },
+      "htmlTitleAliasReview": {
+        "htmlTitle": "Ge Galactica: A Scientific Large Language Model in Geoscience",
+        "decision": "verified-rendering-or-title-variant",
+        "evidence": "The letter o is rendered as an inline Earth image in the HTML heading. Exact version URL and identical ordered author list verified."
+      },
+      "projectLinkProvenance": [
+        {
+          "url": "https://github.com/geobrain-ai/geogalactica",
+          "status": 200,
+          "checkedAt": "2026-12-07T00:43:49+00:00",
+          "source": "Verified arXiv abstract or observed alphaXiv paper page"
+        }
+      ]
     }
   }
 }

@@ -59007,7 +59007,2559 @@
           "excerptCharacters": 1026
         }
       ]
+    },
+    "2306.05064": {
+      "arxiv": "2306.05064",
+      "candidate": "candidate-561c26c5d5c79dbd",
+      "title": "K2: A Foundation Language Model for Geoscience Knowledge Understanding and Utilization",
+      "source": "https://arxiv.org/html/2306.05064v2",
+      "checkedAt": "2026-12-07T00:44:52+00:00",
+      "downloadedPdf": false,
+      "status": "primary-bibliography-parsed",
+      "resolvedUrl": "https://arxiv.org/html/2306.05064v2",
+      "sourceSha256": "5380ba6ec7ea1f818a511e94eae64bd5a29f066a3a657f410e58711a08579ad1",
+      "sectionHeadings": [
+        "1. Introduction",
+        "2. Related Work",
+        "3. Data Collection and Curation",
+        "3.1. Pre-training Data",
+        "3.1.1. Geoscience Text Corpus Collection",
+        "3.1.2. Text Corpus Preprocessing",
+        "3.2. Instruction Tuning Data: GeoSignal",
+        "3.2.1. Align-to-Human",
+        "3.2.2. Align-to-Expert",
+        "3.3. Evaluation on Expertise in Geoscience: GeoBench",
+        "4. Training the K2",
+        "4.1. Geoscience Domain Adaptation Recipe",
+        "4.2. Further Pre-training",
+        "4.3. Instruction tuning",
+        "5. Evaluation and Results",
+        "5.1. Objective tasks in GeoBench",
+        "5.2. Subjective tasks in GeoBench",
+        "5.3. Ablation on Expert-Alignment",
+        "5.4. Exploration on Tool Learning",
+        "6. Application",
+        "6.1. Case Study 1: K2 for research assistance",
+        "6.2. Case Study 2: K2 for knowledge reasoning",
+        "7. Conclusion",
+        "References",
+        "Instructions for reporting errors"
+      ],
+      "bibliographyCount": 56,
+      "parsedBibliographyTitles": 54,
+      "tableCount": 10,
+      "figureCount": 7,
+      "references": [
+        {
+          "title": "GROBID: A machine learning software for extracting information from scholarly documents",
+          "year": 2023,
+          "source": "https://arxiv.org/html/2306.05064v2#bib.bib2",
+          "referenceTextSha256": "291b975d96ffb24e7ad30332fd3895ae82b2a2632147c3090928f2d7cdc8f837"
+        },
+        {
+          "title": "SciBERT: A Pretrained Language Model for Scientific Text. In Conference on Empirical Methods in Natural Language Processing ",
+          "year": 2019,
+          "source": "https://arxiv.org/html/2306.05064v2#bib.bib3",
+          "referenceTextSha256": "4c11d35438bd5ce39a30e2c4b99bd70c7dc69b6376ab19bebf69013c1df5677d"
+        },
+        {
+          "title": "The Impact of the Geological Sciences on Society ",
+          "year": 2013,
+          "source": "https://arxiv.org/html/2306.05064v2#bib.bib4",
+          "referenceTextSha256": "1ad87db20511446ab5caa7d6b31c31d610d13194ff3b2eeafe65f0207e3e3876"
+        },
+        {
+          "title": "Vicuna: An Open-Source Chatbot Impressing GPT-4 with 90%* ChatGPT Quality",
+          "year": 2023,
+          "source": "https://arxiv.org/html/2306.05064v2#bib.bib5",
+          "referenceTextSha256": "f559efbc8ddfaa41a4e880b78ac182a1fdc7e486465012686adc98a27cef8e63"
+        },
+        {
+          "title": "Scaling Instruction-Finetuned Language Models",
+          "year": 2022,
+          "source": "https://arxiv.org/html/2306.05064v2#bib.bib6",
+          "referenceTextSha256": "be4644717a8147c7fb14cdd323556f6b201caeaec33910d1e877e06b738ddbd8"
+        },
+        {
+          "title": "Think you have Solved Question Answering? Try ARC, the AI2 Reasoning Challenge",
+          "year": 2018,
+          "source": "https://arxiv.org/html/2306.05064v2#bib.bib7",
+          "referenceTextSha256": "a53809d3431468df893384b53d9da0f95403532875ffe0526f4650a3481f697e"
+        },
+        {
+          "title": "Hello Dolly: Democratizing the magic of ChatGPT with open models",
+          "year": 2023,
+          "source": "https://arxiv.org/html/2306.05064v2#bib.bib8",
+          "referenceTextSha256": "5f78f2c5c566003bc309c42cb0eef758799e14f52a324a2e405f83e0f2470f41"
+        },
+        {
+          "title": "GAKG: A Multimodal Geoscience Academic Knowledge Graph",
+          "year": 2021,
+          "source": "https://arxiv.org/html/2306.05064v2#bib.bib9",
+          "referenceTextSha256": "882842484dcb6689e3c905094ecec6c7fe955052afcff1cfe7ae951ca1862d0d"
+        },
+        {
+          "title": "PK-Chat: Pointer Network Guided Knowledge Driven Generative Dialogue Model",
+          "year": 2023,
+          "source": "https://arxiv.org/html/2306.05064v2#bib.bib10",
+          "referenceTextSha256": "07aaee4f5ab85eec034560ab5ccdc00fab5efef7c1f0b11daa59975a3cb35fd5",
+          "arxiv": "2304.00592"
+        },
+        {
+          "title": "Geoscience Language Processing for Exploration",
+          "year": 2021,
+          "source": "https://arxiv.org/html/2306.05064v2#bib.bib11",
+          "referenceTextSha256": "b3ed932d503b6c59ce44fa329ee4cf05dc59d6a51f5555e35911d97734bf55ba"
+        },
+        {
+          "title": "A Multi-Modal Geographic Pre-Training Method",
+          "year": 2023,
+          "source": "https://arxiv.org/html/2306.05064v2#bib.bib12",
+          "referenceTextSha256": "0aaf5da8791167472c2e586f2049a4f0125e30407e37a604f224790093e8f936"
+        },
+        {
+          "title": "Auto-labelling entities in low-resource text: a geological case study",
+          "year": 2021,
+          "source": "https://arxiv.org/html/2306.05064v2#bib.bib13",
+          "referenceTextSha256": "8a308f398aa34540d163b84b0baef150619652fec64681e39c3425d1a8634352"
+        },
+        {
+          "title": "GPTScore: Evaluate as You Desire",
+          "year": 2023,
+          "source": "https://arxiv.org/html/2306.05064v2#bib.bib14",
+          "referenceTextSha256": "f1974d3cb820a6040147a682d15025edeb2cf53c8cccb4d3b22ab412f51f2912"
+        },
+        {
+          "title": "The Pile: An 800GB Dataset of Diverse Text for Language Modeling",
+          "year": 2020,
+          "source": "https://arxiv.org/html/2306.05064v2#bib.bib15",
+          "referenceTextSha256": "7cd3a48ab7cfa2546cf3b05793e3c37e373d2d74fdecfefee7a3d566e098f9f6"
+        },
+        {
+          "title": "Koala: A Dialogue Model for Academic Research",
+          "year": 2023,
+          "source": "https://arxiv.org/html/2306.05064v2#bib.bib16",
+          "referenceTextSha256": "b77dc4db5a5ea07c062c26c5f7dedb7cfb3dfb8e8f29d300d5734e7560c35307"
+        },
+        {
+          "title": "ChatGPT outperforms crowd workers for text-annotation tasks",
+          "year": 2023,
+          "source": "https://arxiv.org/html/2306.05064v2#bib.bib17",
+          "referenceTextSha256": "385ca7959a28fbcb4b9beba3c3ca074f160fcbd799ab8aaa280065629dfe642b"
+        },
+        {
+          "title": "MatSciBERT: A materials domain language model for text mining and information extraction",
+          "year": 2021,
+          "source": "https://arxiv.org/html/2306.05064v2#bib.bib18",
+          "referenceTextSha256": "80c1ee62513968f4580e454e72903f84d37b2b37239acc1534ab3b9ed816d657"
+        },
+        {
+          "title": "Parameter-Efficient Transfer Learning for NLP. In International Conference on Machine Learning ",
+          "year": 2019,
+          "source": "https://arxiv.org/html/2306.05064v2#bib.bib19",
+          "referenceTextSha256": "8e5f5825b6a6f1c8801d8cbd981c96635abf36c41307b59d6e29eba933067007"
+        },
+        {
+          "title": "LoRA: Low-Rank Adaptation of Large Language Models",
+          "year": 2021,
+          "source": "https://arxiv.org/html/2306.05064v2#bib.bib20",
+          "referenceTextSha256": "93288ca0c9e6dbc58fd3c2d4f37cb1ee5511ae5efc4d98205d08693ab27d1fec"
+        },
+        {
+          "title": "ERNIE-GeoL: A Geography-and-Language Pre-trained Model and its Applications in Baidu Maps",
+          "year": 2022,
+          "source": "https://arxiv.org/html/2306.05064v2#bib.bib21",
+          "referenceTextSha256": "679c81992225578c4c411e2a66918baa9faa42fdd5e452ac721fa7c3b95ed37f"
+        },
+        {
+          "title": "Scaling Laws for Neural Language Models",
+          "year": 2020,
+          "source": "https://arxiv.org/html/2306.05064v2#bib.bib22",
+          "referenceTextSha256": "f621f361d319bbee90b721320938b4d3fb7c0f4475f63e9348a11d1e01f62c48"
+        },
+        {
+          "title": "MedGPT: Medical Concept Prediction from Clinical Narratives",
+          "year": 2021,
+          "source": "https://arxiv.org/html/2306.05064v2#bib.bib23",
+          "referenceTextSha256": "ff39d06438551e222b6197734b1ab2e39ac1eb6c08414ac8c9a440c8765b54ef"
+        },
+        {
+          "title": "The Power of Scale for Parameter-Efficient Prompt Tuning",
+          "year": 2021,
+          "source": "https://arxiv.org/html/2306.05064v2#bib.bib24",
+          "referenceTextSha256": "cf2f71fc97524ae4c6287e2aa5a7a6efec3b7354cf1d98eb31dd222f983a1d96"
+        },
+        {
+          "title": "Prefix-Tuning: Optimizing Continuous Prompts for Generation",
+          "year": 2021,
+          "source": "https://arxiv.org/html/2306.05064v2#bib.bib25",
+          "referenceTextSha256": "b11d45c8a5bed692ca0dd44fde3e176b2abc6ea7066e7c72163b0b754c227b17"
+        },
+        {
+          "title": "Geo-BERT Pre-training Model for Query Rewriting in POI Search. In Conference on Empirical Methods in Natural Language Processing ",
+          "year": 2021,
+          "source": "https://arxiv.org/html/2306.05064v2#bib.bib26",
+          "referenceTextSha256": "2b2072d126a96c12f306e684ce89227b325c4625eb67bb489f53fbd276cf26af"
+        },
+        {
+          "title": "The Flan Collection: Designing Data and Methods for Effective Instruction Tuning",
+          "year": 2023,
+          "source": "https://arxiv.org/html/2306.05064v2#bib.bib27",
+          "referenceTextSha256": "7f4600f9ceae0c9e8df804530a6dad4d806de1991fbe131c0884f8dc64979137"
+        },
+        {
+          "title": "DataExpo: A One-Stop Dataset Service for Open Science Research",
+          "year": 2023,
+          "source": "https://arxiv.org/html/2306.05064v2#bib.bib28",
+          "referenceTextSha256": "2134f540c19a80852f97769cb12951d91704ddc9569161c7eba4a7b4faf69857"
+        },
+        {
+          "title": "BioGPT: Generative Pre-trained Transformer for Biomedical Text Generation and Mining",
+          "year": 2022,
+          "source": "https://arxiv.org/html/2306.05064v2#bib.bib29",
+          "referenceTextSha256": "3e42e3d855fd7604985fda435caddecfc8bfd5d7fc3490603f4c70541a432f2c"
+        },
+        {
+          "title": "What is this article about? Generative summarization with the BERT model in the geosciences domain",
+          "year": 2021,
+          "source": "https://arxiv.org/html/2306.05064v2#bib.bib30",
+          "referenceTextSha256": "3598eb6527c78c95833185dd004b375b7c8d291802d9373796c09cbc84775ae7"
+        },
+        {
+          "title": "A new structure for representing and tracking version information in a deep time knowledge graph",
+          "year": 2020,
+          "source": "https://arxiv.org/html/2306.05064v2#bib.bib31",
+          "referenceTextSha256": "31733c7947cf2e1444345eaa2baec670870e9fb7e650a4e2a41d8c434b774630"
+        },
+        {
+          "title": "On the Opportunities and Challenges of Foundation Models for Geospatial Artificial Intelligence",
+          "year": 2023,
+          "source": "https://arxiv.org/html/2306.05064v2#bib.bib32",
+          "referenceTextSha256": "0764808115aa48afbec40d5013b3340bd09beac4604dc355f2560dca127fbbc7"
+        },
+        {
+          "title": "A review of location encoding for GeoAI: methods and applications",
+          "year": 2021,
+          "source": "https://arxiv.org/html/2306.05064v2#bib.bib33",
+          "referenceTextSha256": "9e04a7609930c3f119eedaed0688b4e1ec48a70dade7813223e5818a0c58182f"
+        },
+        {
+          "title": "Natural Instructions: Benchmarking Generalization to New Tasks from Natural Language Instructions",
+          "year": 2021,
+          "source": "https://arxiv.org/html/2306.05064v2#bib.bib34",
+          "referenceTextSha256": "53bf2827215902184ba2b904f51243c87c6b460b7aa6053faf78b645dd64b83a",
+          "arxiv": "2104.08773"
+        },
+        {
+          "title": "CodeGen: An Open Large Language Model for Code with Multi-Turn Program Synthesis",
+          "year": 2022,
+          "source": "https://arxiv.org/html/2306.05064v2#bib.bib35",
+          "referenceTextSha256": "5443434a8b05b5ce8d449b888334de85213687c7fe4b7b4d3db55cadd4188d71"
+        },
+        {
+          "title": "Word embeddings for application in geosciences: development, evaluation, and examples of soil-related concepts",
+          "year": 2019,
+          "source": "https://arxiv.org/html/2306.05064v2#bib.bib38",
+          "referenceTextSha256": "214f7815ed0a4cb4ee7ae973f9f9e6a84bc96ac830713df051348d2a4103bbd9"
+        },
+        {
+          "title": "ToolLLM: Facilitating Large Language Models to Master 16000+ Real-world APIs",
+          "year": 2023,
+          "source": "https://arxiv.org/html/2306.05064v2#bib.bib39",
+          "referenceTextSha256": "18788723ac4927cb4ad3a934e96c21f97cfd8c474a829180934a73ad404a2700"
+        },
+        {
+          "title": "Language Models are Unsupervised Multitask Learners",
+          "year": 2019,
+          "source": "https://arxiv.org/html/2306.05064v2#bib.bib40",
+          "referenceTextSha256": "41664bcaed605d2faccc24a2427e5376c4b9b9e1d5f951697eefe1592ececd12"
+        },
+        {
+          "title": "Exploring the Limits of Transfer Learning with a Unified Text-to-Text Transformer",
+          "year": 2019,
+          "source": "https://arxiv.org/html/2306.05064v2#bib.bib41",
+          "referenceTextSha256": "90d85ddf61fbb167a2dd0ef62c70af9a975652d008ca958205e175936311b810"
+        },
+        {
+          "title": "Multitask Prompted Training Enables Zero-Shot Task Generalization",
+          "year": 2021,
+          "source": "https://arxiv.org/html/2306.05064v2#bib.bib42",
+          "referenceTextSha256": "3e2bcf0b61c31368e839690cbf8f40260f4c12f71cdb9fc3708da9695ba7af3b"
+        },
+        {
+          "title": "Bio-Megatron: Larger Biomedical Domain Language Model",
+          "year": 2020,
+          "source": "https://arxiv.org/html/2306.05064v2#bib.bib43",
+          "referenceTextSha256": "2070c5e76cd3c78bcab148d041968bee3f51bb17ce4fa33dcf7518933fc87d96"
+        },
+        {
+          "title": "Large Language Models Encode Clinical Knowledge",
+          "year": 2022,
+          "source": "https://arxiv.org/html/2306.05064v2#bib.bib44",
+          "referenceTextSha256": "d54d8a195e40ab49d358eb68479ba7a73c7a64d85902684f7ae90d2485b14b33"
+        },
+        {
+          "title": "Stanford Alpaca: An Instruction-following LLaMA model",
+          "year": 2023,
+          "source": "https://arxiv.org/html/2306.05064v2#bib.bib45",
+          "referenceTextSha256": "b4c1e838658036532282297ea6342e0e3a9e4e547c093a499386f20e0484667f"
+        },
+        {
+          "title": "Galactica: A Large Language Model for Science",
+          "year": 2022,
+          "source": "https://arxiv.org/html/2306.05064v2#bib.bib46",
+          "referenceTextSha256": "4aca6dcd11b560f98841eaed269ed0a73fc308fba88e37db30a49f3cba864c78"
+        },
+        {
+          "title": "Introducing MPT-7B: A New Standard for Open-Source, ly Usable LLMs",
+          "year": 2023,
+          "source": "https://arxiv.org/html/2306.05064v2#bib.bib47",
+          "referenceTextSha256": "3911e446e2ecd10def13e8a76d44d3ea219f03f1a7841fc904fdba820a24bfd5"
+        },
+        {
+          "title": "LLaMA: Open and Efficient Foundation Language Models",
+          "year": 2023,
+          "source": "https://arxiv.org/html/2306.05064v2#bib.bib48",
+          "referenceTextSha256": "bf5cce71d2d42d75965101746910ca204174b682b235fd5d68557143ea82ce58"
+        },
+        {
+          "title": "Pre-trained Language Models in Biomedical Domain: A Systematic Survey",
+          "year": 2021,
+          "source": "https://arxiv.org/html/2306.05064v2#bib.bib49",
+          "referenceTextSha256": "02e93d9b3c1a46559a49aa25f2382fa1f46a3c5a1eb23e0036481373699bd144"
+        },
+        {
+          "title": "The Deep-Time Digital Earth program: data-driven discovery in geosciences",
+          "year": 2021,
+          "source": "https://arxiv.org/html/2306.05064v2#bib.bib50",
+          "referenceTextSha256": "0678b81214612d6efd21fd2368455a891746ef93ab2a9c6195c54683d1f1a786"
+        },
+        {
+          "title": "Self-Instruct: Aligning Language Model with Self Generated Instructions",
+          "year": 2022,
+          "source": "https://arxiv.org/html/2306.05064v2#bib.bib51",
+          "referenceTextSha256": "e0f6d2cf09d8b928acd45818a1b1fb432eb7631c648e9f0ace2dcd8963a3a719"
+        },
+        {
+          "title": "Chain of Thought Prompting Elicits Reasoning in Large Language Models",
+          "year": 2022,
+          "source": "https://arxiv.org/html/2306.05064v2#bib.bib52",
+          "referenceTextSha256": "4a454e6d3b0f9fc3e4e3467d11c1d4ae90c9df51fa0b3bae3a97d7bb1695a7ab"
+        },
+        {
+          "title": "Baize: An Open-Source Chat Model with Parameter-Efficient Tuning on Self-Chat Data",
+          "year": 2023,
+          "source": "https://arxiv.org/html/2306.05064v2#bib.bib53",
+          "referenceTextSha256": "2f1867531890ae72947e273f3b32bfed7abfd65541791948ef1018c70ab18155"
+        },
+        {
+          "title": "Exploring and Verbalizing Academic Ideas by Concept Co-occurrence. In Proceedings of the 61st Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers) . Association for Computational Linguistics, Toronto, Canada, 13001–13027",
+          "year": 2023,
+          "source": "https://arxiv.org/html/2306.05064v2#bib.bib54",
+          "referenceTextSha256": "feaa537f171671aa89c16c69897253b93ec181b03287fa735a3b4712e40b6ac9"
+        },
+        {
+          "title": "reStructured Pre-training",
+          "year": 2022,
+          "source": "https://arxiv.org/html/2306.05064v2#bib.bib55",
+          "referenceTextSha256": "d766f6e9f1387c5f2099b97089d5aba97b0e1a26f11237f7cf2e3ab47f5e27d0"
+        },
+        {
+          "title": "GLM-130B: An Open Bilingual Pre-trained Model",
+          "year": 2022,
+          "source": "https://arxiv.org/html/2306.05064v2#bib.bib56",
+          "referenceTextSha256": "96f3e7593dd8511917a5975f765e039036a35e3822d7264d2cf9bae4c6708ffa"
+        },
+        {
+          "title": "DeepShovel: An Online Collaborative Platform for Data Extraction in Geoscience Literature with AI Assistance",
+          "year": 2022,
+          "source": "https://arxiv.org/html/2306.05064v2#bib.bib57",
+          "referenceTextSha256": "fd739857b44c5be1a573c6f461117c4690740a7e6076828ec392ff3f2a84b134"
+        }
+      ],
+      "frontierReferenceCandidates": [
+        {
+          "candidate": "candidate-7c0954150d3856a6",
+          "title": "A Multi-Modal Geographic Pre-Training Method",
+          "year": 2023,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2306.05064v2#bib.bib12",
+          "existingPaperId": null
+        },
+        {
+          "candidate": "candidate-5acf59a8182db94f",
+          "title": "ERNIE-GeoL: A Geography-and-Language Pre-trained Model and its Applications in Baidu Maps",
+          "year": 2022,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2306.05064v2#bib.bib21",
+          "existingPaperId": null
+        },
+        {
+          "candidate": "candidate-0ee6e6aff1dfbcf8",
+          "title": "On the Opportunities and Challenges of Foundation Models for Geospatial Artificial Intelligence",
+          "year": 2023,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2306.05064v2#bib.bib32",
+          "existingPaperId": null
+        },
+        {
+          "candidate": "candidate-9078c04972223dfa",
+          "title": "DeepShovel: An Online Collaborative Platform for Data Extraction in Geoscience Literature with AI Assistance",
+          "year": 2022,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2306.05064v2#bib.bib57",
+          "existingPaperId": null
+        }
+      ],
+      "reviewedSectionEvidence": [
+        {
+          "heading": "2. Related Work",
+          "sha256": "fb3743c9d895355f008acc8b1a0e40aaed24cc10ab9247de92a8f3b1f5909b57",
+          "excerptCharacters": 1500
+        }
+      ]
+    },
+    "2406.13948": {
+      "arxiv": "2406.13948",
+      "candidate": "candidate-46dbd8ca5afae0aa",
+      "title": "CityGPT: Empowering Urban Spatial Cognition of Large Language Models",
+      "source": "https://arxiv.org/html/2406.13948v2",
+      "checkedAt": "2026-12-07T00:44:57+00:00",
+      "downloadedPdf": false,
+      "status": "primary-bibliography-parsed",
+      "resolvedUrl": "https://arxiv.org/html/2406.13948v2",
+      "sourceSha256": "3e383ebef79b398e31f958f797f61e1575e6b8fe18ee9a39ed8e8adbe95bb697",
+      "sectionHeadings": [
+        "1. Introduction",
+        "2. Methods",
+        "2.1. CityInstruction Construction",
+        "2.1.1. CityQA-Single Step Exploration",
+        "2.1.2. CityWalk-Multi Step Exploration",
+        "2.1.3. CityReasoning-Exploration with Explicit Spatial Reasoning Steps",
+        "2.2. SWFT : Self-Weighted Fine-Tuning",
+        "2.2.1. General Instruction Data",
+        "2.2.2. Self-Weighted Fine-Tuning",
+        "2.3. CityEval Benchmark",
+        "2.3.1. City Image-Fundamental Elements of The City In the Mind",
+        "2.3.2. Urban Semantics-Human Activities and Urban Environment",
+        "2.3.3. Spatial Reasoning-Reasoning in Urban Space",
+        "2.3.4. Urban Composite Tasks-Solving Realistic Urban Tasks",
+        "3. Experiments",
+        "3.1. Settings",
+        "3.1.1. General Evaluation Tasks",
+        "3.1.2. Evaluation Metrics",
+        "3.1.3. Evaluation Cities",
+        "3.1.4. LLM Baselines",
+        "3.2. Overall Performance on CityEval",
+        "3.3. General Capabilities and Self-Weighted Fine-Tuning of CityGPT",
+        "3.4. Spatial Transferability and Downstream Task Applicability",
+        "3.5. Instruction Training Data Ablation Study",
+        "4. Related Work",
+        "5. Conclusion",
+        "References",
+        "Appendix A Appendix",
+        "A.1. Comparison of CityEval with other Benchmarks",
+        "A.2. SWFT Validation in Other Cities",
+        "A.3. Effects of the LLM Size",
+        "A.4. Additional Results of SimpleData",
+        "A.5. Extended Results of Spatial Transferability",
+        "A.6. Data Statistics",
+        "A.7. Description of Urban Composite Tasks",
+        "A.8. Hyper-parameter Settings",
+        "Instructions for reporting errors"
+      ],
+      "bibliographyCount": 61,
+      "parsedBibliographyTitles": 55,
+      "tableCount": 14,
+      "figureCount": 11,
+      "references": [
+        {
+          "title": "Llemma: An open language model for mathematics",
+          "year": 2023,
+          "source": "https://arxiv.org/html/2406.13948v2#bib.bib3",
+          "referenceTextSha256": "c886dd27f82db3a6790f6a4adf191a73a144907be265270997022f0e777d219b",
+          "arxiv": "2310.10631"
+        },
+        {
+          "title": "LAMP: A Language Model on the Map",
+          "year": 2024,
+          "source": "https://arxiv.org/html/2406.13948v2#bib.bib5",
+          "referenceTextSha256": "7a6555e851f4eff2ff03133e37a10a5ff16a0e8806f7aa5d1e44d5e321be7b79",
+          "arxiv": "2403.09059"
+        },
+        {
+          "title": "Are large language models geospatially knowledgeable?. In Proceedings of the 31st ACM International Conference on Advances in Geographic Information Systems . 1–4",
+          "year": 2023,
+          "source": "https://arxiv.org/html/2406.13948v2#bib.bib6",
+          "referenceTextSha256": "5515675bcf324aab2055b3b3d3c6a603b0d02f1dd24166e3958d859d2ece52f1"
+        },
+        {
+          "title": "Language models are few-shot learners",
+          "year": 2020,
+          "source": "https://arxiv.org/html/2406.13948v2#bib.bib7",
+          "referenceTextSha256": "48247c48f6519805d6e0b878905c41ba65aa502dfb6e070d0ffa3e7f36acf9df"
+        },
+        {
+          "title": "Training verifiers to solve math word problems",
+          "year": 2021,
+          "source": "https://arxiv.org/html/2406.13948v2#bib.bib8",
+          "referenceTextSha256": "a025744762a69f21c3478ccd2f24fb1a39d7cc115170835df76586cfbc5cf0bc",
+          "arxiv": "2110.14168"
+        },
+        {
+          "title": "OpenCompass: A Universal Evaluation Platform for Foundation Models",
+          "year": 2023,
+          "source": "https://arxiv.org/html/2406.13948v2#bib.bib9",
+          "referenceTextSha256": "e9c0f9ef52f01f245c1248a41239050b0f33d818714bb28323530b11f5c27678"
+        },
+        {
+          "title": "Entropy of city street networks linked to future spatial navigation ability",
+          "year": 2022,
+          "source": "https://arxiv.org/html/2406.13948v2#bib.bib10",
+          "referenceTextSha256": "6ecd40e9b55eb46c030f8d82ff5982f849d7bb49aa47d051f6b6dbb8ed0dea24"
+        },
+        {
+          "title": "K2: A foundation language model for geoscience knowledge understanding and utilization. In Proceedings of the 17th ACM International Conference on Web Search and Data Mining . 161–170",
+          "year": 2024,
+          "source": "https://arxiv.org/html/2406.13948v2#bib.bib11",
+          "referenceTextSha256": "8b8c068d4522b5f9663d505142dccd1b6086ef4fc4c7136f312c6f210987cd7b"
+        },
+        {
+          "title": "Understanding World or Predicting Future? A Comprehensive Survey of World Models",
+          "year": 2024,
+          "source": "https://arxiv.org/html/2406.13948v2#bib.bib12",
+          "referenceTextSha256": "0b1a95d3ec24d2eb7add3b910c6fdc21f0266aa8ccbaf32f407f1116f00e29ad",
+          "arxiv": "2411.14499"
+        },
+        {
+          "title": "Enhancing chat language models by scaling high-quality instructional conversations",
+          "year": 2023,
+          "source": "https://arxiv.org/html/2406.13948v2#bib.bib13",
+          "referenceTextSha256": "29c75a88ee97e829f6591421450a389a0e2720c5d6897d13125921dfc8c1f632",
+          "arxiv": "2305.14233"
+        },
+        {
+          "title": "How abilities in large language models are affected by supervised fine-tuning data composition",
+          "year": 2023,
+          "source": "https://arxiv.org/html/2406.13948v2#bib.bib14",
+          "referenceTextSha256": "524af09b975d6412bc7fd8997dbeccc7989bc71298408493f6dec30263bae547",
+          "arxiv": "2310.05492"
+        },
+        {
+          "title": "The Llama 3 Herd of Models",
+          "year": 2024,
+          "source": "https://arxiv.org/html/2406.13948v2#bib.bib15",
+          "referenceTextSha256": "f80900699ce71d0b641169cdbe4d7bf112ec0333363d2dd576c49a37a1bed2c6"
+        },
+        {
+          "title": "The cognitive map in humans: spatial navigation and beyond",
+          "year": 2017,
+          "source": "https://arxiv.org/html/2406.13948v2#bib.bib16",
+          "referenceTextSha256": "c78742a2c17c88fdb3825b46e6f173473e1ad62a057142f10229887d0edb7d51"
+        },
+        {
+          "title": "From cognitive maps to spatial schemas",
+          "year": 2023,
+          "source": "https://arxiv.org/html/2406.13948v2#bib.bib17",
+          "referenceTextSha256": "d2c3eebfd776ea6558bdbe34439cd941ac005e78c265bd86c8695713d590b055"
+        },
+        {
+          "title": "AgentMove: A large language model based agentic framework for zero-shot next location prediction. In NAACL ",
+          "year": 2025,
+          "source": "https://arxiv.org/html/2406.13948v2#bib.bib18",
+          "referenceTextSha256": "e2ef50c3ccc43290b27d706b86d13aafae41cdedd4d4b2d78f034d0499d7d96a"
+        },
+        {
+          "title": "A Survey of Large Language Model-Powered Spatial Intelligence Across Scales: Advances in Embodied Agents, Smart Cities, and Earth Science",
+          "year": 2025,
+          "source": "https://arxiv.org/html/2406.13948v2#bib.bib19",
+          "referenceTextSha256": "93f2c2c800c5a337020eb9b61fd4dc36ed683994293457766dc9d52606ea5c8f",
+          "arxiv": "2504.09848"
+        },
+        {
+          "title": "On the Scaling Laws of Geographical Representation in Language Models",
+          "year": 2024,
+          "source": "https://arxiv.org/html/2406.13948v2#bib.bib20",
+          "referenceTextSha256": "980519e451043dac115835211237972d801f834e02c1c340fcf6f2eb574b77ed",
+          "arxiv": "2402.19406"
+        },
+        {
+          "title": "Accelerate: Training and inference at scale made simple, efficient and adaptable",
+          "year": 2022,
+          "source": "https://arxiv.org/html/2406.13948v2#bib.bib21",
+          "referenceTextSha256": "46cac63c87c0164c057013d4dd5ff257b29aa9c0305c47e3d15cfd6b4c5b70b0"
+        },
+        {
+          "title": "Language models represent space and time",
+          "year": 2023,
+          "source": "https://arxiv.org/html/2406.13948v2#bib.bib22",
+          "referenceTextSha256": "ed4a754aa843d8feeb33c41d00b8a6a46ded6bd18ad51343c4c9f8f50248fb1e",
+          "arxiv": "2310.02207"
+        },
+        {
+          "title": "Measuring massive multitask language understanding",
+          "year": 2020,
+          "source": "https://arxiv.org/html/2406.13948v2#bib.bib23",
+          "referenceTextSha256": "3f2d1404156fa8a6312b65f0efc94237029ad3714c2b8757755f7f5730036149",
+          "arxiv": "2009.03300"
+        },
+        {
+          "title": "ERNIE-GeoL: A Geography-and-Language Pre-trained Model and its Applications in Baidu Maps. In Proceedings of the 28th ACM SIGKDD Conference on Knowledge Discovery and Data Mining . 3029–3039",
+          "year": 2022,
+          "source": "https://arxiv.org/html/2406.13948v2#bib.bib24",
+          "referenceTextSha256": "3ebff162c84950cc129db1ae98cf154a2a8a7dc4d81f19d1042ff00c0aae4843"
+        },
+        {
+          "title": "Efficient memory management for large language model serving with pagedattention. In Proceedings of the 29th Symposium on Operating Systems Principles . 611–626",
+          "year": 2023,
+          "source": "https://arxiv.org/html/2406.13948v2#bib.bib25",
+          "referenceTextSha256": "561b252fd7f52c4d0eb85fcec6b56bc045ba5ad84b991f1c3b9b6c4f81cb849a"
+        },
+        {
+          "title": "Platypus: Quick, cheap, and powerful refinement of llms",
+          "year": 2023,
+          "source": "https://arxiv.org/html/2406.13948v2#bib.bib26",
+          "referenceTextSha256": "e679e97f1b6db597b1df112776b2d8da2882e65e966d03a6cb72ba9845f739ee",
+          "arxiv": "2308.07317"
+        },
+        {
+          "title": "Geoglue: A geographic language understanding evaluation benchmark",
+          "year": 2023,
+          "source": "https://arxiv.org/html/2406.13948v2#bib.bib27",
+          "referenceTextSha256": "3a29cf26ab9eb59d1c1e41f27e084d455fbeccc6eb409ff291c4c3db7ea22f48",
+          "arxiv": "2305.06545"
+        },
+        {
+          "title": "Pre-trained language models for interactive decision-making",
+          "year": 2022,
+          "source": "https://arxiv.org/html/2406.13948v2#bib.bib28",
+          "referenceTextSha256": "48a67b078b33146e157de30fa3f5a268dd4ce306af0b3a8bed65bdaf6e12720a"
+        },
+        {
+          "title": "SpaBERT: A Pretrained Language Model from Geographic Data for Geo-Entity Representation",
+          "year": 2022,
+          "source": "https://arxiv.org/html/2406.13948v2#bib.bib29",
+          "referenceTextSha256": "677bd3e3c42f5e4f2458e5565246a451407fed6749e1c6173cf17d25b848a5e2",
+          "arxiv": "2210.12213"
+        },
+        {
+          "title": "Geolm: Empowering language models for geospatially grounded language understanding",
+          "year": 2023,
+          "source": "https://arxiv.org/html/2406.13948v2#bib.bib30",
+          "referenceTextSha256": "4d5c0cddd2e192f76a96cc2a731c7b50b458ae2edcfc815e0153be68b40a69fe",
+          "arxiv": "2310.14478"
+        },
+        {
+          "title": "Urbankg: An urban knowledge graph system",
+          "year": 2023,
+          "source": "https://arxiv.org/html/2406.13948v2#bib.bib31",
+          "referenceTextSha256": "998f45755edef5be87ec0372148517aa89a5e9466b26cd4eb8c95d232d3a5cc7"
+        },
+        {
+          "title": "On the opportunities and challenges of foundation models for geospatial artificial intelligence",
+          "year": 2023,
+          "source": "https://arxiv.org/html/2406.13948v2#bib.bib33",
+          "referenceTextSha256": "b49ad59b6fa079f6e43ec49dab7ddb4e38457a466af9242aed2cbc8cf467431d",
+          "arxiv": "2304.06798"
+        },
+        {
+          "title": "Geographic question answering: challenges, uniqueness, classification, and future directions",
+          "year": 2021,
+          "source": "https://arxiv.org/html/2406.13948v2#bib.bib34",
+          "referenceTextSha256": "4e36563432d569621d729099028f2097801a4439b782fcdce7c3a715dc5763d1"
+        },
+        {
+          "title": "Large language models are geographically biased",
+          "year": 2024,
+          "source": "https://arxiv.org/html/2406.13948v2#bib.bib35",
+          "referenceTextSha256": "fe9bb6e44a472015e4b4763bbef4f1c6c06aa798b6e3ebac107f65f6348379ac",
+          "arxiv": "2402.02680"
+        },
+        {
+          "title": "Geollm: Extracting geospatial knowledge from large language models",
+          "year": 2023,
+          "source": "https://arxiv.org/html/2406.13948v2#bib.bib36",
+          "referenceTextSha256": "c58e1ecd08cb16356f94b5dd803445d106a101e69ac3f1a3969cf9d657b3cd20",
+          "arxiv": "2310.06213"
+        },
+        {
+          "title": "Introducing Meta Llama 3: The most capable openly available LLM to date",
+          "year": 2024,
+          "source": "https://arxiv.org/html/2406.13948v2#bib.bib37",
+          "referenceTextSha256": "bdb070277c155ee8d6bb0757a493adc870c5762c20baf5679df64f7366e03f83"
+        },
+        {
+          "title": "Transfer learning with synthetic corpora for spatial role labeling and reasoning",
+          "year": 2022,
+          "source": "https://arxiv.org/html/2406.13948v2#bib.bib38",
+          "referenceTextSha256": "47916faccaf867b01c0165ad85779762bcc5bd9d8d073309d138da485c1db352",
+          "arxiv": "2210.16952"
+        },
+        {
+          "title": "Evaluating cognitive maps and planning in large language models with CogEval",
+          "year": 2024,
+          "source": "https://arxiv.org/html/2406.13948v2#bib.bib39",
+          "referenceTextSha256": "5613bfe2751ff596b83a5f4b9bd0620bcc81cccdbdc2ffa87aca29ce2588552e"
+        },
+        {
+          "title": "Template-based question answering over linked geospatial data. In Proceedings of the 12th workshop on geographic information retrieval . 1–10",
+          "year": 2018,
+          "source": "https://arxiv.org/html/2406.13948v2#bib.bib41",
+          "referenceTextSha256": "f77f08a3e70b44f5407c87be14693d3b8948fd1b74138c27f1ddb78e96c77799"
+        },
+        {
+          "title": "GPT4GEO: How a Language Model Sees the World’s Geography",
+          "year": 2023,
+          "source": "https://arxiv.org/html/2406.13948v2#bib.bib42",
+          "referenceTextSha256": "81e5f83975ea4c758333cde9f6cc6a734cd0c8d9227f87d8a779eb617e25fefd",
+          "arxiv": "2306.00020"
+        },
+        {
+          "title": "Beyond Imitation: Generating Human Mobility from Context-aware Reasoning with Large Language Models",
+          "year": 2024,
+          "source": "https://arxiv.org/html/2406.13948v2#bib.bib43",
+          "referenceTextSha256": "ec4cd229ee64e0bd6cb93560183e5f0c3ce6c78135fcf0a56a8c2122fc2c5144",
+          "arxiv": "2402.09836"
+        },
+        {
+          "title": "Stepgame: A new benchmark for robust multi-hop spatial reasoning in texts. In Proceedings of the AAAI conference on artificial intelligence , Vol. 36. 11321–11329",
+          "year": 2022,
+          "source": "https://arxiv.org/html/2406.13948v2#bib.bib44",
+          "referenceTextSha256": "4a933452969c2602bdf704b757ebb6a27d4c1220bec0abc5ba5de45a98894623"
+        },
+        {
+          "title": "Large language models encode clinical knowledge",
+          "year": 2023,
+          "source": "https://arxiv.org/html/2406.13948v2#bib.bib45",
+          "referenceTextSha256": "8fcd3544989f1c756bdef88a18971b7a6ad85c2c496260c469e3816e72be4f40"
+        },
+        {
+          "title": "Challenging big-bench tasks and whether chain-of-thought can solve them",
+          "year": 2022,
+          "source": "https://arxiv.org/html/2406.13948v2#bib.bib46",
+          "referenceTextSha256": "225a3411c784cb3caca97553d6d975dd7908a4d99ffe6447ea46db5182a1937e",
+          "arxiv": "2210.09261"
+        },
+        {
+          "title": "Qwen2.5: A Party of Foundation Models",
+          "year": 2024,
+          "source": "https://arxiv.org/html/2406.13948v2#bib.bib49",
+          "referenceTextSha256": "5a98aa61851094ff068d994080492e47164a95d72e3a919aaa8e2f987786525a"
+        },
+        {
+          "title": "Llama 2: Open foundation and fine-tuned chat models",
+          "year": 2023,
+          "source": "https://arxiv.org/html/2406.13948v2#bib.bib50",
+          "referenceTextSha256": "f04ea80acee5cdabd85c5ba5ab02b4049cde8a39bd6c206e11a6cc31f67662b0",
+          "arxiv": "2307.09288"
+        },
+        {
+          "title": "Where would i go next? large language models as human mobility predictors",
+          "year": 2023,
+          "source": "https://arxiv.org/html/2406.13948v2#bib.bib51",
+          "referenceTextSha256": "632e03a41108e21d0bde0f5f637254e758c1ac89a31827ebb37f5a79a3547839",
+          "arxiv": "2308.15197"
+        },
+        {
+          "title": "Optimizing and Fine-tuning Large Language Model for Urban Renewal",
+          "year": 2023,
+          "source": "https://arxiv.org/html/2406.13948v2#bib.bib52",
+          "referenceTextSha256": "980c4692eb9405763cbf1a34e80deaef21409c859a24889e6e3e79402d82b389",
+          "arxiv": "2311.15490"
+        },
+        {
+          "title": "Emergent abilities of large language models",
+          "year": 2022,
+          "source": "https://arxiv.org/html/2406.13948v2#bib.bib53",
+          "referenceTextSha256": "0a8e7bacbdacd3fd4d7dbf39e2b5c6e2e7218b1f55f876c5cdf874afb96efc90",
+          "arxiv": "2206.07682"
+        },
+        {
+          "title": "Bloomberggpt: A large language model for finance",
+          "year": 2023,
+          "source": "https://arxiv.org/html/2406.13948v2#bib.bib54",
+          "referenceTextSha256": "e1f17d0e1309462f2761707aedb6d7eb4ba9166d34cfa206896ebfe63d433c21",
+          "arxiv": "2303.17564"
+        },
+        {
+          "title": "Language models meet world models: Embodied experiences enhance language models",
+          "year": 2024,
+          "source": "https://arxiv.org/html/2406.13948v2#bib.bib55",
+          "referenceTextSha256": "0b119fc5202cab4883bd6bed36f1076606cd36763cd1cb33780330d67b1dbd4e"
+        },
+        {
+          "title": "Large language models for generative information extraction: A survey",
+          "year": 2023,
+          "source": "https://arxiv.org/html/2406.13948v2#bib.bib56",
+          "referenceTextSha256": "8f6481841669894ef66bb39b560b84a6594afa0f70496b179698cf48748ce802",
+          "arxiv": "2312.17617"
+        },
+        {
+          "title": "Evaluating Spatial Understanding of Large Language Models",
+          "year": 2023,
+          "source": "https://arxiv.org/html/2406.13948v2#bib.bib57",
+          "referenceTextSha256": "a28a553caee4cbde03fa5c8cc014f8068ce37973043dc92113e9842b9c02e09c",
+          "arxiv": "2310.14540"
+        },
+        {
+          "title": "Discovering regions of different functions in a city using human mobility and POIs. In Proceedings of the 18th ACM SIGKDD international conference on Knowledge discovery and data mining . 186–194",
+          "year": 2012,
+          "source": "https://arxiv.org/html/2406.13948v2#bib.bib58",
+          "referenceTextSha256": "ab4b4ca869b015839711277a17d2ac51f4f33378bc9ad00b18be32b9edca6338"
+        },
+        {
+          "title": "Agenttuning: Enabling generalized agent abilities for llms",
+          "year": 2023,
+          "source": "https://arxiv.org/html/2406.13948v2#bib.bib59",
+          "referenceTextSha256": "50766aed474dd30d9edb466a9d1db3dd79f0bb87755d5679b0928291225c7b00",
+          "arxiv": "2310.12823"
+        },
+        {
+          "title": "Glm-130b: An open bilingual pre-trained model",
+          "year": 2022,
+          "source": "https://arxiv.org/html/2406.13948v2#bib.bib60",
+          "referenceTextSha256": "2e77fd17acb7056c88f70d20e4f12d24187dc37b3fcd4379493d873bfaf4dee6",
+          "arxiv": "2210.02414"
+        },
+        {
+          "title": "How to Enable LLM with 3D Capacity? A Survey of Spatial Reasoning in LLM",
+          "year": 2025,
+          "source": "https://arxiv.org/html/2406.13948v2#bib.bib61",
+          "referenceTextSha256": "06cd81d89757b8a4fd58ff892ee49b4d5f338555660f0a626886600997be6126"
+        },
+        {
+          "title": "A survey of large language models",
+          "year": 2023,
+          "source": "https://arxiv.org/html/2406.13948v2#bib.bib62",
+          "referenceTextSha256": "ed79568bad6f98e9a19f3e38816803441dda6d79d4f076a6c87ffdf86de2ed16",
+          "arxiv": "2303.18223"
+        }
+      ],
+      "frontierReferenceCandidates": [
+        {
+          "candidate": "candidate-5f9f2c0850f40dc4",
+          "title": "LAMP: A Language Model on the Map",
+          "year": 2024,
+          "arxiv": "2403.09059",
+          "source": "https://arxiv.org/html/2406.13948v2#bib.bib5",
+          "existingPaperId": null
+        },
+        {
+          "candidate": "candidate-5aef8ed5251b8567",
+          "title": "Are large language models geospatially knowledgeable?. In Proceedings of the 31st ACM International Conference on Advances in Geographic Information Systems . 1–4",
+          "year": 2023,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2406.13948v2#bib.bib6",
+          "existingPaperId": null
+        },
+        {
+          "candidate": "candidate-8bcea8e225acd251",
+          "title": "K2: A foundation language model for geoscience knowledge understanding and utilization. In Proceedings of the 17th ACM International Conference on Web Search and Data Mining . 161–170",
+          "year": 2024,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2406.13948v2#bib.bib11",
+          "existingPaperId": null
+        },
+        {
+          "candidate": "candidate-339cc3d8b0da8d5a",
+          "title": "From cognitive maps to spatial schemas",
+          "year": 2023,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2406.13948v2#bib.bib17",
+          "existingPaperId": null
+        },
+        {
+          "candidate": "candidate-0c3ab605dbe1815d",
+          "title": "On the Scaling Laws of Geographical Representation in Language Models",
+          "year": 2024,
+          "arxiv": "2402.19406",
+          "source": "https://arxiv.org/html/2406.13948v2#bib.bib20",
+          "existingPaperId": null
+        },
+        {
+          "candidate": "candidate-816d99035da9026f",
+          "title": "ERNIE-GeoL: A Geography-and-Language Pre-trained Model and its Applications in Baidu Maps. In Proceedings of the 28th ACM SIGKDD Conference on Knowledge Discovery and Data Mining . 3029–3039",
+          "year": 2022,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2406.13948v2#bib.bib24",
+          "existingPaperId": null
+        },
+        {
+          "candidate": "candidate-d5dbc98ae12454e3",
+          "title": "Geoglue: A geographic language understanding evaluation benchmark",
+          "year": 2023,
+          "arxiv": "2305.06545",
+          "source": "https://arxiv.org/html/2406.13948v2#bib.bib27",
+          "existingPaperId": null
+        },
+        {
+          "candidate": "candidate-d4796db1eeef795e",
+          "title": "SpaBERT: A Pretrained Language Model from Geographic Data for Geo-Entity Representation",
+          "year": 2022,
+          "arxiv": "2210.12213",
+          "source": "https://arxiv.org/html/2406.13948v2#bib.bib29",
+          "existingPaperId": "arxiv-2210.12213"
+        },
+        {
+          "candidate": "candidate-cc59ba33137c19d6",
+          "title": "Geolm: Empowering language models for geospatially grounded language understanding",
+          "year": 2023,
+          "arxiv": "2310.14478",
+          "source": "https://arxiv.org/html/2406.13948v2#bib.bib30",
+          "existingPaperId": "arxiv-2310.14478"
+        },
+        {
+          "candidate": "candidate-25f2f7e4139cbda3",
+          "title": "Urbankg: An urban knowledge graph system",
+          "year": 2023,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2406.13948v2#bib.bib31",
+          "existingPaperId": null
+        },
+        {
+          "candidate": "candidate-0ee6e6aff1dfbcf8",
+          "title": "On the opportunities and challenges of foundation models for geospatial artificial intelligence",
+          "year": 2023,
+          "arxiv": "2304.06798",
+          "source": "https://arxiv.org/html/2406.13948v2#bib.bib33",
+          "existingPaperId": null
+        },
+        {
+          "candidate": "candidate-235016cc483baeca",
+          "title": "Large language models are geographically biased",
+          "year": 2024,
+          "arxiv": "2402.02680",
+          "source": "https://arxiv.org/html/2406.13948v2#bib.bib35",
+          "existingPaperId": "arxiv-2402.02680"
+        },
+        {
+          "candidate": "candidate-02ce1776eece9b0e",
+          "title": "Geollm: Extracting geospatial knowledge from large language models",
+          "year": 2023,
+          "arxiv": "2310.06213",
+          "source": "https://arxiv.org/html/2406.13948v2#bib.bib36",
+          "existingPaperId": "arxiv-2310.06213"
+        },
+        {
+          "candidate": "candidate-ece2b256357284ba",
+          "title": "Evaluating cognitive maps and planning in large language models with CogEval",
+          "year": 2024,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2406.13948v2#bib.bib39",
+          "existingPaperId": null
+        },
+        {
+          "candidate": "candidate-190a4fdf27836edf",
+          "title": "GPT4GEO: How a Language Model Sees the World’s Geography",
+          "year": 2023,
+          "arxiv": "2306.00020",
+          "source": "https://arxiv.org/html/2406.13948v2#bib.bib42",
+          "existingPaperId": null
+        },
+        {
+          "candidate": "candidate-ff3692977c296579",
+          "title": "Optimizing and Fine-tuning Large Language Model for Urban Renewal",
+          "year": 2023,
+          "arxiv": "2311.15490",
+          "source": "https://arxiv.org/html/2406.13948v2#bib.bib52",
+          "existingPaperId": null
+        }
+      ],
+      "reviewedSectionEvidence": [
+        {
+          "heading": "3. Experiments",
+          "sha256": "f01b37aca0beeab38e793c821f6e300a4fa8d6d10bdb5d6da629bf885c1f2275",
+          "excerptCharacters": 1500
+        },
+        {
+          "heading": "4. Related Work",
+          "sha256": "fefa3007393de97fe523878c311a39ead22ea634c083bbb13d6d51a3a4522dda",
+          "excerptCharacters": 1500
+        }
+      ]
+    },
+    "2407.11014": {
+      "arxiv": "2407.11014",
+      "candidate": "candidate-47aef2233398c8bb",
+      "title": "Geode: A Zero-shot Geospatial Question-Answering Agent with Explicit Reasoning and Precise Spatio-Temporal Retrieval",
+      "source": "https://arxiv.org/html/2407.11014v1",
+      "checkedAt": "2026-12-07T00:45:01+00:00",
+      "downloadedPdf": false,
+      "status": "primary-bibliography-parsed",
+      "resolvedUrl": "https://arxiv.org/html/2407.11014v1",
+      "sourceSha256": "d8ea8d3e642970862de04bfd95acc72ade7037108ecc8f929b8daab83f080221",
+      "sectionHeadings": [
+        "1 Introduction",
+        "2 Background and Related work",
+        "3 Methodology",
+        "3.1 System Architecture",
+        "4 Implementation",
+        "Geospatial expert pool",
+        "User workflow",
+        "5 Evaluation",
+        "5.1 Evaluation Approach",
+        "5.2 Metrics of Success",
+        "6 Discussion",
+        "7 Conclusion",
+        "References",
+        "Appendix",
+        "Base prompt",
+        "Instructions for reporting errors"
+      ],
+      "bibliographyCount": 29,
+      "parsedBibliographyTitles": 23,
+      "tableCount": 1,
+      "figureCount": 3,
+      "references": [
+        {
+          "title": "GeoTrellis: A geographic data processing engine for high performance applications",
+          "year": 2024,
+          "source": "https://arxiv.org/html/2407.11014v1#bib.bib3",
+          "referenceTextSha256": "f80ca61f06609ce65bee3a894a3b1932ecf4ea8f21e535856dab2f6630fc29f0"
+        },
+        {
+          "title": "Advances in geographic information systems",
+          "year": 1986,
+          "source": "https://arxiv.org/html/2407.11014v1#bib.bib4",
+          "referenceTextSha256": "82de6414b2b259e6ce707d592f31d65946295d73cc806f358c925c1f1c082ac5"
+        },
+        {
+          "title": "Gemini: A Family of Highly Capable Multimodal Models",
+          "year": 2023,
+          "source": "https://arxiv.org/html/2407.11014v1#bib.bib5",
+          "referenceTextSha256": "bd4c4d8bfd04a7aa56a61ef2d8a9d615d5c9313e17bfe1c854c85fba715421a7",
+          "arxiv": "2312.11805"
+        },
+        {
+          "title": "Welcome to OpenStreetMap!",
+          "year": 2024,
+          "source": "https://arxiv.org/html/2407.11014v1#bib.bib6",
+          "referenceTextSha256": "4baf816627353f200889bb26c8d19979d62376f5d0731da333063bbd94b9e604"
+        },
+        {
+          "title": "10 Free GIS Data Sources: Best Global Raster and Vector Datasets",
+          "year": 2023,
+          "source": "https://arxiv.org/html/2407.11014v1#bib.bib10",
+          "referenceTextSha256": "6e6e9387f92f31352cd02d56ff3156ec167109576b56afaf7d014dd3d3e266d3"
+        },
+        {
+          "title": "GeoMesa: a distributed architecture for spatio-temporal fusion",
+          "year": 2015,
+          "source": "https://arxiv.org/html/2407.11014v1#bib.bib11",
+          "referenceTextSha256": "246adfe87ea1934c2a15b50b8b16b76f96175e7b30ecc820e0eaa2ef9b27361d"
+        },
+        {
+          "title": "An experimental study of big spatial data systems",
+          "year": 2016,
+          "source": "https://arxiv.org/html/2407.11014v1#bib.bib12",
+          "referenceTextSha256": "b9401cffbec0c6a4b97c7b345c324977b884654c8cee55ebcbfce9322989b303"
+        },
+        {
+          "title": "Foundation Models for Generalist Geospatial Artificial Intelligence",
+          "year": 2023,
+          "source": "https://arxiv.org/html/2407.11014v1#bib.bib13",
+          "referenceTextSha256": "393ff0b0ef400a0b6a4282dfd596705e3bb75c35cc85ffcf9a27f1b45698aed6",
+          "arxiv": "2310.18660"
+        },
+        {
+          "title": "Geographic Information Systems ",
+          "year": 2017,
+          "source": "https://arxiv.org/html/2407.11014v1#bib.bib14",
+          "referenceTextSha256": "8feee359b40163deb0332f0f2e69927c3b4175234ede8007e7de622088b9933e"
+        },
+        {
+          "title": "Sphere2vec: A general-purpose location representation learning over a spherical surface for large-scale geospatial predictions",
+          "year": 2023,
+          "source": "https://arxiv.org/html/2407.11014v1#bib.bib15",
+          "referenceTextSha256": "d8db6ee1535a1a949e95e64270b9c5daa9df7381b58b3dae22b3e828c10166cf"
+        },
+        {
+          "title": "Geographic information system: Old principles with new capabilities",
+          "year": 2011,
+          "source": "https://arxiv.org/html/2407.11014v1#bib.bib16",
+          "referenceTextSha256": "99eca28ece470624acad3d479a64abc5704da94049e4e025718c872a64bf4f22"
+        },
+        {
+          "title": "Geollm: Extracting geospatial knowledge from large language models",
+          "year": 2024,
+          "source": "https://arxiv.org/html/2407.11014v1#bib.bib17",
+          "referenceTextSha256": "f060a2bbdd26ec23b143988117f12638d5b43f20e1634cfe1877b446b5122c81"
+        },
+        {
+          "title": "On limitations of the transformer architecture",
+          "year": 2024,
+          "source": "https://arxiv.org/html/2407.11014v1#bib.bib19",
+          "referenceTextSha256": "9ebf0a07a83b0674ba23651624a377f529945a0463124209ea40fff938534c23"
+        },
+        {
+          "title": "Learning transferable visual models from natural language supervision",
+          "year": 2021,
+          "source": "https://arxiv.org/html/2407.11014v1#bib.bib20",
+          "referenceTextSha256": "5ff037536c3f54b00689ea647ac9fa4b86c336f00fcd018e4b2adfaddeb00920"
+        },
+        {
+          "title": "Vipergpt: Visual inference via python execution for reasoning",
+          "year": 2023,
+          "source": "https://arxiv.org/html/2407.11014v1#bib.bib21",
+          "referenceTextSha256": "514c56a7aedc85e412e5682561ac372462a7bd98a32f2b4484a8242eed8ee107"
+        },
+        {
+          "title": "TheBloke/WizardCoder-Python-34B-V1.0-GPTQ",
+          "year": 2024,
+          "source": "https://arxiv.org/html/2407.11014v1#bib.bib22",
+          "referenceTextSha256": "6ff37f85d17de67ce56d8c15b0049a182295f0b0945a4bafabaf813e6415c4b7"
+        },
+        {
+          "title": "Attention is all you need",
+          "year": 2017,
+          "source": "https://arxiv.org/html/2407.11014v1#bib.bib23",
+          "referenceTextSha256": "75aed0ddedf14af131b6cee3d22f9b1f62f57bee4dfb79c07c6b4e8aeaab01e1"
+        },
+        {
+          "title": "Chain-of-thought prompting elicits reasoning in large language models",
+          "year": 2022,
+          "source": "https://arxiv.org/html/2407.11014v1#bib.bib24",
+          "referenceTextSha256": "629a5ee42f955a84b24d09942c3045de5c541c70895fcd3671aa076757fcebde"
+        },
+        {
+          "title": "Conic10k: A challenging math problem understanding and reasoning dataset",
+          "year": 2023,
+          "source": "https://arxiv.org/html/2407.11014v1#bib.bib25",
+          "referenceTextSha256": "593aee119dfa744181dab3d7e5bfb0db863cfaad60e40feec270cd4dd12aa3e5"
+        },
+        {
+          "title": "Tree of thoughts: Deliberate problem solving with large language models",
+          "year": 2023,
+          "source": "https://arxiv.org/html/2407.11014v1#bib.bib26",
+          "referenceTextSha256": "63db9b4eb76169dffa314fd08da67171055cd46d22b2f02ed6d2b788104e8fc2"
+        },
+        {
+          "title": "Geospark: a cluster computing framework for processing large-scale spatial data",
+          "year": 2015,
+          "source": "https://arxiv.org/html/2407.11014v1#bib.bib27",
+          "referenceTextSha256": "780ed8b36487daca55140a7a4787a202f9c930e9a66d34b2e64ace924968e818"
+        },
+        {
+          "title": "Geogpt: Understanding and processing geospatial tasks through an autonomous gpt",
+          "year": 2023,
+          "source": "https://arxiv.org/html/2407.11014v1#bib.bib28",
+          "referenceTextSha256": "2742b4b3357d2b71927a3b080d3b993fc7cfc4a306cf242c27fbdb24c260658f"
+        },
+        {
+          "title": "Toolqa: A dataset for llm question answering with external tools",
+          "year": 2023,
+          "source": "https://arxiv.org/html/2407.11014v1#bib.bib29",
+          "referenceTextSha256": "0737f85756438418ae91e3330616b0f5ea2bb134a3a04cfb522a57420adc70eb"
+        }
+      ],
+      "frontierReferenceCandidates": [
+        {
+          "candidate": "candidate-61d146853fffe321",
+          "title": "GeoTrellis: A geographic data processing engine for high performance applications",
+          "year": 2024,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2407.11014v1#bib.bib3",
+          "existingPaperId": null
+        },
+        {
+          "candidate": "candidate-92c1bbc31f76440f",
+          "title": "10 Free GIS Data Sources: Best Global Raster and Vector Datasets",
+          "year": 2023,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2407.11014v1#bib.bib10",
+          "existingPaperId": null
+        },
+        {
+          "candidate": "candidate-616a78cadfc85c06",
+          "title": "Foundation Models for Generalist Geospatial Artificial Intelligence",
+          "year": 2023,
+          "arxiv": "2310.18660",
+          "source": "https://arxiv.org/html/2407.11014v1#bib.bib13",
+          "existingPaperId": "arxiv-2310.18660"
+        },
+        {
+          "candidate": "candidate-5de8263e20e3d580",
+          "title": "Sphere2vec: A general-purpose location representation learning over a spherical surface for large-scale geospatial predictions",
+          "year": 2023,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2407.11014v1#bib.bib15",
+          "existingPaperId": null
+        },
+        {
+          "candidate": "candidate-02ce1776eece9b0e",
+          "title": "Geollm: Extracting geospatial knowledge from large language models",
+          "year": 2024,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2407.11014v1#bib.bib17",
+          "existingPaperId": "arxiv-2310.06213"
+        },
+        {
+          "candidate": "candidate-307614e0efcd6df9",
+          "title": "Geogpt: Understanding and processing geospatial tasks through an autonomous gpt",
+          "year": 2023,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2407.11014v1#bib.bib28",
+          "existingPaperId": null
+        }
+      ],
+      "reviewedSectionEvidence": [
+        {
+          "heading": "2 Background and Related work",
+          "sha256": "0caa650f7f6999989b0f3542988573dba888c38086a07726597731daca178324",
+          "excerptCharacters": 1500
+        }
+      ]
+    },
+    "2406.19065": {
+      "arxiv": "2406.19065",
+      "candidate": "candidate-38a65c5376d2104f",
+      "title": "STBench: Assessing the Ability of Large Language Models in Spatio-Temporal Analysis",
+      "source": "https://arxiv.org/html/2406.19065v1",
+      "checkedAt": "2026-12-07T00:45:05+00:00",
+      "downloadedPdf": false,
+      "status": "primary-bibliography-parsed",
+      "resolvedUrl": "https://arxiv.org/html/2406.19065v1",
+      "sourceSha256": "54451122ab7068e883ede3a82fe8d9110baea19abde83bf104313c552674e5a7",
+      "sectionHeadings": [
+        "1 Introduction",
+        "2 Related Work",
+        "3 Preliminary",
+        "4 Benchmark Construction",
+        "4.1 Overview",
+        "4.2 Knowledge comprehension",
+        "4.3 Spatio-temporal reasoning",
+        "4.4 Accurate computation",
+        "4.5 Downstream Applications",
+        "5 Experiments",
+        "5.1 Experimental setup",
+        "5.2 Main results",
+        "5.3 In-Context learning evaluation",
+        "5.4 Chain-of-thought evaluation",
+        "5.5 Fine-tuning Evaluation",
+        "6 Conclusion",
+        "Acknowledgements",
+        "References",
+        "Appendix",
+        "Appendix A Data Format",
+        "A.1 Prompt template for chatting models",
+        "A.2 Data Examples",
+        "A.2.1 Knowledge comprehension",
+        "A.2.2 Spatio-temporal reasoning",
+        "A.2.3 Accurate computation",
+        "A.2.4 Downstream Applications",
+        "Appendix B Experimental Details",
+        "B.1 Evaluated models",
+        "B.2 Detailed results",
+        "B.2.1 Basic prompt",
+        "B.2.2 In-context learning",
+        "B.2.3 Chain-of-thought",
+        "B.2.4 Fine-tuning",
+        "Instructions for reporting errors"
+      ],
+      "bibliographyCount": 37,
+      "parsedBibliographyTitles": 34,
+      "tableCount": 21,
+      "figureCount": 2,
+      "references": [
+        {
+          "title": "The falcon series of open language models",
+          "year": 2023,
+          "source": "https://arxiv.org/html/2406.19065v1#bib.bib1",
+          "referenceTextSha256": "dd23a124e708d9155fd11056eb9b9d5d6bf38d4252c525a8aacade7b950f5a32"
+        },
+        {
+          "title": "Deepseek LLM: scaling open-source language models with longtermism",
+          "year": 2024,
+          "source": "https://arxiv.org/html/2406.19065v1#bib.bib3",
+          "referenceTextSha256": "ccff8dea985b8f245a688b7abeef1cbdebb9ded70e875a3743efd65e925f1048"
+        },
+        {
+          "title": "A survey on evaluation of large language models",
+          "year": 2023,
+          "source": "https://arxiv.org/html/2406.19065v1#bib.bib4",
+          "referenceTextSha256": "91bc3882d29e6945b49542e3930bd7794984a3b1aeebcb02a00b62d5f0deb3d5"
+        },
+        {
+          "title": "Benchmarking large language models in retrieval-augmented generation",
+          "year": 2024,
+          "source": "https://arxiv.org/html/2406.19065v1#bib.bib5",
+          "referenceTextSha256": "10b8eb8b50fec4e697e7e1dbbcbb00d9d98edadfc4f7e31415bcf867fd4e2652"
+        },
+        {
+          "title": "Evaluating large language models trained on code",
+          "year": 2021,
+          "source": "https://arxiv.org/html/2406.19065v1#bib.bib6",
+          "referenceTextSha256": "f6782bcfcca30b89730a099a4b833a79887ba02bba511a817b2ba0c61b5bdd43"
+        },
+        {
+          "title": "Qlora: Efficient finetuning of quantized llms",
+          "year": 2023,
+          "source": "https://arxiv.org/html/2406.19065v1#bib.bib7",
+          "referenceTextSha256": "878830b7e38768df0ee51c65295d717c3399acea6e0c28feef9a2166f9b46c07"
+        },
+        {
+          "title": "GLM: general language model pretraining with autoregressive blank infilling",
+          "year": 2022,
+          "source": "https://arxiv.org/html/2406.19065v1#bib.bib8",
+          "referenceTextSha256": "b2cff340b6fbcdfdbe00a964cbbf76bc603a576376437376d40d3b6b3106d1d4"
+        },
+        {
+          "title": "Mapping essential urban land use categories in china (euluc-china): Preliminary results for",
+          "year": 2018,
+          "source": "https://arxiv.org/html/2406.19065v1#bib.bib9",
+          "referenceTextSha256": "2d3387077c9f7c44b41ec50ec870a02a17483349229ab71d9d3676d0be0bbc95"
+        },
+        {
+          "title": "Language models represent space and time",
+          "year": 2023,
+          "source": "https://arxiv.org/html/2406.19065v1#bib.bib10",
+          "referenceTextSha256": "ab51d25456fa212f8bd058f64b603693e23c659f1fec5559c279917be9dc0bdb"
+        },
+        {
+          "title": "Correctness comparison of chatgpt-4, bard, claude-2, and copilot for spatial tasks",
+          "year": 2024,
+          "source": "https://arxiv.org/html/2406.19065v1#bib.bib11",
+          "referenceTextSha256": "bb63ef6cff6d9dba24269eb2a9b4a3970b17aa0392eadc6d58a76ab414588345"
+        },
+        {
+          "title": "Evaluating the effectiveness of large language models in representing textual descriptions of geometry and spatial relations (short paper)",
+          "year": 2023,
+          "source": "https://arxiv.org/html/2406.19065v1#bib.bib12",
+          "referenceTextSha256": "33ddb7a1d50851beb8ae7fedc2179e8b7f5ac72dacd884de249d90a794c2ab0f"
+        },
+        {
+          "title": "Large models for time series and spatio-temporal data: A survey and outlook",
+          "year": 2023,
+          "source": "https://arxiv.org/html/2406.19065v1#bib.bib14",
+          "referenceTextSha256": "a486429b644bc06483df619d0e778085c2323ea85cc765bc1051f18bf7be1729"
+        },
+        {
+          "title": "Chatgpt for good? on opportunities and challenges of large language models for education",
+          "year": 2023,
+          "source": "https://arxiv.org/html/2406.19065v1#bib.bib15",
+          "referenceTextSha256": "3de705c491437e5a46a1826ba53d7f79780afe2e6e604848b546758836f48fe4"
+        },
+        {
+          "title": "Advancing spatial reasoning in large language models: An in-depth evaluation and enhancement using the stepgame benchmark",
+          "year": 2024,
+          "source": "https://arxiv.org/html/2406.19065v1#bib.bib16",
+          "referenceTextSha256": "ba9673d279beeda130cf11706a6b3d560a22407b7f019e6f7b0b74e96222fea9"
+        },
+        {
+          "title": "GPT-ST: generative pre-training of spatio-temporal graph neural networks",
+          "year": 2023,
+          "source": "https://arxiv.org/html/2406.19065v1#bib.bib17",
+          "referenceTextSha256": "f09cc34a21b0e012c88ed37625feeccdd508c251c3b84a8b4cb63b1b66f76680"
+        },
+        {
+          "title": "Urbangpt: Spatio-temporal large language models",
+          "year": 2024,
+          "source": "https://arxiv.org/html/2406.19065v1#bib.bib18",
+          "referenceTextSha256": "a2a1677482fe6e8247e8c81fc99020c0f56f9c4026cb547cfdc29e593b356a1d"
+        },
+        {
+          "title": "Geollm: Extracting geospatial knowledge from large language models",
+          "year": 2023,
+          "source": "https://arxiv.org/html/2406.19065v1#bib.bib19",
+          "referenceTextSha256": "fe8a4adfe99ed1753831782b5fe684bc125137d4d8316b4b9697301459d9f878"
+        },
+        {
+          "title": "Gemma: Open models based on gemini research and technology",
+          "year": 2024,
+          "source": "https://arxiv.org/html/2406.19065v1#bib.bib20",
+          "referenceTextSha256": "2186884b8058591f0565acda140dd60276426e0804455c78460bee0ed8208a13"
+        },
+        {
+          "title": "Transfer learning with synthetic corpora for spatial role labeling and reasoning",
+          "year": 2022,
+          "source": "https://arxiv.org/html/2406.19065v1#bib.bib21",
+          "referenceTextSha256": "4645f9d8c968696b1892de09afec439425eecf035aba96c7bcbb0cee4650bbf8"
+        },
+        {
+          "title": "SPARTQA: A textual question answering benchmark for spatial reasoning",
+          "year": 2021,
+          "source": "https://arxiv.org/html/2406.19065v1#bib.bib22",
+          "referenceTextSha256": "360aa50d5b1daef00bf88f9abcff7d364aef955f5125ba2a93c4241d22130a05"
+        },
+        {
+          "title": "Towards understanding the spatial literacy of chatgpt",
+          "year": 2023,
+          "source": "https://arxiv.org/html/2406.19065v1#bib.bib23",
+          "referenceTextSha256": "45a3c7c480977cee3b9104de677c2d3edf463946162b5c28f98631ad46a1229a"
+        },
+        {
+          "title": "GPT4GEO: how a language model sees the world’s geography",
+          "year": 2023,
+          "source": "https://arxiv.org/html/2406.19065v1#bib.bib25",
+          "referenceTextSha256": "4eb15227a0451cfee3827c711775b75900328fe22938b7910dd5a4a3be76af6e"
+        },
+        {
+          "title": "Charting new territories: Exploring the geographic and geospatial capabilities of multimodal llms",
+          "year": 2023,
+          "source": "https://arxiv.org/html/2406.19065v1#bib.bib26",
+          "referenceTextSha256": "0206d8723cf1a2c17ddbe4fe7123e7fbc18317ec3f271b51dbcb9c93d9fa0fda"
+        },
+        {
+          "title": "Stepgame: A new benchmark for robust multi-hop spatial reasoning in texts",
+          "year": 2022,
+          "source": "https://arxiv.org/html/2406.19065v1#bib.bib27",
+          "referenceTextSha256": "1558a7cb83e69f91a65f7e9c27fbafff7c44f2c8910c36204ca661bbae7472f5"
+        },
+        {
+          "title": "Large language models in medicine",
+          "year": 1930,
+          "source": "https://arxiv.org/html/2406.19065v1#bib.bib28",
+          "referenceTextSha256": "adc67e3638ee18b6e0d7d5c8e32faf09ac5ee58c75e5891dbbb6bbe1911adb76"
+        },
+        {
+          "title": "Llama 2: Open foundation and fine-tuned chat models",
+          "year": 2023,
+          "source": "https://arxiv.org/html/2406.19065v1#bib.bib29",
+          "referenceTextSha256": "4ac32e507aa2f20bf32c4cb0aeaaa731305c2c14ec0646ccc03e872e715880cb"
+        },
+        {
+          "title": "A survey on large language model based autonomous agents",
+          "year": 2024,
+          "source": "https://arxiv.org/html/2406.19065v1#bib.bib30",
+          "referenceTextSha256": "96cd6cfe5c6333530073b6814b028a3fab3e6f7ece9eb4a4eac3848d8fa8eafa"
+        },
+        {
+          "title": "Emergent abilities of large language models",
+          "year": 2022,
+          "source": "https://arxiv.org/html/2406.19065v1#bib.bib31",
+          "referenceTextSha256": "beb7e9206ec620d57c2f12ebae24b71afe527e5e352f059fa725d544187575d9"
+        },
+        {
+          "title": "Evaluating spatial understanding of large language models",
+          "year": 2023,
+          "source": "https://arxiv.org/html/2406.19065v1#bib.bib32",
+          "referenceTextSha256": "c31a95389f1dd9ba1ad65b2facdaebba632fe6c97c8be30ae455b70c901d4530"
+        },
+        {
+          "title": "Yi: Open foundation models by 01.ai",
+          "year": 2024,
+          "source": "https://arxiv.org/html/2406.19065v1#bib.bib33",
+          "referenceTextSha256": "904594c4c626b9576734baa4f37934c09bf2a52f8a59dd34ba26c8938067c594"
+        },
+        {
+          "title": "GLM-130B: an open bilingual pre-trained model",
+          "year": 2023,
+          "source": "https://arxiv.org/html/2406.19065v1#bib.bib34",
+          "referenceTextSha256": "cbe8744d9b9a431deba0a3b92bbaa9d29f3e2669a404dc26daab9b17379c47c2"
+        },
+        {
+          "title": "Towards urban general intelligence: A review and outlook of urban foundation models",
+          "year": 2024,
+          "source": "https://arxiv.org/html/2406.19065v1#bib.bib35",
+          "referenceTextSha256": "0d78d868eb51a811d108030cff59f127c91dd443a1a943cacf6ad9317f49f61e"
+        },
+        {
+          "title": "Large language models for time series: A survey",
+          "year": 2024,
+          "source": "https://arxiv.org/html/2406.19065v1#bib.bib36",
+          "referenceTextSha256": "f7a82a7df2a0659605e880d2e93d0134b8f5aa7691b15fceb86b17dbf281004b"
+        },
+        {
+          "title": "A survey of large language models",
+          "year": 2023,
+          "source": "https://arxiv.org/html/2406.19065v1#bib.bib37",
+          "referenceTextSha256": "f754a38eed92ffe24ffcc2fe61fcaf78128c0f05bb76d43eb8ec449d3a9380a2"
+        }
+      ],
+      "frontierReferenceCandidates": [
+        {
+          "candidate": "candidate-9529ff55dc71fb63",
+          "title": "Large models for time series and spatio-temporal data: A survey and outlook",
+          "year": 2023,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2406.19065v1#bib.bib14",
+          "existingPaperId": null
+        },
+        {
+          "candidate": "candidate-9ede178655920bc5",
+          "title": "GPT-ST: generative pre-training of spatio-temporal graph neural networks",
+          "year": 2023,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2406.19065v1#bib.bib17",
+          "existingPaperId": null
+        },
+        {
+          "candidate": "candidate-dcb3507f898d1ae6",
+          "title": "Urbangpt: Spatio-temporal large language models",
+          "year": 2024,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2406.19065v1#bib.bib18",
+          "existingPaperId": null
+        },
+        {
+          "candidate": "candidate-02ce1776eece9b0e",
+          "title": "Geollm: Extracting geospatial knowledge from large language models",
+          "year": 2023,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2406.19065v1#bib.bib19",
+          "existingPaperId": "arxiv-2310.06213"
+        },
+        {
+          "candidate": "candidate-190a4fdf27836edf",
+          "title": "GPT4GEO: how a language model sees the world’s geography",
+          "year": 2023,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2406.19065v1#bib.bib25",
+          "existingPaperId": null
+        },
+        {
+          "candidate": "candidate-825630cb6f857073",
+          "title": "Charting new territories: Exploring the geographic and geospatial capabilities of multimodal llms",
+          "year": 2023,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2406.19065v1#bib.bib26",
+          "existingPaperId": "arxiv-2311.14656"
+        },
+        {
+          "candidate": "candidate-4208dfdc62a09616",
+          "title": "Towards urban general intelligence: A review and outlook of urban foundation models",
+          "year": 2024,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2406.19065v1#bib.bib35",
+          "existingPaperId": null
+        }
+      ],
+      "reviewedSectionEvidence": [
+        {
+          "heading": "2 Related Work",
+          "sha256": "49cc739c4a52be79295e23c15791418cb19a6b7be28c2b3ade6b119b3b3dda5c",
+          "excerptCharacters": 1500
+        },
+        {
+          "heading": "4.2 Knowledge comprehension",
+          "sha256": "69861f37225a1827f63db18214c55cf9599997dd92e489d88ecf74e91ca8565b",
+          "excerptCharacters": 1500
+        },
+        {
+          "heading": "5 Experiments",
+          "sha256": "93163587cd1336a1b84e8f6a429393b3f5a08f3060874b62f8e5e555e4f3bd6c",
+          "excerptCharacters": 1500
+        },
+        {
+          "heading": "5.1 Experimental setup",
+          "sha256": "044032ce4cb646e3a26f8e679f71488d23d6ef77fdcbc6c0826b02655baa7a72",
+          "excerptCharacters": 1291
+        },
+        {
+          "heading": "Appendix B Experimental Details",
+          "sha256": "bab4b0ffc1bba44d04e6abb3434c4b029cfeb3e97575933afb0092feae42f205",
+          "excerptCharacters": 1500
+        }
+      ]
+    },
+    "2507.11625": {
+      "arxiv": "2507.11625",
+      "candidate": "candidate-bdba0fead3ce6269",
+      "title": "MapIQ: Evaluating Multimodal Large Language Models for Map Question Answering",
+      "source": "https://arxiv.org/html/2507.11625v2",
+      "checkedAt": "2026-12-07T00:47:34+00:00",
+      "downloadedPdf": false,
+      "status": "primary-bibliography-parsed",
+      "resolvedUrl": "https://arxiv.org/html/2507.11625v2",
+      "sourceSha256": "b88a605f5487f37402671a187ce32055f38942ba7548f733f246bd7ffdfd3d96",
+      "sectionHeadings": [
+        "1 Introduction",
+        "2 Related Work",
+        "3 MapIQ Dataset",
+        "3.1 Metadata",
+        "3.2 Baseline Map Design",
+        "3.3 Task Selection, Question Generation, and Ground Truth Extraction",
+        "4 Benchmarking MLLMs with MapIQ",
+        "5 Benchmarking MLLMs with MapIQ - Results and Discussions",
+        "6 Map Design Variations",
+        "6.1 Variations Tested",
+        "6.2 Results and Analysis",
+        "7 Limitations and Future Work",
+        "8 Conclusions",
+        "References",
+        "Appendix A Appendix",
+        "Supplementary Materials",
+        "A.1 More on MapIQ Dataset",
+        "A.1.1 Metadata Classified by Theme",
+        "A.1.2 Task Type Definitions",
+        "A.1.3 Question Templates",
+        "A.1.4 Ground Truth Extraction and Validation",
+        "A.1.5 Comparing MapIQ with Existing Map-VQA Datasets",
+        "A.2 Benchmarking MLLMs",
+        "A.2.1 Prompt Details",
+        "A.2.2 Test Set Sampling",
+        "A.2.3 MLLM Response Validation",
+        "A.2.4 Sensitivity Comparison with Human Baseline",
+        "A.3 Map Design Variations",
+        "A.3.1 Exceptions",
+        "Instructions for reporting errors"
+      ],
+      "bibliographyCount": 51,
+      "parsedBibliographyTitles": 46,
+      "tableCount": 2,
+      "figureCount": 13,
+      "references": [
+        {
+          "title": "Low-level components of analytic activity in information visualization",
+          "year": 2005,
+          "source": "https://arxiv.org/html/2507.11625v2#bib.bib1",
+          "referenceTextSha256": "9c5a5297ae7084be6a6be783eee6625497914c8128f02135acc68c18ea292ae7"
+        },
+        {
+          "title": "An empirical evaluation of the gpt-4 multimodal language model on visualization literacy tasks",
+          "year": 2024,
+          "source": "https://arxiv.org/html/2507.11625v2#bib.bib3",
+          "referenceTextSha256": "db58ba1149e619bb7ed55c557101977cbbe5e1cb82c80d5e489c0e89ac1d668d"
+        },
+        {
+          "title": "A multi-level typology of abstract visualization tasks",
+          "year": 2013,
+          "source": "https://arxiv.org/html/2507.11625v2#bib.bib4",
+          "referenceTextSha256": "3ba666a795d3ba80a1c036ec79b38bfcc56f1ff661d29968dba21231eae8ab02"
+        },
+        {
+          "title": "Designing Better Maps: A Guide for GIS Users, 2nd Edition ",
+          "year": 2016,
+          "source": "https://arxiv.org/html/2507.11625v2#bib.bib5",
+          "referenceTextSha256": "2235d883bd4006c2d0318db468264f47340f62caa68eb84113c8e937492c44c2"
+        },
+        {
+          "title": "Mapqa: A dataset for question answering on choropleth maps",
+          "year": 2022,
+          "source": "https://arxiv.org/html/2507.11625v2#bib.bib7",
+          "referenceTextSha256": "4a71f3b3e069aacff58f942005eac4385040ff5305c3439436ace840558f8968",
+          "arxiv": "2211.08545"
+        },
+        {
+          "title": "Internvl: Scaling up vision foundation models and aligning for generic visual-linguistic tasks",
+          "year": 2024,
+          "source": "https://arxiv.org/html/2507.11625v2#bib.bib8",
+          "referenceTextSha256": "7badd3c6a715ca2b375f1aab328caca152a70461afc0aac3520430ac682376a4"
+        },
+        {
+          "title": "Molmo and pixmo: Open weights and open data for state-of-the-art multimodal models",
+          "year": 2024,
+          "source": "https://arxiv.org/html/2507.11625v2#bib.bib9",
+          "referenceTextSha256": "416c95bc06c011efb8d7d7394fbc0d9136a4ae2559b3dd541114fcb05250ff63",
+          "arxiv": "2409.17146"
+        },
+        {
+          "title": "Cartography: Thematic Map Design ",
+          "year": 1999,
+          "source": "https://arxiv.org/html/2507.11625v2#bib.bib10",
+          "referenceTextSha256": "3bb6b3e5c64f4ec4382175d852980392011a00f7c441085b044b87302887e217"
+        },
+        {
+          "title": "Complementarity, f-score, and nlp evaluation",
+          "year": 2016,
+          "source": "https://arxiv.org/html/2507.11625v2#bib.bib11",
+          "referenceTextSha256": "4a51b8ca870b3ad5c74faae40e3be5e2c4a047c96e0f0b07b721ceaa3aca982d"
+        },
+        {
+          "title": "Understanding reader takeaways in thematic maps under varying text, detail, and spatial autocorrelation",
+          "year": 2024,
+          "source": "https://arxiv.org/html/2507.11625v2#bib.bib12",
+          "referenceTextSha256": "d52a5d5d0af1ba0aea63a84a78e94ca090f67837d5db05ca54a3d3bb1a709d0c"
+        },
+        {
+          "title": "Two-letter state and territory abbreviations",
+          "year": 2024,
+          "source": "https://arxiv.org/html/2507.11625v2#bib.bib13",
+          "referenceTextSha256": "84802560da73bf52ddd8e313a67844da0273acd25fb19aa7ee97bb96ede804ae"
+        },
+        {
+          "title": "Gemini 1.5: Unlocking multimodal understanding across millions of tokens of context",
+          "year": 2024,
+          "source": "https://arxiv.org/html/2507.11625v2#bib.bib15",
+          "referenceTextSha256": "ebef0106d7387705ee8bad1493541c081c273a8985a4c368c83afead7ba3dcc2",
+          "arxiv": "2403.05530"
+        },
+        {
+          "title": "Colorbrewer. org: an online tool for selecting colour schemes for maps",
+          "year": 2003,
+          "source": "https://arxiv.org/html/2507.11625v2#bib.bib16",
+          "referenceTextSha256": "2cec59eef643ba5ca1b3bd4e11e6365f318aecceda3a29c3eb9bc05b3af92fd5"
+        },
+        {
+          "title": "A cognitive subtask model of statistical map reading",
+          "year": 1996,
+          "source": "https://arxiv.org/html/2507.11625v2#bib.bib17",
+          "referenceTextSha256": "3679df5f64514b6abc6c626c771dd843ca0c371216c11daf7d4b8bedc87bafe2"
+        },
+        {
+          "title": "Correctness comparison of chatgpt-4, gemini, claude-3, and copilot for spatial tasks",
+          "year": 2024,
+          "source": "https://arxiv.org/html/2507.11625v2#bib.bib18",
+          "referenceTextSha256": "6f524f596246e04b7ac8607e868aaf43756ec6d848e52aad2c4e533f16dfe1b7"
+        },
+        {
+          "title": "Hugging face: The ai community building the future",
+          "year": 2024,
+          "source": "https://arxiv.org/html/2507.11625v2#bib.bib19",
+          "referenceTextSha256": "f15584ba8f7a46c24771233482b46e2199f62e57a14c99618da6f8e6c7dbd675"
+        },
+        {
+          "title": "Error on choroplethic maps: definition, measurement, reduction",
+          "year": 1971,
+          "source": "https://arxiv.org/html/2507.11625v2#bib.bib20",
+          "referenceTextSha256": "d315c68d5d90a748e68b9918594674c798c2e018b6caf2f88a894b8b03688b65"
+        },
+        {
+          "title": "Dvqa: Understanding data visualizations via question answering",
+          "year": 2018,
+          "source": "https://arxiv.org/html/2507.11625v2#bib.bib21",
+          "referenceTextSha256": "d270db272f522812f28c1ecb1ca8c59f0bda5ef7e5ac5be7d0a60a4b6e9e0a7a"
+        },
+        {
+          "title": "Building and better understanding vision-language models: insights and future directions",
+          "year": 2024,
+          "source": "https://arxiv.org/html/2507.11625v2#bib.bib22",
+          "referenceTextSha256": "6da814790b9de6e2b08f582aebe936f63c3c07f48d6cc799b6ee7ba0558c00f3"
+        },
+        {
+          "title": "Vlat: Development of a visualization literacy assessment test",
+          "year": 2016,
+          "source": "https://arxiv.org/html/2507.11625v2#bib.bib23",
+          "referenceTextSha256": "b8fd97ecb4e9384535bec25c792428ab386896db09b210e59ec8c62dc726f05e"
+        },
+        {
+          "title": "Learn to explain: Multimodal reasoning via thought chains for science question answering",
+          "year": 2022,
+          "source": "https://arxiv.org/html/2507.11625v2#bib.bib24",
+          "referenceTextSha256": "e29e2608f52e68c45815cfc1760992dfd885910386660d7e32197c2a637564de"
+        },
+        {
+          "title": "How maps work: representation, visualization, and design ",
+          "year": 2004,
+          "source": "https://arxiv.org/html/2507.11625v2#bib.bib25",
+          "referenceTextSha256": "0a9add9b143d47809eabbc09f4b122449c1d9d382a583f509432f454aae9c08a"
+        },
+        {
+          "title": "Chartqa: A benchmark for question answering about charts with visual and logical reasoning",
+          "year": 2022,
+          "source": "https://arxiv.org/html/2507.11625v2#bib.bib26",
+          "referenceTextSha256": "d3589129a1587a4115d0a130712ffcbe9c280cdf72ef7de08fab98af1f453eea",
+          "arxiv": "2203.10244"
+        },
+        {
+          "title": "Unraveling the truth: Do vlms really understand charts? a deep dive into consistency and robustness",
+          "year": 2024,
+          "source": "https://arxiv.org/html/2507.11625v2#bib.bib27",
+          "referenceTextSha256": "73c8e5e9747538a956aaa4a2cfd9d7d55acc6a75bf017e293cfb97e3e41197c3"
+        },
+        {
+          "title": "Mapwise: Evaluating vision-language models for advanced map queries",
+          "year": 2024,
+          "source": "https://arxiv.org/html/2507.11625v2#bib.bib28",
+          "referenceTextSha256": "321b577eed68ba6af178754034b7dd4e6544f5f904e837daafaa740704dbd01c",
+          "arxiv": "2409.00255"
+        },
+        {
+          "title": "Visualization analysis and design ",
+          "year": 2014,
+          "source": "https://arxiv.org/html/2507.11625v2#bib.bib29",
+          "referenceTextSha256": "d720b51b0830dc11edfc877cddea3fad35387fbd240e58f99f7409e99f204ce3"
+        },
+        {
+          "title": "Weather.gov - national weather data",
+          "year": 2024,
+          "source": "https://arxiv.org/html/2507.11625v2#bib.bib30",
+          "referenceTextSha256": "7129ad5397273291dd4fb34ba1f7f0e6604f862d4cd9fd2204883d31f5bb6445"
+        },
+        {
+          "title": "Mini-vlat: A short and effective measure of visualization literacy",
+          "year": 2023,
+          "source": "https://arxiv.org/html/2507.11625v2#bib.bib32",
+          "referenceTextSha256": "1b06ec2dc9bcd7ca4a1bad5ad168a52e7bcb6622b5e7a053ebe709a25e1cc68b"
+        },
+        {
+          "title": "Language models are unsupervised multitask learners",
+          "year": 2019,
+          "source": "https://arxiv.org/html/2507.11625v2#bib.bib33",
+          "referenceTextSha256": "1ce26aacd0f9686563a37ac3b4a63497405d71273b7d477981e504242947ae31"
+        },
+        {
+          "title": "Charting new territories: Exploring the geographic and geospatial capabilities of multimodal llms",
+          "year": 2024,
+          "source": "https://arxiv.org/html/2507.11625v2#bib.bib34",
+          "referenceTextSha256": "06f6102fef863e7546cf7485fd26ac4e04928f46005d8d88ac55a3b8ae12d911"
+        },
+        {
+          "title": "Statistical methods for geography: a student’s guide ",
+          "year": 2019,
+          "source": "https://arxiv.org/html/2507.11625v2#bib.bib35",
+          "referenceTextSha256": "0bd01f7b4b1c7832344751aca72985a80fc0a1a1b87d821d0870c93bc39056f5"
+        },
+        {
+          "title": "Thematic Cartography and Geovisualization ",
+          "year": 2022,
+          "source": "https://arxiv.org/html/2507.11625v2#bib.bib36",
+          "referenceTextSha256": "ee5e06a561d67b91adea78bad16575bbde4d8995b2d848739cf22ca8cdef3cf9"
+        },
+        {
+          "title": "Map projections used by the U.S. Geological Survey",
+          "year": 1982,
+          "source": "https://arxiv.org/html/2507.11625v2#bib.bib37",
+          "referenceTextSha256": "836b7d54fdd079733395d2e0fbe23cd9ffac8ba4d9b9c215e8ecfc9decf295ec"
+        },
+        {
+          "title": "A typology for visualizing uncertainty",
+          "year": 2005,
+          "source": "https://arxiv.org/html/2507.11625v2#bib.bib38",
+          "referenceTextSha256": "3391ffa935b6787f6847f9e00586721c243e2e8b284d0dc8deb0153c0394a280"
+        },
+        {
+          "title": "Census regions and divisions of the united states",
+          "year": 2024,
+          "source": "https://arxiv.org/html/2507.11625v2#bib.bib40",
+          "referenceTextSha256": "a71d83c47f3439237cf4508c65429e182d0953694b242df7ddcd92f77e5313cb"
+        },
+        {
+          "title": "American community survey (acs)",
+          "year": 2024,
+          "source": "https://arxiv.org/html/2507.11625v2#bib.bib41",
+          "referenceTextSha256": "da9e669bc637628d695d67294dbcc3695c9f8219be7034dddb9e97042fc00dcf"
+        },
+        {
+          "title": "Epa environmental data",
+          "year": 2024,
+          "source": "https://arxiv.org/html/2507.11625v2#bib.bib42",
+          "referenceTextSha256": "179480b32d2c77b06b81f123be425e7de7e14553722d671c7f8633eb40c4567a"
+        },
+        {
+          "title": "Foundation of evaluation",
+          "year": 1974,
+          "source": "https://arxiv.org/html/2507.11625v2#bib.bib43",
+          "referenceTextSha256": "0a1000f367a8740b11fa36c07c7a94077b41fe884421d748fa5f9ce3b0672bba"
+        },
+        {
+          "title": "Qwen2-vl: Enhancing vision-language model’s perception of the world at any resolution",
+          "year": 2024,
+          "source": "https://arxiv.org/html/2507.11625v2#bib.bib44",
+          "referenceTextSha256": "b6cbe61a35f22d67bee62f47ee7cb728f05aab09b109ffdbf3584dd19a8d791b",
+          "arxiv": "2409.12191"
+        },
+        {
+          "title": "Chartinsights: Evaluating multimodal large language models for low-level chart question answering",
+          "year": 2024,
+          "source": "https://arxiv.org/html/2507.11625v2#bib.bib45",
+          "referenceTextSha256": "031683c52c6deb5a5f1b3748211d6068ee3465a7a9e33baa84432ef0bbab64f1",
+          "arxiv": "2405.07001"
+        },
+        {
+          "title": "Deepseek-vl2: Mixture-of-experts vision-language models for advanced multimodal understanding",
+          "year": 2024,
+          "source": "https://arxiv.org/html/2507.11625v2#bib.bib46",
+          "referenceTextSha256": "12598de540829027c2f4cd08d4e9a2b3accbf3f786ed70815b456e3a3b934e96",
+          "arxiv": "2412.10302"
+        },
+        {
+          "title": "Can large vision language models read maps like a human?",
+          "year": 2025,
+          "source": "https://arxiv.org/html/2507.11625v2#bib.bib47",
+          "referenceTextSha256": "4b9b3a18fd9391fa185a1f59011081af2c25053e54a9f87a65098a36a0a968ff",
+          "arxiv": "2503.14607"
+        },
+        {
+          "title": "Exploring the capability of llms in performing low-level visual analytic tasks on svg data visualizations",
+          "year": 2024,
+          "source": "https://arxiv.org/html/2507.11625v2#bib.bib48",
+          "referenceTextSha256": "ba716964e543ea3423b7a2db3e80110bb548f2a090f812d0d6d7cc575184f373"
+        },
+        {
+          "title": "Minicpm-v: A gpt-4v level mllm on your phone",
+          "year": 2024,
+          "source": "https://arxiv.org/html/2507.11625v2#bib.bib49",
+          "referenceTextSha256": "bccfa2b781da0a879ef2bb169beded6d08e37c7234666933fde90e8bbf073ed0",
+          "arxiv": "2408.01800"
+        },
+        {
+          "title": "Llavar: Enhanced visual instruction tuning for text-rich image understanding",
+          "year": 2023,
+          "source": "https://arxiv.org/html/2507.11625v2#bib.bib50",
+          "referenceTextSha256": "ed934ff8248966097e73104ae8d3ea1c68643e5f59049fa62f192208df3291f6",
+          "arxiv": "2306.17107"
+        },
+        {
+          "title": "A survey of large language models in medicine: Progress, application, and challenge",
+          "year": 2023,
+          "source": "https://arxiv.org/html/2507.11625v2#bib.bib51",
+          "referenceTextSha256": "cacb59c0de9de7f94c49caf5888f9b572ec0bca84cfa9a63faaabae469dec129",
+          "arxiv": "2311.05112"
+        }
+      ],
+      "frontierReferenceCandidates": [
+        {
+          "candidate": "candidate-97398fd579816d4c",
+          "title": "Mapqa: A dataset for question answering on choropleth maps",
+          "year": 2022,
+          "arxiv": "2211.08545",
+          "source": "https://arxiv.org/html/2507.11625v2#bib.bib7",
+          "existingPaperId": null
+        },
+        {
+          "candidate": "candidate-1ceb4517086fe153",
+          "title": "Understanding reader takeaways in thematic maps under varying text, detail, and spatial autocorrelation",
+          "year": 2024,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2507.11625v2#bib.bib12",
+          "existingPaperId": null
+        },
+        {
+          "candidate": "candidate-633cb39d3ffad56f",
+          "title": "Mapwise: Evaluating vision-language models for advanced map queries",
+          "year": 2024,
+          "arxiv": "2409.00255",
+          "source": "https://arxiv.org/html/2507.11625v2#bib.bib28",
+          "existingPaperId": "arxiv-2409.00255"
+        },
+        {
+          "candidate": "candidate-b3ba941d049d4a38",
+          "title": "Weather.gov - national weather data",
+          "year": 2024,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2507.11625v2#bib.bib30",
+          "existingPaperId": null
+        },
+        {
+          "candidate": "candidate-825630cb6f857073",
+          "title": "Charting new territories: Exploring the geographic and geospatial capabilities of multimodal llms",
+          "year": 2024,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2507.11625v2#bib.bib34",
+          "existingPaperId": "arxiv-2311.14656"
+        },
+        {
+          "candidate": "candidate-bbf50f076e9444e7",
+          "title": "Thematic Cartography and Geovisualization ",
+          "year": 2022,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2507.11625v2#bib.bib36",
+          "existingPaperId": null
+        },
+        {
+          "candidate": "candidate-7ebf25a00209519c",
+          "title": "Can large vision language models read maps like a human?",
+          "year": 2025,
+          "arxiv": "2503.14607",
+          "source": "https://arxiv.org/html/2507.11625v2#bib.bib47",
+          "existingPaperId": null
+        }
+      ],
+      "reviewedSectionEvidence": [
+        {
+          "heading": "2 Related Work",
+          "sha256": "76f18ec474e57082edb46ee066237ad7723ee1e9747f7fedd478dc8078fe82cf",
+          "excerptCharacters": 1500
+        },
+        {
+          "heading": "3.2 Baseline Map Design",
+          "sha256": "c0248e1b66c0e2d1ffaeb1d615e3669eb9427c1bac352572421dfb5ca7787cb5",
+          "excerptCharacters": 1309
+        }
+      ]
+    },
+    "2401.00434": {
+      "arxiv": "2401.00434",
+      "candidate": "candidate-40a7a9691d270ee6",
+      "title": "GeoGalactica: A Scientific Large Language Model in Geoscience",
+      "source": "https://arxiv.org/html/2401.00434v2",
+      "checkedAt": "2026-12-07T00:47:38+00:00",
+      "downloadedPdf": false,
+      "status": "primary-bibliography-parsed",
+      "resolvedUrl": "https://arxiv.org/html/2401.00434v2",
+      "sourceSha256": "6243527a52eea87786251310598c65ee0d0c5f5e1a2451f6ae9a480cd4a961e1",
+      "sectionHeadings": [
+        "1 Introduction",
+        "2 Related Work",
+        "2.1 Machine Learning in Geoscience",
+        "2.2 Natural Language Processing in Geoscience",
+        "2.3 Domain-specific Large Language Model",
+        "3 Preliminary and Vocabulary",
+        "4 Data Collection and Cleaning",
+        "4.1 The Customized Pre-training dataset: GeoCoprus",
+        "4.2 The Customized SFT dataset: GeoSignal Version 2",
+        "4.2.1 Domain General Natural Language Instruction",
+        "4.2.2 Restructured Knowledge-intensive Instruction",
+        "4.2.3 Self-Instruct",
+        "5 Training",
+        "5.1 Further Pre-training",
+        "5.2 Supervised Fine-Tuning",
+        "5.3 Tool Learning",
+        "6 Evaluation",
+        "6.1 Automatic Evaluation",
+        "6.1.1 GeoBench",
+        "6.1.2 MMLU",
+        "6.2 Human Evaluation",
+        "6.2.1 Noun Definition",
+        "6.2.2 Beginner Level Q&A",
+        "6.2.3 Intermediate Level Q&A",
+        "6.2.4 Advanced Level Q&A",
+        "6.2.5 Knowledge-based associative judgment question",
+        "6.2.6 Research Paper Titling Task",
+        "6.2.7 Geoscience Research Functionality",
+        "7 discussion",
+        "7.1 The Necessity of Pre-training",
+        "7.2 The Necessity of Further Pre-training",
+        "7.3 Carbon Emissions",
+        "7.4 Towards Unified Foundation Model in Geoscience",
+        "8 Conclusion",
+        "Acknowledgement",
+        "References",
+        "Appendix A Appendix: Progression of geoscience with AI",
+        "Appendix B Appendix: GeoCorpus",
+        "Appendix C Appendix: GeoSignal V2 Curation",
+        "C.1 MinDat",
+        "C.2 USGS",
+        "C.3 NGDB",
+        "C.4 Fossil Ontology",
+        "C.5 Fossil calibrations",
+        "Appendix D Appendix: Prompts",
+        "Appendix E Appendix: Training setup",
+        "Appendix F Appendix: Model Card",
+        "Appendix G Appendix: Evaluation",
+        "G.1 Open-ended Tasks",
+        "G.1.1 Noun Definition",
+        "G.1.2 Beginner Level Q&A",
+        "G.1.3 Intermediate Level Q&A",
+        "G.1.4 Advanced Level Q&A",
+        "G.2 Functional Tasks",
+        "G.2.1 Knowledge-based associative judgment question.",
+        "G.2.2 Research Paper Proposition Task.",
+        "G.2.3 Geoscience Research Functionality",
+        "Appendix H Generation Examples",
+        "H.1 Noun Definition",
+        "H.2 Beginner Level Q&A",
+        "H.3 Intermediate Level Q&A",
+        "H.4 Advanced Level Q&A",
+        "H.5 Knowledge-based associative judgment question",
+        "H.6 Research Paper Titling Task",
+        "H.7 Geoscience Research Functionality",
+        "Appendix I Appendix: Tool Learning Use cases",
+        "Appendix J Appendix: GeoGalactica Generation",
+        "J.1 Example Research Papers Written by GeoGalactica",
+        "J.2 Example Opinions Written by GeoGalactica",
+        "J.3 Example Summary of Scientific Articles Written by GeoGalactica",
+        "Appendix K Appendix: Lessons and Progresses",
+        "K.1 Phase 1: Prepare for Training on HPC",
+        "K.2 Phase 2: Training on HPC",
+        "K.3 Summary",
+        "Appendix L Membership and Contributions",
+        "L.1 Data preparation",
+        "L.2 Model Training",
+        "L.3 Model Evaluation and Application",
+        "L.4 Manuscript Writing",
+        "L.5 Project Management",
+        "L.6 Evaluation Team",
+        "L.7 Illustration in Arts",
+        "L.8 HPC Sponsor",
+        "Instructions for reporting errors"
+      ],
+      "bibliographyCount": 68,
+      "parsedBibliographyTitles": 67,
+      "tableCount": 16,
+      "figureCount": 47,
+      "references": [
+        {
+          "title": "A unified framework of temporal information expression in geosciences\nknowledge system",
+          "year": 2022,
+          "source": "https://arxiv.org/html/2401.00434v2#bib.bib1",
+          "referenceTextSha256": "e481e1fede3187c84e01207ec956d268308208bbe7bb00f62016a25b92f11f24"
+        },
+        {
+          "title": "Gakg: A multimodal geoscience academic knowledge graph",
+          "year": 2021,
+          "source": "https://arxiv.org/html/2401.00434v2#bib.bib2",
+          "referenceTextSha256": "c466bb168c0447dc418370b779c52f0cb872af7f696dbdce20530456eaf3ce87"
+        },
+        {
+          "title": "Language model for earth science: Exploring potential downstream\napplications as well as current challenges",
+          "year": 2022,
+          "source": "https://arxiv.org/html/2401.00434v2#bib.bib3",
+          "referenceTextSha256": "910abbe01dabd138fc86b5e081be971849449c846fa70369c5f1d2d70e957738"
+        },
+        {
+          "title": "When geoscience meets foundation models: Towards general geoscience\nartificial intelligence system",
+          "year": 2023,
+          "source": "https://arxiv.org/html/2401.00434v2#bib.bib4",
+          "referenceTextSha256": "d3feffad011e071bd27e86d79294ae44f5e00d729f05fbf5f45cb5278ce06598",
+          "arxiv": "2309.06799"
+        },
+        {
+          "title": "Geoscience keyphrase extraction algorithm using enhanced word\nembedding",
+          "year": 2019,
+          "source": "https://arxiv.org/html/2401.00434v2#bib.bib5",
+          "referenceTextSha256": "0368c64afbba88bfe4b6f108a9f81cdf71d69b20e5ec873b86c1f7c01c2721fb"
+        },
+        {
+          "title": "Applications of natural language processing to geoscience text data\nand prospectivity modeling",
+          "year": 2023,
+          "source": "https://arxiv.org/html/2401.00434v2#bib.bib6",
+          "referenceTextSha256": "04a5212dc40b1771617b325cb44661756a4b59ca1b725467f9d917aa0c656590"
+        },
+        {
+          "title": "Automatic spatiotemporal and semantic information extraction from\nunstructured geoscience reports using text mining techniques",
+          "year": 2020,
+          "source": "https://arxiv.org/html/2401.00434v2#bib.bib7",
+          "referenceTextSha256": "6e8fef6abd2c9d010773ac0d19a8ebcadc695740655074eb2389997e4d07f5c3"
+        },
+        {
+          "title": "Dgeosegmenter: A dictionary-based chinese word segmenter for the\ngeoscience domain",
+          "year": 2018,
+          "source": "https://arxiv.org/html/2401.00434v2#bib.bib8",
+          "referenceTextSha256": "daf5642f04602a09629a8677a801ebafadf8a9d7223324458c129164029fbf9d"
+        },
+        {
+          "title": "Information extraction and knowledge graph construction from\ngeoscience literature",
+          "year": 2018,
+          "source": "https://arxiv.org/html/2401.00434v2#bib.bib9",
+          "referenceTextSha256": "f8d1ae2922a2a26fa8ef409cc100741990786c7e5cfc095c760e463bd73771bd"
+        },
+        {
+          "title": "Pk-chat: Pointer network guided knowledge driven generative dialogue\nmodel",
+          "year": 2023,
+          "source": "https://arxiv.org/html/2401.00434v2#bib.bib10",
+          "referenceTextSha256": "53a6a0d2d3c8ddeb273aae598ef43ce9183caf408fac8499e926a05f1792df3e",
+          "arxiv": "2304.00592"
+        },
+        {
+          "title": "What is this article about? generative summarization with the bert\nmodel in the geosciences domain",
+          "year": 2022,
+          "source": "https://arxiv.org/html/2401.00434v2#bib.bib11",
+          "referenceTextSha256": "40852571743ec971e7dc24ddb230e2f63fbe61dca63b531d92bd974d54df0da1"
+        },
+        {
+          "title": "Galactica: A large language model for science",
+          "year": 2022,
+          "source": "https://arxiv.org/html/2401.00434v2#bib.bib12",
+          "referenceTextSha256": "eaac7981e44f22f987474ac944e3372e952cb0691e435cc3238a1faee08b8be4"
+        },
+        {
+          "title": "Llama: Open and efficient foundation language models",
+          "year": 2023,
+          "source": "https://arxiv.org/html/2401.00434v2#bib.bib13",
+          "referenceTextSha256": "d9d624390fc63a6aef2c00bedeed46a85fd6345075c39c21206d02a49d022985"
+        },
+        {
+          "title": "Glm-130b: An open bilingual pre-trained model",
+          "year": 2022,
+          "source": "https://arxiv.org/html/2401.00434v2#bib.bib14",
+          "referenceTextSha256": "f087305ea7f4f8de7fe8c02e0f0d612adf030ab48ebc169de6b8c49238fcc180"
+        },
+        {
+          "title": "Learning a foundation language model for geoscience knowledge\nunderstanding and utilization",
+          "year": 2023,
+          "source": "https://arxiv.org/html/2401.00434v2#bib.bib15",
+          "referenceTextSha256": "5f37828e60ac110ab093b44d27045949d9a1041afca6bc24be393e31ad8c25a1"
+        },
+        {
+          "title": "Toward earthquake early warning: A convolutional neural network for\nrepaid earthquake magnitude estimation",
+          "year": 2023,
+          "source": "https://arxiv.org/html/2401.00434v2#bib.bib16",
+          "referenceTextSha256": "1b5a7039fc4a5f78e338771d1c1a7b2bd755b697998ed32eba58b75725bda696"
+        },
+        {
+          "title": "Unsupervised pre-stack seismic facies analysis constrained by spatial\ncontinuity",
+          "year": 2023,
+          "source": "https://arxiv.org/html/2401.00434v2#bib.bib17",
+          "referenceTextSha256": "0f772e75c77f4a066b90e98b4d066429d9ce724d49a6aa5c94143b9c4f869429"
+        },
+        {
+          "title": "Deep convolutional autoencoders as generic feature extractors in\nseismological applications",
+          "year": 2021,
+          "source": "https://arxiv.org/html/2401.00434v2#bib.bib18",
+          "referenceTextSha256": "ec7e5e0e971303dc2d6fb0dc45dacde1514ec2b8c64cc334267c8352a06c0214"
+        },
+        {
+          "title": "Machine learning elucidates the anatomy of buried carbonate reef from\nseismic reflection data",
+          "year": 2023,
+          "source": "https://arxiv.org/html/2401.00434v2#bib.bib19",
+          "referenceTextSha256": "9a236ba7f6e0d22fdc0c67dc1dfb95e77ab45afcc29e83ccc3cf1a45c6d11179"
+        },
+        {
+          "title": "Application of machine learning for lithofacies prediction and\ncluster analysis approach to identify rock type",
+          "year": 2022,
+          "source": "https://arxiv.org/html/2401.00434v2#bib.bib20",
+          "referenceTextSha256": "1d8f08bae7bf8bae1982472054671e0be2bceca8f84b0ce4d816c9d2fb2819f1"
+        },
+        {
+          "title": "A new correlation for calculating wellhead oil flow rate using\nartificial neural network",
+          "year": 2022,
+          "source": "https://arxiv.org/html/2401.00434v2#bib.bib21",
+          "referenceTextSha256": "a8fb44211e6f4b6f2f8da599dfc7d99c730bebe16c224d6ffd70218a334999a7"
+        },
+        {
+          "title": "Application of machine learning in carbon capture and storage: An\nin-depth insight from the perspective of geoscience",
+          "year": 2023,
+          "source": "https://arxiv.org/html/2401.00434v2#bib.bib22",
+          "referenceTextSha256": "d5a29397db8c85cfb8884bcbaee9a681f7e030a41f0bb15e797ab76b33546dd4"
+        },
+        {
+          "title": "Prediction of geology condition for slurry pressure balanced shield\ntunnel with super-large diameter by machine learning algorithms",
+          "year": 2023,
+          "source": "https://arxiv.org/html/2401.00434v2#bib.bib23",
+          "referenceTextSha256": "5dd4b987af94e5f39d91911515460258ab911ecc0e0e96b69ed1cbf4a7b35a49"
+        },
+        {
+          "title": "High resolution pre-stack seismic inversion using few-shot learning",
+          "year": 2022,
+          "source": "https://arxiv.org/html/2401.00434v2#bib.bib24",
+          "referenceTextSha256": "1778cea2affd7cf08a0e2953d01a0e53e73c262fdc3728eedd8ffaaabcf72776"
+        },
+        {
+          "title": "Integrating the artificial intelligence and hybrid machine learning\nalgorithms for improving the accuracy of spatial prediction of landslide\nhazards in kurseong himalayan region",
+          "year": 2022,
+          "source": "https://arxiv.org/html/2401.00434v2#bib.bib25",
+          "referenceTextSha256": "7b42b33a1d84c99abb31d3fe807a28af4a6d23c55dbe2a8931208f4238448b37"
+        },
+        {
+          "title": "Machine learning for data-driven discovery in solid earth geoscience",
+          "year": 2019,
+          "source": "https://arxiv.org/html/2401.00434v2#bib.bib26",
+          "referenceTextSha256": "829faff4cfc2433497f3304b3f29a15488af7bf934b2695e36eb5591374a3d9a"
+        },
+        {
+          "title": "Similarity of fast and slow earthquakes illuminated by machine\nlearning",
+          "year": 2018,
+          "source": "https://arxiv.org/html/2401.00434v2#bib.bib27",
+          "referenceTextSha256": "55d5540e74d8b4117cde39717a320c0fa70308f1fec7e7b3d621a6d1a66a6c90"
+        },
+        {
+          "title": "Machine learning reveals climate forcing from aerosols is dominated\nby increased cloud cover",
+          "year": 2022,
+          "source": "https://arxiv.org/html/2401.00434v2#bib.bib28",
+          "referenceTextSha256": "0b6eb950898ecc0aa056dca34d2d61211b6766764b2f186be1a39100ceca678c"
+        },
+        {
+          "title": "Geo-bert pre-training model for query rewriting in poi search",
+          "year": 2021,
+          "source": "https://arxiv.org/html/2401.00434v2#bib.bib29",
+          "referenceTextSha256": "14ce6f684eb5c687f44392c1b2f719ff93d85fd3b6c0ce72f538460b873c99fa"
+        },
+        {
+          "title": "Construction and application of a knowledge graph for iron deposits\nusing text mining analytics and a deep learning algorithm",
+          "year": 2023,
+          "source": "https://arxiv.org/html/2401.00434v2#bib.bib30",
+          "referenceTextSha256": "137269333a683c7494d18cfb26079735b8273351a78206f2b2eb02c74c475966"
+        },
+        {
+          "title": "Understanding geological reports based on knowledge graphs using a\ndeep learning approach",
+          "year": 2022,
+          "source": "https://arxiv.org/html/2401.00434v2#bib.bib31",
+          "referenceTextSha256": "abeeeff1a19a2bab14a6c4500f07035eb81af325b6fca13c7967f8b444943034"
+        },
+        {
+          "title": "Geoscience language processing for exploration",
+          "year": 2021,
+          "source": "https://arxiv.org/html/2401.00434v2#bib.bib32",
+          "referenceTextSha256": "7fbad8acf217152a92fc425d1a025dc99d8046d6b5d51bb159e58fa0d7d0de0d"
+        },
+        {
+          "title": "Neurospe: A neuro-net spatial relation extractor for natural language\ntext fusing gazetteers and pretrained models",
+          "year": null,
+          "source": "https://arxiv.org/html/2401.00434v2#bib.bib33",
+          "referenceTextSha256": "6bc9b724941b5375f030e2e22df650ccebe4037906af80e9e1f4a449f7b440c3"
+        },
+        {
+          "title": "Scibert: A pretrained language model for scientific text",
+          "year": 2019,
+          "source": "https://arxiv.org/html/2401.00434v2#bib.bib34",
+          "referenceTextSha256": "05aa769e285162bb82ec5f4095c009de12443767a682c70ff7a976c2497a8689"
+        },
+        {
+          "title": "Domain-specific language model pretraining for biomedical natural\nlanguage processing",
+          "year": 2021,
+          "source": "https://arxiv.org/html/2401.00434v2#bib.bib35",
+          "referenceTextSha256": "fde3967953fa2ad6e539e840424964ddf4dea257883bd3baaaf0b9346a6da78f"
+        },
+        {
+          "title": "Bloomberggpt: A large language model for finance",
+          "year": 2023,
+          "source": "https://arxiv.org/html/2401.00434v2#bib.bib36",
+          "referenceTextSha256": "5a61f637d64915765d8eb7c7c907ab039cd64bcd481e1fa7d64fefe37484dc1d"
+        },
+        {
+          "title": "Biogpt: Generative pre-trained transformer for biomedical text\ngeneration and mining",
+          "year": 2022,
+          "source": "https://arxiv.org/html/2401.00434v2#bib.bib37",
+          "referenceTextSha256": "32633e582cd2b2b6d476037bab8e2cfc6467c863a84482910ab81a8a2ea10e58"
+        },
+        {
+          "title": "Darwin series: Domain specific large language models for natural\nscience",
+          "year": 2023,
+          "source": "https://arxiv.org/html/2401.00434v2#bib.bib38",
+          "referenceTextSha256": "2b0630462e08ad370f0cf5a2676a02b75b4e30d7a19cdfb607f39fd2960c10e8"
+        },
+        {
+          "title": "Biobert: a pre-trained biomedical language representation model for\nbiomedical text mining",
+          "year": 2019,
+          "source": "https://arxiv.org/html/2401.00434v2#bib.bib39",
+          "referenceTextSha256": "117b1d130d555d3963b0f81b01d73f1c0297654d62f98cf841ee1f1eb628e140"
+        },
+        {
+          "title": "Clinicalbert: Modeling clinical notes and predicting hospital\nreadmission",
+          "year": 1904,
+          "source": "https://arxiv.org/html/2401.00434v2#bib.bib40",
+          "referenceTextSha256": "fff9227539e359c459f418989946accd3e3f2339353784b5bb25c1cf6c32fadc"
+        },
+        {
+          "title": "Legal-bert: The muppets straight out of law school",
+          "year": 2010,
+          "source": "https://arxiv.org/html/2401.00434v2#bib.bib41",
+          "referenceTextSha256": "db786e0df4f2213127a91b2a7b1700e6162857341c2fed84c285e63e48783c17"
+        },
+        {
+          "title": "Geogpt: Understanding and processing geospatial tasks through an\nautonomous gpt",
+          "year": 2023,
+          "source": "https://arxiv.org/html/2401.00434v2#bib.bib42",
+          "referenceTextSha256": "9057e2132128db8ad3ea0f6c479b976bb35758a1e1f323635755b719681c2ce1",
+          "arxiv": "2307.07930"
+        },
+        {
+          "title": "Impressiongpt: an iterative optimizing framework for radiology report\nsummarization with chatgpt",
+          "year": 2023,
+          "source": "https://arxiv.org/html/2401.00434v2#bib.bib43",
+          "referenceTextSha256": "9ffb52e53388fef7f9859a6b1c140acf1e2fca45b76fe714633dd7ce7a3bb6f4",
+          "arxiv": "2304.08448"
+        },
+        {
+          "title": "Soft prompt tuning for augmenting dense retrieval with large language\nmodels",
+          "year": 2023,
+          "source": "https://arxiv.org/html/2401.00434v2#bib.bib44",
+          "referenceTextSha256": "58c639ef213c34da07b7e6a95755ba2025eb57e34b777f2dbbacf48fddf9155b",
+          "arxiv": "2307.08303"
+        },
+        {
+          "title": "History of artificial neural networks",
+          "year": 2023,
+          "source": "https://arxiv.org/html/2401.00434v2#bib.bib45",
+          "referenceTextSha256": "8aed5efe09d9d6575ac4f24f6033a23ac87de6dfcd280598f78a5f962b3647c5"
+        },
+        {
+          "title": "Deepshovel: An online collaborative platform for data extraction in\ngeoscience literature with ai assistance",
+          "year": 2022,
+          "source": "https://arxiv.org/html/2401.00434v2#bib.bib46",
+          "referenceTextSha256": "f69235354fe73b89a673327ad9e8d474d11c79d1ae561077bb70e26c0151fcd8",
+          "arxiv": "2202.10163"
+        },
+        {
+          "title": "Challenging big-bench tasks and whether chain-of-thought can solve\nthem",
+          "year": 2022,
+          "source": "https://arxiv.org/html/2401.00434v2#bib.bib47",
+          "referenceTextSha256": "23767b61642dba27a022702d0627e2982c2e4ed6fa225779a6711d770f917fc0",
+          "arxiv": "2210.09261"
+        },
+        {
+          "title": "Automatic chain of thought prompting in large language models",
+          "year": 2022,
+          "source": "https://arxiv.org/html/2401.00434v2#bib.bib48",
+          "referenceTextSha256": "8d41159d65df872b52502acb8c03ddd4b37af5a5a4f39ba0a057db651604592e",
+          "arxiv": "2210.03493"
+        },
+        {
+          "title": "Pdffigures 2.0: Mining figures from research papers (jcdl’16).\n143–152",
+          "year": 2016,
+          "source": "https://arxiv.org/html/2401.00434v2#bib.bib50",
+          "referenceTextSha256": "29b669b77efa2affb3bbab5b5de3d7c019ae721aabf55cdf0829edd827dc751e"
+        },
+        {
+          "title": "Stanford alpaca: An instruction-following llama model",
+          "year": 2023,
+          "source": "https://arxiv.org/html/2401.00434v2#bib.bib51",
+          "referenceTextSha256": "1578617f9547617848696b7deddb1d972b47172cd49e79c38bdb47f88cdcd1a0"
+        },
+        {
+          "title": "Baize: An open-source chat model with parameter-efficient tuning on\nself-chat data",
+          "year": 2023,
+          "source": "https://arxiv.org/html/2401.00434v2#bib.bib52",
+          "referenceTextSha256": "8eab23d921897f6ad728b8668254e7d441e5f30413870a6792c9fad4a5ebd3a6"
+        },
+        {
+          "title": "restructured pre-training",
+          "year": 2022,
+          "source": "https://arxiv.org/html/2401.00434v2#bib.bib53",
+          "referenceTextSha256": "b1e49babf27fad97195315593019fcb27e4a421110a09fb1e427dad7012c1dc0"
+        },
+        {
+          "title": "Megatron-lm: Training multi-billion parameter language models using\nmodel parallelism",
+          "year": 1909,
+          "source": "https://arxiv.org/html/2401.00434v2#bib.bib54",
+          "referenceTextSha256": "1c366b9bbd9aefdde5c854a83f05c2e419ae79389cacf0d7687ceef9542c49e4",
+          "arxiv": "1909.08053"
+        },
+        {
+          "title": "Radiology-gpt: A large language model for radiology",
+          "year": 2023,
+          "source": "https://arxiv.org/html/2401.00434v2#bib.bib55",
+          "referenceTextSha256": "d08994889dc9bd79e0e76a1bf51cab3175cf9592c71b6fe76539ed54a977fc89",
+          "arxiv": "2306.08666"
+        },
+        {
+          "title": "Toolllm: Facilitating large language models to master 16000+\nreal-world apis",
+          "year": 2023,
+          "source": "https://arxiv.org/html/2401.00434v2#bib.bib56",
+          "referenceTextSha256": "294bd3cfffcb617699966ddc90f9c8c6845d2be77d2d2e7a1a20335b3f4ad371"
+        },
+        {
+          "title": "Neural computing in geophysics",
+          "year": 1991,
+          "source": "https://arxiv.org/html/2401.00434v2#bib.bib57",
+          "referenceTextSha256": "074002063c848753945cfa0a46f08020b9363ef3a3dc5e74fea9b1b660574c2c"
+        },
+        {
+          "title": "Methods to compute fault images, extract fault surfaces, and estimate\nfault throws from 3d seismic images",
+          "year": 2013,
+          "source": "https://arxiv.org/html/2401.00434v2#bib.bib58",
+          "referenceTextSha256": "2fab598b32effb48d5b6a97cbf713c00e95fa9615393dc6ff3efb5a313053e49"
+        },
+        {
+          "title": "Salt classification using deep learning",
+          "year": 2017,
+          "source": "https://arxiv.org/html/2401.00434v2#bib.bib59",
+          "referenceTextSha256": "8ff5d4d6d58f15d61dff68e542d532c0de4c42052002797c674e7a10873f2ea5"
+        },
+        {
+          "title": "Adaptive minimum prediction-error deconvolution and source wavelet\nestimation using hopfield neural networks",
+          "year": 1992,
+          "source": "https://arxiv.org/html/2401.00434v2#bib.bib60",
+          "referenceTextSha256": "facdb6fe5f3feb1e11912f8aba29bd1a4569c9f1f4e92e72fdcb518e0595fee4"
+        },
+        {
+          "title": "Deep reinforcement learning for optimal well control in subsurface\nsystems with uncertain geology",
+          "year": 2022,
+          "source": "https://arxiv.org/html/2401.00434v2#bib.bib61",
+          "referenceTextSha256": "1fa253e72af414c250034d2937637483ad89ef2d62c5721a9785b1f6fd6f9588"
+        },
+        {
+          "title": "Supervised learning to detect salt body",
+          "year": 2015,
+          "source": "https://arxiv.org/html/2401.00434v2#bib.bib62",
+          "referenceTextSha256": "e0e264f77e104d52a681fb4233ae4af738c03c0d08d1a4451434c9b74d0b3865"
+        },
+        {
+          "title": "A support vector machine for avo interpretation",
+          "year": 2003,
+          "source": "https://arxiv.org/html/2401.00434v2#bib.bib63",
+          "referenceTextSha256": "b137404bd4aff0bb00c1bf759702be4d99160132e7787522d118d5bed14817d5"
+        },
+        {
+          "title": "Machine learning can extract the information needed for modelling and\ndata analysing from unstructured documents",
+          "year": 2017,
+          "source": "https://arxiv.org/html/2401.00434v2#bib.bib64",
+          "referenceTextSha256": "df0d68493d3fab79a9e07d3d00f2e91eb2a55a6862ed06890c0f28ce3942e28f"
+        },
+        {
+          "title": "Using Transformer Networks and Knowledge Graphs in Earth Science\nLiterature to Synthesize Mass Information for Transdisciplinary Research",
+          "year": 2020,
+          "source": "https://arxiv.org/html/2401.00434v2#bib.bib65",
+          "referenceTextSha256": "fcdc300e4a2286e1b01a5ab1c51b33cc622045fea589b1f4e215d334c171b694"
+        },
+        {
+          "title": "Graph convolutional networks for hyperspectral image classification",
+          "year": 2020,
+          "source": "https://arxiv.org/html/2401.00434v2#bib.bib66",
+          "referenceTextSha256": "3e6ebaa813a5e7ee745e1eba107508df66490722b5c79d878af8cb98ed1d4c03"
+        },
+        {
+          "title": "BERT-E: An Earth Science Specific Language Model for Domain-Specific\nDownstream Tasks",
+          "year": 2021,
+          "source": "https://arxiv.org/html/2401.00434v2#bib.bib67",
+          "referenceTextSha256": "58b23598a712b9d275db940e2980e811934db9a3863ecf5a158deafc45cbee6f"
+        },
+        {
+          "title": "Efficient large-scale language model training on gpu clusters using\nmegatron-lm",
+          "year": 2021,
+          "source": "https://arxiv.org/html/2401.00434v2#bib.bib68",
+          "referenceTextSha256": "b97d3c41ef533e60609bdc72e39419b9b5ab4d68c4372ff5d4e1e5c3e27e2e70"
+        }
+      ],
+      "frontierReferenceCandidates": [
+        {
+          "candidate": "candidate-1172ffdc0793d7e3",
+          "title": "A unified framework of temporal information expression in geosciences\nknowledge system",
+          "year": 2022,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2401.00434v2#bib.bib1",
+          "existingPaperId": null
+        },
+        {
+          "candidate": "candidate-08eda7ddfb047afa",
+          "title": "When geoscience meets foundation models: Towards general geoscience\nartificial intelligence system",
+          "year": 2023,
+          "arxiv": "2309.06799",
+          "source": "https://arxiv.org/html/2401.00434v2#bib.bib4",
+          "existingPaperId": null
+        },
+        {
+          "candidate": "candidate-5374159442e31139",
+          "title": "Applications of natural language processing to geoscience text data\nand prospectivity modeling",
+          "year": 2023,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2401.00434v2#bib.bib6",
+          "existingPaperId": null
+        },
+        {
+          "candidate": "candidate-0fed350f9e0d6851",
+          "title": "What is this article about? generative summarization with the bert\nmodel in the geosciences domain",
+          "year": 2022,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2401.00434v2#bib.bib11",
+          "existingPaperId": null
+        },
+        {
+          "candidate": "candidate-0f84d6308ce9cbbd",
+          "title": "Learning a foundation language model for geoscience knowledge\nunderstanding and utilization",
+          "year": 2023,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2401.00434v2#bib.bib15",
+          "existingPaperId": null
+        },
+        {
+          "candidate": "candidate-995d14a6f62bf5a0",
+          "title": "Application of machine learning in carbon capture and storage: An\nin-depth insight from the perspective of geoscience",
+          "year": 2023,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2401.00434v2#bib.bib22",
+          "existingPaperId": null
+        },
+        {
+          "candidate": "candidate-09a5a0583cc41e06",
+          "title": "Machine learning reveals climate forcing from aerosols is dominated\nby increased cloud cover",
+          "year": 2022,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2401.00434v2#bib.bib28",
+          "existingPaperId": null
+        },
+        {
+          "candidate": "candidate-307614e0efcd6df9",
+          "title": "Geogpt: Understanding and processing geospatial tasks through an\nautonomous gpt",
+          "year": 2023,
+          "arxiv": "2307.07930",
+          "source": "https://arxiv.org/html/2401.00434v2#bib.bib42",
+          "existingPaperId": null
+        },
+        {
+          "candidate": "candidate-9078c04972223dfa",
+          "title": "Deepshovel: An online collaborative platform for data extraction in\ngeoscience literature with ai assistance",
+          "year": 2022,
+          "arxiv": "2202.10163",
+          "source": "https://arxiv.org/html/2401.00434v2#bib.bib46",
+          "existingPaperId": null
+        }
+      ],
+      "reviewedSectionEvidence": [
+        {
+          "heading": "2 Related Work",
+          "sha256": "c24b26e9a9ff26faa9be257d298d983885967ca4800358049882809a1bd82b16",
+          "excerptCharacters": 1500
+        },
+        {
+          "heading": "4.2 The Customized SFT dataset: GeoSignal Version 2",
+          "sha256": "8442bc704388da3d1b32b62b54cd999dad5971110f2ee46624d95fcae87810d0",
+          "excerptCharacters": 1500
+        }
+      ]
     }
   },
-  "updatedAt": "2026-12-07T00:02:31+00:00"
+  "updatedAt": "2026-12-07T00:47:38+00:00"
 }

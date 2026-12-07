@@ -10,6 +10,7 @@ See also [agent evaluation](benchmarks.md#open-vocabulary-and-agent-evaluation).
 - Evaluating Tool-Augmented Agents in Remote Sensing Platforms. arXiv'2024. [[Paper](https://www.alphaxiv.org/abs/2405.00709)]
 - RS-Agent: Automating Remote Sensing Tasks through Intelligent Agent. arXiv'2024. [[Project](https://intellisensing.github.io/RS-Agent/) | [Paper](https://www.alphaxiv.org/abs/2406.07089) | [Code](https://github.com/IntelliSensing/RS-Agent)]
 - UrbanLLM: Autonomous Urban Activity Planning and Management with Large Language Models. Findings of EMNLP'2024. [[Paper](https://www.alphaxiv.org/abs/2406.12360)]
+- Geode: A Zero-shot Geospatial Question-Answering Agent with Explicit Reasoning and Precise Spatio-Temporal Retrieval. arXiv'2024. [[Paper](https://www.alphaxiv.org/abs/2407.11014)]
 - RescueADI: Adaptive Disaster Interpretation in Remote Sensing Images with Autonomous Agents. arXiv'2024. [[Paper](https://www.alphaxiv.org/abs/2410.13384)]
 - An LLM Agent for Automatic Geospatial Data Analysis. arXiv'2024. [[Paper](https://www.alphaxiv.org/abs/2410.18792) | [Code](https://github.com/Yusin2Chen/GeoAgent)]
 - MineAgent: Towards Remote-Sensing Mineral Exploration with Multimodal Large Language Models. arXiv'2024. [[Paper](https://www.alphaxiv.org/abs/2412.17339)]

@@ -93,6 +93,7 @@
 - Into the Unknown: Generating Geospatial Descriptions for New Environments. Findings of ACL'2024. [[Paper](https://www.alphaxiv.org/abs/2406.19967)]
 - Pretraining and Finetuning Language Models on Geospatial Networks for Accurate Address Matching. EMNLP'2024. [[Paper](https://aclanthology.org/2024.emnlp-industry.58/)]
 - Improving Toponym Resolution by Predicting Attributes to Constrain Geographical Ontology Entries. NAACL'2024. [[Paper](https://aclanthology.org/2024.naacl-short.3/)]
+- CityGPT: Empowering Urban Spatial Cognition of Large Language Models. KDD'2025. [[Paper](https://www.alphaxiv.org/abs/2406.13948) | [Code](https://github.com/tsinghua-fib-lab/CityGPT)]
 - MAPWise: Evaluating Vision-Language Models for Advanced Map Queries. NAACL'2025. [[Paper](https://www.alphaxiv.org/abs/2409.00255)]
 - MapEval: A Map-Based Evaluation of Geo-Spatial Reasoning in Foundation Models. ICML'2025. [[Paper](https://www.alphaxiv.org/abs/2501.00316)]
 - GeoChain: Multimodal Chain-of-Thought for Geographic Reasoning. Findings of EMNLP'2025. [[Paper](https://www.alphaxiv.org/abs/2506.00785)]
@@ -110,5 +111,7 @@
 
 ## Earth System and Ocean Language Models
 
+- K2: A Foundation Language Model for Geoscience Knowledge Understanding and Utilization. WSDM'2024. [[Paper](https://www.alphaxiv.org/abs/2306.05064) | [Code](https://github.com/davendw49/k2)]
 - OceanGPT: A Large Language Model for Ocean Science Tasks. ACL'2024. [[Paper](https://www.alphaxiv.org/abs/2310.02031)]
+- GeoGalactica: A Scientific Large Language Model in Geoscience. arXiv'2024. [[Paper](https://www.alphaxiv.org/abs/2401.00434) | [Code](https://github.com/geobrain-ai/geogalactica)]
 - CLLMate: A Multimodal Benchmark for Weather and Climate Events Forecasting. EMNLP'2025. [[Paper](https://www.alphaxiv.org/abs/2409.19058)]

@@ -1,0 +1,50 @@
+{
+  "papers": {
+    "2406.19065": {
+      "candidate": "candidate-38a65c5376d2104f",
+      "url": "https://www.alphaxiv.org/abs/2406.19065",
+      "requestedAt": "2026-12-07T00:42:09.667Z",
+      "state": "full-bilingual-imported",
+      "method": "Signed-in normal Generate overview UI",
+      "observation": "Matching STBench identity; queued progress and five-minute notice visibly appeared.",
+      "nextAction": "Verify full EN and ZH bodies before publication; do not repeat while running.",
+      "importBatch": 28,
+      "downloadedPdf": false
+    },
+    "2507.11625": {
+      "candidate": "candidate-bdba0fead3ce6269",
+      "url": "https://www.alphaxiv.org/abs/2507.11625",
+      "requestedAt": "2026-12-07T00:43:13.149Z",
+      "state": "full-bilingual-imported",
+      "method": "Signed-in normal Generate overview UI",
+      "observation": "Matching identity and queued progress visibly appeared.",
+      "nextAction": "Verify full EN and ZH bodies before publication; do not repeat while running.",
+      "importBatch": 28,
+      "downloadedPdf": false
+    },
+    "2401.00434": {
+      "candidate": "candidate-40a7a9691d270ee6",
+      "url": "https://www.alphaxiv.org/abs/2401.00434",
+      "requestedAt": "2026-12-07T00:45:11.578Z",
+      "state": "full-bilingual-imported",
+      "method": "Signed-in normal Generate overview UI",
+      "observation": "Matching identity and queued progress visibly appeared.",
+      "nextAction": "Verify full EN and ZH bodies before publication; do not repeat while running.",
+      "importBatch": 28,
+      "downloadedPdf": false
+    }
+  },
+  "spacingAudit": {
+    "lastThreeSubmissionsUtc": [
+      "2026-12-07T00:42:09.667Z",
+      "2026-12-07T00:43:13.149Z",
+      "2026-12-07T00:45:11.578Z"
+    ],
+    "intervalSeconds": [
+      63.482,
+      118.429
+    ],
+    "requiredSeconds": 95,
+    "finding": "First interval was shorter than the established 95-second preference. No rate-limit notice appeared. Use persisted UTC gate before each further request."
+  }
+}
