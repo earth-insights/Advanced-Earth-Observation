@@ -4,12 +4,27 @@ const assert=require('node:assert/strict');
 const fs=require('node:fs');
 const vm=require('node:vm');
 const source=fs.readFileSync(require('node:path').join(__dirname,'../site/assets/app.js'),'utf8');
-const start=source.indexOf('  const resourceSection =');
+const start=source.indexOf('  const sectionPath =');
 const end=source.indexOf('  const codeLink =',start);
-const sandbox={lang:'en',t:key=>({datasetsBenchmarks:'Datasets & Benchmarks',affiliationSource:'Affiliation source ↗'}[key]||key),topicName:topic=>sandbox.lang==='zh'?topic.nameZh:topic.name,esc:value=>String(value??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c])),safe:url=>/^https?:\/\//.test(url||'')?url:'#'};
+const sandbox={lang:'en',t:key=>({datasetsBenchmarks:'Datasets & Benchmarks',affiliationSource:'Affiliation source ↗',allSubtopics:'All subtopics',allResearch:'All research'}[key]||key),topicName:topic=>sandbox.lang==='zh'?topic.nameZh:topic.name,esc:value=>String(value??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c])),safe:url=>/^https?:\/\//.test(url||'')?url:'#'};
 vm.createContext(sandbox);
 vm.runInContext(source.slice(start,end)+'\nthis.helpers={displayTags,sectionPath,affiliationHTML};',sandbox);
 const {displayTags,sectionPath,affiliationHTML}=sandbox.helpers;
+const navigationStart=source.indexOf('  function renderTopics(){');
+const navigationEnd=source.indexOf('  function searchData(',navigationStart);
+vm.runInContext(source.slice(navigationStart,navigationEnd)+'\nthis.navigation={renderTopics,fillSections};',sandbox);
+
+function navigationFixture(topic='',section=''){
+  const nodes={'#topic-list':{innerHTML:''},'#saved-count':{textContent:''},'#section-filter':{innerHTML:'',value:'',disabled:false}};
+  Object.assign(sandbox,{
+    $:selector=>nodes[selector],state:{topic,section},saved:new Set(),icons:['◈'],
+    catalog:{topics:[{id:'agent',name:'Agents',nameZh:'Agents'}],papers:[
+      {id:'method',topics:['agent'],memberships:[{topic:'agent',section:'Tool Use',sectionOrder:1,line:5}]},
+      {id:'dataset',topics:['agent'],memberships:[{topic:'agent',section:'Datasets & Benchmarks',subsection:'Navigation',sectionOrder:2,line:10}]},
+    ]},
+  });
+  return nodes;
+}
 test('Agent/Agents are equivalent in both languages, while other tags remain',()=>{
   const topic={id:'agent',name:'Agents',nameZh:'Agents'};
   const paper={tags:['Agent','AGENTS','VLM','VLM','LLM']};
@@ -29,4 +44,23 @@ test('Institution display is optional, escaped and sourced',()=>{
   assert.ok(affiliationHTML(paper,true).includes('&lt;script&gt;'));
   assert.ok(!affiliationHTML(paper).includes('<script>'));
   assert.ok(affiliationHTML(paper).includes('https://arxiv.org/html/2401.00001'));
+});
+
+test('Datasets use the ordinary subtopic selector without a separate sidebar entry',()=>{
+  const nodes=navigationFixture('agent','Datasets & Benchmarks');
+  sandbox.navigation.renderTopics();sandbox.navigation.fillSections();
+  const nav=nodes['#topic-list'].innerHTML,select=nodes['#section-filter'];
+  assert.equal((nav.match(/<button /g)||[]).length,2);
+  assert.ok(!nav.includes('Datasets')&&!nav.includes('topic-child'));
+  assert.ok(nav.includes('data-topic="agent" type="button" aria-pressed="true"'));
+  assert.ok(select.innerHTML.includes('<option value="Tool Use">Tool Use</option>'));
+  assert.ok(select.innerHTML.includes('<option value="Datasets &amp; Benchmarks">Datasets &amp; Benchmarks</option>'));
+  assert.ok(select.innerHTML.includes('Datasets &amp; Benchmarks / Navigation'));
+  assert.equal(select.value,'Datasets & Benchmarks');assert.equal(select.disabled,false);
+});
+
+test('All research does not single out datasets as a global subtopic',()=>{
+  const nodes=navigationFixture('','Datasets & Benchmarks');sandbox.navigation.fillSections();
+  assert.equal(nodes['#section-filter'].innerHTML,'<option value="">All subtopics</option>');
+  assert.equal(nodes['#section-filter'].disabled,true);assert.equal(sandbox.state.section,'');
 });

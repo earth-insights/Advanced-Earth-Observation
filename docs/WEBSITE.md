@@ -47,11 +47,12 @@ citation review; candidate hits are not automatically added to the library.
 The temporary expansion schedule is separate from weekly maintenance.
 
 Datasets and benchmarks belong under `## Datasets & Benchmarks` in the relevant
-research topic, with `###` headings for finer groupings. The browser retains
-both levels and supports selecting either the whole resource group or one
-subsection. `benchmarks.md` and `large_dataset.md` are compatibility indexes,
-not independent research topics. Their former website query links open the
-combined resource view. Keep the stable paper IDs and guide hashes unchanged
+research topic, with `###` headings for finer groupings. Treat this as an ordinary
+subtopic, using the same subtopic selector and nested paths as other sections.
+Do not add a dedicated sidebar entry, a global dataset-only filter or a separate
+dataset block in the complete paper index. `benchmarks.md` and `large_dataset.md`
+are compatibility indexes, not independent research topics. Their former website
+topic query links fall back to all research. Keep stable paper IDs and guide hashes unchanged
 when reorganizing memberships.
 
 To populate institution names without retaining PDFs or paper bodies, run

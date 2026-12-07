@@ -459,6 +459,14 @@ class RepositoryAndStaticSiteTests(unittest.TestCase):
         emitted = json.loads((self.output / "data/catalog.json").read_text(encoding="utf-8"))
         self.assertEqual(emitted["highlights"], selection)
 
+    def test_complete_index_keeps_datasets_in_normal_topic_chronology(self):
+        expected_ids = {p['id'] for p in self.catalog['papers']}
+        actual = [url[:-1] for tag, attr, url in self.documents['papers/index.html'].references
+                  if tag == 'a' and attr == 'href' and url.endswith('/') and url[:-1] in expected_ids]
+        expected = [p['id'] for topic in self.catalog['topics'] for p in self.catalog['papers']
+                    if topic['id'] in p['topics']]
+        self.assertEqual(actual, expected)
+
     def test_build_has_one_detail_page_per_paper_and_complete_index(self):
         expected = {p["id"] for p in self.catalog["papers"]}
         actual = {path.parent.name for path in (self.output / "papers").glob("*/index.html")}

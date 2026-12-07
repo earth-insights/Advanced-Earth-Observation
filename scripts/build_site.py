@@ -137,12 +137,9 @@ def build(output, allow_incomplete=False):
     sections = []
     for topic in catalog["topics"]:
         subset = [p for p in catalog["papers"] if topic["id"] in p["topics"]]
-        resource_ids = {p['id'] for p in subset if any(m['topic'] == topic['id'] and m['section'] == 'Datasets & Benchmarks' for m in p['memberships'])}
         row = lambda p: f'<li><span class="year-badge">{p["year"]}</span> <a href="{esc(p["id"])}/">{esc(p["title"])}</a></li>'
-        items = ''.join(row(p) for p in subset if p['id'] not in resource_ids)
-        resources = ''.join(row(p) for p in subset if p['id'] in resource_ids)
-        resource_section = '<h3>Datasets &amp; Benchmarks / 数据集与基准</h3><ol>' + resources + '</ol>' if resources else ''
-        sections.append(f'<section><h2 id="{esc(topic["id"])}">{esc(topic["name"])} / {esc(topic["nameZh"])}</h2><ol>{items}</ol>{resource_section}</section>')
+        items = ''.join(row(p) for p in subset)
+        sections.append(f'<section><h2 id="{esc(topic["id"])}">{esc(topic["name"])} / {esc(topic["nameZh"])}</h2><ol>{items}</ol></section>')
     content = '<div class="paper-index"><a class="back-link" href="../#library">← Search and filter</a><h1>The complete research index</h1><p>' + str(len(catalog["papers"])) + ' papers · ' + str(len(catalog["topics"])) + ' research themes · oldest first</p>' + "".join(sections) + '</div>'
     (output / "papers/index.html").write_text(shell("The complete research index", "Browse all papers by topic and year.", content, "../", BASE_URL + "papers/"), encoding="utf-8")
     urls = [BASE_URL, BASE_URL + "papers/"] + [BASE_URL + "papers/" + p["id"] + "/" for p in catalog["papers"]]
