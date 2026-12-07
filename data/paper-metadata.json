@@ -23535,6 +23535,132 @@
           "source": "Official paper author-linked repository; exact method title checked in rendered README content."
         }
       ]
+    },
+    "paper-67ffcc5f383813": {
+      "title": "AeroVerifier: A Typed Spatial Verifier for Frozen Vision-Language Models in Aerial Visual Question Answering",
+      "year": 2026,
+      "venue": "EMNLP Findings",
+      "conferenceName": "EMNLP",
+      "authors": [
+        "Jinfeng Chen",
+        "Mengfan Yang",
+        "Jianyu Zhu",
+        "Zhicheng Zhou",
+        "Jing Liang"
+      ],
+      "published": "",
+      "publicationDate": "2026-10",
+      "doi": "10.18653/2026.findings-emnlp.1125",
+      "abstract": "Drone-based applications such as navigation, inspection, and search depend on vision-language models (VLMs) that can answer spatial visual questions. The VLM faces three challenging tasks: grounding each referenced phrase to a scene object, choosing a viewpoint for spatial relations, and verifying the relation against accurate 3D geometry. In current frozen VLMs, all three tasks happen inside a single forward pass, and only the final answer is visible from outside. As a result, when that answer is wrong, we cannot tell which task failed. To address this, we introduce AeroVerifier, which exposes each of these three tasks as an explicit and checkable interface. Given a question, AeroVerifier compiles it into an executable typed program, runs the program over object-level 3D evidence, and returns the program answer together with stage-wise diagnostic signals to the base VLM as single-step revision feedback. On a 1000-row Open3D-VQA subset, both AeroVerifier’s program answer and its revision feedback yield higher answer accuracy than the Qwen2.5-VL-7B and GPT-5.4 API baselines.",
+      "abstractSource": "EMNLP official proceedings abstract",
+      "metadataSource": "https://aclanthology.org/2026.findings-emnlp.1125/",
+      "venueSource": "https://aclanthology.org/2026.findings-emnlp.1125/",
+      "authorSource": "https://aclanthology.org/2026.findings-emnlp.1125/",
+      "guideSource": "https://aclanthology.org/2026.findings-emnlp.1125/",
+      "identityUrls": [
+        "https://aclanthology.org/2026.findings-emnlp.1125/"
+      ],
+      "verifiedAt": "2026-12-07",
+      "conferenceTrack": "Findings",
+      "proceedingsVolume": "Findings of the Association for Computational Linguistics: EMNLP 2026",
+      "officialPublicationDate": "2026-10",
+      "pages": "23826–23839"
+    },
+    "paper-05551e3ea89d24": {
+      "title": "UrbanGeoEval: A City-Scale Benchmark for Evaluating Large Language Models in Geospatial Reasoning",
+      "year": 2026,
+      "venue": "ACL",
+      "conferenceName": "ACL",
+      "authors": [
+        "Mutian Bao",
+        "Qiuyi Qi",
+        "Tian Liang",
+        "Jinjian Zhang",
+        "Wei Zhou",
+        "Ming Kong",
+        "Linjian Mo",
+        "Qiang Zhu"
+      ],
+      "published": "",
+      "publicationDate": "2026-07",
+      "doi": "10.18653/v1/2026.acl-long.1867",
+      "abstract": "Current evaluations of geospatial reasoning in LLMs are frequently impeded by the entanglement of factual recall and spatial logic, which often obscures the models’ true capabilities in complex city-scale environments. To address this, we introduce UrbanGeoEval, a comprehensive benchmark featuring a dual-module framework designed to disentangle these competencies. The Knowledge Module assesses urban memory via scalable map-based queries, while the Reasoning Module isolates pure logical inference across 3,148 realistic tasks by providing necessary geospatial context. Unlike prior benchmarks that hand the model pre-computed spatial text, UrbanGeoEval provides raw geometry and forces the model to act as a spatial computing engine. Our evaluation methodology introduces a reliable hybrid pipeline that merges deterministic programmatic checks with an LLM-as-a-Judge, achieving expert-level evaluation accuracy. Extensive experiments on 18 widely used LLMs uncover critical insights: (1) models exhibit severe geographic biases and resolution gaps; (2) failures in complex multi-hop tasks often stem from brittle foundational spatial skills rather than high-level logic deficits. UrbanGeoEval provides a precise diagnostic tool for advancing urban geospatial intelligence in LLMs.",
+      "abstractSource": "ACL official proceedings abstract",
+      "metadataSource": "https://aclanthology.org/2026.acl-long.1867/",
+      "venueSource": "https://aclanthology.org/2026.acl-long.1867/",
+      "authorSource": "https://aclanthology.org/2026.acl-long.1867/",
+      "guideSource": "https://aclanthology.org/2026.acl-long.1867/",
+      "identityUrls": [
+        "https://aclanthology.org/2026.acl-long.1867/"
+      ],
+      "verifiedAt": "2026-12-07",
+      "conferenceTrack": "Main conference long paper",
+      "proceedingsVolume": "Proceedings of the 64th Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)",
+      "officialPublicationDate": "2026-07",
+      "pages": "40183–40223",
+      "projectLinkProvenance": [
+        {
+          "url": "https://github.com/mtskyyy/UrbanGeoEval",
+          "resolvedUrl": "https://github.com/mtskyyy/UrbanGeoEval",
+          "httpStatus": 200,
+          "label": "Code",
+          "checkedAt": "2026-12-07T00:26:33+00:00",
+          "sha256": "c6676a6ca05f33fda5170b369d33796c3a225a2a1e9224c8268db5354422dbf9",
+          "titleOrPaperMention": true,
+          "source": "Own project linked explicitly in verified official PDF; repository mention checked.",
+          "officialPdfPage": 2
+        }
+      ]
+    },
+    "paper-4a029d73a66c18": {
+      "title": "GR1: Reinforcement-Enhanced LLM for Geoscience Reasoning",
+      "year": 2026,
+      "venue": "ACL Findings",
+      "conferenceName": "ACL",
+      "authors": [
+        "Yule Xie",
+        "Jiaxin Ding",
+        "Cheng Deng",
+        "Shiqing Gao",
+        "Junran Zhang",
+        "Sibo Zhang",
+        "Zeyuan Wang",
+        "Ke Wu",
+        "Xin Ding",
+        "Luoyi Fu",
+        "Meng Jin",
+        "Xinbing Wang"
+      ],
+      "published": "",
+      "publicationDate": "2026-07",
+      "doi": "10.18653/v1/2026.findings-acl.1140",
+      "abstract": "Reinforcement learning (RL) has recently shown remarkable ability to enhance reasoning in large language models (LLMs), yet its potential in scientific domains beyond mathematics remains largely unexplored. Geoscience questions couple broad factual knowledge with multi-step inference and often rely on visual evidence such as maps, cross-sections, and diagrams, making them a challenging but verifiable testbed for RL-based reasoning. To enable this study, we introduce GeoMC-10K, a dataset of 10,000 geoscience multiple-choice questions spanning physical to human geography and high-school to professional levels; over 30% of the questions are image dependent. To support text-only RL on these multimodal questions, we design GeoM2T, a multi-agent framework that converts multimodal questions into descriptive text while preserving answerability and difficulty. Fine-tuning LLaMA-3.1-8B and Qwen-3-8B with Group Relative Policy Optimization (GRPO), incorporating a factual reward mechanism, yields GR1, which achieves absolute accuracy improvements of 5.9% and 13.3%, respectively, and it generalizes to out-of-distribution geoscience benchmarks. Together, GeoMC-10K, GeoM2T, and GR1 establish a scalable benchmark and baseline for RL-enhanced geoscience reasoning.",
+      "abstractSource": "ACL official proceedings abstract",
+      "metadataSource": "https://aclanthology.org/2026.findings-acl.1140/",
+      "venueSource": "https://aclanthology.org/2026.findings-acl.1140/",
+      "authorSource": "https://aclanthology.org/2026.findings-acl.1140/",
+      "guideSource": "https://aclanthology.org/2026.findings-acl.1140/",
+      "identityUrls": [
+        "https://aclanthology.org/2026.findings-acl.1140/"
+      ],
+      "verifiedAt": "2026-12-07",
+      "conferenceTrack": "Findings",
+      "proceedingsVolume": "Findings of the Association for Computational Linguistics: ACL 2026",
+      "officialPublicationDate": "2026-07",
+      "pages": "22730–22743",
+      "projectLinkProvenance": [
+        {
+          "url": "https://github.com/xyl-alter/GR1",
+          "resolvedUrl": "https://github.com/xyl-alter/GR1",
+          "httpStatus": 200,
+          "label": "Code",
+          "checkedAt": "2026-12-07T00:26:33+00:00",
+          "sha256": "bfcefe1511563ff0ee6baef006b92a348ffa165787a5a4da30ed185df57a2976",
+          "titleOrPaperMention": true,
+          "source": "Own project linked explicitly in verified official PDF; repository mention checked.",
+          "officialPdfPage": 1
+        }
+      ]
     }
   }
 }

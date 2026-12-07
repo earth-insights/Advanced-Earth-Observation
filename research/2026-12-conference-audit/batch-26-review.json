@@ -69,7 +69,98 @@
     "bytes": 0
   },
   "independentMainPapers": 2,
-  "temporaryFulltextCleanup": "pending public validation",
+  "temporaryFulltextCleanup": {
+    "checkedAt": "2026-12-07T00:21:12.452427+00:00",
+    "files": 14,
+    "bytes": 7248510,
+    "records": [
+      {
+        "candidate": "candidate-529e49afeeef9fec",
+        "name": "main.pdf",
+        "bytes": 3824433,
+        "sha256": "20e45fa6300942c4831fc8ffa94563f571fca22b8434b51e875b0e97dddda104"
+      },
+      {
+        "candidate": "candidate-529e49afeeef9fec",
+        "name": "main.txt",
+        "bytes": 143013,
+        "sha256": "d1ad5a565b398a7363069133c53bda77e5431b37d7db1076c742996b595eac8d"
+      },
+      {
+        "candidate": "candidate-529e49afeeef9fec",
+        "name": "manifest.json",
+        "bytes": 1362,
+        "sha256": "cf4e163518843c1c7e09517febfdb81d839646eee3edd45cb01cbf5cf9bc2f66"
+      },
+      {
+        "candidate": "candidate-529e49afeeef9fec",
+        "name": "method.webp",
+        "bytes": 285424,
+        "sha256": "02bc1eead52c3b1f58c4a2370ec2c2115304e840326118fa9628a0c82a589d18"
+      },
+      {
+        "candidate": "candidate-529e49afeeef9fec",
+        "name": "preview-4.png",
+        "bytes": 363404,
+        "sha256": "6afa4ed455e7c515a4b6067e4dedac6c413ebd5f08bdce6e3efc71485a819f8a"
+      },
+      {
+        "candidate": "candidate-529e49afeeef9fec",
+        "name": "reading.txt",
+        "bytes": 106306,
+        "sha256": "1f417d35b4729d223a0b292d15cad73ebf360ca12fa01273588d805305efa34b"
+      },
+      {
+        "candidate": "candidate-529e49afeeef9fec",
+        "name": "verified-main.json",
+        "bytes": 1453,
+        "sha256": "fd05a61bf7c92601587e62b5e79d4150e9c800e2abb4466b1852c701b2076d09"
+      },
+      {
+        "candidate": "candidate-8af7f20c1082ba2a",
+        "name": "main.pdf",
+        "bytes": 2004817,
+        "sha256": "930da084d83f203b4d0972528b21a8a42221eeeabb9e0b8288682f6e4684b4d2"
+      },
+      {
+        "candidate": "candidate-8af7f20c1082ba2a",
+        "name": "main.txt",
+        "bytes": 91529,
+        "sha256": "0c0908917dcbd98d9eb06bdaae0df186b7b24239b48d561f8b628c44889c6d1f"
+      },
+      {
+        "candidate": "candidate-8af7f20c1082ba2a",
+        "name": "manifest.json",
+        "bytes": 1469,
+        "sha256": "6088fff5e934980e9721d65dcd9f6931a09b20918bd4ffffa75923ce0c876b7d"
+      },
+      {
+        "candidate": "candidate-8af7f20c1082ba2a",
+        "name": "method.webp",
+        "bytes": 105398,
+        "sha256": "24a028df25b401a398b4277d9f44e90fced1a04c5f14fa068f6ca4b14d40edcf"
+      },
+      {
+        "candidate": "candidate-8af7f20c1082ba2a",
+        "name": "preview-4.png",
+        "bytes": 248225,
+        "sha256": "665b307599b4b4782bfc082e001ecc2a5970a63201cde9c520ab7543c891b8e9"
+      },
+      {
+        "candidate": "candidate-8af7f20c1082ba2a",
+        "name": "reading.txt",
+        "bytes": 70187,
+        "sha256": "dc6b4ff55f69e7f19f3b8f620786334bc36efdef6044bdbb8f2b3138ba94a384"
+      },
+      {
+        "candidate": "candidate-8af7f20c1082ba2a",
+        "name": "verified-main.json",
+        "bytes": 1490,
+        "sha256": "5b1adb3113132b006da3057175c562e4eca69de945fa2c368931f893a0412203"
+      }
+    ],
+    "productionAssetsPreserved": true
+  },
   "explicitBibliographyEdges": 13,
   "validation": {
     "checkedAt": "2026-12-07T00:17:26+00:00",
@@ -101,6 +192,28 @@
         "sourceFigureVisuallyInspected": true
       }
     ],
-    "browserQa": "Pending deployed-page and method-image verification; full bilingual static bodies validated by strict build."
+    "browserQa": {
+      "checkedAt": "2026-12-07T00:20:55+00:00",
+      "publicBothLanguages": true,
+      "methodImageNaturalWidths": [
+        1371,
+        1371
+      ],
+      "viewport": 1280,
+      "scrollWidth": 1265,
+      "screenshotsInspected": true
+    }
+  },
+  "publicationVerification": {
+    "checkedAt": "2026-12-07T00:18:47.285314+00:00",
+    "sha": "656e3956a3ce295311966d7fd2f05ed97ef13072",
+    "papers": 756,
+    "alphaXivGuides": 700,
+    "newGuidesVerified": 2,
+    "publicCatalogMatchesLocal": true,
+    "responseCacheFiles": 0,
+    "exactShaVerified": true,
+    "pagesRun": 47721443748,
+    "pagesConclusion": "success"
   }
 }

@@ -1,0 +1,140 @@
+{
+  "checkedAt": "2026-12-07T00:26:48+00:00",
+  "papers": [
+    {
+      "candidate": "candidate-67ffcc5f383813ff",
+      "paperId": "paper-67ffcc5f383813",
+      "checkedAt": "2026-12-07T00:26:48+00:00",
+      "decision": "include",
+      "reason": "Typed frame commitment and executable geometric diagnostics improve aerial spatial VQA and expose evidence-source and feedback-adoption bottlenecks.",
+      "sources": [
+        "https://aclanthology.org/2026.findings-emnlp.1125/",
+        "https://aclanthology.org/2026.findings-emnlp.1125.pdf"
+      ],
+      "basis": "Official full main-paper text, method figure, experimental tables and selected explicit bibliography references reviewed; independently attributed bilingual long-form guide.",
+      "memberships": [
+        {
+          "file": "large_language_model.md",
+          "section": "Geographic Knowledge and Spatial Reasoning"
+        }
+      ],
+      "paperSha256": "317818f8b37564a78afd88a7f690e6bcca73cbdc782147fbed976551e55c0e76"
+    },
+    {
+      "candidate": "candidate-05551e3ea89d2420",
+      "paperId": "paper-05551e3ea89d24",
+      "checkedAt": "2026-12-07T00:26:48+00:00",
+      "decision": "include",
+      "reason": "Decoupled city-memory probes and raw-coordinate reasoning tasks diagnose urban geographic knowledge, geometry and evaluator behavior.",
+      "sources": [
+        "https://aclanthology.org/2026.acl-long.1867/",
+        "https://aclanthology.org/2026.acl-long.1867.pdf"
+      ],
+      "basis": "Official full main-paper text, method figure, experimental tables and selected explicit bibliography references reviewed; independently attributed bilingual long-form guide.",
+      "memberships": [
+        {
+          "file": "large_language_model.md",
+          "section": "Geographic Knowledge and Spatial Reasoning"
+        }
+      ],
+      "paperSha256": "fefc6804abf2436c3f73977d0bec0872f4f6d5cb4fa580c87dfcc891f9550155"
+    },
+    {
+      "candidate": "candidate-4a029d73a66c183c",
+      "paperId": "paper-4a029d73a66c18",
+      "checkedAt": "2026-12-07T00:26:48+00:00",
+      "decision": "include",
+      "reason": "GeoM2T conversion and partial factual rewards support text-based GRPO for geoscience exam reasoning, with separated ablation and graded-transfer evidence.",
+      "sources": [
+        "https://aclanthology.org/2026.findings-acl.1140/",
+        "https://aclanthology.org/2026.findings-acl.1140.pdf"
+      ],
+      "basis": "Official full main-paper text, method figure, experimental tables and selected explicit bibliography references reviewed; independently attributed bilingual long-form guide.",
+      "memberships": [
+        {
+          "file": "large_language_model.md",
+          "section": "Grounded Reasoning and Reinforcement Learning"
+        }
+      ],
+      "paperSha256": "7ad97165a65aae558a3562e1b176bea70772e632346b7678665cfab690f3f74e"
+    }
+  ],
+  "addedPaperIds": [
+    "paper-67ffcc5f383813",
+    "paper-05551e3ea89d24",
+    "paper-4a029d73a66c18"
+  ],
+  "metadataUpgradedIds": [],
+  "deduplication": {
+    "candidate-67ffcc5f383813ff": {
+      "paperId": "paper-67ffcc5f383813",
+      "normalizedTitles": [
+        "aeroverifieratypedspatialverifierforfrozenvisionlanguagemodelsinaerialvisualquestionanswering"
+      ],
+      "doi": "10.18653/2026.findings-emnlp.1125",
+      "existingMatches": []
+    },
+    "candidate-05551e3ea89d2420": {
+      "paperId": "paper-05551e3ea89d24",
+      "normalizedTitles": [
+        "urbangeoevalacityscalebenchmarkforevaluatinglargelanguagemodelsingeospatialreasoning"
+      ],
+      "doi": "10.18653/v1/2026.acl-long.1867",
+      "existingMatches": []
+    },
+    "candidate-4a029d73a66c183c": {
+      "paperId": "paper-4a029d73a66c18",
+      "normalizedTitles": [
+        "gr1reinforcementenhancedllmforgeosciencereasoning"
+      ],
+      "doi": "10.18653/v1/2026.findings-acl.1140",
+      "existingMatches": []
+    }
+  },
+  "preservedExistingGuides": 756,
+  "cacheCleanup": {
+    "files": 0,
+    "bytes": 0
+  },
+  "independentMainPapers": 3,
+  "temporaryFulltextCleanup": "pending public validation",
+  "explicitBibliographyEdges": 18,
+  "validation": {
+    "checkedAt": "2026-12-07T00:28:05+00:00",
+    "unitTests": {
+      "passed": 52,
+      "failed": 0
+    },
+    "strictBuild": {
+      "papers": 759,
+      "memberships": 848,
+      "topics": 21,
+      "warnings": 0
+    },
+    "preservedCatalogRecords": 756,
+    "oldMetadataExact": true,
+    "oldTrackedGuideDiffs": 0,
+    "citationGraphOldRecordsExact": true,
+    "methodFigures": [
+      {
+        "id": "paper-67ffcc5f383813",
+        "bytes": 229694,
+        "sha256": "4f819e9cf39f91463227b3dbcf4772c383df0a16cc5217310c558014c3bb4e23",
+        "sourceFigureVisuallyInspected": true
+      },
+      {
+        "id": "paper-05551e3ea89d24",
+        "bytes": 146966,
+        "sha256": "f04e36935eba2f3144e744419d57906947dc2c3a9c7574cbbc87396e1ffc1726",
+        "sourceFigureVisuallyInspected": true
+      },
+      {
+        "id": "paper-4a029d73a66c18",
+        "bytes": 152566,
+        "sha256": "b3d14f0bb12608b44cc6d6c3a31205d84cb9668dc6dbaf8e4e3a7053ca64a998",
+        "sourceFigureVisuallyInspected": true
+      }
+    ],
+    "browserQa": "Pending deployed-page and method-image verification; complete bilingual static bodies passed strict build."
+  }
+}

@@ -1,20 +1,36 @@
 {
   "updatedAt": "2026-12-07",
-  "batch": "conference-backfill-grounded-reasoning-and-semantic-routing",
+  "batch": "conference-backfill-aerial-urban-and-geoscience-reasoning",
   "addedPaperIds": [
-    "arxiv-2601.21278",
-    "arxiv-2609.08391",
-    "arxiv-2510.12061",
     "paper-529e49afeeef9f",
-    "paper-8af7f20c1082ba"
+    "paper-8af7f20c1082ba",
+    "paper-67ffcc5f383813",
+    "paper-05551e3ea89d24",
+    "paper-4a029d73a66c18"
   ],
   "papers": [
     {
-      "id": "paper-529e49afeeef9f",
-      "label": "Assign learning credit to grounded evidence",
+      "id": "paper-67ffcc5f383813",
+      "label": "Execute the spatial evidence",
       "reason": {
-        "en": "Evidence-aware span masking separates faithful visual support from final-answer success.",
-        "zh": "以 evidence-aware span masking 区分可信视觉支持与最终答案是否正确。"
+        "en": "Typed frames and geometric diagnostics make aerial VQA answers inspectable.",
+        "zh": "以 typed frames 与几何诊断检查航拍 VQA 回答。"
+      }
+    },
+    {
+      "id": "paper-05551e3ea89d24",
+      "label": "Separate city memory from geometry",
+      "reason": {
+        "en": "Independent knowledge and raw-coordinate reasoning modules locate different failures.",
+        "zh": "分离城市记忆与原始坐标推理，定位不同类型的失败。"
+      }
+    },
+    {
+      "id": "paper-4a029d73a66c18",
+      "label": "Train geoscience reasoning with partial factual credit",
+      "reason": {
+        "en": "Visual-to-text conversion and factual reward extend verifiable domain RL.",
+        "zh": "通过视觉转文本与 factual reward 扩展可验证 domain RL。"
       }
     },
     {
@@ -26,27 +42,11 @@
       }
     },
     {
-      "id": "arxiv-2601.21278",
-      "label": "Audit a location guess",
+      "id": "paper-529e49afeeef9f",
+      "label": "Assign learning credit to grounded evidence",
       "reason": {
-        "en": "Expert reasoning chains test the image evidence behind geolocation predictions.",
-        "zh": "用专家推理链检查地理定位预测背后的图像证据。"
-      }
-    },
-    {
-      "id": "arxiv-2609.08391",
-      "label": "Select regions across time",
-      "reason": {
-        "en": "Spatial-temporal candidates support multimodal change localization.",
-        "zh": "以时空候选区域支持多模态变化定位。"
-      }
-    },
-    {
-      "id": "arxiv-2510.12061",
-      "label": "Ground hazard reasoning in Earth data",
-      "reason": {
-        "en": "Structured environmental context supports geospatial agent reasoning.",
-        "zh": "以结构化环境上下文支持地理空间 agent 推理。"
+        "en": "Evidence-aware span masking separates faithful visual support from final-answer success.",
+        "zh": "以 evidence-aware span masking 区分可信视觉支持与最终答案是否正确。"
       }
     }
   ]

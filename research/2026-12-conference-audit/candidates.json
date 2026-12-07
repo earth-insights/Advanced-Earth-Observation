@@ -17533,6 +17533,16 @@
           "checkedAt": "2026-12-06T21:21:51+00:00",
           "edge": "pair-4b53f31bba250e1dab454e02",
           "basis": "Explicit bibliography title; not a related-paper recommendation."
+        },
+        {
+          "source": "Official main PDF bibliography",
+          "seed": "candidate-05551e3ea89d2420",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://aclanthology.org/2026.acl-long.1867.pdf#page=10",
+          "checkedAt": "2026-12-07T00:26:37+00:00",
+          "edge": "pair-61592f60f79904076b6386aa",
+          "basis": "Actual selected bibliography entry; separate identity/relevance review required."
         }
       ],
       "keywordGroups": [
@@ -19680,6 +19690,16 @@
           "paper": "https://aclanthology.org/2025.acl-long.1558/",
           "checkedAt": "2026-12-06T15:37:02+00:00",
           "basis": "title-screen"
+        },
+        {
+          "source": "Official main PDF bibliography",
+          "seed": "candidate-67ffcc5f383813ff",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://aclanthology.org/2026.findings-emnlp.1125.pdf#page=10",
+          "checkedAt": "2026-12-07T00:26:37+00:00",
+          "edge": "pair-8426c28567ce2dbff182823a",
+          "basis": "Actual selected bibliography entry; separate identity/relevance review required."
         }
       ],
       "keywordGroups": [
@@ -27750,6 +27770,16 @@
           "paper": "https://aclanthology.org/2025.naacl-long.473/",
           "checkedAt": "2026-12-06T15:39:46+00:00",
           "basis": "title-screen"
+        },
+        {
+          "source": "Official main PDF bibliography",
+          "seed": "candidate-05551e3ea89d2420",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://aclanthology.org/2026.acl-long.1867.pdf#page=11",
+          "checkedAt": "2026-12-07T00:26:37+00:00",
+          "edge": "pair-8cc230ebaa66b8b6f8acdcbe",
+          "basis": "Actual selected bibliography entry; separate identity/relevance review required."
         }
       ],
       "keywordGroups": [
@@ -36006,6 +36036,16 @@
           "checkedAt": "2026-12-06T19:29:46+00:00",
           "edge": "2509.18173->W4387560818",
           "basis": "Explicit bibliography title; not a related-paper recommendation."
+        },
+        {
+          "source": "Official main PDF bibliography",
+          "seed": "candidate-05551e3ea89d2420",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://aclanthology.org/2026.acl-long.1867.pdf#page=11",
+          "checkedAt": "2026-12-07T00:26:37+00:00",
+          "edge": "pair-286d4388f1c2840ee016d0ad",
+          "basis": "Actual selected bibliography entry; separate identity/relevance review required."
         }
       ],
       "keywordGroups": [
@@ -53500,7 +53540,7 @@
       "track": "Main conference",
       "venue": "ACL",
       "year": 2026,
-      "status": "needs-abstract-review",
+      "status": "published",
       "existingPaperId": null,
       "discoveredAt": "2026-12-06T16:02:52+00:00",
       "discoveries": [
@@ -53516,7 +53556,25 @@
       "keywordGroups": [
         "geographic-reasoning"
       ],
-      "possibleExistingMatches": []
+      "possibleExistingMatches": [],
+      "paperId": "paper-05551e3ea89d24",
+      "review": {
+        "checkedAt": "2026-12-07T00:26:48+00:00",
+        "decision": "include",
+        "reason": "Decoupled city-memory probes and raw-coordinate reasoning tasks diagnose urban geographic knowledge, geometry and evaluator behavior.",
+        "sources": [
+          "https://aclanthology.org/2026.acl-long.1867/",
+          "https://aclanthology.org/2026.acl-long.1867.pdf"
+        ],
+        "basis": "Official full main-paper text, method figure, experimental tables and selected explicit bibliography references reviewed; independently attributed bilingual long-form guide.",
+        "memberships": [
+          {
+            "file": "large_language_model.md",
+            "section": "Geographic Knowledge and Spatial Reasoning"
+          }
+        ],
+        "paperSha256": "fefc6804abf2436c3f73977d0bec0872f4f6d5cb4fa580c87dfcc891f9550155"
+      }
     },
     "candidate-6e2cb1d43bbf88ac": {
       "title": "GeoRC: A Benchmark for Geolocation Reasoning Chains",
@@ -53814,6 +53872,16 @@
           "edge": "W4417252285->W4389518802",
           "checkedAt": "2026-12-06T16:53:02+00:00",
           "api": "https://api.openalex.org/works?filter=cites%3AW4389518802%2Cfrom_publication_date%3A2022-01-01%2Cto_publication_date%3A2026-12-06&per-page=100&sort=publication_date%3Adesc&cursor=%2A"
+        },
+        {
+          "source": "Official main PDF bibliography",
+          "seed": "candidate-05551e3ea89d2420",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://aclanthology.org/2026.acl-long.1867.pdf#page=11",
+          "checkedAt": "2026-12-07T00:26:37+00:00",
+          "edge": "pair-9ab1cbb0c5d575910aae9eba",
+          "basis": "Actual selected bibliography entry; separate identity/relevance review required."
         }
       ],
       "keywordGroups": [
@@ -53984,7 +54052,7 @@
       "track": "Findings",
       "venue": "ACL",
       "year": 2026,
-      "status": "needs-abstract-review",
+      "status": "published",
       "existingPaperId": null,
       "discoveredAt": "2026-12-06T16:02:52+00:00",
       "discoveries": [
@@ -54000,7 +54068,25 @@
       "keywordGroups": [
         "earth-systems"
       ],
-      "possibleExistingMatches": []
+      "possibleExistingMatches": [],
+      "paperId": "paper-4a029d73a66c18",
+      "review": {
+        "checkedAt": "2026-12-07T00:26:48+00:00",
+        "decision": "include",
+        "reason": "GeoM2T conversion and partial factual rewards support text-based GRPO for geoscience exam reasoning, with separated ablation and graded-transfer evidence.",
+        "sources": [
+          "https://aclanthology.org/2026.findings-acl.1140/",
+          "https://aclanthology.org/2026.findings-acl.1140.pdf"
+        ],
+        "basis": "Official full main-paper text, method figure, experimental tables and selected explicit bibliography references reviewed; independently attributed bilingual long-form guide.",
+        "memberships": [
+          {
+            "file": "large_language_model.md",
+            "section": "Grounded Reasoning and Reinforcement Learning"
+          }
+        ],
+        "paperSha256": "7ad97165a65aae558a3562e1b176bea70772e632346b7678665cfab690f3f74e"
+      }
     },
     "candidate-e10702014b0d6a31": {
       "title": "ClimateCause: Complex and Implicit Causal Structures in Climate Reports",
@@ -54955,7 +55041,7 @@
       "track": "Findings",
       "venue": "EMNLP",
       "year": 2026,
-      "status": "needs-abstract-review",
+      "status": "published",
       "existingPaperId": null,
       "discoveredAt": "2026-12-06T16:03:10+00:00",
       "discoveries": [
@@ -54971,7 +55057,25 @@
       "keywordGroups": [
         "earth-observation"
       ],
-      "possibleExistingMatches": []
+      "possibleExistingMatches": [],
+      "paperId": "paper-67ffcc5f383813",
+      "review": {
+        "checkedAt": "2026-12-07T00:26:48+00:00",
+        "decision": "include",
+        "reason": "Typed frame commitment and executable geometric diagnostics improve aerial spatial VQA and expose evidence-source and feedback-adoption bottlenecks.",
+        "sources": [
+          "https://aclanthology.org/2026.findings-emnlp.1125/",
+          "https://aclanthology.org/2026.findings-emnlp.1125.pdf"
+        ],
+        "basis": "Official full main-paper text, method figure, experimental tables and selected explicit bibliography references reviewed; independently attributed bilingual long-form guide.",
+        "memberships": [
+          {
+            "file": "large_language_model.md",
+            "section": "Geographic Knowledge and Spatial Reasoning"
+          }
+        ],
+        "paperSha256": "317818f8b37564a78afd88a7f690e6bcca73cbdc782147fbed976551e55c0e76"
+      }
     },
     "candidate-80beedf5c718fccd": {
       "title": "GAMS: Geospatial Knowledge Enhanced Agentic Framework for Urban Human Mobility Behavior Simulation",
@@ -64484,6 +64588,16 @@
           "checkedAt": "2026-12-06T19:22:47+00:00",
           "edge": "bibliography-103ab3733f184f7f->W4392384758",
           "basis": "Explicit bibliography title; not a related-paper recommendation."
+        },
+        {
+          "source": "Official main PDF bibliography",
+          "seed": "candidate-4a029d73a66c183c",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://aclanthology.org/2026.findings-acl.1140.pdf#page=10",
+          "checkedAt": "2026-12-07T00:26:37+00:00",
+          "edge": "pair-9bd877d0a5d7cd4e80f90bd4",
+          "basis": "Actual selected bibliography entry; separate identity/relevance review required."
         }
       ],
       "keywordGroups": [
@@ -87919,6 +88033,16 @@
           "checkedAt": "2026-12-06T22:17:17+00:00",
           "edge": "pair-0e0887925b00020c225569fb",
           "basis": "Explicit bibliography title; not a related-paper recommendation."
+        },
+        {
+          "source": "Official main PDF bibliography",
+          "seed": "candidate-05551e3ea89d2420",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://aclanthology.org/2026.acl-long.1867.pdf#page=10",
+          "checkedAt": "2026-12-07T00:26:37+00:00",
+          "edge": "pair-ed9aab99b18b1fd947e2e253",
+          "basis": "Actual selected bibliography entry; separate identity/relevance review required."
         }
       ],
       "keywordGroups": [
@@ -101563,6 +101687,16 @@
           "checkedAt": "2026-12-06T19:29:46+00:00",
           "edge": "2509.18173->2407.11014",
           "basis": "Explicit bibliography title; not a related-paper recommendation."
+        },
+        {
+          "source": "Official main PDF bibliography",
+          "seed": "candidate-05551e3ea89d2420",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://aclanthology.org/2026.acl-long.1867.pdf#page=10",
+          "checkedAt": "2026-12-07T00:26:37+00:00",
+          "edge": "pair-d28cbdb7c26cc9a780543103",
+          "basis": "Actual selected bibliography entry; separate identity/relevance review required."
         }
       ],
       "keywordGroups": [
@@ -112795,7 +112929,79 @@
       "keywordGroups": [
         "earth-observation"
       ]
+    },
+    "candidate-38a65c5376d2104f": {
+      "title": "Stbench: Assessing the ability of large language models in spatio-temporal analysis",
+      "url": "https://arxiv.org/abs/2406.19065",
+      "venue": "Reference citation; venue unverified",
+      "year": 2024,
+      "status": "needs-abstract-review",
+      "existingPaperId": null,
+      "discoveredAt": "2026-12-07T00:26:37+00:00",
+      "discoveries": [
+        {
+          "source": "Official main PDF bibliography",
+          "seed": "candidate-05551e3ea89d2420",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://aclanthology.org/2026.acl-long.1867.pdf#page=10",
+          "checkedAt": "2026-12-07T00:26:37+00:00",
+          "edge": "pair-1790338f01aac19840738333",
+          "basis": "Actual selected bibliography entry; separate identity/relevance review required."
+        }
+      ],
+      "keywordGroups": [
+        "maps-and-cities"
+      ]
+    },
+    "candidate-bdba0fead3ce6269": {
+      "title": "Mapiq: Benchmarking multimodal large language models for map question answering",
+      "url": "https://arxiv.org/abs/2507.11625",
+      "venue": "Reference citation; venue unverified",
+      "year": 2025,
+      "status": "needs-abstract-review",
+      "existingPaperId": null,
+      "discoveredAt": "2026-12-07T00:26:37+00:00",
+      "discoveries": [
+        {
+          "source": "Official main PDF bibliography",
+          "seed": "candidate-05551e3ea89d2420",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://aclanthology.org/2026.acl-long.1867.pdf#page=11",
+          "checkedAt": "2026-12-07T00:26:37+00:00",
+          "edge": "pair-94dc86234f9bf78212aec4d1",
+          "basis": "Actual selected bibliography entry; separate identity/relevance review required."
+        }
+      ],
+      "keywordGroups": [
+        "maps-and-cities"
+      ]
+    },
+    "candidate-40a7a9691d270ee6": {
+      "title": "Geogalactica: A scientific large language model in geoscience",
+      "url": "https://arxiv.org/abs/2401.00434",
+      "venue": "Reference citation; venue unverified",
+      "year": 2023,
+      "status": "needs-abstract-review",
+      "existingPaperId": null,
+      "discoveredAt": "2026-12-07T00:26:37+00:00",
+      "discoveries": [
+        {
+          "source": "Official main PDF bibliography",
+          "seed": "candidate-4a029d73a66c183c",
+          "direction": "references",
+          "depth": 1,
+          "paper": "https://aclanthology.org/2026.findings-acl.1140.pdf#page=10",
+          "checkedAt": "2026-12-07T00:26:37+00:00",
+          "edge": "pair-9da15938d3735c20757706da",
+          "basis": "Actual selected bibliography entry; separate identity/relevance review required."
+        }
+      ],
+      "keywordGroups": [
+        "earth-systems"
+      ]
     }
   },
-  "updatedAt": "2026-12-07T00:16:19+00:00"
+  "updatedAt": "2026-12-07T00:26:48+00:00"
 }

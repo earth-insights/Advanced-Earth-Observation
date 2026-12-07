@@ -79,6 +79,7 @@
 - LongEarth-R1: Benchmarking and Aligning Vision-Language Models for Long-Horizon Earth Observation Reasoning. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2608.13344)]
 - ReDiS: Reasoning-Diagnosis Self-Evolution for Multimodal Reasoning in Remote Sensing. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2610.18388)]
 - Grounding What Matters: Evidence-Aware Credit Assignment for Remote Sensing Reasoning. EMNLP'2026. [[Paper](https://aclanthology.org/2026.emnlp-main.2269/)]
+- GR1: Reinforcement-Enhanced LLM for Geoscience Reasoning. ACL Findings'2026. [[Paper](https://aclanthology.org/2026.findings-acl.1140/) | [Code](https://github.com/xyl-alter/GR1)]
 
 ## Geographic Knowledge and Spatial Reasoning
 
@@ -100,6 +101,8 @@
 - Answering Complex Geographic Questions by Adaptive Reasoning with Visual Context and External Commonsense Knowledge. ACL'2025. [[Paper](https://aclanthology.org/2025.acl-long.1239/)]
 - GER-LLM: Efficient and Effective Geospatial Entity Resolution with Large Language Model. EMNLP'2025. [[Paper](https://aclanthology.org/2025.emnlp-main.1186/)]
 - Spatial-RAG: Spatial Retrieval Augmented Generation for Real-World Geospatial Reasoning Questions. Findings of ACL'2026. [[Paper](https://www.alphaxiv.org/abs/2502.18470)]
+- AeroVerifier: A Typed Spatial Verifier for Frozen Vision-Language Models in Aerial Visual Question Answering. EMNLP Findings'2026. [[Paper](https://aclanthology.org/2026.findings-emnlp.1125/)]
+- UrbanGeoEval: A City-Scale Benchmark for Evaluating Large Language Models in Geospatial Reasoning. ACL'2026. [[Paper](https://aclanthology.org/2026.acl-long.1867/) | [Code](https://github.com/mtskyyy/UrbanGeoEval)]
 
 ## Efficient High-Resolution Understanding
 
