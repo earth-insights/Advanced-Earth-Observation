@@ -61,7 +61,7 @@ def shell(title, description, content, base, canonical):
 <meta name="app-base" content="{base}"><link rel="canonical" href="{esc(canonical)}">
 <meta property="og:title" content="{esc(title)}"><meta property="og:description" content="{esc(description[:280])}">
 <title>{esc(title)} · Earth Observation Research Atlas</title><link rel="icon" href="{base}assets/mark.svg" type="image/svg+xml">
-<link rel="stylesheet" href="{base}assets/style.css"><script src="{base}assets/app.js" defer></script></head>
+<link rel="stylesheet" href="{base}assets/style.css"><script src="{base}assets/app.js?v=20261207-links" defer></script></head>
 <body><a class="skip-link" href="#main">Skip to paper</a><header class="masthead">
 <a class="brand" href="{base}"><img src="{base}assets/mark.svg" width="34" height="34" alt=""><span>ADVANCED<br><strong>EARTH OBSERVATION</strong></span></a>
 <div class="header-actions"><button id="language-toggle" class="language-button" type="button">中文 ↔ EN</button><a class="repo-link" href="{REPO_URL}" target="_blank" rel="noopener noreferrer">GitHub ↗</a></div></header>
