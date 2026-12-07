@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-06",
+  "updatedAt": "2026-12-07",
   "papers": {
     "arxiv-2408.03464": {
       "title": "Vision Foundation Models in Remote Sensing: A Survey",
@@ -23205,6 +23205,88 @@
           "sha256": "bcddb7aee3246d472ccbe089c1671f7fe50ff0cc95001fa2feaca3a969a19477",
           "titleOrPaperMention": true,
           "source": "Author-linked repository from paper/alphaXiv rendered page; URL existence checked separately."
+        }
+      ]
+    },
+    "paper-82e00814e55e73": {
+      "title": "Efficient Representation Learning of Satellite Image Time Series and Their Fusion for Spatiotemporal Applications",
+      "year": 2024,
+      "venue": "AAAI",
+      "conferenceName": "AAAI",
+      "authors": [
+        "Poonam Goyal",
+        "Arshveer Kaur",
+        "Arvind Ram",
+        "Navneet Goyal"
+      ],
+      "published": "",
+      "publicationDate": "2024-03",
+      "doi": "10.1609/aaai.v38i8.28686",
+      "abstract": "Satellite data bolstered by their increasing accessibility is leading to many endeavors of automated monitoring of the earth’s surface for various applications. Such applications demand high spatial resolution images at a temporal resolution of a few days which entails the challenge of processing a huge volume of image time series data. To overcome this computing bottleneck, we present PatchNet, a bespoke adaptation of beam search and attention mechanism. PatchNet is an automated patch selection neural network that requires only a partial spatial traversal of an image time series and yet achieves impressive results. Satellite systems face a trade-off between spatial and temporal resolutions due to budget/technical constraints e.g., Landsat-8/9 or Sentinel-2 have high spatial resolution whereas, MODIS has high temporal resolution. To deal with the limitation of coarse temporal resolution, we propose FuSITSNet, a twofold feature-based generic fusion model with multimodal learning in a contrastive setting. It produces a learned representation after fusion of two satellite image time series leveraging finer spatial resolution of Landsat and finer temporal resolution of MODIS. The patch alignment module of FuSITSNet aligns the PatchNet processed patches of Landsat-8 with the corresponding MODIS regions to incorporate its finer resolution temporal features. The untraversed patches are handled by the cross-modality attention which highlights additional hot spot features from the two modalities. We conduct extensive experiments on more than 2000 counties of US for crop yield, snow cover, and solar energy prediction and show that even one-fourth spatial processing of image time series produces state-of-the-art results. FuSITSNet outperforms the predictions of single modality and data obtained using existing generative fusion models and allows for monitoring of dynamic phenomena using freely accessible images, thereby unlocking new opportunities.",
+      "abstractSource": "AAAI official proceedings abstract",
+      "metadataSource": "https://ojs.aaai.org/index.php/AAAI/article/view/28686",
+      "venueSource": "https://ojs.aaai.org/index.php/AAAI/article/view/28686",
+      "authorSource": "https://ojs.aaai.org/index.php/AAAI/article/view/28686",
+      "guideSource": "https://ojs.aaai.org/index.php/AAAI/article/view/28686",
+      "identityUrls": [
+        "https://ojs.aaai.org/index.php/AAAI/article/view/28686"
+      ],
+      "verifiedAt": "2026-12-07",
+      "conferenceTrack": "Technical Track on Data Mining & Knowledge Management",
+      "officialPublicationDate": "2024-03-24",
+      "pages": "8436-8444",
+      "projectLinkProvenance": [
+        {
+          "url": "https://github.com/DrPoonamGoyal/FuSITSNet-at-AAAI2024",
+          "resolvedUrl": "https://github.com/DrPoonamGoyal/FuSITSNet-at-AAAI2024",
+          "httpStatus": 200,
+          "checkedAt": "2026-12-06T23:50:14+00:00",
+          "label": "Code",
+          "source": "https://ojs.aaai.org/index.php/AAAI/article/download/28686/29330",
+          "sourcePage": 9,
+          "sha256": "d861c9fc745fc3a9584505dbbb9fcdc0ad8205e4328f3751c06714486cf714b6",
+          "identityExcerpt": "FuSITSNet fuses image time series from two satellites - Landsat-8 and MODIS. It can be used for multiple earth observation applications Additionally we can include meteorological data (if applicable to application) %%%%%%%%% Data Download %%%%%%%%%%%%%%%%%% Download geotiff images from GEE for both the satellites. *This data needs pre-processing for missing values and preparation in the form suitable to be used in ML models i.e. conversion into .npz files to be used as input to ML/DL models %%%%%%%%% Data Preparation %%%%%%%%%%%%%%%%%% Data preparation process is done individually for each sat"
+        }
+      ]
+    },
+    "paper-bee1a0ce7ff419": {
+      "title": "LDS2AE: Local Diffusion Shared-Specific Autoencoder for Multimodal Remote Sensing Image Classification with Arbitrary Missing Modalities",
+      "year": 2024,
+      "venue": "AAAI",
+      "conferenceName": "AAAI",
+      "authors": [
+        "Jiahui Qu",
+        "Yuanbo Yang",
+        "Wenqian Dong",
+        "Yufei Yang"
+      ],
+      "published": "",
+      "publicationDate": "2024-03",
+      "doi": "10.1609/aaai.v38i13.29391",
+      "abstract": "Recent research on the joint classification of multimodal remote sensing data has achieved great success. However, due to the limitations imposed by imaging conditions, the case of missing modalities often occurs in practice. Most previous researchers regard the classification in case of different missing modalities as independent tasks. They train a specific classification model for each fixed missing modality by extracting multimodal joint representation, which cannot handle the classification of arbitrary (including multiple and random) missing modalities. In this work, we propose a local diffusion shared-specific autoencoder (LDS2AE), which solves the classification of arbitrary missing modalities with a single model. The LDS2AE captures the data distribution of different modalities to learn multimodal shared feature for classification by designing a novel local diffusion autoencoder which consists of a modality-shared encoder and several modality-specific decoders. The modality-shared encoder is designed to extract multimodal shared feature by employing the same parameters to map multimodal data into a shared subspace. The modality-specific decoders put the multimodal shared feature to reconstruct the image of each modality, which facilitates the shared feature to learn unique information of different modalities. In addition, we incorporate masked training to the diffusion autoencoder to achieve local diffusion, which significantly reduces the training cost of model. The approach is tested on widely-used multimodal remote sensing datasets, demonstrating the effectiveness of the proposed LDS2AE in addressing the classification of arbitrary missing modalities. The code is available at https://github.com/Jiahuiqu/LDS2AE.",
+      "abstractSource": "AAAI official proceedings abstract",
+      "metadataSource": "https://ojs.aaai.org/index.php/AAAI/article/view/29391",
+      "venueSource": "https://ojs.aaai.org/index.php/AAAI/article/view/29391",
+      "authorSource": "https://ojs.aaai.org/index.php/AAAI/article/view/29391",
+      "guideSource": "https://ojs.aaai.org/index.php/AAAI/article/view/29391",
+      "identityUrls": [
+        "https://ojs.aaai.org/index.php/AAAI/article/view/29391"
+      ],
+      "verifiedAt": "2026-12-07",
+      "conferenceTrack": "Technical Track on Machine Learning IV",
+      "officialPublicationDate": "2024-03-24",
+      "pages": "14731-14739",
+      "projectLinkProvenance": [
+        {
+          "url": "https://github.com/Jiahuiqu/LDS2AE",
+          "resolvedUrl": "https://github.com/Jiahuiqu/LDS2AE",
+          "httpStatus": 200,
+          "checkedAt": "2026-12-06T23:50:14+00:00",
+          "label": "Code",
+          "source": "https://ojs.aaai.org/index.php/AAAI/article/download/29391/30627",
+          "sourcePage": 1,
+          "sha256": "ed080afdb375ac5d4e9e2abfb8207d17d26fbb9c69d4efa7cf02ed8db9ea194c",
+          "identityExcerpt": "LDS $^2$ AE The python code implementation of the AAAI 2024 paper \"LDS$^2$AE: Local Diffusion Shared-Specific Autoencoder for Multimodal Remote Sensing Image Classification with Arbitrary Missing Modalities\" Requirements Ubuntu 20.04   cuda 11.0 Python 3.7  Pytorch 1.7 Usage We have presented test cases of the proposed model in config.py file. More details are commented in the code. Hyperparameters The windowsize is set to 11 for Trento and Berlin，and is set to 27 for Houston2013！ The train_num_perclass is set to 40. The optimizer is Adam. The more detailed training settings are shown in exper"
         }
       ]
     }

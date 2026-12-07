@@ -12,6 +12,7 @@
 ## Satellite Image Time Series
 
 - ViTs for SITS: Vision Transformers for Satellite Image Time Series. CVPR'2023. [[Paper](https://www.alphaxiv.org/abs/2301.04944)]
+- Efficient Representation Learning of Satellite Image Time Series and Their Fusion for Spatiotemporal Applications. AAAI'2024. [[Paper](https://ojs.aaai.org/index.php/AAAI/article/view/28686) | [Code](https://github.com/DrPoonamGoyal/FuSITSNet-at-AAAI2024)]
 
 ## Efficient Vision Architectures
 
@@ -20,6 +21,7 @@
 ## Multisource Generative Representation Learning
 
 - Fusion from a Distributional Perspective: A Unified Symbiotic Diffusion Framework for Any Multisource Remote Sensing Data Classification. IJCAI'2024. [[Paper](https://ijcai.org/proceedings/2024/174)]
+- LDS2AE: Local Diffusion Shared-Specific Autoencoder for Multimodal Remote Sensing Image Classification with Arbitrary Missing Modalities. AAAI'2024. [[Paper](https://ojs.aaai.org/index.php/AAAI/article/view/29391) | [Code](https://github.com/Jiahuiqu/LDS2AE)]
 
 ## Long-Tailed and Parameter-Efficient Adaptation
 

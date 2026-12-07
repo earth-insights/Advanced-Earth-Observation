@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-06",
-  "batch": "conference-backfill-anomaly-urban-mobility-and-geographic-reliability",
+  "updatedAt": "2026-12-07",
+  "batch": "conference-backfill-efficient-and-missing-sensor-representations",
   "addedPaperIds": [
     "arxiv-2301.13422",
     "arxiv-2111.08900",
@@ -8,47 +8,49 @@
     "arxiv-2402.15659",
     "arxiv-2403.05521",
     "arxiv-2308.15081",
-    "arxiv-2204.04752"
+    "arxiv-2204.04752",
+    "paper-82e00814e55e73",
+    "paper-bee1a0ce7ff419"
   ],
   "papers": [
+    {
+      "id": "paper-82e00814e55e73",
+      "label": "Budgeted multisensor time-series fusion",
+      "reason": {
+        "en": "Learned spatial traversal and sensor alignment retain temporal information for regional monitoring.",
+        "zh": "以学习式空间遍历与传感器对齐保留时间信息，支持区域监测。"
+      }
+    },
+    {
+      "id": "paper-bee1a0ce7ff419",
+      "label": "Learning through missing modalities",
+      "reason": {
+        "en": "Local diffusion and cross-modal reconstruction support classification from available sensor subsets.",
+        "zh": "结合 local diffusion 与跨模态重建，从可用传感器子集完成分类。"
+      }
+    },
     {
       "id": "arxiv-2403.05521",
       "label": "Traffic distributions from overhead imagery",
       "reason": {
-        "en": "Geotemporal context and probabilistic learning connect aerial appearance with time-varying traffic patterns.",
-        "zh": "以 geotemporal context 与概率学习连接空中影像和随时间变化的交通模式。"
-      }
-    },
-    {
-      "id": "arxiv-2301.13422",
-      "label": "Learning what departs from normal",
-      "reason": {
-        "en": "Compact pixel descriptors and synthetic negative examples enable one-class anomaly segmentation.",
-        "zh": "结合紧凑像素描述符与 synthetic negatives，实现 one-class 异常分割。"
-      }
-    },
-    {
-      "id": "arxiv-2402.15659",
-      "label": "Calibrated multimodal nightlights",
-      "reason": {
-        "en": "Sensor alignment and cross-modality fusion support high-resolution nighttime-light reconstruction.",
-        "zh": "通过传感器对齐与跨模态融合重建高分辨率夜间灯光。"
+        "en": "Geotemporal conditioning and probabilistic modeling connect aerial appearance with urban mobility.",
+        "zh": "通过 geotemporal conditioning 与概率建模连接空中影像和城市交通。"
       }
     },
     {
       "id": "arxiv-2204.04752",
-      "label": "From retrieval to precise cross-view pose",
+      "label": "Precise cross-view pose refinement",
       "reason": {
-        "en": "Geometric refinement estimates local position and orientation after coarse candidate selection.",
-        "zh": "在粗候选区域内利用几何细化估计位置与朝向。"
+        "en": "Geometry refines local position and orientation after coarse candidate selection.",
+        "zh": "通过几何约束在粗候选区域内细化位置和朝向。"
       }
     },
     {
-      "id": "arxiv-2305.01783",
-      "label": "Audit the geography of poverty maps",
+      "id": "arxiv-2301.13422",
+      "label": "One-class anomaly segmentation",
       "reason": {
-        "en": "Subgroup evaluation tests how satellite-derived wealth rankings affect simulated allocation.",
-        "zh": "通过子群体评估检验卫星财富排序对模拟资源分配的影响。"
+        "en": "Learn compact normal pixel descriptors while preserving sensitivity to virtual anomalies.",
+        "zh": "学习紧凑的正常像素描述符，同时保留对 virtual anomalies 的敏感性。"
       }
     }
   ]

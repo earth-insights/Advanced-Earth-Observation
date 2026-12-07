@@ -1,0 +1,110 @@
+{
+  "checkedAt": "2026-12-07T00:01:23+00:00",
+  "papers": [
+    {
+      "candidate": "candidate-82e00814e55e73c8",
+      "paperId": "paper-82e00814e55e73",
+      "checkedAt": "2026-12-07T00:01:23+00:00",
+      "decision": "include",
+      "reason": "Learned partial spatial traversal and aligned cross-modal time-series fusion create task-oriented regional representations without synthesizing an extra image sequence.",
+      "sources": [
+        "https://ojs.aaai.org/index.php/AAAI/article/view/28686",
+        "https://ojs.aaai.org/index.php/AAAI/article/download/28686/29330"
+      ],
+      "basis": "Official full main-paper text, method figure, experimental tables and selected explicit bibliography references reviewed; independently attributed bilingual long-form guide.",
+      "memberships": [
+        {
+          "file": "classification.md",
+          "section": "Satellite Image Time Series"
+        },
+        {
+          "file": "pretraining.md",
+          "section": "Temporal and Predictive Representation Learning"
+        }
+      ],
+      "paperSha256": "a8f0baf3115d653ab08b7082d1fc23c0d3e79f773c7f3c545842f483a87e98b9"
+    },
+    {
+      "candidate": "candidate-bee1a0ce7ff4193d",
+      "paperId": "paper-bee1a0ce7ff419",
+      "checkedAt": "2026-12-07T00:01:23+00:00",
+      "decision": "include",
+      "reason": "Local masked diffusion, shared encoding and sensor-specific reconstruction learn classification features robust to subsets of known paired sensor modalities.",
+      "sources": [
+        "https://ojs.aaai.org/index.php/AAAI/article/view/29391",
+        "https://ojs.aaai.org/index.php/AAAI/article/download/29391/30627"
+      ],
+      "basis": "Official full main-paper text, method figure, experimental tables and selected explicit bibliography references reviewed; independently attributed bilingual long-form guide.",
+      "memberships": [
+        {
+          "file": "classification.md",
+          "section": "Multisource Generative Representation Learning"
+        }
+      ],
+      "paperSha256": "afcfab645589d452d8ed3f757136f4cc8be93fc9ea8921d7a359841d916a0559"
+    }
+  ],
+  "addedPaperIds": [
+    "paper-82e00814e55e73",
+    "paper-bee1a0ce7ff419"
+  ],
+  "metadataUpgradedIds": [],
+  "deduplication": {
+    "candidate-82e00814e55e73c8": {
+      "paperId": "paper-82e00814e55e73",
+      "normalizedTitles": [
+        "efficientrepresentationlearningofsatelliteimagetimeseriesandtheirfusionforspatiotemporalapplications"
+      ],
+      "doi": "10.1609/aaai.v38i8.28686",
+      "existingMatches": []
+    },
+    "candidate-bee1a0ce7ff4193d": {
+      "paperId": "paper-bee1a0ce7ff419",
+      "normalizedTitles": [
+        "lds2aelocaldiffusionsharedspecificautoencoderformultimodalremotesensingimageclassificationwitharbitrarymissingmodalities"
+      ],
+      "doi": "10.1609/aaai.v38i13.29391",
+      "existingMatches": []
+    }
+  },
+  "preservedExistingGuides": 749,
+  "cacheCleanup": {
+    "files": 0,
+    "bytes": 0
+  },
+  "independentMainPapers": 2,
+  "temporaryFulltextCleanup": "pending public validation",
+  "explicitBibliographyEdges": 12,
+  "validation": {
+    "checkedAt": "2026-12-07T00:02:55+00:00",
+    "unitTests": {
+      "passed": 52,
+      "failed": 0
+    },
+    "strictBuild": {
+      "papers": 751,
+      "memberships": 838,
+      "topics": 21,
+      "warnings": 0
+    },
+    "preservedCatalogRecords": 749,
+    "oldMetadataExact": true,
+    "oldTrackedGuideDiffs": 0,
+    "citationGraphOldRecordsExact": true,
+    "methodFigures": [
+      {
+        "id": "paper-82e00814e55e73",
+        "bytes": 74338,
+        "sha256": "720a7d516af3fd21e0f706cefcd1ba198297b51525a803f2c21478f06ecefc6a",
+        "sourceFigureVisuallyInspected": true
+      },
+      {
+        "id": "paper-bee1a0ce7ff419",
+        "bytes": 177752,
+        "sha256": "e7a81640efe8ff5f1697d38d2f7f16a98254c454935cec5c8c43ff25e73f125e",
+        "sourceFigureVisuallyInspected": true
+      }
+    ],
+    "browserQa": "pending deployed-image verification; local complete bilingual bodies inspected"
+  }
+}

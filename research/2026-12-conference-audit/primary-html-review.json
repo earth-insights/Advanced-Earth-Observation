@@ -57459,7 +57459,1555 @@
           "excerptCharacters": 1500
         }
       ]
+    },
+    "2601.21278": {
+      "arxiv": "2601.21278",
+      "candidate": "candidate-6e2cb1d43bbf88ac",
+      "title": "GeoRC: A Benchmark for Geolocation Reasoning Chains",
+      "source": "https://arxiv.org/html/2601.21278v3",
+      "checkedAt": "2026-12-07T00:02:22+00:00",
+      "downloadedPdf": false,
+      "status": "primary-bibliography-parsed",
+      "resolvedUrl": "https://arxiv.org/html/2601.21278v3",
+      "sourceSha256": "ba1fb1b4ff62cd94d153c61d677b75110247ff37f0fe96632b311467f79bd137",
+      "sectionHeadings": [
+        "1 Introduction",
+        "2 Geolocation Reasoning Chains (GeoRC)",
+        "2.1 Characterization of GeoRC",
+        "2.2 The GeoRC Dataset",
+        "2.3 Geographic Scene Attribute Categories",
+        "2.4 Geographical Distribution",
+        "3 Evaluating Reasoning Chains",
+        "3.1 Human Grading",
+        "3.2 Approach 1: One-to-all LLM-as-a-judge Evaluation",
+        "3.3 Approach 2: Key Points Guided LLM-as-a-judge Evaluation",
+        "3.4 Approach 3: VLM-as-a-judge Evaluation",
+        "4 GeoRC Benchmark",
+        "4.1 Experimental Setup",
+        "4.2 Baseline Methods",
+        "4.3 Evaluation of Judging Methods",
+        "4.4 Benchmark Results",
+        "4.5 Qualitative Results",
+        "5 Related Work",
+        "6 Conclusion",
+        "7 Limitations",
+        "8 Ethical Considerations",
+        "References",
+        "Appendix A Appendix",
+        "A.1 Human Reasoning Chain Guidelines",
+        "A.2 Expert Reasoning Chain Example",
+        "A.3 Human Grading",
+        "A.3.1 Human Grading Example",
+        "A.3.2 Guidelines",
+        "A.3.3 1-To-All LLM-as-a-judge",
+        "A.3.4 Key Points Guided LLM-as-a-judge",
+        "A.3.5 VLM-as-a-judge",
+        "A.4 Judging Methods",
+        "A.5 Results",
+        "A.5.1 Experimental Setup",
+        "A.5.2 Qualitative Results",
+        "Instructions for reporting errors"
+      ],
+      "bibliographyCount": 43,
+      "parsedBibliographyTitles": 41,
+      "tableCount": 6,
+      "figureCount": 25,
+      "references": [
+        {
+          "title": "Qwen3-vl technical report ",
+          "year": 2025,
+          "source": "https://arxiv.org/html/2601.21278v3#bib.bib27",
+          "referenceTextSha256": "5b457b5109dc6cc815cd26bc5c3483f3369d1c68cffe1585ab6478f2b0dd992e",
+          "arxiv": "2511.21631"
+        },
+        {
+          "title": "Qwen2.5-vl technical report ",
+          "year": 2025,
+          "source": "https://arxiv.org/html/2601.21278v3#bib.bib37",
+          "referenceTextSha256": "933aa3837b070585c8686619daad1a9aef7cfe0a1f1c59d3040b3780c19a0309",
+          "arxiv": "2502.13923"
+        },
+        {
+          "title": "GeoGuess: multimodal reasoning based on hierarchy of visual information in street view ",
+          "year": 2025,
+          "source": "https://arxiv.org/html/2601.21278v3#bib.bib41",
+          "referenceTextSha256": "60b36c51654486a32cbc1f1d266d5baedea291fb4669ed43c8e69e07b7a07d7d",
+          "arxiv": "2506.16633"
+        },
+        {
+          "title": "Where we are and what we’re looking at: query based worldwide image geo-localization using hierarchies and scenes ",
+          "year": 2023,
+          "source": "https://arxiv.org/html/2601.21278v3#bib.bib6",
+          "referenceTextSha256": "add92c2ac258915008562ea52dcc25a12a1e6e0dadd0631c1770f2eec624ade3"
+        },
+        {
+          "title": "Condé nast traveler: where are you? ",
+          "year": 2011,
+          "source": "https://arxiv.org/html/2601.21278v3#bib.bib4",
+          "referenceTextSha256": "faa02cf10a067efe67ab4db165e49dc76afd3c150079d4597b4eeb7c954e31a7"
+        },
+        {
+          "title": "Gemini 3: state-of-the-art multimodal reasoning and agentic intelligence ",
+          "year": 2025,
+          "source": "https://arxiv.org/html/2601.21278v3#bib.bib34",
+          "referenceTextSha256": "cdc32db8b6395af1be1d4544ccff36edf989d4c92c103cf55da5ad4cba1979f1"
+        },
+        {
+          "title": "Molmo and pixmo: open weights and open data for state-of-the-art vision-language models ",
+          "year": 2025,
+          "source": "https://arxiv.org/html/2601.21278v3#bib.bib16",
+          "referenceTextSha256": "357e6cafc4aebef1fae3603b14eaeb741832934fbcd301da96d073a84e1be90c"
+        },
+        {
+          "title": "The llama 3 herd of models ",
+          "year": 2024,
+          "source": "https://arxiv.org/html/2601.21278v3#bib.bib31",
+          "referenceTextSha256": "5713084cf3677fe4ba2f8c93f314737295ed3a985f75ef13a2a1551adc04fb42",
+          "arxiv": "2407.21783"
+        },
+        {
+          "title": "Rationalization: a neural machine translation approach to generating natural language explanations ",
+          "year": 2018,
+          "source": "https://arxiv.org/html/2601.21278v3#bib.bib26",
+          "referenceTextSha256": "47325c4c062c648dba991039f3c7dbbfd1a3ca9a87957d5303fcdf252bd4beed"
+        },
+        {
+          "title": "Contrastive decoding mitigates score range bias in llm-as-a-judge ",
+          "year": 2025,
+          "source": "https://arxiv.org/html/2601.21278v3#bib.bib15",
+          "referenceTextSha256": "18b048a7aa8ba70529a7f74c30f96a040f5f845297f361f01137c8a6afb3aab8",
+          "arxiv": "2510.18196"
+        },
+        {
+          "title": "Gemini 2.5: pushing the frontier with advanced reasoning, multimodality, long context, and next generation agentic capabilities ",
+          "year": 2025,
+          "source": "https://arxiv.org/html/2601.21278v3#bib.bib29",
+          "referenceTextSha256": "79807416ffe8007dd782d9e07fb9db2fceb5068396705d313a42bebf51b501ba",
+          "arxiv": "2507.06261"
+        },
+        {
+          "title": "GeoGuessr: a geography guessing game ",
+          "year": 2013,
+          "source": "https://arxiv.org/html/2601.21278v3#bib.bib35",
+          "referenceTextSha256": "4f10ae5f792614fc5a4c796345fa011191ed003d192af46a61deeeb971add923"
+        },
+        {
+          "title": "A survey on llm-as-a-judge ",
+          "year": 2026,
+          "source": "https://arxiv.org/html/2601.21278v3#bib.bib14",
+          "referenceTextSha256": "81a33823dbaa423180c90e4f87af98489901234a456a3c4a504ebd8ddc49c416"
+        },
+        {
+          "title": "Learning generalized zero-shot learners for open-domain image geolocalization ",
+          "year": 2023,
+          "source": "https://arxiv.org/html/2601.21278v3#bib.bib20",
+          "referenceTextSha256": "cddf29cccfef6cbef07c5c589eaed79280e826b220f47696ec36d9a7b871dcb5",
+          "arxiv": "2302.00275"
+        },
+        {
+          "title": "PIGEON: predicting image geolocations ",
+          "year": 2023,
+          "source": "https://arxiv.org/html/2601.21278v3#bib.bib21",
+          "referenceTextSha256": "6f1f59d509edada9506d6251a482975a2db5a1abb2613c65e2bad07ba948e52c"
+        },
+        {
+          "title": "IM2GPS: estimating geographic information from a single image ",
+          "year": 2008,
+          "source": "https://arxiv.org/html/2601.21278v3#bib.bib18",
+          "referenceTextSha256": "3717e2a5cdd89c4f58e9b91102f155d28e0be6f079ca7624c192dd15b35c1884"
+        },
+        {
+          "title": "Large-scale image geolocalization ",
+          "year": 2015,
+          "source": "https://arxiv.org/html/2601.21278v3#bib.bib19",
+          "referenceTextSha256": "6ce8fdf418340cfd8244a4e28625cb8c541950a300aef6df43c6eb087f4a00b6"
+        },
+        {
+          "title": "The benchmarking initiative for multimedia evaluation: mediaeval 2016 ",
+          "year": 2017,
+          "source": "https://arxiv.org/html/2601.21278v3#bib.bib43",
+          "referenceTextSha256": "06cb4da492e748654ae46072e7711d66cc0a204a19891caf51a57aba4204429f"
+        },
+        {
+          "title": "GeoReasoner: geo-localization with reasoning in street views using a large vision-language model ",
+          "year": 2024,
+          "source": "https://arxiv.org/html/2601.21278v3#bib.bib11",
+          "referenceTextSha256": "1620bc7d93e9cd0a4197a0022d23d114745c785a7df3a29b72b8b31f96acffa1"
+        },
+        {
+          "title": "Recognition through reasoning: reinforcing image geo-localization with large vision-language models ",
+          "year": 2025,
+          "source": "https://arxiv.org/html/2601.21278v3#bib.bib40",
+          "referenceTextSha256": "2d44f80c1d684873247a7de52b759dec27614faab7297d7e2efc4607acbcde67"
+        },
+        {
+          "title": "G3: geolocation via guidebook grounding ",
+          "year": 2022,
+          "source": "https://arxiv.org/html/2601.21278v3#bib.bib42",
+          "referenceTextSha256": "6133e5d89a1c57b652a56e3050cea2be3eb6deaad24e31ba0dd72d08e940ee7f"
+        },
+        {
+          "title": "Granular privacy control for geolocation with vision language models ",
+          "year": 2024,
+          "source": "https://arxiv.org/html/2601.21278v3#bib.bib1",
+          "referenceTextSha256": "31d8f2a601b385ee3abdc3682b2e25fe17e433e9fb249cf7fb2b9b898f357456"
+        },
+        {
+          "title": "Geolocation estimation of photos using a hierarchical model and scene classification ",
+          "year": 2018,
+          "source": "https://arxiv.org/html/2601.21278v3#bib.bib9",
+          "referenceTextSha256": "73e25aa8e41f795fb4c8dd1e2f36b302e97170e1faab46a54e4cc727dd88813c"
+        },
+        {
+          "title": "ChatGPT-4.1: specialized coding and instruction-following model ",
+          "year": 2025,
+          "source": "https://arxiv.org/html/2601.21278v3#bib.bib33",
+          "referenceTextSha256": "7d03acc55cb5d7bcb0ae95410005d70337a946aa377f7497cf9b275160717337"
+        },
+        {
+          "title": "ChatGPT-5: the fifth generation of generative pre-trained transformers ",
+          "year": 2025,
+          "source": "https://arxiv.org/html/2601.21278v3#bib.bib32",
+          "referenceTextSha256": "4372caaa54b0d5b167f81ff0c327e3da219929bb012dc37252c21db313f48518"
+        },
+        {
+          "title": "Face recognition accuracy of forensic examiners, superrecognizers, and face recognition algorithms ",
+          "year": 2018,
+          "source": "https://arxiv.org/html/2601.21278v3#bib.bib2",
+          "referenceTextSha256": "b01e8ad6adf0aff67681da974279ced175d0e670f2f1e0852c603ff001ca8d9f"
+        },
+        {
+          "title": "Learning transferable visual models from natural language supervision ",
+          "year": 2021,
+          "source": "https://arxiv.org/html/2601.21278v3#bib.bib10",
+          "referenceTextSha256": "6adc6ce0a253f9efe1dc18d7096b18da1a7587a4bbf973d665831b3c7b64d7a5"
+        },
+        {
+          "title": "All-minilm-l6-v2 sentence transformer ",
+          "year": 2021,
+          "source": "https://arxiv.org/html/2601.21278v3#bib.bib23",
+          "referenceTextSha256": "fd9a33ba64941591fbbd0c9a3d35ac87541e8b61e4d2deffec9fe38136767ddf"
+        },
+        {
+          "title": "CPlaNet: enhancing image geolocalization by combinatorial partitioning of maps ",
+          "year": 2018,
+          "source": "https://arxiv.org/html/2601.21278v3#bib.bib8",
+          "referenceTextSha256": "031c2360cbf971b5906e9950bf87b010e8dd630c9f1e11614979708271b051ef"
+        },
+        {
+          "title": "Vali - create geoguessr locations like a pro ",
+          "year": 2023,
+          "source": "https://arxiv.org/html/2601.21278v3#bib.bib24",
+          "referenceTextSha256": "dcd2a878e6c2ddfdc40e0fbe8b16673716b3d589573bac7ab00ea54dfc6857fa"
+        },
+        {
+          "title": "Geolocation with real human gameplay data: a large-scale dataset and human-like reasoning framework ",
+          "year": 2026,
+          "source": "https://arxiv.org/html/2601.21278v3#bib.bib38",
+          "referenceTextSha256": "4f194f2774496a6721bb39fb3c4b3fea24ba7ad0c8bf66c41dbc0e05b49dcb12",
+          "arxiv": "2502.13759"
+        },
+        {
+          "title": "Gemma 3 technical report ",
+          "year": 2025,
+          "source": "https://arxiv.org/html/2601.21278v3#bib.bib30",
+          "referenceTextSha256": "2966ccc276e9ea73b8081b3583ef30ba6a68aec8315408a0f3864caeae08c376",
+          "arxiv": "2503.19786"
+        },
+        {
+          "title": "GeoCLIP: clip-inspired alignment between locations and images for effective worldwide geo-localization ",
+          "year": 2023,
+          "source": "https://arxiv.org/html/2601.21278v3#bib.bib5",
+          "referenceTextSha256": "afa77c49f14c7291dd646b6edc8e1d072f5b04c9789e4025f47ef2408ee711a5"
+        },
+        {
+          "title": "Revisiting IM2GPS in the deep learning era ",
+          "year": 2017,
+          "source": "https://arxiv.org/html/2601.21278v3#bib.bib7",
+          "referenceTextSha256": "4fed5b497569c6d28d5616a481fdadc6057aab42ea4df1f7dd415e829581daf8"
+        },
+        {
+          "title": "GRE suite: geo-localization inference via fine-tuned vision-language models and enhanced reasoning chains ",
+          "year": 2025,
+          "source": "https://arxiv.org/html/2601.21278v3#bib.bib39",
+          "referenceTextSha256": "204543a1a20572f7718408342f23ef9fcaebf31bc13cc2c08630fa5c575ad1f6",
+          "arxiv": "2505.18700"
+        },
+        {
+          "title": "The camera eye vs. dr. cook ",
+          "year": 1956,
+          "source": "https://arxiv.org/html/2601.21278v3#bib.bib3",
+          "referenceTextSha256": "02e8b1c183e683970758f79fc60a3bdf89d6265f4687f78ed761ed2bbae3e548"
+        },
+        {
+          "title": "PlaNet - photo geolocation with convolutional neural networks ",
+          "year": 2016,
+          "source": "https://arxiv.org/html/2601.21278v3#bib.bib22",
+          "referenceTextSha256": "006997fc6c46133cc65992c96dd8b737a9d7cfa216c9cbb98104a9587ba0b592"
+        },
+        {
+          "title": "Qwen3 technical report ",
+          "year": 2025,
+          "source": "https://arxiv.org/html/2601.21278v3#bib.bib28",
+          "referenceTextSha256": "2379b4a091c4b5dd8d56ef5e7053fc6033dd846c87ea158c84248fa16fdcb57c",
+          "arxiv": "2505.09388"
+        },
+        {
+          "title": "GeoChain: multimodal chain-of-thought for geographic reasoning ",
+          "year": 2025,
+          "source": "https://arxiv.org/html/2601.21278v3#bib.bib13",
+          "referenceTextSha256": "a65219f24c124717f940ca479bb72d1d91237073f757abddc2e9fdf443e3387e"
+        },
+        {
+          "title": "Can vision-language models be a good guesser? exploring vlms for times and location reasoning ",
+          "year": 2024,
+          "source": "https://arxiv.org/html/2601.21278v3#bib.bib12",
+          "referenceTextSha256": "d1468525b6309af0447eff541a7bb04e81a67bc2223a6776de709c65105939d0"
+        },
+        {
+          "title": "NAVIG: natural language-guided analysis with vision language models for image geo-localization ",
+          "year": 2025,
+          "source": "https://arxiv.org/html/2601.21278v3#bib.bib17",
+          "referenceTextSha256": "d0e7bebe7fa648ce92c2b6c645247cb3172ba202e3f6858616b1661a8ec8300f"
+        }
+      ],
+      "frontierReferenceCandidates": [
+        {
+          "candidate": "candidate-3a03bbd5fda178a4",
+          "title": "GeoGuess: multimodal reasoning based on hierarchy of visual information in street view ",
+          "year": 2025,
+          "arxiv": "2506.16633",
+          "source": "https://arxiv.org/html/2601.21278v3#bib.bib41",
+          "existingPaperId": null
+        },
+        {
+          "candidate": "candidate-704a987e847fb816",
+          "title": "Where we are and what we’re looking at: query based worldwide image geo-localization using hierarchies and scenes ",
+          "year": 2023,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2601.21278v3#bib.bib6",
+          "existingPaperId": null
+        },
+        {
+          "candidate": "candidate-ce7f67a01028cf4c",
+          "title": "Learning generalized zero-shot learners for open-domain image geolocalization ",
+          "year": 2023,
+          "arxiv": "2302.00275",
+          "source": "https://arxiv.org/html/2601.21278v3#bib.bib20",
+          "existingPaperId": null
+        },
+        {
+          "candidate": "candidate-1e14f4a07af387e1",
+          "title": "PIGEON: predicting image geolocations ",
+          "year": 2023,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2601.21278v3#bib.bib21",
+          "existingPaperId": "arxiv-2307.05845"
+        },
+        {
+          "candidate": "candidate-5e7e26f99c9ddfb4",
+          "title": "GeoReasoner: geo-localization with reasoning in street views using a large vision-language model ",
+          "year": 2024,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2601.21278v3#bib.bib11",
+          "existingPaperId": "arxiv-2406.18572"
+        },
+        {
+          "candidate": "candidate-302c368a05552e03",
+          "title": "Recognition through reasoning: reinforcing image geo-localization with large vision-language models ",
+          "year": 2025,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2601.21278v3#bib.bib40",
+          "existingPaperId": "arxiv-2506.14674"
+        },
+        {
+          "candidate": "candidate-22fbd747663f6401",
+          "title": "G3: geolocation via guidebook grounding ",
+          "year": 2022,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2601.21278v3#bib.bib42",
+          "existingPaperId": null
+        },
+        {
+          "candidate": "candidate-cccbdbdd4cf60d23",
+          "title": "Granular privacy control for geolocation with vision language models ",
+          "year": 2024,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2601.21278v3#bib.bib1",
+          "existingPaperId": "arxiv-2407.04952"
+        },
+        {
+          "candidate": "candidate-cd0f490a5700cf66",
+          "title": "Geolocation with real human gameplay data: a large-scale dataset and human-like reasoning framework ",
+          "year": 2026,
+          "arxiv": "2502.13759",
+          "source": "https://arxiv.org/html/2601.21278v3#bib.bib38",
+          "existingPaperId": null
+        },
+        {
+          "candidate": "candidate-a5bb2840c8832367",
+          "title": "GeoCLIP: clip-inspired alignment between locations and images for effective worldwide geo-localization ",
+          "year": 2023,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2601.21278v3#bib.bib5",
+          "existingPaperId": "arxiv-2309.16020"
+        },
+        {
+          "candidate": "candidate-37b04313dbc94c0d",
+          "title": "GRE suite: geo-localization inference via fine-tuned vision-language models and enhanced reasoning chains ",
+          "year": 2025,
+          "arxiv": "2505.18700",
+          "source": "https://arxiv.org/html/2601.21278v3#bib.bib39",
+          "existingPaperId": "arxiv-2505.18700"
+        },
+        {
+          "candidate": "candidate-4afe6cf984b12f57",
+          "title": "GeoChain: multimodal chain-of-thought for geographic reasoning ",
+          "year": 2025,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2601.21278v3#bib.bib13",
+          "existingPaperId": "arxiv-2506.00785"
+        },
+        {
+          "candidate": "candidate-5ffa99c6666f0036",
+          "title": "NAVIG: natural language-guided analysis with vision language models for image geo-localization ",
+          "year": 2025,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2601.21278v3#bib.bib17",
+          "existingPaperId": null
+        }
+      ],
+      "reviewedSectionEvidence": [
+        {
+          "heading": "2 Geolocation Reasoning Chains (GeoRC)",
+          "sha256": "24a19a9fd81da7401a72b875f8f00595b3561a6e6aa9d9225617f4cfbedac39f",
+          "excerptCharacters": 1500
+        },
+        {
+          "heading": "3.2 Approach 1: One-to-all LLM-as-a-judge Evaluation",
+          "sha256": "3d14978fc0968336f68b68c3f0894f8dda59d29edbb333b404ee4362a23f191a",
+          "excerptCharacters": 1153
+        },
+        {
+          "heading": "3.4 Approach 3: VLM-as-a-judge Evaluation",
+          "sha256": "ac116d9939228fc98f65210a0b137b13d9f2d6874cff0a8ff33ad5dac2692fa8",
+          "excerptCharacters": 778
+        },
+        {
+          "heading": "4.1 Experimental Setup",
+          "sha256": "3419ab6741c9ee779966c5cc74bd9bbc55e4a8357f28c332b60e8e749ad0716c",
+          "excerptCharacters": 221
+        },
+        {
+          "heading": "4.2 Baseline Methods",
+          "sha256": "25994d1553c81e4dc900b3cc11d09a2a011d7184f327614a6c336186eec41d3d",
+          "excerptCharacters": 1017
+        },
+        {
+          "heading": "5 Related Work",
+          "sha256": "e487a84c5edaffd368dd560bf1d414f43b58191837876696f3b4ae8fca22e9d8",
+          "excerptCharacters": 1500
+        },
+        {
+          "heading": "A.3.2 Guidelines",
+          "sha256": "3f781cab107311e4ab796c7ff4444a58eb60453ab583bec1e628a99a6c9d4bd3",
+          "excerptCharacters": 195
+        },
+        {
+          "heading": "A.3.4 Key Points Guided LLM-as-a-judge",
+          "sha256": "5fd8c61dde2f82cf0d9f5840991da5859368c0c228f7f80795fe87b2824e4cc5",
+          "excerptCharacters": 305
+        },
+        {
+          "heading": "A.5.1 Experimental Setup",
+          "sha256": "71f7a9d9e230e9dfcdc3aa31533c33d77616303449094bdb8a5fddc7f76f9638",
+          "excerptCharacters": 1355
+        }
+      ]
+    },
+    "2609.08391": {
+      "arxiv": "2609.08391",
+      "candidate": "candidate-07410f4419e618d4",
+      "title": "From Coordinates to Candidate Regions: Temporal Change Localization via Region Selection in Remote Sensing Multimodal LLMs",
+      "source": "https://arxiv.org/html/2609.08391v1",
+      "checkedAt": "2026-12-07T00:02:27+00:00",
+      "downloadedPdf": false,
+      "status": "primary-bibliography-parsed",
+      "resolvedUrl": "https://arxiv.org/html/2609.08391v1",
+      "sourceSha256": "85ff204b528e25ea7cf21bd88dc3866fb23fd721b61e2044071d937adee58de9",
+      "sectionHeadings": [
+        "1 Introduction",
+        "2 Related Work",
+        "Remote Sensing MLLMs and Temporal Reasoning.",
+        "Region-Level Visual Grounding in MLLMs.",
+        "3 Method",
+        "3.1 Task Formulation",
+        "3.2 Region Proposal Module",
+        "3.3 Region Token Representation",
+        "3.4 Region-Aware Language Modeling",
+        "3.5 Training",
+        "4 Experiments",
+        "4.1 Setup",
+        "4.2 Main Results",
+        "Localization Tasks.",
+        "Understanding Tasks.",
+        "4.3 Analysis",
+        "Ablation Study.",
+        "Oracle and Proposer Recall Analysis.",
+        "Temporal Comparison Diagnostics.",
+        "Target-Density Analysis.",
+        "5 Conclusion",
+        "Limitations",
+        "Proposer Recall Ceiling.",
+        "Training-Evaluation Metric Gap.",
+        "Future Directions.",
+        "Acknowledgments",
+        "References",
+        "Appendix A Region Proposal Module Details",
+        "Detection Backbone.",
+        "Prompt-Aware Class Filtering.",
+        "Box Filtering.",
+        "ROI Exposure Policy.",
+        "Appendix B Training Details",
+        "Appendix C Union Class Set for Region Proposer",
+        "Appendix D Dataset Summary",
+        "Appendix E Comparison with Recent Generalist MLLMs",
+        "Appendix F Full Component Ablation",
+        "Appendix G Inference Efficiency",
+        "Appendix H Qualitative Examples",
+        "Instructions for reporting errors"
+      ],
+      "bibliographyCount": 56,
+      "parsedBibliographyTitles": 54,
+      "tableCount": 13,
+      "figureCount": 4,
+      "references": [
+        {
+          "title": "Qwen3-vl technical report ",
+          "year": 2025,
+          "source": "https://arxiv.org/html/2609.08391v1#bib.bib45",
+          "referenceTextSha256": "93b9968a8860bef055ea8d46492e0b11a4c4c0f4fbf0cce5af39f69bd8b0f926",
+          "arxiv": "2511.21631"
+        },
+        {
+          "title": "Shikra: unleashing multimodal llm’s referential dialogue magic ",
+          "year": 2023,
+          "source": "https://arxiv.org/html/2609.08391v1#bib.bib16",
+          "referenceTextSha256": "a113f8ee6010cb38dae6ec1d26e2e7a923e9e2ce62c816a91345ab1e1596894c",
+          "arxiv": "2306.15195"
+        },
+        {
+          "title": "Towards large-scale small object detection: survey and benchmarks ",
+          "year": 2023,
+          "source": "https://arxiv.org/html/2609.08391v1#bib.bib33",
+          "referenceTextSha256": "cd71cd9378d4669cad183613bdb397fbc9465410902b3f9516937ca00818b25f"
+        },
+        {
+          "title": "Functional map of the world ",
+          "year": 2018,
+          "source": "https://arxiv.org/html/2609.08391v1#bib.bib37",
+          "referenceTextSha256": "f6e9e74c90a6ea5807a550c1b53e92a0f5c773fbb8ba8d897890e7c7f81a28c3"
+        },
+        {
+          "title": "Patch n’ pack: navit, a vision transformer for any aspect ratio and resolution ",
+          "year": 2023,
+          "source": "https://arxiv.org/html/2609.08391v1#bib.bib22",
+          "referenceTextSha256": "aecc1e89ee562d543acd38df8a2ad311ac8f9ed8d030a442451e3fcbc55c961f"
+        },
+        {
+          "title": "Changechat: an interactive model for remote sensing change analysis via multimodal instruction tuning ",
+          "year": 2025,
+          "source": "https://arxiv.org/html/2609.08391v1#bib.bib14",
+          "referenceTextSha256": "03d4ebbc5ec696f67975ba691f5dcbdb7625612a2c0e78433891cbf58db04e2b"
+        },
+        {
+          "title": "Object detection in aerial images: a large-scale benchmark and challenges ",
+          "year": 2022,
+          "source": "https://arxiv.org/html/2609.08391v1#bib.bib31",
+          "referenceTextSha256": "ef5e87d1f3707ce8aaf67645425ed223d7751f3b63b74e7315c3b1c60f9a9bfb"
+        },
+        {
+          "title": "Xbd: a dataset for assessing building damage from satellite imagery ",
+          "year": 2019,
+          "source": "https://arxiv.org/html/2609.08391v1#bib.bib35",
+          "referenceTextSha256": "5d1393a303f22154b66a877fbefbf110c843882c04a9642bdf4faa05ae1d9153",
+          "arxiv": "1911.09296"
+        },
+        {
+          "title": "AFDE-net: building change detection using attention-based feature differential enhancement for satellite imagery ",
+          "year": 2023,
+          "source": "https://arxiv.org/html/2609.08391v1#bib.bib40",
+          "referenceTextSha256": "34798d779100dde28be8392cbbd7e0e0965ae11ab98f0e94e031b301701dd041"
+        },
+        {
+          "title": "Lora: low-rank adaptation of large language models ",
+          "year": 2021,
+          "source": "https://arxiv.org/html/2609.08391v1#bib.bib27",
+          "referenceTextSha256": "10da7be341c6e797b950468fd3c88c3badee623eb4d4b39289ac1e769359c657",
+          "arxiv": "2106.09685"
+        },
+        {
+          "title": "OpenRSD: towards open-prompts for object detection in remote sensing images ",
+          "year": 2025,
+          "source": "https://arxiv.org/html/2609.08391v1#bib.bib46",
+          "referenceTextSha256": "16583c9178c5bd5b0bd1e6b920263a0f3e1d78e100efc0dca632413c155196b7"
+        },
+        {
+          "title": "Gqa: a new dataset for real-world visual reasoning and compositional question answering ",
+          "year": 2019,
+          "source": "https://arxiv.org/html/2609.08391v1#bib.bib50",
+          "referenceTextSha256": "db50882f5985da9ae8f32b6d34b025e1999974390118a5012903a628bd0f7837"
+        },
+        {
+          "title": "TEOChat: a large vision-language assistant for temporal earth observation data ",
+          "year": 2025,
+          "source": "https://arxiv.org/html/2609.08391v1#bib.bib2",
+          "referenceTextSha256": "b43130e72aa6b4781c214cf2928de07d1168cf30fd9fd810bd9341cb7837ca8e"
+        },
+        {
+          "title": "Chatrex: taming multimodal llm for joint perception and understanding ",
+          "year": 2024,
+          "source": "https://arxiv.org/html/2609.08391v1#bib.bib11",
+          "referenceTextSha256": "99e11a4317b8326108e222ea94a7b37a85cc4cc9ef30a60d6ccc38f232d55d94",
+          "arxiv": "2411.18363"
+        },
+        {
+          "title": "Geochat: grounded large vision-language model for remote sensing ",
+          "year": 2024,
+          "source": "https://arxiv.org/html/2609.08391v1#bib.bib1",
+          "referenceTextSha256": "7b705a93b081d9274f287354928c5633a152f29d5fcdff2263cde228eabed657"
+        },
+        {
+          "title": "Lisa: reasoning segmentation via large language model ",
+          "year": 2024,
+          "source": "https://arxiv.org/html/2609.08391v1#bib.bib18",
+          "referenceTextSha256": "1fd14ae46cad4d53f7a6e862da28320aa593e3a9a9ac30fc52b567c82d486c8b"
+        },
+        {
+          "title": "Xview: objects in context in overhead imagery ",
+          "year": 2018,
+          "source": "https://arxiv.org/html/2609.08391v1#bib.bib29",
+          "referenceTextSha256": "8d6ef04485f3405d2c3fea3309e92dd68b7741d54c95256dab86035e8c5d6e5e",
+          "arxiv": "1802.07856"
+        },
+        {
+          "title": "Object detection in optical remote sensing images: a survey and a new benchmark ",
+          "year": 2020,
+          "source": "https://arxiv.org/html/2609.08391v1#bib.bib30",
+          "referenceTextSha256": "a40b32c2f62fa65656f5a68d8468ca0026d5886f0942e1f34bff672a6be14896"
+        },
+        {
+          "title": "Language-guided progressive attention for visual grounding in remote sensing images ",
+          "year": 2024,
+          "source": "https://arxiv.org/html/2609.08391v1#bib.bib44",
+          "referenceTextSha256": "d502cebf7da1bc6390e78c21bd5bf17a28a78759873463229d06b4a54984c1fc"
+        },
+        {
+          "title": "Change-agent: toward interactive comprehensive remote sensing change interpretation and analysis ",
+          "year": 2024,
+          "source": "https://arxiv.org/html/2609.08391v1#bib.bib42",
+          "referenceTextSha256": "e44da8b0d9883ce0a8ffffab3abe1f8e4da0821a57f7e6c5673e5ca38b7dd1fb"
+        },
+        {
+          "title": "Building change detection in earthquake: a multiscale interaction network with offset calibration and a dataset ",
+          "year": 2024,
+          "source": "https://arxiv.org/html/2609.08391v1#bib.bib43",
+          "referenceTextSha256": "b4f2695619e8bd0846b6b9cfb8bb6db917ebeb8453da963172df7f84844d9f83"
+        },
+        {
+          "title": "Ovis2.5 technical report ",
+          "year": 2025,
+          "source": "https://arxiv.org/html/2609.08391v1#bib.bib20",
+          "referenceTextSha256": "4513fd9824aa4807026c7764807f50853ed9666b30ac21ed3cd14e7a09c7d322",
+          "arxiv": "2508.11737"
+        },
+        {
+          "title": "SkySenseGPT: a fine-grained instruction tuning dataset and model for remote sensing vision-language understanding ",
+          "year": 2024,
+          "source": "https://arxiv.org/html/2609.08391v1#bib.bib28",
+          "referenceTextSha256": "0819bcfc11431f8529176882a5ebbd364bb05f1081d6cd0dd905c2ead0fe4552",
+          "arxiv": "2406.10100"
+        },
+        {
+          "title": "Groma: localized visual tokenization for grounding multimodal large language models ",
+          "year": 2024,
+          "source": "https://arxiv.org/html/2609.08391v1#bib.bib10",
+          "referenceTextSha256": "556ec4afb95a26a58fe34571b0f42fcdf5e47bf00c3397eb3b5b65d0741fa78d"
+        },
+        {
+          "title": "Lhrs-bot: empowering remote sensing with vgi-enhanced large multimodal language model ",
+          "year": 2024,
+          "source": "https://arxiv.org/html/2609.08391v1#bib.bib4",
+          "referenceTextSha256": "0e7a99f12ea12cf736ffc94411e3ad71dd98411f1bc25dee6658e6a3a83b6d98"
+        },
+        {
+          "title": "Cdchat: a large multimodal model for remote sensing change description ",
+          "year": 2025,
+          "source": "https://arxiv.org/html/2609.08391v1#bib.bib15",
+          "referenceTextSha256": "1275f466ac36239e1c230d512c924966f060c6f5850d66f91310d440f0d81bd7"
+        },
+        {
+          "title": "Remote sensing large vision-language model: semantic-augmented multi-level alignment and semantic-aware expert modeling ",
+          "year": 2025,
+          "source": "https://arxiv.org/html/2609.08391v1#bib.bib48",
+          "referenceTextSha256": "112e57375ccf5637abfb87c06e9bd53dcf024d76980f601bbaf056a6f11780cb",
+          "arxiv": "2506.21863"
+        },
+        {
+          "title": "Grounding multimodal large language models to the world ",
+          "year": 2024,
+          "source": "https://arxiv.org/html/2609.08391v1#bib.bib56",
+          "referenceTextSha256": "50e1dbcfb4b5c2f3ee7556213f283126bb0f2e2114c54f3fa717937b26b72bf6"
+        },
+        {
+          "title": "Flickr30k entities: collecting region-to-phrase correspondences for richer image-to-sentence models ",
+          "year": 2015,
+          "source": "https://arxiv.org/html/2609.08391v1#bib.bib51",
+          "referenceTextSha256": "b34643f73942cd713833a98b2066126547df3adb668250a7cfd329c640ae2cbf"
+        },
+        {
+          "title": "Qwen3.5: towards native multimodal agents ",
+          "year": 2026,
+          "source": "https://arxiv.org/html/2609.08391v1#bib.bib54",
+          "referenceTextSha256": "a2e664369f8ac184d60c10080e59a1ca77fe998d514635b66920b50eee739edb"
+        },
+        {
+          "title": "Zero: memory optimizations toward training trillion parameter models ",
+          "year": 2020,
+          "source": "https://arxiv.org/html/2609.08391v1#bib.bib53",
+          "referenceTextSha256": "08ab7164f35744dfa100697b65208b0f96676092d5fe025fa7e76fb9e7a6b317"
+        },
+        {
+          "title": "Sentence-bert: sentence embeddings using siamese bert-networks ",
+          "year": 2019,
+          "source": "https://arxiv.org/html/2609.08391v1#bib.bib34",
+          "referenceTextSha256": "a22c9daf03c548b8b4abe232875508004281ca459ea9c48855d494230a205a32"
+        },
+        {
+          "title": "Geopixel: pixel grounding large multimodal model in remote sensing ",
+          "year": 2025,
+          "source": "https://arxiv.org/html/2609.08391v1#bib.bib8",
+          "referenceTextSha256": "e83ddd3739d8850a7aa1dce4f23b5a9337e250ef56a1312fb0c3780936696822",
+          "arxiv": "2501.13925"
+        },
+        {
+          "title": "Objects365: a large-scale, high-quality dataset for object detection ",
+          "year": 2019,
+          "source": "https://arxiv.org/html/2609.08391v1#bib.bib49",
+          "referenceTextSha256": "ddb7bdf3ec040e00642f98e5b3e952b360a66942d30e4f55c8c00f593d105f2b"
+        },
+        {
+          "title": "S2Looking: a satellite side-looking dataset for building change detection ",
+          "year": 2021,
+          "source": "https://arxiv.org/html/2609.08391v1#bib.bib36",
+          "referenceTextSha256": "2b69dc3484820b354e2b08a560830e177911a93058d78265589cfe115d37214d"
+        },
+        {
+          "title": "Earthmind: leveraging cross-sensor data for advanced earth observation interpretation with a unified multimodal llm ",
+          "year": 2025,
+          "source": "https://arxiv.org/html/2609.08391v1#bib.bib39",
+          "referenceTextSha256": "ff43cacef665ce8d4b2e9df72822b1e3b89e92e9316af6d61927e8762d08ae96",
+          "arxiv": "2506.01667"
+        },
+        {
+          "title": "TerraScope: pixel-grounded visual reasoning for earth observation ",
+          "year": 2026,
+          "source": "https://arxiv.org/html/2609.08391v1#bib.bib9",
+          "referenceTextSha256": "14ec49b7dbc73ba27b3953708d7b93fcee93d2f18322deced97d410eeadcbf33",
+          "arxiv": "2603.19039"
+        },
+        {
+          "title": "EarthDial: turning multi-sensory earth observations to interactive dialogues ",
+          "year": 2025,
+          "source": "https://arxiv.org/html/2609.08391v1#bib.bib3",
+          "referenceTextSha256": "25a1a0f437cad4f3624aba069d4b0fd1b9156b0b1f8783187cb933d189e3b33c"
+        },
+        {
+          "title": "FAIR1M: a benchmark dataset for fine-grained object recognition in high-resolution remote sensing imagery ",
+          "year": 2022,
+          "source": "https://arxiv.org/html/2609.08391v1#bib.bib32",
+          "referenceTextSha256": "cc2e063179d172bc357fd1b10f8a72d56dd746d17bee74147b51a7fe20ff16ab"
+        },
+        {
+          "title": "SigLIP 2: multilingual vision-language encoders with improved semantic understanding, localization, and dense features ",
+          "year": 2025,
+          "source": "https://arxiv.org/html/2609.08391v1#bib.bib21",
+          "referenceTextSha256": "bef3e1937abcb9276bec7bcc12e85222e5a14d1bab8f9b361866c9c689efc2cc",
+          "arxiv": "2502.14786"
+        },
+        {
+          "title": "QFabric: multi-task change detection dataset ",
+          "year": 2021,
+          "source": "https://arxiv.org/html/2609.08391v1#bib.bib38",
+          "referenceTextSha256": "2c5ca5478f2abdb38eeac3dc4e8daa27399451a1238f49904da2678cffc207eb"
+        },
+        {
+          "title": "V3det: vast vocabulary visual detection dataset ",
+          "year": 2023,
+          "source": "https://arxiv.org/html/2609.08391v1#bib.bib52",
+          "referenceTextSha256": "e27acde4f7d608a18b400f0ac306acc38518ea94faa215fce0e92feb5096eb74"
+        },
+        {
+          "title": "Qwen2-vl: enhancing vision-language model’s perception of the world at any resolution ",
+          "year": 2024,
+          "source": "https://arxiv.org/html/2609.08391v1#bib.bib17",
+          "referenceTextSha256": "8ccd14f8b591904156b90318c32a34b106cf41c28862604318e8bf0c1764da61",
+          "arxiv": "2409.12191"
+        },
+        {
+          "title": "InternVL3.5: advancing open-source multimodal models in versatility, reasoning, and efficiency ",
+          "year": 2025,
+          "source": "https://arxiv.org/html/2609.08391v1#bib.bib55",
+          "referenceTextSha256": "5c31793a284baa4ed849843c9f4dc089609407a5c05c0db1d5e29e4165ae24af",
+          "arxiv": "2508.18265"
+        },
+        {
+          "title": "Minilm: deep self-attention distillation for task-agnostic compression of pre-trained transformers ",
+          "year": 2020,
+          "source": "https://arxiv.org/html/2609.08391v1#bib.bib25",
+          "referenceTextSha256": "8dd9a50fe7032caabf10936f32f917b3a5d3c5f6d1fda7351c513b86f91229c0"
+        },
+        {
+          "title": "Qwen3 technical report ",
+          "year": 2025,
+          "source": "https://arxiv.org/html/2609.08391v1#bib.bib23",
+          "referenceTextSha256": "008e19e1c774fa5836242a12840adb5e7ce84b96d47ce4df2a66ed8c7c2cbbf5",
+          "arxiv": "2505.09388"
+        },
+        {
+          "title": "Osprey: pixel understanding with visual instruction tuning ",
+          "year": 2024,
+          "source": "https://arxiv.org/html/2609.08391v1#bib.bib13",
+          "referenceTextSha256": "567950ceedd9c6de0674f35afaefb2686a2e307a8d2750afb4db700d296b76f0"
+        },
+        {
+          "title": "Rsvg: exploring data and models for visual grounding on remote sensing data ",
+          "year": 2023,
+          "source": "https://arxiv.org/html/2609.08391v1#bib.bib19",
+          "referenceTextSha256": "446ce9b37b7de570fabab9cf2c2000970a3fed43c23abaaf427bfe156198d03c"
+        },
+        {
+          "title": "Skyeyegpt: unifying remote sensing vision-language tasks via instruction tuning with large language model ",
+          "year": 2025,
+          "source": "https://arxiv.org/html/2609.08391v1#bib.bib6",
+          "referenceTextSha256": "e54f981a6113af69d3553b5a8c3ca5f97c70e4893e1b0f327740c5ebe2e90713"
+        },
+        {
+          "title": "AERNet: an attention-guided edge refinement network and a dataset for remote sensing building change detection ",
+          "year": 2023,
+          "source": "https://arxiv.org/html/2609.08391v1#bib.bib41",
+          "referenceTextSha256": "11711c235578721d9b38ac2a99af89d91953e7d011b2a272da9f30dee1ff4979"
+        },
+        {
+          "title": "Gpt4roi: instruction tuning large language model on region-of-interest ",
+          "year": 2025,
+          "source": "https://arxiv.org/html/2609.08391v1#bib.bib12",
+          "referenceTextSha256": "aa0971441da95d19db565be3d7a85d2dededd08def477c683224bbfd31a8eccc"
+        },
+        {
+          "title": "EarthGPT: a universal multimodal large language model for multisensor image comprehension in remote sensing domain ",
+          "year": 2024,
+          "source": "https://arxiv.org/html/2609.08391v1#bib.bib5",
+          "referenceTextSha256": "0c116581d4e3f18ec84bd0e165fdf6ba6dd2effbd2321de3ad72256da2fe1973"
+        },
+        {
+          "title": "An open and comprehensive pipeline for unified object grounding and detection ",
+          "year": 2024,
+          "source": "https://arxiv.org/html/2609.08391v1#bib.bib24",
+          "referenceTextSha256": "2561a6784594c162b10d5500ff494eacc289e079523854f02b854dadc0067380",
+          "arxiv": "2401.02361"
+        },
+        {
+          "title": "GeoGround: a unified large vision-language model for remote sensing visual grounding ",
+          "year": 2024,
+          "source": "https://arxiv.org/html/2609.08391v1#bib.bib7",
+          "referenceTextSha256": "b47f12094b3f2fee87b521fe907abb20af3187f126e43667c0b46ad261d1f55a",
+          "arxiv": "2411.11904"
+        }
+      ],
+      "frontierReferenceCandidates": [
+        {
+          "candidate": "candidate-938d44a2a42c369d",
+          "title": "Changechat: an interactive model for remote sensing change analysis via multimodal instruction tuning ",
+          "year": 2025,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2609.08391v1#bib.bib14",
+          "existingPaperId": "arxiv-2409.08582"
+        },
+        {
+          "candidate": "candidate-ae7cb13efeac6cda",
+          "title": "Object detection in aerial images: a large-scale benchmark and challenges ",
+          "year": 2022,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2609.08391v1#bib.bib31",
+          "existingPaperId": null
+        },
+        {
+          "candidate": "candidate-5e48e539f6f5f2b6",
+          "title": "AFDE-net: building change detection using attention-based feature differential enhancement for satellite imagery ",
+          "year": 2023,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2609.08391v1#bib.bib40",
+          "existingPaperId": null
+        },
+        {
+          "candidate": "candidate-abaf13a7dfbc6385",
+          "title": "OpenRSD: towards open-prompts for object detection in remote sensing images ",
+          "year": 2025,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2609.08391v1#bib.bib46",
+          "existingPaperId": "arxiv-2503.06146"
+        },
+        {
+          "candidate": "candidate-1b747eb0cd208623",
+          "title": "TEOChat: a large vision-language assistant for temporal earth observation data ",
+          "year": 2025,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2609.08391v1#bib.bib2",
+          "existingPaperId": "arxiv-2410.06234"
+        },
+        {
+          "candidate": "candidate-83feaa2a9d85fa19",
+          "title": "Geochat: grounded large vision-language model for remote sensing ",
+          "year": 2024,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2609.08391v1#bib.bib1",
+          "existingPaperId": "arxiv-2311.15826"
+        },
+        {
+          "candidate": "candidate-a7d253d7aa6cd8db",
+          "title": "Language-guided progressive attention for visual grounding in remote sensing images ",
+          "year": 2024,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2609.08391v1#bib.bib44",
+          "existingPaperId": null
+        },
+        {
+          "candidate": "candidate-f829c95442b7884f",
+          "title": "Change-agent: toward interactive comprehensive remote sensing change interpretation and analysis ",
+          "year": 2024,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2609.08391v1#bib.bib42",
+          "existingPaperId": "paper-f829c95442b788"
+        },
+        {
+          "candidate": "candidate-44b79b61f867eb50",
+          "title": "SkySenseGPT: a fine-grained instruction tuning dataset and model for remote sensing vision-language understanding ",
+          "year": 2024,
+          "arxiv": "2406.10100",
+          "source": "https://arxiv.org/html/2609.08391v1#bib.bib28",
+          "existingPaperId": "arxiv-2406.10100"
+        },
+        {
+          "candidate": "candidate-c309bded8298e0d3",
+          "title": "Lhrs-bot: empowering remote sensing with vgi-enhanced large multimodal language model ",
+          "year": 2024,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2609.08391v1#bib.bib4",
+          "existingPaperId": "arxiv-2402.02544"
+        },
+        {
+          "candidate": "candidate-a39f8bd9c4df7360",
+          "title": "Cdchat: a large multimodal model for remote sensing change description ",
+          "year": 2025,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2609.08391v1#bib.bib15",
+          "existingPaperId": "arxiv-2409.16261"
+        },
+        {
+          "candidate": "candidate-feb3c70ac3c4bea4",
+          "title": "Remote sensing large vision-language model: semantic-augmented multi-level alignment and semantic-aware expert modeling ",
+          "year": 2025,
+          "arxiv": "2506.21863",
+          "source": "https://arxiv.org/html/2609.08391v1#bib.bib48",
+          "existingPaperId": "arxiv-2506.21863"
+        },
+        {
+          "candidate": "candidate-0f9c745bcad41abc",
+          "title": "Geopixel: pixel grounding large multimodal model in remote sensing ",
+          "year": 2025,
+          "arxiv": "2501.13925",
+          "source": "https://arxiv.org/html/2609.08391v1#bib.bib8",
+          "existingPaperId": "arxiv-2501.13925"
+        },
+        {
+          "candidate": "candidate-23af3a7d73181715",
+          "title": "Earthmind: leveraging cross-sensor data for advanced earth observation interpretation with a unified multimodal llm ",
+          "year": 2025,
+          "arxiv": "2506.01667",
+          "source": "https://arxiv.org/html/2609.08391v1#bib.bib39",
+          "existingPaperId": "arxiv-2506.01667"
+        },
+        {
+          "candidate": "candidate-48612891502b92f7",
+          "title": "TerraScope: pixel-grounded visual reasoning for earth observation ",
+          "year": 2026,
+          "arxiv": "2603.19039",
+          "source": "https://arxiv.org/html/2609.08391v1#bib.bib9",
+          "existingPaperId": "arxiv-2603.19039"
+        },
+        {
+          "candidate": "candidate-7051c4d15407582e",
+          "title": "EarthDial: turning multi-sensory earth observations to interactive dialogues ",
+          "year": 2025,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2609.08391v1#bib.bib3",
+          "existingPaperId": "arxiv-2412.15190"
+        },
+        {
+          "candidate": "candidate-9b90be2e7c5c83b0",
+          "title": "FAIR1M: a benchmark dataset for fine-grained object recognition in high-resolution remote sensing imagery ",
+          "year": 2022,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2609.08391v1#bib.bib32",
+          "existingPaperId": null
+        },
+        {
+          "candidate": "candidate-e7a628273f9701e8",
+          "title": "Rsvg: exploring data and models for visual grounding on remote sensing data ",
+          "year": 2023,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2609.08391v1#bib.bib19",
+          "existingPaperId": null
+        },
+        {
+          "candidate": "candidate-7f63d20e34b16d64",
+          "title": "Skyeyegpt: unifying remote sensing vision-language tasks via instruction tuning with large language model ",
+          "year": 2025,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2609.08391v1#bib.bib6",
+          "existingPaperId": "arxiv-2401.09712"
+        },
+        {
+          "candidate": "candidate-df3edb6304e99ca4",
+          "title": "AERNet: an attention-guided edge refinement network and a dataset for remote sensing building change detection ",
+          "year": 2023,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2609.08391v1#bib.bib41",
+          "existingPaperId": null
+        },
+        {
+          "candidate": "candidate-c8977730c8236afd",
+          "title": "EarthGPT: a universal multimodal large language model for multisensor image comprehension in remote sensing domain ",
+          "year": 2024,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2609.08391v1#bib.bib5",
+          "existingPaperId": "arxiv-2401.16822"
+        },
+        {
+          "candidate": "candidate-63a3e597d4ac78af",
+          "title": "GeoGround: a unified large vision-language model for remote sensing visual grounding ",
+          "year": 2024,
+          "arxiv": "2411.11904",
+          "source": "https://arxiv.org/html/2609.08391v1#bib.bib7",
+          "existingPaperId": "arxiv-2411.11904"
+        }
+      ],
+      "reviewedSectionEvidence": [
+        {
+          "heading": "2 Related Work",
+          "sha256": "7ae0a23713fd3330342c8e2cc76fd090ff143e67a316ddb1995d6aef0ceb5465",
+          "excerptCharacters": 1500
+        },
+        {
+          "heading": "3.2 Region Proposal Module",
+          "sha256": "b344e46dc6476045dc1220b7a348c9dcb35ad3125fcd273dcfe1eb47757db6f0",
+          "excerptCharacters": 1500
+        },
+        {
+          "heading": "3.4 Region-Aware Language Modeling",
+          "sha256": "8b7d17afdc2b63e1bbca43c0e926a6cbbcd24ee44ffb860dd10a1d388d4d720d",
+          "excerptCharacters": 750
+        },
+        {
+          "heading": "4 Experiments",
+          "sha256": "945e2a3dbe6e9dae389c50e136a112028c02edd343c8afc2d4276e2a609a9b0c",
+          "excerptCharacters": 1500
+        },
+        {
+          "heading": "4.2 Main Results",
+          "sha256": "e92368adabfd7a848c646524ad0d2efabf7b5e3a1ad67fcb911ae640e4465467",
+          "excerptCharacters": 1500
+        }
+      ]
+    },
+    "2510.12061": {
+      "arxiv": "2510.12061",
+      "candidate": "candidate-a8f4479d455d30ce",
+      "title": "Empowering LLM Agents with Geospatial Awareness: Toward Grounded Reasoning for Wildfire Response",
+      "source": "https://arxiv.org/html/2510.12061v2",
+      "checkedAt": "2026-12-07T00:02:31+00:00",
+      "downloadedPdf": false,
+      "status": "primary-bibliography-parsed",
+      "resolvedUrl": "https://arxiv.org/html/2510.12061v2",
+      "sourceSha256": "b476755c4e463376827db93f095cb5b62864e45a90b4416e3bc0a6009203390f",
+      "sectionHeadings": [
+        "1 Introduction",
+        "2 Related Work",
+        "2.1 Traditional Wildfire Modeling",
+        "2.2 LLMs for Disaster Response",
+        "3 Methodology",
+        "3.1 Framework Design",
+        "3.2 Data Preparation",
+        "3.3 Geospatial Awareness Layer (GAL)",
+        "Event detection and normalization.",
+        "Geospatial information retrieval.",
+        "Feature consolidation.",
+        "3.4 GAL-based LLM Reasoning",
+        "Perception script.",
+        "Analogs scaffold.",
+        "Prompted reasoning with rubric-guided CoT.",
+        "4 Experiments",
+        "4.1 Dataset",
+        "4.2 Benchmark Models",
+        "4.3 Evaluation Protocol",
+        "4.4 Model Performance",
+        "LLMs outperform baselines.",
+        "GAL enhances robustness for complex fires.",
+        "Compact reasoning models remain competitive.",
+        "4.5 Ablation Studies",
+        "4.6 Failure case analysis",
+        "4.7 Output Reasoning Analysis",
+        "5 Discussion and Conclusion",
+        "6 Limitations",
+        "References",
+        "Appendix",
+        "Appendix A Prompt Design",
+        "Appendix B Wildfire Events and Statistics",
+        "Appendix C Case Study: Daily Forecast Trajectory",
+        "Appendix D Extended Benchmark: Time-Series Baselines and Additional LLMs",
+        "Non-LLM baselines.",
+        "Additional LLMs.",
+        "Results.",
+        "Appendix E Token Usage and API Cost per Fire",
+        "Instructions for reporting errors"
+      ],
+      "bibliographyCount": 50,
+      "parsedBibliographyTitles": 48,
+      "tableCount": 6,
+      "figureCount": 7,
+      "references": [
+        {
+          "title": "Impact of anthropogenic climate change on wildfire across western us forests ",
+          "year": 2016,
+          "source": "https://arxiv.org/html/2510.12061v2#bib.bib10",
+          "referenceTextSha256": "4f3997533a40c4d980915ce210e5730a1dc1db099d74b71a72f2b286e5a0fdb3"
+        },
+        {
+          "title": "Development of gridded surface meteorological data for ecological applications and modelling ",
+          "year": 2013,
+          "source": "https://arxiv.org/html/2510.12061v2#bib.bib47",
+          "referenceTextSha256": "2ced82faea49e0c9b6ddeed2c230ce2e9d5c70d87a4e16426eb9ac620997924a"
+        },
+        {
+          "title": "Improving language models by retrieving from trillions of tokens ",
+          "year": 2022,
+          "source": "https://arxiv.org/html/2510.12061v2#bib.bib15",
+          "referenceTextSha256": "13a0e779807d39009c6b950891ca7049204fbf54b2a00d63e0c0d9e8475382fa"
+        },
+        {
+          "title": "Language models are few-shot learners ",
+          "year": 2020,
+          "source": "https://arxiv.org/html/2510.12061v2#bib.bib13",
+          "referenceTextSha256": "c05a1ed678cf13e2e960d125d8c40d47a559077fd665f804667f7d81f3fb628e"
+        },
+        {
+          "title": "Predicting the extent of wildfires using remotely sensed soil moisture and temperature trends ",
+          "year": 2016,
+          "source": "https://arxiv.org/html/2510.12061v2#bib.bib31",
+          "referenceTextSha256": "1c276b52160661a87a4c623c49c3b1e860e94186c73937543819b9767557d96d"
+        },
+        {
+          "title": "Enhancing emergency decision-making with knowledge graphs and large language models ",
+          "year": 2024,
+          "source": "https://arxiv.org/html/2510.12061v2#bib.bib37",
+          "referenceTextSha256": "61bc397b466ab8e762a4c659aadc6e2b2ed0926c0df4f3f4a093a3a39a3b421b"
+        },
+        {
+          "title": "From perceptions to decisions: wildfire evacuation decision prediction with behavioral theory-informed LLMs ",
+          "year": 2025,
+          "source": "https://arxiv.org/html/2510.12061v2#bib.bib34",
+          "referenceTextSha256": "4afacf53a694088b188666d1de9c7cc8a882debd70cd456b8a07a8fcd1340d50"
+        },
+        {
+          "title": "Politicized attention shifts amplify polarization in the information ecosystem during california wildfires ",
+          "year": 2026,
+          "source": "https://arxiv.org/html/2510.12061v2#bib.bib4",
+          "referenceTextSha256": "bb18dc4aa23676277e561bfaf7b3f305efd51c5a70ce2d8783e1aa8a7be6fd2d",
+          "arxiv": "2603.19536"
+        },
+        {
+          "title": "WRF-fire: coupled weather–wildland fire modeling with the weather research and forecasting model ",
+          "year": 2013,
+          "source": "https://arxiv.org/html/2510.12061v2#bib.bib25",
+          "referenceTextSha256": "eeb2383eb3b523709e3654a24c4ff6d99944b8b6f1fc872959aaef30dcf4c925"
+        },
+        {
+          "title": "A data mining approach to predict forest fires using meteorological data ",
+          "year": 2007,
+          "source": "https://arxiv.org/html/2510.12061v2#bib.bib28",
+          "referenceTextSha256": "f7891b63bbe9ea2fd5db25cc1c1f9c156204a8e1f1a47db67916f141900534a4"
+        },
+        {
+          "title": "The landscape of disaster resilience indicators in the usa ",
+          "year": 2016,
+          "source": "https://arxiv.org/html/2510.12061v2#bib.bib6",
+          "referenceTextSha256": "4e8f5378e6fe71f51bb7b6f0ece18e76499b3f32617e1bc219b44abf65225772"
+        },
+        {
+          "title": "Large-language-model-driven agents for fire evacuation simulation in a cellular automata environment ",
+          "year": 2025,
+          "source": "https://arxiv.org/html/2510.12061v2#bib.bib33",
+          "referenceTextSha256": "9c70a1865612584537955f142eaa09226afcf2118903a8ea7128e73088e789ec"
+        },
+        {
+          "title": "External Links: Document , Link",
+          "year": 2022,
+          "source": "https://arxiv.org/html/2510.12061v2#bib.bib48",
+          "referenceTextSha256": "69f53607edbdd40b9543c0465c540224739c21cbac5e8169f039c4da596bc788"
+        },
+        {
+          "title": "National land cover database (nlcd) 2021 products ",
+          "year": 2023,
+          "source": "https://arxiv.org/html/2510.12061v2#bib.bib45",
+          "referenceTextSha256": "0d9e33231b54ae3687972864eac131b2e2404450def649a40a8d43a9ec2dd4bc"
+        },
+        {
+          "title": "Towards enhanced risk management: planning, decision making and monitoring of us wildfire response ",
+          "year": 2017,
+          "source": "https://arxiv.org/html/2510.12061v2#bib.bib16",
+          "referenceTextSha256": "267ddc1109e5906ba63c889800683204a32b862b4d792ee44cadca410c23a469"
+        },
+        {
+          "title": "A density-based algorithm for discovering clusters in large spatial databases with noise ",
+          "year": 1996,
+          "source": "https://arxiv.org/html/2510.12061v2#bib.bib20",
+          "referenceTextSha256": "ff4f1431fe1408de58b8acb26a01f1dece801f5413cf9b1c8a69c31041d41fae"
+        },
+        {
+          "title": "FARSITE, fire area simulator–model development and evaluation ",
+          "year": 1998,
+          "source": "https://arxiv.org/html/2510.12061v2#bib.bib24",
+          "referenceTextSha256": "4ac21db51fe01178b4d39b2fa2cf2eeb0628294bd54c424341c113f90266c1f7"
+        },
+        {
+          "title": "The collection 6 modis active fire detection algorithm and fire products ",
+          "year": 2016,
+          "source": "https://arxiv.org/html/2510.12061v2#bib.bib11",
+          "referenceTextSha256": "fec53b4c4dd43a375e7427a5601c02f0946dbae8f4e1f72178adf64601324d83"
+        },
+        {
+          "title": "Disasterresponsegpt: large language models for accelerated plan of action development in disaster response scenarios ",
+          "year": 2023,
+          "source": "https://arxiv.org/html/2510.12061v2#bib.bib41",
+          "referenceTextSha256": "74507440dc6dfabf66d80c20039f923ede607b7e3ee58c4d9f752735d5b0aa03",
+          "arxiv": "2306.17271"
+        },
+        {
+          "title": "Geo-knowledge-guided gpt models improve the extraction of location descriptions from disaster-related social media messages ",
+          "year": 2023,
+          "source": "https://arxiv.org/html/2510.12061v2#bib.bib35",
+          "referenceTextSha256": "043da2b7d40f70ab8c8e014d29c339d907add351de44f52a24e96cc365ef43e1"
+        },
+        {
+          "title": "A survey on hallucination in large language models: principles, taxonomy, challenges, and open questions ",
+          "year": 2025,
+          "source": "https://arxiv.org/html/2510.12061v2#bib.bib14",
+          "referenceTextSha256": "529247a51c9d6cbea9db3cf288fdb298395957cb6d05956cd3006c2a25f0c52f"
+        },
+        {
+          "title": "Next day wildfire spread: a machine learning dataset to predict wildfire spreading from remote-sensing data ",
+          "year": 2022,
+          "source": "https://arxiv.org/html/2510.12061v2#bib.bib30",
+          "referenceTextSha256": "59862ec7fb79b81028fa1e01983cd383281c27b8b2f9b17d90a02500d7d017ba"
+        },
+        {
+          "title": "Wildfire occurrence prediction using time series classification: a comparative study ",
+          "year": 2021,
+          "source": "https://arxiv.org/html/2510.12061v2#bib.bib26",
+          "referenceTextSha256": "a3d6cc2e8d191bf640068e5be122bc05e1d62996577f4f19fd47d7e459284135"
+        },
+        {
+          "title": "Harnessing large language models for disaster management: a survey ",
+          "year": 2025,
+          "source": "https://arxiv.org/html/2510.12061v2#bib.bib8",
+          "referenceTextSha256": "7601f5c1d6f7a464599f339c14382943bb94d9dadaed4c316bf6887249cd0985"
+        },
+        {
+          "title": "Retrieval-augmented generation for knowledge-intensive NLP tasks ",
+          "year": 2020,
+          "source": "https://arxiv.org/html/2510.12061v2#bib.bib21",
+          "referenceTextSha256": "892070939a3fb24b0908b2d857f8b1cd70d8e9ffbedb378c68dd57a756645114"
+        },
+        {
+          "title": "LogiCity: advancing neuro-symbolic AI with abstract urban simulation ",
+          "year": 2024,
+          "source": "https://arxiv.org/html/2510.12061v2#bib.bib36",
+          "referenceTextSha256": "e1ef5d61c755a3ed1724f44c2416b1d8b8a329e19d03584c478964ff060dc351"
+        },
+        {
+          "title": "Exploring the potential of social media crowdsourcing for post-earthquake damage assessment ",
+          "year": 2023,
+          "source": "https://arxiv.org/html/2510.12061v2#bib.bib7",
+          "referenceTextSha256": "e188bbee8f652c83185054dc1fac7164cd366dcb1271ad2dfef806322bdb9886"
+        },
+        {
+          "title": "LLMs as world models: data-driven and human-centered pre-event simulation for disaster impact assessment ",
+          "year": 2025,
+          "source": "https://arxiv.org/html/2510.12061v2#bib.bib1",
+          "referenceTextSha256": "2eb4c5f98cbd747dbb8d0c511d5f5eab01b09e05d97b7b7c474e0d6d5c296e0a"
+        },
+        {
+          "title": "From pixels to places: a systematic benchmark for evaluating image geolocalization ability in large language models ",
+          "year": 2025,
+          "source": "https://arxiv.org/html/2510.12061v2#bib.bib3",
+          "referenceTextSha256": "fbfe6936491afab84e53d80455552d7c7a0f5e8592cd26e2aecf15e6515c7045",
+          "arxiv": "2508.01608"
+        },
+        {
+          "title": "Investigating disaster response for resilient communities through social media data and the susceptible-infected-recovered (sir) model: a case study of 2020 western u.s. wildfire season ",
+          "year": 2024,
+          "source": "https://arxiv.org/html/2510.12061v2#bib.bib29",
+          "referenceTextSha256": "cab455f8429136d7303c64bc8ebcadaeb0285d40ce3355c8c0c5fac9ec82311e"
+        },
+        {
+          "title": "A review of recent forest and wildland fire management decision support systems research ",
+          "year": 2015,
+          "source": "https://arxiv.org/html/2510.12061v2#bib.bib18",
+          "referenceTextSha256": "332a0eb2ec9c1feaaf5f8fcecb02a9d683c3b791612233caaf7d8070995b51b5"
+        },
+        {
+          "title": "Llm-assisted crisis management: building advanced llm platforms for effective emergency response and public collaboration ",
+          "year": 2024,
+          "source": "https://arxiv.org/html/2510.12061v2#bib.bib39",
+          "referenceTextSha256": "5136707e019058efe506aca23bce9896d10d7ee2bb3adad7234f3b78783a28b2"
+        },
+        {
+          "title": "Statistical model for forecasting monthly large wildfire events in western united states ",
+          "year": 2007,
+          "source": "https://arxiv.org/html/2510.12061v2#bib.bib27",
+          "referenceTextSha256": "1323377f1d869a2bbf22944c93706fe346876896ca2717dbf0e4ae9ed7e72502"
+        },
+        {
+          "title": "USGS “did you feel it?”—science and lessons from 20 years of citizen science-based macroseismology ",
+          "year": 2020,
+          "source": "https://arxiv.org/html/2510.12061v2#bib.bib50",
+          "referenceTextSha256": "aadc6f2d3674736856f63be7f0d5034d1748ffcb005b00144e6c07154af4c131"
+        },
+        {
+          "title": "Assessing wildfiregpt: a comparative analysis of ai models for quantitative wildfire spread prediction ",
+          "year": 2025,
+          "source": "https://arxiv.org/html/2510.12061v2#bib.bib42",
+          "referenceTextSha256": "c8ae307ee8bd5a9bee0c967570937fc733c8bbc9a9c650698718b2e08dbbf290"
+        },
+        {
+          "title": "A mathematical model for predicting fire spread in wildland fuels ",
+          "year": 1972,
+          "source": "https://arxiv.org/html/2510.12061v2#bib.bib23",
+          "referenceTextSha256": "ba0b9cfeca7c887e70de93773ea04103830c8de5d75899ef7fbc44ae9b49f23f"
+        },
+        {
+          "title": "All-hazards dataset mined from the us national incident management system 1999–2020 ",
+          "year": 2023,
+          "source": "https://arxiv.org/html/2510.12061v2#bib.bib49",
+          "referenceTextSha256": "79cc160a9c7ca0459e65e6256352fdbadd6a716aab4c83d90a0ec1e918cdd15e"
+        },
+        {
+          "title": "Predicting human mobility in disasters via llm-enhanced cross-city learning ",
+          "year": 2025,
+          "source": "https://arxiv.org/html/2510.12061v2#bib.bib43",
+          "referenceTextSha256": "4f996c08854fb18ef6a872a7525047cab1dfff36dfce97baf43a5fb8813e7e78",
+          "arxiv": "2507.19737"
+        },
+        {
+          "title": "Risk management and analytics in wildfire response ",
+          "year": 2019,
+          "source": "https://arxiv.org/html/2510.12061v2#bib.bib17",
+          "referenceTextSha256": "0a9861c288a4d9fd4866d3bfaba74912f3baf284d4e5980a733d9622801e59fc"
+        },
+        {
+          "title": "Llama 2: open foundation and fine-tuned chat models ",
+          "year": 2023,
+          "source": "https://arxiv.org/html/2510.12061v2#bib.bib9",
+          "referenceTextSha256": "03baa61f956dab0f856810907b5dc032e0313165715bd7b91dbdd39ea6d1075a"
+        },
+        {
+          "title": "Chain-of-thought prompting elicits reasoning in large language models ",
+          "year": 2022,
+          "source": "https://arxiv.org/html/2510.12061v2#bib.bib22",
+          "referenceTextSha256": "37603aec66d4deea258b9e9b1f2baf8e6a700f65c752f8c92b7c9c95411a5bac"
+        },
+        {
+          "title": "Retrieval of biomass combustion rates and totals from fire radiative power observations: frp derivation and calibration relationships between biomass consumption and fire radiative energy release ",
+          "year": 2005,
+          "source": "https://arxiv.org/html/2510.12061v2#bib.bib12",
+          "referenceTextSha256": "d1fa719a61398e1c5fec599b532bc9fcd20d05514555b1f41cbb23d0a528e8e7"
+        },
+        {
+          "title": "WildfireGPT: tailored large language model for wildfire analysis ",
+          "year": 2024,
+          "source": "https://arxiv.org/html/2510.12061v2#bib.bib40",
+          "referenceTextSha256": "2f0975d47700bb80394b341f074d2be5b6123d7463011c059df9a1de296afc18"
+        },
+        {
+          "title": "LLM-enhanced disaster geolocalization using implicit geoinformation from multimodal data: a case study of hurricane harvey ",
+          "year": 2025,
+          "source": "https://arxiv.org/html/2510.12061v2#bib.bib38",
+          "referenceTextSha256": "40402d888217cc9f52aebf854586a245ee1445a0558427fec43daf179ff95ed7"
+        },
+        {
+          "title": "A survey of foundation models for environmental science ",
+          "year": 2025,
+          "source": "https://arxiv.org/html/2510.12061v2#bib.bib5",
+          "referenceTextSha256": "e4f22c89a9fb60b301c536bbeb44547e48b2ac48d5568eb4d904c1db7913cd19"
+        },
+        {
+          "title": "Rag for geoscience: what we expect, gaps and opportunities ",
+          "year": 2025,
+          "source": "https://arxiv.org/html/2510.12061v2#bib.bib2",
+          "referenceTextSha256": "492a1852d283b9b610beec7f03d2d240804382ccdc803452e04ff749632b2076",
+          "arxiv": "2508.11246"
+        },
+        {
+          "title": "RoadMind: towards a geospatial ai expert for disaster response ",
+          "year": 2025,
+          "source": "https://arxiv.org/html/2510.12061v2#bib.bib32",
+          "referenceTextSha256": "0e9ff4fcffe2922a243031a2e51d2374770fa042e222c6a00116f805752abe35",
+          "arxiv": "2509.19354"
+        },
+        {
+          "title": "Hmp-llm: human mobility prediction based on pre-trained large language models ",
+          "year": 2024,
+          "source": "https://arxiv.org/html/2510.12061v2#bib.bib44",
+          "referenceTextSha256": "e201162c0dc292b6ae2178130855d463b1a56f48dc22a664324f0acb0194e9c3"
+        }
+      ],
+      "frontierReferenceCandidates": [
+        {
+          "candidate": "candidate-1f53403e8210b224",
+          "title": "From perceptions to decisions: wildfire evacuation decision prediction with behavioral theory-informed LLMs ",
+          "year": 2025,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2510.12061v2#bib.bib34",
+          "existingPaperId": null
+        },
+        {
+          "candidate": "candidate-3cc0e8573a2eec43",
+          "title": "Politicized attention shifts amplify polarization in the information ecosystem during california wildfires ",
+          "year": 2026,
+          "arxiv": "2603.19536",
+          "source": "https://arxiv.org/html/2510.12061v2#bib.bib4",
+          "existingPaperId": null
+        },
+        {
+          "candidate": "candidate-5c2f4af334719f6a",
+          "title": "National land cover database (nlcd) 2021 products ",
+          "year": 2023,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2510.12061v2#bib.bib45",
+          "existingPaperId": null
+        },
+        {
+          "candidate": "candidate-6ade413b12bd3e10",
+          "title": "Next day wildfire spread: a machine learning dataset to predict wildfire spreading from remote-sensing data ",
+          "year": 2022,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2510.12061v2#bib.bib30",
+          "existingPaperId": null
+        },
+        {
+          "candidate": "candidate-89e096775b2033b9",
+          "title": "LogiCity: advancing neuro-symbolic AI with abstract urban simulation ",
+          "year": 2024,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2510.12061v2#bib.bib36",
+          "existingPaperId": null
+        },
+        {
+          "candidate": "candidate-66e6f236d54e66c8",
+          "title": "From pixels to places: a systematic benchmark for evaluating image geolocalization ability in large language models ",
+          "year": 2025,
+          "arxiv": "2508.01608",
+          "source": "https://arxiv.org/html/2510.12061v2#bib.bib3",
+          "existingPaperId": null
+        },
+        {
+          "candidate": "candidate-70bed453747c4427",
+          "title": "Investigating disaster response for resilient communities through social media data and the susceptible-infected-recovered (sir) model: a case study of 2020 western u.s. wildfire season ",
+          "year": 2024,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2510.12061v2#bib.bib29",
+          "existingPaperId": null
+        },
+        {
+          "candidate": "candidate-c5ea812488b79066",
+          "title": "Assessing wildfiregpt: a comparative analysis of ai models for quantitative wildfire spread prediction ",
+          "year": 2025,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2510.12061v2#bib.bib42",
+          "existingPaperId": null
+        },
+        {
+          "candidate": "candidate-cbee45cc5c1cadee",
+          "title": "WildfireGPT: tailored large language model for wildfire analysis ",
+          "year": 2024,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2510.12061v2#bib.bib40",
+          "existingPaperId": null
+        },
+        {
+          "candidate": "candidate-2818168084290c64",
+          "title": "LLM-enhanced disaster geolocalization using implicit geoinformation from multimodal data: a case study of hurricane harvey ",
+          "year": 2025,
+          "arxiv": null,
+          "source": "https://arxiv.org/html/2510.12061v2#bib.bib38",
+          "existingPaperId": null
+        },
+        {
+          "candidate": "candidate-f8bd005d00c6dfa8",
+          "title": "Rag for geoscience: what we expect, gaps and opportunities ",
+          "year": 2025,
+          "arxiv": "2508.11246",
+          "source": "https://arxiv.org/html/2510.12061v2#bib.bib2",
+          "existingPaperId": null
+        },
+        {
+          "candidate": "candidate-82e6de20bbdb854e",
+          "title": "RoadMind: towards a geospatial ai expert for disaster response ",
+          "year": 2025,
+          "arxiv": "2509.19354",
+          "source": "https://arxiv.org/html/2510.12061v2#bib.bib32",
+          "existingPaperId": null
+        }
+      ],
+      "reviewedSectionEvidence": [
+        {
+          "heading": "2 Related Work",
+          "sha256": "eef48833a8106acda316b1ffb897977748cd3410f2b79fd1e9370d6bf274fd34",
+          "excerptCharacters": 1500
+        },
+        {
+          "heading": "3.2 Data Preparation",
+          "sha256": "bd545fb18a9b5db751cf0965c5cf8e87aa88b65de05e49440ffef27daff9bec0",
+          "excerptCharacters": 1500
+        },
+        {
+          "heading": "3.4 GAL-based LLM Reasoning",
+          "sha256": "5aa61af81b9e2563de80f90b7e3dbaedec86fd66496d78a645b33df332d1b6de",
+          "excerptCharacters": 1500
+        },
+        {
+          "heading": "4 Experiments",
+          "sha256": "903bc7b8d90d5d32fb9a98b7f4508e898d07c58fa43e06c51d547c06c1af446f",
+          "excerptCharacters": 1500
+        },
+        {
+          "heading": "4.2 Benchmark Models",
+          "sha256": "ce5207aa93f009d149ef9e8c0cb2dc2bcf9c44cb9243ea9acf9104f5770898da",
+          "excerptCharacters": 1026
+        }
+      ]
     }
   },
-  "updatedAt": "2026-12-06T23:44:02+00:00"
+  "updatedAt": "2026-12-07T00:02:31+00:00"
 }

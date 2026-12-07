@@ -145,6 +145,7 @@ See [Earth observation embeddings](embeddings.md) for TESSERA, VLM2GeoVec, Geo-E
 - Lightweight, Pre-trained Transformers for Remote Sensing Timeseries. arXiv'2023. [[Paper](https://www.alphaxiv.org/abs/2304.14065)]
 - EarthPT: a time series foundation model for Earth Observation. arXiv'2023. [[Paper](https://www.alphaxiv.org/abs/2309.07207) | [Project](https://github.com/aspiaspace/EarthPT)]
 - Paving the way toward foundation models for irregular and unaligned Satellite Image Time Series. arXiv'2024. [[Paper](https://www.alphaxiv.org/abs/2407.08448)]
+- Efficient Representation Learning of Satellite Image Time Series and Their Fusion for Spatiotemporal Applications. AAAI'2024. [[Paper](https://ojs.aaai.org/index.php/AAAI/article/view/28686) | [Code](https://github.com/DrPoonamGoyal/FuSITSNet-at-AAAI2024)]
 - TiMo: Spatiotemporal Foundation Model for Satellite Image Time Series. arXiv'2025. [[Paper](https://www.alphaxiv.org/abs/2505.08723) | [Project](https://github.com/MiliLab/TiMo)]
 - RobSense: A Robust Multi-modal Foundation Model for Remote Sensing with Static, Temporal, and Incomplete Data Adaptability. CVPR'2025. [[Paper](https://openaccess.thecvf.com/content/CVPR2025/html/Kha_RobSense_A_Robust_Multi-modal_Foundation_Model_for_Remote_Sensing_with_CVPR_2025_paper.html)]
 - TerraFlow: Multimodal, Multitemporal Representation Learning for Earth Observation. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2603.12762)]
