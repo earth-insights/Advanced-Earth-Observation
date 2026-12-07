@@ -91,7 +91,7 @@ def sample_paper(pid="arxiv-2401.00001"):
 
 
 class SafetyAndOrderingTests(unittest.TestCase):
-    def test_affiliations_are_escaped_and_linked_to_paper_source(self):
+    def test_affiliations_are_escaped_without_a_visible_source_link(self):
         paper = sample_paper()
         paper['affiliations'] = ['Research Institute <script id="attack">x</script> & University']
         paper['affiliationSource'] = {'url': 'https://arxiv.org/html/2401.00001'}
@@ -100,7 +100,7 @@ class SafetyAndOrderingTests(unittest.TestCase):
         self.assertNotIn('attack', parsed.ids)
         self.assertIn('affiliation-list', page)
         self.assertIn('&amp; University', page)
-        self.assertIn(('a', 'href', 'https://arxiv.org/html/2401.00001'), parsed.references)
+        self.assertNotIn('affiliation-source', page)
 
     def test_affiliation_extraction_excludes_funders_contacts_and_author_names(self):
         html = '''<h1 class="ltx_title_document">Paper<span class="ltx_note"><span class="ltx_note_content">A. Author is with the Example University (e-mail: a@example.org).</span></span></h1>

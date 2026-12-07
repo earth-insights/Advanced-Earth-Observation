@@ -34,10 +34,10 @@ def abstract_text(value):
     return value
 
 
-def link(url, label, primary=False):
+def link(url, label, primary=False, arrow=True):
     if not public_url(url):
         raise ValueError(f"Invalid public URL for {label}")
-    return f'<a class="detail-link{" primary" if primary else ""}" href="{esc(url)}" target="_blank" rel="noopener noreferrer">{esc(label)} ↗</a>'
+    return f'<a class="detail-link{" primary" if primary else ""}" href="{esc(url)}" target="_blank" rel="noopener noreferrer">{esc(label)}{" ↗" if arrow else ""}</a>'
 
 
 def bibtex(p):
@@ -70,10 +70,10 @@ def shell(title, description, content, base, canonical):
 
 def paper_page(p, topics):
     primary = next((x["url"] for x in p["links"] if x["label"].lower() == "paper"), p["metadataSource"])
-    links = [link(primary, "Read paper", True)]
+    links = [link(primary, "Read paper", True, arrow=False)]
     overview_url = p.get("alphaXivUrl") or p["guide"].get("source", {}).get("languages", {}).get("en", {}).get("url")
     if overview_url:
-        links.append(link(overview_url + "#overview", "alphaXiv"))
+        links.append(link(overview_url + "#overview", "alphaXiv", arrow=False))
     for item in p["links"]:
         if item["url"] != primary and item["url"] != p.get("alphaXivUrl"):
             links.append(link(item["url"], item["label"]))
@@ -92,7 +92,7 @@ def paper_page(p, topics):
     topic_links = " / ".join(f'<a href="../../?topic={esc(t)}#library">{esc(topics[t]["name"])}</a>' for t in p["topics"])
     affiliations = ''
     if p.get('affiliations'):
-        affiliations = f'<div class="paper-affiliations"><p class="affiliation-list">{esc(" · ".join(p["affiliations"]))}</p><a class="affiliation-source" href="{esc(p["affiliationSource"]["url"])}" target="_blank" rel="noopener noreferrer" data-i18n="affiliationSource">Affiliation source ↗</a></div>'
+        affiliations = f'<div class="paper-affiliations"><p class="affiliation-list">{esc(" · ".join(p["affiliations"]))}</p></div>'
     content = f'''<article class="paper-detail standalone"><a class="back-link" href="../../#library" data-i18n="back">← Back to the collection</a>
 <div class="detail-meta"><span class="year-badge">{p["year"]}</span><span>{esc(p["venue"])}</span><span>·</span>{topic_links}</div>
 <h1>{esc(p["title"])}</h1><p class="author-list">{esc(" · ".join(p["authors"]))}</p>{affiliations}<div class="detail-links">{"".join(links)}</div>

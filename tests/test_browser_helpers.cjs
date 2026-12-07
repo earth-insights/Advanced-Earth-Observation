@@ -38,12 +38,13 @@ test('Nested memberships have distinct selectable paths',()=>{
   assert.equal(sectionPath({section:'Datasets & Benchmarks',subsection:'Navigation'}),'Datasets & Benchmarks / Navigation');
   assert.equal(sectionPath({section:'General'}),'General');
 });
-test('Institution display is optional, escaped and sourced',()=>{
+test('Institution display is optional and escaped without a visible source link',()=>{
   assert.equal(affiliationHTML({}), '');
   const paper={affiliations:['University <script>x</script>','Research & Lab'],affiliationSource:{url:'https://arxiv.org/html/2401.00001'}};
   assert.ok(affiliationHTML(paper,true).includes('&lt;script&gt;'));
   assert.ok(!affiliationHTML(paper).includes('<script>'));
-  assert.ok(affiliationHTML(paper).includes('https://arxiv.org/html/2401.00001'));
+  assert.ok(!affiliationHTML(paper).includes('<a '));
+  assert.ok(!affiliationHTML(paper).includes('affiliation-source'));
 });
 
 test('Datasets use the ordinary subtopic selector without a separate sidebar entry',()=>{
