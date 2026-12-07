@@ -167,5 +167,23 @@
     "citationGraphOldRecordsPreserved": true,
     "browserQa": "pending deployed bilingual body and image verification"
   },
-  "identityAndProjectsAudit": "thirty-first-identity-and-project-review.json"
+  "identityAndProjectsAudit": "thirty-first-identity-and-project-review.json",
+  "deploymentRecovery": [
+    {
+      "checkedAt": "2026-12-07T01:50:49.356060+00:00",
+      "run": 47731315523,
+      "sha": "05ae29f8e6f4732f599aac9bd21ef86540104e50",
+      "priorFailure": "GitHub Pages Deploy step: Deployment failed, try again later. All build, configure and upload steps passed.",
+      "action": "Rerun failed deployment job only",
+      "httpStatus": 201
+    },
+    {
+      "checkedAt": "2026-12-07T01:53:36.649572+00:00",
+      "run": 47731315523,
+      "attempt": 2,
+      "outcome": "failed",
+      "cause": "Rerunning the combined build/deploy job created a second github-pages artifact; deploy-pages rejected ambiguous artifact metadata. Original attempt failed transiently after creating the Pages deployment.",
+      "repair": "Name both upload and deployment artifacts by run_id and run_attempt; publish a fresh commit. No artifact deletion or permissions change."
+    }
+  ]
 }
