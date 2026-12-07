@@ -183,12 +183,9 @@
       "url": "https://arxiv.org/html/2302.10364"
     },
     "arxiv-2303.06670": {
-      "status": "needs-frontmatter-review",
-      "url": "https://arxiv.org/html/2303.06670",
-      "pendingReason": "frontmatter-without-affiliations",
-      "reason": "No explicit author institution was found in the reviewed arXiv front matter and PDF pages. Email domains and funding-only acknowledgements were not used as affiliations.",
-      "nextAction": "Verify the official publication or an author-hosted copy of this exact paper; use a publication-specific affiliation statement, not a current author profile.",
-      "checkedAt": "2026-12-07T06:21:57+00:00",
+      "status": "verified-publication-metadata",
+      "url": "https://findanexpert.unimelb.edu.au/scholarlywork/1940478-extending-global-local-view-alignment-for-self-supervised-learning-with-remote-sensing-imagery",
+      "checkedAt": "2026-12-07T07:05:17+00:00",
       "attemptedSources": [
         {
           "url": "https://arxiv.org/pdf/2303.06670",
@@ -204,8 +201,25 @@
           "url": "https://api.crossref.org/works?query.title=Extending+global-local+view+alignment+for+self-supervised+learning+with+remote+sensing+imagery&rows=1",
           "result": "no-affiliations-in-matching-record",
           "checkedAt": "2026-12-07T06:21:57+00:00"
+        },
+        {
+          "url": "https://findanexpert.unimelb.edu.au/scholarlywork/1940478-extending-global-local-view-alignment-for-self-supervised-learning-with-remote-sensing-imagery",
+          "result": "verified-explicit-paper-time-affiliations",
+          "checkedAt": "2026-12-07T07:05:17+00:00",
+          "method": "publication-specific-institutional-author-association",
+          "sha256": "880806acab6987b057d217b7af9eb7c3a9a7bbd92c412082416c9bf8a41c2d7a"
+        },
+        {
+          "url": "https://arxiv.org/src/2303.06670",
+          "result": "commented-author-affiliation-declarations-found-not-used-as-rendered-paper-evidence",
+          "checkedAt": "2026-12-07T07:05:17+00:00",
+          "httpStatus": 200,
+          "responseSha256": "1e6e3b7187c9c3cbfb53f552514677e56a6550444e7df68926951b4b825e004e"
         }
-      ]
+      ],
+      "previousStatus": "needs-frontmatter-review",
+      "method": "publication-specific-institutional-author-association",
+      "verificationNote": "The exact 2024 conference-paper record identifies these two coauthors under University of Melbourne Researchers. This is an institutional publication association, not an assertion that the PDF prints an affiliation or an exhaustive author-to-institution map."
     },
     "arxiv-2303.06682": {
       "status": "verified-paper-frontmatter",
@@ -1221,12 +1235,9 @@
       "url": "https://arxiv.org/html/2410.16602"
     },
     "arxiv-2410.18792": {
-      "status": "needs-frontmatter-review",
-      "url": "https://arxiv.org/html/2410.18792",
-      "pendingReason": "frontmatter-without-affiliations",
-      "reason": "No explicit author institution was found in the reviewed arXiv front matter and PDF pages. Email domains and funding-only acknowledgements were not used as affiliations.",
-      "nextAction": "Verify the official publication or an author-hosted copy of this exact paper; use a publication-specific affiliation statement, not a current author profile.",
-      "checkedAt": "2026-12-07T06:21:57+00:00",
+      "status": "verified-paper-frontmatter",
+      "url": "https://ecmlpkdd-storage.s3.eu-central-1.amazonaws.com/preprints/2025/ads/preprint_ecml_pkdd_2025_ads_968.pdf",
+      "checkedAt": "2026-12-07T07:05:17+00:00",
       "attemptedSources": [
         {
           "url": "https://arxiv.org/pdf/2410.18792",
@@ -1237,8 +1248,25 @@
           "url": "https://arxiv.org/pdf/2410.18792",
           "result": "no-affiliation-in-reviewed-pages",
           "checkedAt": "2026-12-07T06:21:57+00:00"
+        },
+        {
+          "url": "https://ecmlpkdd-storage.s3.eu-central-1.amazonaws.com/preprints/2025/ads/preprint_ecml_pkdd_2025_ads_968.pdf",
+          "result": "verified-explicit-paper-time-affiliations",
+          "checkedAt": "2026-12-07T07:05:17+00:00",
+          "method": "reviewed-accepted-version-author-affiliations",
+          "sha256": "c961f5af6ad238814084e7467d2ded1f0f7a8d042294efc8ea5589de20ea617a"
+        },
+        {
+          "url": "https://link.springer.com/chapter/10.1007/978-3-662-72243-5_13",
+          "result": "publisher-author-affiliations-and-shared-official-project-confirm-renamed-conference-version",
+          "checkedAt": "2026-12-07T07:05:17+00:00",
+          "httpStatus": 200,
+          "responseSha256": "b726c890f9ae6b5438e6e55937749b46613b572f1da730650fd52cc88f646c6e"
         }
-      ]
+      ],
+      "previousStatus": "needs-frontmatter-review",
+      "method": "reviewed-accepted-version-author-affiliations",
+      "verificationNote": "The accepted version has a revised title and reordered last two authors. The publisher identifies the same four authors, GeoAgent method and benchmark, and links to the exact Yusin2Chen/GeoAgent repository. Units are from the conference version, not inferred from arXiv email addresses."
     },
     "arxiv-2410.19965": {
       "status": "verified-paper-frontmatter",
@@ -2860,12 +2888,9 @@
       "url": "https://arxiv.org/html/2605.13391"
     },
     "arxiv-2605.13581": {
-      "status": "needs-frontmatter-review",
-      "url": "https://arxiv.org/html/2605.13581",
-      "pendingReason": "frontmatter-without-affiliations",
-      "reason": "No explicit author institution was found in the reviewed arXiv front matter and PDF pages. Email domains and funding-only acknowledgements were not used as affiliations.",
-      "nextAction": "Verify the official publication or an author-hosted copy of this exact paper; use a publication-specific affiliation statement, not a current author profile.",
-      "checkedAt": "2026-12-07T06:21:57+00:00",
+      "status": "verified-paper-frontmatter",
+      "url": "https://arxiv.org/pdf/2605.13581v1",
+      "checkedAt": "2026-12-07T07:05:17+00:00",
       "attemptedSources": [
         {
           "url": "https://arxiv.org/pdf/2605.13581",
@@ -2881,8 +2906,18 @@
           "url": "https://api.crossref.org/works?query.title=HIR-ALIGN%3A+Enhancing+Hyperspectral+Image+Restoration+via+Diffusion-Based+Data+Generation&rows=1",
           "result": "different-paper-rejected: HIR-Diff: Unsupervised Hyperspectral Image Restoration Via Improved Diffusion Models",
           "checkedAt": "2026-12-07T06:21:57+00:00"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2605.13581v1",
+          "result": "verified-explicit-paper-time-affiliations",
+          "checkedAt": "2026-12-07T07:05:17+00:00",
+          "method": "reviewed-first-page-author-affiliation-footnotes",
+          "sha256": "d4d39c8f3a05632ecbef5152f08738093fc7cf05f84d38e32928ba3bbd2224cd"
         }
-      ]
+      ],
+      "previousStatus": "needs-frontmatter-review",
+      "method": "reviewed-first-page-author-affiliation-footnotes",
+      "verificationNote": "The first version explicitly names these author affiliations; the later version omits them. These are v1 paper-time affiliations."
     },
     "arxiv-2605.14341": {
       "status": "verified-paper-frontmatter",
@@ -3140,12 +3175,9 @@
       "url": "https://arxiv.org/html/2609.01289"
     },
     "arxiv-2609.02187": {
-      "status": "needs-frontmatter-review",
-      "url": "https://arxiv.org/html/2609.02187",
-      "pendingReason": "frontmatter-without-affiliations",
-      "reason": "No explicit author institution was found in the reviewed arXiv front matter and PDF pages. Email domains and funding-only acknowledgements were not used as affiliations.",
-      "nextAction": "Verify the official publication or an author-hosted copy of this exact paper; use a publication-specific affiliation statement, not a current author profile.",
-      "checkedAt": "2026-12-07T06:21:57+00:00",
+      "status": "verified-paper-frontmatter",
+      "url": "https://arxiv.org/pdf/2609.02187v1",
+      "checkedAt": "2026-12-07T07:05:17+00:00",
       "attemptedSources": [
         {
           "url": "https://arxiv.org/pdf/2609.02187",
@@ -3156,8 +3188,18 @@
           "url": "https://arxiv.org/pdf/2609.02187",
           "result": "no-affiliation-in-reviewed-pages",
           "checkedAt": "2026-12-07T06:21:57+00:00"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2609.02187v1",
+          "result": "verified-explicit-paper-time-affiliations",
+          "checkedAt": "2026-12-07T07:05:17+00:00",
+          "method": "reviewed-first-page-author-affiliations",
+          "sha256": "f04e42f77c642e02629062acaf5248b730966bb7aea64f7fd20d896fcdc0066a"
         }
-      ]
+      ],
+      "previousStatus": "needs-frontmatter-review",
+      "method": "reviewed-first-page-author-affiliations",
+      "verificationNote": "Affiliations are explicit in the eight-author v1 byline. The ten-author v2 omits affiliations; no institutions are inferred for the two authors added in v2."
     },
     "arxiv-2609.03391": {
       "status": "verified-paper-frontmatter",
@@ -3477,12 +3519,12 @@
       "url": "https://arxiv.org/html/2612.03735"
     },
     "arxiv-2612.06315": {
-      "status": "needs-frontmatter-review",
+      "status": "needs-explicit-author-affiliation-source",
       "url": "https://arxiv.org/html/2612.06315",
-      "pendingReason": "frontmatter-without-affiliations",
-      "reason": "No explicit author institution was found in the reviewed arXiv front matter and PDF pages. Email domains and funding-only acknowledgements were not used as affiliations.",
-      "nextAction": "Verify the official publication or an author-hosted copy of this exact paper; use a publication-specific affiliation statement, not a current author profile.",
-      "checkedAt": "2026-12-07T06:21:57+00:00",
+      "pendingReason": "public-paper-and-project-omit-author-affiliations",
+      "reason": "The arXiv PDF/author-submitted source and official project/README do not explicitly associate the 18 authors with institutions. The paper only acknowledges VisionXLab at Shanghai Jiao Tong University and Shanghai Innovation Institute for data and computing resources; resource support does not establish author affiliations. This is not an unresolved HTTP failure.",
+      "nextAction": "On the next maintenance pass, check arXiv for a revised version and the official project/README for an explicit author-affiliation byline. Fill only from a paper-specific attribution. Do not infer affiliations from current profiles, email domains, GitHub organizations or resource acknowledgements.",
+      "checkedAt": "2026-12-07T07:05:17+00:00",
       "attemptedSources": [
         {
           "url": "https://arxiv.org/pdf/2612.06315",
@@ -3493,11 +3535,32 @@
           "url": "https://arxiv.org/pdf/2612.06315",
           "result": "no-author-affiliation-in-reviewed-pages; funding-only mentions excluded",
           "checkedAt": "2026-12-07T06:21:57+00:00"
+        },
+        {
+          "url": "https://arxiv.org/src/2612.06315",
+          "result": "author-submitted-source-has-no-explicit-author-institution-mapping-resource-support-only",
+          "checkedAt": "2026-12-07T07:05:17+00:00",
+          "httpStatus": 200,
+          "responseSha256": "c902a1fa641f4b481173537fde23785e562d3785ac51b3f23c6056181fe43af3"
+        },
+        {
+          "url": "https://api.github.com/repos/VisionXLab/ControlEarth/readme",
+          "result": "official-readme-has-author-list-and-profile-links-but-no-affiliation-declarations",
+          "checkedAt": "2026-12-07T07:05:17+00:00",
+          "httpStatus": 200,
+          "responseSha256": "493e0209cf77e445fc5aef7e33f9735e045c3cbcb32a481fa42d6c02ac8e8910"
+        },
+        {
+          "url": "https://arxiv.org/abs/2612.06315",
+          "result": "only-arxiv-v1-available-no-revised-affiliation-version-as-checked",
+          "checkedAt": "2026-12-07T07:05:17+00:00",
+          "httpStatus": 200,
+          "responseSha256": "2d29e0b7c8b218b6f497af1b7b1b2c3d625d959b6069175328d4a0353317af32"
         }
       ]
     },
     "doi-3db37dad425991": {
-      "status": "needs-publisher-review",
+      "status": "verified-publication-metadata",
       "attemptedSources": [
         {
           "url": "https://github.com/CAESAR-Radi/SARCLIP",
@@ -3518,20 +3581,25 @@
           "url": "https://api.github.com/repos/CAESAR-Radi/SARCLIP/contents",
           "result": "200",
           "checkedAt": "2026-12-07T06:21:57+00:00"
+        },
+        {
+          "url": "https://research.cuhk.edu.hk/en/publications/sarclip-a-multimodal-foundation-framework-for-sar-imagery-via-con/",
+          "result": "verified-explicit-paper-time-affiliations",
+          "checkedAt": "2026-12-07T07:05:17+00:00",
+          "method": "publication-specific-institutional-research-output-affiliations",
+          "sha256": "d4aaac081a6e0111114b8e4049d9b98ee1de1f1367c1c044736da3e97cf3d45d"
         }
       ],
-      "checkedAt": "2026-12-07T06:21:57+00:00",
+      "checkedAt": "2026-12-07T07:05:17+00:00",
       "attempts": 2,
-      "pendingReason": "publisher-metadata-without-affiliations",
-      "reason": "Available publisher/Crossref responses did not include author affiliations; some article pages returned HTTP 403 or only core bibliographic metadata.",
-      "nextAction": "Locate the author-hosted accepted paper or inspect the publisher author-affiliation panel; verify paper identity and retain the exact paper source."
+      "previousStatus": "needs-publisher-review",
+      "url": "https://research.cuhk.edu.hk/en/publications/sarclip-a-multimodal-foundation-framework-for-sar-imagery-via-con/",
+      "method": "publication-specific-institutional-research-output-affiliations",
+      "verificationNote": "Internal research unit and external organizations listed on the exact publication record; CAS expanded to Chinese Academy of Sciences."
     },
     "doi-d148988936f831": {
-      "status": "needs-publisher-review",
-      "pendingReason": "publisher-metadata-without-affiliations",
-      "reason": "Available publisher/Crossref responses did not include author affiliations; some article pages returned HTTP 403 or only core bibliographic metadata.",
-      "nextAction": "Locate the author-hosted accepted paper or inspect the publisher author-affiliation panel; verify paper identity and retain the exact paper source.",
-      "checkedAt": "2026-12-07T06:21:57+00:00",
+      "status": "verified-paper-frontmatter",
+      "checkedAt": "2026-12-07T07:05:17+00:00",
       "attemptedSources": [
         {
           "url": "https://linkinghub.elsevier.com/retrieve/pii/S0034425725002767",
@@ -3552,8 +3620,18 @@
           "url": "https://api.elsevier.com/content/article/PII:S0034425725002767?httpAccept=text/xml",
           "result": "200",
           "checkedAt": "2026-12-07T06:21:57+00:00"
+        },
+        {
+          "url": "https://ira.lib.polyu.edu.hk/bitstream/10397/121376/1/1-s2.0-S0034425725002767-main.pdf",
+          "result": "verified-explicit-paper-time-affiliations",
+          "checkedAt": "2026-12-07T07:05:17+00:00",
+          "method": "reviewed-first-page-author-affiliations",
+          "sha256": "730a48bd6738b310ccbff6cfe5c761b43851502ce35de45c5bb6c21afb390d09"
         }
-      ]
+      ],
+      "previousStatus": "needs-publisher-review",
+      "url": "https://ira.lib.polyu.edu.hk/bitstream/10397/121376/1/1-s2.0-S0034425725002767-main.pdf",
+      "method": "reviewed-first-page-author-affiliations"
     },
     "paper-038b4a958ac741": {
       "status": "verified-paper-frontmatter",
@@ -3577,11 +3655,8 @@
       "method": "manual-paper-first-page-title-author-and-affiliation-review"
     },
     "paper-0708c4d175a22b": {
-      "status": "needs-publisher-review",
-      "pendingReason": "publisher-route-http-error",
-      "reason": "The official AAAI article route returned HTTP 520 in this pass. Where a recorded direct PDF URL was available, it also returned HTTP 520.",
-      "nextAction": "Retry the official AAAI article and recorded PDF URLs in a later maintenance pass; inspect the author-affiliation block once the publisher route responds.",
-      "checkedAt": "2026-12-07T06:21:57+00:00",
+      "status": "verified-paper-frontmatter",
+      "checkedAt": "2026-12-07T07:05:17+00:00",
       "attemptedSources": [
         {
           "url": "https://ojs.aaai.org/index.php/AAAI/article/view/35028",
@@ -3592,8 +3667,18 @@
           "url": "https://api.crossref.org/works/10.1609/aaai.v39i27.35028",
           "result": "author-affiliation-metadata-empty",
           "checkedAt": "2026-12-07T06:21:57+00:00"
+        },
+        {
+          "url": "https://Hutchinson-Lab.github.io/files/Hopkins_AAAI_2025.pdf",
+          "result": "verified-explicit-paper-time-affiliations",
+          "checkedAt": "2026-12-07T07:05:17+00:00",
+          "method": "reviewed-first-page-author-affiliations",
+          "sha256": "26075d3ed2ceb9246456fa25ff304f974f3cfd60dbbb7ef994575ef82dea89e5"
         }
-      ]
+      ],
+      "previousStatus": "needs-publisher-review",
+      "url": "https://Hutchinson-Lab.github.io/files/Hopkins_AAAI_2025.pdf",
+      "method": "reviewed-first-page-author-affiliations"
     },
     "paper-07109a8be862d8": {
       "status": "verified-paper-frontmatter",
@@ -3666,11 +3751,8 @@
       "method": "reviewed-citation-author-institution-metadata"
     },
     "paper-222fb4675b57b4": {
-      "status": "needs-publisher-review",
-      "pendingReason": "publisher-route-http-error",
-      "reason": "The official AAAI article route returned HTTP 520 in this pass. Where a recorded direct PDF URL was available, it also returned HTTP 520.",
-      "nextAction": "Retry the official AAAI article and recorded PDF URLs in a later maintenance pass; inspect the author-affiliation block once the publisher route responds.",
-      "checkedAt": "2026-12-07T06:21:57+00:00",
+      "status": "verified-publication-metadata",
+      "checkedAt": "2026-12-07T07:05:17+00:00",
       "attemptedSources": [
         {
           "url": "https://ojs.aaai.org/index.php/AAAI/article/view/26675",
@@ -3681,15 +3763,23 @@
           "url": "https://ojs.aaai.org/index.php/AAAI/article/download/26675/26447",
           "result": "520 Server Error: <none> for url: https://ojs.aaai.org/index.php/AAAI/article/download/26675/26447",
           "checkedAt": "2026-12-07T06:21:57+00:00"
+        },
+        {
+          "url": "https://r.jina.ai/https://ojs.aaai.org/index.php/AAAI/article/view/26675",
+          "result": "verified-explicit-paper-time-affiliations",
+          "checkedAt": "2026-12-07T07:05:17+00:00",
+          "method": "publication-specific-publisher-author-affiliation-metadata",
+          "sha256": "6ccc6c4d7f584969eddc3f749eb4412237850c4e26fac3a4e43d066c6dda51ac"
         }
-      ]
+      ],
+      "previousStatus": "needs-publisher-review",
+      "url": "https://ojs.aaai.org/index.php/AAAI/article/view/26675",
+      "method": "publication-specific-publisher-author-affiliation-metadata",
+      "verificationNote": "The official article author list was retrieved through the recorded public text-rendering URL after direct publisher requests failed; this hash is the rendered response, not a PDF."
     },
     "paper-248010cb27a7e2": {
-      "status": "needs-publisher-review",
-      "pendingReason": "publisher-route-http-error",
-      "reason": "The official AAAI article route returned HTTP 520 in this pass. Where a recorded direct PDF URL was available, it also returned HTTP 520.",
-      "nextAction": "Retry the official AAAI article and recorded PDF URLs in a later maintenance pass; inspect the author-affiliation block once the publisher route responds.",
-      "checkedAt": "2026-12-07T06:21:57+00:00",
+      "status": "verified-publication-metadata",
+      "checkedAt": "2026-12-07T07:05:17+00:00",
       "attemptedSources": [
         {
           "url": "https://ojs.aaai.org/index.php/AAAI/article/view/38153",
@@ -3700,8 +3790,19 @@
           "url": "https://ojs.aaai.org/index.php/AAAI/article/download/38153/42115",
           "result": "520 Server Error: <none> for url: https://ojs.aaai.org/index.php/AAAI/article/download/38153/42115",
           "checkedAt": "2026-12-07T06:21:57+00:00"
+        },
+        {
+          "url": "https://r.jina.ai/https://ojs.aaai.org/index.php/AAAI/article/view/38153",
+          "result": "verified-explicit-paper-time-affiliations",
+          "checkedAt": "2026-12-07T07:05:17+00:00",
+          "method": "publication-specific-publisher-author-affiliation-metadata",
+          "sha256": "549276a30f4d5f0aa77e5d6b3d9dee7efd8678c98d329e119df6e748a6b34704"
         }
-      ]
+      ],
+      "previousStatus": "needs-publisher-review",
+      "url": "https://ojs.aaai.org/index.php/AAAI/article/view/38153",
+      "method": "publication-specific-publisher-author-affiliation-metadata",
+      "verificationNote": "The official article author list was retrieved through the recorded public text-rendering URL after direct publisher requests failed; this hash is the rendered response, not a PDF."
     },
     "paper-25e81caf8c84b1": {
       "status": "verified-paper-frontmatter",
@@ -3843,11 +3944,8 @@
       "method": "manual-paper-first-page-title-author-and-affiliation-review"
     },
     "paper-57eff68c5205c3": {
-      "status": "needs-publisher-review",
-      "pendingReason": "publisher-route-http-error",
-      "reason": "The official AAAI article route returned HTTP 520 in this pass. Where a recorded direct PDF URL was available, it also returned HTTP 520.",
-      "nextAction": "Retry the official AAAI article and recorded PDF URLs in a later maintenance pass; inspect the author-affiliation block once the publisher route responds.",
-      "checkedAt": "2026-12-07T06:21:57+00:00",
+      "status": "verified-publication-metadata",
+      "checkedAt": "2026-12-07T07:05:17+00:00",
       "attemptedSources": [
         {
           "url": "https://ojs.aaai.org/index.php/AAAI/article/view/26704",
@@ -3858,8 +3956,19 @@
           "url": "https://ojs.aaai.org/index.php/AAAI/article/download/26704/26476",
           "result": "520 Server Error: <none> for url: https://ojs.aaai.org/index.php/AAAI/article/download/26704/26476",
           "checkedAt": "2026-12-07T06:21:57+00:00"
+        },
+        {
+          "url": "https://r.jina.ai/https://ojs.aaai.org/index.php/AAAI/article/view/26704",
+          "result": "verified-explicit-paper-time-affiliations",
+          "checkedAt": "2026-12-07T07:05:17+00:00",
+          "method": "publication-specific-publisher-author-affiliation-metadata",
+          "sha256": "38d1270afdb74c18591352a82263634c924a0af982150ad5e2e0ac5d99b49771"
         }
-      ]
+      ],
+      "previousStatus": "needs-publisher-review",
+      "url": "https://ojs.aaai.org/index.php/AAAI/article/view/26704",
+      "method": "publication-specific-publisher-author-affiliation-metadata",
+      "verificationNote": "The official article author list was retrieved through the recorded public text-rendering URL after direct publisher requests failed; this hash is the rendered response, not a PDF."
     },
     "paper-5850d6d0d98085": {
       "status": "verified-paper-frontmatter",
@@ -3942,11 +4051,8 @@
       "method": "manual-paper-first-page-title-author-and-affiliation-review"
     },
     "paper-82e00814e55e73": {
-      "status": "needs-publisher-review",
-      "pendingReason": "publisher-route-http-error",
-      "reason": "The official AAAI article route returned HTTP 520 in this pass. Where a recorded direct PDF URL was available, it also returned HTTP 520.",
-      "nextAction": "Retry the official AAAI article and recorded PDF URLs in a later maintenance pass; inspect the author-affiliation block once the publisher route responds.",
-      "checkedAt": "2026-12-07T06:21:57+00:00",
+      "status": "verified-publication-metadata",
+      "checkedAt": "2026-12-07T07:05:17+00:00",
       "attemptedSources": [
         {
           "url": "https://ojs.aaai.org/index.php/AAAI/article/view/28686",
@@ -3957,8 +4063,19 @@
           "url": "https://ojs.aaai.org/index.php/AAAI/article/download/28686/29330",
           "result": "520 Server Error: <none> for url: https://ojs.aaai.org/index.php/AAAI/article/download/28686/29330",
           "checkedAt": "2026-12-07T06:21:57+00:00"
+        },
+        {
+          "url": "https://r.jina.ai/https://ojs.aaai.org/index.php/AAAI/article/view/28686",
+          "result": "verified-explicit-paper-time-affiliations",
+          "checkedAt": "2026-12-07T07:05:17+00:00",
+          "method": "publication-specific-publisher-author-affiliation-metadata",
+          "sha256": "50fe97758d6295dca287bf067107f132fbdfbdd0d1e622283056fde94618726c"
         }
-      ]
+      ],
+      "previousStatus": "needs-publisher-review",
+      "url": "https://ojs.aaai.org/index.php/AAAI/article/view/28686",
+      "method": "publication-specific-publisher-author-affiliation-metadata",
+      "verificationNote": "The official article author list was retrieved through the recorded public text-rendering URL after direct publisher requests failed; this hash is the rendered response, not a PDF."
     },
     "paper-830ba501be3da9": {
       "status": "verified-paper-frontmatter",
@@ -4026,11 +4143,8 @@
       "method": "manual-paper-first-page-title-author-and-affiliation-review"
     },
     "paper-a90ef273f1d59f": {
-      "status": "needs-publisher-review",
-      "pendingReason": "publisher-metadata-without-affiliations",
-      "reason": "Available publisher/Crossref responses did not include author affiliations; some article pages returned HTTP 403 or only core bibliographic metadata.",
-      "nextAction": "Locate the author-hosted accepted paper or inspect the publisher author-affiliation panel; verify paper identity and retain the exact paper source.",
-      "checkedAt": "2026-12-07T06:21:57+00:00",
+      "status": "verified-publication-metadata",
+      "checkedAt": "2026-12-07T07:05:17+00:00",
       "attemptedSources": [
         {
           "url": "https://www.sciencedirect.com/science/article/pii/S1569843226000415",
@@ -4049,10 +4163,22 @@
         },
         {
           "url": "https://api.crossref.org/works?query.title=DreamCD%3A+A+change-label-free+framework+for+change+detection+via+a+weakly+conditional+semantic+diffusion+model+in+optical+VHR+imagery&rows=1",
-          "result": "different-paper-rejected: DreamCD: A change-label-free framework for change detection via a weakly conditional semantic diffusion model in optical VHR imagery",
-          "checkedAt": "2026-12-07T06:21:57+00:00"
+          "result": "title-matched-but-author-affiliation-metadata-empty",
+          "checkedAt": "2026-12-07T06:21:57+00:00",
+          "previousResult": "different-paper-rejected: DreamCD: A change-label-free framework for change detection via a weakly conditional semantic diffusion model in optical VHR imagery",
+          "correctionNote": "The recorded title was the same paper, not a different work. DOAJ later supplied the exact-title, DOI and author-matched affiliations."
+        },
+        {
+          "url": "https://doaj.org/api/articles/681f9926bc514bf08e195e54ae676e49",
+          "result": "verified-explicit-paper-time-affiliations",
+          "checkedAt": "2026-12-07T07:05:17+00:00",
+          "method": "publication-specific-author-affiliation-metadata",
+          "sha256": "f7406680830bf06e45a1315dfcc1e5ef8852fb8b4cbd3eb5c5081d841b7deca8"
         }
-      ]
+      ],
+      "previousStatus": "needs-publisher-review",
+      "url": "https://doaj.org/article/681f9926bc514bf08e195e54ae676e49",
+      "method": "publication-specific-author-affiliation-metadata"
     },
     "paper-a910fd72280e99": {
       "status": "verified-paper-frontmatter",
@@ -4094,11 +4220,8 @@
       "method": "reviewed-publication-specific-author-affiliation-metadata"
     },
     "paper-bee1a0ce7ff419": {
-      "status": "needs-publisher-review",
-      "pendingReason": "publisher-route-http-error",
-      "reason": "The official AAAI article route returned HTTP 520 in this pass. Where a recorded direct PDF URL was available, it also returned HTTP 520.",
-      "nextAction": "Retry the official AAAI article and recorded PDF URLs in a later maintenance pass; inspect the author-affiliation block once the publisher route responds.",
-      "checkedAt": "2026-12-07T06:21:57+00:00",
+      "status": "verified-publication-metadata",
+      "checkedAt": "2026-12-07T07:05:17+00:00",
       "attemptedSources": [
         {
           "url": "https://ojs.aaai.org/index.php/AAAI/article/view/29391",
@@ -4109,8 +4232,19 @@
           "url": "https://ojs.aaai.org/index.php/AAAI/article/download/29391/30627",
           "result": "520 Server Error: <none> for url: https://ojs.aaai.org/index.php/AAAI/article/download/29391/30627",
           "checkedAt": "2026-12-07T06:21:57+00:00"
+        },
+        {
+          "url": "https://r.jina.ai/https://ojs.aaai.org/index.php/AAAI/article/view/29391",
+          "result": "verified-explicit-paper-time-affiliations",
+          "checkedAt": "2026-12-07T07:05:17+00:00",
+          "method": "publication-specific-publisher-author-affiliation-metadata",
+          "sha256": "28a0f2e713aaa8ea4fdc849a53f3668877bf9ed5c0484c570b46b174dcf7743c"
         }
-      ]
+      ],
+      "previousStatus": "needs-publisher-review",
+      "url": "https://ojs.aaai.org/index.php/AAAI/article/view/29391",
+      "method": "publication-specific-publisher-author-affiliation-metadata",
+      "verificationNote": "The official article author list was retrieved through the recorded public text-rendering URL after direct publisher requests failed; this hash is the rendered response, not a PDF."
     },
     "paper-c362930e8a76fe": {
       "status": "verified-paper-frontmatter",
@@ -4141,7 +4275,7 @@
       "method": "reviewed-citation-author-institution-metadata"
     },
     "paper-d4013d3daa9890": {
-      "status": "needs-publisher-review",
+      "status": "verified-publication-metadata",
       "attemptedSources": [
         {
           "url": "http://gpcv.whu.edu.cn/data",
@@ -4162,13 +4296,35 @@
           "url": "https://gpcv.whu.edu.cn/data/",
           "result": "403",
           "checkedAt": "2026-12-07T06:21:57+00:00"
+        },
+        {
+          "url": "https://api.openalex.org/works?filter=doi:https://doi.org/10.1609/aaai.v37i12.26704|https://doi.org/10.1609/aaai.v37i12.26675|https://doi.org/10.1609/aaai.v38i8.28686|https://doi.org/10.1609/aaai.v38i13.29391|https://doi.org/10.1609/aaai.v37i3.25473|https://doi.org/10.1016/j.isprsjprs.2025.04.023|https://doi.org/10.1016/j.jag.2026.105125&select=id,title,authorships,locations",
+          "result": "verified-explicit-paper-time-affiliations",
+          "checkedAt": "2026-12-07T07:05:17+00:00",
+          "method": "reviewed-publication-specific-raw-affiliation-strings",
+          "sha256": "e9819a633dadc77ec7f8ddf9be6782e419bb13cd0496b43f3127f0d27386d8ae"
+        },
+        {
+          "url": "https://r.jina.ai/https://gpcv.whu.edu.cn/data/WHU_Generative_Change_Detection_Dataset.html",
+          "result": "official-dataset-description-has-no-author-affiliation-block-or-paper-download",
+          "checkedAt": "2026-12-07T07:05:17+00:00",
+          "httpStatus": 200,
+          "responseSha256": "999fb3ef2b4e27869e2ba8a15840a8a2e07d70efeb6c730d5d46458a1956564e"
+        },
+        {
+          "url": "https://api.elsevier.com/content/article/pii/S0924271625001595?httpAccept=text/xml",
+          "result": "exact-doi-title-matched-core-metadata-only-no-author-affiliations",
+          "checkedAt": "2026-12-07T07:05:17+00:00",
+          "httpStatus": 200,
+          "responseSha256": "0be3981cdeab4b3636625cde8888da512c2e68aea7099a9821e9cae706657938"
         }
       ],
-      "checkedAt": "2026-12-07T06:21:57+00:00",
+      "checkedAt": "2026-12-07T07:05:17+00:00",
       "attempts": 2,
-      "pendingReason": "publisher-metadata-without-affiliations",
-      "reason": "Available publisher/Crossref responses did not include author affiliations; some article pages returned HTTP 403 or only core bibliographic metadata.",
-      "nextAction": "Locate the author-hosted accepted paper or inspect the publisher author-affiliation panel; verify paper identity and retain the exact paper source."
+      "previousStatus": "needs-publisher-review",
+      "url": "https://api.openalex.org/works?filter=doi:https://doi.org/10.1609/aaai.v37i12.26704|https://doi.org/10.1609/aaai.v37i12.26675|https://doi.org/10.1609/aaai.v38i8.28686|https://doi.org/10.1609/aaai.v38i13.29391|https://doi.org/10.1609/aaai.v37i3.25473|https://doi.org/10.1016/j.isprsjprs.2025.04.023|https://doi.org/10.1016/j.jag.2026.105125&select=id,title,authorships,locations",
+      "method": "reviewed-publication-specific-raw-affiliation-strings",
+      "verificationNote": "Each of the four authors has this explicit raw affiliation string on the DOI-matched publication record. Used raw_affiliation_strings, not disambiguated author profiles or current institutions. Publisher core metadata and the official dataset page omit affiliations; the PDF was not obtained. Street, postal code and country removed for display."
     },
     "paper-d5ee450884226d": {
       "status": "verified-paper-frontmatter",
@@ -4206,11 +4362,8 @@
       "method": "manual-paper-first-page-title-author-and-affiliation-review"
     },
     "paper-ebf9fa516eb13a": {
-      "status": "needs-publisher-review",
-      "pendingReason": "publisher-route-http-error",
-      "reason": "The official AAAI article route returned HTTP 520 in this pass. Where a recorded direct PDF URL was available, it also returned HTTP 520.",
-      "nextAction": "Retry the official AAAI article and recorded PDF URLs in a later maintenance pass; inspect the author-affiliation block once the publisher route responds.",
-      "checkedAt": "2026-12-07T06:21:57+00:00",
+      "status": "verified-publication-metadata",
+      "checkedAt": "2026-12-07T07:05:17+00:00",
       "attemptedSources": [
         {
           "url": "https://ojs.aaai.org/index.php/AAAI/article/view/25473",
@@ -4221,8 +4374,19 @@
           "url": "https://ojs.aaai.org/index.php/AAAI/article/download/25473/25245",
           "result": "520 Server Error: <none> for url: https://ojs.aaai.org/index.php/AAAI/article/download/25473/25245",
           "checkedAt": "2026-12-07T06:21:57+00:00"
+        },
+        {
+          "url": "https://r.jina.ai/https://ojs.aaai.org/index.php/AAAI/article/view/25473",
+          "result": "verified-explicit-paper-time-affiliations",
+          "checkedAt": "2026-12-07T07:05:17+00:00",
+          "method": "publication-specific-publisher-author-affiliation-metadata",
+          "sha256": "afb5ad282d60be289e3786ce6d0983dd3c961070b563c5842c73c2466a7c19fa"
         }
-      ]
+      ],
+      "previousStatus": "needs-publisher-review",
+      "url": "https://ojs.aaai.org/index.php/AAAI/article/view/25473",
+      "method": "publication-specific-publisher-author-affiliation-metadata",
+      "verificationNote": "The official article author list was retrieved through the recorded public text-rendering URL after direct publisher requests failed; this hash is the rendered response, not a PDF."
     },
     "paper-f1da4f8478cacd": {
       "status": "verified-paper-frontmatter",
@@ -4256,8 +4420,8 @@
   },
   "updatedAt": "2026-12-07",
   "total": 848,
-  "verified": 832,
-  "pending": 16,
+  "verified": 847,
+  "pending": 1,
   "notes": "Paper-time affiliations only; no PDFs or paper bodies retained. Unresolved records are omitted from public affiliation display.",
-  "checkedAt": "2026-12-07T06:21:57+00:00"
+  "checkedAt": "2026-12-07T07:05:17+00:00"
 }

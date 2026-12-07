@@ -75,6 +75,15 @@ the pages needed, retain provenance rather than the PDF, and delete any
 temporary download after checking it. Do not infer institutions from email
 domains, funder acknowledgements, or the authors' current profiles. A failed
 HTML route is not evidence that the PDF or publisher version is unavailable.
+Alternative sources include author-hosted accepted papers, institutional
+repositories, exact-publication institutional records, publisher-supplied DOAJ
+metadata and earlier arXiv versions. Record the actual version and any author-list
+changes. If a public text renderer is used, retain its retrieval URL and mark its
+hash as a response hash. Publication-specific raw affiliation strings from a
+secondary bibliographic source must be labeled as such; do not substitute its
+disambiguated author-profile institutions. Distinguish an institutional
+publication association from an exhaustive author-affiliation map. Acknowledged
+resource providers and commented template institutions are not affiliations.
 The December recovery and remaining source-specific tasks are documented in
 [`research/2026-12-affiliation-recovery.md`](../research/2026-12-affiliation-recovery.md).
 
