@@ -29408,6 +29408,110 @@
       ],
       "verifiedAt": "2026-12-07",
       "pages": "1451-1459"
+    },
+    "arxiv-2505.14481": {
+      "title": "PlanGPT-VL: Enhancing Urban Planning with Domain-Specific Vision-Language Models",
+      "arxiv": "2505.14481",
+      "arxivVersion": 2,
+      "year": 2025,
+      "venue": "EMNLP Industry",
+      "conferenceName": "EMNLP",
+      "authors": [
+        "He Zhu",
+        "Junyou Su",
+        "Minxin Chen",
+        "Wen Wang",
+        "Yijie Deng",
+        "Guanhua Chen",
+        "Wenjia Zhang"
+      ],
+      "published": "2025-05-20T15:14:47Z",
+      "publicationDate": "2025-11",
+      "doi": "10.18653/v1/2025.emnlp-industry.169",
+      "abstract": "In the field of urban planning, existing Vision-Language Models (VLMs) frequently fail to effectively analyze and evaluate planning maps, despite the critical importance of these visual elements for urban planners and related educational contexts. Planning maps, which visualize land use, infrastructure layouts, and functional zoning, require specialized understanding of spatial configurations, regulatory requirements, and multi-scale analysis. To address this challenge, we introduce PlanGPT-VL, the first domain-specific Vision-Language Model tailored specifically for urban planning maps. PlanGPT-VL employs three innovative approaches: (1) PlanAnno-V framework for high-quality VQA data synthesis, (2) Critical Point Thinking to reduce hallucinations through structured verification, and (3) comprehensive training methodology combining Supervised Fine-Tuning with frozen vision encoder parameters. Through systematic evaluation on our proposed PlanBench-V benchmark, we demonstrate that PlanGPT-VL significantly outperforms general-purpose state-of-the-art VLMs in specialized planning map interpretation tasks, offering urban planning professionals a reliable tool for map analysis, assessment, and educational applications while maintaining high factual accuracy. Our lightweight 7B parameter model achieves comparable performance to models exceeding 72B parameters, demonstrating efficient domain specialization without sacrificing performance.",
+      "abstractSource": "arXiv metadata (CC0)",
+      "metadataSource": "https://arxiv.org/abs/2505.14481",
+      "venueSource": "https://aclanthology.org/2025.emnlp-industry.169/",
+      "authorSource": "https://aclanthology.org/2025.emnlp-industry.169/",
+      "identityUrls": [
+        "https://aclanthology.org/2025.emnlp-industry.169/",
+        "https://arxiv.org/abs/2505.14481",
+        "https://www.alphaxiv.org/abs/2505.14481"
+      ],
+      "verifiedAt": "2026-12-07",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2505.14481",
+      "alphaXivVerifiedAt": "2026-12-07",
+      "publicationType": "conference-paper",
+      "conferenceTrack": "Industry",
+      "officialDateProvenance": {
+        "raw": "2025-11",
+        "normalized": "2025-11",
+        "source": "https://aclanthology.org/2025.emnlp-industry.169/",
+        "conferenceYear": 2025
+      },
+      "officialPublicationDate": "2025-11",
+      "officialStatus": "Published EMNLP Industry Track paper",
+      "pages": "2461-2483"
+    },
+    "arxiv-2506.21805": {
+      "title": "CitySim: Modeling Urban Behaviors and City Dynamics with Large-Scale LLM-Driven Agent Simulation",
+      "arxiv": "2506.21805",
+      "arxivVersion": 1,
+      "year": 2025,
+      "venue": "EMNLP Industry",
+      "conferenceName": "EMNLP",
+      "authors": [
+        "Nicolas Bougie",
+        "Narimawa Watanabe"
+      ],
+      "published": "2025-06-26T23:11:42Z",
+      "publicationDate": "2025-11",
+      "doi": "10.18653/v1/2025.emnlp-industry.15",
+      "abstract": "Modeling human behavior in urban environments is fundamental for social science, behavioral studies, and urban planning. Prior work often rely on rigid, hand-crafted rules, limiting their ability to simulate nuanced intentions, plans, and adaptive behaviors. Addressing these challenges, we envision an urban simulator (CitySim), capitalizing on breakthroughs in human-level intelligence exhibited by large language models. In CitySim, agents generate realistic daily schedules using a recursive value-driven approach that balances mandatory activities, personal habits, and situational factors. To enable long-term, lifelike simulations, we endow agents with beliefs, long-term goals, and spatial memory for navigation. CitySim exhibits closer alignment with real humans than prior work, both at micro and macro levels. Additionally, we conduct insightful experiments by modeling tens of thousands of agents and evaluating their collective behaviors under various real-world scenarios, including estimating crowd density, predicting place popularity, and assessing well-being. Our results highlight CitySim as a scalable, flexible testbed for understanding and forecasting urban phenomena.",
+      "abstractSource": "arXiv metadata (CC0)",
+      "metadataSource": "https://arxiv.org/abs/2506.21805",
+      "venueSource": "https://aclanthology.org/2025.emnlp-industry.15/",
+      "authorSource": "https://aclanthology.org/2025.emnlp-industry.15/",
+      "identityUrls": [
+        "https://aclanthology.org/2025.emnlp-industry.15/",
+        "https://arxiv.org/abs/2506.21805",
+        "https://www.alphaxiv.org/abs/2506.21805"
+      ],
+      "verifiedAt": "2026-12-07",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2506.21805",
+      "alphaXivVerifiedAt": "2026-12-07",
+      "publicationType": "conference-paper",
+      "conferenceTrack": "Industry",
+      "officialDateProvenance": {
+        "raw": "2025-11",
+        "normalized": "2025-11",
+        "source": "https://aclanthology.org/2025.emnlp-industry.15/",
+        "conferenceYear": 2025
+      },
+      "officialPublicationDate": "2025-11",
+      "officialStatus": "Published EMNLP Industry Track paper",
+      "pages": "215-229",
+      "authorIdentityReview": {
+        "decision": "source-spelling-discrepancy-retained",
+        "position": 2,
+        "official": "Narimawa Watanabe",
+        "arxiv": "Narimasa Watanabe",
+        "basis": "Exact full title, same first author and ordered two-author list, and matching simulator description. Official spelling preserved with separate arXiv author provenance; no silent correction.",
+        "checkedAt": "2026-12-07T04:49:54+00:00"
+      },
+      "authorVersionProvenance": {
+        "conferenceAuthors": [
+          "Nicolas Bougie",
+          "Narimawa Watanabe"
+        ],
+        "conferenceSource": "https://aclanthology.org/2025.emnlp-industry.15/",
+        "arxivAuthors": [
+          "Nicolas Bougie",
+          "Narimasa Watanabe"
+        ],
+        "arxivSource": "http://arxiv.org/abs/2506.21805v1",
+        "note": "Official bibliography retained; source-version and orthographic differences remain explicit."
+      }
     }
   }
 }

@@ -1,6 +1,6 @@
 {
   "updatedAt": "2026-12-07",
-  "batch": "open-vocabulary-attention-and-unified-sequence-modeling",
+  "batch": "urban-planning-and-city-simulation",
   "addedPaperIds": [
     "arxiv-2603.22153",
     "arxiv-2512.08503",
@@ -13,47 +13,49 @@
     "arxiv-2604.09041",
     "arxiv-2603.19873",
     "paper-1ca6a62706791a",
-    "paper-85f34d34c339b8"
+    "paper-85f34d34c339b8",
+    "arxiv-2505.14481",
+    "arxiv-2506.21805"
   ],
   "papers": [
     {
-      "id": "paper-1ca6a62706791a",
-      "label": "Rebuild attention for dense predictions",
+      "id": "arxiv-2505.14481",
+      "label": "Read urban planning maps with a specialized VLM",
       "reason": {
-        "en": "ReAttnCLIP separates local similarity from global-token mixing.",
-        "zh": "ReAttnCLIP 分别调整局部相似性与全局 token 混合。"
+        "en": "PlanGPT-VL combines planning-map data and structured verification.",
+        "zh": "PlanGPT-VL 结合规划图数据与结构化验证。"
+      }
+    },
+    {
+      "id": "arxiv-2506.21805",
+      "label": "Simulate behavior in a structured city",
+      "reason": {
+        "en": "CitySim models agent goals, memory and spatial decisions.",
+        "zh": "CitySim 建模 agent 目标、记忆与空间决策。"
+      }
+    },
+    {
+      "id": "paper-1ca6a62706791a",
+      "label": "Reconstruct attention for dense predictions",
+      "reason": {
+        "en": "ReAttnCLIP separates local relationships and global mixing.",
+        "zh": "ReAttnCLIP 分离局部关系与全局混合。"
       }
     },
     {
       "id": "paper-85f34d34c339b8",
-      "label": "Share one interface for language and geometry",
+      "label": "Unify language and geometry",
       "reason": {
-        "en": "RS-Florence supports multiple tasks with discrete geometric tokens.",
-        "zh": "RS-Florence 用离散几何 tokens 支持多种遥感任务。"
-      }
-    },
-    {
-      "id": "arxiv-2606.20177",
-      "label": "Understand what is absent in a remote scene",
-      "reason": {
-        "en": "RS-Neg measures negation and NeFo adapts remote-sensing MLLMs.",
-        "zh": "RS-Neg 评测否定理解，NeFo 对遥感 MLLM 进行 test-time adaptation。"
-      }
-    },
-    {
-      "id": "arxiv-2604.11122",
-      "label": "Compress visual tokens without losing spatial clues",
-      "reason": {
-        "en": "DualComp combines semantic and geometric token reduction for high-resolution scenes.",
-        "zh": "DualComp 联合语义与几何 token 压缩，支持高分辨率场景理解。"
+        "en": "RS-Florence shares a compact sequence interface across tasks.",
+        "zh": "RS-Florence 以紧凑序列接口支持多种任务。"
       }
     },
     {
       "id": "arxiv-2602.00392",
-      "label": "Localize geographic representations on the sphere",
+      "label": "Represent geographic detail on the sphere",
       "reason": {
-        "en": "Slepian functions support high-resolution regional representations.",
-        "zh": "Slepian functions 支持局部高分辨率地理表征。"
+        "en": "Slepian functions support localized geographic representations.",
+        "zh": "Slepian functions 支持局部地理表征。"
       }
     }
   ]

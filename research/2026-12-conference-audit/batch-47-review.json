@@ -1,0 +1,89 @@
+{
+  "checkedAt": "2026-12-07T04:59:46+00:00",
+  "papers": [
+    {
+      "candidate": "candidate-bef72f5752d7f559",
+      "paperId": "arxiv-2505.14481",
+      "checkedAt": "2026-12-07T04:59:46+00:00",
+      "decision": "include",
+      "reason": "Specializes a compact VLM for planning-map interpretation using curated instruction data, structured verification and domain-specific evaluation; retains explicit general-benchmark trade-offs.",
+      "sources": [
+        "https://aclanthology.org/2025.emnlp-industry.169/",
+        "https://arxiv.org/abs/2505.14481"
+      ],
+      "basis": "Official conference or preprint identity, source-specific author correspondence and dates; verified arXiv identity and non-withdrawal; substantive method or evaluation contribution; full alphaXiv EN/ZH bodies. Parsed bibliography coverage is separately reported, not presumed complete.",
+      "memberships": [
+        {
+          "file": "large_language_model.md",
+          "section": "Urban Planning and Map Understanding"
+        }
+      ]
+    },
+    {
+      "candidate": "candidate-321164a0026c46bc",
+      "paperId": "arxiv-2506.21805",
+      "checkedAt": "2026-12-07T04:59:46+00:00",
+      "decision": "include",
+      "reason": "Models heterogeneous urban behavior through LLM-driven agents with spatial memory and value-based planning, with real time-use and mobility comparisons and explicit survey-prediction limitations.",
+      "sources": [
+        "https://aclanthology.org/2025.emnlp-industry.15/",
+        "https://arxiv.org/abs/2506.21805"
+      ],
+      "basis": "Official conference or preprint identity, source-specific author correspondence and dates; verified arXiv identity and non-withdrawal; substantive method or evaluation contribution; full alphaXiv EN/ZH bodies. Parsed bibliography coverage is separately reported, not presumed complete.",
+      "memberships": [
+        {
+          "file": "agent.md",
+          "section": "Urban Simulation and Mobility"
+        }
+      ]
+    }
+  ],
+  "addedPaperIds": [
+    "arxiv-2505.14481",
+    "arxiv-2506.21805"
+  ],
+  "metadataUpgradedIds": [],
+  "deduplication": {
+    "candidate-bef72f5752d7f559": {
+      "paperId": "arxiv-2505.14481",
+      "normalizedTitles": [
+        "plangptvlenhancingurbanplanningwithdomainspecificvisionlanguagemodels"
+      ],
+      "doi": "10.18653/v1/2025.emnlp-industry.169",
+      "existingMatches": []
+    },
+    "candidate-321164a0026c46bc": {
+      "paperId": "arxiv-2506.21805",
+      "normalizedTitles": [
+        "citysimmodelingurbanbehaviorsandcitydynamicswithlargescalellmdrivenagentsimulation"
+      ],
+      "doi": "10.18653/v1/2025.emnlp-industry.15",
+      "existingMatches": []
+    }
+  },
+  "preservedExistingGuides": 842,
+  "cacheCleanup": {
+    "files": 4,
+    "bytes": 44708
+  },
+  "downloadedPdfs": 0,
+  "bibliographyAudit": "forty-seventh-primary-reference-review.json",
+  "validation": {
+    "checkedAt": "2026-12-07T05:00:43+00:00",
+    "unitTests": {
+      "passed": 54,
+      "failed": 0
+    },
+    "strictBuild": {
+      "papers": 844,
+      "memberships": 966,
+      "topics": 21,
+      "warnings": 0
+    },
+    "preservedCatalogRecords": 842,
+    "oldMetadataExact": true,
+    "oldTrackedGuideDiffs": 0,
+    "citationGraphOldRecordsPreserved": true,
+    "browserQa": "pending deployed bilingual body and image verification"
+  }
+}

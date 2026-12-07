@@ -130,3 +130,7 @@
 ## Spatiotemporal Urban Language Models
 
 - UrbanGPT: Spatio-Temporal Large Language Models. KDD'2024. [[Paper](https://www.alphaxiv.org/abs/2403.00813) | [Project](https://urban-gpt.github.io/) | [Code](https://github.com/HKUDS/UrbanGPT)]
+
+## Urban Planning and Map Understanding
+
+- PlanGPT-VL: Enhancing Urban Planning with Domain-Specific Vision-Language Models. EMNLP Industry'2025. [[Paper](https://www.alphaxiv.org/abs/2505.14481)]
