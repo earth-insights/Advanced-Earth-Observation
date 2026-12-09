@@ -1,65 +1,25 @@
 {
-  "updatedAt": "2026-12-07",
-  "batch": "controlled-geographic-and-agricultural-transfer-benchmarks",
+  "updatedAt": "2026-12-09",
+  "batch": "recent-uhr-token-pruning-and-native-satellite-rendering",
   "addedPaperIds": [
-    "arxiv-2603.22153",
-    "arxiv-2512.08503",
-    "arxiv-2505.18726",
-    "arxiv-2608.28891",
-    "arxiv-2606.20177",
-    "arxiv-2604.11122",
-    "arxiv-2602.00392",
-    "arxiv-2605.07522",
-    "arxiv-2604.09041",
-    "arxiv-2603.19873",
-    "paper-1ca6a62706791a",
-    "paper-85f34d34c339b8",
-    "arxiv-2505.14481",
-    "arxiv-2506.21805",
-    "arxiv-2204.02287",
-    "arxiv-2504.16946",
-    "arxiv-2204.03444",
-    "arxiv-2606.29664"
+    "arxiv-2612.06109",
+    "arxiv-2606.06690"
   ],
   "papers": [
     {
-      "id": "arxiv-2606.29664",
-      "label": "Test transfer beyond the training region",
+      "id": "arxiv-2612.06109",
+      "label": "Prune before visual encoding finishes",
       "reason": {
-        "en": "An agricultural benchmark examines unseen-region performance and input adaptation.",
-        "zh": "农业评测检验未见区域性能与输入适配的影响。"
+        "en": "RSPrune uses removal sensitivity and local evidence coverage to select visual tokens inside the encoder.",
+        "zh": "RSPrune 依据移除敏感性与局部证据覆盖，在视觉编码器内部选择 token。"
       }
     },
     {
-      "id": "arxiv-2204.03444",
-      "label": "Compare entire geo-localization pipelines",
+      "id": "arxiv-2606.06690",
+      "label": "Render satellite geometry with native RPC",
       "reason": {
-        "en": "A controlled benchmark separates architectural and engineering choices.",
-        "zh": "受控评测分别考察架构选择与工程设置。"
-      }
-    },
-    {
-      "id": "arxiv-2604.11122",
-      "label": "Compress high-resolution visual tokens",
-      "reason": {
-        "en": "DualComp combines semantic and geometric compression.",
-        "zh": "DualComp 联合语义与几何 token 压缩。"
-      }
-    },
-    {
-      "id": "paper-1ca6a62706791a",
-      "label": "Reconstruct attention for dense predictions",
-      "reason": {
-        "en": "ReAttnCLIP separates local relationships and global mixing.",
-        "zh": "ReAttnCLIP 分离局部关系与全局混合。"
-      }
-    },
-    {
-      "id": "arxiv-2604.09041",
-      "label": "Build probabilistic weather forecasts",
-      "reason": {
-        "en": "U-Cast combines a U-Net with a probabilistic training curriculum.",
-        "zh": "U-Cast 结合 U-Net 与概率训练课程。"
+        "en": "RPC-GS projects Gaussian means and covariances through the native satellite camera model.",
+        "zh": "RPC-GS 通过原生卫星 RPC 相机模型投影 Gaussian 均值与协方差。"
       }
     }
   ]

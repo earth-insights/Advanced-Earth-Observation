@@ -1,0 +1,1157 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-12-09T01:14:55+00:00",
+  "window": {
+    "from": "2026-12-06",
+    "through": "2026-12-09",
+    "basis": "Incremental recent-paper maintenance with a small overlap since the last curation."
+  },
+  "skillsUsed": [
+    "academic-researcher"
+  ],
+  "publishedBatch": {
+    "checkedAt": "2026-12-09T01:14:03+00:00",
+    "addedPaperIds": [
+      "arxiv-2612.06109",
+      "arxiv-2606.06690"
+    ],
+    "papersAfter": 850,
+    "preservedExistingGuides": 848,
+    "cacheCleanup": {
+      "files": 4,
+      "bytes": 40384
+    },
+    "reviews": [
+      {
+        "paperId": "arxiv-2612.06109",
+        "title": "RSPrune: Removal-Sensitivity-Guided Visual Token Pruning for Ultra-High-Resolution Remote Sensing MLLMs",
+        "decision": "include",
+        "reason": "Encoder-internal sensitivity-guided token pruning for UHR remote sensing VLMs.",
+        "memberships": [
+          {
+            "file": "large_language_model.md",
+            "section": "Efficient High-Resolution Understanding"
+          }
+        ],
+        "sources": [
+          "https://arxiv.org/abs/2612.06109",
+          "https://www.alphaxiv.org/abs/2612.06109"
+        ]
+      },
+      {
+        "paperId": "arxiv-2606.06690",
+        "title": "RPC-GS: Gaussian Splatting with native RPC Rendering for Satellite Imagery",
+        "decision": "include",
+        "reason": "Native RPC rendering replaces approximate cameras in satellite Gaussian Splatting; official NeurIPS 2026 poster identity matches the arXiv authors.",
+        "memberships": [
+          {
+            "file": "3D.md",
+            "section": "Satellite Photogrammetry and Gaussian Splatting"
+          }
+        ],
+        "sources": [
+          "https://arxiv.org/abs/2606.06690",
+          "https://www.alphaxiv.org/abs/2606.06690",
+          "https://neurips.cc/virtual/2026/poster/155918"
+        ]
+      }
+    ]
+  },
+  "sources": {
+    "arxiv": {
+      "status": "checked",
+      "query": "(all:\"remote sensing\" OR all:geospatial OR all:\"earth observation\") AND submittedDate:[202612060000 TO 202612092359]",
+      "candidateCount": 12,
+      "limitation": "Query ends on Dec 9 but latest returned submission is Dec 7; indexing/announcement delay possible."
+    },
+    "googleScholar": {
+      "status": "rate-limited",
+      "httpStatus": 429,
+      "url": "https://scholar.google.com/scholar?hl=en&q=%22remote+sensing%22+%22foundation%22&scisbd=1",
+      "action": "Stopped requests; GUI fallback was unavailable because browser URL verification failed."
+    },
+    "alphaXivFeed": {
+      "status": "feed-not-readable-in-public-html",
+      "url": "https://www.alphaxiv.org/?feed=earth-observation-research-zbz8mw",
+      "httpStatus": 200,
+      "observation": "Explore landing-page shell returned with no feed paper links. No claim that the feed has no new papers."
+    },
+    "neurips2026": {
+      "status": "recent-official-index-and-selected-abstracts-checked",
+      "url": "https://neurips.cc/Downloads/2026",
+      "keywordTitles": 47,
+      "unmatchedPosterAbstractsChecked": 30,
+      "limitation": "Keyword screen and selected official abstracts, not exhaustive semantic coverage."
+    },
+    "journals": {
+      "status": "sampled-recent-indexes",
+      "sources": [
+        "https://www.nature.com/natmachintell/research-articles?year=2026",
+        "https://www.nature.com/nature/articles?type=article",
+        "https://www.nature.com/ncomms/research-articles?year=2026",
+        "https://api.crossref.org/journals/0924-2716/works",
+        "https://api.crossref.org/journals/0162-8828/works",
+        "https://api.crossref.org/journals/0196-2892/works"
+      ],
+      "observation": "No relevant item in sampled latest Nature/NMI/Nature Communications title pages; Crossref online-date Dec 6–9 queries returned zero records for ISPRS JPRS, TPAMI and TGRS. Deposits may lag; this is not proof of no new journal papers."
+    }
+  },
+  "overviewChecks": [
+    {
+      "arxiv": "2612.11701",
+      "title": "Parallel Instance Decoding for Language-Guided Localization in Aerial Images",
+      "existingPaperId": null,
+      "en": {
+        "status": "missing",
+        "confirmedAbsent": true,
+        "url": "https://www.alphaxiv.org/abs/2612.11701",
+        "reason": "No overview yet",
+        "identifier": "2612.11701",
+        "language": "en",
+        "checkedAt": "2026-12-09T01:05:43+00:00",
+        "httpStatus": 200
+      },
+      "pageInstitutions": [],
+      "overviewReferences": []
+    },
+    {
+      "arxiv": "2612.11516",
+      "title": "Dual-Branch Adaptation of Geospatial Foundation Models for Satellite Image Time Series",
+      "existingPaperId": null,
+      "en": {
+        "status": "missing",
+        "confirmedAbsent": true,
+        "url": "https://www.alphaxiv.org/abs/2612.11516",
+        "reason": "No overview yet",
+        "identifier": "2612.11516",
+        "language": "en",
+        "checkedAt": "2026-12-09T01:05:43+00:00",
+        "httpStatus": 200
+      },
+      "pageInstitutions": [],
+      "overviewReferences": []
+    },
+    {
+      "arxiv": "2612.11413",
+      "title": "Automated Evaluation Framework for Training Remote Sensing Foundation Models",
+      "existingPaperId": null,
+      "en": {
+        "status": "missing",
+        "confirmedAbsent": true,
+        "url": "https://www.alphaxiv.org/abs/2612.11413",
+        "reason": "No overview yet",
+        "identifier": "2612.11413",
+        "language": "en",
+        "checkedAt": "2026-12-09T01:05:43+00:00",
+        "httpStatus": 200
+      },
+      "pageInstitutions": [],
+      "overviewReferences": []
+    },
+    {
+      "arxiv": "2612.11056",
+      "title": "GloSAR-CDC: A Global-Scale Benchmark for Bi-Temporal SAR Change Detection and Change Captioning",
+      "existingPaperId": null,
+      "en": {
+        "status": "missing",
+        "confirmedAbsent": true,
+        "url": "https://www.alphaxiv.org/abs/2612.11056",
+        "reason": "No overview yet",
+        "identifier": "2612.11056",
+        "language": "en",
+        "checkedAt": "2026-12-09T01:05:43+00:00",
+        "httpStatus": 200
+      },
+      "pageInstitutions": [],
+      "overviewReferences": []
+    },
+    {
+      "arxiv": "2612.11050",
+      "title": "Ground3: Large Multimodal Model for Grounded Detection across Optical, SAR, and Text Modalities",
+      "existingPaperId": null,
+      "en": {
+        "status": "missing",
+        "confirmedAbsent": true,
+        "url": "https://www.alphaxiv.org/abs/2612.11050",
+        "reason": "No overview yet",
+        "identifier": "2612.11050",
+        "language": "en",
+        "checkedAt": "2026-12-09T01:05:43+00:00",
+        "httpStatus": 200
+      },
+      "pageInstitutions": [],
+      "overviewReferences": []
+    },
+    {
+      "arxiv": "2612.10974",
+      "title": "Evaluation of a Cross-Domain SSL-Pretrained Point-Cloud Encoder on Aerial LiDAR",
+      "existingPaperId": null,
+      "en": {
+        "status": "missing",
+        "confirmedAbsent": true,
+        "url": "https://www.alphaxiv.org/abs/2612.10974",
+        "reason": "No overview yet",
+        "identifier": "2612.10974",
+        "language": "en",
+        "checkedAt": "2026-12-09T01:05:43+00:00",
+        "httpStatus": 200
+      },
+      "pageInstitutions": [],
+      "overviewReferences": []
+    },
+    {
+      "arxiv": "2612.10599",
+      "title": "DisasterSAGE: Evidence-to-Action Learning for Disaster Response from Remote Sensing",
+      "existingPaperId": null,
+      "en": {
+        "status": "missing",
+        "confirmedAbsent": true,
+        "url": "https://www.alphaxiv.org/abs/2612.10599",
+        "reason": "No overview yet",
+        "identifier": "2612.10599",
+        "language": "en",
+        "checkedAt": "2026-12-09T01:05:43+00:00",
+        "httpStatus": 200
+      },
+      "pageInstitutions": [],
+      "overviewReferences": []
+    },
+    {
+      "arxiv": "2612.10337",
+      "title": "ReInsGen: Visual Prior-Guided Layout-to-Image Generation for Remote Sensing",
+      "existingPaperId": null,
+      "en": {
+        "status": "missing",
+        "confirmedAbsent": true,
+        "url": "https://www.alphaxiv.org/abs/2612.10337",
+        "reason": "No overview yet",
+        "identifier": "2612.10337",
+        "language": "en",
+        "checkedAt": "2026-12-09T01:05:43+00:00",
+        "httpStatus": 200
+      },
+      "pageInstitutions": [],
+      "overviewReferences": []
+    },
+    {
+      "arxiv": "2612.09637",
+      "title": "GeoScaleSeg: Scale-Consistent Instruction-Driven Segmentation for Remote Sensing",
+      "existingPaperId": null,
+      "en": {
+        "status": "missing",
+        "confirmedAbsent": true,
+        "url": "https://www.alphaxiv.org/abs/2612.09637",
+        "reason": "No overview yet",
+        "identifier": "2612.09637",
+        "language": "en",
+        "checkedAt": "2026-12-09T01:05:43+00:00",
+        "httpStatus": 200
+      },
+      "pageInstitutions": [],
+      "overviewReferences": []
+    },
+    {
+      "arxiv": "2612.09512",
+      "title": "SPoC: Training-Free Selective Positional Control for High-Resolution Remote-Sensing Diffusion",
+      "existingPaperId": null,
+      "en": {
+        "status": "missing",
+        "confirmedAbsent": true,
+        "url": "https://www.alphaxiv.org/abs/2612.09512",
+        "reason": "No overview yet",
+        "identifier": "2612.09512",
+        "language": "en",
+        "checkedAt": "2026-12-09T01:05:43+00:00",
+        "httpStatus": 200
+      },
+      "pageInstitutions": [],
+      "overviewReferences": []
+    },
+    {
+      "arxiv": "2612.09411",
+      "title": "Positive-only geospatial discovery through conditional generative modeling of mineral occurrences and geological structures",
+      "existingPaperId": null,
+      "en": {
+        "status": "missing",
+        "confirmedAbsent": true,
+        "url": "https://www.alphaxiv.org/abs/2612.09411",
+        "reason": "No overview yet",
+        "identifier": "2612.09411",
+        "language": "en",
+        "checkedAt": "2026-12-09T01:05:43+00:00",
+        "httpStatus": 200
+      },
+      "pageInstitutions": [],
+      "overviewReferences": []
+    },
+    {
+      "arxiv": "2612.06109",
+      "title": "RSPrune: Removal-Sensitivity-Guided Visual Token Pruning for Ultra-High-Resolution Remote Sensing MLLMs",
+      "existingPaperId": null,
+      "en": {
+        "status": "available",
+        "url": "https://www.alphaxiv.org/abs/2612.06109",
+        "sha256": "de89e79fc698cc4491af1d1d484c84380ed0c58530034293f36561cad0433f3c",
+        "textSha256": "efed201208121a0418f68d8a60958d4aeab1efa571896ef31f60cd243da31443",
+        "sourceTextSha256": "f22d9e4f2316807b2338030f764217cfb574ccc6bfe4d83197379c56ba80f5cd",
+        "sourceHtmlSha256": "5b917113350ec03e6a4fda01303f6f9ee4505ddbd6e2790d2fb9d3ab75eb2760",
+        "sourceNormalizations": {
+          "cloudflareTextTokensDecoded": 0
+        },
+        "characters": 6718,
+        "headings": 4,
+        "title": "RSPrune: Removal-Sensitivity-Guided Visual Token Pruning for Ultra-High-Resolution Remote Sensing MLLMs | alphaXiv",
+        "identifier": "2612.06109",
+        "language": "en",
+        "checkedAt": "2026-12-09T01:05:43+00:00",
+        "httpStatus": 200
+      },
+      "pageInstitutions": [],
+      "overviewReferences": [
+        {
+          "title": "UHR-BAT",
+          "url": "https://www.alphaxiv.org/abs/2604.13565"
+        }
+      ],
+      "zh": {
+        "status": "available",
+        "url": "https://www.alphaxiv.org/zh/abs/2612.06109",
+        "sha256": "744256892ddc6a33c8e8fea47cd938e3e30e8ba4f095c5ff9b9f03963f10c253",
+        "textSha256": "35991aa54d8357263e0dac0d6c3e42abe0540aedab1ae73d4db06c825dd7e90f",
+        "sourceTextSha256": "0b0f94f675e5109163e4f7baae792d852647c725aea746822b9eac39cb50b172",
+        "sourceHtmlSha256": "5176092ad51f282acbf1b035b4898b9d5c28df490cd69e7daafdb04224f89b10",
+        "sourceNormalizations": {
+          "cloudflareTextTokensDecoded": 0
+        },
+        "characters": 2756,
+        "headings": 4,
+        "title": "RSPrune：移除敏感性引导的超高分辨率遥感多模态大语言模型视觉词元剪枝 | alphaXiv",
+        "identifier": "2612.06109",
+        "language": "zh",
+        "checkedAt": "2026-12-09T01:05:43+00:00",
+        "httpStatus": 200
+      }
+    },
+    {
+      "arxiv": "2606.06690",
+      "title": "RPC-GS: Gaussian Splatting with native RPC Rendering for Satellite Imagery",
+      "en": {
+        "status": "available",
+        "url": "https://www.alphaxiv.org/abs/2606.06690",
+        "sha256": "177cd2efdea94463659b2bf2e28688cb324dca814ecfe125f15e9bbfb958006f",
+        "textSha256": "19785525eb821275053b089ae2efc05b0a2f69263584b7c6ee2c6a1c8658b0a1",
+        "sourceTextSha256": "b63a133bfd2c0ac206e66c2aeaf05aec6d5f93128d671eb60f424f08a6f88878",
+        "sourceHtmlSha256": "f5cfdaa4d94e765b8f8f91bf93d256f953b329948d3ea9d339d465da01cc84cf",
+        "sourceNormalizations": {
+          "cloudflareTextTokensDecoded": 0
+        },
+        "characters": 7073,
+        "headings": 5,
+        "title": "RPC-GS: Gaussian Splatting with native RPC Rendering for Satellite Imagery | alphaXiv",
+        "identifier": "2606.06690",
+        "language": "en",
+        "checkedAt": "2026-12-09T01:09:23+00:00",
+        "httpStatus": 200
+      },
+      "zh": {
+        "status": "available",
+        "url": "https://www.alphaxiv.org/zh/abs/2606.06690",
+        "sha256": "66b5df5ea41662f93ab1c70929e477874ab92dff12406fba42c386a6065a5975",
+        "textSha256": "863ba5041cef1d262919aa3fffa7c8dd12b49e782f7b793b16f85c5732931611",
+        "sourceTextSha256": "415826a54094ae9e798a36d52b0b3ff8dcfd7fda49a846b0b1137ac3452c7f67",
+        "sourceHtmlSha256": "afa5a828b78238dc693c02e853938f47fc23ee16bb8daaede130504c0fe88f33",
+        "sourceNormalizations": {
+          "cloudflareTextTokensDecoded": 0
+        },
+        "characters": 2716,
+        "headings": 5,
+        "title": "RPC-GS：采用原生 RPC 渲染的卫星影像高斯泼溅 | alphaXiv",
+        "identifier": "2606.06690",
+        "language": "zh",
+        "checkedAt": "2026-12-09T01:09:23+00:00",
+        "httpStatus": 200
+      }
+    },
+    {
+      "arxiv": "2603.24376",
+      "title": "GeoRouter: Dynamic Paradigm Routing for Worldwide Image Geolocalization",
+      "en": {
+        "status": "available",
+        "url": "https://www.alphaxiv.org/abs/2603.24376",
+        "sha256": "fb8ead30129401b008807c0f403fdcbd1a0ea75b7995dfb852c004346190205f",
+        "textSha256": "023ec705b587d08fbc0e00e09f4103c78a020355b51a15957328f3d09311a610",
+        "sourceTextSha256": "391f7cbd46788a34e0c3bc79dc0167739294cdcd80d1f7545168d8344c396dd0",
+        "sourceHtmlSha256": "95463654106811e29aa563a8672ac6108e98a6970e84ce8876680ba2c485aecc",
+        "sourceNormalizations": {
+          "cloudflareTextTokensDecoded": 0
+        },
+        "characters": 10641,
+        "headings": 11,
+        "title": "GeoRouter: Dynamic Paradigm Routing for Worldwide Image Geolocalization | alphaXiv",
+        "identifier": "2603.24376",
+        "language": "en",
+        "checkedAt": "2026-12-09T01:09:23+00:00",
+        "httpStatus": 200
+      },
+      "zh": {
+        "status": "available",
+        "url": "https://www.alphaxiv.org/zh/abs/2603.24376",
+        "sha256": "fb4cadcdf2f0894ad472332eb6998ea590a8355060eec6cd4591fe67ae021e2b",
+        "textSha256": "e90b30ef226a99267cd7d39921e808ff78438a5a5ae98754c1b0000a18448b54",
+        "sourceTextSha256": "f5e4328ca4244858fb25a22feb86cfe5cdd0977bbc3adb56c405c31f1f22c776",
+        "sourceHtmlSha256": "76749a4b541be1a18658c952ffd566bc12b75335eaa51eaa85462f957f3f01b5",
+        "sourceNormalizations": {
+          "cloudflareTextTokensDecoded": 0
+        },
+        "characters": 3738,
+        "headings": 11,
+        "title": "GeoRouter：用于全球图像地理定位的动态范式路由 | alphaXiv",
+        "identifier": "2603.24376",
+        "language": "zh",
+        "checkedAt": "2026-12-09T01:09:23+00:00",
+        "httpStatus": 200
+      }
+    },
+    {
+      "arxiv": "2610.25001",
+      "title": "UtoMe: Observation-Uncertainty-Guided Token Merging for Weather Foundation Models",
+      "en": {
+        "status": "missing",
+        "confirmedAbsent": true,
+        "url": "https://www.alphaxiv.org/abs/2610.25001",
+        "reason": "No overview yet",
+        "identifier": "2610.25001",
+        "language": "en",
+        "checkedAt": "2026-12-09T01:09:23+00:00",
+        "httpStatus": 200
+      }
+    },
+    {
+      "arxiv": "2609.32856",
+      "title": "PolyTopoBench: A Benchmark for Complex Vector Polygon Generation from Remote Sensing Imagery",
+      "en": {
+        "status": "missing",
+        "confirmedAbsent": true,
+        "url": "https://www.alphaxiv.org/abs/2609.32856",
+        "reason": "No overview yet",
+        "identifier": "2609.32856",
+        "language": "en",
+        "checkedAt": "2026-12-09T01:09:23+00:00",
+        "httpStatus": 200
+      }
+    }
+  ],
+  "pending": [
+    {
+      "arxiv": "2612.11701",
+      "title": "Parallel Instance Decoding for Language-Guided Localization in Aerial Images",
+      "state": "awaiting-normal-ui-generation",
+      "overviewState": "missing",
+      "source": "https://www.alphaxiv.org/abs/2612.11701",
+      "generationRequested": false,
+      "reason": "Matching alphaXiv paper page explicitly has no overview; browser control stopped because the current browser URL could not be verified as allowed.",
+      "nextAction": "Use a working normal browser page to request generation, then verify complete English and Chinese bodies; no PDF needed."
+    },
+    {
+      "arxiv": "2612.11516",
+      "title": "Dual-Branch Adaptation of Geospatial Foundation Models for Satellite Image Time Series",
+      "state": "awaiting-normal-ui-generation",
+      "overviewState": "missing",
+      "source": "https://www.alphaxiv.org/abs/2612.11516",
+      "generationRequested": false,
+      "reason": "Matching alphaXiv paper page explicitly has no overview; browser control stopped because the current browser URL could not be verified as allowed.",
+      "nextAction": "Use a working normal browser page to request generation, then verify complete English and Chinese bodies; no PDF needed."
+    },
+    {
+      "arxiv": "2612.11413",
+      "title": "Automated Evaluation Framework for Training Remote Sensing Foundation Models",
+      "state": "awaiting-normal-ui-generation",
+      "overviewState": "missing",
+      "source": "https://www.alphaxiv.org/abs/2612.11413",
+      "generationRequested": false,
+      "reason": "Matching alphaXiv paper page explicitly has no overview; browser control stopped because the current browser URL could not be verified as allowed.",
+      "nextAction": "Use a working normal browser page to request generation, then verify complete English and Chinese bodies; no PDF needed."
+    },
+    {
+      "arxiv": "2612.11056",
+      "title": "GloSAR-CDC: A Global-Scale Benchmark for Bi-Temporal SAR Change Detection and Change Captioning",
+      "state": "awaiting-normal-ui-generation",
+      "overviewState": "missing",
+      "source": "https://www.alphaxiv.org/abs/2612.11056",
+      "generationRequested": false,
+      "reason": "Matching alphaXiv paper page explicitly has no overview; browser control stopped because the current browser URL could not be verified as allowed.",
+      "nextAction": "Use a working normal browser page to request generation, then verify complete English and Chinese bodies; no PDF needed."
+    },
+    {
+      "arxiv": "2612.11050",
+      "title": "Ground3: Large Multimodal Model for Grounded Detection across Optical, SAR, and Text Modalities",
+      "state": "awaiting-normal-ui-generation",
+      "overviewState": "missing",
+      "source": "https://www.alphaxiv.org/abs/2612.11050",
+      "generationRequested": false,
+      "reason": "Matching alphaXiv paper page explicitly has no overview; browser control stopped because the current browser URL could not be verified as allowed.",
+      "nextAction": "Use a working normal browser page to request generation, then verify complete English and Chinese bodies; no PDF needed."
+    },
+    {
+      "arxiv": "2612.10974",
+      "title": "Evaluation of a Cross-Domain SSL-Pretrained Point-Cloud Encoder on Aerial LiDAR",
+      "state": "awaiting-normal-ui-generation",
+      "overviewState": "missing",
+      "source": "https://www.alphaxiv.org/abs/2612.10974",
+      "generationRequested": false,
+      "reason": "Matching alphaXiv paper page explicitly has no overview; browser control stopped because the current browser URL could not be verified as allowed.",
+      "nextAction": "Use a working normal browser page to request generation, then verify complete English and Chinese bodies; no PDF needed."
+    },
+    {
+      "arxiv": "2612.10599",
+      "title": "DisasterSAGE: Evidence-to-Action Learning for Disaster Response from Remote Sensing",
+      "state": "awaiting-normal-ui-generation",
+      "overviewState": "missing",
+      "source": "https://www.alphaxiv.org/abs/2612.10599",
+      "generationRequested": false,
+      "reason": "Matching alphaXiv paper page explicitly has no overview; browser control stopped because the current browser URL could not be verified as allowed.",
+      "nextAction": "Use a working normal browser page to request generation, then verify complete English and Chinese bodies; no PDF needed."
+    },
+    {
+      "arxiv": "2612.10337",
+      "title": "ReInsGen: Visual Prior-Guided Layout-to-Image Generation for Remote Sensing",
+      "state": "awaiting-normal-ui-generation",
+      "overviewState": "missing",
+      "source": "https://www.alphaxiv.org/abs/2612.10337",
+      "generationRequested": false,
+      "reason": "Matching alphaXiv paper page explicitly has no overview; browser control stopped because the current browser URL could not be verified as allowed.",
+      "nextAction": "Use a working normal browser page to request generation, then verify complete English and Chinese bodies; no PDF needed."
+    },
+    {
+      "arxiv": "2612.09637",
+      "title": "GeoScaleSeg: Scale-Consistent Instruction-Driven Segmentation for Remote Sensing",
+      "state": "awaiting-normal-ui-generation",
+      "overviewState": "missing",
+      "source": "https://www.alphaxiv.org/abs/2612.09637",
+      "generationRequested": false,
+      "reason": "Matching alphaXiv paper page explicitly has no overview; browser control stopped because the current browser URL could not be verified as allowed.",
+      "nextAction": "Use a working normal browser page to request generation, then verify complete English and Chinese bodies; no PDF needed."
+    },
+    {
+      "arxiv": "2612.09512",
+      "title": "SPoC: Training-Free Selective Positional Control for High-Resolution Remote-Sensing Diffusion",
+      "state": "awaiting-normal-ui-generation",
+      "overviewState": "missing",
+      "source": "https://www.alphaxiv.org/abs/2612.09512",
+      "generationRequested": false,
+      "reason": "Matching alphaXiv paper page explicitly has no overview; browser control stopped because the current browser URL could not be verified as allowed.",
+      "nextAction": "Use a working normal browser page to request generation, then verify complete English and Chinese bodies; no PDF needed."
+    },
+    {
+      "arxiv": "2612.09411",
+      "title": "Positive-only geospatial discovery through conditional generative modeling of mineral occurrences and geological structures",
+      "state": "awaiting-normal-ui-generation",
+      "overviewState": "missing",
+      "source": "https://www.alphaxiv.org/abs/2612.09411",
+      "generationRequested": false,
+      "reason": "Matching alphaXiv paper page explicitly has no overview; browser control stopped because the current browser URL could not be verified as allowed.",
+      "nextAction": "Use a working normal browser page to request generation, then verify complete English and Chinese bodies; no PDF needed."
+    },
+    {
+      "arxiv": "2603.24376",
+      "title": "GeoRouter: Dynamic Paradigm Routing for Worldwide Image Geolocalization",
+      "state": "version-author-identity-review",
+      "reason": "Official NeurIPS poster lists eleven authors; arXiv v1 and the available overview identify eight. Verify the conference-associated version before importing or combining metadata.",
+      "overviewState": "full EN/ZH overview available for arXiv version",
+      "sources": [
+        "https://neurips.cc/virtual/2026/poster/155697",
+        "https://arxiv.org/abs/2603.24376"
+      ],
+      "nextAction": "Resolve exact conference/arXiv version and author correspondence; preserve available source checksums."
+    },
+    {
+      "arxiv": "2610.25001",
+      "title": "UtoMe: Observation-Uncertainty-Guided Token Merging for Weather Foundation Models",
+      "state": "awaiting-normal-ui-generation",
+      "overviewState": "missing",
+      "source": "https://www.alphaxiv.org/abs/2610.25001",
+      "generationRequested": false,
+      "reason": "Matching alphaXiv paper page explicitly has no overview; browser control stopped because the current browser URL could not be verified as allowed.",
+      "nextAction": "Use a working normal browser page to request generation, then verify complete English and Chinese bodies; no PDF needed."
+    },
+    {
+      "arxiv": "2609.32856",
+      "title": "PolyTopoBench: A Benchmark for Complex Vector Polygon Generation from Remote Sensing Imagery",
+      "state": "awaiting-normal-ui-generation",
+      "overviewState": "missing",
+      "source": "https://www.alphaxiv.org/abs/2609.32856",
+      "generationRequested": false,
+      "reason": "Matching alphaXiv paper page explicitly has no overview; browser control stopped because the current browser URL could not be verified as allowed.",
+      "nextAction": "Use a working normal browser page to request generation, then verify complete English and Chinese bodies; no PDF needed."
+    }
+  ],
+  "conferenceFollowUp": [
+    {
+      "title": "Adapting Actively on the Fly: Relevance-Guided Sequential Learning with Latent Concepts for Geospatial Discovery",
+      "url": "https://neurips.cc/virtual/2026/poster/156089",
+      "existingPaperId": null,
+      "previousCandidate": [
+        "candidate-2a5849cdca687456",
+        "needs-abstract-review"
+      ],
+      "httpStatus": 200,
+      "sourceLinks": [],
+      "screening": {
+        "decision": "needs-primary-identity-and-overview-review",
+        "reason": "Official abstract is relevant; exact paper version, units and overview remain to be verified."
+      }
+    },
+    {
+      "title": "All-in-one Adverse Weather Removal via Prior-modulated and Velocity-constrained Rectified Flow",
+      "url": "https://neurips.cc/virtual/2026/poster/149069",
+      "existingPaperId": null,
+      "previousCandidate": [
+        "candidate-e9c0b63680007bd1",
+        "needs-abstract-review"
+      ],
+      "httpStatus": 200,
+      "sourceLinks": [],
+      "screening": {
+        "decision": "exclude",
+        "reason": "General photographic weather restoration without a demonstrated EO/geo contribution in the inspected abstract."
+      }
+    },
+    {
+      "title": "ASTRA: ADMM-Accelerated Topology Reconfiguration for Dynamic Satellite Constellations",
+      "url": "https://neurips.cc/virtual/2026/poster/156042",
+      "existingPaperId": null,
+      "previousCandidate": [
+        "candidate-af19c55de148c608",
+        "needs-abstract-review"
+      ],
+      "httpStatus": 200,
+      "sourceLinks": [],
+      "screening": {
+        "decision": "exclude",
+        "reason": "Satellite communications topology optimization rather than Earth observation or geospatial perception."
+      }
+    },
+    {
+      "title": "AtmoZero: Self-Play Post-Training for Caption-Free Weather Time-Series Captioning",
+      "url": "https://neurips.cc/virtual/2026/poster/152217",
+      "existingPaperId": null,
+      "previousCandidate": [
+        "candidate-c30ab097ee665830",
+        "needs-abstract-review"
+      ],
+      "httpStatus": 200,
+      "sourceLinks": [],
+      "screening": {
+        "decision": "needs-primary-identity-and-overview-review",
+        "reason": "Official abstract is relevant; exact paper version, units and overview remain to be verified."
+      }
+    },
+    {
+      "title": "BlendCast: Teaching Vision-Language Model to Anticipate Member Skill in Weather Ensembles",
+      "url": "https://neurips.cc/virtual/2026/poster/149073",
+      "existingPaperId": null,
+      "previousCandidate": [
+        "candidate-d9d9fd51dd597f72",
+        "needs-abstract-review"
+      ],
+      "httpStatus": 200,
+      "sourceLinks": [],
+      "screening": {
+        "decision": "needs-primary-identity-and-overview-review",
+        "reason": "Official abstract is relevant; exact paper version, units and overview remain to be verified."
+      }
+    },
+    {
+      "title": "Contrastive Hypergraph Source-free Domain Adaptive Object Detection in Adverse Weathers",
+      "url": "https://neurips.cc/virtual/2026/poster/152434",
+      "existingPaperId": null,
+      "previousCandidate": null,
+      "httpStatus": 200,
+      "sourceLinks": [],
+      "screening": {
+        "decision": "exclude",
+        "reason": "General adverse-weather object detection; inspected abstract does not establish an EO/geo task."
+      }
+    },
+    {
+      "title": "EviSAM3: Evidence-Driven SAM3 for Referring Remote Sensing Image Segmentation",
+      "url": "https://neurips.cc/virtual/2026/poster/150827",
+      "existingPaperId": null,
+      "previousCandidate": [
+        "candidate-194ba78fab51b94e",
+        "needs-abstract-review"
+      ],
+      "httpStatus": 200,
+      "sourceLinks": [
+        {
+          "title": "Project Page",
+          "url": "https://github.com/YaofireJinglian/EviSAM3"
+        }
+      ],
+      "screening": {
+        "decision": "needs-primary-identity-and-overview-review",
+        "reason": "Official abstract is relevant; exact paper version, units and overview remain to be verified."
+      }
+    },
+    {
+      "title": "Explanation of Dynamic Physical Field Predictions using WassersteinGrad: Application to Autoregressive Weather Forecasting",
+      "url": "https://neurips.cc/virtual/2026/poster/151943",
+      "existingPaperId": null,
+      "previousCandidate": [
+        "candidate-ecf16cc8161cb5c5",
+        "needs-abstract-review"
+      ],
+      "httpStatus": 200,
+      "sourceLinks": [],
+      "screening": {
+        "decision": "needs-primary-identity-and-overview-review",
+        "reason": "Official abstract is relevant; exact paper version, units and overview remain to be verified."
+      }
+    },
+    {
+      "title": "ExtrapAir: Air Quality Inference at Unmonitored Locations via Weather-Bridged Spatial Attention",
+      "url": "https://neurips.cc/virtual/2026/poster/154246",
+      "existingPaperId": null,
+      "previousCandidate": [
+        "candidate-d0f18d737752efbf",
+        "needs-abstract-review"
+      ],
+      "httpStatus": 200,
+      "sourceLinks": [],
+      "screening": {
+        "decision": "needs-primary-identity-and-overview-review",
+        "reason": "Official abstract is relevant; exact paper version, units and overview remain to be verified."
+      }
+    },
+    {
+      "title": "GeoBiaset: A Counterfactual Benchmark for Demographic Bias in World-Level Geolocalization",
+      "url": "https://neurips.cc/virtual/2026/poster/138937",
+      "existingPaperId": null,
+      "previousCandidate": [
+        "candidate-76f14b1ecce48842",
+        "needs-abstract-review"
+      ],
+      "httpStatus": 200,
+      "sourceLinks": [],
+      "screening": {
+        "decision": "needs-primary-identity-and-overview-review",
+        "reason": "Official abstract is relevant; exact paper version, units and overview remain to be verified."
+      }
+    },
+    {
+      "title": "GeoG2U-Bench: When Does Generation Help Understanding in Ultra-High-Resolution Remote Sensing?",
+      "url": "https://neurips.cc/virtual/2026/poster/139820",
+      "existingPaperId": null,
+      "previousCandidate": [
+        "candidate-67f828bdd50ac85c",
+        "needs-abstract-review"
+      ],
+      "httpStatus": 200,
+      "sourceLinks": [],
+      "screening": {
+        "decision": "needs-primary-identity-and-overview-review",
+        "reason": "Official abstract is relevant; exact paper version, units and overview remain to be verified."
+      }
+    },
+    {
+      "title": "GeoRouter: Dynamic Paradigm Routing for Worldwide Image Geolocalization",
+      "url": "https://neurips.cc/virtual/2026/poster/155697",
+      "existingPaperId": null,
+      "previousCandidate": [
+        "candidate-157405004f06bdf0",
+        "needs-abstract-review"
+      ],
+      "httpStatus": 200,
+      "sourceLinks": [],
+      "screening": {
+        "decision": "hold-version-author-review",
+        "reason": "Conference poster and arXiv v1 author lists differ."
+      }
+    },
+    {
+      "title": "GraphMet: Learning Spectral Compositional Koopman Operators for Global-to-Regional Weather Forecasting",
+      "url": "https://neurips.cc/virtual/2026/poster/153842",
+      "existingPaperId": null,
+      "previousCandidate": [
+        "candidate-5ee28c3fedc066b0",
+        "needs-abstract-review"
+      ],
+      "httpStatus": 200,
+      "sourceLinks": [],
+      "screening": {
+        "decision": "needs-primary-identity-and-overview-review",
+        "reason": "Official abstract is relevant; exact paper version, units and overview remain to be verified."
+      }
+    },
+    {
+      "title": "In-Context Learning for Remote Sensing Vision: A Semantic-Aware Rotation-Robust Diffusion Framework",
+      "url": "https://neurips.cc/virtual/2026/poster/153213",
+      "existingPaperId": null,
+      "previousCandidate": [
+        "candidate-a7f143b8f20de962",
+        "needs-abstract-review"
+      ],
+      "httpStatus": 200,
+      "sourceLinks": [],
+      "screening": {
+        "decision": "needs-primary-identity-and-overview-review",
+        "reason": "Official abstract is relevant; exact paper version, units and overview remain to be verified."
+      }
+    },
+    {
+      "title": "Long-Rollout Stability in AI Weather Models: A Quantitative Benchmark and Analysis",
+      "url": "https://neurips.cc/virtual/2026/poster/139600",
+      "existingPaperId": null,
+      "previousCandidate": [
+        "candidate-71474ac75573577a",
+        "needs-abstract-review"
+      ],
+      "httpStatus": 200,
+      "sourceLinks": [],
+      "screening": {
+        "decision": "needs-primary-identity-and-overview-review",
+        "reason": "Official abstract is relevant; exact paper version, units and overview remain to be verified."
+      }
+    },
+    {
+      "title": "On Neural Scaling Laws for Weather Emulation through Continual Training",
+      "url": "https://neurips.cc/virtual/2026/poster/148933",
+      "existingPaperId": null,
+      "previousCandidate": [
+        "candidate-628cee009f09d10e",
+        "needs-abstract-review"
+      ],
+      "httpStatus": 200,
+      "sourceLinks": [],
+      "screening": {
+        "decision": "needs-primary-identity-and-overview-review",
+        "reason": "Official abstract is relevant; exact paper version, units and overview remain to be verified."
+      }
+    },
+    {
+      "title": "Otter Weather: Skillful and computationally-efficient medium-range weather forecasting",
+      "url": "https://neurips.cc/virtual/2026/poster/148663",
+      "existingPaperId": null,
+      "previousCandidate": [
+        "candidate-7f654f3bbf4734cf",
+        "needs-abstract-review"
+      ],
+      "httpStatus": 200,
+      "sourceLinks": [
+        {
+          "title": "Project Page",
+          "url": "https://github.com/cambridge-mlg/otter"
+        }
+      ],
+      "screening": {
+        "decision": "needs-primary-identity-and-overview-review",
+        "reason": "Official abstract is relevant; exact paper version, units and overview remain to be verified."
+      }
+    },
+    {
+      "title": "PhysMetrics.Weather: An Evaluation Framework for Physical Consistency in ML Weather Models",
+      "url": "https://neurips.cc/virtual/2026/poster/139795",
+      "existingPaperId": null,
+      "previousCandidate": [
+        "candidate-652b5158ee7df911",
+        "needs-abstract-review"
+      ],
+      "httpStatus": 200,
+      "sourceLinks": [
+        {
+          "title": "Project Page",
+          "url": "https://github.com/Emmakast/PhysMetrics.Weather"
+        }
+      ],
+      "screening": {
+        "decision": "needs-primary-identity-and-overview-review",
+        "reason": "Official abstract is relevant; exact paper version, units and overview remain to be verified."
+      }
+    },
+    {
+      "title": "PolyTopoBench: A Benchmark for Complex Vector Polygon Generation from Remote Sensing Imagery",
+      "url": "https://neurips.cc/virtual/2026/poster/139617",
+      "existingPaperId": null,
+      "previousCandidate": [
+        "candidate-3cc1e7f861512b3f",
+        "needs-abstract-review"
+      ],
+      "httpStatus": 200,
+      "sourceLinks": [
+        {
+          "title": "Project Page",
+          "url": "https://github.com/seai-lab/PolyTopoBench"
+        }
+      ],
+      "screening": {
+        "decision": "needs-primary-identity-and-overview-review",
+        "reason": "Official abstract is relevant; exact paper version, units and overview remain to be verified."
+      }
+    },
+    {
+      "title": "Predicting the Needle in a Petabyte Scale Haystack: Open-Vocabulary Event Anticipation in Satellite Imagery",
+      "url": "https://neurips.cc/virtual/2026/poster/150526",
+      "existingPaperId": null,
+      "previousCandidate": [
+        "candidate-555332e7afcd9945",
+        "needs-abstract-review"
+      ],
+      "httpStatus": 200,
+      "sourceLinks": [],
+      "screening": {
+        "decision": "needs-primary-identity-and-overview-review",
+        "reason": "Official abstract is relevant; exact paper version, units and overview remain to be verified."
+      }
+    },
+    {
+      "title": "PROLA: Principal-Orthogonal Low-rank Adaptation for Predictive Spatiotemporal Weather Downscaling",
+      "url": "https://neurips.cc/virtual/2026/poster/155892",
+      "existingPaperId": null,
+      "previousCandidate": [
+        "candidate-07dc3510e98fba40",
+        "needs-abstract-review"
+      ],
+      "httpStatus": 200,
+      "sourceLinks": [
+        {
+          "title": "Project Page",
+          "url": "https://github.com/yms020615/PROLA"
+        }
+      ],
+      "screening": {
+        "decision": "needs-primary-identity-and-overview-review",
+        "reason": "Official abstract is relevant; exact paper version, units and overview remain to be verified."
+      }
+    },
+    {
+      "title": "Query as a Resource: Activity-Cost Guided Remote Sensing Domain-Incremental Object Detection",
+      "url": "https://neurips.cc/virtual/2026/poster/148788",
+      "existingPaperId": null,
+      "previousCandidate": [
+        "candidate-50815d81146e2112",
+        "needs-abstract-review"
+      ],
+      "httpStatus": 200,
+      "sourceLinks": [],
+      "screening": {
+        "decision": "needs-primary-identity-and-overview-review",
+        "reason": "Official abstract is relevant; exact paper version, units and overview remain to be verified."
+      }
+    },
+    {
+      "title": "ReSMap: Recasting Satellite Priors for Robust and Accurate Online HD Map Construction",
+      "url": "https://neurips.cc/virtual/2026/poster/149564",
+      "existingPaperId": null,
+      "previousCandidate": [
+        "candidate-7de43f1cae6a70b0",
+        "needs-abstract-review"
+      ],
+      "httpStatus": 200,
+      "sourceLinks": [],
+      "screening": {
+        "decision": "needs-primary-identity-and-overview-review",
+        "reason": "Official abstract is relevant; exact paper version, units and overview remain to be verified."
+      }
+    },
+    {
+      "title": "RPC-GS: Gaussian Splatting with native RPC Rendering for Satellite Imagery",
+      "url": "https://neurips.cc/virtual/2026/poster/155918",
+      "existingPaperId": null,
+      "previousCandidate": [
+        "candidate-759f93a6daf1089e",
+        "needs-abstract-review"
+      ],
+      "httpStatus": 200,
+      "sourceLinks": [
+        {
+          "title": "Project Page",
+          "url": "https://github.com/wagnva/RPC-GS"
+        }
+      ],
+      "screening": {
+        "decision": "published",
+        "paperId": "arxiv-2606.06690"
+      }
+    },
+    {
+      "title": "Seeing Across Skies and Streets: Feedforward 3D Reconstruction from Satellite, Drone, and Ground Images",
+      "url": "https://neurips.cc/virtual/2026/poster/153642",
+      "existingPaperId": null,
+      "previousCandidate": [
+        "candidate-f55209b2825fb0de",
+        "needs-abstract-review"
+      ],
+      "httpStatus": 200,
+      "sourceLinks": [],
+      "screening": {
+        "decision": "needs-primary-identity-and-overview-review",
+        "reason": "Official abstract is relevant; exact paper version, units and overview remain to be verified."
+      }
+    },
+    {
+      "title": "SPEXT: A Decoupled Multi-Spectral Foundation Model for Earth Observation and Vision-Language Grounding",
+      "url": "https://neurips.cc/virtual/2026/poster/153724",
+      "existingPaperId": null,
+      "previousCandidate": [
+        "candidate-d7f7ea1e79582d3a",
+        "needs-abstract-review"
+      ],
+      "httpStatus": 200,
+      "sourceLinks": [],
+      "screening": {
+        "decision": "needs-primary-identity-and-overview-review",
+        "reason": "Official abstract is relevant; exact paper version, units and overview remain to be verified."
+      }
+    },
+    {
+      "title": "ThousandWorlds: A benchmark for emulating the climates of potentially habitable exoplanets",
+      "url": "https://neurips.cc/virtual/2026/poster/139538",
+      "existingPaperId": null,
+      "previousCandidate": null,
+      "httpStatus": 200,
+      "sourceLinks": [
+        {
+          "title": "Project Page",
+          "url": "https://github.com/astroautomata/ThousandWorlds"
+        }
+      ],
+      "screening": {
+        "decision": "exclude",
+        "reason": "Exoplanet climate benchmark outside the Earth observation collection scope."
+      }
+    },
+    {
+      "title": "Tyche: One Step Flow for Efficient Probabilistic Weather Forecasting",
+      "url": "https://neurips.cc/virtual/2026/poster/153693",
+      "existingPaperId": null,
+      "previousCandidate": [
+        "candidate-85faf76809eba5ec",
+        "needs-abstract-review"
+      ],
+      "httpStatus": 200,
+      "sourceLinks": [],
+      "screening": {
+        "decision": "needs-primary-identity-and-overview-review",
+        "reason": "Official abstract is relevant; exact paper version, units and overview remain to be verified."
+      }
+    },
+    {
+      "title": "UtoMe: Observation-Uncertainty-Guided Token Merging for Weather Foundation Models",
+      "url": "https://neurips.cc/virtual/2026/poster/153247",
+      "existingPaperId": null,
+      "previousCandidate": [
+        "candidate-deb085972b85bc79",
+        "needs-abstract-review"
+      ],
+      "httpStatus": 200,
+      "sourceLinks": [],
+      "screening": {
+        "decision": "needs-primary-identity-and-overview-review",
+        "reason": "Official abstract is relevant; exact paper version, units and overview remain to be verified."
+      }
+    },
+    {
+      "title": "Weather-Robust Cross-View Geo-Localization via Prototype-Based Semantic Part Discovery",
+      "url": "https://neurips.cc/virtual/2026/poster/148562",
+      "existingPaperId": null,
+      "previousCandidate": [
+        "candidate-282c389bc5e85763",
+        "needs-abstract-review"
+      ],
+      "httpStatus": 200,
+      "sourceLinks": [],
+      "screening": {
+        "decision": "needs-primary-identity-and-overview-review",
+        "reason": "Official abstract is relevant; exact paper version, units and overview remain to be verified."
+      }
+    }
+  ],
+  "citationExpansion": [
+    {
+      "paper": "2612.06109v2",
+      "source": "https://arxiv.org/html/2612.06109v2",
+      "direction": "references",
+      "count": 37,
+      "scope": "Actual bibliography inspected; citation labels are source strings, not independently verified venue/date claims.",
+      "selectedFrontier": [
+        {
+          "id": "bib.bib35",
+          "title": "RS-OPSD: reliable privileged on-policy-self-distillation for ultra-high-resolution remote sensing VQA",
+          "citation": "[12] C. Jiang, Y. Zhou, J. Yan, S. Zhao, C. Yuan, and J. Li (2026) RS-OPSD: reliable privileged on-policy-self-distillation for ultra-high-resolution remote sensing VQA . arXiv preprint arXiv:2609.38072 . External Links: Link Cited by: §1 .",
+          "urls": [
+            "https://arxiv.org/abs/2609.38072"
+          ],
+          "existingPaperIds": []
+        },
+        {
+          "id": "bib.bib36",
+          "title": "WeaveEarth: structured evidence construction and reasoning for training-free UHR remote sensing understanding",
+          "citation": "[20] X. Ma, S. Wang, X. Li, H. Liu, C. Pei, and J. Li (2026) WeaveEarth: structured evidence construction and reasoning for training-free UHR remote sensing understanding . In ACM MM , pp. 7574–7583 . External Links: Document , Link Cited by: §1 , §3.1 .",
+          "urls": [
+            "https://dx.doi.org/10.1145/3767308.3836146",
+            "https://dl.acm.org/doi/10.1145/3767308.3836146"
+          ],
+          "existingPaperIds": []
+        }
+      ]
+    },
+    {
+      "paper": "2606.06690v2",
+      "source": "https://arxiv.org/html/2606.06690v2",
+      "direction": "references",
+      "count": 25,
+      "scope": "Actual bibliography inspected; citation labels are source strings, not independently verified venue/date claims.",
+      "selectedFrontier": [
+        {
+          "id": "bib.bib4",
+          "title": null,
+          "citation": "Bournez et al. [2025] Pierrick Bournez, Luca Savant Aira, Thibaud Ehret, and Gabriele Facciolo. Eogs++: Earth observation gaussian splatting with internal camera refinement and direct panchromatic rendering. ArXiv , abs/2511.16542, 2025.",
+          "urls": [],
+          "existingPaperIds": []
+        },
+        {
+          "id": "bib.bib13",
+          "title": null,
+          "citation": "Luo et al. [2026] Feng Luo, Hongbo Pan, Xiang Yang, Baoyu Jiang, Fengqing Liu, and Tao Huang. Shadowgs: Shadow-aware 3d gaussian splatting for satellite imagery. 2026.",
+          "urls": [],
+          "existingPaperIds": []
+        }
+      ]
+    }
+  ],
+  "browserBlocker": {
+    "state": "computer-use-stopped",
+    "message": "Could not verify whether the current browser URL is allowed.",
+    "generationRequestsSubmitted": 0
+  },
+  "storage": {
+    "downloadedPdfs": 0,
+    "downloadedSupplements": 0,
+    "retainedFullPaperBodies": 0,
+    "importedOverviewCachesRemoved": 4,
+    "remainingTemporaryOverviewCaches": "GeoRouter EN/ZH removed after retaining hashes and pending identity review."
+  },
+  "validation": {
+    "pythonTests": {
+      "passed": 68,
+      "command": "python -m unittest discover -s tests -q"
+    },
+    "nodeTests": {
+      "passed": 7,
+      "command": "node --test tests/test_browser_helpers.cjs"
+    },
+    "strictBuild": {
+      "papers": 850,
+      "memberships": 941,
+      "topics": 19,
+      "warnings": 0
+    },
+    "generatedPaperPages": "Both new pages verified for title, attribution, full EN/ZH content; all 848 previous guide hashes unchanged.",
+    "gitDiffCheck": "passed"
+  },
+  "publication": {
+    "state": "ready-to-publish",
+    "workflow": "Publish Research Atlas",
+    "onlineVerification": "Pending push; final outcome retained in automation memory."
+  }
+}

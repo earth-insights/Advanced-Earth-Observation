@@ -111,6 +111,7 @@
 
 - Semantic-Geometric Dual Compression: Training-Free Visual Token Reduction for Ultra-High-Resolution Remote Sensing Understanding. ECCV'2026. [[Paper](https://www.alphaxiv.org/abs/2604.11122)]
 - UHR-BAT: Budget-Aware Token Compression Vision-Language model for Ultra-High-Resolution Remote Sensing. ICML'2026. [[Paper](https://www.alphaxiv.org/abs/2604.13565)]
+- RSPrune: Removal-Sensitivity-Guided Visual Token Pruning for Ultra-High-Resolution Remote Sensing MLLMs. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2612.06109) | [Code](https://github.com/sihang-ok/RSPrune)]
 
 ## Earth System and Ocean Language Models
 

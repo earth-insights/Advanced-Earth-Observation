@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-07",
+  "updatedAt": "2026-12-09",
   "papers": {
     "arxiv-2408.03464": {
       "title": "Vision Foundation Models in Remote Sensing: A Survey",
@@ -29705,6 +29705,69 @@
       },
       "officialPublicationDate": "2026-06-29",
       "officialStatus": "arXiv preprint; no top-conference acceptance asserted"
+    },
+    "arxiv-2612.06109": {
+      "title": "RSPrune: Removal-Sensitivity-Guided Visual Token Pruning for Ultra-High-Resolution Remote Sensing MLLMs",
+      "arxiv": "2612.06109",
+      "arxivVersion": 2,
+      "year": 2026,
+      "venue": "arXiv",
+      "authors": [
+        "Sihang Zhao",
+        "Chengjie Jiang",
+        "Jing Li",
+        "Yunqi Zhou",
+        "Jiafeng Yan",
+        "Jonathan Li"
+      ],
+      "published": "2026-12-03T17:24:48Z",
+      "publicationDate": "2026-12-03",
+      "arxivUpdated": "2026-12-05T18:09:32Z",
+      "doi": "",
+      "abstract": "Processing ultra-high-resolution remote sensing images with multimodal large language models incurs substantial computational overhead due to long visual token sequences. Existing pruning methods typically remove visual tokens after the vision encoder, reducing the cost of downstream reasoning while leaving the visual encoding stage intact. Pruning at an intermediate vision encoder layer could further reduce this cost, but removing tokens at this stage may disrupt subsequent feature interactions. To investigate this issue, we conduct a layer-wise group-removal analysis and make three observations: (1) text-vision relevance alone can overlook visual groups whose removal substantially affects subsequent feature encoding; (2) these removal-sensitive groups often correspond to task-relevant visual regions; and (3) their relative removal sensitivity is consistent across layers. Motivated by these findings, we propose RSPrune, a training-free method for removal-sensitivity-guided visual token pruning at an intermediate ViT layer. RSPrune simulates group removal to estimate query-conditioned removal sensitivity, which guides token selection. We further formulate fixed-budget selection as a spatially constrained evidence coverage problem that jointly preserves semantic relevance and removal-sensitive contextual information. Compared with unpruned Qwen3-VL-8B, RSPrune improves average accuracy across three datasets from 41.6% to 47.1%. On XLRS-Bench, it prunes 80% of visual tokens, achieving a 6.43x inference speedup and reducing FLOPs by 55.8% relative to the same baseline.",
+      "abstractSource": "arXiv metadata (CC0)",
+      "metadataSource": "https://arxiv.org/abs/2612.06109",
+      "identityUrls": [
+        "https://arxiv.org/abs/2612.06109",
+        "https://www.alphaxiv.org/abs/2612.06109"
+      ],
+      "verifiedAt": "2026-12-09",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.06109",
+      "alphaXivVerifiedAt": "2026-12-09",
+      "publicationType": "preprint"
+    },
+    "arxiv-2606.06690": {
+      "title": "RPC-GS: Gaussian Splatting with native RPC Rendering for Satellite Imagery",
+      "arxiv": "2606.06690",
+      "arxivVersion": 2,
+      "year": 2026,
+      "venue": "NeurIPS",
+      "authors": [
+        "Valentin Wagner",
+        "Sebastian Bullinger",
+        "Christoph Bodensteiner",
+        "Michael Arens"
+      ],
+      "published": "2026-06-04T20:12:31Z",
+      "publicationDate": "2026",
+      "arxivUpdated": "2026-11-18T15:38:54Z",
+      "doi": "",
+      "abstract": "We present RPC-GS, the first Gaussian Splatting framework for satellite imagery that operates natively with Rational Polynomial Camera (RPC) models. The RPC model is the de facto standard for representing the complex imaging geometry of modern pushbroom satellite sensors. To simplify rendering, prior satellite Gaussian Splatting methods replace the RPC model with perspective or affine camera approximations, leading to geometric errors during reconstruction. RPC-GS avoids these approximations by projecting Gaussian means and covariances directly through the RPC model during the splatting process. We embed the RPC model in a chain of carefully selected geo-coordinate transformations representing a mapping from splatting-suitable scene coordinates to image coordinates. To map the Gaussian covariance matrices, we derive a numerically robust Jacobian-based covariance projection for the (partially nonlinear) coordinate transformations. Since RPCs lack an explicit notion of camera depth, we integrate a metric ray-based depth formulation. We benchmark RPC, perspective, and affine camera models in a unified framework, with our native RPC renderer achieving the lowest reconstruction error on leading satellite benchmark datasets, improving mean altitude error over perspective and affine approximations by 34.3% and 13.5% on DFC2019, and by 5.0% and 1.2% on IARPA2016. Our implementation is publicly available at https://github.com/wagnva/RPC-GS.",
+      "abstractSource": "arXiv metadata (CC0)",
+      "metadataSource": "https://arxiv.org/abs/2606.06690",
+      "identityUrls": [
+        "https://arxiv.org/abs/2606.06690",
+        "https://www.alphaxiv.org/abs/2606.06690",
+        "https://neurips.cc/virtual/2026/poster/155918"
+      ],
+      "verifiedAt": "2026-12-09",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2606.06690",
+      "alphaXivVerifiedAt": "2026-12-09",
+      "publicationType": "conference-paper",
+      "conferenceName": "NeurIPS",
+      "venueSource": "https://neurips.cc/virtual/2026/poster/155918",
+      "authorSource": "https://neurips.cc/virtual/2026/poster/155918",
+      "officialStatus": "Listed as a NeurIPS 2026 poster on the official conference website"
     }
   }
 }

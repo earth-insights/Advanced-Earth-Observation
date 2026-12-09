@@ -83126,7 +83126,7 @@
       "track": "Official conference downloads; individual track requires review",
       "venue": "NeurIPS",
       "year": 2026,
-      "status": "needs-abstract-review",
+      "status": "published",
       "existingPaperId": null,
       "discoveredAt": "2026-12-06T16:31:58+00:00",
       "discoveries": [
@@ -83142,7 +83142,27 @@
       "keywordGroups": [
         "earth-observation"
       ],
-      "possibleExistingMatches": []
+      "possibleExistingMatches": [],
+      "paperId": "arxiv-2606.06690",
+      "arxiv": "2606.06690",
+      "review": {
+        "checkedAt": "2026-12-09T01:14:03+00:00",
+        "paperId": "arxiv-2606.06690",
+        "title": "RPC-GS: Gaussian Splatting with native RPC Rendering for Satellite Imagery",
+        "decision": "include",
+        "reason": "Native RPC rendering replaces approximate cameras in satellite Gaussian Splatting; official NeurIPS 2026 poster identity matches the arXiv authors.",
+        "memberships": [
+          {
+            "file": "3D.md",
+            "section": "Satellite Photogrammetry and Gaussian Splatting"
+          }
+        ],
+        "sources": [
+          "https://arxiv.org/abs/2606.06690",
+          "https://www.alphaxiv.org/abs/2606.06690",
+          "https://neurips.cc/virtual/2026/poster/155918"
+        ]
+      }
     },
     "candidate-7e8e74a2e8b47d87": {
       "title": "RSRCC: A Remote Sensing Regional Change Comprehension Benchmark Constructed via Retrieval-Augmented Best-of-𝑁 Ranking",
@@ -131936,5 +131956,5 @@
       }
     }
   },
-  "updatedAt": "2026-12-07T05:23:13+00:00"
+  "updatedAt": "2026-12-09T01:14:03+00:00"
 }
