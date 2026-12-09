@@ -56,13 +56,20 @@ editorial selection. Report reviewed, added, excluded, and pending counts. Do no
 stop at an arbitrary number of additions or silently drop relevant papers while
 their overviews are queued. Preserve pending records for the next pass.
 
-RSDL (<https://rsdl.info/papers>) is an additional discovery source. Its archive
-mixes individual papers with news, tutorials, recruitment, calls and roundups;
-resolve selected leads to original papers before inclusion. Do not use the
-article headline, its date, venue or a frontier tag as a substitute for evaluating
-the method and evidence. Deduplicate by identifier, DOI and verified title,
-including renamed preprints. Record source inventory coverage separately from
-completed primary-source review; unresolved leads remain pending. The initial
+RSDL (<https://rsdl.info/papers>) supplies paper-name discovery leads. For each
+potentially relevant title, search alphaXiv first using the paper name, acronym
+and title aliases, and verify the matching paper's identity. When found, use its
+paper metadata and complete overview directly; import the English original and
+Chinese version, or request a missing overview through the normal visible
+Generate overview control. A missing overview is not a missing paper. Only when
+no matching alphaXiv paper can be found should discovery fall back to arXiv,
+publishers, author projects or other reliable sources. Access to the RSDL-linked
+WeChat article or a publisher page is not a prerequisite for an alphaXiv match.
+The archive also contains news, tutorials, recruitment, calls and roundups;
+these are not individual paper entries. Do not use the article date, venue or a
+frontier tag as a substitute for evaluating the paper. Deduplicate by verified
+identifier, DOI and title, including renamed preprints. Record inventory coverage
+separately from completed paper review, and retain unresolved leads. The initial
 RSDL recovery is tracked in `research/maintenance/2026-12-09-rsdl.json`.
 
 Datasets and benchmarks belong under `## Datasets & Benchmarks` in the relevant
