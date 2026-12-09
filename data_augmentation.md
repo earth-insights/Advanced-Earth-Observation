@@ -9,3 +9,4 @@
 ## Diffusion-Based Image-Mask Augmentation
 
 - SatSynth: Augmenting Image-Mask Pairs through Diffusion Models for Aerial Semantic Segmentation. CVPR'2024. [[Paper](https://www.alphaxiv.org/abs/2403.16605)]
+- ReInsGen: Visual Prior-Guided Layout-to-Image Generation for Remote Sensing. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2612.10337) | [Code](https://github.com/ReInsGen/ReInsGen.github.io)]

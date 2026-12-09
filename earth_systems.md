@@ -30,6 +30,7 @@
 - DiffDA: a Diffusion model for weather-scale Data Assimilation. ICML'2024. [[Paper](https://www.alphaxiv.org/abs/2401.05932)]
 - PrecipDiff: Leveraging Image Diffusion Models to Enhance Satellite-Based Precipitation Observations. AAAI AI for Social Impact'2025. [[Paper](https://www.alphaxiv.org/abs/2501.07447)]
 - DAWP: A framework for global observation forecasting via Data Assimilation and Weather Prediction in satellite observation space. NeurIPS'2025. [[Paper](https://www.alphaxiv.org/abs/2510.15978)]
+- DaYu-3DCloudRet: Retrieval of 3D Cloud Properties From Dual-Geostationary Satellite Observations Using a Conditional Diffusion Model. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2612.11057)]
 
 ## Probabilistic Weather and Climate Modeling
 
@@ -55,6 +56,8 @@
 
 - MethaneMapper: Spectral Absorption Aware Hyperspectral Transformer for Methane Detection. CVPR'2023. [[Paper](https://www.alphaxiv.org/abs/2304.02767)]
 - Masked Mineral Modeling: Continent-Scale Mineral Prospecting via Geospatial Infilling. AAAI AI for Social Impact'2026. [[Paper](https://www.alphaxiv.org/abs/2511.09722)]
+- Air Pollution Nowcasting via Multimodal Learning with Temporal and Visual Data. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2612.03109) | [Code](https://github.com/jaewan01/MultiAir)]
+- Positive-only geospatial discovery through conditional generative modeling of mineral occurrences and geological structures. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2612.09411)]
 
 ## Neural Climate Data Representations
 
@@ -103,6 +106,7 @@
 - Time Series of Satellite Imagery Improve Deep Learning Estimates of Neighborhood-Level Poverty in Africa. IJCAI'2023. [[Paper](https://ijcai.org/proceedings/2023/684) | [Code](https://github.com/AIandGlobalDevelopmentLab/temporal-eo-wealth)]
 - Point-to-Region Co-learning for Poverty Mapping at High Resolution Using Satellite Imagery. AAAI'2023. [[Paper](https://ojs.aaai.org/index.php/AAAI/article/view/26675)]
 - UrbanGPT: Spatio-Temporal Large Language Models. KDD'2024. [[Paper](https://www.alphaxiv.org/abs/2403.00813) | [Project](https://urban-gpt.github.io/) | [Code](https://github.com/HKUDS/UrbanGPT)]
+- BuildScale: Sense, Infer, Propagate - A Multimodal Framework for Large-Scale Building Attribute Mapping. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2612.04698) | [Code](https://github.com/whyan2000/BuildScale)]
 
 ## Global Data-Driven Weather Forecasting
 
@@ -128,6 +132,8 @@
 
 - Empowering LLM Agents with Geospatial Awareness: Toward Grounded Reasoning for Wildfire Response. EMNLP Findings'2026. [[Paper](https://www.alphaxiv.org/abs/2510.12061)]
 - DisasterLex: An Expert Concept-to-Schema Knowledge Graph for Geospatial Reasoning in Disaster Analytics. EMNLP Findings'2026. [[Paper](https://www.alphaxiv.org/abs/2605.30538) | [Code](https://github.com/YimingXiao98/DisasterLex)]
+- Seeing Hurricane Damage Before It Happens: Multimodal GeoAI for Street-Level Prediction and Visualization. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2612.00626)]
+- Location-Conditioned Crash Risk Estimation from Satellite Imagery. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2612.12323)]
 
 ## Datasets & Benchmarks
 

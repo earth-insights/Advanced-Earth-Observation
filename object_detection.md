@@ -2,16 +2,17 @@
 
 ## Open-Vocabulary
 
-- Zero-Shot Aerial Object Detection with Visual Description Regularization. AAAI'2024. [[Paper](https://www.alphaxiv.org/abs/2402.18233)]
 - Toward Open Vocabulary Aerial Object Detection with CLIP-Activated Student-Teacher Learning. ECCV'2024. [[Paper](https://link.springer.com/chapter/10.1007/978-3-031-73016-0_25) | [Code](https://github.com/VisionXLab/CastDet)]
-- OpenRSD: Towards Open-prompts for Object Detection in Remote Sensing Images. ICCV'2025. [[Paper](https://www.alphaxiv.org/abs/2503.06146) | [Code](https://github.com/floatingstarZ/OpenRSD)]
-- InstructSAM: A Training-Free Framework for Instruction-Oriented Remote Sensing Object Recognition. arXiv'2025. [[Paper](https://www.alphaxiv.org/abs/2505.15818) | [Code](https://github.com/VoyagerXvoyagerx/InstructSAM)]
-
-- Cross-View Open-Vocabulary Object Detection in Aerial Imagery. arXiv'2025. [[Paper](https://www.alphaxiv.org/abs/2510.03858)]
+- Zero-Shot Aerial Object Detection with Visual Description Regularization. AAAI'2024. [[Paper](https://www.alphaxiv.org/abs/2402.18233)]
 - Locate anything on earth: Advancing open-vocabulary object detection for remote sensing community. AAAI'2025. [[Paper](https://ojs.aaai.org/index.php/AAAI/article/view/32672) | [Code](https://github.com/jaychempan/LAE-DINO)]
+- OpenRSD: Towards Open-prompts for Object Detection in Remote Sensing Images. ICCV'2025. [[Paper](https://www.alphaxiv.org/abs/2503.06146) | [Code](https://github.com/floatingstarZ/OpenRSD)]
+
+- InstructSAM: A Training-Free Framework for Instruction-Oriented Remote Sensing Object Recognition. arXiv'2025. [[Paper](https://www.alphaxiv.org/abs/2505.15818) | [Code](https://github.com/VoyagerXvoyagerx/InstructSAM)]
+- Cross-View Open-Vocabulary Object Detection in Aerial Imagery. arXiv'2025. [[Paper](https://www.alphaxiv.org/abs/2510.03858)]
 - LLaMA-Unidetector: A LLaMA-Based Universal Framework for Open-Vocabulary Object Detection in Remote Sensing Imagery. TGRS'2025. [[Paper](https://ieeexplore.ieee.org/abstract/document/10976651) | [Code](https://github.com/ChloeeGrace/LLaMA-Unidetector)]
 - FASE: Feature-Aligned Scene Encoding for Open-Vocabulary Object Detection in Remote Sensing. CIKM'2025. [[Paper](https://dl.acm.org/doi/abs/10.1145/3746252.3760838)]
 - RSVG-ZeroOV: Exploring a Training-Free Framework for Zero-Shot Open-Vocabulary Visual Grounding in Remote Sensing Images. AAAI'2026. [[Paper](https://www.alphaxiv.org/abs/2509.18711) | [Code](https://github.com/like413/RSVG-ZeorOV)]
+- TARPLE: Target-Aware Semantic Prompt Learning for Few-Shot Object Detection in Remote Sensing. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2612.08219)]
 
 ## LLM-based Detection / Grounding
 
@@ -22,6 +23,7 @@
 - EarthMind: Towards Multi-Granular and Multi-Sensor Earth Observation with Large Multimodal Models. arXiv'2025. [[Paper](https://www.alphaxiv.org/abs/2506.01667) | [Code](https://github.com/shuyansy/EarthMind)]
 - GeoMag: A Vision-Language Model for Pixel-level Fine-Grained Remote Sensing Image Parsing. arXiv'2025. [[Paper](https://www.alphaxiv.org/abs/2507.05887)]
 - LLM-Assisted Semantic Guidance for Sparsely Annotated Remote Sensing Object Detection. ICCV'2025. [[Paper](https://www.alphaxiv.org/abs/2509.16970)]
+- Ground3: Large Multimodal Model for Grounded Detection across Optical, SAR, and Text Modalities. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2612.11050)]
 
 ## Open-World and Multimodal Detection
 
@@ -37,6 +39,8 @@
 - Language-Guided Hybrid Representation Learning for Visual Grounding on Remote Sensing Images. IJCAI'2025. [[Paper](https://ijcai.org/proceedings/2025/174)]
 - RSGround-R1: Rethinking Remote Sensing Visual Grounding through Spatial Reasoning. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2601.21634)]
 - RS-OVC: Open-Vocabulary Counting for Remote-Sensing Data. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2604.08704)]
+- StableVG: Maintaining Language-Target Correspondence for Robust Remote Sensing Visual Grounding. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2612.05066) | [Code](https://github.com/KIKYOUWY/StableVG)]
+- Parallel Instance Decoding for Language-Guided Localization in Aerial Images. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2612.11701) | [Code](https://github.com/mbzuai-oryx/PID)]
 
 
 ## Task-Specific Detection Pretraining
@@ -77,3 +81,5 @@
 - Cross-Modal Enhancement and Benchmark for UAV-based Open-Vocabulary Object Detection. arXiv'2025. [[Paper](https://www.alphaxiv.org/abs/2509.06011)]
 - OVEarth-Bench: Evaluating Category Breadth and Query Diversity for Open-Vocabulary Earth Observation. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2607.27278) | [Project](https://earth-insights.github.io/OVEarth-bench/)]
 - A Unified Framework and Dataset for Oriented Object Visual Grounding in Remote Sensing. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2609.28230) | [Project](https://github.com/wokaikaixinxin/ai4rs)]
+- StableVG: Maintaining Language-Target Correspondence for Robust Remote Sensing Visual Grounding. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2612.05066) | [Code](https://github.com/KIKYOUWY/StableVG)]
+- Ground3: Large Multimodal Model for Grounded Detection across Optical, SAR, and Text Modalities. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2612.11050)]

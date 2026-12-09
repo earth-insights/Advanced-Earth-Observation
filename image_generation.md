@@ -21,7 +21,10 @@
 - TerraDiT: Point-Conditioned Diffusion Transformer for Satellite Image Synthesis. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2603.02172) | [Project](https://github.com/mvrl/TerraDiT)]
 - GeoCore-9B: Towards Geo-Aware Generative Foundation Models in Earth Observation. NeurIPS'2026. [[Paper](https://www.alphaxiv.org/abs/2608.01896) | [Project](https://kaist-viclab.github.io/GeoCore-9B_site/)]
 - GeoGrain: Granularity-Aware Layout-to-Image Generation for Small Objects in Remote Sensing Imagery. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2611.38211) | [Project](https://kaist-viclab.github.io/GeoGrain_site/)]
+- Graph2Road: Remote Sensing Image Generation in Overpass Scenes Guided by Road Graphs. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2612.05330)]
 - ControlEarth: Controllable Ultra-High-Resolution Image Generation for Earth Observation. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2612.06315) | [Project](https://conquer997.github.io/ControlEarth/)]
+- SPoC: Training-Free Selective Positional Control for High-Resolution Remote-Sensing Diffusion. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2612.09512)]
+- ReInsGen: Visual Prior-Guided Layout-to-Image Generation for Remote Sensing. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2612.10337) | [Code](https://github.com/ReInsGen/ReInsGen.github.io)]
 
 ## Hyperspectral Image Generation
 
@@ -43,12 +46,15 @@
 - OmniRSI: Taming Latent Diffusion for Unified Multimodal Remote Sensing Image Generation. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2610.15414) | [Project](https://github.com/MiliLab/OmniRSI)]
 - WeatherDreamer: Learning a World Model from Multimodal Earth Observations. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2611.18393)]
 - EAGLE: Evidence-Aware Generative LatEnts for Any-Modal Earth Observation. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2611.39279) | [Project](https://buddhi19.github.io/EAGLE/)]
+- Alters: Unifying Remote Sensing Generation and Dense Prediction via Image Editing. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2612.12872)]
+- OASIS: Multi-Modal Oblique-to-Aerial Synthesis via Latent Spatial Priors in VLMs. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2612.13200)]
 
 ## Cross-Sensor Generation
 
 - SAR-to-RGB Translation with Latent Diffusion for Earth Observation. arXiv'2025. [[Paper](https://www.alphaxiv.org/abs/2504.11154)]
 - HuiYanEarth-SAR: A Foundation Model for High-Fidelity and Low-Cost Global Remote Sensing Imagery Generation. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2604.11444)]
 - AnyBand-Diff: A Unified Remote Sensing Image Generation and Band Repair Framework with Spectral Priors. ICML'2026. [[Paper](https://www.alphaxiv.org/abs/2605.14341)]
+- Learning Heterogeneous Spatial Frequency Mappings for SAR-to-Optical Image Translation via Mixture-of-Experts Routing. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2612.12350)]
 
 ## Geographic Generative Models
 
@@ -59,6 +65,7 @@
 - Controllable Satellite-to-Street-View Synthesis with Precise Pose Alignment and Zero-Shot Environmental Control. ICLR'2025. [[Paper](https://www.alphaxiv.org/abs/2502.03498)]
 - EcoMapper: Generative Modeling for Climate-Aware Satellite Imagery. ICML'2025. [[Paper](https://proceedings.mlr.press/v267/goktepe25a.html)] [[Code](https://github.com/maltevb/ecomapper)]
 - SatDreamer360: Multiview-Consistent Generation of Ground-Level Scenes from Satellite Imagery. ICLR'2026. [[Paper](https://www.alphaxiv.org/abs/2506.00600)]
+- Positive-only geospatial discovery through conditional generative modeling of mineral occurrences and geological structures. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2612.09411)]
 
 
 ## Climate Impact Visualization
@@ -72,3 +79,4 @@
 - A Multi-modal, Multi-GSD, Multi-scene Remote Sensing Dataset and Benchmark for Text-to-Image Generation. NeurIPS'2024. [[Paper](https://proceedings.neurips.cc/paper_files/paper/2024/hash/1697e3fb412da11dc9488249f9e7bbc9-Abstract-Datasets_and_Benchmarks_Track.html) | [Code](https://github.com/ljl5261/MMM-RS)]
 - Text2Earth: Unlocking Text-driven Remote Sensing Image Generation with a Global-Scale Dataset and a Foundation Model. GRSM'2025. [[Paper](https://www.alphaxiv.org/abs/2501.00895) | [Code](https://github.com/chen-yang-liu/Text2Earth)]
 - GeoDiv: Framework For Measuring Geographical Diversity In Text-To-Image Models. ICLR'2026. [[Paper](https://www.alphaxiv.org/abs/2602.22120) | [Project](https://abhipsabasu.github.io/geodiv) | [Code](https://github.com/moha23/geodiv)]
+- Graph2Road: Remote Sensing Image Generation in Overpass Scenes Guided by Road Graphs. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2612.05330)]

@@ -12,6 +12,7 @@
 - HSI-VAR: Rethinking Hyperspectral Restoration through Spatial-Spectral Visual Autoregression. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2602.00749)]
 - A Unified Foundation Model for All-in-One Multi-Modal Remote Sensing Image Restoration and Fusion with Language Prompting. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2604.05629) | [Project](https://github.com/yc-cui/LLaRS)]
 - HIR-ALIGN: Enhancing Hyperspectral Image Restoration via Diffusion-Based Data Generation. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2605.13581)]
+- SHARP: A Self-Improving Hyperspectral Agent for Restoration and Planning. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2612.07138) | [Code](https://github.com/ZhehuiWu/SHARP)]
 
 ## Image Super-Resolution
 
@@ -35,6 +36,7 @@
 ## Image Compression
 
 - COSMIC: Compress Satellite Image Efficiently via Diffusion Compensation. NeurIPS'2024. [[Paper](https://www.alphaxiv.org/abs/2410.01698)]
+- ZSHSI: Zero-Shot Hyperspectral Compression via Spectral Dimensionality Reduction. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2612.04809)]
 
 ## Spatial-Spectral Fusion
 
@@ -49,3 +51,4 @@
 - RainNet: A Large-Scale Imagery Dataset and Benchmark for Spatial Precipitation Downscaling. NeurIPS'2022. [[Paper](https://www.alphaxiv.org/abs/2012.09700) | [Project](https://neuralchen.github.io/RainNet/)]
 - AllClear: A Comprehensive Dataset and Benchmark for Cloud Removal in Satellite Imagery. NeurIPS'2024. [[Paper](https://www.alphaxiv.org/abs/2410.23891) | [Project](https://allclear.cs.cornell.edu) | [Code](https://github.com/Zhou-Hangyu/allclear)]
 - SenseBench: A Benchmark for Remote Sensing Low-Level Visual Perception and Description in Large Vision-Language Models. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2605.10576) | [Project](https://github.com/Zhong-Chenchen/SenseBench)]
+- Evaluating Super-Resolution Models for Real-World Sentinel-2 Applications: A Case Study. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2612.01662)]

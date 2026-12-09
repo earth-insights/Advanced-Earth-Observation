@@ -10,34 +10,34 @@
 - EarthMarker: Visual Prompt Learning for Region-level and Point-level Remote Sensing Imagery Comprehension. TGRS'2024. [[paper](https://www.alphaxiv.org/abs/2407.13596) | [code](https://github.com/wivizhang/EarthMarker)]
 - Aquila: A Hierarchically Aligned Visual-Language Model for Enhanced Remote Sensing Image Comprehension. arXiv'2024. [[paper](https://www.alphaxiv.org/abs/2411.06074)]
 - RSUniVLM: A Unified Vision Language Model for Remote Sensing via Granularity-oriented Mixture of Experts. arXiv'2024. [[paper](https://www.alphaxiv.org/abs/2412.05679) | [code](https://github.com/xuliu-cyber/RSUniVLM)]
+- EarthDial: Turning Multi-sensory Earth Observations to Interactive Dialogues. arXiv'2024. [[paper](https://openaccess.thecvf.com/content/CVPR2025/html/Soni_EarthDial_Turning_Multi-sensory_Earth_Observations_to_Interactive_Dialogues_CVPR_2025_paper.html) | [Code](https://github.com/hiyamdebary/EarthDial)]
 - REO-VLM: Transforming VLM to Meet Regression Challenges in Earth Observation. arXiv'2024. [[paper](https://www.alphaxiv.org/abs/2412.16583)]
 - UniRS: Unifying Multi-temporal Remote Sensing Tasks through Vision Language Models. arXiv'2024. [[paper](https://www.alphaxiv.org/abs/2412.20742)]
 - EarthVQA: Towards Queryable Earth via Relational Reasoning-Based Remote Sensing Visual Question Answering. AAAI'2024. [[Paper](https://ojs.aaai.org/index.php/AAAI/article/view/28357) | [Code](https://github.com/Junjue-Wang/EarthVQA)]
 - RingMoGPT: A Unified Remote Sensing Foundation Model for Vision, Language, and grounded tasks. TGRS'2024. [[paper](https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10777289)]
-- EarthDial: Turning Multi-sensory Earth Observations to Interactive Dialogues. arXiv'2024. [[paper](https://openaccess.thecvf.com/content/CVPR2025/html/Soni_EarthDial_Turning_Multi-sensory_Earth_Observations_to_Interactive_Dialogues_CVPR_2025_paper.html) | [Code](https://github.com/hiyamdebary/EarthDial)]
+- AllSpark: A Multimodal Spatiotemporal General Intelligence Model With Ten Modalities via Language as a Reference Framework. TGRS'2025. [[Paper](https://ieeexplore.ieee.org/abstract/document/10830573/) | [Code](https://github.com/GeoX-Lab/AllSpark)]
 - SkyEyeGPT: Unifying Remote Sensing Vision-Language Tasks via Instruction Tuning with Large Language Model. ISPRS P&RS'2025. [[paper](https://www.alphaxiv.org/abs/2401.09712) | [code](https://github.com/ZhanYang-nwpu/SkyEyeGPT)]
+
 - VHM: Versatile and Honest Vision Language Model for Remote Sensing Image Analysis. AAAI'2025. [[Paper](https://www.alphaxiv.org/abs/2403.20213v4) | [Code](https://github.com/opendatalab/VHM)]
-
 - TEOChat: A Large Vision-Language Assistant for Temporal Earth Observation Data. ICLR'2025. [[Paper](https://www.alphaxiv.org/abs/2410.06234) | [Code](https://github.com/ermongroup/TEOChat)]
-- LHRS-Bot-Nova: Improved Multimodal Large Language Model for Remote Sensing Vision-Language Interpretation. ISPRS P&RS'2025. [[paper](https://www.alphaxiv.org/abs/2411.09301) | [code](https://github.com/NJU-LHRS/LHRS-Bot)]
 
+- LHRS-Bot-Nova: Improved Multimodal Large Language Model for Remote Sensing Vision-Language Interpretation. ISPRS P&RS'2025. [[paper](https://www.alphaxiv.org/abs/2411.09301) | [code](https://github.com/NJU-LHRS/LHRS-Bot)]
 - GeoPix: Multi-Modal Large Language Model for Pixel-level Image Understanding in Remote Sensing. arXiv'2025. [[paper](https://www.alphaxiv.org/abs/2501.06828) | [Code](https://github.com/Norman-Ou/GeoPix)]
 - Quality-Driven Curation of Remote Sensing Vision-Language Data via Learned Scoring Models. arXiv'2025. [[paper](https://www.alphaxiv.org/abs/2503.00743)]
 - When Large Vision-Language Model Meets Large Remote Sensing Imagery: Coarse-to-Fine Text-Guided Token Pruning. ICCV'2025. [[Paper](https://www.alphaxiv.org/abs/2503.07588) | [Code](https://github.com/VisionXLab/LRS-VQA)]
 - Falcon: A Remote Sensing Vision-Language Foundation Model. arXiv'2025. [[Paper](https://www.alphaxiv.org/abs/2503.11070) | [Code](https://github.com/TianHuiLab/Falcon)]
 - OmniGeo: Towards a Multimodal Large Language Models for Geospatial Artificial Intelligence. arXiv'2025. [[paper](https://www.alphaxiv.org/abs/2503.16326)]
 - EagleVision: Object-level Attribute Multimodal LLM for Remote Sensing. arXiv'2025. [[paper](https://www.alphaxiv.org/abs/2503.23330) | [code](https://github.com/XiangTodayEatsWhat/EagleVision)]
+
 - XLRS-Bench: Could Your Multimodal LLMs Understand Extremely Large Ultra-High-Resolution Remote Sensing Imagery? CVPR'2025. [[Paper](https://www.alphaxiv.org/abs/2503.23771) | [Code](https://xlrs-bench.github.io/)]
 
 - GeoLLaVA-8K: Scaling Remote-Sensing Multimodal Large Language Models to 8K Resolution. NeurlPS'2025. [[Paper](https://www.alphaxiv.org/abs/2505.21375) | [Code](https://github.com/MiliLab/GeoLLaVA-8K)]
-
 - Remote Sensing Large Vision-Language Model: Semantic-augmented Multi-level Alignment and Semantic-aware Expert Modeling. arXiv'2025. [[Paper](https://www.alphaxiv.org/abs/2506.21863)]
 - UrbanLLaVA: A Multi-modal Large Language Model for Urban Intelligence with Spatial Reasoning and Understanding. ICCV'2025. [[Paper](https://www.alphaxiv.org/abs/2506.23219) | [Code](https://github.com/tsinghua-fib-lab/UrbanLLaVA)]
 - Few-Shot Vision-Language Reasoning for Satellite Imagery via Verifiable Rewards. arXiv'2025. [[Paper](https://www.alphaxiv.org/abs/2507.21745)]
 - Zero-Shot Multi-Spectral Learning: Reimagining a Generalist Multimodal Gemini 2.5 Model for Remote Sensing Applications. arXiv'2025. [[Paper](https://www.alphaxiv.org/abs/2509.19087)]
 - GeoVLM-R1: Reinforcement Fine-Tuning for Improved Remote Sensing Reasoning. arXiv'2025. [[Paper](https://www.alphaxiv.org/abs/2509.25026) | [Code](https://mustansarfiaz.github.io/GeoVLM-R1/)]
 - GeoDiT: A Diffusion-based Vision-Language Model for Geospatial Understanding. arXiv'2025. [[Paper](https://www.alphaxiv.org/abs/2512.02505)]
-- AllSpark: A Multimodal Spatiotemporal General Intelligence Model With Ten Modalities via Language as a Reference Framework. TGRS'2025. [[Paper](https://ieeexplore.ieee.org/abstract/document/10830573/) | [Code](https://github.com/GeoX-Lab/AllSpark)]
 
 - More with Less: a Large Scale Remote Sensing VLM with a Simple Recipe. ACCV'2026. [[Paper](https://www.alphaxiv.org/abs/2607.15942) | [Code](https://github.com/insait-institute/MLRS)]
 
@@ -57,6 +57,7 @@
 - Earth-OneVision: Extending Remote Sensing Multimodal Large Language Models to More Sensor Modalities and Tasks. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2606.10819)]
 - Lightweight Adaptation of General-Purpose VLMs for Multispectral and SAR Image Understanding. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2609.02187)]
 - Towards True Multispectral Vision-Language Models for Earth Observation. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2611.40970)]
+- Generalist VLMs Are (Almost) Natural Earth Observers. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2612.06651)]
 - Unified Sequence Modeling for Remote Sensing: A Parameter-Efficient Foundation Model via Prompt-Driven Granularity Alignment. IJCAI'2026. [[Paper](https://ijcai.org/proceedings/2026/162)]
 
 ## Grounded Reasoning and Reinforcement Learning
@@ -82,6 +83,8 @@
 - GeoArbiter: Verifiability-Guided Grounding for Remote-Sensing Multimodal LLMs. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2608.00877)]
 
 - ReDiS: Reasoning-Diagnosis Self-Evolution for Multimodal Reasoning in Remote Sensing. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2610.18388)]
+- Where Sight Ends, Silence Begins: CLEG, an Evidence-Sufficiency Discriminator for Vision-Language Models. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2612.07039)]
+- DisasterSAGE: Evidence-to-Action Learning for Disaster Response from Remote Sensing. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2612.10599)]
 - Grounding What Matters: Evidence-Aware Credit Assignment for Remote Sensing Reasoning. EMNLP'2026. [[Paper](https://aclanthology.org/2026.emnlp-main.2269/)]
 - GR1: Reinforcement-Enhanced LLM for Geoscience Reasoning. ACL Findings'2026. [[Paper](https://aclanthology.org/2026.findings-acl.1140/) | [Code](https://github.com/xyl-alter/GR1)]
 
@@ -104,6 +107,7 @@
 - Towards Interactive Global Geolocation Assistant. ECCV'2026. [[Paper](https://www.alphaxiv.org/abs/2412.08907) | [Project](https://huggingface.co/datasets/kendouvg/MG-Geo)]
 - Spatial-RAG: Spatial Retrieval Augmented Generation for Real-World Geospatial Reasoning Questions. Findings of ACL'2026. [[Paper](https://www.alphaxiv.org/abs/2502.18470)]
 - GeoGR²: Zero-Shot Geospatial Inference via Geostatistically-Guided Iterative Refinement with LLMs. EMNLP Findings'2026. [[Paper](https://www.alphaxiv.org/abs/2508.04080)]
+- GeoSeek: Are We Ready for Planetary-Scale Earth Observation?. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2612.03873) | [Code](https://github.com/insait-institute/GeoSeek-interface)]
 - AeroVerifier: A Typed Spatial Verifier for Frozen Vision-Language Models in Aerial Visual Question Answering. EMNLP Findings'2026. [[Paper](https://aclanthology.org/2026.findings-emnlp.1125/)]
 
 
@@ -112,6 +116,7 @@
 - Semantic-Geometric Dual Compression: Training-Free Visual Token Reduction for Ultra-High-Resolution Remote Sensing Understanding. ECCV'2026. [[Paper](https://www.alphaxiv.org/abs/2604.11122)]
 - UHR-BAT: Budget-Aware Token Compression Vision-Language model for Ultra-High-Resolution Remote Sensing. ICML'2026. [[Paper](https://www.alphaxiv.org/abs/2604.13565)]
 - RSPrune: Removal-Sensitivity-Guided Visual Token Pruning for Ultra-High-Resolution Remote Sensing MLLMs. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2612.06109) | [Code](https://github.com/sihang-ok/RSPrune)]
+- FOVIS: FOveated VISion for Ultra-High-Resolution Remote Sensing Reasoning. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2612.13625) | [Code](https://github.com/kiki-zyq/FOVIS)]
 
 ## Earth System and Ocean Language Models
 
@@ -126,6 +131,7 @@
 ## Spatiotemporal Urban Language Models
 
 - UrbanGPT: Spatio-Temporal Large Language Models. KDD'2024. [[Paper](https://www.alphaxiv.org/abs/2403.00813) | [Project](https://urban-gpt.github.io/) | [Code](https://github.com/HKUDS/UrbanGPT)]
+- UrbanAtlas: An Agentic Vision-Language Model for Spatio-Temporal Reasoning in Dynamic Urban Sensing. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2612.07530)]
 
 ## Urban Planning and Map Understanding
 
@@ -183,4 +189,5 @@
 - Benchmarking Answer-Grounding Consistency in Remote Sensing Visual Question Answering. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2610.13636) | [Project](https://github.com/pingggg516/AESP-Evaluation)]
 - RICapBench: A Fine-Grained Visual Understanding Benchmark Dataset for Vision-Language Models in Remote Sensing. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2611.16413) | [Project](https://github.com/Xldln/RICapBench)]
 - SARFACT: Benchmarking Task Answers and Visual Evidence for SAR Vision-Language Understanding. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2612.03378)]
+- FOVIS: FOveated VISion for Ultra-High-Resolution Remote Sensing Reasoning. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2612.13625) | [Code](https://github.com/kiki-zyq/FOVIS)]
 - UrbanGeoEval: A City-Scale Benchmark for Evaluating Large Language Models in Geospatial Reasoning. ACL'2026. [[Paper](https://aclanthology.org/2026.acl-long.1867/) | [Code](https://github.com/mtskyyy/UrbanGeoEval)]

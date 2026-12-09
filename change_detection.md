@@ -23,6 +23,7 @@
 - The Change You Want To Detect: Semantic Change Detection In Earth Observation With Hybrid Data Generation. CVPR'2025. [[Paper](https://openaccess.thecvf.com/content/CVPR2025/html/Benidir_The_Change_You_Want_To_Detect_Semantic_Change_Detection_In_CVPR_2025_paper.html)]
 
 - ChangeBridge: Spatiotemporal Image Generation with Multimodal Controls for Remote Sensing. CVPR'2026. [[Paper](https://www.alphaxiv.org/abs/2507.04678)]
+- Alters: Unifying Remote Sensing Generation and Dense Prediction via Image Editing. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2612.12872)]
 - DreamCD: A change-label-free framework for change detection via a weakly conditional semantic diffusion model in optical VHR imagery. JAG'2026. [[Paper](https://www.sciencedirect.com/science/article/pii/S1569843226000415) | [Code](https://github.com/tangkai-RS/DreamCD)]
 
 ## Open-Vocabulary Change Detection
@@ -39,10 +40,12 @@
 - ReA-OVCD: Reliability-Aware Open-Vocabulary Change Detection via Semantic and Spatial Refinement. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2606.20032) | [Code](https://github.com/Funny0101/ReA-OVCD)]
 - CogVis: Must Open-Vocabulary Change Detection Perceive the Scene Anew for Every Query?. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2608.06150) | [Code](https://github.com/KotlinWang/CogVis)]
 - Look Back Before You Change: Exploring Multimodal LLM Feedback for Training-free Open-Vocabulary Change Detection. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2611.38701)]
+- Finding Changes on Earth: Open-Vocabulary Change Localization in Earth Observation. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2612.13564)]
 
 ## Question Answering and Grounding
 
 - Show Me What and Where has Changed? Question Answering and Grounding for Remote Sensing Change Detection. arXiv'2024. [[Paper](https://www.alphaxiv.org/abs/2410.23828) | [Code](https://github.com/like413/VisTA)]
+- The Change You Want To Talk About: Spatial and narrative Change Detection in Earth Observation with a single VLM architecture. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2612.03848)]
 
 
 ## Foundation Models for Change Detection
@@ -61,6 +64,7 @@
 - BTCChat: Advancing Remote Sensing Bi-temporal Change Captioning with Multimodal Large Language Model. arXiv'2025. [[Paper](https://www.alphaxiv.org/abs/2509.05895) | [Project](https://github.com/IntelliSensing/BTCChat)]
 - Referring Change Detection in Remote Sensing Imagery. arXiv'2025. [[Paper](https://www.alphaxiv.org/abs/2512.11719) | [Project](https://yilmazkorkmaz1.github.io/RCD/)]
 - From Coordinates to Candidate Regions: Temporal Change Localization via Region Selection in Remote Sensing Multimodal LLMs. EMNLP Findings'2026. [[Paper](https://www.alphaxiv.org/abs/2609.08391) | [Code](https://github.com/juwan-kr/RS-RegionSelect)]
+- GloSAR-CDC: A Global-Scale Benchmark for Bi-Temporal SAR Change Detection and Change Captioning. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2612.11056) | [Code](https://github.com/hitjiao/GloSAR-CDC)]
 
 ## Street-View and Urban Change
 
@@ -78,3 +82,5 @@
 - Towards Comprehensive Interactive Change Understanding in Remote Sensing: A Large-scale Dataset and Dual-granularity Enhanced VLM. [[Paper](https://www.alphaxiv.org/abs/2509.23105)]
 - Open-vocabulary generative vision-language models for creating a large-scale remote sensing change detection dataset. [[Paper](https://www.sciencedirect.com/science/article/pii/S0924271625001595?ref=pdf_download&fr=RR-2&rr=9dc7a1840bc03dbd) | [Code](http://gpcv.whu.edu.cn/data)]
 - RSRCC: A Remote Sensing Regional Change Comprehension Benchmark Constructed via Retrieval-Augmented Best-of-𝑁 Ranking. NeurIPS'2026. [[Paper](https://www.alphaxiv.org/abs/2604.20623)]
+- GloSAR-CDC: A Global-Scale Benchmark for Bi-Temporal SAR Change Detection and Change Captioning. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2612.11056) | [Code](https://github.com/hitjiao/GloSAR-CDC)]
+- Finding Changes on Earth: Open-Vocabulary Change Localization in Earth Observation. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2612.13564)]

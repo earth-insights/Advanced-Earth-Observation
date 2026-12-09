@@ -46,6 +46,16 @@ Its coverage matrix distinguishes title scanning from completed abstract and
 citation review; candidate hits are not automatically added to the library.
 The temporary expansion schedule is separate from weekly maintenance.
 
+For each routine pass, read the actual paper cards in the alphaXiv topic feed
+in latest-first order, continuing through the previous coverage checkpoint with
+a recent overlap. An HTTP 200 landing-page shell without cards is a failed feed
+check. Use the signed-in visible page when necessary. Save the reviewed date
+range, boundary paper, identifiers, and per-paper include/already-present/exclude
+decisions in `research/maintenance/`; record overview generation separately from
+editorial selection. Report reviewed, added, excluded, and pending counts. Do not
+stop at an arbitrary number of additions or silently drop relevant papers while
+their overviews are queued. Preserve pending records for the next pass.
+
 Datasets and benchmarks belong under `## Datasets & Benchmarks` in the relevant
 research topic, without finer groupings or `###` headings inside this section.
 Merge its paper entries in chronological order. Treat this as an ordinary

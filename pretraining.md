@@ -6,27 +6,27 @@ See also [surveys](surveys.md), [benchmarks](benchmarks.md), and [Earth observat
 
 
 - MTP: Advancing Remote Sensing Foundation Model via Multi-Task Pretraining. JSTARS'2024. [[Paper](https://www.alphaxiv.org/abs/2403.13430) | [Code](https://github.com/ViTAE-Transformer/MTP)]
+- HyperFree: A Channel-adaptive and Tuning-free Foundation Model for Hyperspectral Remote Sensing Imagery. CVPR'2025. [[Paper](https://openaccess.thecvf.com/content/CVPR2025/html/Li_HyperFree_A_Channel-adaptive_and_Tuning-free_Foundation_Model_for_Hyperspectral_Remote_CVPR_2025_paper.html) | [Code](https://github.com/Jingtao-Li-CVer/HyperFree)]
 - MoSAiC: Multi-Modal Multi-Label Supervision-Aware Contrastive Learning for Remote Sensing. arXiv'2025. [[Paper](https://www.alphaxiv.org/abs/2507.08683)]
 - S5: Scalable Semi-Supervised Semantic Segmentation in Remote Sensing. arXiv'2025. [[Paper](https://www.alphaxiv.org/abs/2508.12409) | [Code](https://github.com/MiliLab/S5)]
 - Multi-modal Co-learning for Earth Observation: Enhancing single-modality models via modality collaboration. arXiv'2025. [[Paper](https://www.alphaxiv.org/abs/2510.19579)]
-- HyperFree: A Channel-adaptive and Tuning-free Foundation Model for Hyperspectral Remote Sensing Imagery. CVPR'2025. [[Paper](https://openaccess.thecvf.com/content/CVPR2025/html/Li_HyperFree_A_Channel-adaptive_and_Tuning-free_Foundation_Model_for_Hyperspectral_Remote_CVPR_2025_paper.html) | [Code](https://github.com/Jingtao-Li-CVer/HyperFree)]
 
 ## Image Contrastive Learning
 
-- Self-Supervised Learning of Remote Sensing Scene Representations Using Contrastive Multiview Coding. CVPRW'2021. [[Paper](https://openaccess.thecvf.com/content/CVPR2021W/EarthVision/html/Stojnic_Self-Supervised_Learning_of_Remote_Sensing_Scene_Representations_Using_Contrastive_Multiview_CVPRW_2021_paper.html) | [Code](https://github.com/vladan-stojnic/CMC-RSSR)]
 - Geography-Aware Self-Supervised Learning. ICCV'2021. [[Paper](https://openaccess.thecvf.com/content/ICCV2021/html/Ayush_Geography-Aware_Self-Supervised_Learning_ICCV_2021_paper.html) | [Code](https://github.com/sustainlab-group/geography-aware-ssl)]
+- Self-Supervised Learning of Remote Sensing Scene Representations Using Contrastive Multiview Coding. CVPRW'2021. [[Paper](https://openaccess.thecvf.com/content/CVPR2021W/EarthVision/html/Stojnic_Self-Supervised_Learning_of_Remote_Sensing_Scene_Representations_Using_Contrastive_Multiview_CVPRW_2021_paper.html) | [Code](https://github.com/vladan-stojnic/CMC-RSSR)]
 - Seasonal Contrast: Unsupervised Pre-Training From Uncurated Remote Sensing Data. ICCV'2021. [[Paper](https://openaccess.thecvf.com/content/ICCV2021/html/Manas_Seasonal_Contrast_Unsupervised_Pre-Training_From_Uncurated_Remote_Sensing_Data_ICCV_2021_paper.html) | [Code](https://github.com/ServiceNow/seasonal-contrast)]
-- Self-supervised Vision Transformers for Joint SAR-optical Representation Learning. IGARSS'2022. [[Paper](https://www.alphaxiv.org/abs/2204.05381) | [Code](https://github.com/zhu-xlab/DINO-MM)]
 - Self-Supervised Material and Texture Representation Learning for Remote Sensing Tasks. CVPR'2022. [[Paper](https://openaccess.thecvf.com/content/CVPR2022/html/Akiva_Self-Supervised_Material_and_Texture_Representation_Learning_for_Remote_Sensing_Tasks_CVPR_2022_paper.html)]
+- Self-supervised Vision Transformers for Joint SAR-optical Representation Learning. IGARSS'2022. [[Paper](https://www.alphaxiv.org/abs/2204.05381) | [Code](https://github.com/zhu-xlab/DINO-MM)]
 - Self-supervised Vision Transformers for Land-cover Segmentation and Classification. CVPRW'2022. [[Paper](https://openaccess.thecvf.com/content/CVPR2022W/EarthVision/html/Scheibenreif_Self-Supervised_Vision_Transformers_for_Land-Cover_Segmentation_and_Classification_CVPRW_2022_paper.html) | [Code](https://github.com/HSG-AIML/SSLTransformerRS)]
 - Towards Geospatial Foundation Models via Continual Pretraining. ICCV'2023. [[Paper](https://www.alphaxiv.org/abs/2302.04476) | [Code](https://github.com/mmendiet/GFM)]
 - CMID: A Unified Self-Supervised Learning Framework for Remote Sensing Image Understanding. TGRS'2023. [[Paper](https://www.alphaxiv.org/abs/2304.09670) | [Code](https://github.com/NJU-LHRS/official-CMID)]
 - CROMA: Remote Sensing Representations with Contrastive Radar-Optical Masked Autoencoders. NeurIPS'23. [[Paper](https://www.alphaxiv.org/abs/2311.00566) | [Code](https://github.com/antofuller/CROMA)]
+- Cross-Scale MAE: A Tale of Multiscale Exploitation in Remote Sensing. NeurIPS'23. [[Paper](https://openreview.net/pdf?id=5oEVdOd6TV) | [Code](https://github.com/aicip/Cross-Scale-MAE)]
 - Multi-Modal Multi-Objective Contrastive Learning for Sentinel-1/2 Imagery. CVPRW'2023. [[Paper](https://openaccess.thecvf.com/content/CVPR2023W/EarthVision/html/Prexl_Multi-Modal_Multi-Objective_Contrastive_Learning_for_Sentinel-12_Imagery_CVPRW_2023_paper.html)]
 - Change-Aware Sampling and Contrastive Learning for Satellite Images. CVPR'2023. [[Paper](https://openaccess.thecvf.com/content/CVPR2023/html/Mall_Change-Aware_Sampling_and_Contrastive_Learning_for_Satellite_Images_CVPR_2023_paper.html) | [Code](https://github.com/utkarshmall13/CACo)]
-- Cross-Scale MAE: A Tale of Multiscale Exploitation in Remote Sensing. NeurIPS'23. [[Paper](https://openreview.net/pdf?id=5oEVdOd6TV) | [Code](https://github.com/aicip/Cross-Scale-MAE)]
-- SkySense: A Multi-Modal Remote Sensing Foundation Model Towards Universal Interpretation for Earth Observation Imagery. CVPR'2024. [[Paper](https://www.alphaxiv.org/abs/2312.10115)]
 - Extending global-local view alignment for self-supervised learning with remote sensing imagery. CVPRW'2024. [[Paper](https://openaccess.thecvf.com/content/CVPR2024W/WiCV/html/Wanyan_Extending_Global-local_View_Alignment_for_Self-supervised_Learning_with_Remote_Sensing_CVPRW_2024_paper.html) | [Code](https://github.com/WennyXY/DINO-MC)]
+- SkySense: A Multi-Modal Remote Sensing Foundation Model Towards Universal Interpretation for Earth Observation Imagery. CVPR'2024. [[Paper](https://www.alphaxiv.org/abs/2312.10115)]
 - RS-vHeat: Heat Conduction Guided Efficient Remote Sensing Foundation Model. ICCV'2025. [[Paper](https://www.alphaxiv.org/abs/2411.17984)]
 - Panopticon: Advancing Any-Sensor Foundation Models for Earth Observation. arXiv'2025. [[Paper](https://www.alphaxiv.org/abs/2503.10845) | [Code](https://github.com/Panopticon-FM/panopticon)]
 - Towards Privacy-preserved Pre-training of Remote Sensing Foundation Models with Federated Mutual-guidance Learning. ICCV'2025. [[Paper](https://www.alphaxiv.org/abs/2503.11051)]
@@ -34,12 +34,13 @@ See also [surveys](surveys.md), [benchmarks](benchmarks.md), and [Earth observat
 - SkySense V2: A Unified Foundation Model for Multi-modal Remote Sensing. ICCV'2025. [[Paper](https://www.alphaxiv.org/abs/2507.13812)]
 - DINOv3. arXiv'2025. [[Paper](https://www.alphaxiv.org/abs/2508.10104) | [Code](https://github.com/facebookresearch/dinov3)]
 - SatDINO: A Deep Dive into Self-Supervised Pretraining for Remote Sensing. arXiv'2025. [[Paper](https://www.alphaxiv.org/abs/2508.21402) | [Code](https://github.com/strakaj/SatDINO)]
+- Dual Encoder Vision Language Model for Transductive Zero-shot Land Usage Classification. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2612.07564)]
 
 ## Masked Image Modeling
 
 - SatMAE: Pre-training Transformers for Temporal and Multi-Spectral Satellite Imagery. NeurIPS'2022. [[Paper](https://proceedings.neurips.cc/paper_files/paper/2022/hash/01c561df365429f33fcd7a7faa44c985-Abstract-Conference.html) | [Code](https://github.com/sustainlab-group/SatMAE)]
-- RingMo: A remote sensing foundation model with masked image modeling. TGRS'2022. [[Paper](https://ieeexplore.ieee.org/abstract/document/9844015) | [Code](https://github.com/comeony/RingMo)]
 - Advancing plain vision transformer toward remote sensing foundation model. TGRS'2022. [[Paper](https://ieeexplore.ieee.org/abstract/document/9956816) | [Code](https://github.com/ViTAE-Transformer/Remote-Sensing-RVSA)]
+- RingMo: A remote sensing foundation model with masked image modeling. TGRS'2022. [[Paper](https://ieeexplore.ieee.org/abstract/document/9844015) | [Code](https://github.com/comeony/RingMo)]
 - Scale-MAE: A Scale-Aware Masked Autoencoder for Multiscale Geospatial Representation Learning. ICCV'2023. [[Paper](https://www.alphaxiv.org/abs/2212.14532) | [Code](https://github.com/bair-climate-initiative/scale-mae)]
 - Towards Geospatial Foundation Models via Continual Pretraining. ICCV'2023. [[Paper](https://www.alphaxiv.org/abs/2302.04476) | [Code](https://github.com/mmendiet/GFM)]
 - A Billion-scale Foundation Model for Remote Sensing Images. arXiv'2023. [[Paper](https://www.alphaxiv.org/abs/2304.05215)]
@@ -52,6 +53,7 @@ See also [surveys](surveys.md), [benchmarks](benchmarks.md), and [Earth observat
 - Cross-Scale MAE: A Tale of Multiscale Exploitation in Remote Sensing. NeurIPS'23. [[Paper](https://openreview.net/pdf?id=5oEVdOd6TV) | [Code](https://github.com/aicip/Cross-Scale-MAE)]
 - Masked vision transformers for hyperspectral image classification. CVPRW'2023. [[Paper](https://openaccess.thecvf.com/content/CVPR2023W/EarthVision/html/Scheibenreif_Masked_Vision_Transformers_for_Hyperspectral_Image_Classification_CVPRW_2023_paper.html) | [Code](https://github.com/HSG-AIML/MaskedSST)]
 - SpectralGPT: Spectral Remote Sensing Foundation Model. TPAMI'2024. [[Paper](https://www.alphaxiv.org/abs/2311.07113) | [Code](https://github.com/danfenghong/IEEE_TPAMI_SpectralGPT)]
+- Predicting Gradient is Better: Exploring Self-Supervised Learning for SAR ATR with a Joint-Embedding Predictive Architecture. ISPRS JP&RS'2024. [[Paper](https://www.sciencedirect.com/science/article/pii/S0924271624003514) | [Code](https://github.com/waterdisappear/SAR-JEPA)]
 - Rethinking Transformers Pre-training for Multi-Spectral Satellite Imagery. CVPR'2024. [[Paper](https://www.alphaxiv.org/abs/2403.05419) | [Code](https://github.com/techmn/satmae_pp)]
 - Neural Plasticity-Inspired Foundation Model for Observing the {Earth} Crossing Modalities. arXiv'2024. [[Paper](https://www.alphaxiv.org/abs/2403.15356) | [Code](https://github.com/zhu-xlab/DOFA)]
 - Bridging Remote Sensors with Multisensor Geospatial Foundation Models. CVPR'2024. [[Paper](https://www.alphaxiv.org/abs/2404.01260) | [Code](https://github.com/boranhan/Geospatial_Foundation_Models)]
@@ -64,7 +66,6 @@ See also [surveys](surveys.md), [benchmarks](benchmarks.md), and [Earth observat
 - SatVision-TOA: A Geospatial Foundation Model for Coarse-Resolution All-Sky Remote Sensing Imagery. arXiv'2024. [[Paper](https://www.alphaxiv.org/abs/2411.17000)]
 - Prithvi-EO-2.0: A Versatile Multi-Temporal Foundation Model for Earth Observation Applications. arXiv'2024. [[Paper](https://www.alphaxiv.org/abs/2412.02732) | [Code](https://github.com/NASA-IMPACT/Prithvi-EO-2.0)]
 - S2MAE: A Spatial-Spectral Pretraining Foundation Model for Spectral Remote Sensing Data. CVPR'2024. [[Paper](https://openaccess.thecvf.com/content/CVPR2024/papers/Li_S2MAE_A_Spatial-Spectral_Pretraining_Foundation_Model_for_Spectral_Remote_Sensing_CVPR_2024_paper.pdf)]
-- Predicting Gradient is Better: Exploring Self-Supervised Learning for SAR ATR with a Joint-Embedding Predictive Architecture. ISPRS JP&RS'2024. [[Paper](https://www.sciencedirect.com/science/article/pii/S0924271624003514) | [Code](https://github.com/waterdisappear/SAR-JEPA)]
 - FoMo: Multi-Modal, Multi-Scale and Multi-Task Remote Sensing Foundation Models for Forest Monitoring. AAAI'2025. [[Paper](https://www.alphaxiv.org/abs/2312.10114) | [Code](https://github.com/RolnickLab/FoMo-Bench)]
 - HyperSIGMA: Hyperspectral Intelligence Comprehension Foundation Model. TPAMI'2025. [[Paper](https://www.alphaxiv.org/abs/2406.11519) | [Code](https://github.com/WHU-Sigma/HyperSIGMA)]
 - Harnessing Massive Satellite Imagery with Efficient Masked Image Modeling. ICCV'2025. [[Paper](https://www.alphaxiv.org/abs/2406.11933) | [Code](https://github.com/MiliLab/SelectiveMAE)]
@@ -94,30 +95,31 @@ See also [surveys](surveys.md), [benchmarks](benchmarks.md), and [Earth observat
 - RemoteCLIP: A Vision Language Foundation Model for Remote Sensing. TGRS'2024. [[Paper](https://www.alphaxiv.org/abs/2306.11029) | [Code](https://github.com/ChenDelong1999/RemoteCLIP)]
 
 
+- Remote Sensing Vision-Language Foundation Models without Annotations via Ground Remote Alignment. ICLR'2024. [[Paper](https://graft.cs.cornell.edu/static/pdfs/graft_paper.pdf) | [Code](https://github.com/utkarshmall13/GRAFT)]
 - Incorporating Geo-Diverse Knowledge into Prompting for Increased Geographical Robustness in Object Recognition. CVPR'2024. [[Paper](https://www.alphaxiv.org/abs/2401.01482)]
 - Mind the Modality Gap: Towards a Remote Sensing Vision-Language Model via Cross-modal Alignment. arXiv'2024. [[Paper](https://www.alphaxiv.org/abs/2402.09816) | [Project](https://github.com/Orion-AI-Lab/MindTheModalityGap)]
 - Contrastive ground-level image and remote sensing pre-training improves representation learning for natural world imagery. ECCV'2024. [[Paper](https://www.alphaxiv.org/abs/2409.19439)]
-- Remote Sensing Vision-Language Foundation Models without Annotations via Ground Remote Alignment. ICLR'2024. [[Paper](https://graft.cs.cornell.edu/static/pdfs/graft_paper.pdf) | [Code](https://github.com/utkarshmall13/GRAFT)]
+
+- RSTeller: Scaling up visual language modeling in remote sensing with rich linguistic semantics from openly available data and large language models. ISPRS P&RS'2025. [[Paper](https://doi.org/10.1016/j.isprsjprs.2025.05.002) | [Code](https://github.com/SlytherinGe/RSTeller)]
 
 - SenCLIP: Enhancing zero-shot land-use mapping for Sentinel-2 with ground-level prompting. WACV'2025. [[Paper](https://www.alphaxiv.org/abs/2412.08536) | [Code](https://github.com/pallavijain-pj/SenCLIP)]
-
 - FLAVARS: A Multimodal Foundational Language and Vision Alignment Model for Remote Sensing. arXiv'2025. [[Paper](https://www.alphaxiv.org/abs/2501.08490)]
 - A Vision-Language Framework for Multispectral Scene Representation Using Language-Grounded Features. arXiv'2025. [[Paper](https://www.alphaxiv.org/abs/2501.10144)]
 - DOFA-CLIP: Multimodal Vision-Language Foundation Models for Earth Observation. arXiv'2025. [[Paper](https://www.alphaxiv.org/abs/2503.06312) | [Code](https://github.com/xiong-zhitong/DOFA-CLIP)]
 - A Recipe for Improving Remote Sensing VLM Zero Shot Generalization. arXiv'2025. [[Paper](https://www.alphaxiv.org/abs/2503.08722)]
 - Beyond the Visible: Multispectral Vision-Language Learning for Earth Observation. ECML PKDD'2025. [[Paper](https://www.alphaxiv.org/abs/2503.15969) | [Code](https://github.com/IBM/MS-CLIP)]
 - LRSCLIP: A Vision-Language Foundation Model for Aligning Remote Sensing Image with Longer Text. arXiv'2025. [[Paper](https://www.alphaxiv.org/abs/2503.19311)]
+
+
 - CLOSP: A Unified Semantic Space for SAR, MSI, and Text in Remote Sensing. arXiv'2025. [[Paper](https://www.alphaxiv.org/abs/2507.10403)]
-
-
 - TimeSenCLIP: A Vision-Language Model for Remote Sensing Using Single-Pixel Time Series. arXiv'2025. [[Paper](https://www.alphaxiv.org/abs/2508.11919) | [Code](https://github.com/pallavijain-pj/TimeSenCLIP)]
 - Annotation-Free Open-Vocabulary Segmentation for Remote-Sensing Images. arXiv'2025. [[Paper](https://www.alphaxiv.org/abs/2508.18067) | [Code](https://github.com/earth-insights/SegEarth-OV-2)]
 - Beyond AlphaEarth: Toward Human-Centered Spatial Representation via POI-Guided Contrastive Learning. arXiv'2025. [[Paper](https://www.alphaxiv.org/abs/2510.09894) | [Code](https://github.com/inwind0212/AETHER)]
 - SARVLM: A Vision Language Foundation Model for Semantic Understanding and Target Recognition in SAR Imagery. arXiv'2025. [[Paper](https://www.alphaxiv.org/abs/2510.22665)]
-- RSTeller: Scaling up visual language modeling in remote sensing with rich linguistic semantics from openly available data and large language models. ISPRS P&RS'2025. [[Paper](https://doi.org/10.1016/j.isprsjprs.2025.05.002) | [Code](https://github.com/SlytherinGe/RSTeller)]
 - SLIP-RS: Structured-Attribute Language-Image Pre-Training for Remote Sensing Object Detection. ICML'2026. [[Paper](https://www.alphaxiv.org/abs/2605.23144)]
 - AlignJEPA: Predictive Vision-Language Alignment for Remote Sensing Foundation Models. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2608.15456)]
 - Exploring the Potential of Contrastive Language-Image Pre-training for Multi-Source Remote Sensing Data. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2609.03391)]
+- Sat360: Mask-Guided Text Alignment for Satellite Images. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2612.06606)]
 - SARCLIP: a multimodal foundation framework for SAR imagery via contrastive language-image pre-training. ISPRS P&RS'2026. [[Paper](https://doi.org/10.1016/j.isprsjprs.2025.10.017) | [Code](https://github.com/CAESAR-Radi/SARCLIP)]
 
 ## Multimodal Embeddings
@@ -134,8 +136,8 @@ See [Earth observation embeddings](embeddings.md) for TESSERA, VLM2GeoVec, Geo-E
 
 ## POI-Location Contrastive Learning
 
-- Enriching location representation with detailed semantic information. [[Paper](https://www.alphaxiv.org/abs/2506.02744) | [Code](https://github.com/xlwang233/CaLLiPer)]
 - Multi-modal contrastive learning of urban space representations from POI data. [[Paper](https://www.sciencedirect.com/science/article/pii/S0198971525000523) | [Code](https://github.com/xlwang233/CaLLiPer)]
+- Enriching location representation with detailed semantic information. [[Paper](https://www.alphaxiv.org/abs/2506.02744) | [Code](https://github.com/xlwang233/CaLLiPer)]
 
 ## Generative
 
@@ -191,6 +193,7 @@ See [Earth observation embeddings](embeddings.md) for TESSERA, VLM2GeoVec, Geo-E
 - SIMPLER: Efficient Foundation Model Adaptation via Similarity-Guided Layer Pruning for Earth Observation. ECCV'2026. [[Paper](https://www.alphaxiv.org/abs/2603.19873)]
 - Reuse, Don't Retrain: Efficient, Modality-Versatile Geospatial Foundation Models through Feature Distillation. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2610.32566)]
 - Pale Blue Dot on a Dime: Compute-Efficient Foundation Model Pretraining for Remote Sensing. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2612.03025)]
+- Dual-Branch Adaptation of Geospatial Foundation Models for Satellite Image Time Series. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2612.11516)]
 
 ## SAR and Hyperspectral Foundation Models
 
@@ -273,3 +276,4 @@ See [Earth observation embeddings](embeddings.md) for TESSERA, VLM2GeoVec, Geo-E
 - FM4SAR-Bench 1.0: Towards A Fair Benchmark for Evaluating Foundation Models for SAR Image Interpretation. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2611.27158)]
 - geo-eval-harness: An Evaluation Harness for Geospatial Foundation Models. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2611.33990) | [Project](https://github.com/torchgeo/geo-eval-harness)]
 - Analemma $\infty$: A Temporal Benchmark for Geospatial Foundation Models. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2611.34240)]
+- Automated Evaluation Framework for Training Remote Sensing Foundation Models. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2612.11413)]

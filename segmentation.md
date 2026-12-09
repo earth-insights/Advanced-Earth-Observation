@@ -4,6 +4,9 @@
 
 - Text2Seg: Remote Sensing Image Semantic Segmentation via Text-Guided Visual Foundation Models. arXiv'2023. [[Paper](https://www.alphaxiv.org/abs/2304.10597) | [Project](https://github.com/zhangjielu321/Text2Seg)]
 - Open-Vocabulary Remote Sensing Image Semantic Segmentation. TGRS'2025. [[Paper](https://www.alphaxiv.org/abs/2409.07683) | [Code](https://github.com/caoql98/OVRS)]
+- Segearth-OV: Towards training-free open-vocabulary segmentation for remote sensing images. CVPR'2025. [[Paper](https://openaccess.thecvf.com/content/CVPR2025/html/Li_SegEarth-OV_Towards_Training-Free_Open-Vocabulary_Segmentation_for_Remote_Sensing_Images_CVPR_2025_paper.html) | [Code](https://github.com/likyoo/SegEarth-OV)]
+- Towards open-vocabulary remote sensing image semantic segmentation. AAAI'2025. [[Paper](https://ojs.aaai.org/index.php/AAAI/article/view/33022) | [Code](https://github.com/yecy749/GSNet)]
+- AerOSeg: Harnessing SAM for Open-Vocabulary Segmentation in Remote Sensing Images. CVPRW'2025. [[Paper](https://openaccess.thecvf.com/content/CVPR2025W/EarthVision/html/Dutta_AerOSeg_Harnessing_SAM_for_Open-Vocabulary_Segmentation_in_Remote_Sensing_Images_CVPRW_2025_paper.html)]
 - InstructSAM: A Training-Free Framework for Instruction-Oriented Remote Sensing Object Recognition. arXiv'2025. [[Paper](https://www.alphaxiv.org/abs/2505.15818) | [Code](https://github.com/VoyagerXvoyagerx/InstructSAM)]
 - RemoteSAM: Towards Segment Anything for Earth Observation. ACMMM'2025. [[Paper](https://www.alphaxiv.org/abs/2505.18022) | [Code](https://github.com/1e12Leon/RemoteSAM)]
 - SCORE: Scene Context Matters in Open-Vocabulary Remote Sensing Instance Segmentation. ICCV'2025. [[Paper](https://www.alphaxiv.org/abs/2507.12857) | [Code](https://github.com/HuangShiqi128/SCORE)]
@@ -11,10 +14,7 @@
 - FarSLIP: Discovering Effective CLIP Adaptation for Fine-Grained Remote Sensing Understanding. arXiv'2025. [[Paper](https://www.alphaxiv.org/abs/2511.14901) | [Code](https://github.com/NJU-LHRS/FarSLIP)]
 - UniGeoSeg: Towards Unified Open-World Segmentation for Geospatial Scenes. arXiv'2025. [[Paper](https://www.alphaxiv.org/abs/2511.23332) | [Project](https://github.com/MiliLab/UniGeoSeg)]
 - SegEarth-OV3: Exploring SAM 3 for Open-Vocabulary Semantic Segmentation in Remote Sensing Images. arXiv'2025. [[Paper](https://www.alphaxiv.org/abs/2512.08730) | [Code](https://github.com/earth-insights/SegEarth-OV-3/tree/main)]
-- Segearth-OV: Towards training-free open-vocabulary segmentation for remote sensing images. CVPR'2025. [[Paper](https://openaccess.thecvf.com/content/CVPR2025/html/Li_SegEarth-OV_Towards_Training-Free_Open-Vocabulary_Segmentation_for_Remote_Sensing_Images_CVPR_2025_paper.html) | [Code](https://github.com/likyoo/SegEarth-OV)]
-- Towards open-vocabulary remote sensing image semantic segmentation. AAAI'2025. [[Paper](https://ojs.aaai.org/index.php/AAAI/article/view/33022) | [Code](https://github.com/yecy749/GSNet)]
 - SkySense-O: Towards Open-World Remote Sensing Interpretation with Vision-Centric Visual-Language Modeling. CVPR'2025. [[Paper](https://openaccess.thecvf.com/content/CVPR2025/papers/Zhu_SkySense-O_Towards_Open-World_Remote_Sensing_Interpretation_with_Vision-Centric_Visual-Language_Modeling_CVPR_2025_paper.pdf) | [Code](https://github.com/zqcrafts/SkySense-O)]
-- AerOSeg: Harnessing SAM for Open-Vocabulary Segmentation in Remote Sensing Images. CVPRW'2025. [[Paper](https://openaccess.thecvf.com/content/CVPR2025W/EarthVision/html/Dutta_AerOSeg_Harnessing_SAM_for_Open-Vocabulary_Segmentation_in_Remote_Sensing_Images_CVPRW_2025_paper.html)]
 - Exploring Efficient Open-Vocabulary Segmentation in the Remote Sensing. AAAI'2026. [[Paper](https://www.alphaxiv.org/abs/2509.12040) | [Code](https://github.com/LiBingyu01/RSKT-Seg)]
 - MM-OVSeg:Multimodal Optical-SAR Fusion for Open-Vocabulary Segmentation in Remote Sensing. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2603.17528) | [Project](https://github.com/Jimmyxichen/MM-OVSeg)]
 - ConInfer: Context-Aware Inference for Training-Free Open-Vocabulary Remote Sensing Segmentation. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2603.29271) | [Project](https://github.com/Dog-Yang/ConInfer)]
@@ -80,6 +80,8 @@
 - RSRefSeg: Referring Remote Sensing Image Segmentation with Foundation Models. arXiv'2025. [[Paper](https://www.alphaxiv.org/abs/2501.06809) | [Project](https://github.com/KyanChen/RSRefSeg)]
 - RS2-SAM2: Customized SAM2 for Referring Remote Sensing Image Segmentation. arXiv'2025. [[Paper](https://www.alphaxiv.org/abs/2503.07266)]
 - ViRefSAM: Visual Reference-Guided Segment Anything Model for Remote Sensing Segmentation. arXiv'2025. [[Paper](https://www.alphaxiv.org/abs/2507.02294)]
+- ReliableSAM-RS: Learning When and How to Repair Remote Sensing Masks. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2612.02047)]
+- Beyond Pixel-wise Supervision: Local Structure Regularization for Semantic Segmentation. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2612.04084) | [Code](https://github.com/zhu-xlab/Local-Structure-Regularization)]
 - Unified Sequence Modeling for Remote Sensing: A Parameter-Efficient Foundation Model via Prompt-Driven Granularity Alignment. IJCAI'2026. [[Paper](https://ijcai.org/proceedings/2026/162)]
 
 ## Foundation Models for Spectral Segmentation
@@ -102,6 +104,7 @@
 
 ## Multimodal In-Context Segmentation
 
+- COIN: Training-Free Remote-Sensing Mapping From a Few Labeled Regions via TabPFN In-Context Learning. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2612.06662)]
 - SkySense-VITA: Towards Universal In-context Segmentation of Multi-modal Remote Sensing Imagery. CVPR'2026. [[Paper](https://openaccess.thecvf.com/content/CVPR2026/html/Wu_SkySense-VITA_Towards_Universal_In-context_Segmentation_of_Multi-modal_Remote_Sensing_Imagery_CVPR_2026_paper.html)]
 
 ## Contrastive and Prototype-Based Segmentation
@@ -111,6 +114,7 @@
 ## Language-Guided Multi-Scale Segmentation
 
 - Rotated Multi-Scale Interaction Network for Referring Remote Sensing Image Segmentation. CVPR'2024. [[Paper](https://www.alphaxiv.org/abs/2312.12470)]
+- GeoScaleSeg: Scale-Consistent Instruction-Driven Segmentation for Remote Sensing. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2612.09637) | [Code](https://github.com/Dongtcs/GeoScaleSeg)]
 - DLSA: Dual-Level Semantic Alignment with Adaptive Multi-Scale Modeling for Referring Remote Sensing Image Segmentation. EMNLP Findings'2026. [[Paper](https://aclanthology.org/2026.findings-emnlp.1026/) | [Code](https://github.com/young-qkl/DLSA)]
 
 ## Adaptive Context and Scale Selection

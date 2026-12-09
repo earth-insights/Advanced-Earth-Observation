@@ -10,6 +10,7 @@
 - Can SAM recognize crops? Quantifying the zero-shot performance of a semantic segmentation foundation model on generating crop-type maps using satellite imagery for precision agriculture. arXiv'2023. [[Paper](https://www.alphaxiv.org/abs/2311.15138)]
 - Depth Any Canopy: Leveraging Depth Foundation Models for Canopy Height Estimation. arXiv'2024. [[Paper](https://www.alphaxiv.org/abs/2408.04523) | [Project](https://github.com/DarthReca/depth-any-canopy)]
 - AgriFM: A Multi-source Temporal Remote Sensing Foundation Model for Agriculture Mapping. arXiv'2025. [[Paper](https://www.alphaxiv.org/abs/2505.21357) | [Project](https://github.com/flyakon/AgriFM)]
+- Evaluating AlphaEarth Foundations for Tree Genus or Species Classification: Site Effects and Label Transfer. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2612.07850)]
 
 
 ## Vegetation Dynamics Forecasting
@@ -33,3 +34,5 @@
 - GTPBD: A Fine-Grained Global Terraced Parcel and Boundary Dataset. NeurIPS'2025. [[Paper](https://www.alphaxiv.org/abs/2507.14697) | [Code](https://github.com/Z-ZW-WXQ/GTPBD)]
 - Benchmarking Geospatial Foundation Models for Agriculture Applications. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2606.29664)]
 - Multi-Modal, Multi-Temporal Geospatial Foundation Models Improve Global Above-Ground Biomass Estimation. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2608.04792)]
+- SynthForest: A Multi-Task Synthetic Dataset for Real-World Forest Vision. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2612.03462) | [Code](https://github.com/iaroslavanovoselova/SynthForest)]
+- Agroforestree: A Multimodal Dataset for Individual Tree Detection and Species Identification. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2612.12318)]

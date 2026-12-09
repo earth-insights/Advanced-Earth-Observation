@@ -18,6 +18,8 @@ Reusable satellite embeddings, aligned multimodal representations, and studies o
 - MoRA: Mobility as the Backbone for Geospatial Representation Learning at Scale. ICLR'2026. [[Paper](https://www.alphaxiv.org/abs/2506.01297) | [Code](https://github.com/ylzhouchris/MoRA)]
 - Geo-Embed: Towards Unified Multimodal Embeddings for Urban Understanding. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2608.03826)]
 - Towards Consistent Geospatial Representations: Aligning One Encoder to Many Foundation Models. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2610.28313)]
+- Fused Geospatial Embeddings for Compact Neural Representations: A Winning Solution to the Embed2Scale Challenge. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2612.10495) | [Code](https://github.com/KerekesDavid/embed2scale-solution)]
+- PinMix: Image-Guided Coordinate-based Fusion of Geospatial Foundation Representations. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2612.13028) | [Code](https://github.com/yurujaja/pinmix)]
 
 ## Interpretability and Transfer
 
@@ -27,7 +29,11 @@ Reusable satellite embeddings, aligned multimodal representations, and studies o
 
 - When local gains fail to transfer: Frozen Earth-observation embeddings across wildfires. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2609.34602)]
 - Decomposing Earth Embeddings with Sparse Autoencoders. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2611.11398) | [Project](https://github.com/EarthyScience/geosae)]
+- Seeing Hurricane Damage Before It Happens: Multimodal GeoAI for Street-Level Prediction and Visualization. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2612.00626)]
 - How, Not What: Attributing Downstream Predictions to Named Concepts in Geospatial Foundation Model Embeddings. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2612.03331)]
+- Evaluating AlphaEarth Foundations for Tree Genus or Species Classification: Site Effects and Label Transfer. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2612.07850)]
+- Location-Conditioned Crash Risk Estimation from Satellite Imagery. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2612.12323)]
+- High-resolution terrain mapping from global elevation products using geospatial foundation model embeddings. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2612.13604)]
 
 ## Geographic Location and Geometry Encoders
 
