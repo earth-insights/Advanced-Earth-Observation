@@ -960,7 +960,7 @@
   "storage": {
     "pdfsDownloaded": 0,
     "supplementsDownloaded": 0,
-    "temporaryOverviewResponses": "Cleanup after verified import"
+    "temporaryOverviewResponses": "16 imported overview response JSON files removed after bilingual hash and page verification"
   },
   "validation": {
     "state": "passed",
@@ -979,6 +979,44 @@
     "browserReview": "Local homepage highlights and FarmSeeker permanent page reviewed; complete English/Chinese switching and paper-time institution verified."
   },
   "publication": {
-    "state": "pending"
-  }
+    "state": "retrying-after-pages-artifact-lookup-failure",
+    "contentCommit": "55b62a3",
+    "workflowRun": "https://github.com/earth-insights/Advanced-Earth-Observation/actions/runs/48343790421",
+    "firstAttemptResult": "Run #103 passed validation/build/upload; deploy-pages reported artifact missing although the summary lists github-pages-48343790421-1 (19.2 MB). Retry triggered with this audit commit."
+  },
+  "alphaXivSearchQueries": [
+    "CityVLM full title",
+    "ScoreRS remote sensing",
+    "GeoLangBind",
+    "RSKT-Seg",
+    "PanoEarth",
+    "AutoSAM remote sensing",
+    "KnowChange remote sensing",
+    "WinARDet",
+    "Urbex aerial localization",
+    "GFMR SAM3 remote sensing",
+    "rs-embed",
+    "SustainFM",
+    "RSThinker Geo-CoT",
+    "FarmSeeker",
+    "ObjectAgents remote sensing",
+    "SkyFind aerial visual grounding",
+    "EVSR Expert-Driven Visibility-Aware Selective Representation",
+    "MoDA Unlocking frozen vision foundation models",
+    "SemiEarth",
+    "GROC Agent remote sensing",
+    "VLM4RSDet",
+    "VLM-LU remote sensing",
+    "MaRS remote sensing foundation",
+    "SegEarth-OV2",
+    "WHU-GCD",
+    "FSVLM remote sensing",
+    "CKINet",
+    "DAMoE remote sensing",
+    "MAESTRO natural disaster multi agent",
+    "geospatial foundation models audit 152",
+    "GROC Agent counting",
+    "HyperR3SNet",
+    "FarmSeg_VLM"
+  ]
 }
