@@ -44,6 +44,7 @@ Reusable satellite embeddings, aligned multimodal representations, and studies o
 - Poly2Vec: Polymorphic Fourier-Based Encoding of Geospatial Objects for GeoAI Applications. ICML'2025. [[Paper](https://www.alphaxiv.org/abs/2408.14806) | [Code](https://github.com/USC-InfoLab/poly2vec)]
 - Geo2Vec: Shape- and Distance-Aware Neural Representation of Geospatial Entities. AAAI'2026. [[Paper](https://www.alphaxiv.org/abs/2508.19305) | [Code](https://github.com/chuchen2017/GeoNeuralRepresentation)]
 - Localized, High-resolution Geographic Representations with Slepian Functions. ICML'2026. [[Paper](https://www.alphaxiv.org/abs/2602.00392)]
+- MIND the Gap: A Geographic Implicit Neural Representation with Adjustable Spatial Scale. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2609.25454) | [Code](https://github.com/konstantinklemmer/isprs26-embeddings-tutorial)]
 
 ## Geo-Textual Urban Representations
 
@@ -67,3 +68,4 @@ Reusable satellite embeddings, aligned multimodal representations, and studies o
 - On the Generalization of Representation Uncertainty in Earth Observation. ICCV'2025. [[Paper](https://www.alphaxiv.org/abs/2503.07082)]
 - Unifying Knowledge from Diverse Datasets to Enhance Spatial-Temporal Modeling: A Granularity-Adaptive Geographical Embedding Approach. ICML'2025. [[Paper](https://proceedings.mlr.press/v267/wang25cu.html)]
 - Textual Supervision Enhances Geospatial Representations in Vision-Language Models. ICML'2026. [[Paper](https://www.alphaxiv.org/abs/2606.07172)]
+- MIND the Gap: A Geographic Implicit Neural Representation with Adjustable Spatial Scale. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2609.25454) | [Code](https://github.com/konstantinklemmer/isprs26-embeddings-tutorial)]

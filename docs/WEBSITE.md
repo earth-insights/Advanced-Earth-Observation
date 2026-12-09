@@ -56,6 +56,15 @@ editorial selection. Report reviewed, added, excluded, and pending counts. Do no
 stop at an arbitrary number of additions or silently drop relevant papers while
 their overviews are queued. Preserve pending records for the next pass.
 
+RSDL (<https://rsdl.info/papers>) is an additional discovery source. Its archive
+mixes individual papers with news, tutorials, recruitment, calls and roundups;
+resolve selected leads to original papers before inclusion. Do not use the
+article headline, its date, venue or a frontier tag as a substitute for evaluating
+the method and evidence. Deduplicate by identifier, DOI and verified title,
+including renamed preprints. Record source inventory coverage separately from
+completed primary-source review; unresolved leads remain pending. The initial
+RSDL recovery is tracked in `research/maintenance/2026-12-09-rsdl.json`.
+
 Datasets and benchmarks belong under `## Datasets & Benchmarks` in the relevant
 research topic, without finer groupings or `###` headings inside this section.
 Merge its paper entries in chronological order. Treat this as an ordinary

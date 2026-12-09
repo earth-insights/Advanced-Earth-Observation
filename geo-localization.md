@@ -15,6 +15,7 @@
 - Robust Cross-View Geo-Localization via Content-Viewpoint Disentanglement. arXiv'2025. [[Paper](https://www.alphaxiv.org/abs/2505.11822)]
 - GeoDistill: Geometry-Guided Self-Distillation for Weakly Supervised Cross-View Localization. ICCV'2025. [[Paper](https://www.alphaxiv.org/abs/2507.10935) | [Code](https://github.com/tongshw/GeoDistill)]
 - Multi-Modal Aerial-Ground Cross-View Place Recognition with Neural ODEs. CVPR'2025. [[Paper](https://openaccess.thecvf.com/content/CVPR2025/html/Wang_Multi-Modal_Aerial-Ground_Cross-View_Place_Recognition_with_Neural_ODEs_CVPR_2025_paper.html) | [Code](https://github.com/sijieaaa/AGPlace)]
+- LoRetta: A Foundation Model and Extensive Dataset for Global-Scale Remote Sensing Dense Image Matching. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2608.04106)]
 - Georeferenced Cross-View 3D Reconstruction from Ground and Satellite Images. NeurIPS'2026. [[Paper](https://www.alphaxiv.org/abs/2611.07575) | [Project](https://dshatwell23.github.io/xvggt-page/)]
 - Rethinking Cross-View Geo-Localization: A Probabilistic Motivation. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2612.02623) | [Code](https://github.com/ZonglinL/ProbInfoNCE)]
 
@@ -100,5 +101,6 @@
 - GeoRC: A Benchmark for Geolocation Reasoning Chains. ACL'2026. [[Paper](https://www.alphaxiv.org/abs/2601.21278) | [Code](https://github.com/talrejamohit03/GeoRC)]
 - Beyond Matching to Tiles: Bridging Unaligned Aerial and Satellite Views for Vision-Only UAV Navigation. CVPR'2026. [[Paper](https://www.alphaxiv.org/abs/2603.22153)]
 - GeoBrowse: A Geolocation Benchmark for Agentic Tool Use with Expert-Annotated Reasoning Traces. ECCV'2026. [[Paper](https://www.alphaxiv.org/abs/2604.04017)]
+- LoRetta: A Foundation Model and Extensive Dataset for Global-Scale Remote Sensing Dense Image Matching. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2608.04106)]
 - Pixel-wise Geo-registration of Drone and Satellite Images. ECCV'2026. [[Paper](https://www.alphaxiv.org/abs/2608.28891)]
 - Rethinking Drone-View Geo-Localization under Long-Term Temporal Drift. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2612.07281) | [Code](https://github.com/liutao23/LT-1652)]

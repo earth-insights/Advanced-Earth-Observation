@@ -132,6 +132,7 @@
 
 - Empowering LLM Agents with Geospatial Awareness: Toward Grounded Reasoning for Wildfire Response. EMNLP Findings'2026. [[Paper](https://www.alphaxiv.org/abs/2510.12061)]
 - DisasterLex: An Expert Concept-to-Schema Knowledge Graph for Geospatial Reasoning in Disaster Analytics. EMNLP Findings'2026. [[Paper](https://www.alphaxiv.org/abs/2605.30538) | [Code](https://github.com/YimingXiao98/DisasterLex)]
+- EarthLD: Towards Unified Open-World Landslide Understanding via Vision-Language Guided Diffusion Models. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2609.00712)]
 - Seeing Hurricane Damage Before It Happens: Multimodal GeoAI for Street-Level Prediction and Visualization. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2612.00626)]
 - Location-Conditioned Crash Risk Estimation from Satellite Imagery. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2612.12323)]
 

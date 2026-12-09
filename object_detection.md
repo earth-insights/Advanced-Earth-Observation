@@ -38,6 +38,7 @@
 
 - Language-Guided Hybrid Representation Learning for Visual Grounding on Remote Sensing Images. IJCAI'2025. [[Paper](https://ijcai.org/proceedings/2025/174)]
 - RSGround-R1: Rethinking Remote Sensing Visual Grounding through Spatial Reasoning. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2601.21634)]
+- ProVG: Progressive Visual Grounding via Language Decoupling for Remote Sensing Imagery. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2604.01893)]
 - RS-OVC: Open-Vocabulary Counting for Remote-Sensing Data. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2604.08704)]
 - StableVG: Maintaining Language-Target Correspondence for Robust Remote Sensing Visual Grounding. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2612.05066) | [Code](https://github.com/KIKYOUWY/StableVG)]
 - Parallel Instance Decoding for Language-Guided Localization in Aerial Images. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2612.11701) | [Code](https://github.com/mbzuai-oryx/PID)]
@@ -81,5 +82,6 @@
 - Cross-Modal Enhancement and Benchmark for UAV-based Open-Vocabulary Object Detection. arXiv'2025. [[Paper](https://www.alphaxiv.org/abs/2509.06011)]
 - OVEarth-Bench: Evaluating Category Breadth and Query Diversity for Open-Vocabulary Earth Observation. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2607.27278) | [Project](https://earth-insights.github.io/OVEarth-bench/)]
 - A Unified Framework and Dataset for Oriented Object Visual Grounding in Remote Sensing. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2609.28230) | [Project](https://github.com/wokaikaixinxin/ai4rs)]
+- VesselBench-800K: A Large-scale Perception Benchmark for Multimodal Vessel Detection, Counting, and Density Estimation. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2609.37003) | [Code](https://github.com/danfenghong/IEEE_TGRS_VesselBench)]
 - StableVG: Maintaining Language-Target Correspondence for Robust Remote Sensing Visual Grounding. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2612.05066) | [Code](https://github.com/KIKYOUWY/StableVG)]
 - Ground3: Large Multimodal Model for Grounded Detection across Optical, SAR, and Text Modalities. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2612.11050)]

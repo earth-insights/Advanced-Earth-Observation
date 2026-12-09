@@ -41,6 +41,7 @@
 - DiffObs: Generative Diffusion for Global Forecasting of Satellite Observations. ICLRW'2024. [[Paper](https://www.alphaxiv.org/abs/2404.06517)]
 - Uni-RS: A Spatially Faithful Unified Understanding and Generation Model for Remote Sensing. IJCAI'2026. [[Paper](https://www.alphaxiv.org/abs/2601.17673)]
 - Any2Any: Unified Arbitrary Modality Translation for Remote Sensing. ICML'2026. [[Paper](https://www.alphaxiv.org/abs/2603.04114)]
+- RS-WorldModel: a Unified Model for Remote Sensing Understanding and Future Sense Forecasting. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2603.14941)]
 - MetaEarth-MM: Unified Multimodal Remote Sensing Image Generation with Scene-centered Joint Modeling. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2605.20090) | [Project](https://github.com/YZPioneer/MetaEarth-MM)]
 - EO-WM: Toward Physically Informed World Modeling for Probabilistic Earth Observation Forecasting. NeurIPS'2026. [[Paper](https://www.alphaxiv.org/abs/2606.27277) | [Project](https://github.com/hku-sail/EO-WM)]
 - OmniRSI: Taming Latent Diffusion for Unified Multimodal Remote Sensing Image Generation. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2610.15414) | [Project](https://github.com/MiliLab/OmniRSI)]

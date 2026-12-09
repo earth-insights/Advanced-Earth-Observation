@@ -1,105 +1,86 @@
 {
   "updatedAt": "2026-12-09",
-  "batch": "december-alphaXiv-feed-recovery",
+  "batch": "rsdl-source-expansion",
   "addedPaperIds": [
-    "arxiv-2612.04809",
-    "arxiv-2612.07719",
-    "arxiv-2612.07138",
-    "arxiv-2612.07039",
-    "arxiv-2612.08219",
-    "arxiv-2612.09637",
-    "arxiv-2612.10337",
-    "arxiv-2612.10599",
-    "arxiv-2612.12872",
-    "arxiv-2612.13625",
-    "arxiv-2612.06651",
-    "arxiv-2612.07530",
-    "arxiv-2612.08164",
-    "arxiv-2612.10655",
-    "arxiv-2612.11413",
-    "arxiv-2612.03462",
-    "arxiv-2612.04698",
-    "arxiv-2612.07564",
-    "arxiv-2612.11516",
-    "arxiv-2612.13200",
-    "arxiv-2612.13604",
-    "arxiv-2612.03109",
-    "arxiv-2612.13028",
-    "arxiv-2612.11050",
-    "arxiv-2612.11056",
-    "arxiv-2612.13564",
-    "arxiv-2612.07850",
-    "arxiv-2612.06068",
-    "arxiv-2612.04084",
-    "arxiv-2612.02623",
-    "arxiv-2612.11701",
-    "arxiv-2612.09512",
-    "arxiv-2612.10495",
-    "arxiv-2612.06606",
-    "arxiv-2612.12318",
-    "arxiv-2612.05330",
-    "arxiv-2612.03848",
-    "arxiv-2612.12323",
-    "arxiv-2612.03873",
-    "arxiv-2612.02047",
-    "arxiv-2612.06662",
-    "arxiv-2612.07281",
-    "arxiv-2612.09411",
-    "arxiv-2612.00626",
-    "arxiv-2612.11057",
-    "arxiv-2612.05066",
-    "arxiv-2612.00689",
-    "arxiv-2612.12350",
-    "arxiv-2612.01662",
-    "arxiv-2612.11223"
+    "arxiv-2611.03371",
+    "arxiv-2604.01893",
+    "arxiv-2611.14953",
+    "arxiv-2611.04977",
+    "arxiv-2607.12782",
+    "arxiv-2609.38072",
+    "arxiv-2610.08539",
+    "arxiv-2605.16179",
+    "arxiv-2606.28410",
+    "arxiv-2607.10120",
+    "arxiv-2603.14941",
+    "arxiv-2511.07103",
+    "arxiv-2512.16635",
+    "arxiv-2606.18115",
+    "arxiv-2608.02315",
+    "arxiv-2611.12934",
+    "arxiv-2611.10005",
+    "arxiv-2611.02096",
+    "arxiv-2611.08879",
+    "arxiv-2608.04106",
+    "arxiv-2604.17243",
+    "arxiv-2509.02273",
+    "arxiv-2608.10426",
+    "arxiv-2609.37003",
+    "arxiv-2511.08156",
+    "arxiv-2609.25454",
+    "arxiv-2508.03127",
+    "arxiv-2412.19237",
+    "arxiv-2609.00712",
+    "arxiv-2608.01856",
+    "arxiv-2605.21075"
   ],
   "papers": [
     {
-      "id": "arxiv-2612.13625",
-      "label": "Reason across ultra-high-resolution scenes",
+      "id": "arxiv-2611.12934",
+      "label": "Measure change from raw satellite archives",
       "reason": {
-        "en": "FOVIS uses question-conditioned sparse attention to focus computation for remote-sensing reasoning and introduces a dedicated UHR benchmark.",
-        "zh": "FOVIS 用问题引导的稀疏注意力分配遥感推理计算，并提供专门的超高分辨率评测。"
+        "en": "EarthRecord tests whether multimodal agents recover real land change from four decades of raw multisensor observations, including controlled sensor alterations.",
+        "zh": "EarthRecord 用四十年原始多传感器观测与传感器干预对照，检验 multimodal agents 能否识别真实地表变化。"
       }
     },
     {
-      "id": "arxiv-2612.13604",
-      "label": "Transfer embeddings to terrain mapping",
+      "id": "arxiv-2608.04106",
+      "label": "Match imagery across scales and seasons",
       "reason": {
-        "en": "Tests whether geospatial foundation embeddings improve high-resolution terrain mapping from global elevation products under geographic holdouts.",
-        "zh": "在地理留出评测中，检验 geospatial foundation embeddings 能否改善全球高程产品的高分辨率地形制图。"
+        "en": "LoRetta couples matchable-overlap localization with dense registration and introduces a global benchmark with explicit matchability labels.",
+        "zh": "LoRetta 将可匹配重叠区域定位与密集配准结合，并提供含可匹配性标注的全球基准。"
       }
     },
     {
-      "id": "arxiv-2612.13564",
-      "label": "Locate open-vocabulary changes",
+      "id": "arxiv-2609.25454",
+      "label": "Adjust geographic representation scale",
       "reason": {
-        "en": "Finding Changes on Earth combines language-driven change localization, a new benchmark, and a training-free VLM approach.",
-        "zh": "Finding Changes on Earth 将语言驱动的变化定位、新基准与无需训练的 VLM 方法结合。"
+        "en": "MIND learns nested coordinate embeddings and uses regional holdouts to study how spatial detail should change with the distance to labeled data.",
+        "zh": "MIND 学习嵌套坐标 Embeddings，通过区域留出评测研究表征细节应如何随标注距离调整。"
       }
     },
     {
-      "id": "arxiv-2612.13028",
-      "label": "Fuse geospatial representations by location",
+      "id": "arxiv-2608.02315",
+      "label": "Evaluate flood mapping across sensors",
       "reason": {
-        "en": "PinMix studies image-guided coordinate-based fusion of heterogeneous geospatial foundation representations for reusable downstream features.",
-        "zh": "PinMix 研究图像引导的坐标式融合，将异构 geospatial foundation representations 整合为可复用的下游特征。"
+        "en": "GEOID-Flood evaluates foundation models using coregistered pre/post SAR, optical imagery and elevation across geographically diverse flood events.",
+        "zh": "GEOID-Flood 以多地区洪水事件中配准的前后时相 SAR、光学与高程数据评测 foundation models。"
       }
     },
     {
-      "id": "arxiv-2612.10599",
-      "label": "Connect disaster evidence to action",
+      "id": "arxiv-2607.10120",
+      "label": "Organize evidence for large-image reasoning",
       "reason": {
-        "en": "DisasterSAGE evaluates executable evidence-to-action reasoning for disaster response instead of stopping at image descriptions.",
-        "zh": "DisasterSAGE 将灾害遥感中的证据与可执行行动相连接，评测 evidence-to-action 推理。"
+        "en": "WeaveEarth builds compact spatially complementary evidence sets and structured reasoning inputs for frozen VLMs on ultra-high-resolution imagery.",
+        "zh": "WeaveEarth 为冻结的 VLM 构建紧凑且空间互补的证据集合与结构化推理输入，以理解超高分辨率影像。"
       }
     },
     {
-      "id": "arxiv-2612.10655",
-      "label": "Ground city-scale 3D generative priors",
+      "id": "arxiv-2605.21075",
+      "label": "Bring hyperspectral data into joint pretraining",
       "reason": {
-        "en": "SparCity grounds 3D generative priors in sparse satellite observations for training-free city-scale Gaussian Splatting.",
-        "zh": "SparCity 用稀疏卫星观测约束 3D generative priors，实现无需训练的城市尺度 Gaussian Splatting。"
+        "en": "SpectralEarth-FM integrates hyperspectral and other colocated sensors through hierarchical encoding and predictive representation learning.",
+        "zh": "SpectralEarth-FM 通过分层编码和预测式表征学习，将高光谱与其他同位置传感器纳入联合预训练。"
       }
     }
   ]

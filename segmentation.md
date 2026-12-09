@@ -20,8 +20,11 @@
 - ConInfer: Context-Aware Inference for Training-Free Open-Vocabulary Remote Sensing Segmentation. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2603.29271) | [Project](https://github.com/Dog-Yang/ConInfer)]
 - Decouple and Rectify: Semantics-Preserving Structural Enhancement for Open-Vocabulary Remote Sensing Segmentation. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2604.02010)]
 - DINO Soars: DINOv3 for Open-Vocabulary Semantic Segmentation of Remote Sensing Imagery. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2605.03175) | [Project](https://github.com/rfaulk/DINO_Soars)]
+- RSGPNet: Geometric Prompting for Remote Sensing Open-Vocabulary Semantic Segmentation. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2606.28410) | [Code](https://github.com/wangshanwen001/RSGPNet)]
 - Few-Shot Open-Vocabulary Remote Sensing Segmentation via Textual Inversion. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2607.25563)]
 - Standalone DINOv3 for Training-Free Open-Vocabulary Semantic Segmentation in Remote Sensing. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2608.03023)]
+- GeoSeg-OV: Bridging Geospatial Gaps with Structural Guidance for Open-Vocabulary Remote Sensing Segmentation. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2608.10426)]
+- EarthLD: Towards Unified Open-World Landslide Understanding via Vision-Language Guided Diffusion Models. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2609.00712)]
 - SatOV: Restoring Spatial Priors for Training-Free Open-Vocabulary Segmentation in Remote Sensing Imagery. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2609.22834)]
 - TerraMesh-Masks: Open‑Vocabulary Segmentation for Earth Observation. NeurIPS'2026. [[Paper](https://www.alphaxiv.org/abs/2611.08081)]
 - Puzzle: One Pass Is Not Enough for Open-Vocabulary Remote Sensing Segmentation. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2611.19146)]
@@ -44,6 +47,7 @@
 - Urban Socio-Semantic Segmentation with Vision-Language Reasoning. ICLR'2026. [[Paper](https://www.alphaxiv.org/abs/2601.10477) | [Code](https://github.com/AMAP-ML/SocioReasoner)]
 - Geospatial-Reasoning-Driven Vocabulary-Agnostic Remote Sensing Semantic Segmentation. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2602.08206)]
 - GeoSeg: Training-Free Reasoning-Driven Segmentation in Remote Sensing Imagery. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2603.03983)]
+- MAgSeg: Segmentation of Agricultural Landscapes in High-Resolution Satellite Imagery using Multimodal Large Language Models. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2605.16179)]
 - FIRM: Fine-Grained Intra-Token Representation of Masks for Remote Sensing Reasoning Segmentation. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2608.13980)]
 - GeoReason: Bridging Logical Reasoning and Spatial Fidelity in Remote Sensing Segmentation. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2610.23416) | [Project](https://github.com/Fanc0126/GeoReason)]
 - RSReasoner: Reformulating and Auditing Geospatial Reasoning Segmentation. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2611.32536) | [Project](https://github.com/Ricardo-XZ/RSReasoner)]
@@ -61,6 +65,7 @@
 - DiffRIS: Enhancing Referring Remote Sensing Image Segmentation with Pre-trained Text-to-Image Diffusion Models. arXiv'2025. [[Paper](https://www.alphaxiv.org/abs/2506.18946)]
 - GeoMag: A Vision-Language Model for Pixel-level Fine-Grained Remote Sensing Image Parsing. arXiv'2025. [[Paper](https://www.alphaxiv.org/abs/2507.05887)]
 - RSRefSeg 2: Decoupling Referring Remote Sensing Image Segmentation with Foundation Models. arXiv'2025. [[Paper](https://www.alphaxiv.org/abs/2507.06231) | [Code](https://github.com/KyanChen/RSRefSeg2)]
+- ProVG: Progressive Visual Grounding via Language Decoupling for Remote Sensing Imagery. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2604.01893)]
 
 ## Grounded Conversation Generation
 
@@ -96,6 +101,7 @@
 ## Foundation Models for Urban Mapping
 
 - UV-SAM: Adapting Segment Anything Model for Urban Village Identification. AAAI'2024. [[Paper](https://www.alphaxiv.org/abs/2401.08083)]
+- LandSegmenter: Towards a Flexible Foundation Model for Land Use and Land Cover Mapping. arXiv'2025. [[Paper](https://www.alphaxiv.org/abs/2511.08156) | [Code](https://github.com/zhu-xlab/LandSegmenter.git)]
 
 ## Geometry-Aware Cross-View Fusion
 
@@ -134,6 +140,8 @@
 - SAMRS: Scaling-up Remote Sensing Segmentation Dataset with Segment Anything Model. arXiv'2023. [[Paper](https://www.alphaxiv.org/abs/2305.02034) | [Project](https://github.com/ViTAE-Transformer/SAMRS)]
 - SkyScenes: A Synthetic Dataset for Aerial Scene Understanding. ECCV'2024. [[Paper](https://www.alphaxiv.org/abs/2312.06719)]
 - UAVScenes: A Multi-Modal Dataset for UAVs. ICCV'2025. [[Paper](https://www.alphaxiv.org/abs/2507.22412) | [Code](https://github.com/sijieaaa/UAVScenes)]
+- LandSegmenter: Towards a Flexible Foundation Model for Land Use and Land Cover Mapping. arXiv'2025. [[Paper](https://www.alphaxiv.org/abs/2511.08156) | [Code](https://github.com/zhu-xlab/LandSegmenter.git)]
 - OVEarth-Bench: Evaluating Category Breadth and Query Diversity for Open-Vocabulary Earth Observation. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2607.27278) | [Project](https://earth-insights.github.io/OVEarth-bench/)]
+- GEOID-Flood: A Large-Scale Multi-Modal Benchmark Dataset for Flood Segmentation. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2608.02315) | [Code](https://github.com/links-ads/geoid-flood)]
 - OpenEarth-OVS44: A Multimodal Remote Sensing Dataset for Open-Vocabulary Segmentation. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2610.29642)]
 - SciOVS: Benchmarking Open-Vocabulary Segmentation for Scientific Applications in Earth Observation. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2612.03538)]

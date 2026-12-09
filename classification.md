@@ -28,6 +28,7 @@
 ## Long-Tailed and Parameter-Efficient Adaptation
 
 - Learning De-Biased Representations for Remote-Sensing Imagery. NeurIPS'2024. [[Paper](https://www.alphaxiv.org/abs/2410.04546)]
+- MBTI: A Multi-Branch Efficient Fine-Tuning Framework for Hyperspectral Image Classification with Foundation Models. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2607.12782) | [Code](https://github.com/Azhenmiddleblock/MBTI)]
 
 ## Positive-Unlabeled and One-Class Learning
 
@@ -40,6 +41,7 @@
 ## Budget-Aware and Multi-Resolution Recognition
 
 - Scale-aware Recognition in Satellite Images under Resource Constraints. ICLR'2025. [[Paper](https://www.alphaxiv.org/abs/2411.00210)]
+- RSJEV: Discriminative Remote Sensing Scene Classification with Multimodal Large Language Models. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2610.08539) | [Code](https://github.com/Dongtcs/RSJEV)]
 
 ## Datasets & Benchmarks
 
@@ -48,6 +50,7 @@
 
 ## Robustness and Uncertainty
 
+- RS-OOD: A Vision-Language Augmented Framework for Out-of-Distribution Detection in Remote Sensing. arXiv'2025. [[Paper](https://www.alphaxiv.org/abs/2509.02273)]
 - Diagnosing Classification Uncertainty of Hyperspectral Land-Cover Maps with Conformal Prediction and Spectral Unmixing. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2612.06068)]
 - Sensing Downstream Uncertainty via Spectral-Adaptive Conformal Prediction. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2612.07719)]
 
