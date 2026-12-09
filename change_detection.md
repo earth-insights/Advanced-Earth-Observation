@@ -23,6 +23,7 @@
 - The Change You Want To Detect: Semantic Change Detection In Earth Observation With Hybrid Data Generation. CVPR'2025. [[Paper](https://openaccess.thecvf.com/content/CVPR2025/html/Benidir_The_Change_You_Want_To_Detect_Semantic_Change_Detection_In_CVPR_2025_paper.html)]
 
 - ChangeBridge: Spatiotemporal Image Generation with Multimodal Controls for Remote Sensing. CVPR'2026. [[Paper](https://www.alphaxiv.org/abs/2507.04678)]
+- Real-World Knowledge-Guided Change Data Synthesis for Remote Sensing. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2608.24263) | [Code](https://github.com/LINGQI711/KnowChange)]
 - Alters: Unifying Remote Sensing Generation and Dense Prediction via Image Editing. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2612.12872)]
 - DreamCD: A change-label-free framework for change detection via a weakly conditional semantic diffusion model in optical VHR imagery. JAG'2026. [[Paper](https://www.sciencedirect.com/science/article/pii/S1569843226000415) | [Code](https://github.com/tangkai-RS/DreamCD)]
 

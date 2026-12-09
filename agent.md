@@ -43,6 +43,7 @@ See also [agent evaluation](#datasets--benchmarks).
 - RS-Claw: Progressive Active Tool Exploration via Hierarchical Skill Trees for Remote Sensing Agents. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2605.13391)]
 - DisasterLex: An Expert Concept-to-Schema Knowledge Graph for Geospatial Reasoning in Disaster Analytics. EMNLP Findings'2026. [[Paper](https://www.alphaxiv.org/abs/2605.30538) | [Code](https://github.com/YimingXiao98/DisasterLex)]
 - Bringing Agentic Search to Earth Observation Data Discovery. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2607.02387)]
+- Think with Extra-Image: A Farmland Segmentation Agent Driven by Spatio-Temporal Information Gain. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2607.28186) | [Code](https://github.com/WithoutOcean/FarmSeeker)]
 - HiRS-Agent: A Hierarchical Multi-Agent System for Reliable Long-Horizon Remote Sensing Task Solving. ACMMM'2026. [[Paper](https://www.alphaxiv.org/abs/2608.30672) | [Project](https://github.com/IntelliSensing/HiRS-Agent)]
 - Agentic Multimodal Models for Environmental Hyperspectral Unmixing. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2609.01289)]
 - Earth-Agent-Pro: Towards Real-World Full-Chain Earth Observation with Agents. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2609.12533)]

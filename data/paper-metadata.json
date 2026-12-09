@@ -32212,6 +32212,254 @@
       "alphaXivUrl": "https://www.alphaxiv.org/abs/2605.21075",
       "alphaXivVerifiedAt": "2026-12-09",
       "publicationType": "preprint"
+    },
+    "arxiv-2505.24528": {
+      "title": "Geospatial Foundation Models to Enable Progress on Sustainable Development Goals",
+      "arxiv": "2505.24528",
+      "arxivVersion": 3,
+      "year": 2025,
+      "venue": "arXiv",
+      "authors": [
+        "Pedram Ghamisi",
+        "Weikang Yu",
+        "Xiaokang Zhang",
+        "Aldino Rizaldy",
+        "Jian Wang",
+        "Chufeng Zhou",
+        "Richard Gloaguen",
+        "Gustau Camps-Valls"
+      ],
+      "published": "2025-05-30T12:36:38Z",
+      "publicationDate": "2025-05-30",
+      "arxivUpdated": "2026-06-03T10:17:27Z",
+      "doi": "",
+      "abstract": "Foundation Models (FMs) are large-scale, pre-trained artificial intelligence (AI) systems that have revolutionized natural language processing and computer vision, and are now advancing geospatial analysis and Earth Observation (EO). They promise improved generalization across tasks, scalability, and efficient adaptation with minimal labeled data. However, despite the rapid proliferation of geospatial FMs, their real-world utility and alignment with global sustainability goals remain underexplored. We introduce SustainFM, a comprehensive benchmarking framework grounded in the 17 Sustainable Development Goals with extremely diverse tasks ranging from asset wealth prediction to environmental hazard detection. This study provides a rigorous, interdisciplinary assessment of geospatial FMs and offers critical insights into their role in attaining sustainability goals. Our findings show: (1) While not universally superior, FMs often outperform traditional approaches across diverse tasks and datasets. (2) Evaluating FMs should go beyond accuracy to include transferability, generalization, and energy efficiency as key criteria for their responsible use. (3) FMs enable scalable, SDG-grounded solutions, offering broad utility for tackling complex sustainability challenges. Critically, we advocate for a paradigm shift from model-centric development to impact-driven deployment, and emphasize metrics such as energy efficiency, robustness to domain shifts, and ethical considerations.",
+      "abstractSource": "arXiv metadata (CC0)",
+      "metadataSource": "https://arxiv.org/abs/2505.24528",
+      "identityUrls": [
+        "https://arxiv.org/abs/2505.24528",
+        "https://www.alphaxiv.org/abs/2505.24528"
+      ],
+      "verifiedAt": "2026-12-09",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2505.24528",
+      "alphaXivVerifiedAt": "2026-12-09",
+      "publicationType": "preprint"
+    },
+    "arxiv-2610.19419": {
+      "title": "WinARDet: Compressed Window Auto-Regression for Long-Horizon Vision-Language Grounding",
+      "arxiv": "2610.19419",
+      "arxivVersion": 1,
+      "year": 2026,
+      "venue": "arXiv",
+      "authors": [
+        "Chenxu Wang",
+        "Hangyi Kuang",
+        "Bo-Wen Yin",
+        "Yuxuan Li",
+        "Quan-Sheng Zeng",
+        "Yang Zhang",
+        "Xu Guo",
+        "Xiang Li",
+        "Qibin Hou"
+      ],
+      "published": "2026-10-14T02:09:36Z",
+      "publicationDate": "2026-10-14",
+      "arxivUpdated": "2026-10-14T02:09:36Z",
+      "doi": "",
+      "abstract": "MLLM-based detectors formulate vision-language grounding as autoregressive coordinate generation, yet in dense scenes, they often collapse into a box repetition loop, repeatedly emitting identical boxes until the decoding budget is exhausted. We trace this failure to historical-answer attention takeover: Under full-history autoregression, repeated coordinate tokens in the growing answer history attract disproportionate attention, crowding out the attention sinks needed to attend to new visual evidence. % To break this loop, in this paper, we propose \\textbf{Compressed Window Auto-Regression} (WinAR). This new mechanism partitions a long answer sequence into consecutive generation windows and restricts full token-level autoregression to the current window only while compressing each previous window into a fixed set of latent tokens that condition subsequent decoding. This design reduces the repeated exposure to raw historical coordinates that triggers the attention takeover, yet preserves cross-window dependencies essential for coherent multi-object generation. On RSDense, which contains 200-2,000 objects per image, our model WinARDet improves RexOmni F1-score (IoU=0.5) from 32.16 to 39.36 over the baseline, while reducing the redundancy rate from 35.48% to 13.00%. WinARDet also generalizes across decoding strategies and output formats, including parallel box decoding and polygon generation, providing a practical paradigm for long-horizon vision-language grounding across scene densities.",
+      "abstractSource": "arXiv metadata (CC0)",
+      "metadataSource": "https://arxiv.org/abs/2610.19419",
+      "identityUrls": [
+        "https://arxiv.org/abs/2610.19419",
+        "https://www.alphaxiv.org/abs/2610.19419"
+      ],
+      "verifiedAt": "2026-12-09",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2610.19419",
+      "alphaXivVerifiedAt": "2026-12-09",
+      "publicationType": "preprint"
+    },
+    "arxiv-2610.04300": {
+      "title": "A Geometric-Transformation Feature-Adaptive Manifold Restoration Method for Open-Vocabulary Semantic Segmentation of Remote Sensing Images",
+      "arxiv": "2610.04300",
+      "arxivVersion": 1,
+      "year": 2026,
+      "venue": "arXiv",
+      "authors": [
+        "Jianzheng Wang",
+        "Huan Ni",
+        "Xiaonan Niu",
+        "Danfeng Hong",
+        "Haiyan Guan"
+      ],
+      "published": "2026-10-03T05:26:17Z",
+      "publicationDate": "2026-10-03",
+      "arxivUpdated": "2026-10-03T05:26:17Z",
+      "doi": "",
+      "abstract": "The semantic information of objects in remote sensing images is typically invariant to geometric transformations from the dihedral group D4. However, SAM3-based open-vocabulary semantic segmentation (OVSS) methods often exhibit inconsistent responses to different geometric transformations. To exploit this property and improve the stability of OVSS for remote sensing images, we propose a feature-adaptive manifold repair method based on dihedral-group geometric transformations. First, we introduce multi-scale harmonic-guided D4 view selection (MH-D4VS) to select complementary candidate views from a set of geometrically transformed views. Next, we propose original-view-anchored adaptive manifold repair (OAMR), which uses the original view as an anchor and reliable cross-view information to selectively repair locally unreliable visual features. Finally, we develop pixel decoder test-time adaptation (PD-TTA) for SAM3, which fine-tunes only the parameters of the GroupNorm layers online during inference, thereby enhancing the model's ability to adapt to sample-level distribution shifts. Experimental results show that the proposed method achieves an average mIoU of 55.6% across eight remote sensing semantic segmentation benchmarks and delivers consistent performance improvements under different SAM3-based inference frameworks.",
+      "abstractSource": "arXiv metadata (CC0)",
+      "metadataSource": "https://arxiv.org/abs/2610.04300",
+      "identityUrls": [
+        "https://arxiv.org/abs/2610.04300",
+        "https://www.alphaxiv.org/abs/2610.04300"
+      ],
+      "verifiedAt": "2026-12-09",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2610.04300",
+      "alphaXivVerifiedAt": "2026-12-09",
+      "publicationType": "preprint"
+    },
+    "arxiv-2608.24263": {
+      "title": "Real-World Knowledge-Guided Change Data Synthesis for Remote Sensing",
+      "arxiv": "2608.24263",
+      "arxivVersion": 1,
+      "year": 2026,
+      "venue": "arXiv",
+      "authors": [
+        "Yaoyi Qi",
+        "Xingxing Weng",
+        "Chao Pang",
+        "Yongkang Cui",
+        "Xiangyu Hao",
+        "Xiaokang Zhang",
+        "Guibo Zhu",
+        "Gui-Song Xia"
+      ],
+      "published": "2026-08-25T08:51:05Z",
+      "publicationDate": "2026-08-25",
+      "arxivUpdated": "2026-08-25T08:51:05Z",
+      "doi": "",
+      "abstract": "Change data synthesis provides a cost-effective solution for expanding training data and improving the performance of change detection models. However, existing synthesis methods typically rely on handcrafted rules to simulate changes, where limited coverage of class transitions restricts the diversity of synthesized data, while predefined transition designs limit their flexibility in accommodating varied change types. In this work, we introduce KnowChange, a knowledge-guided change data synthesis framework that leverages pretrained vision-language models as knowledge sources to reason about plausible change locations and class transitions from pre-change scenes and desired change types. By integrating knowledge-guided change simulation with generalizable synthesis models, KnowChange enables flexible synthesis of diverse change types within a unified framework. Extensive experiments demonstrate that KnowChange-generated data consistently outperforms existing synthetic datasets in both synthetic-to-real transfer and synthetic data augmentation, despite being generated at a compact scale. Further analyses show that the knowledge-guided change simulation can be seamlessly integrated into existing synthesis pipelines and enhance the downstream utility of synthesized data.",
+      "abstractSource": "arXiv metadata (CC0)",
+      "metadataSource": "https://arxiv.org/abs/2608.24263",
+      "identityUrls": [
+        "https://arxiv.org/abs/2608.24263",
+        "https://www.alphaxiv.org/abs/2608.24263"
+      ],
+      "verifiedAt": "2026-12-09",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2608.24263",
+      "alphaXivVerifiedAt": "2026-12-09",
+      "publicationType": "preprint"
+    },
+    "arxiv-2607.28186": {
+      "title": "Think with Extra-Image: A Farmland Segmentation Agent Driven by Spatio-Temporal Information Gain",
+      "arxiv": "2607.28186",
+      "arxivVersion": 1,
+      "year": 2026,
+      "venue": "arXiv",
+      "authors": [
+        "Haiyang Wu",
+        "Weiliang Mu",
+        "Zhuofei Du",
+        "Dandan Zhong",
+        "Kaijie Shi",
+        "Haifeng Li",
+        "Chao Tao"
+      ],
+      "published": "2026-07-30T13:22:17Z",
+      "publicationDate": "2026-07-30",
+      "arxivUpdated": "2026-07-30T13:22:17Z",
+      "doi": "",
+      "abstract": "Existing farmland remote sensing image (FRSI) segmentation follows a \"Think with Intra-Image\" paradigm, assuming that the current image contains sufficient visual evidence for reliable segmentation. Yet farmland appearance varies with phenology and spatial context and is often confused with other land-cover, making instantaneous, local observations inadequate. Thus, segmentation ambiguity stems not only from limited model representation, but more fundamentally from the required spatio-temporal information lying beyond the current image. Based on this insight, we redefine FRSI segmentation from an information bottleneck perspective as a dynamic decision process driven by task-relevant extra spatio-temporal information gain. We further propose FarmSeeker, a dynamic FRSI segmentation agent that identifies ambiguous regions, reasons about their causes, and queries extra spatio-temporal information on demand for accurate segmentation. To evaluate FarmSeeker, we construct GSFS-Bench, the first global-scale, high-resolution FRSI segmentation benchmark that supports reasoning-querying. Experiments show that FarmSeeker achieves more stable segmentation performance than existing methods. The project is publicly available at: https://withoutocean.github.io/FarmSeeker/",
+      "abstractSource": "arXiv metadata (CC0)",
+      "metadataSource": "https://arxiv.org/abs/2607.28186",
+      "identityUrls": [
+        "https://arxiv.org/abs/2607.28186",
+        "https://www.alphaxiv.org/abs/2607.28186"
+      ],
+      "verifiedAt": "2026-12-09",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2607.28186",
+      "alphaXivVerifiedAt": "2026-12-09",
+      "publicationType": "preprint"
+    },
+    "arxiv-2503.23106": {
+      "title": "A large-scale image-text dataset benchmark for farmland segmentation",
+      "arxiv": "2503.23106",
+      "arxivVersion": 1,
+      "year": 2025,
+      "venue": "Earth System Science Data",
+      "authors": [
+        "Chao Tao",
+        "Dandan Zhong",
+        "Weiliang Mu",
+        "Zhuofei Du",
+        "Haiyang Wu"
+      ],
+      "published": "2025-03-29T14:55:46Z",
+      "publicationDate": "2025-03-29",
+      "arxivUpdated": "2025-03-29T14:55:46Z",
+      "doi": "10.5194/essd-17-4835-2025",
+      "abstract": "The traditional deep learning paradigm that solely relies on labeled data has limitations in representing the spatial relationships between farmland elements and the surrounding environment.It struggles to effectively model the dynamic temporal evolution and spatial heterogeneity of farmland. Language,as a structured knowledge carrier,can explicitly express the spatiotemporal characteristics of farmland, such as its shape, distribution,and surrounding environmental information.Therefore,a language-driven learning paradigm can effectively alleviate the challenges posed by the spatiotemporal heterogeneity of farmland.However,in the field of remote sensing imagery of farmland,there is currently no comprehensive benchmark dataset to support this research direction.To fill this gap,we introduced language based descriptions of farmland and developed FarmSeg-VL dataset,the first fine-grained image-text dataset designed for spatiotemporal farmland segmentation.Firstly, this article proposed a semi-automatic annotation method that can accurately assign caption to each image, ensuring high data quality and semantic richness while improving the efficiency of dataset construction.Secondly,the FarmSeg-VL exhibits significant spatiotemporal characteristics.In terms of the temporal dimension,it covers all four seasons.In terms of the spatial dimension,it covers eight typical agricultural regions across China.In addition, in terms of captions,FarmSeg-VL covers rich spatiotemporal characteristics of farmland,including its inherent properties,phenological characteristics, spatial distribution,topographic and geomorphic features,and the distribution of surrounding environments.Finally,we present a performance analysis of VLMs and the deep learning models that rely solely on labels trained on the FarmSeg-VL,demonstrating its potential as a standard benchmark for farmland segmentation.",
+      "abstractSource": "arXiv metadata (CC0)",
+      "metadataSource": "https://arxiv.org/abs/2503.23106",
+      "identityUrls": [
+        "https://arxiv.org/abs/2503.23106",
+        "https://www.alphaxiv.org/abs/2503.23106"
+      ],
+      "verifiedAt": "2026-12-09",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2503.23106",
+      "alphaXivVerifiedAt": "2026-12-09",
+      "publicationType": "journal",
+      "publicationVerification": {
+        "source": "https://essd.copernicus.org/articles/17/4835/2025/",
+        "evidence": "Publisher citation_title, five citation_author elements, citation_doi, journal and publication date 2025-09-26",
+        "checkedAt": "2026-12-09"
+      }
+    },
+    "arxiv-2602.00202": {
+      "title": "Vision-Language Model Purified Semi-Supervised Semantic Segmentation for Remote Sensing Images",
+      "arxiv": "2602.00202",
+      "arxivVersion": 1,
+      "year": 2026,
+      "venue": "arXiv",
+      "authors": [
+        "Shanwen Wang",
+        "Xin Sun",
+        "Danfeng Hong",
+        "Fei Zhou"
+      ],
+      "published": "2026-01-30T12:09:38Z",
+      "publicationDate": "2026-01-30",
+      "arxivUpdated": "2026-01-30T12:09:38Z",
+      "doi": "10.1109/TGRS.2026.3714367",
+      "abstract": "The semi-supervised semantic segmentation (S4) can learn rich visual knowledge from low-cost unlabeled images. However, traditional S4 architectures all face the challenge of low-quality pseudo-labels, especially for the teacher-student framework.We propose a novel SemiEarth model that introduces vision-language models (VLMs) to address the S4 issues for the remote sensing (RS) domain. Specifically, we invent a VLM pseudo-label purifying (VLM-PP) structure to purify the teacher network's pseudo-labels, achieving substantial improvements. Especially in multi-class boundary regions of RS images, the VLM-PP module can significantly improve the quality of pseudo-labels generated by the teacher, thereby correctly guiding the student model's learning. Moreover, since VLM-PP equips VLMs with open-world capabilities and is independent of the S4 architecture, it can correct mispredicted categories in low-confidence pseudo-labels whenever a discrepancy arises between its prediction and the pseudo-label. We conducted extensive experiments on multiple RS datasets, which demonstrate that our SemiEarth achieves SOTA performance. More importantly, unlike previous SOTA RS S4 methods, our model not only achieves excellent performance but also offers good interpretability. The code is released at https://github.com/wangshanwen001/SemiEarth.",
+      "abstractSource": "arXiv metadata (CC0)",
+      "metadataSource": "https://arxiv.org/abs/2602.00202",
+      "identityUrls": [
+        "https://arxiv.org/abs/2602.00202",
+        "https://www.alphaxiv.org/abs/2602.00202"
+      ],
+      "verifiedAt": "2026-12-09",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2602.00202",
+      "alphaXivVerifiedAt": "2026-12-09",
+      "publicationType": "preprint"
+    },
+    "arxiv-2608.16681": {
+      "title": "Bridging the Gap between Labeled and Unlabeled Data via Unified Flow with Feature Memory Bank",
+      "arxiv": "2608.16681",
+      "arxivVersion": 1,
+      "year": 2026,
+      "venue": "arXiv",
+      "authors": [
+        "Shanwen Wang",
+        "Xin Sun",
+        "Danfeng Hong",
+        "Junyu Dong",
+        "Patrick Le Callet"
+      ],
+      "published": "2026-08-17T15:04:25Z",
+      "publicationDate": "2026-08-17",
+      "arxivUpdated": "2026-08-17T15:04:25Z",
+      "doi": "",
+      "abstract": "Although semi-supervised semantic segmentation ($\\text{S}^4$) utilizes abundant unlabeled data to reduce manual labeling burdens, independent training of labeled and unlabeled data causes the former to dominate, which severely degrades pseudo-label quality. To address this challenges, we propose a novel remote sensing (RS) $\\text{S}^4$ method via unified flow with feature memory bank (UFFM). Specifically, UFFM comprises two key innovations: unified flow (UF) and feature memory bank (FMB). The UF is a new training flow that generates less biased pseudo-labels by combining an external visual foundation model (VFM) with an RS domain teacher, and jointly optimizes labeled and pseudo-labeled data under a unified training objective. The FMB is a novel memory module for $\\text{S}^4$ that dynamically updates class-specific features during training and reduces the feature discrepancy between labeled and unlabeled data through class-feature alignment. To verify the effectiveness of our model, we conduct extensive experiments on RS datasets. The experimental results show the superiority of our method over SOTA $\\text{S}^4$ methods. Moreover, the results demonstrate the effectiveness of our contributions in bridging the optimization and feature representation gap between labeled and unlabeled data. Our code is released at \\href{https://github.com/wangshanwen001/RS-UFFM}{https://github.com/wangshanwen001/RS-UFFM}.",
+      "abstractSource": "arXiv metadata (CC0)",
+      "metadataSource": "https://arxiv.org/abs/2608.16681",
+      "identityUrls": [
+        "https://arxiv.org/abs/2608.16681",
+        "https://www.alphaxiv.org/abs/2608.16681"
+      ],
+      "verifiedAt": "2026-12-09",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2608.16681",
+      "alphaXivVerifiedAt": "2026-12-09",
+      "publicationType": "preprint"
     }
   }
 }

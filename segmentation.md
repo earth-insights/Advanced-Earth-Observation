@@ -26,6 +26,7 @@
 - GeoSeg-OV: Bridging Geospatial Gaps with Structural Guidance for Open-Vocabulary Remote Sensing Segmentation. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2608.10426)]
 - EarthLD: Towards Unified Open-World Landslide Understanding via Vision-Language Guided Diffusion Models. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2609.00712)]
 - SatOV: Restoring Spatial Priors for Training-Free Open-Vocabulary Segmentation in Remote Sensing Imagery. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2609.22834)]
+- A Geometric-Transformation Feature-Adaptive Manifold Restoration Method for Open-Vocabulary Semantic Segmentation of Remote Sensing Images. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2610.04300)]
 - TerraMesh-Masks: Open‑Vocabulary Segmentation for Earth Observation. NeurIPS'2026. [[Paper](https://www.alphaxiv.org/abs/2611.08081)]
 - Puzzle: One Pass Is Not Enough for Open-Vocabulary Remote Sensing Segmentation. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2611.19146)]
 - ROSE-SAM3: Response-Oriented Prompt Selection for Open-Vocabulary Remote Sensing Segmentation. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2611.28112) | [Project](https://github.com/YanghuiSong/ROSE-SAM3)]
@@ -134,11 +135,14 @@
 ## Weakly Supervised High-Resolution Mapping
 
 - Learning without Exact Guidance: Updating Large-scale High-resolution Land Cover Maps from Low-resolution Historical Labels. CVPR'2024. [[Paper](https://www.alphaxiv.org/abs/2403.02746) | [Code](https://github.com/LiZhuoHong/Paraformer)]
+- Vision-Language Model Purified Semi-Supervised Semantic Segmentation for Remote Sensing Images. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2602.00202) | [Code](https://github.com/wangshanwen001/SemiEarth)]
+- Bridging the Gap between Labeled and Unlabeled Data via Unified Flow with Feature Memory Bank. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2608.16681) | [Code](https://github.com/wangshanwen001/RS-UFFM)]
 
 ## Datasets & Benchmarks
 
 - SAMRS: Scaling-up Remote Sensing Segmentation Dataset with Segment Anything Model. arXiv'2023. [[Paper](https://www.alphaxiv.org/abs/2305.02034) | [Project](https://github.com/ViTAE-Transformer/SAMRS)]
 - SkyScenes: A Synthetic Dataset for Aerial Scene Understanding. ECCV'2024. [[Paper](https://www.alphaxiv.org/abs/2312.06719)]
+- A large-scale image-text dataset benchmark for farmland segmentation. arXiv'2025. [[Paper](https://www.alphaxiv.org/abs/2503.23106)]
 - UAVScenes: A Multi-Modal Dataset for UAVs. ICCV'2025. [[Paper](https://www.alphaxiv.org/abs/2507.22412) | [Code](https://github.com/sijieaaa/UAVScenes)]
 - LandSegmenter: Towards a Flexible Foundation Model for Land Use and Land Cover Mapping. arXiv'2025. [[Paper](https://www.alphaxiv.org/abs/2511.08156) | [Code](https://github.com/zhu-xlab/LandSegmenter.git)]
 - OVEarth-Bench: Evaluating Category Breadth and Query Diversity for Open-Vocabulary Earth Observation. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2607.27278) | [Project](https://earth-insights.github.io/OVEarth-bench/)]

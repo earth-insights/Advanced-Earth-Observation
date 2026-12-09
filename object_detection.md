@@ -23,6 +23,7 @@
 - EarthMind: Towards Multi-Granular and Multi-Sensor Earth Observation with Large Multimodal Models. arXiv'2025. [[Paper](https://www.alphaxiv.org/abs/2506.01667) | [Code](https://github.com/shuyansy/EarthMind)]
 - GeoMag: A Vision-Language Model for Pixel-level Fine-Grained Remote Sensing Image Parsing. arXiv'2025. [[Paper](https://www.alphaxiv.org/abs/2507.05887)]
 - LLM-Assisted Semantic Guidance for Sparsely Annotated Remote Sensing Object Detection. ICCV'2025. [[Paper](https://www.alphaxiv.org/abs/2509.16970)]
+- WinARDet: Compressed Window Auto-Regression for Long-Horizon Vision-Language Grounding. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2610.19419)]
 - Ground3: Large Multimodal Model for Grounded Detection across Optical, SAR, and Text Modalities. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2612.11050)]
 
 ## Open-World and Multimodal Detection

@@ -265,6 +265,7 @@ See [Earth observation embeddings](embeddings.md) for TESSERA, VLM2GeoVec, Geo-E
 - SSL4EO-S12 v1.1: A Multimodal, Multiseasonal Dataset for Pretraining, Updated. arXiv'2025. [[Paper](https://www.alphaxiv.org/abs/2503.00168)]
 - TerraMesh: A Planetary Mosaic of Multimodal Earth Observation Data. CVPRW'2025. [[Paper](https://openaccess.thecvf.com/content/CVPR2025W/EarthVision/html/Blumenstiel_TerraMesh_A_Planetary_Mosaic_of_Multimodal_Earth_Observation_Data_CVPRW_2025_paper.html)]
 - REOBench: Benchmarking Robustness of Earth Observation Foundation Models. NeurIPS'2025. [[Paper](https://www.alphaxiv.org/abs/2505.16793) | [Project](https://github.com/lx709/REOBench)]
+- Geospatial Foundation Models to Enable Progress on Sustainable Development Goals. arXiv'2025. [[Paper](https://www.alphaxiv.org/abs/2505.24528)]
 - Scaling Laws for Geospatial Foundation Models: A case study on PhilEO Bench. arXiv'2025. [[Paper](https://www.alphaxiv.org/abs/2506.14765)]
 - Enhancing Remote Sensing Vision-Language Models Through MLLM and LLM-Based High-Quality Image-Text Dataset Generation. arXiv'2025. [[Paper](https://www.alphaxiv.org/abs/2507.16716) | [Code](https://github.com/YiguoHe/HQRS-210K-and-HQRS-CLIP)]
 - SAR-TEXT: A Large-Scale SAR Image-Text Dataset Built with SAR-Narrator and A Progressive Learning Strategy for Downstream Tasks. arXiv'2025. [[Paper](https://www.alphaxiv.org/abs/2507.18743) | [Code](https://github.com/YiguoHe/SAR-TEXT)]

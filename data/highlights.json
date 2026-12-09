@@ -1,86 +1,55 @@
 {
   "updatedAt": "2026-12-09",
-  "batch": "rsdl-source-expansion",
+  "batch": "rsdl-alphaxiv-title-followup",
   "addedPaperIds": [
-    "arxiv-2611.03371",
-    "arxiv-2604.01893",
-    "arxiv-2611.14953",
-    "arxiv-2611.04977",
-    "arxiv-2607.12782",
-    "arxiv-2609.38072",
-    "arxiv-2610.08539",
-    "arxiv-2605.16179",
-    "arxiv-2606.28410",
-    "arxiv-2607.10120",
-    "arxiv-2603.14941",
-    "arxiv-2511.07103",
-    "arxiv-2512.16635",
-    "arxiv-2606.18115",
-    "arxiv-2608.02315",
-    "arxiv-2611.12934",
-    "arxiv-2611.10005",
-    "arxiv-2611.02096",
-    "arxiv-2611.08879",
-    "arxiv-2608.04106",
-    "arxiv-2604.17243",
-    "arxiv-2509.02273",
-    "arxiv-2608.10426",
-    "arxiv-2609.37003",
-    "arxiv-2511.08156",
-    "arxiv-2609.25454",
-    "arxiv-2508.03127",
-    "arxiv-2412.19237",
-    "arxiv-2609.00712",
-    "arxiv-2608.01856",
-    "arxiv-2605.21075"
+    "arxiv-2505.24528",
+    "arxiv-2610.19419",
+    "arxiv-2610.04300",
+    "arxiv-2608.24263",
+    "arxiv-2607.28186",
+    "arxiv-2503.23106",
+    "arxiv-2602.00202",
+    "arxiv-2608.16681"
   ],
   "papers": [
     {
-      "id": "arxiv-2611.12934",
-      "label": "Measure change from raw satellite archives",
+      "id": "arxiv-2608.24263",
+      "label": "Reason about plausible scene changes",
       "reason": {
-        "en": "EarthRecord tests whether multimodal agents recover real land change from four decades of raw multisensor observations, including controlled sensor alterations.",
-        "zh": "EarthRecord 用四十年原始多传感器观测与传感器干预对照，检验 multimodal agents 能否识别真实地表变化。"
+        "en": "KnowChange uses VLM knowledge to choose plausible change locations and class transitions before rendering synthetic change pairs.",
+        "zh": "KnowChange 用 VLM 知识推理合理变化位置和类别转换，再生成变化影像对。"
       }
     },
     {
-      "id": "arxiv-2608.04106",
-      "label": "Match imagery across scales and seasons",
+      "id": "arxiv-2505.24528",
+      "label": "Evaluate models against sustainability tasks",
       "reason": {
-        "en": "LoRetta couples matchable-overlap localization with dense registration and introduces a global benchmark with explicit matchability labels.",
-        "zh": "LoRetta 将可匹配重叠区域定位与密集配准结合，并提供含可匹配性标注的全球基准。"
+        "en": "SustainFM evaluates geospatial foundation models across sustainability tasks and examines generalization and energy efficiency beyond accuracy.",
+        "zh": "SustainFM 以可持续发展任务评测地理空间 foundation models，同时关注泛化与能效。"
       }
     },
     {
-      "id": "arxiv-2609.25454",
-      "label": "Adjust geographic representation scale",
+      "id": "arxiv-2610.19419",
+      "label": "Reduce repetition in dense object grounding",
       "reason": {
-        "en": "MIND learns nested coordinate embeddings and uses regional holdouts to study how spatial detail should change with the distance to labeled data.",
-        "zh": "MIND 学习嵌套坐标 Embeddings，通过区域留出评测研究表征细节应如何随标注距离调整。"
+        "en": "WinARDet compresses past output windows into latent tokens to reduce repeated boxes during long autoregressive grounding.",
+        "zh": "WinARDet 将历史输出窗口压缩为 latent tokens，减少长序列 grounding 中的重复检测框。"
       }
     },
     {
-      "id": "arxiv-2608.02315",
-      "label": "Evaluate flood mapping across sensors",
+      "id": "arxiv-2607.28186",
+      "label": "Query the missing spatial and temporal evidence",
       "reason": {
-        "en": "GEOID-Flood evaluates foundation models using coregistered pre/post SAR, optical imagery and elevation across geographically diverse flood events.",
-        "zh": "GEOID-Flood 以多地区洪水事件中配准的前后时相 SAR、光学与高程数据评测 foundation models。"
+        "en": "FarmSeeker seeks extra dates and spatial context for ambiguous farmland regions and introduces GSFS-Bench for reasoning-querying segmentation.",
+        "zh": "FarmSeeker 按需查询额外时相与空间上下文，解决农田歧义区域，并提出支持推理查询的 GSFS-Bench。"
       }
     },
     {
-      "id": "arxiv-2607.10120",
-      "label": "Organize evidence for large-image reasoning",
+      "id": "arxiv-2610.04300",
+      "label": "Repair inconsistent open-vocabulary predictions",
       "reason": {
-        "en": "WeaveEarth builds compact spatially complementary evidence sets and structured reasoning inputs for frozen VLMs on ultra-high-resolution imagery.",
-        "zh": "WeaveEarth 为冻结的 VLM 构建紧凑且空间互补的证据集合与结构化推理输入，以理解超高分辨率影像。"
-      }
-    },
-    {
-      "id": "arxiv-2605.21075",
-      "label": "Bring hyperspectral data into joint pretraining",
-      "reason": {
-        "en": "SpectralEarth-FM integrates hyperspectral and other colocated sensors through hierarchical encoding and predictive representation learning.",
-        "zh": "SpectralEarth-FM 通过分层编码和预测式表征学习，将高光谱与其他同位置传感器纳入联合预训练。"
+        "en": "GFMR combines complementary transformed views, anchored feature repair and lightweight test-time adaptation for SAM3 remote sensing segmentation.",
+        "zh": "GFMR 结合互补几何视图、锚定特征修复与轻量 test-time adaptation，改善 SAM3 遥感开放词汇分割。"
       }
     }
   ]
