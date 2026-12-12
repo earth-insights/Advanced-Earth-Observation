@@ -47,6 +47,7 @@
 - Fourier-enhanced Implicit Neural Fusion Network for Multispectral and Hyperspectral Image Fusion. NeurIPS'2024. [[Paper](https://www.alphaxiv.org/abs/2404.15174)]
 - MFTN: A Multi-scale Feature Transfer Network Based on IMatchFormer for Hyperspectral Image Super-Resolution. ICML'2024. [[Paper](https://proceedings.mlr.press/v235/huang24s.html)]
 - Hyperspectral Pansharpening via Diffusion Models with Iteratively Zero-Shot Guidance. CVPR'2025. [[Paper](https://openaccess.thecvf.com/content/CVPR2025/html/Xiao_Hyperspectral_Pansharpening_via_Diffusion_Models_with_Iteratively_Zero-Shot_Guidance_CVPR_2025_paper.html)]
+- DiGAConv: Diffusion-driven Guidance-modulated Adaptive Convolution for Pansharpening. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2612.14232) | [Code](https://github.com/detimage123/DiGAConv)]
 
 ## Datasets & Benchmarks
 

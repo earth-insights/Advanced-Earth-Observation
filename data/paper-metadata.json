@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-09",
+  "updatedAt": "2026-12-12",
   "papers": {
     "arxiv-2408.03464": {
       "title": "Vision Foundation Models in Remote Sensing: A Survey",
@@ -32459,6 +32459,97 @@
       "verifiedAt": "2026-12-09",
       "alphaXivUrl": "https://www.alphaxiv.org/abs/2608.16681",
       "alphaXivVerifiedAt": "2026-12-09",
+      "publicationType": "preprint"
+    },
+    "arxiv-2612.00671": {
+      "title": "Breaking Data Bottlenecks in Hyperspectral Remote Sensing: The OFA-HSI Dataset",
+      "arxiv": "2612.00671",
+      "arxivVersion": 1,
+      "year": 2026,
+      "venue": "arXiv",
+      "authors": [
+        "Sirui Wang",
+        "Jiang He",
+        "Zhenghang Yuan",
+        "Shanwen Wang",
+        "Xin Sun",
+        "Xiao Xiang Zhu"
+      ],
+      "published": "2026-12-01T01:23:18Z",
+      "publicationDate": "2026-12-01",
+      "arxivUpdated": "2026-12-01T01:23:18Z",
+      "doi": "",
+      "abstract": "Hyperspectral remote sensing offers significant po- tential for Earth observation (EO). Its development remains con- strained by long-standing data limitations. Existing benchmark datasets are typically small and geographically restricted, while large-scale hyperspectral archives often lack reliable annotations and multimodal alignment. These limitations become increasingly critical in the era of foundation models (FMs), which rely on large-scale, diverse data for pre-training. Moreover, emerging multimodal and conditional generative paradigms further require structured semantic and language-level signals. This paper reviews the evolution of hyperspectral datasets and foundation models, identifying key data bottlenecks that limit current research. We argue that the lack of large-scale mul- timodal hyperspectral datasets remains a fundamental barrier. To address this issue, we propose the One-for-All Hyperspec- tral Image dataset (OFA-HSI), which integrates multi-resolution hyperspectral imagery, multispectral imagery (MSI), land-cover annotations, and text-based descriptions across diverse regions. OFA-HSI provides a unified data infrastructure for hyperspectral learning and supports the development of general-purpose mod- els for pre-training foundation models. We further establish a benchmarking framework to evaluate hyperspectral foundation models on multiple tasks. OFA-HSI is designed not merely as a hyperspectral archive but as a reusable data infrastructure connecting pretraining, adaptation, and downstream evaluation. The dataset (except EnMAP) and code will be publicly shared at [https://github.com/zhu-xlab/OFA-HSI].",
+      "abstractSource": "arXiv metadata (CC0)",
+      "metadataSource": "https://arxiv.org/abs/2612.00671",
+      "identityUrls": [
+        "https://arxiv.org/abs/2612.00671",
+        "https://www.alphaxiv.org/abs/2612.00671"
+      ],
+      "verifiedAt": "2026-12-12",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.00671",
+      "alphaXivVerifiedAt": "2026-12-12",
+      "publicationType": "preprint"
+    },
+    "arxiv-2612.02988": {
+      "title": "AOG-Net: Adaptive Ocean Graph Learning and Bidirectional Mamba Network for Sea Surface Temperature Forecasting",
+      "arxiv": "2612.02988",
+      "arxivVersion": 1,
+      "year": 2026,
+      "venue": "arXiv",
+      "authors": [
+        "Xiaowei Zhou",
+        "Junxiang Hu",
+        "Yanwei Yu",
+        "Feng Gao",
+        "Yanguo Jing",
+        "Junyu Dong",
+        "Qian Du"
+      ],
+      "published": "2026-12-02T01:53:23Z",
+      "publicationDate": "2026-12-02",
+      "arxivUpdated": "2026-12-02T01:53:23Z",
+      "doi": "",
+      "abstract": "Sea surface temperature (SST) forecasting is essential for weather prediction, marine environmental monitoring, and coastal risk assessment. However, accurate SST prediction remains challenging because ocean temperature fields exhibit complex spatial correlations shaped by regional geography, ocean currents, and atmospheric conditions, as well as long-range temporal dependencies. To address these challenges, we propose an Adaptive Ocean Graph Learning and Bidirectional Mamba Network (AOG-Net) for regional SST prediction. Given historical SST observations, AOG-Net first learns an initial graph over valid ocean grids using Gaussian-kernel similarity, and then adaptively refines the graph structure through a graph spiking attention mechanism. The learned graph is used by graph convolutional layers to extract spatial representations, while a bidirectional Mamba module models temporal dependencies within the historical sequence. Finally, a decoder predicts future SST fields over the target time window. Experiments on NOAA OI-SST data from three marine areas of China, including the Bohai Sea, the East China Sea (ECS), and the South China Sea (SCS), show that AOG-Net consistently outperforms representative temporal, spatial, and spatiotemporal baselines across multiple forecasting horizons. In particular, for 15-day prediction, AOG-Net reduces MAE by up to 30.90%, 19.38%, and 12.44% on Bohai Sea, ECS, and SCS datasets, respectively. Source code is publicly accessed at https://github.com/DEI-OUC/AOG-Net",
+      "abstractSource": "arXiv metadata (CC0)",
+      "metadataSource": "https://arxiv.org/abs/2612.02988",
+      "identityUrls": [
+        "https://arxiv.org/abs/2612.02988",
+        "https://www.alphaxiv.org/abs/2612.02988"
+      ],
+      "verifiedAt": "2026-12-12",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.02988",
+      "alphaXivVerifiedAt": "2026-12-12",
+      "publicationType": "preprint"
+    },
+    "arxiv-2612.14232": {
+      "title": "DiGAConv: Diffusion-driven Guidance-modulated Adaptive Convolution for Pansharpening",
+      "arxiv": "2612.14232",
+      "arxivVersion": 1,
+      "year": 2026,
+      "venue": "arXiv",
+      "authors": [
+        "Chenghao Yue",
+        "Ran Ran",
+        "Yu Zhong",
+        "Zihan Cao",
+        "Hong-Xia Dou",
+        "Liang-Jian Deng"
+      ],
+      "published": "2026-12-09T03:14:35Z",
+      "publicationDate": "2026-12-09",
+      "arxivUpdated": "2026-12-09T03:14:35Z",
+      "doi": "",
+      "abstract": "Standard convolutional kernels in pansharpening often face challenges due to spatial invariance, resulting in limited adaptability and efficiency in feature extraction. To tackle these issues, we introduce an innovative approach called Diffusion-driven Guidance-modulated Adaptive Convolution (DiGAConv), which utilizes structural guidance to modulate convolutional kernels. In our method, guidance is extracted from ground truth (GT) images during the training phase, while during inference, a diffusion model generates similar guidance conditioned solely on the available inputs. Our approach is supported by Singular Value Decomposition (SVD) analysis, demonstrating that such guidance can elevate kernel rank when appropriate, addressing insufficient feature extraction in heterogeneous fusion tasks. We have designed a comprehensive three-stage training strategy to ensure robust guidance generation and present DGNet, a highly efficient network constructed using DiGAConv. Extensive experimental evaluations on WorldView-3, GaoFen-2, and QuickBird datasets reveal consistently competitive performance in both reduced and full-resolution scenarios. Additionally, the extension of our method to the hyperspectral image super-resolution on CAVE and HARVARD datasets further confirms the generalization capabilities of our approach. To the best of our knowledge, this represents the first work to incorporate GT-derived guidance into adaptive convolutions specifically for pansharpening. Code will be available at https://github.com/detimage123/DiGAConv.",
+      "abstractSource": "arXiv metadata (CC0)",
+      "metadataSource": "https://arxiv.org/abs/2612.14232",
+      "identityUrls": [
+        "https://arxiv.org/abs/2612.14232",
+        "https://www.alphaxiv.org/abs/2612.14232"
+      ],
+      "verifiedAt": "2026-12-12",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.14232",
+      "alphaXivVerifiedAt": "2026-12-12",
       "publicationType": "preprint"
     }
   }

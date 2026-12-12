@@ -22,6 +22,7 @@
 - Generalizing Weather Forecast to Fine-grained Temporal Scales via Physics-AI Hybrid Modeling. NeurIPS'2024. [[Paper](https://www.alphaxiv.org/abs/2405.13796) | [Code](https://github.com/black-yt/WeatherGFT)]
 - OneForecast: A Universal Framework for Global and Regional Weather Forecasting. ICML'2025. [[Paper](https://www.alphaxiv.org/abs/2502.00338)]
 - PIPE: Physics-Informed Position Encoding for Alignment of Satellite Images and Time Series in Typhoon Forecasting. NeurIPS'2025. [[Paper](https://www.alphaxiv.org/abs/2506.14786)]
+- AOG-Net: Adaptive Ocean Graph Learning and Bidirectional Mamba Network for Sea Surface Temperature Forecasting. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2612.02988) | [Code](https://github.com/DEI-OUC/AOG-Net)]
 
 ## Data Assimilation and Inverse Modeling
 

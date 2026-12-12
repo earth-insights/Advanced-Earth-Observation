@@ -182,6 +182,7 @@ See [Earth observation embeddings](embeddings.md) for TESSERA, VLM2GeoVec, Geo-E
 - WildSAT: Learning Satellite Image Representations from Wildlife Observations. ICCV'2025. [[Paper](https://www.alphaxiv.org/abs/2412.14428)]
 - OceanMAE: A Foundation Model for Ocean Remote Sensing. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2604.08171)]
 - FLORO: A Multimodal Geospatial Foundation Model for Ecological Remote Sensing Across Sensors and Scales. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2605.28174)]
+- AOG-Net: Adaptive Ocean Graph Learning and Bidirectional Mamba Network for Sea Surface Temperature Forecasting. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2612.02988) | [Code](https://github.com/DEI-OUC/AOG-Net)]
 
 ## Efficient Adaptation and Distillation
 
@@ -215,6 +216,7 @@ See [Earth observation embeddings](embeddings.md) for TESSERA, VLM2GeoVec, Geo-E
 - SAREO-FM: Decoupled Semantic Supervision for SAR-EO Foundation Models. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2610.09317) | [Project](https://kaist-viclab.github.io/SAREO-FM_site/)]
 - XuanJian-DINOSAR: A SAR Foundation Model Based on Global and Local Semantic Consistency. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2611.06105)]
 - SARVIA: Fast-Adapting the Strong SAR Foundation Models That Are Already in Your MLLMs. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2611.22273) | [Project](https://github.com/zcablii/SARVIA)]
+- Breaking Data Bottlenecks in Hyperspectral Remote Sensing: The OFA-HSI Dataset. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2612.00671) | [Code](https://github.com/zhu-xlab/OFA-HSI)]
 
 ## Earth System Foundation Models
 
@@ -284,4 +286,5 @@ See [Earth observation embeddings](embeddings.md) for TESSERA, VLM2GeoVec, Geo-E
 - FM4SAR-Bench 1.0: Towards A Fair Benchmark for Evaluating Foundation Models for SAR Image Interpretation. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2611.27158)]
 - geo-eval-harness: An Evaluation Harness for Geospatial Foundation Models. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2611.33990) | [Project](https://github.com/torchgeo/geo-eval-harness)]
 - Analemma $\infty$: A Temporal Benchmark for Geospatial Foundation Models. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2611.34240)]
+- Breaking Data Bottlenecks in Hyperspectral Remote Sensing: The OFA-HSI Dataset. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2612.00671) | [Code](https://github.com/zhu-xlab/OFA-HSI)]
 - Automated Evaluation Framework for Training Remote Sensing Foundation Models. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2612.11413)]

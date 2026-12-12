@@ -1,0 +1,87 @@
+{
+  "checkedAt": "2026-12-12",
+  "sources": [
+    {
+      "name": "alphaXiv Earth Observation feed",
+      "url": "https://www.alphaxiv.org/?feed=earth-observation-research-zbz8mw"
+    },
+    {
+      "name": "arXiv",
+      "url": "https://arxiv.org/"
+    }
+  ],
+  "scope": "Incremental review of recent visible feed cards; not an exhaustive historical audit.",
+  "visibleCardsReviewed": [
+    {
+      "arxiv": "2612.07850",
+      "decision": "already-present"
+    },
+    {
+      "arxiv": "2612.14232",
+      "decision": "included",
+      "reason": "Diffusion-guided adaptive convolution for pansharpening and hyperspectral super-resolution."
+    },
+    {
+      "arxiv": "2612.07564",
+      "decision": "already-present"
+    },
+    {
+      "arxiv": "2611.29961",
+      "decision": "excluded",
+      "reason": "Conventional environmental analysis without a sufficiently distinctive frontier AI/geo-AI contribution for this pass."
+    },
+    {
+      "arxiv": "2612.02988",
+      "decision": "included",
+      "reason": "Adaptive ocean graph learning and bidirectional Mamba for regional sea-surface-temperature forecasting."
+    },
+    {
+      "arxiv": "2612.10599",
+      "decision": "already-present"
+    },
+    {
+      "arxiv": "2612.00671",
+      "decision": "included",
+      "reason": "Large multimodal hyperspectral dataset and benchmark infrastructure for foundation-model research."
+    }
+  ],
+  "addedPaperIds": [
+    "arxiv-2612.00671",
+    "arxiv-2612.02988",
+    "arxiv-2612.14232"
+  ],
+  "deduplication": [
+    "Existing arXiv identifiers and stable paper IDs",
+    "Normalized titles",
+    "Existing alphaXiv/arXiv identity URLs",
+    "Existing memberships and guide records"
+  ],
+  "overviewStatus": {
+    "arxiv-2612.00671": "complete bilingual alphaXiv overview imported",
+    "arxiv-2612.02988": "complete bilingual alphaXiv overview generated through the visible page and imported",
+    "arxiv-2612.14232": "complete bilingual alphaXiv overview generated through the visible page and imported"
+  },
+  "affiliations": {
+    "arxiv-2612.00671": [
+      "Technical University of Munich",
+      "Munich Center for Machine Learning",
+      "City University of Macau"
+    ],
+    "arxiv-2612.02988": [
+      "Ocean University of China",
+      "University of Cumbria",
+      "Mississippi State University"
+    ],
+    "arxiv-2612.14232": [
+      "Xihua University"
+    ]
+  },
+  "downloads": {
+    "pdfsDownloaded": false,
+    "temporaryOverviewCacheRemovedAfterImport": true
+  },
+  "pending": [
+    "Continue checking later feed pages and recent top-venue/top-journal leads on a future scheduled run.",
+    "Resolve older affiliation-audit items only when publication-specific evidence is available."
+  ]
+}

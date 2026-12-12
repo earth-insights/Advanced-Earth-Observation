@@ -1,55 +1,34 @@
 {
-  "updatedAt": "2026-12-09",
-  "batch": "rsdl-alphaxiv-title-followup",
+  "updatedAt": "2026-12-12",
+  "batch": "alphaxiv-earth-observation-feed",
   "addedPaperIds": [
-    "arxiv-2505.24528",
-    "arxiv-2610.19419",
-    "arxiv-2610.04300",
-    "arxiv-2608.24263",
-    "arxiv-2607.28186",
-    "arxiv-2503.23106",
-    "arxiv-2602.00202",
-    "arxiv-2608.16681"
+    "arxiv-2612.00671",
+    "arxiv-2612.02988",
+    "arxiv-2612.14232"
   ],
   "papers": [
     {
-      "id": "arxiv-2608.24263",
-      "label": "Reason about plausible scene changes",
+      "id": "arxiv-2612.00671",
+      "label": "Break the hyperspectral data bottleneck",
       "reason": {
-        "en": "KnowChange uses VLM knowledge to choose plausible change locations and class transitions before rendering synthetic change pairs.",
-        "zh": "KnowChange 用 VLM 知识推理合理变化位置和类别转换，再生成变化影像对。"
+        "en": "OFA-HSI connects multimodal hyperspectral data, annotations, text descriptions, pretraining, and downstream benchmarks in one reusable infrastructure.",
+        "zh": "OFA-HSI 将多模态高光谱数据、标注、文本描述、预训练与下游基准整合为可复用的数据基础设施。"
       }
     },
     {
-      "id": "arxiv-2505.24528",
-      "label": "Evaluate models against sustainability tasks",
+      "id": "arxiv-2612.02988",
+      "label": "Learn ocean connections for SST forecasting",
       "reason": {
-        "en": "SustainFM evaluates geospatial foundation models across sustainability tasks and examines generalization and energy efficiency beyond accuracy.",
-        "zh": "SustainFM 以可持续发展任务评测地理空间 foundation models，同时关注泛化与能效。"
+        "en": "AOG-Net learns task-adaptive ocean graphs and combines graph convolutions with bidirectional Mamba for regional sea-surface-temperature forecasts.",
+        "zh": "AOG-Net 学习面向任务的海洋图结构，并结合图卷积与双向 Mamba 进行区域海表温度预报。"
       }
     },
     {
-      "id": "arxiv-2610.19419",
-      "label": "Reduce repetition in dense object grounding",
+      "id": "arxiv-2612.14232",
+      "label": "Guide adaptive fusion with diffusion",
       "reason": {
-        "en": "WinARDet compresses past output windows into latent tokens to reduce repeated boxes during long autoregressive grounding.",
-        "zh": "WinARDet 将历史输出窗口压缩为 latent tokens，减少长序列 grounding 中的重复检测框。"
-      }
-    },
-    {
-      "id": "arxiv-2607.28186",
-      "label": "Query the missing spatial and temporal evidence",
-      "reason": {
-        "en": "FarmSeeker seeks extra dates and spatial context for ambiguous farmland regions and introduces GSFS-Bench for reasoning-querying segmentation.",
-        "zh": "FarmSeeker 按需查询额外时相与空间上下文，解决农田歧义区域，并提出支持推理查询的 GSFS-Bench。"
-      }
-    },
-    {
-      "id": "arxiv-2610.04300",
-      "label": "Repair inconsistent open-vocabulary predictions",
-      "reason": {
-        "en": "GFMR combines complementary transformed views, anchored feature repair and lightweight test-time adaptation for SAM3 remote sensing segmentation.",
-        "zh": "GFMR 结合互补几何视图、锚定特征修复与轻量 test-time adaptation，改善 SAM3 遥感开放词汇分割。"
+        "en": "DiGAConv uses diffusion-generated structural guidance to modulate adaptive kernels for pansharpening and hyperspectral super-resolution.",
+        "zh": "DiGAConv 用扩散模型生成结构引导来调制自适应卷积核，服务于全色锐化与高光谱超分辨率。"
       }
     }
   ]
