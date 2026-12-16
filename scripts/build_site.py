@@ -84,9 +84,11 @@ def paper_page(p, topics):
     if is_imported(p["guide"]):
         sources = p["guide"]["source"]["languages"]
         source_attrs = " ".join(f'data-source-{lang}="{esc(sources[lang]["url"])}#overview"' for lang in ("en", "zh"))
-        provenance = f'<p class="guide-provenance" data-guide-origin="alphaxiv" {source_attrs}><span data-i18n="alphaXivAttribution">Reproduced from</span> <a href="{esc(sources["en"]["url"])}#overview" target="_blank" rel="noopener noreferrer">alphaXiv</a></p>'
+        guide_attribution = f' <span class="guide-attribution">(<span data-i18n="alphaXivAttribution">Reproduced from</span> <a data-guide-origin="alphaxiv" {source_attrs} href="{esc(sources["en"]["url"])}#overview" target="_blank" rel="noopener noreferrer">alphaXiv</a>)</span>'
+        provenance = ''
     else:
         source = p["guide"].get("source", {})
+        guide_attribution = ''
         provenance = f'<p class="guide-provenance"><span data-i18n="guideNote">AI-generated reading guide, independently based on the source below.</span><br>Source: <a href="{esc(source.get("url") or p.get("guideSource") or p["metadataSource"])}" target="_blank" rel="noopener noreferrer">{esc(source.get("name") or p["abstractSource"])}</a></p>'
     abstract_label = "Paper abstract" if p.get("abstractSource", "").startswith("arXiv") else "Research brief"
     topic_links = " / ".join(f'<a href="../../?topic={esc(t)}#library">{esc(topics[t]["name"])}</a>' for t in p["topics"])
@@ -97,7 +99,7 @@ def paper_page(p, topics):
 <div class="detail-meta"><span class="year-badge">{p["year"]}</span><span>{esc(p["venue"])}</span><span>·</span>{topic_links}</div>
 <h1>{esc(p["title"])}</h1><p class="author-list">{esc(" · ".join(p["authors"]))}</p>{affiliations}<div class="detail-links">{"".join(links)}</div>
 <section class="detail-section"><h2>{abstract_label}</h2><p class="abstract-text">{esc(abstract_text(p["abstract"]))}</p></section>
-<section class="detail-section"><div class="detail-section-header"><h2 data-i18n="guide">AI field notes</h2><div class="guide-languages" aria-label="Guide language"><button type="button" data-guide-lang="en" aria-pressed="true">EN</button><button type="button" data-guide-lang="zh" aria-pressed="false">中文</button></div></div>
+<section class="detail-section"><div class="detail-section-header"><h2><span data-i18n="guide">AI field notes</span>{guide_attribution}</h2><div class="guide-languages" aria-label="Guide language"><button type="button" data-guide-lang="en" aria-pressed="true">EN</button><button type="button" data-guide-lang="zh" aria-pressed="false">中文</button></div></div>
 {"".join(guide_sections)}{provenance}</section>
 <section class="detail-section"><h2>Cite this paper</h2><pre id="citation-text" class="citation-text">{esc(bibtex(p))}</pre><div class="detail-bottom"><button type="button" data-copy="{esc(p["id"])}" data-i18n="copyCitation">Copy BibTeX</button><button type="button" data-save="{esc(p["id"])}" data-i18n="save">Save to reading list</button></div></section></article>'''
     page = shell(p["title"], summary(p["guide"]), content, "../../", BASE_URL + "papers/" + p["id"] + "/")
