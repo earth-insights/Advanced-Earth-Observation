@@ -88,6 +88,7 @@
 - ReDiS: Reasoning-Diagnosis Self-Evolution for Multimodal Reasoning in Remote Sensing. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2610.18388)]
 - Where Sight Ends, Silence Begins: CLEG, an Evidence-Sufficiency Discriminator for Vision-Language Models. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2612.07039)]
 - DisasterSAGE: Evidence-to-Action Learning for Disaster Response from Remote Sensing. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2612.10599)]
+- RiverBio: Benchmark for Biodiversity Understanding and Ecological Reasoning. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2612.21481)]
 - Grounding What Matters: Evidence-Aware Credit Assignment for Remote Sensing Reasoning. EMNLP'2026. [[Paper](https://aclanthology.org/2026.emnlp-main.2269/)]
 - GR1: Reinforcement-Enhanced LLM for Geoscience Reasoning. ACL Findings'2026. [[Paper](https://aclanthology.org/2026.findings-acl.1140/) | [Code](https://github.com/xyl-alter/GR1)]
 
@@ -199,4 +200,5 @@
 - RICapBench: A Fine-Grained Visual Understanding Benchmark Dataset for Vision-Language Models in Remote Sensing. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2611.16413) | [Project](https://github.com/Xldln/RICapBench)]
 - SARFACT: Benchmarking Task Answers and Visual Evidence for SAR Vision-Language Understanding. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2612.03378)]
 - FOVIS: FOveated VISion for Ultra-High-Resolution Remote Sensing Reasoning. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2612.13625) | [Code](https://github.com/kiki-zyq/FOVIS)]
+- RiverBio: Benchmark for Biodiversity Understanding and Ecological Reasoning. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2612.21481)]
 - UrbanGeoEval: A City-Scale Benchmark for Evaluating Large Language Models in Geospatial Reasoning. ACL'2026. [[Paper](https://aclanthology.org/2026.acl-long.1867/) | [Code](https://github.com/mtskyyy/UrbanGeoEval)]

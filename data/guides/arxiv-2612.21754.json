@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2612.21754",
+  "basis": "abstract",
+  "en": {
+    "question": "Whole-lake chlorophyll-a maps must combine trusted but spatially sparse station measurements with dense satellite observations whose absolute values can be biased in turbid inland waters. With no dense ground truth, evaluation must distinguish station-level accuracy from agreement with satellite spatial patterns.",
+    "method": "BloomField benchmarks whole-lake field reconstruction across three eutrophic lakes using two satellite products, about 210,000 scene-station records and roughly twenty methods. Its protocol separates station skill from satellite-gradient agreement and distinguishes single-satellite from dual-satellite fusion. It also produces a station-anchored risk map and tests a fixed alarm retrospectively.",
+    "contribution": "The benchmark makes the trusted-sparse × biased-dense setting explicit and exposes trade-offs between station fit, spatial gradients and alarm behavior. The reported alarm met its nominal miss target on two lakes only at high false-alarm rates and missed it on the third."
+  },
+  "zh": {
+    "question": "整湖叶绿素-a 制图需要融合可信但空间稀疏的站点测量，以及密集却可能在浑浊内陆水域存在绝对值偏差的卫星观测。缺少密集地面真值时，评估还需区分站点精度与卫星空间梯度的一致性。",
+    "method": "BloomField 在三个富营养湖泊上评测整湖场重建，使用两种卫星产品、约 21 万条影像—站点记录和约 20 种方法。评估协议分别衡量站点技能与卫星梯度一致性，并区分单卫星和双卫星融合设置。它还生成由站点锚定的风险图，并回溯测试固定告警规则。",
+    "contribution": "该基准明确提出“可信稀疏 × 有偏密集”观测设置，并展示站点拟合、空间梯度和告警行为之间的权衡。固定告警规则仅在两个湖泊以较高误报率达到名义漏报目标，在第三个湖泊则未达到。已通过论文页的可见入口请求 alphaXiv 生成概述；本摘要版导读为临时内容。"
+  }
+}

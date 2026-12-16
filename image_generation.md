@@ -25,6 +25,7 @@
 - ControlEarth: Controllable Ultra-High-Resolution Image Generation for Earth Observation. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2612.06315) | [Project](https://conquer997.github.io/ControlEarth/)]
 - SPoC: Training-Free Selective Positional Control for High-Resolution Remote-Sensing Diffusion. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2612.09512)]
 - ReInsGen: Visual Prior-Guided Layout-to-Image Generation for Remote Sensing. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2612.10337) | [Code](https://github.com/ReInsGen/ReInsGen.github.io)]
+- GeoShape: Remote Sensing Image Generation with Target Shape and Shadow Consistency. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2612.21923)]
 
 ## Hyperspectral Image Generation
 

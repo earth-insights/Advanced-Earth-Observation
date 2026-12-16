@@ -1,0 +1,181 @@
+{
+  "checkedAt": "2026-12-16",
+  "sources": [
+    {
+      "name": "alphaXiv Earth Observation feed (visible GUI, latest-first)",
+      "url": "https://www.alphaxiv.org/?feed=earth-observation-research-zbz8mw"
+    },
+    {
+      "name": "arXiv API",
+      "url": "https://export.arxiv.org/api/query"
+    },
+    {
+      "name": "Google Scholar GUI",
+      "url": "https://scholar.google.com/"
+    }
+  ],
+  "scope": "Incremental review of latest visible alphaXiv feed cards from 2026-12-14 through the recent overlap at 2026-12-11, plus recent arXiv EO/geo-AI discovery. Not a historical exhaustive audit.",
+  "feedSort": "Newest",
+  "checkpoint": "2026-12-11 card EO-DINO; continue from newer feed cards next pass, with overlap.",
+  "visibleCardsReviewed": [
+    {
+      "arxiv": "2612.21923",
+      "title": "GeoShape: Remote Sensing Image Generation with Target Shape and Shadow Consistency",
+      "decision": "included",
+      "reason": "Shape- and shadow-conditioned diffusion generation, with downstream detection augmentation results.",
+      "overviewStatus": "generation-requested-through-visible-page"
+    },
+    {
+      "arxiv": "2612.21763",
+      "title": "Degradation-Aware HRSI-Guided DSM Super-Resolution with Bidirectional Cross-Scale Interaction and Anisotropic Diffusion",
+      "decision": "excluded",
+      "reason": "Specialized DSM super-resolution architecture; limited broader frontier-AI or evaluation contribution for this collection."
+    },
+    {
+      "arxiv": "2612.21756",
+      "title": "Multi-Resolution Satellite Data Processing for Contextually Relevant Land Use-Land Cover Mapping",
+      "decision": "excluded",
+      "reason": "Application and mapping pipeline centered on conventional CV and data acquisition rather than a sufficiently distinctive frontier-AI contribution."
+    },
+    {
+      "arxiv": "2612.21754",
+      "title": "BloomField: Benchmarking Whole-Lake Chlorophyll-a Field Reconstruction from Trusted Stations and Biased Satellites",
+      "decision": "included",
+      "reason": "New EO benchmark for reconstructing spatial water-quality fields from sparse trusted stations and dense biased satellite data.",
+      "overviewStatus": "generation-requested-through-visible-page"
+    },
+    {
+      "arxiv": "2612.21543",
+      "title": "PyroSTEF: Spatiotemporal Fusion of Multispectral Satellite Observations and Environmental Context for Wildfire Progression Forecasting",
+      "decision": "excluded",
+      "reason": "Useful task-specific forecasting results, but the described model is a conventional learned fusion architecture without a sufficiently distinctive frontier-AI method for this collection."
+    },
+    {
+      "arxiv": "2612.21481",
+      "title": "RiverBio: Benchmark for Biodiversity Understanding and Ecological Reasoning",
+      "decision": "included",
+      "reason": "Counterfactual multimodal EO/ecology benchmark paired with a parameter-efficient reinforcement-learning method for evidence-sensitive reasoning.",
+      "overviewStatus": "generation-requested-through-visible-page"
+    },
+    {
+      "arxiv": "2612.18500",
+      "title": "EO-DINO: Self-Distillation with No Labels for Earth Observation",
+      "decision": "included",
+      "reason": "Multisensor EO foundation encoder for RGB, multispectral optical and SAR inputs; bilingual alphaXiv overview imported."
+    },
+    {
+      "arxiv": "2612.07850",
+      "title": "Evaluating AlphaEarth Foundations for Tree Genus or Species Classification: Site Effects and Label Transfer",
+      "decision": "already-present"
+    },
+    {
+      "arxiv": "2612.20105",
+      "title": "CARBONARA: Biomass Carbon Removal Verification Platform",
+      "decision": "excluded",
+      "reason": "Monitoring platform description without a sufficiently distinctive AI method or evaluation contribution."
+    },
+    {
+      "arxiv": "2612.19165",
+      "title": "Exploring Contextual and Interpretable Spectral Learning for Active Fire Segmentation using Multi-Sensor Landsat-8 and Sentinel-2 Data",
+      "decision": "pending",
+      "reason": "Promising explicit spectral-decision hybrid; inspect full paper/project and verify metadata before deciding inclusion."
+    },
+    {
+      "arxiv": "2611.28189",
+      "title": "From Surface Lakes to Subsurface Signatures in Antarctica with BIOMASS P-Band TomoSAR",
+      "decision": "excluded",
+      "reason": "Remote-sensing application study without a frontier-AI method or benchmark contribution."
+    },
+    {
+      "arxiv": "2608.29483",
+      "title": "GeoAgent: Evaluating VLM Geolocalization Through Embodied Navigation",
+      "decision": "included",
+      "reason": "Distinct embodied VLM geolocalization benchmark surfaced in 2026 Findings of EMNLP venue audit.",
+      "overviewStatus": "generation-requested-through-visible-page"
+    }
+  ],
+  "arxivDiscoveries": [
+    {
+      "arxiv": "2612.22462",
+      "title": "EarthArena: Benchmarking Agents on Real-world, Long-Horizon Scientific Tasks in Earth Observation",
+      "decision": "included",
+      "reason": "Long-horizon agent benchmark based on published EO investigations, artifacts and expert-reviewed criteria.",
+      "overviewStatus": "complete bilingual alphaXiv overview imported"
+    }
+  ],
+  "addedPaperIds": [
+    "arxiv-2612.18500",
+    "arxiv-2612.21923",
+    "arxiv-2612.21754",
+    "arxiv-2612.21481",
+    "arxiv-2612.22462",
+    "arxiv-2608.29483"
+  ],
+  "overviewStatus": {
+    "arxiv-2612.18500": "complete bilingual alphaXiv overview imported",
+    "arxiv-2612.22462": "complete bilingual alphaXiv overview imported",
+    "arxiv-2612.21923": "overview generation requested; retain abstract-based interim guide, do not re-request",
+    "arxiv-2612.21754": "overview generation requested; retain abstract-based interim guide, do not re-request",
+    "arxiv-2612.21481": "overview generation requested; retain abstract-based interim guide, do not re-request",
+    "arxiv-2608.29483": "overview generation request queued through visible page; retain abstract-based guide and do not re-request"
+  },
+  "affiliations": {
+    "arxiv-2612.18500": [
+      "Esri"
+    ],
+    "arxiv-2612.21923": [
+      "Nanjing University of Aeronautics and Astronautics"
+    ],
+    "arxiv-2612.21754": [
+      "Beijing Institute of Technology"
+    ],
+    "arxiv-2612.21481": [
+      "Nanyang Technological University",
+      "Nanjing University of Posts and Telecommunications",
+      "Zhengzhou University"
+    ],
+    "arxiv-2612.22462": [
+      "Institute of Geographic Sciences and Natural Resources Research, CAS",
+      "University of Chinese Academy of Sciences"
+    ],
+    "arxiv-2608.29483": [
+      "Kalinga Institute of Industrial Technology, Bhubaneswar",
+      "Indian Institute of Technology Bhubaneswar"
+    ]
+  },
+  "downloads": {
+    "pdfsDownloaded": false,
+    "temporaryAlphaXivResponseFilesRemoved": true
+  },
+  "pending": [
+    "Check whether the three normal alphaXiv overview requests have completed and import English/Chinese versions once available; do not repeat requests while queued.",
+    "Review 2612.19165 project/paper identity for possible inclusion.",
+    "Continue latest-first feed cards from the 2026-12-11 overlap, then inspect new top-venue/top-journal Earth observation and geo-AI papers.",
+    "Google Scholar GUI returned a Google access-block page; record as blocked, not as a completed search.",
+    "Resolve older affiliation-audit items only where paper-specific sources become available.",
+    "Check the queued GeoAgent overview in a later pass; do not submit another request while it remains queued."
+  ],
+  "venueJournalCheck": {
+    "checkedAt": "2026-12-16",
+    "sources": [
+      "Recent 2026 CVPR/NeurIPS/ACL-EMNLP searches and official ACL Anthology records"
+    ],
+    "findings": [
+      {
+        "title": "TerraMesh-Masks: Open-Vocabulary Segmentation for Earth Observation",
+        "venue": "NeurIPS 2026",
+        "arxiv": "2611.08081",
+        "decision": "already-present",
+        "reason": "Exact arXiv identifier and title are already in the repository."
+      },
+      {
+        "title": "GeoAgent: Evaluating VLM Geolocalization Through Embodied Navigation",
+        "venue": "Findings of EMNLP 2026",
+        "arxiv": "2608.29483",
+        "decision": "included",
+        "reason": "Distinct from the existing address-standardization paper with the same GeoAgent name; this paper benchmarks VLM geolocalization through embodied Street View navigation.",
+        "officialVenueUrl": "https://aclanthology.org/2026.findings-emnlp.1897/"
+      }
+    ]
+  }
+}

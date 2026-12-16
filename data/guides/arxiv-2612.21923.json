@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2612.21923",
+  "basis": "abstract",
+  "en": {
+    "question": "Layout-to-image generation for remote sensing must produce objects that match their requested geometry and shadows that remain plausible under the scene lighting. Bounding boxes alone often leave contours underspecified and provide little information about cast shadows.",
+    "method": "GeoShape conditions a diffusion generator on two signals: a geometric branch builds fine-grained shape priors from training pseudo masks using a shape codebook, while a shadow branch predicts soft shadow and illumination-attenuation maps through teacher decomposition and distillation without shadow annotations. The conditions guide generation at multiple scales; inference needs rotated boxes and class labels.",
+    "contribution": "On DIOR-R, DOTA and HRSC, the authors report an average FID reduction of 6.60 against the strongest external baseline for each dataset. Generated samples improve downstream mAP50:95 by an average of 3.05 percentage points."
+  },
+  "zh": {
+    "question": "遥感布局到图像生成需要让目标形状符合指定几何条件，并使阴影与场景光照保持合理。仅用边界框往往无法充分描述目标轮廓，也难以表达投影阴影。",
+    "method": "GeoShape 以两类信号约束 diffusion generator：几何分支利用 shape codebook 从训练伪掩码中学习细粒度形状先验；阴影分支通过 teacher decomposition 与 distillation 预测柔性阴影和光照衰减图，不需要阴影标注。两类条件在多个尺度引导生成，推理时只需旋转框和类别标签。",
+    "contribution": "作者报告称，在 DIOR-R、DOTA 和 HRSC 上，相较于各数据集最强外部基线，GeoShape 的 FID 平均降低 6.60；使用生成样本增强训练后，下游 mAP50:95 平均提升 3.05 个百分点。已通过论文页的可见入口请求 alphaXiv 生成概述；本摘要版导读为临时内容。"
+  }
+}

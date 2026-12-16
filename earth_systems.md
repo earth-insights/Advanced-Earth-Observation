@@ -154,3 +154,4 @@
 - AtmosSci-Bench: Evaluating the Recent Advance of Large Language Model for Atmospheric Science. NeurIPS'2025. [[Paper](https://www.alphaxiv.org/abs/2502.01159) | [Code](https://github.com/Relaxed-System-Lab/AtmosSci-Bench)]
 - WXImpactBench: A Disruptive Weather Impact Understanding Benchmark for Evaluating Large Language Models. ACL Findings'2025. [[Paper](https://www.alphaxiv.org/abs/2505.20249) | [Code](https://github.com/Michaelyya/WXImpactBench)]
 - K-MetBench: A Multi-Dimensional Benchmark for Fine-Grained Evaluation of Expert Reasoning, Locality, and Multimodality in Meteorology. ACL Findings'2026. [[Paper](https://www.alphaxiv.org/abs/2604.24645) | [Code](https://github.com/kmetbench/kmetbench-release) | [Project](https://kmetbench.github.io/)]
+- BloomField: Benchmarking Whole-Lake Chlorophyll-a Field Reconstruction from Trusted Stations and Biased Satellites. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2612.21754)]

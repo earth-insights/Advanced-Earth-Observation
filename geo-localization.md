@@ -46,6 +46,7 @@
 - Recognition through Reasoning: Reinforcing Image Geo-localization with Large Vision-Language Models. NeurIPS'2025. [[Paper](https://www.alphaxiv.org/abs/2506.14674)]
 - Scaling Image Geo-Localization to Continent Level. NeurIPS'2025. [[Paper](https://www.alphaxiv.org/abs/2510.26795) | [Project](https://scaling-geoloc.github.io)]
 - GeoAgent: Learning to Geolocate Everywhere with Reinforced Geographic Characteristics. CVPR'2026. [[Paper](https://www.alphaxiv.org/abs/2602.12617)]
+- GeoAgent: Evaluating VLM Geolocalization Through Embodied Navigation. Findings of EMNLP'2026. [[Paper](https://www.alphaxiv.org/abs/2608.29483)]
 
 ## Language-Regularized LiDAR Localization
 
@@ -103,4 +104,5 @@
 - GeoBrowse: A Geolocation Benchmark for Agentic Tool Use with Expert-Annotated Reasoning Traces. ECCV'2026. [[Paper](https://www.alphaxiv.org/abs/2604.04017)]
 - LoRetta: A Foundation Model and Extensive Dataset for Global-Scale Remote Sensing Dense Image Matching. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2608.04106)]
 - Pixel-wise Geo-registration of Drone and Satellite Images. ECCV'2026. [[Paper](https://www.alphaxiv.org/abs/2608.28891)]
+- GeoAgent: Evaluating VLM Geolocalization Through Embodied Navigation. Findings of EMNLP'2026. [[Paper](https://www.alphaxiv.org/abs/2608.29483)]
 - Rethinking Drone-View Geo-Localization under Long-Term Temporal Drift. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2612.07281) | [Code](https://github.com/liutao23/LT-1652)]

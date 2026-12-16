@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2608.29483",
+  "basis": "abstract",
+  "en": {
+    "question": "Static image retrieval and classification leave out a central part of real-world geolocalization: gathering additional observations by moving through an unfamiliar place. GeoAgent examines whether VLM-driven agents can improve location predictions through embodied navigation and sequential evidence gathering.",
+    "method": "GeoAgent provides a Street View environment in which multimodal agents navigate to gather observations before making a geolocation prediction. The study compares this agentic setup with static image-based baselines and analyzes regional-level performance, geographic bias, and the ability to recover from incorrect priors.",
+    "contribution": "The abstract reports that navigation improves accuracy over static baselines, while models remain stronger at country- and continent-level prediction than at discerning regional patterns. It also identifies developed/developing-region bias and weak correction of incorrect priors as open challenges."
+  },
+  "zh": {
+    "question": "静态图像检索和分类遗漏了现实地理定位任务的关键环节：在陌生地点移动并获取额外观测。GeoAgent 研究 VLM 驱动的 Agent 能否通过具身导航和连续收集证据来改进位置预测。",
+    "method": "GeoAgent 提供 Street View 环境，让多模态 Agent 在作出地理定位预测前主动导航并收集观测。研究将该具身设置与静态图像基线比较，并分析不同空间尺度上的表现、地理偏差，以及模型从错误先验中恢复的能力。",
+    "contribution": "摘要报告称，与静态基线相比，导航能提高定位准确率；但模型在国家和洲级预测上表现较强，在区域特征识别上仍有困难。研究还指出了发达/发展中地区偏差，以及模型难以修正错误先验的问题。"
+  }
+}

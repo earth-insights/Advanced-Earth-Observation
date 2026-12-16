@@ -1,0 +1,14 @@
+{
+  "id": "arxiv-2612.21481",
+  "basis": "abstract",
+  "en": {
+    "question": "Static multimodal benchmarks can reward memorized species priors even when a model fails to update its answer when ecological evidence changes. RiverBio asks whether models follow evidence linking fish observations, habitat imagery and river networks.",
+    "method": "RiverBio pairs 3,267 fish eDNA samples from 1,300 Chinese river sites with Sentinel-2 imagery and river-network records. It provides 50,271 questions across 31 families and six task groups, plus executable answer rules and controlled counterfactual edits. EcoWitness turns the verification engine into a judge-free reinforcement-learning reward with graded ecological credit.",
+    "contribution": "The benchmark exposes a gap between static answering and evidence-sensitive revision: DeepSeek 4.1 falls from 76.6% on static questions to 49.7% on answer-changing silent edits. The authors report that EcoWitness improves an open 9B model from 62.1% to 90.9% accuracy while updating 0.91% of its parameters."
+  },
+  "zh": {
+    "question": "静态多模态基准可能让模型依靠记忆中的物种先验得分，即使生态证据变化后它无法相应修正答案。RiverBio 检验模型是否能跟随鱼类观测、栖息地影像和河网信息之间的证据。",
+    "method": "RiverBio 将来自中国 1,300 个河流点位的 3,267 份鱼类 eDNA 样本与 Sentinel-2 影像及河网记录配对，构建覆盖 31 个科、六类任务的 50,271 道问题，并提供可执行的答案规则和受控反事实编辑。EcoWitness 将验证引擎转化为免评判器的强化学习奖励，并提供分级生态信用。",
+    "contribution": "基准揭示了静态答题与依据证据更新答案之间的差距：DeepSeek 4.1 在静态题上的准确率为 76.6%，但在会改变答案的隐式编辑样本上降至 49.7%。作者报告称，EcoWitness 将一个开源 9B 模型的准确率从 62.1% 提高到 90.9%，同时仅更新 0.91% 的参数。已通过论文页的可见入口请求 alphaXiv 生成概述；本摘要版导读为临时内容。"
+  }
+}

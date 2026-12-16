@@ -35,6 +35,7 @@ See also [surveys](surveys.md), [benchmarks](benchmarks.md), and [Earth observat
 - DINOv3. arXiv'2025. [[Paper](https://www.alphaxiv.org/abs/2508.10104) | [Code](https://github.com/facebookresearch/dinov3)]
 - SatDINO: A Deep Dive into Self-Supervised Pretraining for Remote Sensing. arXiv'2025. [[Paper](https://www.alphaxiv.org/abs/2508.21402) | [Code](https://github.com/strakaj/SatDINO)]
 - Dual Encoder Vision Language Model for Transductive Zero-shot Land Usage Classification. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2612.07564)]
+- EO-DINO: Self-Distillation with No Labels for Earth Observation. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2612.18500)]
 
 ## Masked Image Modeling
 

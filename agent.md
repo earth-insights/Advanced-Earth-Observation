@@ -57,6 +57,7 @@ See also [agent evaluation](#datasets--benchmarks).
 - DisasterAgent: An Evidence-Driven Agent for Verifiable Disaster Report Generation From Remote Sensing Imagery. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2611.13776) | [Project](https://github.com/ZhijianLi2003/DisasterAgent)]
 - FusionArbiter: Evidence-Constrained Agentic Reasoning for Reliable Remote Sensing Image Fusion. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2612.00848)]
 - DisasterSAGE: Evidence-to-Action Learning for Disaster Response from Remote Sensing. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2612.10599)]
+- EarthArena: Benchmarking Agents on Real-world, Long-Horizon Scientific Tasks in Earth Observation. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2612.22462)]
 
 ## Learning and Self-Evolution
 
@@ -78,6 +79,7 @@ See also [agent evaluation](#datasets--benchmarks).
 - GOMAA-Geo: GOal Modality Agnostic Active Geo-localization. NeurIPS'2024. [[Paper](https://www.alphaxiv.org/abs/2406.01917)]
 
 - CityNavAgent: Aerial Vision-and-Language Navigation with Hierarchical Semantic Planning and Global Memory. ACL'2025. [[Paper](https://www.alphaxiv.org/abs/2505.05622)]
+- GeoAgent: Evaluating VLM Geolocalization Through Embodied Navigation. Findings of EMNLP'2026. [[Paper](https://www.alphaxiv.org/abs/2608.29483)]
 
 
 ## Urban Simulation and Mobility
@@ -101,8 +103,10 @@ See also [agent evaluation](#datasets--benchmarks).
 - GeoMMBench and GeoMMAgent: Toward Expert-Level Multimodal Intelligence in Geoscience and Remote Sensing. CVPR'2026. [[Paper](https://www.alphaxiv.org/abs/2604.08896)]
 - EO-Gym: A Multimodal, Interactive Environment for Earth Observation Agents. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2605.01250)]
 - Can LLM Agents Respond to Disasters? Benchmarking Heterogeneous Geospatial Reasoning in Emergency Operations. NeurIPS'2026. [[Paper](https://www.alphaxiv.org/abs/2605.11633) | [Project](https://github.com/Junjue-Wang/DORA)]
+- GeoAgent: Evaluating VLM Geolocalization Through Embodied Navigation. Findings of EMNLP'2026. [[Paper](https://www.alphaxiv.org/abs/2608.29483)]
 - SatNav: A Scalable Benchmark for Long-Horizon UAV Vision-Language Navigation from Satellite Imagery. NeurIPS'2026. [[Paper](https://www.alphaxiv.org/abs/2609.31507)]
 - EarthRecord: From Pixels to Land Change with Multimodal Agents over Four Decades of Satellite Imagery. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2611.12934)]
 - PhiLiveBench: Benchmarking LLMs in Agentic Frameworks for Earth Observation. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2612.03735)]
 - GeoSeek: Are We Ready for Planetary-Scale Earth Observation?. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2612.03873) | [Code](https://github.com/insait-institute/GeoSeek-interface)]
 - DisasterSAGE: Evidence-to-Action Learning for Disaster Response from Remote Sensing. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2612.10599)]
+- EarthArena: Benchmarking Agents on Real-world, Long-Horizon Scientific Tasks in Earth Observation. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2612.22462)]

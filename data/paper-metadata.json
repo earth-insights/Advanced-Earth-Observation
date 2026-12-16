@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-12",
+  "updatedAt": "2026-12-16",
   "papers": {
     "arxiv-2408.03464": {
       "title": "Vision Foundation Models in Remote Sensing: A Survey",
@@ -32551,6 +32551,182 @@
       "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.14232",
       "alphaXivVerifiedAt": "2026-12-12",
       "publicationType": "preprint"
+    },
+    "arxiv-2612.22462": {
+      "title": "EarthArena: Benchmarking Agents on Real-world, Long-Horizon Scientific Tasks in Earth Observation",
+      "arxiv": "2612.22462",
+      "arxivVersion": 1,
+      "year": 2026,
+      "venue": "arXiv",
+      "authors": [
+        "Bingxian Wu",
+        "Zhounan Yu",
+        "Jin Bai",
+        "Zhuoxuan Li",
+        "Yidan Zhang",
+        "Tang Liu",
+        "Yukun Yan",
+        "Ling Yao",
+        "Zonghao Guo",
+        "Maosong Sun"
+      ],
+      "published": "2026-12-14T15:18:31Z",
+      "publicationDate": "2026-12-14",
+      "doi": "",
+      "abstract": "Scientific investigations in Earth observation (EO) rely heavily on rigorous spatiotemporal reasoning and physical modeling, combining multi-source heterogeneous sensor data, geospatial processing pipelines, and interdisciplinary analysis into long-horizon workflows with interdependent stages. Spatiotemporal misalignments, preprocessing errors, and physical inconsistencies can propagate through these workflows and undermine scientific conclusions. Yet existing benchmarks provide limited evidence of whether AI agents can maintain scientific validity throughout realistic EO investigations. We introduce EarthArena, a benchmark comprising 129 executable tasks derived from 36 peer-reviewed publications across diverse EO domains. Each case organizes interdependent tasks around a scientific question, with reference results and human-reviewed rubrics for evaluating answers, intermediate artifacts, and execution evidence. Scientific feedback supports revision after an unsuccessful initial submission, with at most two submissions per task. Across six models and three agent harnesses, the best-performing configuration achieves a case-averaged Rubric score of 43.92, indicating substantial room for improvement. Further analyses suggest that visual access can support geospatial data interpretation and result verification, while performance varies with context management, scientific feedback, and domain tool availability. Model rankings also shift across harnesses, underscoring the importance of evaluating the complete agent system. Together, these findings highlight the need for stronger visual understanding and harnesses tailored to scientific workflows to advance AI agents in Earth observation.",
+      "abstractSource": "arXiv metadata (CC0)",
+      "metadataSource": "https://arxiv.org/abs/2612.22462",
+      "identityUrls": [
+        "https://arxiv.org/abs/2612.22462",
+        "https://www.alphaxiv.org/abs/2612.22462"
+      ],
+      "verifiedAt": "2026-12-16",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.22462",
+      "alphaXivVerifiedAt": "2026-12-16",
+      "publicationType": "preprint"
+    },
+    "arxiv-2612.18500": {
+      "title": "EO-DINO: Self-Distillation with No Labels for Earth Observation",
+      "arxiv": "2612.18500",
+      "arxivVersion": 1,
+      "year": 2026,
+      "venue": "arXiv",
+      "authors": [
+        "Gajesh Ladhar",
+        "Shashank Vasisht",
+        "Bharati Khanijo",
+        "Prajwal S",
+        "Rohit Singh"
+      ],
+      "published": "2026-12-11T13:36:22Z",
+      "publicationDate": "2026-12-11",
+      "doi": "",
+      "abstract": "We introduce EO-DINO, an Earth observation foundation model that extends DINO-style self-distillation to optical and radar imagery through sensor-specific inputs and a shared encoder. The model combines a shared vision encoder with three lightweight sensor-specific input adapters. A wavelength-conditioned dynamic hypernetwork supports different optical band configurations when wavelengths are provided, such as Sentinel-2 and Landsat; dedicated RGB and convolutional SAR adapters process high-resolution RGB and dual-polarization radar imagery. Training follows a teacher-student framework using an exponential-moving-average teacher and augmented global and local views. Sketched Isotropic Gaussian Regularization (SIGReg) complements self-distillation by encouraging the learned image representations to follow an isotropic Gaussian distribution, while masked patch prediction preserves spatial information. Together, these objectives learn image-level and local representations without labels. Pretraining uses multispectral optical and dual-polarization SAR observations alongside sub-meter-resolution RGB imagery, without requiring paired acquisitions across sensors. Across 18 classification, segmentation, and change-detection tasks, EO-DINO achieves the best average rank among the evaluated models and leads on six tasks, supporting high-resolution RGB, multispectral, and radar inputs within one model.",
+      "abstractSource": "arXiv metadata (CC0)",
+      "metadataSource": "https://arxiv.org/abs/2612.18500",
+      "identityUrls": [
+        "https://arxiv.org/abs/2612.18500",
+        "https://www.alphaxiv.org/abs/2612.18500"
+      ],
+      "verifiedAt": "2026-12-16",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.18500",
+      "alphaXivVerifiedAt": "2026-12-16",
+      "publicationType": "preprint"
+    },
+    "arxiv-2612.21481": {
+      "title": "RiverBio: Benchmark for Biodiversity Understanding and Ecological Reasoning",
+      "arxiv": "2612.21481",
+      "arxivVersion": 1,
+      "year": 2026,
+      "venue": "arXiv",
+      "authors": [
+        "Yanlong Chen",
+        "Yining Chen",
+        "Yichen Guo",
+        "Qi Wang",
+        "Xiaowei Zhang",
+        "Yawei Li",
+        "Song Zhang"
+      ],
+      "published": "2026-12-14T04:43:24Z",
+      "publicationDate": "2026-12-14",
+      "doi": "",
+      "abstract": "Ecological reasoning requires synthesizing habitat imagery with species observations and revising conclusions when evidence shifts. Yet static benchmarks cannot tell whether a multimodal model reasons from supplied evidence or recalls species priors. We introduce RiverBio, a counterfactual benchmark built from 3,267 fish environmental DNA samples across 1,300 Chinese river sites, paired with Sentinel-2 imagery and river-network records. Spanning 50,271 four-option questions across 31 families and six task groups, every instance pairs an explicit input specification with an executable rule over itemized witnesses. An independent engine verifies reference answers, extracts supporting and load-bearing evidence sets, and recomputes ground truth under controlled edits to species identity, traits, read abundance, conservation status, imagery, and river records, yielding 381K records across spatially disjoint splits. RiverBio exposes a stark gap between answering and evidence following: DeepSeek 4.1, scoring 76.6% on static questions, adapts to just 49.7% of silently edited, answer-changing cases. Turning this verification engine into a judge-free reward function, we propose EcoWitness, a reinforcement learning framework with ecologically graded credit. Updating only 0.91% of an open 9B model's parameters, EcoWitness boosts accuracy from 62.1% to 90.9%, matching top reasoning models without reasoning traces, while raising answer-changing silent-edit accuracy from 35.9% to 89.0% and attribution faithfulness to 95.3%.",
+      "abstractSource": "arXiv metadata (CC0)",
+      "metadataSource": "https://arxiv.org/abs/2612.21481",
+      "identityUrls": [
+        "https://arxiv.org/abs/2612.21481",
+        "https://www.alphaxiv.org/abs/2612.21481"
+      ],
+      "verifiedAt": "2026-12-16",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.21481",
+      "alphaXivVerifiedAt": "2026-12-16",
+      "publicationType": "preprint"
+    },
+    "arxiv-2612.21923": {
+      "title": "GeoShape: Remote Sensing Image Generation with Target Shape and Shadow Consistency",
+      "arxiv": "2612.21923",
+      "arxivVersion": 1,
+      "year": 2026,
+      "venue": "arXiv",
+      "authors": [
+        "Xiao Ling",
+        "Yuxin Zhu",
+        "Qinghong Sheng",
+        "Yihui Wang",
+        "Jun Li",
+        "Bo Wang",
+        "Xiang Liu"
+      ],
+      "published": "2026-12-14T10:29:52Z",
+      "publicationDate": "2026-12-14",
+      "doi": "",
+      "abstract": "Layout-conditioned remote sensing image generation synthesizes scenes with specified object categories, locations, and orientations, requiring consistency in both object shape and surrounding shadows. Geometry determines object form, whereas shadows connect objects to their backgrounds and provide visual cues for recognition and spatial structure perception. However, existing methods primarily rely on bounding boxes, which lack category-specific contour details and can lead to distorted shapes and blurred boundaries. Boxes also inadequately describe cast shadows governed by illumination and three-dimensional structure, limiting spatial consistency between objects and shadows. We propose GeoShape, a shape- and shadow-conditioned diffusion framework that converts object geometry and shadow attenuation into layout-driven generation conditions. The geometric branch learns shape knowledge from training pseudo masks through a shape codebook to construct fine-grained shape priors. The shadow branch predicts soft shadow and illumination attenuation maps through teacher decomposition and distillation without shadow annotations, constraining local light--dark relationships around objects. The two conditions are fused to guide diffusion generation at multiple scales. Inference requires only rotated boxes and category labels. Across DIOR-R, DOTA, and HRSC, GeoShape reduces FID by an average of 6.60 relative to the best external baseline on each dataset. Augmentation with generated samples improves downstream mAP$_{50:95}$ by an average of 3.05 percentage points.",
+      "abstractSource": "arXiv metadata (CC0)",
+      "metadataSource": "https://arxiv.org/abs/2612.21923",
+      "identityUrls": [
+        "https://arxiv.org/abs/2612.21923",
+        "https://www.alphaxiv.org/abs/2612.21923"
+      ],
+      "verifiedAt": "2026-12-16",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.21923",
+      "alphaXivVerifiedAt": "2026-12-16",
+      "publicationType": "preprint"
+    },
+    "arxiv-2612.21754": {
+      "title": "BloomField: Benchmarking Whole-Lake Chlorophyll-a Field Reconstruction from Trusted Stations and Biased Satellites",
+      "arxiv": "2612.21754",
+      "arxivVersion": 1,
+      "year": 2026,
+      "venue": "arXiv",
+      "authors": [
+        "Ke Yu",
+        "Yu Shen",
+        "Yuwei Huang",
+        "Ziyue Li",
+        "Huan Zhang",
+        "Shen Qu"
+      ],
+      "published": "2026-12-14T08:30:49Z",
+      "publicationDate": "2026-12-14",
+      "doi": "",
+      "abstract": "Algal blooms degrade freshwater ecosystems and threaten drinking-water supply worldwide. Monitoring acts on chlorophyll-a (CHL), and because a bloom is a patch of water, it needs CHL resolved across the whole lake. In-situ stations carry the CHL level yet see little of the surface, while ocean-colour satellites offer clues to its shape at absolute values unreliable over turbid inland water. We introduce BloomField, a benchmark for whole-lake CHL field reconstruction in this trusted-sparse $\\times$ biased-dense regime: three eutrophic lakes, two satellite products, $2.1\\times10^5$ scene-station records, and about twenty methods. With no dense truth, the protocol separates station skill from agreement with satellite gradients. The second satellite is held out in the single-satellite setting and is an input in the two-satellite setting. Per-location fusion reaches dual-satellite proxy agreement up to $+0.29$. In six matched U-Net comparisons, the mean gain in GOCI gradient agreement above its permutation baseline was $+0.79$, with little change in raw Sentinel-3 correlation. The deliverable is a reconstructed field with a station-anchored risk map. In retrospective station tests, the fixed alarm met its nominal miss target on two lakes at high false-alarm rates and missed the target on the third. The protocol can help evaluate spatial reconstruction in other monitoring settings that combine sparse direct measurements with dense, biased observations.",
+      "abstractSource": "arXiv metadata (CC0)",
+      "metadataSource": "https://arxiv.org/abs/2612.21754",
+      "identityUrls": [
+        "https://www.alphaxiv.org/abs/2612.21754"
+      ],
+      "verifiedAt": "2026-12-16",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.21754",
+      "alphaXivVerifiedAt": "2026-12-16",
+      "publicationType": "preprint"
+    },
+    "arxiv-2608.29483": {
+      "title": "GeoAgent: Evaluating VLM Geolocalization Through Embodied Navigation",
+      "arxiv": "2608.29483",
+      "arxivVersion": 1,
+      "year": 2026,
+      "venue": "Findings of EMNLP'2026",
+      "authors": [
+        "Arka Mukherjee",
+        "Soham Roy",
+        "Kartikeya Trivedi",
+        "Shreya Ghosh"
+      ],
+      "published": "2026-08-30T00:19:49Z",
+      "publicationDate": "2026-10",
+      "doi": "",
+      "abstract": "Modern Vision-Language Models (VLMs) perform well above the human baseline in image geolocalization, a task critically important in disaster response, OSINT verification, and location privacy. However, most efforts to study AI behavior on the task remain limited to static image-based retrieval, classification, and predictions. We argue that faithful recreation of the task should involve embodied navigation, where a multimodal agent autonomously explores its surroundings to gather observations before submitting a prediction. To this end, we introduce \\textbf{GeoAgent}, an agentic environment-based benchmark that requires agents to navigate Street View environments to refine their geolocalization through sequential reasoning. Our analysis shows that modern VLMs struggle to discern regional patterns while succeeding at country- and continent-level predictions. When compared to static image-based baselines, agentic navigation significantly improves accuracy across established metrics. We also note severe bias in a developed/developing region context across frontier model architectures and poor self-improvement capabilities given incorrect priors. Overall, our work establishes the challenges of embodied navigation and geospatial reasoning. We publicly release our code and the GeoAgent environment: https://geoagent-benchmark.github.io",
+      "abstractSource": "arXiv metadata (CC0)",
+      "metadataSource": "https://arxiv.org/abs/2608.29483",
+      "identityUrls": [
+        "https://arxiv.org/abs/2608.29483",
+        "https://www.alphaxiv.org/abs/2608.29483"
+      ],
+      "verifiedAt": "2026-12-16",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2608.29483",
+      "alphaXivVerifiedAt": "2026-12-16",
+      "publicationType": "conference-paper"
     }
   }
 }

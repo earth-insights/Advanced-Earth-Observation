@@ -1,34 +1,61 @@
 {
-  "updatedAt": "2026-12-12",
+  "updatedAt": "2026-12-16",
   "batch": "alphaxiv-earth-observation-feed",
   "addedPaperIds": [
-    "arxiv-2612.00671",
-    "arxiv-2612.02988",
-    "arxiv-2612.14232"
+    "arxiv-2612.18500",
+    "arxiv-2612.21923",
+    "arxiv-2612.21754",
+    "arxiv-2612.21481",
+    "arxiv-2612.22462",
+    "arxiv-2608.29483"
   ],
   "papers": [
     {
-      "id": "arxiv-2612.00671",
-      "label": "Break the hyperspectral data bottleneck",
+      "id": "arxiv-2612.18500",
+      "label": "Unify optical and radar features",
       "reason": {
-        "en": "OFA-HSI connects multimodal hyperspectral data, annotations, text descriptions, pretraining, and downstream benchmarks in one reusable infrastructure.",
-        "zh": "OFA-HSI 将多模态高光谱数据、标注、文本描述、预训练与下游基准整合为可复用的数据基础设施。"
+        "en": "EO-DINO routes RGB, multispectral, and SAR inputs through sensor-specific adapters into one self-distilled encoder, then evaluates frozen features across 18 tasks.",
+        "zh": "EO-DINO 通过传感器专用 adapter 将 RGB、多光谱和 SAR 输入送入同一个自蒸馏 encoder，并在 18 项任务上评估冻结特征。"
       }
     },
     {
-      "id": "arxiv-2612.02988",
-      "label": "Learn ocean connections for SST forecasting",
+      "id": "arxiv-2612.21923",
+      "label": "Control object shape and shadows",
       "reason": {
-        "en": "AOG-Net learns task-adaptive ocean graphs and combines graph convolutions with bidirectional Mamba for regional sea-surface-temperature forecasts.",
-        "zh": "AOG-Net 学习面向任务的海洋图结构，并结合图卷积与双向 Mamba 进行区域海表温度预报。"
+        "en": "GeoShape adds explicit shape priors and unannotated shadow decomposition to layout-conditioned diffusion, improving remote-sensing image generation and detection augmentation.",
+        "zh": "GeoShape 将显式形状先验与无标注阴影分解加入布局条件 diffusion，提升遥感图像生成和检测数据增强效果。"
       }
     },
     {
-      "id": "arxiv-2612.14232",
-      "label": "Guide adaptive fusion with diffusion",
+      "id": "arxiv-2612.21754",
+      "label": "Benchmark lake-wide water-quality fields",
       "reason": {
-        "en": "DiGAConv uses diffusion-generated structural guidance to modulate adaptive kernels for pansharpening and hyperspectral super-resolution.",
-        "zh": "DiGAConv 用扩散模型生成结构引导来调制自适应卷积核，服务于全色锐化与高光谱超分辨率。"
+        "en": "BloomField evaluates how sparse in-situ chlorophyll measurements and biased satellite gradients can be combined, while reporting the limits of station-anchored alarms.",
+        "zh": "BloomField 评估如何结合稀疏原位叶绿素测量与有偏卫星梯度，并报告站点锚定告警的适用边界。"
+      }
+    },
+    {
+      "id": "arxiv-2612.21481",
+      "label": "Test evidence-sensitive ecological reasoning",
+      "reason": {
+        "en": "RiverBio pairs ecological observations with Sentinel-2 and river-network evidence, then tests counterfactual updating and a lightweight RL method.",
+        "zh": "RiverBio 将生态观测与 Sentinel-2、河网证据配对，并通过反事实变化测试模型更新能力及轻量强化学习方法。"
+      }
+    },
+    {
+      "id": "arxiv-2612.22462",
+      "label": "Test agents across EO research workflows",
+      "reason": {
+        "en": "EarthArena evaluates long-horizon Earth-observation investigations through linked tasks, intermediate artifacts, and expert-reviewed scientific criteria.",
+        "zh": "EarthArena 以相互关联的任务、中间产物和专家审阅的科学标准，评估长时程地球观测研究流程。"
+      }
+    },
+    {
+      "id": "arxiv-2608.29483",
+      "label": "Navigate to gather location evidence",
+      "reason": {
+        "en": "GeoAgent tests whether VLMs improve geolocalization by actively exploring Street View, and surfaces persistent regional bias and weak recovery from incorrect priors.",
+        "zh": "GeoAgent 检验 VLM 能否通过主动探索 Street View 改进地理定位，并揭示持续的区域偏差和对错误先验的弱纠正能力。"
       }
     }
   ]
