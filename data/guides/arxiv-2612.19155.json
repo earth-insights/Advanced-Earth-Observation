@@ -1,0 +1,18 @@
+{
+  "id": "arxiv-2612.19155",
+  "basis": "abstract",
+  "source": {
+    "name": "arXiv abstract (CC0)",
+    "url": "https://arxiv.org/abs/2612.19155"
+  },
+  "en": {
+    "question": "How can an Earth-mapping agent improve its own training data and model through a verifiable loop instead of relying on a fixed mapping pipeline?",
+    "method": "DIRA combines a large multimodal model and a vision foundation model in a closed-loop system. A perception model proposes geographic vectors, an LLM agent reviews and corrects them, and the accepted annotations are fed back into training; evaluation is designed around road extraction and building-footprint mapping.",
+    "contribution": "The report presents an agentic data-and-model feedback workflow for Earth mapping, aiming to reduce annotation errors and improve model performance iteratively. Its evidence is bounded by the mapped feature types, imagery, and evaluation settings studied in the report."
+  },
+  "zh": {
+    "question": "如何让 Earth-mapping agent 通过可验证的闭环持续改进训练数据和模型，而不是依赖固定制图流程？",
+    "method": "DIRA 将 large multimodal model 与 vision foundation model 组合成闭环系统：感知模型提出地理矢量，LLM agent 审查并修正，再将通过审核的标注反馈用于训练。报告围绕道路提取和建筑 footprint 制图设计评估。",
+    "contribution": "该报告提出一种用于地球制图的数据与模型 agentic feedback 流程，目标是迭代减少标注错误并提升模型效果。其证据范围受报告中考察的地物类型、影像和评估设置限制。"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "id": "arxiv-2612.28734",
+  "basis": "abstract",
+  "source": {
+    "name": "arXiv abstract (CC0)",
+    "url": "https://arxiv.org/abs/2612.28734"
+  },
+  "en": {
+    "question": "Can street-level images be localized against dense satellite-derived embedding fields, avoiding the cost of building and maintaining a reference gallery of geotagged images or map renderings?",
+    "method": "The authors define Street-view to Earth-embedding Geo-Localization (S2EGL), align street-view imagery across multiple cities with Earth embedding sources, and evaluate labeled-gallery retrieval and dense city-scale search. Their SEEK baseline combines nearby embeddings to reduce local spatial mismatch.",
+    "contribution": "The study establishes baselines across multiple visual encoders and Earth embedding models and reports consistent retrieval gains from local embedding structure. Low-dimensional Earth descriptors also reduce storage and exact-search cost in the tested setting; results are specific to the evaluated cities and data sources."
+  },
+  "zh": {
+    "question": "能否直接用密集的卫星 Earth embedding fields 定位街景图像，从而减少构建和维护带地理标注图像库或地图渲染库的成本？",
+    "method": "作者定义了 Street-view to Earth-embedding Geo-Localization（S2EGL），将多个城市的街景图像与 Earth embedding 数据源对齐，并评估标注图库检索和城市尺度密集搜索。其轻量基线 SEEK 聚合邻近 embedding，以缓解局部空间错位。",
+    "contribution": "研究建立了多种视觉 encoder 与 Earth embedding 模型组合下的基线，并报告利用局部 embedding 结构能稳定提升检索效果。在实验设置中，低维 Earth descriptors 也降低了存储与精确搜索成本；结果范围限于所测城市和数据源。"
+  }
+}

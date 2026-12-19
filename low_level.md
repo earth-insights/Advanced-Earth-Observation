@@ -25,6 +25,8 @@
 - InfScene-SR: Seamless Super-Resolution of Arbitrarily Large Remote-Sensing Scenes via Variance-Preserving Joint Denoising. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2602.19736) | [Project](https://github.com/TitorX/infscene-sr)]
 - SlimDiffSR: Toward Lightweight and Efficient Remote Sensing Image Super-Resolution via Diffusion Model Distillation. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2605.02198) | [Project](https://github.com/wwangcece/SlimDiffSR)]
 
+- Latent Diffusion with a Detail Prior for Continuous Remote Sensing Super-Resolution. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2612.27968)]
+
 ## Cloud Removal
 
 - DiffCR: A Fast Conditional Diffusion Framework for Cloud Removal from Optical Satellite Images. arXiv'2023. [[Paper](https://www.alphaxiv.org/abs/2308.04417) | [Project](https://github.com/XavierJiezou/DiffCR)]

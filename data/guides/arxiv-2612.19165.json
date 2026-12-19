@@ -1,0 +1,18 @@
+{
+  "id": "arxiv-2612.19165",
+  "basis": "abstract",
+  "source": {
+    "name": "arXiv abstract (CC0)",
+    "url": "https://arxiv.org/abs/2612.19165"
+  },
+  "en": {
+    "question": "Can active-fire segmentation remain accurate across Landsat-8 and Sentinel-2 while exposing the spectral rules behind each decision?",
+    "method": "The paper couples hierarchical semantic features from deep backbones with a differentiable spectral-decision branch. The branch learns threshold-like rules from the sensors’ wavelengths and can operate alone or alongside different backbones, with only 13 trainable parameters per sensor.",
+    "contribution": "The abstract reports improved precision, recall, and F1 over traditional thresholds, standalone deep models, and a tested foundation model, plus ablations of learned spectral parameters. The reported figures come from the authors’ selected wildfire datasets and do not establish general performance across all sensors or regions."
+  },
+  "zh": {
+    "question": "主动火点分割能否在 Landsat-8 与 Sentinel-2 之间保持准确，同时展示各项判断背后的光谱规则？",
+    "method": "论文将 deep backbone 提取的分层语义特征与可微分光谱决策分支结合。该分支依据传感器波长学习类似阈值的规则，可独立运行，也可与不同 backbone 组合；每种传感器仅需 13 个可训练参数。",
+    "contribution": "摘要报告称，该方法在 precision、recall 和 F1 上超过传统阈值、单独 deep model 及一个参测 foundation model，并通过消融分析学习到的光谱参数。实验数字来自作者所选的火灾数据集，不能据此推断其对所有传感器和地区均有效。"
+  }
+}

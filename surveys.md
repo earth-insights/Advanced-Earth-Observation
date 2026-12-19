@@ -13,6 +13,7 @@ For methods and datasets, see [pretraining](pretraining.md), [embeddings](embedd
 - On the Status of Foundation Models for SAR Imagery. arXiv'2025. [[Paper](https://www.alphaxiv.org/abs/2509.21722)]
 - Survey of Multimodal Geospatial Foundation Models: Techniques, Applications, and Challenges. arXiv'2025. [[Paper](https://www.alphaxiv.org/abs/2510.22964)]
 
+- Earth Observation Foundation Models (EO-FMs): A Review of the Conditions for Transferable and Trustworthy Geospatial Representations. Remote Sensing'2026. [[Paper](https://doi.org/10.3390/rs18234159)]
 ## Vision-Language Models and Agents
 
 - Towards Vision-Language Geo-Foundation Model: A Survey. arXiv'2024. [[Paper](https://www.alphaxiv.org/abs/2406.09385) | [Resources](https://github.com/zytx121/Awesome-VLGFM)]

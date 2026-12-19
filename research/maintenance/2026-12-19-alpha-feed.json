@@ -1,0 +1,202 @@
+{
+  "checkedAt": "2026-12-19",
+  "scope": "Incremental review of recent arXiv results posted 2026-12-16 through 2026-12-17 plus saved pending candidates and newly surfaced official research/journal leads. The alphaXiv feed and Google Scholar visible checks were attempted but not completed; no historical coverage claim.",
+  "sources": [
+    {
+      "name": "arXiv API, recent EO/geo-AI keyword query",
+      "url": "https://export.arxiv.org/api/query",
+      "status": "reviewed latest 100; relevant candidates and metadata checked"
+    },
+    {
+      "name": "alphaXiv paper pages for candidate identifiers",
+      "url": "https://www.alphaxiv.org/abs/",
+      "status": "exact titles and canonical identifiers verified; complete EN/ZH overview imported when available"
+    },
+    {
+      "name": "alphaXiv Earth Observation feed",
+      "url": "https://www.alphaxiv.org/?feed=earth-observation-research-zbz8mw",
+      "status": "HTTP 200 shell had no server-rendered paper cards; visible browser surface unavailable (iab unavailable; Chrome minimized); treated as failed check, not completed"
+    },
+    {
+      "name": "Google Scholar GUI",
+      "url": "https://scholar.google.com/",
+      "status": "not completed; Chrome GUI was minimized and could not be activated with available UI API; previous check was access-blocked"
+    },
+    {
+      "name": "Microsoft Research DIRA publication page",
+      "url": "https://www.microsoft.com/en-us/research/publication/dira-an-agentic-feedback-loop-for-earth-mapping/",
+      "status": "official report and project materials reviewed"
+    },
+    {
+      "name": "Remote Sensing / Crossref record, DOI 10.3390/rs18234159",
+      "url": "https://www.mdpi.com/2072-4292/18/23/4159",
+      "status": "title, 2026-11-30 publication date, review abstract, and publication-specific Crossref affiliations verified"
+    }
+  ],
+  "feedCheckpoint": "Continue visible latest-first AlphaXiv feed from 2026-12-11 EO-DINO with overlap once GUI is available.",
+  "arxivDiscoveries": [
+    {
+      "arxiv": "2612.25836",
+      "title": "RingMo-Embedding: Structured Spatiotemporal Representation Learning for Earth Observation",
+      "decision": "included",
+      "reason": "Dense EO embeddings jointly represent static, trending, periodic, and rapid change; benchmarked across classification, segmentation, forecasting, and reconstruction."
+    },
+    {
+      "arxiv": "2612.26200",
+      "title": "Level-Aware Consistent Multilevel Map Translation From Satellite Imagery",
+      "decision": "excluded",
+      "reason": "Specialized multilevel map-generation architecture and dataset; no broader frontier-AI or transferable-evaluation evidence in the abstract."
+    },
+    {
+      "arxiv": "2612.27330",
+      "title": "SAEarth: Interpreting Earth Embeddings with Sparse Representations and LLM Agents",
+      "decision": "included",
+      "reason": "Sparse representation plus image-grounded agents for interpretable Earth-embedding dimensions, evaluated on AlphaEarth and TESSERA."
+    },
+    {
+      "arxiv": "2612.27792",
+      "title": "TerriFi: Territory Fields of the Earth",
+      "decision": "included",
+      "reason": "Composable regional location fields with local updating and explicit region/polygon queries, evaluated against location-encoder baselines."
+    },
+    {
+      "arxiv": "2612.27968",
+      "title": "Latent Diffusion with a Detail Prior for Continuous Remote Sensing Super-Resolution",
+      "decision": "included",
+      "reason": "Continuous-scale diffusion method with a shared high-frequency prior and broad dataset-scale evaluation."
+    },
+    {
+      "arxiv": "2612.28273",
+      "title": "IIT Patna at \"ICPR 2026 Competition on Beyond Visible Spectrum: AI for Agriculture 2026\"",
+      "decision": "excluded",
+      "reason": "Competition-system report centered on task solutions and ensembles, with limited distinct method contribution beyond the competition setting."
+    },
+    {
+      "arxiv": "2612.28734",
+      "title": "Street to Earth: Image Geo-localization with Earth Embedding Fields",
+      "decision": "included",
+      "reason": "Evaluates dense EO embeddings as a scalable reference for street-view geolocation and introduces a local aggregation baseline."
+    },
+    {
+      "arxiv": "2612.28858",
+      "title": "Towards a Universal Optical Foundation Model for Earth Observation",
+      "decision": "included",
+      "reason": "Shared optical model accepts variable bands and patch scales; reports multi-sensor benchmark results."
+    },
+    {
+      "arxiv": "2612.28965",
+      "title": "Faster, lighter, better: compressed earth observation foundation models",
+      "decision": "included",
+      "reason": "Structured pruning study with measured speed and memory results across encoders and EO tasks."
+    },
+    {
+      "arxiv": "2612.29418",
+      "title": "HierGeo: Place-Aware Image-Text Retrieval for Earth Observation",
+      "decision": "included",
+      "reason": "Geographically grounded corpus and place-constrained benchmark with hierarchical retrieval and place-first evaluation."
+    }
+  ],
+  "savedCandidates": [
+    {
+      "arxiv": "2612.19165",
+      "title": "Exploring Contextual and Interpretable Spectral Learning for Active Fire Segmentation using Multi-Sensor Landsat-8 and Sentinel-2 Data",
+      "decision": "included",
+      "reason": "Reviewed the abstract and arXiv paper HTML: a 13-parameter-per-sensor differentiable spectral decision branch is paired with learned semantic features; the abstract reports comparisons against a tested foundation model and interpretability ablations.",
+      "versionNote": "The linked Microsoft Research report lists Anthony Ortiz in addition to the arXiv v2 author list. The catalog follows the verified 11-author arXiv v2 record."
+    },
+    {
+      "arxiv": "2612.19155v2",
+      "title": "DIRA: An Agentic Feedback Loop for Earth Mapping",
+      "decision": "included",
+      "reason": "Microsoft Research technical report and arXiv v2 describe a verifiable agent loop that reviews vector annotations and feeds accepted corrections into road/building map-model training."
+    }
+  ],
+  "venueJournalChecks": [
+    {
+      "title": "Towards LLM Agents for Earth Observation",
+      "venue": "ICML Workshop 2025",
+      "decision": "already-present",
+      "reason": "Existing entry confirmed."
+    },
+    {
+      "title": "Spatial-Agent: Agentic Geo-spatial Reasoning with Scientific Core Concepts",
+      "venue": "ACL 2026",
+      "decision": "already-present",
+      "reason": "Existing entry confirmed."
+    },
+    {
+      "title": "Earth Observation Foundation Models (EO-FMs): A Review of the Conditions for Transferable and Trustworthy Geospatial Representations",
+      "venue": "Remote Sensing 18(23), 4159",
+      "published": "2026-11-30",
+      "doi": "10.3390/rs18234159",
+      "decision": "included",
+      "reason": "Structured critical review of 51 publications compares transfer, adaptation, temporal/geographic shift, and reliability evidence."
+    }
+  ],
+  "addedPaperIds": [
+    "arxiv-2612.25836",
+    "arxiv-2612.27330",
+    "arxiv-2612.28858",
+    "arxiv-2612.29418",
+    "arxiv-2612.27792",
+    "arxiv-2612.28734",
+    "arxiv-2612.28965",
+    "arxiv-2612.27968",
+    "arxiv-2612.19155",
+    "arxiv-2612.19165",
+    "doi-10.3390-rs18234159"
+  ],
+  "addedCount": 11,
+  "overviewStatus": {
+    "importedBilingual": [
+      "arxiv-2612.25836",
+      "arxiv-2612.28858",
+      "arxiv-2612.27792",
+      "arxiv-2612.28965"
+    ],
+    "missingVisibleGenerationPending": [
+      "arxiv-2612.27330",
+      "arxiv-2612.29418",
+      "arxiv-2612.28734",
+      "arxiv-2612.19155",
+      "arxiv-2612.19165",
+      "arxiv-2612.27968"
+    ],
+    "originalBriefFromPublisher": [
+      "doi-10.3390-rs18234159"
+    ]
+  },
+  "affiliations": {
+    "verifiedCount": 956,
+    "pending": [
+      {
+        "id": "arxiv-2612.12318",
+        "reason": "The versioned arXiv HTML and online PDF first page list all eight authors but no institutions. Dataset release metadata also omits author affiliation; the Planet publisher label identifies the data host, not paper-time affiliation.",
+        "nextAction": "Check a later paper version or exact-paper author/institutional publication record. Do not infer Stanford from author profiles or Planet from dataset hosting."
+      },
+      {
+        "id": "arxiv-2606.18115",
+        "reason": "Rendered author front matter does not expose institution names. No current-profile inference.",
+        "nextAction": "Check exact-paper author/publisher material or visible first page, retaining provenance only."
+      },
+      {
+        "id": "arxiv-2612.25836",
+        "reason": "Paper HTML contains title and authors but no explicit institution addresses.",
+        "nextAction": "Check the corresponding public paper front matter or an author/publisher record; do not infer a current affiliation."
+      }
+    ],
+    "source": "arXiv paper HTML front matter or publication-specific Crossref author-affiliation deposit",
+    "pendingCount": 3
+  },
+  "downloads": {
+    "pdfsDownloaded": false,
+    "alphaXivTemporaryCacheRemoved": true
+  },
+  "pending": [
+    "Use the signed-in visible GUI to inspect AlphaXiv feed cards from 2026-12-11 onward and Google Scholar; the active Chrome window is minimized and the in-app browser provider is unavailable in this run.",
+    "Request normal visible Generate overview for the six exact-identity AlphaXiv pages with no overview; do not generate by HTTP or repeat requests.",
+    "Resolve RingMo-Embedding paper-time affiliations from its paper or publisher front matter; no institution was explicit in arXiv HTML.",
+    "Continue official venue/journal checks and preserve the feed overlap checkpoint.",
+    "Continue older affiliation-audit items only when new paper-specific sources are available."
+  ]
+}

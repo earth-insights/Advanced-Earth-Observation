@@ -1,0 +1,18 @@
+{
+  "id": "arxiv-2612.29418",
+  "basis": "abstract",
+  "source": {
+    "name": "arXiv abstract (CC0)",
+    "url": "https://arxiv.org/abs/2612.29418"
+  },
+  "en": {
+    "question": "How should an Earth observation retrieval system handle requests that combine a visual concept with a named place, when ordinary image-text similarity tends to ignore the geographic constraint?",
+    "method": "HierGeo introduces a geographically grounded image-caption corpus and a benchmark of place-constrained retrieval queries. Its hierarchical pipeline resolves the location constraint before ranking images by semantic similarity, with an embedding-based place router for cases lacking location metadata.",
+    "contribution": "The paper reports improved zero-shot classification and retrieval after training with HierGeo-Train, and shows a large retrieval advantage for place-first filtering on its benchmark. Its results distinguish semantic matching from geographic filtering and provide an evaluation setting for both."
+  },
+  "zh": {
+    "question": "当文本查询同时指定视觉概念和地点，而普通图文相似度容易忽略地理约束时，遥感检索系统应如何处理？",
+    "method": "HierGeo 构建了地理定位图像描述语料和带地点约束的检索基准。其分层流程先解析地点约束，再按语义相似度排序；对于缺少地点元数据的图像，则使用基于 embedding 的地点路由器。",
+    "contribution": "论文报告称，使用 HierGeo-Train 训练后，zero-shot 分类与检索均有提升；在其基准上，先按地点筛选再排序明显优于直接做全库图文检索。该工作将语义匹配与地理筛选分别评估。"
+  }
+}

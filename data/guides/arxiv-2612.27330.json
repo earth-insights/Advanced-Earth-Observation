@@ -1,0 +1,18 @@
+{
+  "id": "arxiv-2612.27330",
+  "basis": "abstract",
+  "source": {
+    "name": "arXiv abstract (CC0)",
+    "url": "https://arxiv.org/abs/2612.27330"
+  },
+  "en": {
+    "question": "How can dimensions in widely used Earth embeddings be made understandable without discarding most of their predictive information?",
+    "method": "SAEarth trains a sparse autoencoder on AlphaEarth and TESSERA embeddings, then uses an agentic pipeline grounded in satellite imagery to describe each sparse dimension in natural language.",
+    "contribution": "The authors report more interpretable representations with only slight downstream-performance decreases, and more accurate dimension descriptions than alternative approaches. They demonstrate interpretable analyses for wealth prediction and conflict monitoring."
+  },
+  "zh": {
+    "question": "如何让常用 Earth embeddings 的各个维度更容易理解，同时尽量保留其预测信息？",
+    "method": "SAEarth 在 AlphaEarth 和 TESSERA embeddings 上训练 sparse autoencoder，再通过结合卫星图像的 agent 流程，用自然语言描述各个稀疏维度。",
+    "contribution": "作者报告称，该表示提升了可解释性，同时下游性能仅略有下降；其维度描述也优于对比方法。论文还展示了对财富预测和冲突监测的可解释分析。"
+  }
+}

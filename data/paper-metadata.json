@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-16",
+  "updatedAt": "2026-12-19",
   "papers": {
     "arxiv-2408.03464": {
       "title": "Vision Foundation Models in Remote Sensing: A Survey",
@@ -32727,6 +32727,331 @@
       "alphaXivUrl": "https://www.alphaxiv.org/abs/2608.29483",
       "alphaXivVerifiedAt": "2026-12-16",
       "publicationType": "conference-paper"
+    },
+    "arxiv-2612.25836": {
+      "title": "RingMo-Embedding: Structured Spatiotemporal Representation Learning for Earth Observation",
+      "arxiv": "2612.25836",
+      "arxivVersion": 1,
+      "year": 2026,
+      "venue": "arXiv",
+      "authors": [
+        "Di Jiang",
+        "Chang Ge",
+        "Wanxuan Lu",
+        "Yang Tan",
+        "Yingyan Hou",
+        "Hongfeng Yu",
+        "Wen Hong",
+        "Xian Sun"
+      ],
+      "published": "2026-12-16T03:46:26Z",
+      "publicationDate": "2026-12-16",
+      "doi": "",
+      "abstract": "Geospatial embeddings provide reusable representations for Earth observation (EO), but features effective for surface recognition may be insufficient for predicting surface evolution or reconstructing fine spatial structures. Temporal aggregation may entangle persistent properties with gradual, recurring, and rapid changes, while spatial compression can weaken boundary and geometric information. Irregular sampling, missing modalities, and variable observation quality complicate the integration of historical evidence. We present RingMo-Embedding, a unified Earth-state representation learning framework with structured temporal learning and spatial detail preservation. Historical observations are organized into four complementary states: static, trend, periodic, and fast. Distinct temporal inductive biases, quality-aware updates, and future-observation supervision guide state learning from irregular and incomplete multimodal observations. A spatial detail preservation module combines multiscale local features with temporal states through gated fusion and detail-guided upsampling. Together, these mechanisms yield a dense 128-dimensional embedding at 10 m resolution that preserves semantic, spatial, and temporal information. Compared with 13 visual and EO foundation models, RingMo-Embedding achieves the best results on 8 of 15 metrics across classification, segmentation, and forecasting. It also outperforms OlmoEarth v1.3 on 11 of these metrics. Masked-region peak signal-to-noise ratio (PSNR) improves by 4.832 dB over AlphaEarth for 10 m reconstruction and by 6.304 dB over OlmoEarth for 0.75 m reconstruction. Component ablations and state-specific analyses further characterize the complementary roles of temporal states and local spatial information. These results support compact geospatial embeddings as shared representations for discriminative, predictive, and generative EO tasks.",
+      "abstractSource": "arXiv metadata (CC0)",
+      "metadataSource": "https://arxiv.org/abs/2612.25836",
+      "identityUrls": [
+        "https://arxiv.org/abs/2612.25836",
+        "https://www.alphaxiv.org/abs/2612.25836"
+      ],
+      "verifiedAt": "2026-12-19",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.25836",
+      "alphaXivVerifiedAt": "2026-12-19",
+      "publicationType": "preprint"
+    },
+    "arxiv-2612.27330": {
+      "title": "SAEarth: Interpreting Earth Embeddings with Sparse Representations and LLM Agents",
+      "arxiv": "2612.27330",
+      "arxivVersion": 1,
+      "year": 2026,
+      "venue": "arXiv",
+      "authors": [
+        "Wenrui Xu",
+        "Gabriel Agostini",
+        "Joshua Blumenstock",
+        "Lu Liang",
+        "Emma Pierson"
+      ],
+      "published": "2026-12-16T18:26:40Z",
+      "publicationDate": "2026-12-16",
+      "doi": "",
+      "abstract": "Earth embeddings encode rich geospatial information, but their dimensions are not interpretable, hampering downstream applications. Here, we translate Earth embeddings into interpretable, sparse representations by (1) training a sparse autoencoder on the embeddings and (2) developing an agentic approach to describe each sparse dimension from satellite imagery (e.g., fields crossed by \"dark, winding hedgerows\"). We show, on two widely used Earth embeddings (AlphaEarth and TESSERA), that our sparse representations are both interpretable and information-preserving: our natural-language descriptions accurately describe the sparse dimensions, and the representations largely preserve the information in the original embeddings with only slight decreases in downstream performance. Both steps of our pipeline improve on natural alternatives: sparse representations are more interpretable than the original embeddings or dense representations, and our agentic approach produces more accurate descriptions than alternative approaches. Finally, our sparse representations yield interpretable insights in real-world applications, including wealth prediction and conflict monitoring. We release our representations, interpretations and code at https://github.com/ruaruaxu/saearth, with an interactive concept explorer at https://saearth.wenruixu.com.",
+      "abstractSource": "arXiv metadata (CC0)",
+      "metadataSource": "https://arxiv.org/abs/2612.27330",
+      "identityUrls": [
+        "https://arxiv.org/abs/2612.27330",
+        "https://www.alphaxiv.org/abs/2612.27330"
+      ],
+      "verifiedAt": "2026-12-19",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.27330",
+      "alphaXivVerifiedAt": "2026-12-19",
+      "publicationType": "preprint"
+    },
+    "arxiv-2612.28858": {
+      "title": "Towards a Universal Optical Foundation Model for Earth Observation",
+      "arxiv": "2612.28858",
+      "arxivVersion": 1,
+      "year": 2026,
+      "venue": "arXiv",
+      "authors": [
+        "Xuyang Li",
+        "Danfeng Hong",
+        "Chenyu Li",
+        "Jocelyn Chanussot"
+      ],
+      "published": "2026-12-17T14:57:50Z",
+      "publicationDate": "2026-12-17",
+      "doi": "",
+      "abstract": "Optical remote sensing foundation models are expected to serve as reusable backbones across diverse sensors and spatial resolutions, yet most remain tied to a fixed channel layout and tokenization scale. Transferring them to heterogeneous optical imagery typically requires channel dropping, input-layer reinitialization, or separate model variants. To address this interface-level bottleneck, we propose Any-Optical-Model (AOM), a unified foundation model designed for joint spectral--scale compatibility. \\rev{AOM introduces a spectrum-independent tokenizer that applies shared single-band patch projection with explicit band-identity encoding, enabling a single backbone to accept arbitrary band subsets without architectural modification. To support varying resolutions and compute budgets, AOM employs multi-scale adaptive patch embedding to adapt a bank of pretrained patch kernels to target patch sizes via pseudoinverse kernel resizing.} During pretraining, AOM couples channel-wise masked reconstruction with in-batch cross-scale semantic alignment to preserve band-sensitive local structure while stabilizing global semantics across token granularities. Extensive experiments across 13 multi-sensor segmentation and classification benchmarks under partial fine-tuning, linear probing, and full fine-tuning show that AOM ranks first on 11 tasks, including gains of +4.53 mIoU overall on Geo-Bench and +10.9 mIoU on cross-sensor SPARCS segmentation, while maintaining consistent robustness under missing bands and varying patch sizes.",
+      "abstractSource": "arXiv metadata (CC0)",
+      "metadataSource": "https://arxiv.org/abs/2612.28858",
+      "identityUrls": [
+        "https://arxiv.org/abs/2612.28858",
+        "https://www.alphaxiv.org/abs/2612.28858"
+      ],
+      "verifiedAt": "2026-12-19",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.28858",
+      "alphaXivVerifiedAt": "2026-12-19",
+      "publicationType": "preprint"
+    },
+    "arxiv-2612.29418": {
+      "title": "HierGeo: Place-Aware Image-Text Retrieval for Earth Observation",
+      "arxiv": "2612.29418",
+      "arxivVersion": 1,
+      "year": 2026,
+      "venue": "arXiv",
+      "authors": [
+        "Shubham Patle",
+        "Muhammad Zaigham Zaheer",
+        "Salman Khan"
+      ],
+      "published": "2026-12-17T18:57:06Z",
+      "publicationDate": "2026-12-17",
+      "doi": "",
+      "abstract": "Earth observation (EO) vision-language models have grown in popularity, yet two limitations remain. First, existing EO training data relies on short category labels or generic captions that describe a typical scene of a category and rarely state where an image was taken. This limits performance on queries beyond coarse scene categories. Second, existing EO vision-language models rank images by overall image-text similarity, which often overlooks the place named in a query. They struggle with queries that combine semantic intent with place constraints, such as a named country or city. To address these limitations, we propose HierGeo, a hierarchical retrieval framework that pairs geographically grounded data with a pipeline that resolves place constraints before semantic ranking. We also introduce HierGeo-Train, which combines public satellite imagery with crowdsourced points of interest across 140 countries and 2,460 country-city pairs. It contains 464,553 image-caption pairs whose captions state a category, visible attributes, city, and country. We also introduce HierGeo-Bench, a benchmark of 23,470 place-constrained text-to-image queries over a known collection with metadata-defined relevance. Fine-tuning with HierGeo-Train improves zero-shot classification and cross-modal retrieval for both CLIP and SigLIP2. Our best model, SigLIP2-(Ours), raises mean zero-shot classification accuracy on seven EO benchmarks by 3.49 percentage points over the pretrained SigLIP2. On HierGeo-Bench, first filtering the gallery to the place named in the query and then ranking by image-text similarity is far more accurate than ranking the whole gallery with the place written in the query text (0.59-0.66 against at most 0.184 nDCG@10 on held-out scenes). When images carry no place labels, a learned router that predicts the place from the image embeddings recovers 70-80% of the gain of country filtering.",
+      "abstractSource": "arXiv metadata (CC0)",
+      "metadataSource": "https://arxiv.org/abs/2612.29418",
+      "identityUrls": [
+        "https://arxiv.org/abs/2612.29418",
+        "https://www.alphaxiv.org/abs/2612.29418"
+      ],
+      "verifiedAt": "2026-12-19",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.29418",
+      "alphaXivVerifiedAt": "2026-12-19",
+      "publicationType": "preprint"
+    },
+    "arxiv-2612.28734": {
+      "title": "Street to Earth: Image Geo-localization with Earth Embedding Fields",
+      "arxiv": "2612.28734",
+      "arxivVersion": 1,
+      "year": 2026,
+      "venue": "arXiv",
+      "authors": [
+        "Zichao Zeng",
+        "Junyuan Liu",
+        "Xinglei Wang",
+        "Yitai Cheng",
+        "Konstantin Klemmer",
+        "Tao Cheng",
+        "James Haworth",
+        "Jan Boehm"
+      ],
+      "published": "2026-12-17T14:09:18Z",
+      "publicationDate": "2026-12-17",
+      "doi": "",
+      "abstract": "Image geo-localization is commonly formulated as retrieval against geo-referenced ground-level images, aerial imagery, or rendered maps. However, such reference galleries can be costly to collect, store, update, and scale to dense geographic coverage. Recent Earth observation foundation models offer a simpler reference source: broadly available satellite observations are transformed into location-indexed, compact, precomputed embedding fields which are easy to update and rich in natural and built-environment semantics. We formulate Street-view to Earth-embedding Geo-Localization (S2EGL), a task setting that localizes street-view images against dense Earth embedding fields. To support systematic evaluation, we align multi-city street-view data with several Earth embedding sources and design approaches for both labeled-gallery retrieval and dense city-scale search. We further benchmark combinations of visual foundation models and Earth embeddings under a unified cross-representation alignment framework. As a lightweight spatial baseline for this setting, we introduce Spatial Earth-Embedding Kernel (SEEK), which aggregates center and neighboring Earth embeddings with shared kernel weights to address local spatial mismatch. Within-city experiments across multiple visual encoders and Earth embedding models establish S2EGL baselines and show consistent retrieval gains from local Earth embedding structure. Compared with higher-dimensional reference descriptors, low-dimensional Earth descriptors reduce storage by up to 132 times and speed up exact search by up to 66 times.",
+      "abstractSource": "arXiv metadata (CC0)",
+      "metadataSource": "https://arxiv.org/abs/2612.28734",
+      "identityUrls": [
+        "https://arxiv.org/abs/2612.28734",
+        "https://www.alphaxiv.org/abs/2612.28734"
+      ],
+      "verifiedAt": "2026-12-19",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.28734",
+      "alphaXivVerifiedAt": "2026-12-19",
+      "publicationType": "preprint"
+    },
+    "arxiv-2612.28965": {
+      "title": "Faster, lighter, better: compressed earth observation foundation models",
+      "arxiv": "2612.28965",
+      "arxivVersion": 1,
+      "year": 2026,
+      "venue": "arXiv",
+      "authors": [
+        "Mengting Ai",
+        "Alice L. Fan",
+        "Xinrui He",
+        "Xinyu He",
+        "Sirui Chen",
+        "Yikun Han",
+        "Maggie Zarekarizi",
+        "Kommy Weldemariam",
+        "Hanghang Tong",
+        "Jingrui He"
+      ],
+      "published": "2026-12-17T15:46:40Z",
+      "publicationDate": "2026-12-17",
+      "doi": "",
+      "abstract": "Earth observation foundation models (EOFMs) support diverse geospatial tasks, but adapting and deploying them could be computationally expensive. We introduce NewOrder, a framework for structured pruning of EOFMs before full downstream fine-tuning. Structural importance can change as the pretrained encoder and a newly initialized decoder learn together, while heterogeneous EO data make importance estimates sensitive to the calibration inputs. NewOrder addresses these challenges by combining output-sensitive scoring, progressive pruning, and representative calibration. Across four encoders and four tasks, three-seed evaluation at approximately 50% encoder compression gives the best mean performance among the compared pruning methods in 14 of 16 settings and exceeds the dense mean in 8. Accuracy gains are task-dependent: task averages improve on HLS and DFC2020, remain close on MMEarth, and decrease on Five-Billion-Pixels. Additionally, full efficiency profiling shows up to 1.73x inference speedup, 1.72x training-step speedup, and 33.4% lower peak training memory. These findings suggest that deciding which pretrained structures to retain is an integral part of downstream adaptation, with potential benefits for both predictive performance and computational efficiency. The code can be found at https: //github.com/famous-blue-raincoat/Efficient_EOFM.",
+      "abstractSource": "arXiv metadata (CC0)",
+      "metadataSource": "https://arxiv.org/abs/2612.28965",
+      "identityUrls": [
+        "https://arxiv.org/abs/2612.28965",
+        "https://www.alphaxiv.org/abs/2612.28965"
+      ],
+      "verifiedAt": "2026-12-19",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.28965",
+      "alphaXivVerifiedAt": "2026-12-19",
+      "publicationType": "preprint"
+    },
+    "arxiv-2612.27792": {
+      "title": "TerriFi: Territory Fields of the Earth",
+      "arxiv": "2612.27792",
+      "arxivVersion": 1,
+      "year": 2026,
+      "venue": "arXiv",
+      "authors": [
+        "Maan Qraitem",
+        "Brian Wei",
+        "Daniel Cher",
+        "Eric Xing",
+        "Isaac Corley",
+        "Nathan Jacobs"
+      ],
+      "published": "2026-12-17T02:55:00Z",
+      "publicationDate": "2026-12-17",
+      "doi": "",
+      "abstract": "Location encoders map geographic coordinates to representations summarizing local semantic information. However, most use a single network to represent a huge, constantly changing Earth. Fitting this into one model is difficult, and updating it as new data arrives is costly. Moreover, these models represent the Earth through scale-ambiguous points, whereas people understand geography through various regions, from cities to biomes. Building on this intuition, we propose TerriFi, which partitions the Earth into semantically coherent territories that can be fitted and updated independently, mirroring how geospatial data is natively stored. Each territory is represented by a compact local code that a shared decoder maps to a full embedding. This structure enables efficient, localized updates, as fitting to new imagery only requires updating the territories the new data covers, while additional modalities can be incorporated as independent layers. TerriFi also natively represents the Earth as a collection of regions instead of scale-ambiguous points, giving a native way to answer region and polygon queries: any area is a composition of the lightweight territories it overlaps with no expensive point sampling. Despite being one-third the size of the strongest published location encoder, TerriFi outperforms it on point and regional benchmarks. Compared with an implicit encoder trained on the same data, TerriFi is more accurate and faster, while supporting local updates and additional modalities without degrading performance.",
+      "abstractSource": "arXiv metadata (CC0)",
+      "metadataSource": "https://arxiv.org/abs/2612.27792",
+      "identityUrls": [
+        "https://arxiv.org/abs/2612.27792",
+        "https://www.alphaxiv.org/abs/2612.27792"
+      ],
+      "verifiedAt": "2026-12-19",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.27792",
+      "alphaXivVerifiedAt": "2026-12-19",
+      "publicationType": "preprint"
+    },
+    "arxiv-2612.19165": {
+      "title": "Exploring Contextual and Interpretable Spectral Learning for Active Fire Segmentation using Multi-Sensor Landsat-8 and Sentinel-2 Data",
+      "arxiv": "2612.19165",
+      "arxivVersion": 1,
+      "year": 2026,
+      "venue": "arXiv",
+      "authors": [
+        "André M. Fusioka",
+        "Gabriel H. de Almeida Pereira",
+        "Bogdan T. Nassu",
+        "David Menotti",
+        "Rodrigo Minetto"
+      ],
+      "published": "2026-12-08T21:27:56Z",
+      "publicationDate": "2026-12-08",
+      "doi": "",
+      "abstract": "Active fire detection from satellite imagery is critical for environmental monitoring, disaster response, and climate studies. However, existing methods suffer from the lack of interpretability in deep learning models and the rigidity of threshold-based methods, especially under multi-sensor scenarios. To address these limitations, in this work we propose a hybrid dual-branch architecture that integrates hierarchical semantic feature extraction from deep architectures, with an explicit learnable spectral decision module. The proposal is explicitly designed for joint Landsat-8 and Sentinel-2 data, exploring spectral wavelength similarities for active fire. A key novelty of our architecture is a lightweight modular differentiable threshold-based branch, which requires only 13 learnable parameters per sensor, and that can operate either independently or jointly with different deep backbones to explicitly learn spectral index-based decision rules. Experiments on representative wildfire segmentation datasets show that the proposed method outperforms a traditional thresholding method, standalone deep models, and a recent foundation model, reaching 89.0% precision, 85.1% recall, and 86.8% F1-score. An extensive ablation study analyzes the learned spectral parameters and its resulting decision boundaries, offering quantitative and qualitative evidence of the model's interpretability and adaptability across satellite sensors. Code, datasets, and trained models are publicly available on GitHub: https://github.com/Minoro/hybrid-fire-segmentation.",
+      "abstractSource": "arXiv metadata (CC0)",
+      "metadataSource": "https://arxiv.org/abs/2612.19165",
+      "identityUrls": [
+        "https://arxiv.org/abs/2612.19165",
+        "https://www.alphaxiv.org/abs/2612.19165"
+      ],
+      "verifiedAt": "2026-12-19",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.19165",
+      "alphaXivVerifiedAt": "2026-12-19",
+      "publicationType": "preprint"
+    },
+    "arxiv-2612.19155": {
+      "title": "DIRA: An Agentic Feedback Loop for Earth Mapping",
+      "arxiv": "2612.19155",
+      "arxivVersion": 2,
+      "year": 2026,
+      "venue": "arXiv",
+      "authors": [
+        "Akram Zaytar",
+        "Nils Lehmann",
+        "Caleb Robinson",
+        "Rohan Sawahn",
+        "Gilles Q. Hacheme",
+        "Andres Hernandez",
+        "Josef Wagner",
+        "Girmaw A. Tadesse",
+        "Anthony Ortiz",
+        "Rahul Dodhia",
+        "Inbal Becker-Reshef",
+        "Juan M. Lavista Ferres"
+      ],
+      "published": "2026-12-08T12:24:34Z",
+      "publicationDate": "2026-12-08",
+      "doi": "",
+      "abstract": "Earth observation (EO) archives are growing rapidly, but curated reference labels remain scarce, expensive to create, and geographically concentrated. This limits the development of data-driven maps for applications like agriculture, urban planning, and disaster response. Recent vision-language models (VLMs) show strong visual reasoning on general computer vision tasks, yet applying them to EO mapping workflows requires complex coordination of observations across resolutions, dates, and sensors. We present Distributed Imagery Reasoning Agents (DIRA), an open-source harness that coordinates parallel VLM agents to annotate EO imagery in an active-learning loop. Agent annotations create a training set for a mapping model whose predictions guide subsequent labeling rounds, without human feedback or access to evaluation labels. Frontier VLMs produce accurate point and polygon annotations across standalone crop, land-cover, floodwater, and building benchmarks, and their stated confidence tracks empirical accuracy. In the mapping loop across seven crop and building regions, interactive imagery tools, prior-year labels, and uncertainty sampling raise mean held-out map quality from 0.45 under single-image prompting to 0.73 (compared with 0.81 for classifiers trained on reference labels at the same locations). In Lower Hutt, New Zealand, a segmentation network trained on agent outlines from 2.9% of the city is within five IoU points of the agents' own roof outlines (0.794 versus 0.837) at 3% of the cost of labeling every tile. Across Kenya, a 2026 long-rains maize map trained on agent labels and EO embeddings matches official county planted-area reports more closely than the 2021 WorldCereal map (r = 0.89 versus r = 0.73). DIRA supports rapid, low-cost mapping in regions and seasons where curated training data are unavailable. The code is available at https://github.com/microsoft/DIRA.",
+      "abstractSource": "arXiv metadata (CC0)",
+      "metadataSource": "https://arxiv.org/abs/2612.19155",
+      "identityUrls": [
+        "https://arxiv.org/abs/2612.19155",
+        "https://www.alphaxiv.org/abs/2612.19155"
+      ],
+      "verifiedAt": "2026-12-19",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.19155",
+      "alphaXivVerifiedAt": "2026-12-19",
+      "publicationType": "preprint",
+      "overviewArxiv": "2612.19155v2",
+      "versionNotes": "The metadata follows the 11-author arXiv v2 record. The linked Microsoft Research technical-report page lists Anthony Ortiz as an additional author; preserve this source-version difference rather than merging the lists."
+    },
+    "doi-10.3390-rs18234159": {
+      "title": "Earth Observation Foundation Models (EO-FMs): A Review of the Conditions for Transferable and Trustworthy Geospatial Representations",
+      "year": 2026,
+      "venue": "Remote Sensing",
+      "authors": [
+        "Md Munir Mahmud",
+        "Soe Win Myint",
+        "Peng Fu",
+        "Yuanhui Zhu",
+        "Babak Heidari",
+        "Annie N. Vo",
+        "Yubin Lee"
+      ],
+      "published": "2026-11-30T00:00:00Z",
+      "publicationDate": "2026-11-30",
+      "doi": "10.3390/rs18234159",
+      "abstract": "This structured critical review synthesizes 51 publications on when Earth observation foundation models (EO-FMs) transfer across sensors, tasks, regions, and label budgets. It compares reported evidence on matched benchmarks, low-label adaptation, temporal support, geographic shifts, wildfire severity, and calibration. The review finds that model rankings and benefits vary by setting, with some task-specific systems outperforming tested EO-FMs; several claims rest on limited or developer-led evidence.",
+      "abstractSource": "Original summary based on publisher abstract",
+      "metadataSource": "https://www.mdpi.com/2072-4292/18/23/4159",
+      "identityUrls": [
+        "https://doi.org/10.3390/rs18234159",
+        "https://www.mdpi.com/2072-4292/18/23/4159"
+      ],
+      "verifiedAt": "2026-12-19",
+      "publicationType": "review"
+    },
+    "arxiv-2612.27968": {
+      "title": "Latent Diffusion with a Detail Prior for Continuous Remote Sensing Super-Resolution",
+      "arxiv": "2612.27968",
+      "arxivVersion": 1,
+      "year": 2026,
+      "venue": "arXiv",
+      "authors": [
+        "Yunan Liu",
+        "Yueming Hu",
+        "Man Wu",
+        "Chen Li",
+        "Hao Yang",
+        "Lu Wang"
+      ],
+      "published": "2026-12-17T05:50:34Z",
+      "publicationDate": "2026-12-17",
+      "doi": "",
+      "abstract": "Continuous super-resolution reconstructs a remote sensing image on a user-selected grid, where narrow gaps and repeated boundaries may occupy only a few pixels in the observation. A latent diffusion model can generate plausible detail at these scales, but the interpolated input provides little guidance about where individual edges should fall. We propose high-frequency prior-guided latent diffusion (HFPLD), which uses one learned detail prior to guide both latent generation and image reconstruction. A neural operator first predicts an image on the target grid from the low-resolution observation, and a lightweight adapter encodes this prediction to condition four reverse diffusion steps. The reconstruction branch receives the same prior on the input grid and combines its features with the decoded latent at the requested scale. Trained on AID and applied directly to DOTA and DIOR, HFPLD achieves the lowest learned perceptual image patch similarity (LPIPS) in all 24 dataset and scale combinations and the lowest Fréchet inception distance (FID) in 20 among the continuous methods evaluated. At eightfold magnification on AID, it reduces FID from 69.08 to 52.25 and LPIPS from 0.408 to 0.359 relative to the latent diffusion baseline LDCSR.",
+      "abstractSource": "arXiv metadata (CC0)",
+      "metadataSource": "https://arxiv.org/abs/2612.27968",
+      "identityUrls": [
+        "https://arxiv.org/abs/2612.27968",
+        "https://www.alphaxiv.org/abs/2612.27968"
+      ],
+      "verifiedAt": "2026-12-19",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.27968",
+      "alphaXivVerifiedAt": "2026-12-19",
+      "publicationType": "preprint"
     }
   }
 }

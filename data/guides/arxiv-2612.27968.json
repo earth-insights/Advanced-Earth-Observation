@@ -1,0 +1,18 @@
+{
+  "id": "arxiv-2612.27968",
+  "basis": "abstract",
+  "source": {
+    "name": "arXiv abstract (CC0)",
+    "url": "https://arxiv.org/abs/2612.27968"
+  },
+  "en": {
+    "question": "Can a remote-sensing image be reconstructed at a user-chosen output resolution while preserving fine edges that are poorly specified by interpolation?",
+    "method": "HFPLD uses a neural operator to predict a detail prior at the requested output grid. A lightweight adapter conditions four latent-diffusion steps on that prior, and a reconstruction branch reuses it at the observation grid to refine the decoded result.",
+    "contribution": "The abstract reports the best LPIPS result among tested continuous methods in all 24 dataset-scale combinations and the best FID in 20. At 8× magnification on AID, it also reports gains over an LDCSR baseline. These comparisons are limited to the listed datasets, scales, and methods."
+  },
+  "zh": {
+    "question": "能否按照用户指定的输出分辨率重建遥感影像，同时保留插值输入难以确定的细微边缘？",
+    "method": "HFPLD 使用 neural operator 在目标网格上预测 detail prior，再由轻量 adapter 将其用于 latent diffusion 的四步去噪；重建分支也在观测网格复用这一先验，以细化解码结果。",
+    "contribution": "摘要报告称，在所比较的 continuous 方法中，该方法在 24 组数据集与尺度组合上取得最佳 LPIPS，在其中 20 组取得最佳 FID；在 AID 的 8× 放大实验中也优于 LDCSR baseline。结论范围限于论文列出的数据集、尺度和对比方法。"
+  }
+}

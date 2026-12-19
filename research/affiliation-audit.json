@@ -4929,14 +4929,21 @@
       "status": "verified-paper-frontmatter",
       "url": "https://www.alphaxiv.org/abs/2608.29483",
       "checkedAt": "2026-12-16T00:00:00+08:00"
+    },
+    "arxiv-2612.25836": {
+      "status": "needs-frontmatter-review",
+      "url": "https://arxiv.org/html/2612.25836",
+      "checkedAt": "2026-12-19",
+      "reason": "Paper HTML contains title and authors but no explicit institution addresses.",
+      "nextAction": "Check the corresponding public paper front matter or an author/publisher record; do not infer a current affiliation."
     }
   },
-  "updatedAt": "2026-12-16",
-  "total": 948,
-  "verified": 945,
+  "updatedAt": "2026-12-19",
+  "total": 959,
+  "verified": 956,
   "pending": 3,
   "notes": "Paper-time affiliations retained with publication-specific sources; missing author front matter remains pending, never inferred from current profiles.",
-  "checkedAt": "2026-12-12T01:06:40+00:00",
+  "checkedAt": "2026-12-19T01:40:57+00:00",
   "publicSourceVerified": 939,
   "manuallyMaintained": 1
 }

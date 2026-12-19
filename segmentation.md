@@ -4,9 +4,6 @@
 
 - Text2Seg: Remote Sensing Image Semantic Segmentation via Text-Guided Visual Foundation Models. arXiv'2023. [[Paper](https://www.alphaxiv.org/abs/2304.10597) | [Project](https://github.com/zhangjielu321/Text2Seg)]
 - Open-Vocabulary Remote Sensing Image Semantic Segmentation. TGRS'2025. [[Paper](https://www.alphaxiv.org/abs/2409.07683) | [Code](https://github.com/caoql98/OVRS)]
-- Segearth-OV: Towards training-free open-vocabulary segmentation for remote sensing images. CVPR'2025. [[Paper](https://openaccess.thecvf.com/content/CVPR2025/html/Li_SegEarth-OV_Towards_Training-Free_Open-Vocabulary_Segmentation_for_Remote_Sensing_Images_CVPR_2025_paper.html) | [Code](https://github.com/likyoo/SegEarth-OV)]
-- Towards open-vocabulary remote sensing image semantic segmentation. AAAI'2025. [[Paper](https://ojs.aaai.org/index.php/AAAI/article/view/33022) | [Code](https://github.com/yecy749/GSNet)]
-- AerOSeg: Harnessing SAM for Open-Vocabulary Segmentation in Remote Sensing Images. CVPRW'2025. [[Paper](https://openaccess.thecvf.com/content/CVPR2025W/EarthVision/html/Dutta_AerOSeg_Harnessing_SAM_for_Open-Vocabulary_Segmentation_in_Remote_Sensing_Images_CVPRW_2025_paper.html)]
 - InstructSAM: A Training-Free Framework for Instruction-Oriented Remote Sensing Object Recognition. arXiv'2025. [[Paper](https://www.alphaxiv.org/abs/2505.15818) | [Code](https://github.com/VoyagerXvoyagerx/InstructSAM)]
 - RemoteSAM: Towards Segment Anything for Earth Observation. ACMMM'2025. [[Paper](https://www.alphaxiv.org/abs/2505.18022) | [Code](https://github.com/1e12Leon/RemoteSAM)]
 - SCORE: Scene Context Matters in Open-Vocabulary Remote Sensing Instance Segmentation. ICCV'2025. [[Paper](https://www.alphaxiv.org/abs/2507.12857) | [Code](https://github.com/HuangShiqi128/SCORE)]
@@ -14,6 +11,9 @@
 - FarSLIP: Discovering Effective CLIP Adaptation for Fine-Grained Remote Sensing Understanding. arXiv'2025. [[Paper](https://www.alphaxiv.org/abs/2511.14901) | [Code](https://github.com/NJU-LHRS/FarSLIP)]
 - UniGeoSeg: Towards Unified Open-World Segmentation for Geospatial Scenes. arXiv'2025. [[Paper](https://www.alphaxiv.org/abs/2511.23332) | [Project](https://github.com/MiliLab/UniGeoSeg)]
 - SegEarth-OV3: Exploring SAM 3 for Open-Vocabulary Semantic Segmentation in Remote Sensing Images. arXiv'2025. [[Paper](https://www.alphaxiv.org/abs/2512.08730) | [Code](https://github.com/earth-insights/SegEarth-OV-3/tree/main)]
+- Segearth-OV: Towards training-free open-vocabulary segmentation for remote sensing images. CVPR'2025. [[Paper](https://openaccess.thecvf.com/content/CVPR2025/html/Li_SegEarth-OV_Towards_Training-Free_Open-Vocabulary_Segmentation_for_Remote_Sensing_Images_CVPR_2025_paper.html) | [Code](https://github.com/likyoo/SegEarth-OV)]
+- Towards open-vocabulary remote sensing image semantic segmentation. AAAI'2025. [[Paper](https://ojs.aaai.org/index.php/AAAI/article/view/33022) | [Code](https://github.com/yecy749/GSNet)]
+- AerOSeg: Harnessing SAM for Open-Vocabulary Segmentation in Remote Sensing Images. CVPRW'2025. [[Paper](https://openaccess.thecvf.com/content/CVPR2025W/EarthVision/html/Dutta_AerOSeg_Harnessing_SAM_for_Open-Vocabulary_Segmentation_in_Remote_Sensing_Images_CVPRW_2025_paper.html)]
 - SkySense-O: Towards Open-World Remote Sensing Interpretation with Vision-Centric Visual-Language Modeling. CVPR'2025. [[Paper](https://openaccess.thecvf.com/content/CVPR2025/papers/Zhu_SkySense-O_Towards_Open-World_Remote_Sensing_Interpretation_with_Vision-Centric_Visual-Language_Modeling_CVPR_2025_paper.pdf) | [Code](https://github.com/zqcrafts/SkySense-O)]
 - Exploring Efficient Open-Vocabulary Segmentation in the Remote Sensing. AAAI'2026. [[Paper](https://www.alphaxiv.org/abs/2509.12040) | [Code](https://github.com/LiBingyu01/RSKT-Seg)]
 - MM-OVSeg:Multimodal Optical-SAR Fusion for Open-Vocabulary Segmentation in Remote Sensing. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2603.17528) | [Project](https://github.com/Jimmyxichen/MM-OVSeg)]
@@ -94,6 +94,7 @@
 
 - SPEX: A Vision-Language Model for Land Cover Extraction on Spectral Remote Sensing Images. arXiv'2025. [[Paper](https://www.alphaxiv.org/abs/2508.05202) | [Project](https://github.com/MiliLab/SPEX)]
 
+- Exploring Contextual and Interpretable Spectral Learning for Active Fire Segmentation using Multi-Sensor Landsat-8 and Sentinel-2 Data. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2612.19165) | [Code](https://github.com/Minoro/hybrid-fire-segmentation)]
 ## Temporal Transformer Architectures
 
 - ViTs for SITS: Vision Transformers for Satellite Image Time Series. CVPR'2023. [[Paper](https://www.alphaxiv.org/abs/2301.04944)]

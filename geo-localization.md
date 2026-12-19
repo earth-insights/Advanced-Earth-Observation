@@ -9,58 +9,50 @@
 - SNAP: Self-Supervised Neural Maps for Visual Positioning and Semantic Understanding. NeurIPS'2023. [[Paper](https://www.alphaxiv.org/abs/2306.05407) | [Code](https://github.com/google-research/snap)]
 - Close, But Not There: Boosting Geographic Distance Sensitivity in Visual Place Recognition. ECCV'2024. [[Paper](https://www.alphaxiv.org/abs/2407.02422)]
 - LoD-Loc: Aerial Visual Localization using LoD 3D Map with Neural Wireframe Alignment. NeurIPS'2024. [[Paper](https://www.alphaxiv.org/abs/2410.12269)]
-- SatCLIP: Global, General-Purpose Location Embeddings with Satellite Imagery. AAAI'2025. [[Paper](https://ojs.aaai.org/index.php/AAAI/article/view/32457) | [Code](https://github.com/microsoft/satclip)]
 - Where am I? Cross-View Geo-localization with Natural Language Descriptions. ICCV'2025. [[Paper](https://www.alphaxiv.org/abs/2412.17007) | [Code](https://yejy53.github.io/CVG-Text/)]
 - L2RSI: Cross-view LiDAR-based Place Recognition for Large-scale Urban Scenes via Remote Sensing Imagery. NeurIPS'2025. [[Paper](https://www.alphaxiv.org/abs/2503.11245) | [Code](https://shizw695.github.io/L2RSI/)]
 - Robust Cross-View Geo-Localization via Content-Viewpoint Disentanglement. arXiv'2025. [[Paper](https://www.alphaxiv.org/abs/2505.11822)]
 - GeoDistill: Geometry-Guided Self-Distillation for Weakly Supervised Cross-View Localization. ICCV'2025. [[Paper](https://www.alphaxiv.org/abs/2507.10935) | [Code](https://github.com/tongshw/GeoDistill)]
+- SatCLIP: Global, General-Purpose Location Embeddings with Satellite Imagery. AAAI'2025. [[Paper](https://ojs.aaai.org/index.php/AAAI/article/view/32457) | [Code](https://github.com/microsoft/satclip)]
 - Multi-Modal Aerial-Ground Cross-View Place Recognition with Neural ODEs. CVPR'2025. [[Paper](https://openaccess.thecvf.com/content/CVPR2025/html/Wang_Multi-Modal_Aerial-Ground_Cross-View_Place_Recognition_with_Neural_ODEs_CVPR_2025_paper.html) | [Code](https://github.com/sijieaaa/AGPlace)]
 - LoRetta: A Foundation Model and Extensive Dataset for Global-Scale Remote Sensing Dense Image Matching. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2608.04106)]
 - Georeferenced Cross-View 3D Reconstruction from Ground and Satellite Images. NeurIPS'2026. [[Paper](https://www.alphaxiv.org/abs/2611.07575) | [Project](https://dshatwell23.github.io/xvggt-page/)]
 - Rethinking Cross-View Geo-Localization: A Probabilistic Motivation. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2612.02623) | [Code](https://github.com/ZonglinL/ProbInfoNCE)]
-
+- Street to Earth: Image Geo-localization with Earth Embedding Fields. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2612.28734)]
 ## Vision-Language Cross-View Localization
 
 - GOMAA-Geo: GOal Modality Agnostic Active Geo-localization. NeurIPS'2024. [[Paper](https://www.alphaxiv.org/abs/2406.01917)]
 - WeatherPrompt: Multi-modality Representation Learning for All-Weather Drone Visual Geo-Localization. NeurIPS'2025. [[Paper](https://www.alphaxiv.org/abs/2508.09560)]
 - GLEAM: Learning to Match and Explain in Cross-View Geo-Localization. arXiv'2025. [[Paper](https://www.alphaxiv.org/abs/2509.07450) | [Project](https://github.com/Lucky-Lance/GLEAM)]
 - MMGeo: Multimodal Compositional Geo-Localization for UAVs. ICCV'2025. [[Paper](https://openaccess.thecvf.com/content/ICCV2025/html/Ji_MMGeo_Multimodal_Compositional_Geo-Localization_for_UAVs_ICCV_2025_paper.html)]
-
 - GeoBridge: A Semantic-Anchored Multi-View Foundation Model Bridging Images and Text for Geo-Localization. CVPR'2026. [[Paper](https://www.alphaxiv.org/abs/2512.02697v1)]
 - SkyLink: A Large Vision-Language Model Driven Re-ranking Framework for Cross-View UAV geolocalization. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2603.08063)]
 - Turning Generators into Retrievers: Unlocking MLLMs for Natural Language-Guided Geo-Localization. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2604.10721) | [Project](https://yuqichen888.github.io/NGCG-MLLMs-web/)]
 - UniGeo: A Multi-modal Large Language Model for Text-Guided Cross-View Geo-Localization. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2608.26722)]
 - What Words Keep of a Place: Zero-Shot Language Reasoning for Cross-View Geo-Localization. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2610.07269) | [Project](https://github.com/AyeshAbuLehyeh/GeoLingual)]
 - Sat360: Mask-Guided Text Alignment for Satellite Images. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2612.06606)]
-
 ## Global Visual Geo-Localization
 
 - Where in the World Is This Image? Transformer-Based Geo-Localization in the Wild. ECCV'2022. [[Paper](https://www.alphaxiv.org/abs/2204.13861)]
 - PIGEON: Predicting Image Geolocations. CVPR'2024. [[Paper](https://www.alphaxiv.org/abs/2307.05845)]
-
 - G3: An Effective and Adaptive Framework for Worldwide Geolocalization Using Large Multi-Modality Models. NeurIPS'2024. [[Paper](https://www.alphaxiv.org/abs/2405.14702)]
 - GeoReasoner: Geo-localization with Reasoning in Street Views using a Large Vision-Language Model. ICML'2024. [[Paper](https://www.alphaxiv.org/abs/2406.18572)]
 - Around the World in 80 Timesteps: A Generative Approach to Global Visual Geolocation. CVPR'2025. [[Paper](https://www.alphaxiv.org/abs/2412.06781)]
 - GeoRanker: Distance-Aware Ranking for Worldwide Image Geolocalization. NeurIPS'2025. [[Paper](https://www.alphaxiv.org/abs/2505.13731)]
-
 - Recognition through Reasoning: Reinforcing Image Geo-localization with Large Vision-Language Models. NeurIPS'2025. [[Paper](https://www.alphaxiv.org/abs/2506.14674)]
 - Scaling Image Geo-Localization to Continent Level. NeurIPS'2025. [[Paper](https://www.alphaxiv.org/abs/2510.26795) | [Project](https://scaling-geoloc.github.io)]
 - GeoAgent: Learning to Geolocate Everywhere with Reinforced Geographic Characteristics. CVPR'2026. [[Paper](https://www.alphaxiv.org/abs/2602.12617)]
 - GeoAgent: Evaluating VLM Geolocalization Through Embodied Navigation. Findings of EMNLP'2026. [[Paper](https://www.alphaxiv.org/abs/2608.29483)]
-
 ## Language-Regularized LiDAR Localization
 
 - GTR-Loc: Geospatial Text Regularization Assisted Outdoor LiDAR Localization. NeurIPS'2025. [[Paper](https://proceedings.neurips.cc/paper_files/paper/2025/hash/c745bfa5b50544882938ff4f89ff26ac-Abstract-Conference.html) | [Code](https://github.com/PSYZ1234/GTR-Loc)]
-
 ## Compact Semantic Place Recognition
 
 - Rethinking Visual Geo-Localization for Large-Scale Applications. CVPR'2022. [[Paper](https://www.alphaxiv.org/abs/2204.02287) | [Code](https://github.com/gmberton/CosPlace) | [Code](https://github.com/filipradenovic/cnnimageretrieval-pytorch)]
 - Efficient Visual Place Recognition Through Multimodal Semantic Knowledge Integration. ICCV'2025. [[Paper](https://openaccess.thecvf.com/content/ICCV2025/html/Zhang_Efficient_Visual_Place_Recognition_Through_Multimodal_Semantic_Knowledge_Integration_ICCV_2025_paper.html)]
-
 ## Cross-Source 3D Place Recognition
 
 - CrossLoc3D: Aerial-Ground Cross-Source 3D Place Recognition. ICCV'2023. [[Paper](https://www.alphaxiv.org/abs/2303.17778) | [Code](https://github.com/rayguan97/crossloc3d)]
-
 ## Geometry-Guided and Weakly Supervised Localization
 
 - Beyond Cross-View Image Retrieval: Highly Accurate Vehicle Localization Using Satellite Image. CVPR'2022. [[Paper](https://www.alphaxiv.org/abs/2204.04752) | [Code](https://github.com/shiyujiao/HighlyAccurate)]
@@ -69,23 +61,17 @@
 - TopicGeo: An Efficient Unified Framework for Geolocation. ICCV'2025. [[Paper](https://openaccess.thecvf.com/content/ICCV2025/html/Wang_TopicGeo_An_Efficient_Unified_Framework_for_Geolocation_ICCV_2025_paper.html)]
 - Rethinking Drone-View Geo-Localization under Long-Term Temporal Drift. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2612.07281) | [Code](https://github.com/liutao23/LT-1652)]
 - StructGeo: Beyond Element Similarity via Scene Structure Consistency for UAV-Satellite Geo-Localization. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2612.11223) | [Code](https://github.com/IntelliSensing/StructGeo)]
-
-
 ## Geolocation Reasoning and Evidence
 
 - G3: Geolocation via Guidebook Grounding. EMNLP Findings'2022. [[Paper](https://www.alphaxiv.org/abs/2211.15521) | [Code](https://github.com/g-luo/geolocation_via_guidebook_grounding)]
 - Img2Loc: Revisiting Image Geolocalization using Multi-modality Foundation Models and Image-based Retrieval-Augmented Generation. SIGIR'2024. [[Paper](https://www.alphaxiv.org/abs/2403.19584)]
 - Towards Interactive Global Geolocation Assistant. ECCV'2026. [[Paper](https://www.alphaxiv.org/abs/2412.08907) | [Project](https://huggingface.co/datasets/kendouvg/MG-Geo)]
-
-
 ## Synthetic-to-Real Place Recognition
 
 - MeshVPR: Citywide Visual Place Recognition Using 3D Meshes. ECCV'2024. [[Paper](https://www.alphaxiv.org/abs/2406.02776) | [Project](https://meshvpr.github.io/)]
-
 ## Audio-Language Geolocation
 
 - Bioacoustic Geolocation: Species Sounds as Geographic Signals. ICML'2026. [[Paper](https://www.alphaxiv.org/abs/2505.18726)]
-
 ## Datasets & Benchmarks
 
 - Deep Visual Geo-Localization Benchmark. CVPR'2022. [[Paper](https://www.alphaxiv.org/abs/2204.03444)]

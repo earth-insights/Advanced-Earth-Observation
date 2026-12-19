@@ -1,61 +1,82 @@
 {
-  "updatedAt": "2026-12-16",
-  "batch": "alphaxiv-earth-observation-feed",
+  "updatedAt": "2026-12-19",
+  "batch": "earth-observation-ai-research-2026-12-19",
   "addedPaperIds": [
-    "arxiv-2612.18500",
-    "arxiv-2612.21923",
-    "arxiv-2612.21754",
-    "arxiv-2612.21481",
-    "arxiv-2612.22462",
-    "arxiv-2608.29483"
+    "arxiv-2612.25836",
+    "arxiv-2612.27330",
+    "arxiv-2612.28858",
+    "arxiv-2612.29418",
+    "arxiv-2612.27792",
+    "arxiv-2612.28734",
+    "arxiv-2612.28965",
+    "arxiv-2612.27968",
+    "arxiv-2612.19155",
+    "arxiv-2612.19165",
+    "doi-10.3390-rs18234159"
   ],
   "papers": [
     {
-      "id": "arxiv-2612.18500",
-      "label": "Unify optical and radar features",
+      "id": "arxiv-2612.25836",
+      "label": "Preserve spatial and temporal signals",
       "reason": {
-        "en": "EO-DINO routes RGB, multispectral, and SAR inputs through sensor-specific adapters into one self-distilled encoder, then evaluates frozen features across 18 tasks.",
-        "zh": "EO-DINO 通过传感器专用 adapter 将 RGB、多光谱和 SAR 输入送入同一个自蒸馏 encoder，并在 18 项任务上评估冻结特征。"
+        "en": "RingMo-Embedding represents static, trending, periodic, and rapid Earth changes in a dense embedding, and evaluates it across classification, segmentation, forecasting, and reconstruction.",
+        "zh": "RingMo-Embedding 将静态、趋势、周期和快速变化编码到 dense embedding 中，并在分类、分割、预测和重建任务上评估。"
       }
     },
     {
-      "id": "arxiv-2612.21923",
-      "label": "Control object shape and shadows",
+      "id": "arxiv-2612.27330",
+      "label": "Explain dimensions in Earth embeddings",
       "reason": {
-        "en": "GeoShape adds explicit shape priors and unannotated shadow decomposition to layout-conditioned diffusion, improving remote-sensing image generation and detection augmentation.",
-        "zh": "GeoShape 将显式形状先验与无标注阴影分解加入布局条件 diffusion，提升遥感图像生成和检测数据增强效果。"
+        "en": "SAEarth uses sparse representations and imagery-grounded agents to turn AlphaEarth and TESSERA dimensions into interpretable concepts, then tests their use in downstream analyses.",
+        "zh": "SAEarth 结合 sparse representations 与基于图像的 agent，将 AlphaEarth 和 TESSERA 的维度转为可解释概念，并检验其下游分析用途。"
       }
     },
     {
-      "id": "arxiv-2612.21754",
-      "label": "Benchmark lake-wide water-quality fields",
+      "id": "arxiv-2612.28858",
+      "label": "Handle varied optical sensors and scales",
       "reason": {
-        "en": "BloomField evaluates how sparse in-situ chlorophyll measurements and biased satellite gradients can be combined, while reporting the limits of station-anchored alarms.",
-        "zh": "BloomField 评估如何结合稀疏原位叶绿素测量与有偏卫星梯度，并报告站点锚定告警的适用边界。"
+        "en": "Any-Optical-Model is designed to accept changing spectral bands and patch scales through a shared tokenizer and adaptive patch embedding, with evaluations across 13 benchmarks.",
+        "zh": "Any-Optical-Model 通过共享 tokenizer 和自适应 patch embedding 支持不同光谱波段与尺度，并在 13 项基准上评估。"
       }
     },
     {
-      "id": "arxiv-2612.21481",
-      "label": "Test evidence-sensitive ecological reasoning",
+      "id": "arxiv-2612.28965",
+      "label": "Prune Earth observation models",
       "reason": {
-        "en": "RiverBio pairs ecological observations with Sentinel-2 and river-network evidence, then tests counterfactual updating and a lightweight RL method.",
-        "zh": "RiverBio 将生态观测与 Sentinel-2、河网证据配对，并通过反事实变化测试模型更新能力及轻量强化学习方法。"
+        "en": "NewOrder studies structured pruning before downstream fine-tuning and reports both task-dependent accuracy outcomes and measured speed and memory changes.",
+        "zh": "NewOrder 研究下游 fine-tuning 前的结构化剪枝，同时报告依任务而异的精度变化以及实测速度和显存变化。"
       }
     },
     {
-      "id": "arxiv-2612.22462",
-      "label": "Test agents across EO research workflows",
+      "id": "arxiv-2612.27968",
+      "label": "Guide continuous super-resolution",
       "reason": {
-        "en": "EarthArena evaluates long-horizon Earth-observation investigations through linked tasks, intermediate artifacts, and expert-reviewed scientific criteria.",
-        "zh": "EarthArena 以相互关联的任务、中间产物和专家审阅的科学标准，评估长时程地球观测研究流程。"
+        "en": "HFPLD reuses a learned high-frequency detail prior in both latent diffusion and reconstruction, and evaluates continuous remote-sensing super-resolution across datasets and scales.",
+        "zh": "HFPLD 在 latent diffusion 与重建分支中复用高频 detail prior，并跨数据集和尺度评估 continuous 遥感超分辨率。"
       }
     },
     {
-      "id": "arxiv-2608.29483",
-      "label": "Navigate to gather location evidence",
+      "id": "arxiv-2612.29418",
+      "label": "Retrieve imagery with place constraints",
       "reason": {
-        "en": "GeoAgent tests whether VLMs improve geolocalization by actively exploring Street View, and surfaces persistent regional bias and weak recovery from incorrect priors.",
-        "zh": "GeoAgent 检验 VLM 能否通过主动探索 Street View 改进地理定位，并揭示持续的区域偏差和对错误先验的弱纠正能力。"
+        "en": "HierGeo contributes both geographically grounded image-text data and a benchmark, and evaluates location-first retrieval against ordinary whole-gallery similarity ranking.",
+        "zh": "HierGeo 同时提供地理定位图文数据和检索基准，并将先按地点筛选与全库相似度排序进行比较。"
+      }
+    },
+    {
+      "id": "arxiv-2612.19155",
+      "label": "Improve map models through agent review",
+      "reason": {
+        "en": "DIRA closes a loop between vector proposals, LLM-agent review and model retraining for road and building mapping.",
+        "zh": "DIRA 将矢量提议、LLM agent 审核与模型再训练连接成道路和建筑制图闭环。"
+      }
+    },
+    {
+      "id": "doi-10.3390-rs18234159",
+      "label": "Review when Earth models transfer",
+      "reason": {
+        "en": "This critical review distinguishes matched transfer evidence from developer-led or single-study claims and finds no universally superior EO foundation model.",
+        "zh": "这篇批判性综述区分了匹配迁移证据与开发者主导或单项研究结论，并指出不存在普遍占优的 EO foundation model。"
       }
     }
   ]

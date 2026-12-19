@@ -5,10 +5,8 @@ See also [agent evaluation](#datasets--benchmarks).
 ## Tool Use and Geospatial Workflows
 
 - Tree-GPT: Modular Large Language Model Expert System for Forest Remote Sensing Image Understanding and Interactive Analysis. arXiv'2023. [[Paper](https://www.alphaxiv.org/abs/2310.04698)]
-- Remote Sensing ChatGPT: Solving Remote Sensing Tasks with ChatGPT and Visual Models. IGARSS'2024. [[Paper](https://ieeexplore.ieee.org/abstract/document/10640736/) | [Code](https://github.com/HaonanGuo/Remote-Sensing-ChatGPT)]
 - UrbanKGent: A Unified Large Language Model Agent Framework for Urban Knowledge Graph Construction. NeurIPS'2024. [[Paper](https://www.alphaxiv.org/abs/2402.06861)]
 - ItiNera: Integrating Spatial Optimization with Large Language Models for Open-domain Urban Itinerary Planning. EMNLP Industry'2024. [[Paper](https://www.alphaxiv.org/abs/2402.07204)]
-- Change-Agent: Toward Interactive Comprehensive Remote Sensing Change Interpretation and Analysis. TGRS'2024. [[Paper](https://ieeexplore.ieee.org/document/10591792) | [Code](https://github.com/Chen-Yang-Liu/Change-Agent)]
 - Evaluating Tool-Augmented Agents in Remote Sensing Platforms. arXiv'2024. [[Paper](https://www.alphaxiv.org/abs/2405.00709)]
 - RS-Agent: Automating Remote Sensing Tasks through Intelligent Agent. arXiv'2024. [[Project](https://intellisensing.github.io/RS-Agent/) | [Paper](https://www.alphaxiv.org/abs/2406.07089) | [Code](https://github.com/IntelliSensing/RS-Agent)]
 - UrbanLLM: Autonomous Urban Activity Planning and Management with Large Language Models. Findings of EMNLP'2024. [[Paper](https://www.alphaxiv.org/abs/2406.12360)]
@@ -16,6 +14,8 @@ See also [agent evaluation](#datasets--benchmarks).
 - RescueADI: Adaptive Disaster Interpretation in Remote Sensing Images with Autonomous Agents. arXiv'2024. [[Paper](https://www.alphaxiv.org/abs/2410.13384)]
 - An LLM Agent for Automatic Geospatial Data Analysis. arXiv'2024. [[Paper](https://www.alphaxiv.org/abs/2410.18792) | [Code](https://github.com/Yusin2Chen/GeoAgent)]
 - MineAgent: Towards Remote-Sensing Mineral Exploration with Multimodal Large Language Models. arXiv'2024. [[Paper](https://www.alphaxiv.org/abs/2412.17339)]
+- Remote Sensing ChatGPT: Solving Remote Sensing Tasks with ChatGPT and Visual Models. IGARSS'2024. [[Paper](https://ieeexplore.ieee.org/abstract/document/10640736/) | [Code](https://github.com/HaonanGuo/Remote-Sensing-ChatGPT)]
+- Change-Agent: Toward Interactive Comprehensive Remote Sensing Change Interpretation and Analysis. TGRS'2024. [[Paper](https://ieeexplore.ieee.org/document/10591792) | [Code](https://github.com/Chen-Yang-Liu/Change-Agent)]
 - GeoLLM-Engine: A Realistic Environment for Building Geospatial Copilots. CVPRW'2024. [[Paper](https://openaccess.thecvf.com/content/CVPR2024W/EarthVision/html/Singh_GeoLLM-Engine_A_Realistic_Environment_for_Building_Geospatial_Copilots_CVPRW_2024_paper.html)]
 - GeoAgent: To Empower LLMs using Geospatial Tools for Address Standardization. Findings of ACL'2024. [[Paper](https://aclanthology.org/2024.findings-acl.362/)]
 - PEACE: Empowering Geologic Map Holistic Understanding with MLLMs. arXiv'2025. [[Paper](https://www.alphaxiv.org/abs/2501.06184)]
@@ -57,6 +57,7 @@ See also [agent evaluation](#datasets--benchmarks).
 - DisasterAgent: An Evidence-Driven Agent for Verifiable Disaster Report Generation From Remote Sensing Imagery. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2611.13776) | [Project](https://github.com/ZhijianLi2003/DisasterAgent)]
 - FusionArbiter: Evidence-Constrained Agentic Reasoning for Reliable Remote Sensing Image Fusion. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2612.00848)]
 - DisasterSAGE: Evidence-to-Action Learning for Disaster Response from Remote Sensing. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2612.10599)]
+- DIRA: An Agentic Feedback Loop for Earth Mapping. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2612.19155) | [Project](https://www.microsoft.com/en-us/research/publication/dira-an-agentic-feedback-loop-for-earth-mapping/)]
 - EarthArena: Benchmarking Agents on Real-world, Long-Horizon Scientific Tasks in Earth Observation. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2612.22462)]
 
 ## Learning and Self-Evolution
