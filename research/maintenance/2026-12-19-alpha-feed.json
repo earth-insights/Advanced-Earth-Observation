@@ -149,9 +149,13 @@
   "addedCount": 11,
   "overviewStatus": {
     "importedBilingual": [
+      "arxiv-2608.29483",
+      "arxiv-2612.21481",
+      "arxiv-2612.21754",
+      "arxiv-2612.21923",
       "arxiv-2612.25836",
-      "arxiv-2612.28858",
       "arxiv-2612.27792",
+      "arxiv-2612.28858",
       "arxiv-2612.28965"
     ],
     "missingVisibleGenerationPending": [
@@ -194,9 +198,9 @@
   },
   "pending": [
     "Use the signed-in visible GUI to inspect AlphaXiv feed cards from 2026-12-11 onward and Google Scholar; the active Chrome window is minimized and the in-app browser provider is unavailable in this run.",
-    "Request normal visible Generate overview for the six exact-identity AlphaXiv pages with no overview; do not generate by HTTP or repeat requests.",
     "Resolve RingMo-Embedding paper-time affiliations from its paper or publisher front matter; no institution was explicit in arXiv HTML.",
     "Continue official venue/journal checks and preserve the feed overlap checkpoint.",
-    "Continue older affiliation-audit items only when new paper-specific sources are available."
+    "Continue older affiliation-audit items only when new paper-specific sources are available.",
+    "Request normal visible Generate overview for the six AlphaXiv pages listed in missingVisibleGenerationPending; do not generate by HTTP or repeat requests."
   ]
 }
