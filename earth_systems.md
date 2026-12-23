@@ -24,6 +24,7 @@
 - PIPE: Physics-Informed Position Encoding for Alignment of Satellite Images and Time Series in Typhoon Forecasting. NeurIPS'2025. [[Paper](https://www.alphaxiv.org/abs/2506.14786)]
 - AOG-Net: Adaptive Ocean Graph Learning and Bidirectional Mamba Network for Sea Surface Temperature Forecasting. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2612.02988) | [Code](https://github.com/DEI-OUC/AOG-Net)]
 
+- FireWatch: Dense Spatiotemporal Survival Prediction of Wildfires. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2612.31316)]
 ## Data Assimilation and Inverse Modeling
 
 - Gaussian processes at the Helm(holtz): A more fluid model for ocean currents. ICML'2023. [[Paper](https://www.alphaxiv.org/abs/2302.10364)]

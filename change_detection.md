@@ -73,6 +73,9 @@
 
 - CityPulse: Fine-Grained Assessment of Urban Change with Street View Time Series. AAAI'2024. [[Paper](https://www.alphaxiv.org/abs/2401.01107)]
 
+## Boundary-Aware Temporal Architectures
+
+- ORBIT-Mamba: Objective-Specific Temporal Representations and Training-Only Boundary Supervision for Remote Sensing Change Detection. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2612.32018)]
 ## Datasets & Benchmarks
 
 - DynamicEarthNet: Daily Multi-Spectral Satellite Dataset for Semantic Change Segmentation. CVPR'2022. [[Paper](https://www.alphaxiv.org/abs/2203.12560)]

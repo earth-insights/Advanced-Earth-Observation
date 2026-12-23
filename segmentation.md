@@ -95,6 +95,8 @@
 - SPEX: A Vision-Language Model for Land Cover Extraction on Spectral Remote Sensing Images. arXiv'2025. [[Paper](https://www.alphaxiv.org/abs/2508.05202) | [Project](https://github.com/MiliLab/SPEX)]
 
 - Exploring Contextual and Interpretable Spectral Learning for Active Fire Segmentation using Multi-Sensor Landsat-8 and Sentinel-2 Data. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2612.19165) | [Code](https://github.com/Minoro/hybrid-fire-segmentation)]
+
+- What from Tokens, Where from Pixels: A Lightweight Image-Guided Segmentation Head for Geospatial Foundation Models. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2612.32332) | [Code](https://github.com/giu-guarino/IGLOO)]
 ## Temporal Transformer Architectures
 
 - ViTs for SITS: Vision Transformers for Satellite Image Time Series. CVPR'2023. [[Paper](https://www.alphaxiv.org/abs/2301.04944)]

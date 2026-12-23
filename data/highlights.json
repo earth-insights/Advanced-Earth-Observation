@@ -1,82 +1,63 @@
 {
-  "updatedAt": "2026-12-19",
-  "batch": "earth-observation-ai-research-2026-12-19",
+  "updatedAt": "2026-12-23",
+  "batch": "earth-observation-ai-research-2026-12-23",
   "addedPaperIds": [
-    "arxiv-2612.25836",
-    "arxiv-2612.27330",
-    "arxiv-2612.28858",
-    "arxiv-2612.29418",
-    "arxiv-2612.27792",
-    "arxiv-2612.28734",
-    "arxiv-2612.28965",
-    "arxiv-2612.27968",
-    "arxiv-2612.19155",
-    "arxiv-2612.19165",
-    "doi-10.3390-rs18234159"
+    "arxiv-2612.34560",
+    "arxiv-2612.32926",
+    "arxiv-2612.33401",
+    "arxiv-2612.32332",
+    "arxiv-2612.29827",
+    "arxiv-2612.31316",
+    "arxiv-2612.32658",
+    "arxiv-2612.32018"
   ],
   "papers": [
     {
-      "id": "arxiv-2612.25836",
-      "label": "Preserve spatial and temporal signals",
+      "id": "arxiv-2612.32926",
+      "label": "Test whether agents use domain skills",
       "reason": {
-        "en": "RingMo-Embedding represents static, trending, periodic, and rapid Earth changes in a dense embedding, and evaluates it across classification, segmentation, forecasting, and reconstruction.",
-        "zh": "RingMo-Embedding 将静态、趋势、周期和快速变化编码到 dense embedding 中，并在分类、分割、预测和重建任务上评估。"
+        "en": "GeoSkillBench separates skill access, reading, and correct execution, while GeoSkillAgent accepts procedural changes only when held-out stability is preserved.",
+        "zh": "GeoSkillBench 分别评估 skill 可用性、读取和执行；GeoSkillAgent 仅在 held-out 稳定性不下降时采纳流程更新。"
       }
     },
     {
-      "id": "arxiv-2612.27330",
-      "label": "Explain dimensions in Earth embeddings",
+      "id": "arxiv-2612.29827",
+      "label": "Monitor forest change as observations arrive",
       "reason": {
-        "en": "SAEarth uses sparse representations and imagery-grounded agents to turn AlphaEarth and TESSERA dimensions into interpretable concepts, then tests their use in downstream analyses.",
-        "zh": "SAEarth 结合 sparse representations 与基于图像的 agent，将 AlphaEarth 和 TESSERA 的维度转为可解释概念，并检验其下游分析用途。"
+        "en": "ODADi combines multi-year Sentinel-1/2 series, disturbance attribution, and online alert timing across thousands of European sites.",
+        "zh": "ODADi 在数千个欧洲站点上结合多年 Sentinel-1/2 时间序列、扰动归因与在线告警时效评估。"
       }
     },
     {
-      "id": "arxiv-2612.28858",
-      "label": "Handle varied optical sensors and scales",
+      "id": "arxiv-2612.34560",
+      "label": "Retrieve fine-grained image edits",
       "reason": {
-        "en": "Any-Optical-Model is designed to accept changing spectral bands and patch scales through a shared tokenizer and adaptive patch embedding, with evaluations across 13 benchmarks.",
-        "zh": "Any-Optical-Model 通过共享 tokenizer 和自适应 patch embedding 支持不同光谱波段与尺度，并在 13 项基准上评估。"
+        "en": "FGSC-RSCIR targets object- and attribute-level edits in composed retrieval and contributes the ARCIR benchmark.",
+        "zh": "FGSC-RSCIR 面向组合检索中的目标与属性级修改，并提供 ARCIR 基准。"
       }
     },
     {
-      "id": "arxiv-2612.28965",
-      "label": "Prune Earth observation models",
+      "id": "arxiv-2612.33401",
+      "label": "Check building-damage evidence",
       "reason": {
-        "en": "NewOrder studies structured pruning before downstream fine-tuning and reports both task-dependent accuracy outcomes and measured speed and memory changes.",
-        "zh": "NewOrder 研究下游 fine-tuning 前的结构化剪枝，同时报告依任务而异的精度变化以及实测速度和显存变化。"
+        "en": "EliA combines image exemplars, progressive visual capture, and counterfactual verification for disaster-image damage assessment without VLM fine-tuning.",
+        "zh": "EliA 结合图像 exemplar、渐进视觉采集和反事实验证，在不微调 VLM 的情况下评估灾害影像建筑损毁。"
       }
     },
     {
-      "id": "arxiv-2612.27968",
-      "label": "Guide continuous super-resolution",
+      "id": "arxiv-2612.32332",
+      "label": "Recover boundaries from coarse tokens",
       "reason": {
-        "en": "HFPLD reuses a learned high-frequency detail prior in both latent diffusion and reconstruction, and evaluates continuous remote-sensing super-resolution across datasets and scales.",
-        "zh": "HFPLD 在 latent diffusion 与重建分支中复用高频 detail prior，并跨数据集和尺度评估 continuous 遥感超分辨率。"
+        "en": "IGLOO fuses input-image spectral detail with foundation-model tokens and evaluates boundary IoU across multiple models and datasets.",
+        "zh": "IGLOO 将输入影像的光谱细节与 foundation-model tokens 融合，并跨多个模型和数据集评估 boundary IoU。"
       }
     },
     {
-      "id": "arxiv-2612.29418",
-      "label": "Retrieve imagery with place constraints",
+      "id": "arxiv-2612.32658",
+      "label": "Audit quantum-learning evidence",
       "reason": {
-        "en": "HierGeo contributes both geographically grounded image-text data and a benchmark, and evaluates location-first retrieval against ordinary whole-gallery similarity ranking.",
-        "zh": "HierGeo 同时提供地理定位图文数据和检索基准，并将先按地点筛选与全库相似度排序进行比较。"
-      }
-    },
-    {
-      "id": "arxiv-2612.19155",
-      "label": "Improve map models through agent review",
-      "reason": {
-        "en": "DIRA closes a loop between vector proposals, LLM-agent review and model retraining for road and building mapping.",
-        "zh": "DIRA 将矢量提议、LLM agent 审核与模型再训练连接成道路和建筑制图闭环。"
-      }
-    },
-    {
-      "id": "doi-10.3390-rs18234159",
-      "label": "Review when Earth models transfer",
-      "reason": {
-        "en": "This critical review distinguishes matched transfer evidence from developer-led or single-study claims and finds no universally superior EO foundation model.",
-        "zh": "这篇批判性综述区分了匹配迁移证据与开发者主导或单项研究结论，并指出不存在普遍占优的 EO foundation model。"
+        "en": "The review distinguishes matched quantum/classical comparisons from claims of quantum advantage and proposes a controlled cross-sensor benchmark.",
+        "zh": "该综述区分匹配条件下的 quantum/classical 比较与 quantum advantage 主张，并提出受控跨传感器基准。"
       }
     }
   ]

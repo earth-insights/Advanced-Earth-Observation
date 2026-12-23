@@ -35,3 +35,5 @@ For methods and datasets, see [pretraining](pretraining.md), [embeddings](embedd
 - Spatial Representation Learning Beyond Pixels: Unifying Raster Data and Vector Semantics for Human-Centric Geospatial Foundation Models. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2606.02374)]
 - Scalable and Trustworthy Earth Observation Foundation Models. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2607.07758)]
 - Earth Embeddings. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2608.03410)]
+
+- A Critical Review of Quantum Machine Learning for Remote Sensing: Where Quantum Components Fit and What the Evidence Shows. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2612.32658)]

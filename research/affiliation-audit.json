@@ -4936,12 +4936,19 @@
       "checkedAt": "2026-12-19",
       "reason": "Paper HTML contains title and authors but no explicit institution addresses.",
       "nextAction": "Check the corresponding public paper front matter or an author/publisher record; do not infer a current affiliation."
+    },
+    "arxiv-2612.34560": {
+      "status": "needs-frontmatter-review",
+      "url": "https://arxiv.org/html/2612.34560",
+      "checkedAt": "2026-12-23",
+      "reason": "Accessible paper HTML did not expose explicit author-affiliation elements.",
+      "nextAction": "Check exact paper front matter or publisher deposit; do not infer from author profiles."
     }
   },
-  "updatedAt": "2026-12-19",
-  "total": 959,
-  "verified": 956,
-  "pending": 3,
+  "updatedAt": "2026-12-23",
+  "total": 967,
+  "verified": 963,
+  "pending": 4,
   "notes": "Paper-time affiliations retained with publication-specific sources; missing author front matter remains pending, never inferred from current profiles.",
   "checkedAt": "2026-12-19T01:40:57+00:00",
   "publicSourceVerified": 939,

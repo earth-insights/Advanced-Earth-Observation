@@ -1,0 +1,18 @@
+{
+  "id": "arxiv-2612.32926",
+  "basis": "abstract",
+  "source": {
+    "name": "Original research brief based on arXiv abstract",
+    "url": "https://arxiv.org/abs/2612.32926"
+  },
+  "en": {
+    "question": "Do multimodal remote-sensing agents reliably find and execute expert procedures when those procedures are provided as reusable skills?",
+    "method": "GeoSkillBench pairs 1,385 questions across 13 ultra-high-resolution tasks with an expert skill directory containing relevant documents and distractors. GeoSkillAgent mines procedural corrections from failed trajectories and adopts updates only when validation improves without reducing held-out stability.",
+    "contribution": "The benchmark separates skill availability, skill reading, and successful execution. The reported small average gains from simply exposing skills motivate evaluating whether agents actually follow domain procedures; results are tied to the tested models and tasks."
+  },
+  "zh": {
+    "question": "当专家流程以可复用 skill 提供时，多模态遥感 agent 能否可靠地找到并执行这些流程？",
+    "method": "GeoSkillBench 将 13 项 ultra-high-resolution 任务中的 1,385 个问题与专家 skill 目录配对，其中包括相关文档和干扰项。GeoSkillAgent 从失败轨迹中提取流程修正，仅在验证效果提升且 held-out 稳定性不下降时采纳更新。",
+    "contribution": "该基准区分 skill 是否可用、模型是否读取以及是否成功执行。仅开放 skill 带来的平均增益较小，推动研究者评估 agent 是否真正遵循领域流程；结论范围限于所测模型和任务。"
+  }
+}

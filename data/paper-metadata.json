@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-19",
+  "updatedAt": "2026-12-23",
   "papers": {
     "arxiv-2408.03464": {
       "title": "Vision Foundation Models in Remote Sensing: A Survey",
@@ -33051,6 +33051,236 @@
       "verifiedAt": "2026-12-19",
       "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.27968",
       "alphaXivVerifiedAt": "2026-12-19",
+      "publicationType": "preprint"
+    },
+    "arxiv-2612.34560": {
+      "title": "FGSC-RSCIR: Fine-Grained Semantic Composition for Remote Sensing Composed Image Retrieval",
+      "arxiv": "2612.34560",
+      "arxivVersion": 1,
+      "year": 2026,
+      "venue": "arXiv",
+      "authors": [
+        "Shuhuai Wang",
+        "Zhi Cao",
+        "Songwei Pei",
+        "Bingfeng Liu",
+        "Yuanzhou Huang",
+        "Duo Chai",
+        "Qian Li",
+        "Shangguang Wang"
+      ],
+      "publicationDate": "2026-12",
+      "doi": "",
+      "abstract": "A framework for remote-sensing composed image retrieval that combines a reference image with a text modification. Its Visual Detail Aggregation Module preserves fine-grained visual cues, while a Text-Guided Composition Module combines the reference and edited visual information. The authors also introduce ARCIR, which evaluates object and attribute changes, and report results on ARCIR, PatternCIR, and xView2-CIR.",
+      "abstractSource": "Original research brief based on arXiv metadata (CC0)",
+      "metadataSource": "https://arxiv.org/abs/2612.34560",
+      "identityUrls": [
+        "https://arxiv.org/abs/2612.34560",
+        "https://www.alphaxiv.org/abs/2612.34560",
+        "https://github.com/achcyano/FGSC-RSCIR"
+      ],
+      "verifiedAt": "2026-12-23",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.34560",
+      "alphaXivVerifiedAt": "2026-12-23",
+      "publicationType": "preprint"
+    },
+    "arxiv-2612.32926": {
+      "title": "GeoSkill: Benchmarking and Evolving Domain Skills for Remote-Sensing Multimodal Agents",
+      "arxiv": "2612.32926",
+      "arxivVersion": 1,
+      "year": 2026,
+      "venue": "arXiv",
+      "authors": [
+        "Fengxiang Wang",
+        "Yueying Li",
+        "Mingshuo Chen",
+        "Qiuyang Yu",
+        "Haoxiang Xia",
+        "Boya Miao",
+        "Yajie Yang",
+        "Hao Chen",
+        "Haiyan Zhao",
+        "Wenjing Yang",
+        "Long Lan"
+      ],
+      "publicationDate": "2026-12",
+      "doi": "",
+      "abstract": "GeoSkillBench contains 1,385 questions across 13 ultra-high-resolution remote-sensing tasks, a directory of expert skill documents and distractors, and annotations of relevant procedures. The authors compare agents with no skills, autonomous skill access, and self-generated plans. They find that reading a skill does not guarantee correct execution, and average gains from skill access are small. GeoSkillAgent extracts corrections from failed trajectories and retains library updates only when they improve validation accuracy without harming held-out stability.",
+      "abstractSource": "Original research brief based on arXiv metadata (CC0)",
+      "metadataSource": "https://arxiv.org/abs/2612.32926",
+      "identityUrls": [
+        "https://arxiv.org/abs/2612.32926",
+        "https://www.alphaxiv.org/abs/2612.32926"
+      ],
+      "verifiedAt": "2026-12-23",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.32926",
+      "alphaXivVerifiedAt": "2026-12-23",
+      "publicationType": "preprint"
+    },
+    "arxiv-2612.33401": {
+      "title": "Eliciting Visual Reasoning in Vision-Language Agents for Building Damage Assessment",
+      "arxiv": "2612.33401",
+      "arxivVersion": 1,
+      "year": 2026,
+      "venue": "arXiv",
+      "authors": [
+        "Tan Shu",
+        "Yuanxin Ye",
+        "Yao Zheng"
+      ],
+      "publicationDate": "2026-12",
+      "doi": "",
+      "abstract": "EliA is a vision-language agent for building damage assessment in high-resolution disaster imagery. It combines a visual-language knowledge base with exemplars, progressive visual capture and staged evidence reasoning, and a counterfactual verification step using frozen DINOv3 representations. Without fine-tuning its VLM or visual tools, the paper reports improved building localization and damage classification on xBD and RescueNet relative to agent baselines.",
+      "abstractSource": "Original research brief based on arXiv metadata (CC0)",
+      "metadataSource": "https://arxiv.org/abs/2612.33401",
+      "identityUrls": [
+        "https://arxiv.org/abs/2612.33401",
+        "https://www.alphaxiv.org/abs/2612.33401"
+      ],
+      "verifiedAt": "2026-12-23",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.33401",
+      "alphaXivVerifiedAt": "2026-12-23",
+      "publicationType": "preprint"
+    },
+    "arxiv-2612.32332": {
+      "title": "What from Tokens, Where from Pixels: A Lightweight Image-Guided Segmentation Head for Geospatial Foundation Models",
+      "arxiv": "2612.32332",
+      "arxivVersion": 1,
+      "year": 2026,
+      "venue": "arXiv",
+      "authors": [
+        "Giuseppe Guarino",
+        "Cássio F. Dantas",
+        "Roberto Interdonato",
+        "Raffaele Gaetano",
+        "Matteo Ciotola",
+        "Dino Ienco"
+      ],
+      "publicationDate": "2026-12",
+      "doi": "",
+      "abstract": "IGLOO targets boundary loss when segmentation heads decode coarse geospatial foundation-model tokens and then interpolate logits. A thin convolutional branch extracts multiscale details from the input spectral bands, and a gated decoder fuses those features with encoder tokens down to pixel resolution. Across seven multispectral datasets and five foundation models, the authors report improved mean IoU and boundary IoU with 34 times fewer parameters than UPerNet.",
+      "abstractSource": "Original research brief based on arXiv metadata (CC0)",
+      "metadataSource": "https://arxiv.org/abs/2612.32332",
+      "identityUrls": [
+        "https://arxiv.org/abs/2612.32332",
+        "https://www.alphaxiv.org/abs/2612.32332",
+        "https://github.com/giu-guarino/IGLOO"
+      ],
+      "verifiedAt": "2026-12-23",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.32332",
+      "alphaXivVerifiedAt": "2026-12-23",
+      "publicationType": "preprint"
+    },
+    "arxiv-2612.29827": {
+      "title": "ODADi: Online Detection and Attribution of Forest Disturbances",
+      "arxiv": "2612.29827",
+      "arxivVersion": 1,
+      "year": 2026,
+      "venue": "arXiv",
+      "authors": [
+        "Yohann Perron",
+        "Damien Robert",
+        "Jonas Viehweger",
+        "Manuela Hirschmugl",
+        "Loic Landrieu",
+        "Jan Dirk Wegner"
+      ],
+      "publicationDate": "2026-12",
+      "doi": "",
+      "abstract": "ODADi introduces a benchmark for jointly detecting and attributing forest disturbances as satellite observations arrive. It assembles multi-year Sentinel-1 and Sentinel-2 time series for 3,777 European sites, with six disturbance classes and expert annotations. The work evaluates learned and nonparametric probes of geospatial foundation-model representations and presents a recurrent monitoring pipeline that issues attributed alerts. The authors report earlier and more accurate detection than near-real-time baselines while also identifying disturbance causes.",
+      "abstractSource": "Original research brief based on arXiv metadata (CC0)",
+      "metadataSource": "https://arxiv.org/abs/2612.29827",
+      "identityUrls": [
+        "https://arxiv.org/abs/2612.29827",
+        "https://www.alphaxiv.org/abs/2612.29827",
+        "https://embed2scale.github.io/odadi"
+      ],
+      "verifiedAt": "2026-12-23",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.29827",
+      "alphaXivVerifiedAt": "2026-12-23",
+      "publicationType": "preprint"
+    },
+    "arxiv-2612.31316": {
+      "title": "FireWatch: Dense Spatiotemporal Survival Prediction of Wildfires",
+      "arxiv": "2612.31316",
+      "arxivVersion": 1,
+      "year": 2026,
+      "venue": "arXiv",
+      "authors": [
+        "Niklas Christoph Koser",
+        "Patryk Bartkowiak",
+        "Helge Wrede",
+        "Enrico Ronchi",
+        "Wojtek Pałubicki",
+        "Sören Pirk"
+      ],
+      "publicationDate": "2026-12",
+      "doi": "",
+      "abstract": "FireWatch formulates wildfire forecasting as dense discrete-time survival prediction. A spatiotemporal Transformer and neural-operator head estimate each pixel’s probability of first active-fire detection by forecast day, using a wind-oriented kernel to model contributions from burning neighbors. On held-out years of FireMPC, the paper reports patch-level precision-recall AUC of 0.659 versus 0.575 for the baseline, expands evaluation with European observations, and tests adding GEFSv12 weather forecasts.",
+      "abstractSource": "Original research brief based on arXiv metadata (CC0)",
+      "metadataSource": "https://arxiv.org/abs/2612.31316",
+      "identityUrls": [
+        "https://arxiv.org/abs/2612.31316",
+        "https://www.alphaxiv.org/abs/2612.31316"
+      ],
+      "verifiedAt": "2026-12-23",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.31316",
+      "alphaXivVerifiedAt": "2026-12-23",
+      "publicationType": "preprint"
+    },
+    "arxiv-2612.32658": {
+      "title": "A Critical Review of Quantum Machine Learning for Remote Sensing: Where Quantum Components Fit and What the Evidence Shows",
+      "arxiv": "2612.32658",
+      "arxivVersion": 1,
+      "year": 2026,
+      "venue": "arXiv",
+      "authors": [
+        "Md Aminur Hossain",
+        "Rajeev Ranjan Dwivedi",
+        "Vinod K. Kurmi",
+        "Sanjay K. Singh",
+        "Biplab Banerjee"
+      ],
+      "publicationDate": "2026-12",
+      "doi": "",
+      "abstract": "This review categorizes 101 studies of quantum machine learning in remote sensing and examines matched comparisons between quantum components and classical replacements. Among 41 matched comparisons assessed in full text, 19 favor quantum or hybrid models, two favor classical models, 12 are comparable, and eight are mixed; the review finds no demonstrated quantum advantage under matched information and resource budgets. It also audits physical-device evaluations and proposes a radar-optical flood-mapping benchmark for controlled cross-sensor comparisons.",
+      "abstractSource": "Original research brief based on arXiv metadata (CC0)",
+      "metadataSource": "https://arxiv.org/abs/2612.32658",
+      "identityUrls": [
+        "https://arxiv.org/abs/2612.32658",
+        "https://www.alphaxiv.org/abs/2612.32658"
+      ],
+      "verifiedAt": "2026-12-23",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.32658",
+      "alphaXivVerifiedAt": "2026-12-23",
+      "publicationType": "preprint"
+    },
+    "arxiv-2612.32018": {
+      "title": "ORBIT-Mamba: Objective-Specific Temporal Representations and Training-Only Boundary Supervision for Remote Sensing Change Detection",
+      "arxiv": "2612.32018",
+      "arxivVersion": 1,
+      "year": 2026,
+      "venue": "arXiv",
+      "authors": [
+        "Dineth Perera",
+        "Thaariq Firdous",
+        "Oshadha Samarakoon",
+        "Roshan Godaliyadda",
+        "Vijitha Herath",
+        "Parakrama Ekanayake"
+      ],
+      "publicationDate": "2026-12",
+      "doi": "",
+      "abstract": "ORBIT-Mamba separates temporal representations for changed-region recognition and boundary localization while sharing a visual state-space encoder. Differential Region Boundary Modulation and an adaptive multiscale feature pyramid combine region and edge cues; an auxiliary boundary stream supervises training and is removed at inference. The study evaluates 49 region-boundary operator combinations and reports results across four change-detection benchmarks, including gains from propagating boundary gradients to the shared encoder.",
+      "abstractSource": "Original research brief based on arXiv metadata (CC0)",
+      "metadataSource": "https://arxiv.org/abs/2612.32018",
+      "identityUrls": [
+        "https://arxiv.org/abs/2612.32018",
+        "https://www.alphaxiv.org/abs/2612.32018"
+      ],
+      "verifiedAt": "2026-12-23",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.32018",
+      "alphaXivVerifiedAt": "2026-12-23",
       "publicationType": "preprint"
     }
   }

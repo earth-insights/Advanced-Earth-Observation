@@ -1,0 +1,18 @@
+{
+  "id": "arxiv-2612.32332",
+  "basis": "abstract",
+  "source": {
+    "name": "Original research brief based on arXiv abstract",
+    "url": "https://arxiv.org/abs/2612.32332"
+  },
+  "en": {
+    "question": "Can segmentation heads recover pixel-accurate boundaries from coarse geospatial foundation-model tokens without a large decoder?",
+    "method": "IGLOO adds a thin multiscale convolutional branch over the original spectral input and fuses those pixel details with encoder tokens through a gated decoder, predicting classes at input resolution rather than interpolating logits.",
+    "contribution": "Across seven multispectral datasets and five foundation models, the paper reports the best average mIoU and boundary IoU among compared heads, using 34 times fewer parameters than UPerNet. The evaluation is limited to the tested models and datasets."
+  },
+  "zh": {
+    "question": "能否在不使用大型 decoder 的情况下，从较粗的 geospatial foundation-model tokens 恢复像素级边界？",
+    "method": "IGLOO 在原始光谱输入上增加轻量多尺度卷积分支，再用 gated decoder 将像素细节与 encoder tokens 融合，直接在输入分辨率预测类别，而不是对 logits 插值。",
+    "contribution": "在七个多光谱数据集和五种 foundation model 上，论文报告称其平均 mIoU 和 boundary IoU 优于对比 head，参数量为 UPerNet 的约三十四分之一。评估范围限于所测试模型和数据集。"
+  }
+}

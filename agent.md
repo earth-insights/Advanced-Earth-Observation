@@ -60,6 +60,7 @@ See also [agent evaluation](#datasets--benchmarks).
 - DIRA: An Agentic Feedback Loop for Earth Mapping. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2612.19155) | [Project](https://www.microsoft.com/en-us/research/publication/dira-an-agentic-feedback-loop-for-earth-mapping/)]
 - EarthArena: Benchmarking Agents on Real-world, Long-Horizon Scientific Tasks in Earth Observation. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2612.22462)]
 
+- Eliciting Visual Reasoning in Vision-Language Agents for Building Damage Assessment. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2612.33401)]
 ## Learning and Self-Evolution
 
 - GeoX: Mastering Geospatial Reasoning Through Self-Play and Verifiable Rewards. NeurIPS'2026. [[Paper](https://www.alphaxiv.org/abs/2605.20006)]
@@ -72,6 +73,7 @@ See also [agent evaluation](#datasets--benchmarks).
 - RemoteEvolver: Expanding Earth Observation Capabilities through Agent Harness Evolution. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2611.27110) | [Code](https://github.com/XuShengXianggg/RemoteEvolver)]
 - SHARP: A Self-Improving Hyperspectral Agent for Restoration and Planning. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2612.07138) | [Code](https://github.com/ZhehuiWu/SHARP)]
 
+- GeoSkill: Benchmarking and Evolving Domain Skills for Remote-Sensing Multimodal Agents. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2612.32926)]
 ## Embodied Geospatial Navigation
 
 - Aerial Vision-and-Dialog Navigation. Findings of ACL'2023. [[Paper](https://www.alphaxiv.org/abs/2205.12219)]
@@ -111,3 +113,5 @@ See also [agent evaluation](#datasets--benchmarks).
 - GeoSeek: Are We Ready for Planetary-Scale Earth Observation?. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2612.03873) | [Code](https://github.com/insait-institute/GeoSeek-interface)]
 - DisasterSAGE: Evidence-to-Action Learning for Disaster Response from Remote Sensing. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2612.10599)]
 - EarthArena: Benchmarking Agents on Real-world, Long-Horizon Scientific Tasks in Earth Observation. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2612.22462)]
+
+- GeoSkill: Benchmarking and Evolving Domain Skills for Remote-Sensing Multimodal Agents. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2612.32926)]

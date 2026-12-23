@@ -1,18 +1,84 @@
 {
   "id": "arxiv-2612.19155",
-  "basis": "abstract",
+  "basis": "alphaxiv-overview",
   "source": {
-    "name": "arXiv abstract (CC0)",
-    "url": "https://arxiv.org/abs/2612.19155"
+    "name": "alphaXiv",
+    "arxiv": "2612.19155v2",
+    "languages": {
+      "en": {
+        "url": "https://www.alphaxiv.org/abs/2612.19155v2",
+        "checkedAt": "2026-12-23T00:59:49+00:00",
+        "sha256": "52fa4a179eb7e86c1738b27139e1057364b7b0a5824c5ce64cf6c0611a147663",
+        "originalSha256": "52fa4a179eb7e86c1738b27139e1057364b7b0a5824c5ce64cf6c0611a147663",
+        "kind": "alphaxiv",
+        "terminology": {},
+        "sourceHtmlSha256": "0c6658946b8ca6f711a9d4f02de17f6e78f3eb4513c0f6eb20d8d42700de0708",
+        "sourceNormalizations": {
+          "cloudflareTextTokensDecoded": 0,
+          "versionIdentity": {
+            "identifier": "2612.19155v2",
+            "canonicalUrl": "https://www.alphaxiv.org/abs/2612.19155",
+            "title": "DIRA: An Agentic Feedback Loop for Earth Mapping",
+            "authors": [
+              "Akram Zaytar",
+              "Nils Lehmann",
+              "Caleb Robinson",
+              "Rohan Sawahn",
+              "Gilles Q. Hacheme",
+              "Andres Hernandez",
+              "Josef Wagner",
+              "Girmaw A. Tadesse",
+              "Anthony Ortiz",
+              "Rahul Dodhia",
+              "Inbal Becker-Reshef",
+              "Juan M. Lavista Ferres"
+            ],
+            "identitySource": "citation-meta"
+          }
+        }
+      },
+      "zh": {
+        "url": "https://www.alphaxiv.org/zh/abs/2612.19155v2",
+        "checkedAt": "2026-12-23T00:59:50+00:00",
+        "sha256": "7325f08307c2d8adfbb721a9aa79271f4ecf6be5e0686eafd4f5ab130d06b6cb",
+        "originalSha256": "28e432a51569faf0ce76c2a78fa75d65f719eab114cec28edfa1dbdf95fd0089",
+        "kind": "alphaxiv",
+        "terminology": {
+          "智能体": "Agent"
+        },
+        "sourceHtmlSha256": "125c5ed344299af8eb7d99fbeb60a2dbf1d7f6d0ee6b77ec7125570cae596938",
+        "sourceNormalizations": {
+          "cloudflareTextTokensDecoded": 0,
+          "versionIdentity": {
+            "identifier": "2612.19155v2",
+            "canonicalUrl": "https://www.alphaxiv.org/zh/abs/2612.19155",
+            "title": "DIRA: An Agentic Feedback Loop for Earth Mapping",
+            "authors": [
+              "Akram Zaytar",
+              "Nils Lehmann",
+              "Caleb Robinson",
+              "Rohan Sawahn",
+              "Gilles Q. Hacheme",
+              "Andres Hernandez",
+              "Josef Wagner",
+              "Girmaw A. Tadesse",
+              "Anthony Ortiz",
+              "Rahul Dodhia",
+              "Inbal Becker-Reshef",
+              "Juan M. Lavista Ferres"
+            ],
+            "identitySource": "scholarly-article-jsonld"
+          }
+        }
+      }
+    }
   },
   "en": {
-    "question": "How can an Earth-mapping agent improve its own training data and model through a verifiable loop instead of relying on a fixed mapping pipeline?",
-    "method": "DIRA combines a large multimodal model and a vision foundation model in a closed-loop system. A perception model proposes geographic vectors, an LLM agent reviews and corrects them, and the accepted annotations are fed back into training; evaluation is designed around road extraction and building-footprint mapping.",
-    "contribution": "The report presents an agentic data-and-model feedback workflow for Earth mapping, aiming to reduce annotation errors and improve model performance iteratively. Its evidence is bounded by the mapped feature types, imagery, and evaluation settings studied in the report."
+    "summary": "Kenya's smallholder landscapes pack maize, other crops, trees and bare land into small, irregular plots, and a current national ground-truth map for the 2026 long-rains maize season does not exist. DIRA is an open-source system built for this kind of gap. AI agents inspect satellite imagery and label selected places. A mapping model spreads those labels across a larger area and helps choose which places the agents should inspect next. For Kenya, the authors trained a national map this way and compared it with county planted-area reports and an older map. The new map's county correlation is higher, but the uncertainty interval for the difference includes no improvement. [p13]",
+    "html": "<p>Kenya&#x27;s smallholder landscapes pack maize, other crops, trees and bare land into small, irregular plots, and a current national ground-truth map for the 2026 long-rains maize season does not exist. DIRA is an open-source system built for this kind of gap. AI agents inspect satellite imagery and label selected places. A mapping model spreads those labels across a larger area and helps choose which places the agents should inspect next. For Kenya, the authors trained a national map this way and compared it with county planted-area reports and an older map. The new map&#x27;s county correlation is higher, but the uncertainty interval for the difference includes no improvement. <sup>[p13]</sup></p>\n<figure><img alt=\"Kenya maize map and county comparison with reports\" height=\"277\" src=\"https://paper-assets.alphaxiv.org/paper-figures/01a28297-4de0-76ab-bde5-c15d4b581276/01a293b5-9c0f-7e36-8158-bfa395804ef7.png\" title=\"Kenya maize map and county comparison with reports\" width=\"509\" loading=\"lazy\" decoding=\"async\"><figcaption>Panel (a) maps Kenya in 500 m cells colored by crop share (maize orange, other crop green, not-crop white). Panel (b) plots mapped maize area against reported 2026 long-rains maize area for 16 full counties on log axes: DIRA 2026 (filled orange, r = 0.89) and WorldCereal 2021 (hollow, r = 0.73), with gray lines joining the two estimates per county. Correlations are log-scale Pearson correlations.</figcaption></figure>\n<p>The practical target is a bottleneck: useful maps need reliable labels, but collecting and checking them takes time, expertise and money, and data are sparse in many regions. DIRA changes who does the inspection and how it guides the next round. It does not remove the need to assess map quality. <sup>[p1]</sup></p>\n<h2><span><span>How the loop works</span></span></h2>\n<p>A vision-language model (VLM) is a model that can interpret images and produce language. In DIRA, independent VLM agents receive a shared task brief and selected locations. With a READ tool they can pan, zoom and inspect different dates, bands and computed indices. With a DRAW tool they save georeferenced point or polygon labels along with a confidence and a short reason. An Encoder supplies image features, a Trainer learns a map from those features and the accumulated labels, and Samplers use the map to pick the next batch of locations. In the regional ablations the labeling agents never see the predicted map, which helps keep their labels independent of the map&#x27;s errors. <sup>[p3]</sup> <sup>[p4]</sup></p>\n<p>The multi-date inspection matters for crops. As an illustration, an agent that views several dates can see when a field greens up, which a single image would hide. <sup>[p3]</sup></p>\n<figure><img alt=\"Schematic of the DIRA feedback loop\" height=\"360\" src=\"https://paper-assets.alphaxiv.org/paper-figures/01a28297-4de0-76ab-bde5-c15d4b581276/01a293b5-998a-7634-a24c-11a3f8949c4a.png\" title=\"Schematic of the DIRA feedback loop\" width=\"528\" loading=\"lazy\" decoding=\"async\"><figcaption>Panel (a) shows the loop: labelers read imagery and use DRAW to send annotations to a Trainer, which produces a class map and an uncertainty map; Samplers (judge, diversity, uncertainty) send new tasks back around, while labelers never see the map. Panel (b) shows a single agent reading a view, zooming, checking an NDVI view and drawing a water label with a confidence and reason, or abstaining.</figcaption></figure>\n<h2><span><span>What the ablation tests</span></span></h2>\n<p>A skeptic&#x27;s question is whether the feedback mechanism helps, or whether the system is simply spending more effort. The authors address it with a staged ablation across six crop regions and one building region. Components are added one at a time and compared at a matched budget of 100 saved point or polygon annotations. The baseline is a fixed prompt with one view and one point label. READ lets agents inspect more imagery, DRAW lets them outline polygons that label many units at once, and &quot;Last year&quot; exposes prior-year reference labels in the crop regions. Together these tools raise the mean held-out score across the seven regions from 0.45 to 0.66. <sup>[p10]</sup></p>\n<p>Adding uncertainty sampling, which sends agents to places where the map is least certain, raises the mean by a further 4.7 points at the same budget. After nine iterations its gain over the tool bundle shrinks to 1.7 points. Diversity sampling&#x27;s gain falls to 0.1 points after nine iterations, the Judge component gives no overall gain, and shared Notes do not improve results. The final configuration is therefore the tool bundle plus uncertainty sampling. <sup>[p10]</sup></p>\n<figure><img alt=\"Staged ablation flow across seven regions\" height=\"249\" src=\"https://paper-assets.alphaxiv.org/paper-figures/01a28297-4de0-76ab-bde5-c15d4b581276/01a293b5-9aae-7aae-9fba-33a22ba8aaaa.png\" title=\"Staged ablation flow across seven regions\" width=\"530\" loading=\"lazy\" decoding=\"async\"><figcaption>Mean held-out score at 100 labels rises from 0.45 (fixed prompt) to 0.66 with the three tools and 0.70 with uncertainty sampling, which is the final configuration. Branch labels give point changes at 100 labels and after nine iterations, for example uncertainty +4.7/+1.7, diversity +2.7/+0.1, Judge −0.1/−1.2 and Notes −2.0/−1.7. Each candidate is tested on the preceding configuration, not as an independent baseline.</figcaption></figure>\n<p>These scores are the mean across the seven regions of held-out macro-F1 for the six crop regions and pixel IoU for the building region, with about 30% of each mapped area held out. They are map quality scores, not standalone annotation accuracy. <sup>[p7]</sup></p>\n<h2><span><span>What the evidence permits</span></span></h2>\n<p>The comparison that bounds the claim is against an &quot;Oracle&quot;: the same XGBoost model and features, trained on reference labels at exactly the locations DIRA sampled. After nine iterations the final DIRA maps average 0.73 versus 0.81 for the Oracle. The gap isolates the remaining cost of noisy agent labels. In four of the seven regions DIRA lags reference-trained models by 9 to 21 points, and the errors concentrate in fine-grained classes that are hard to tell apart from a single season of imagery, such as temporary versus permanent grassland. <sup>[p12]</sup> <sup>[p16]</sup></p>\n<p>Cost and time are not shown to improve. The study has no controlled human annotation campaign, so no claim of beating human labeling can be made. In the seven-region ablation, the final setup averaged $33 per map and 27 to 43 minutes, versus $11 and 10 minutes for the simple fixed-prompt setup. <sup>[p12]</sup> <sup>[p16]</sup></p>\n<p>A separate citywide experiment in Lower Hutt shows where the savings lie. The model was trained from agent outlines covering 2.9% of the imaged area, at an average cost of $221 ± $17. Having agents outline all 7,105 valid tiles at the same per-tile price would cost an estimated $7,492. That is an estimated annotation-cost comparison, not a comparison of elapsed time or total computation. &lt;PaperCite page={13} first=&quot;Under our plateau stopping criterion, all&quot; last=&quot;agent&#x27;s own DRAW outlines on their training tiles (0.837 IoU and 0.911 F1).&quot; /&gt; &lt;PaperCite page={13} first=&quot;At API list prices, a campaign&quot; last=&quot;roughly $7,492.&quot; /&gt;</p>\n<h2><span><span>A map, not ground truth</span></span></h2>\n<p>Back in Kenya, the national map was compared with 16 full-county reports. Because Kenya lacks a national ground-truth map, county reports serve only as a proxy. Across these counties, DIRA&#x27;s log-scale correlation with the reports is 0.89, versus 0.73 for the older WorldCereal 2021 map. That is a correlation 0.16 higher, but the interval for the difference runs from −0.04 to +0.41, so it does not establish that DIRA is better. The authors also note county-level over- and underestimation, and the mapped crop area is not a statistically adjusted area estimate from a probability sample. <sup>[p15]</sup> <sup>[p15]</sup> <sup>[p16]</sup></p>\n<p>DIRA offers a working loop for turning sparse agent inspections into broader maps and for deciding where to inspect next. It extends a conceptual framework the same group proposed earlier, which listed GIS-agent capabilities but left implementation and validation for later, and it replaces the human who picks points and labels them in earlier interactive systems with VLM agents. <sup>[p3]</sup> A current regional map no longer requires curated training labels, but agent labels still leave errors, and the reliability of any such map still needs independent validation. The code is available in the <a href=\"https://github.com/microsoft/DIRA\" target=\"_blank\" rel=\"noopener noreferrer\">DIRA GitHub repository</a>.</p>"
   },
   "zh": {
-    "question": "如何让 Earth-mapping agent 通过可验证的闭环持续改进训练数据和模型，而不是依赖固定制图流程？",
-    "method": "DIRA 将 large multimodal model 与 vision foundation model 组合成闭环系统：感知模型提出地理矢量，LLM agent 审查并修正，再将通过审核的标注反馈用于训练。报告围绕道路提取和建筑 footprint 制图设计评估。",
-    "contribution": "该报告提出一种用于地球制图的数据与模型 agentic feedback 流程，目标是迭代减少标注错误并提升模型效果。其证据范围受报告中考察的地物类型、影像和评估设置限制。"
+    "summary": "肯尼亚的小农耕作景观中，玉米、其他作物、树木和裸地交错分布在狭小且形状不规则的地块里；目前并不存在覆盖全国、针对 2026 年长雨季玉米的地面实测真值地图。DIRA 是为弥补这类数据空缺而构建的开源系统。AI Agent检查卫星影像，并为选定地点添加标签。制图模型将这些标签推广到更大区域，并帮助选择Agent接下来应检查哪些地点。对于肯尼亚，作者以这种方式训练了一幅全国地图，并将其与县级种植面积报告和一幅较旧的地图进行比较。新地图与县级报告的相关性更高，但差值的不确定性区间包含无改善的可能。[p13]",
+    "html": "<p>肯尼亚的小农耕作景观中，玉米、其他作物、树木和裸地交错分布在狭小且形状不规则的地块里；目前并不存在覆盖全国、针对 2026 年长雨季玉米的地面实测真值地图。DIRA 是为弥补这类数据空缺而构建的开源系统。AI Agent检查卫星影像，并为选定地点添加标签。制图模型将这些标签推广到更大区域，并帮助选择Agent接下来应检查哪些地点。对于肯尼亚，作者以这种方式训练了一幅全国地图，并将其与县级种植面积报告和一幅较旧的地图进行比较。新地图与县级报告的相关性更高，但差值的不确定性区间包含无改善的可能。<sup>[p13]</sup></p>\n<figure><img alt=\"肯尼亚玉米地图及与县级报告的比较\" height=\"277\" src=\"https://paper-assets.alphaxiv.org/paper-figures/01a28297-4de0-76ab-bde5-c15d4b581276/01a293b5-9c0f-7e36-8158-bfa395804ef7.png\" title=\"肯尼亚玉米地图及与县级报告的比较\" width=\"509\" loading=\"lazy\" decoding=\"async\"><figcaption>面板 (a) 以 500 米网格绘制肯尼亚地图，并按作物占比着色（玉米为橙色、其他作物为绿色、非作物区域为白色）。面板 (b) 在对数坐标轴上绘出 16 个完整县的地图估算玉米面积与报告的 2026 年长雨季玉米面积：DIRA 2026（实心橙色，r = 0.89）和 WorldCereal 2021（空心，r = 0.73）；灰线连接每个县的两项估算值。相关性为对数尺度的 Pearson 相关系数。</figcaption></figure>\n<p>实际要解决的是一个瓶颈：有用的地图需要可靠标签，但收集和核验标签耗时、需要专业知识且成本高昂，许多地区的数据也很稀少。DIRA 改变了由谁来检查影像，以及检查结果如何引导下一轮工作。它并未免除评估地图质量的必要性。<sup>[p1]</sup></p>\n<h2><span><span>闭环如何运作</span></span></h2>\n<p>视觉语言模型（VLM）是一种能够理解图像并生成语言的模型。在 DIRA 中，独立的 VLM Agent会收到共同的任务说明和选定地点。借助 READ 工具，它们可以平移、缩放，并检查不同日期、波段和计算得到的指数。借助 DRAW 工具，它们可以保存带地理坐标的点或多边形标签，以及置信度和简短理由。Encoder 提供图像特征，Trainer 根据这些特征和累积的标签学习地图，而 Samplers 则利用地图挑选下一批地点。在区域消融实验中，标注Agent从未查看预测地图，这有助于确保它们的标签不受地图误差影响。<sup>[p3]</sup> <sup>[p4]</sup></p>\n<p>对于农作物，多日期检查很重要。举例来说，查看多个日期的Agent能够看到田地何时返青，而单幅图像会掩盖这一信息。<sup>[p3]</sup></p>\n<figure><img alt=\"DIRA 反馈闭环示意图\" height=\"360\" src=\"https://paper-assets.alphaxiv.org/paper-figures/01a28297-4de0-76ab-bde5-c15d4b581276/01a293b5-998a-7634-a24c-11a3f8949c4a.png\" title=\"DIRA 反馈闭环示意图\" width=\"528\" loading=\"lazy\" decoding=\"async\"><figcaption>面板 (a) 展示闭环：标注器读取影像，并使用 DRAW 将标注发送给 Trainer；Trainer 生成类别地图和不确定性地图；Samplers（judge、diversity、uncertainty）将新任务送回闭环，而标注器不会看到地图。面板 (b) 展示单个Agent读取视图、放大、查看 NDVI 视图，并绘制带置信度和理由的水体标签，或选择弃答。</figcaption></figure>\n<h2><span><span>消融实验测试了什么</span></span></h2>\n<p>怀疑者可能会问：反馈机制是否真的有帮助，还是系统只是在投入更多精力？作者在六个农作物区域和一个建筑物区域开展了分阶段消融实验来回答这个问题。各组件逐一加入，并在保存 100 个点或多边形标注这一预算相同的条件下进行比较。基线是使用固定提示、单个视图和一个点标签。READ 让Agent检查更多影像；DRAW 让它们绘制能一次标注多个单元的多边形；“去年”则在农作物区域中提供往年参考标签。这些工具合用后，七个区域的留出平均分从 0.45 提高到 0.66。<sup>[p10]</sup></p>\n<p>加入不确定性采样后，Agent会被派往地图最不确定的地点；在相同预算下，平均分进一步提高 4.7 个百分点。经过九轮迭代，其相对于工具组合的增益缩小到 1.7 个百分点。经过九轮迭代，多样性采样的增益降至 0.1 个百分点；Judge 组件没有带来整体增益，共享 Notes 也未改善结果。因此，最终配置为工具组合加不确定性采样。<sup>[p10]</sup></p>\n<figure><img alt=\"七个区域的分阶段消融流程\" height=\"249\" src=\"https://paper-assets.alphaxiv.org/paper-figures/01a28297-4de0-76ab-bde5-c15d4b581276/01a293b5-9aae-7aae-9fba-33a22ba8aaaa.png\" title=\"七个区域的分阶段消融流程\" width=\"530\" loading=\"lazy\" decoding=\"async\"><figcaption>在 100 个标签时，留出平均分从 0.45（固定提示）提高到使用三种工具时的 0.66，再提高到加入不确定性采样后的 0.70；后者是最终配置。分支标签给出在 100 个标签时及九轮迭代后的分数变化，例如不确定性采样 +4.7/+1.7、多样性采样 +2.7/+0.1、Judge −0.1/−1.2、Notes −2.0/−1.7。每个候选组件都在前一个配置上进行测试，而不是作为独立基线测试。</figcaption></figure>\n<p>这些分数是七个区域留出集上的平均值：六个农作物区域使用宏平均 F1，建筑物区域使用像素 IoU；每个制图区域约有 30% 留作测试。它们衡量的是地图质量，而不是独立的标注准确率。<sup>[p7]</sup></p>\n<h2><span><span>证据能够支持什么结论</span></span></h2>\n<p>限定该主张的比较对象是“Oracle”：使用相同的 XGBoost 模型和特征，并在 DIRA 采样的完全相同地点上用参考标签训练。经过九轮迭代后，最终 DIRA 地图的平均分为 0.73，而 Oracle 为 0.81。这一差距反映了Agent标签存在噪声所造成的剩余代价。在七个区域中的四个区域，DIRA 比参考标签训练的模型低 9 至 21 个百分点，误差集中在仅凭一个季节的影像难以区分的细粒度类别上，例如临时草地与永久草地。<sup>[p12]</sup> <sup>[p16]</sup></p>\n<p>研究没有显示成本和时间有所改善。由于没有开展受控的人类标注活动，因此不能声称其优于人工标注。在七区域消融实验中，最终方案平均花费 $33 per map and 27 to 43 minutes, versus $11，而简单的固定提示方案为 10 分钟。<sup>[p12]</sup> <sup>[p16]</sup></p>\n<p>下哈特市另一个独立的全市实验展示了节省所在。模型使用Agent绘制的轮廓进行训练，这些轮廓覆盖了成像区域的 2.9%，平均成本为 $221 ± $17。若按相同的单图块价格让Agent为全部 7,105 个有效图块绘制轮廓，估算成本将为 $7,492. That is an estimated annotation-cost comparison, not a comparison of elapsed time or total computation. &lt;PaperCite page={13} first=&quot;Under our plateau stopping criterion, all&quot; last=&quot;agent&#x27;s own DRAW outlines on their training tiles (0.837 IoU and 0.911 F1).&quot; /&gt; &lt;PaperCite page={13} first=&quot;At API list prices, a campaign&quot; last=&quot;roughly $7,492.&quot; /&gt;</p>\n<h2><span><span>地图，而非地面真值</span></span></h2>\n<p>回到肯尼亚，全国地图与 16 个完整县的报告进行了比较。由于肯尼亚缺乏全国地面真值地图，县级报告只能作为代理指标。在这些县中，DIRA 与报告的对数尺度相关系数为 0.89，而较旧的 WorldCereal 2021 地图为 0.73。这一相关系数高出 0.16，但差值区间从 −0.04 到 +0.41，因此不足以证明 DIRA 更好。作者还指出，县级层面存在高估和低估，而且地图上的作物面积并非基于概率抽样、经过统计调整的面积估算。<sup>[p15]</sup> <sup>[p15]</sup> <sup>[p16]</sup></p>\n<p>DIRA 提供了一个可运行的闭环，能将稀疏的Agent检查结果转化为覆盖范围更广的地图，并决定下一步检查地点。它扩展了同一研究团队先前提出的概念框架；该框架列出了 GIS Agent的能力，但将实现和验证留待后续开展；DIRA 还以 VLM Agent取代了早期交互式系统中负责挑选点位和标注的人类。<sup>[p3]</sup>如今，即使没有经过整理的训练标签，也能绘制当前区域地图；但Agent标签仍会留下误差，任何此类地图的可靠性仍需独立验证。代码见 <a href=\"https://github.com/microsoft/DIRA\" target=\"_blank\" rel=\"noopener noreferrer\">DIRA GitHub 代码库</a>。</p>"
   }
 }

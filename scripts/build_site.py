@@ -104,7 +104,7 @@ def paper_page(p, topics):
 <section class="detail-section"><h2>Cite this paper</h2><pre id="citation-text" class="citation-text">{esc(bibtex(p))}</pre><div class="detail-bottom"><button type="button" data-copy="{esc(p["id"])}" data-i18n="copyCitation">Copy BibTeX</button><button type="button" data-save="{esc(p["id"])}" data-i18n="save">Save to reading list</button></div></section></article>'''
     page = shell(p["title"], summary(p["guide"]), content, "../../", BASE_URL + "papers/" + p["id"] + "/")
     structured = {"@context": "https://schema.org", "@type": "ScholarlyArticle", "headline": p["title"], "url": BASE_URL + "papers/" + p["id"] + "/",
-                  "author": [{"@type": "Person", "name": a} for a in p["authors"]], "datePublished": str(p["published"] or p["year"])[:10], "abstract": p["abstract"]}
+                  "author": [{"@type": "Person", "name": a} for a in p["authors"]], "datePublished": str(p.get("published") or p["year"])[:10], "abstract": p["abstract"]}
     return page.replace("</head>", '<script type="application/ld+json">' + json.dumps(structured, ensure_ascii=False).replace("<", "\\u003c") + "</script></head>")
 
 

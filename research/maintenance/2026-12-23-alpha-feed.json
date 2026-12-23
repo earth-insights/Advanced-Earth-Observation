@@ -1,0 +1,146 @@
+{
+  "checkedAt": "2026-12-23",
+  "scope": "Resumed pending overview checks and reviewed latest arXiv EO/geo-AI candidates posted 2026-12-18 through 2026-12-21. alphaXiv and Scholar feed GUI checks were blocked by the minimized browser; arXiv candidates were independently checked by exact title and canonical alphaXiv paper page.",
+  "sources": [
+    {
+      "name": "arXiv API, recent EO/geo-AI keyword search",
+      "url": "https://export.arxiv.org/api/query",
+      "status": "Reviewed recent candidates; a subsequent request returned HTTP 429, and no further API requests were made after the rate response."
+    },
+    {
+      "name": "alphaXiv candidate paper pages",
+      "url": "https://www.alphaxiv.org/abs/",
+      "status": "Exact title and canonical identifier verified for included candidates; ORBIT-Mamba complete EN/ZH overview found, others had no confirmed overview."
+    },
+    {
+      "name": "alphaXiv Earth Observation feed",
+      "url": "https://www.alphaxiv.org/?feed=earth-observation-research-zbz8mw",
+      "status": "Visible page check remains incomplete; feed URL returned a client shell without server-rendered paper cards, and native browser surfaces were minimized/unavailable."
+    },
+    {
+      "name": "Google Scholar GUI",
+      "url": "https://scholar.google.com/",
+      "status": "Visible GUI check remains incomplete; available Chrome and Firefox windows were minimized."
+    }
+  ],
+  "reviewedCandidates": [
+    {
+      "arxiv": "2612.34560",
+      "title": "FGSC-RSCIR: Fine-Grained Semantic Composition for Remote Sensing Composed Image Retrieval",
+      "decision": "included",
+      "reason": "retrieval.md"
+    },
+    {
+      "arxiv": "2612.32926",
+      "title": "GeoSkill: Benchmarking and Evolving Domain Skills for Remote-Sensing Multimodal Agents",
+      "decision": "included",
+      "reason": "agent.md"
+    },
+    {
+      "arxiv": "2612.33401",
+      "title": "Eliciting Visual Reasoning in Vision-Language Agents for Building Damage Assessment",
+      "decision": "included",
+      "reason": "agent.md"
+    },
+    {
+      "arxiv": "2612.32332",
+      "title": "What from Tokens, Where from Pixels: A Lightweight Image-Guided Segmentation Head for Geospatial Foundation Models",
+      "decision": "included",
+      "reason": "segmentation.md"
+    },
+    {
+      "arxiv": "2612.29827",
+      "title": "ODADi: Online Detection and Attribution of Forest Disturbances",
+      "decision": "included",
+      "reason": "agriculture.md"
+    },
+    {
+      "arxiv": "2612.31316",
+      "title": "FireWatch: Dense Spatiotemporal Survival Prediction of Wildfires",
+      "decision": "included",
+      "reason": "earth_systems.md"
+    },
+    {
+      "arxiv": "2612.32658",
+      "title": "A Critical Review of Quantum Machine Learning for Remote Sensing: Where Quantum Components Fit and What the Evidence Shows",
+      "decision": "included",
+      "reason": "surveys.md"
+    },
+    {
+      "arxiv": "2612.32018",
+      "title": "ORBIT-Mamba: Objective-Specific Temporal Representations and Training-Only Boundary Supervision for Remote Sensing Change Detection",
+      "decision": "included",
+      "reason": "change_detection.md"
+    }
+  ],
+  "excludedCandidates": [
+    {
+      "arxiv": "2612.35014",
+      "title": "aviary: A Modular Framework for ML Inference on Geospatial Data",
+      "decision": "excluded",
+      "reason": "General-purpose geospatial inference framework without a distinctive research method or evaluation result for this collection."
+    },
+    {
+      "arxiv": "2612.33449",
+      "title": "Remember Before You Sharpen: Memory-Routed Test-Time Prompt Tuning for Calibrated VLMs",
+      "decision": "excluded",
+      "reason": "General VLM adaptation paper with remote-sensing datasets among broader evaluations, but no EO-specific method or benchmark contribution."
+    }
+  ],
+  "addedPaperIds": [
+    "arxiv-2612.34560",
+    "arxiv-2612.32926",
+    "arxiv-2612.33401",
+    "arxiv-2612.32332",
+    "arxiv-2612.29827",
+    "arxiv-2612.31316",
+    "arxiv-2612.32658",
+    "arxiv-2612.32018"
+  ],
+  "addedCount": 8,
+  "overviewStatus": {
+    "newlyImportedBilingual": [
+      "arxiv-2612.19155",
+      "arxiv-2612.27330",
+      "arxiv-2612.27968",
+      "arxiv-2612.29418",
+      "arxiv-2612.32018"
+    ],
+    "alreadyAvailable": [
+      "arxiv-2612.32018"
+    ],
+    "missingOnAlphaXivPendingVisibleGeneration": [
+      "arxiv-2612.34560",
+      "arxiv-2612.32926",
+      "arxiv-2612.33401",
+      "arxiv-2612.32332",
+      "arxiv-2612.29827",
+      "arxiv-2612.31316",
+      "arxiv-2612.32658",
+      "arxiv-2612.28734",
+      "arxiv-2612.19165"
+    ]
+  },
+  "affiliations": {
+    "verifiedCount": 963,
+    "pendingCount": 4,
+    "note": "Institution names from explicit arXiv HTML author-affiliation elements; FGSC-RSCIR and previously unverified RingMo-Embedding remain without explicit source-backed organizations.",
+    "pending": [
+      "arxiv-2612.12318",
+      "arxiv-2606.18115",
+      "arxiv-2612.25836",
+      "arxiv-2612.34560"
+    ]
+  },
+  "downloads": {
+    "pdfsDownloaded": false,
+    "temporaryOverviewCacheRemoved": true
+  },
+  "pending": [
+    "Open AlphaXiv visibly and continue latest-first feed from the 2026-12-11 overlap; Google Scholar search remains uncompleted while browser windows are minimized.",
+    "Use normal visible Generate overview control for the seven newly added papers with an exact AlphaXiv page but no overview, and for 2612.28734 and 2612.19165 already in the catalog; do not use HTTP to request generation.",
+    "Resolve paper-time affiliation for arxiv-2612.25836 only when exact-source front matter becomes available.",
+    "Continue top-venue and top-journal checks from the latest date range.",
+    "Four previous pending guides and the new ORBIT-Mamba guide were imported as complete English/Chinese alphaXiv overviews; no request was repeated."
+  ]
+}

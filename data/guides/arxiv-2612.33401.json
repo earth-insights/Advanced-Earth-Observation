@@ -1,0 +1,18 @@
+{
+  "id": "arxiv-2612.33401",
+  "basis": "abstract",
+  "source": {
+    "name": "Original research brief based on arXiv abstract",
+    "url": "https://arxiv.org/abs/2612.33401"
+  },
+  "en": {
+    "question": "How can VLM agents distinguish real building damage from apparent changes caused by season, lighting, or image misregistration in high-resolution disaster imagery?",
+    "method": "EliA combines damage-specific visual-language knowledge with exemplars, progressively captures image details, and uses staged evidence reasoning. A counterfactual verification step checks VLM confidence against prototype support from frozen DINOv3 representations.",
+    "contribution": "Without fine-tuning the VLM or visual tools, the authors report stronger localization and damage-classification F1 on xBD and RescueNet than agent baselines. These results concern the two tested datasets and the described system."
+  },
+  "zh": {
+    "question": "在高分辨率灾害影像中，VLM agent 如何区分真实建筑损毁与季节、光照或影像配准导致的表观变化？",
+    "method": "EliA 将损毁专用的视觉语言知识与图像 exemplar 结合，逐步采集影像细节并进行分阶段证据推理。反事实验证步骤利用 frozen DINOv3 表示得到的 prototype support 来复核 VLM 置信度。",
+    "contribution": "作者报告称，在不微调 VLM 或视觉工具的情况下，EliA 在 xBD 和 RescueNet 上的定位及损毁分类 F1 高于 agent 基线。结果仅适用于所测的两个数据集和论文描述的系统。"
+  }
+}

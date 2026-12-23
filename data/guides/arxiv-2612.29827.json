@@ -1,0 +1,18 @@
+{
+  "id": "arxiv-2612.29827",
+  "basis": "abstract",
+  "source": {
+    "name": "Original research brief based on arXiv abstract",
+    "url": "https://arxiv.org/abs/2612.29827"
+  },
+  "en": {
+    "question": "Can satellite time series support early online detection of forest disturbances while also identifying their causes?",
+    "method": "ODADi assembles expert-annotated Sentinel-1 and Sentinel-2 time series for 3,777 European sites across six disturbance classes. It evaluates learned and nonparametric probes of geospatial foundation-model representations and presents a recurrent pipeline that updates alerts as new observations arrive.",
+    "contribution": "The benchmark joins detection timing and disturbance attribution in a multi-year monitoring task. The authors report earlier and more accurate alerts than near-real-time baselines; the evaluation is geographically centered on the released European sites."
+  },
+  "zh": {
+    "question": "卫星时间序列能否支持森林扰动的在线早期检测，并同时识别扰动原因？",
+    "method": "ODADi 汇集欧洲 3,777 个地点的 Sentinel-1 和 Sentinel-2 专家标注时间序列，涵盖六类扰动。论文评估 geospatial foundation-model 表示上的 learned 与 nonparametric probes，并提出随新观测更新告警的循环监测流程。",
+    "contribution": "该基准将检测时效和扰动归因结合到多年监测任务中。作者报告称，其告警比 near-real-time 基线更早且更准确；评估地理范围主要限于所发布的欧洲站点。"
+  }
+}

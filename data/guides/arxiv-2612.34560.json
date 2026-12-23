@@ -1,0 +1,18 @@
+{
+  "id": "arxiv-2612.34560",
+  "basis": "abstract",
+  "source": {
+    "name": "Original research brief based on arXiv abstract",
+    "url": "https://arxiv.org/abs/2612.34560"
+  },
+  "en": {
+    "question": "How can composed retrieval preserve small objects and attributes when a user requests a semantic edit to a reference satellite image?",
+    "method": "FGSC-RSCIR aggregates global and local visual details for the reference and gallery images, then combines the reference with text-relevant edited visual information. ARCIR evaluates object and attribute changes specified in text.",
+    "contribution": "The authors report gains over previous methods on ARCIR, PatternCIR, and xView2-CIR. ARCIR adds a fine-grained evaluation setting; the evidence is limited to the reported benchmarks."
+  },
+  "zh": {
+    "question": "当用户要求对参考卫星图像进行语义修改时，组合检索如何保留小目标和属性等细节？",
+    "method": "FGSC-RSCIR 聚合参考图像与图库图像的全局和局部视觉细节，再将参考内容与文本相关的编辑视觉信息组合。ARCIR 用文本指定的目标和属性变化来评估检索。",
+    "contribution": "作者报告称，该方法在 ARCIR、PatternCIR 和 xView2-CIR 上优于此前方法。ARCIR 增加了细粒度评估设置；相关证据仍限于论文报告的基准。"
+  }
+}

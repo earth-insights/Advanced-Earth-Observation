@@ -1,0 +1,18 @@
+{
+  "id": "arxiv-2612.31316",
+  "basis": "abstract",
+  "source": {
+    "name": "Original research brief based on arXiv abstract",
+    "url": "https://arxiv.org/abs/2612.31316"
+  },
+  "en": {
+    "question": "How can a wildfire model estimate when active fire will first reach each location over multiple future days?",
+    "method": "FireWatch formulates forecasting as dense discrete-time survival prediction. A spatiotemporal Transformer and neural-operator head estimate pixel-level first-detection probabilities, while a wind-oriented kernel represents spread contributions from burning neighbors under forecast weather.",
+    "contribution": "On held-out FireMPC years, the paper reports patch-level PR-AUC of 0.659 versus 0.575 for its baseline and tests an expanded dataset with European observations and GEFSv12 inputs. The abstract does not establish transfer to all regions or fire regimes."
+  },
+  "zh": {
+    "question": "野火模型如何估计未来数日内活跃火点首次到达每个位置的时间？",
+    "method": "FireWatch 将预测表述为 dense discrete-time survival prediction。时空 Transformer 和 neural-operator head 估计像素级首次检测概率；wind-oriented kernel 则根据天气预报表示燃烧邻域对火势传播的影响。",
+    "contribution": "在留出的 FireMPC 年份上，论文报告 patch-level PR-AUC 为 0.659，基线为 0.575；同时测试了增加欧洲观测和 GEFSv12 输入的扩展数据集。摘要并未证明该方法可迁移到所有地区或火灾类型。"
+  }
+}
