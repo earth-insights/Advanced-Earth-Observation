@@ -1,0 +1,629 @@
+{
+  "checkedAt": "2026-12-26",
+  "range": {
+    "from": "2026-12-22",
+    "through": "2026-12-26"
+  },
+  "arxivSearch": {
+    "endpoint": "https://export.arxiv.org/api/query",
+    "queries": [
+      "\"remote sensing\"",
+      "geospatial",
+      "\"earth observation\"",
+      "\"satellite imagery\""
+    ],
+    "status": "success",
+    "uniqueCandidateCount": 28,
+    "reviewScope": "Recent submissions in remote sensing, geospatial, Earth observation, and satellite imagery; records retained with titles, authors, timestamps, categories, abstracts, and official links."
+  },
+  "visibleSourceChecks": {
+    "alphaXivFeed": {
+      "url": "https://www.alphaxiv.org/?feed=earth-observation-research-zbz8mw",
+      "status": "blocked-before-page-load",
+      "reason": "Computer-use runtime stopped the turn because it could not verify whether the browser URL was allowed; no feed cards were reviewed."
+    },
+    "googleScholar": {
+      "url": "https://scholar.google.com/",
+      "status": "not-completed",
+      "reason": "Same Computer Use URL verification stop; do not treat as searched."
+    },
+    "alphaXivGeneration": {
+      "status": "not-requested",
+      "reason": "Generation requires the normal visible paper-page control; no visible paper page was reached."
+    }
+  },
+  "priorPendingOverviewRecheck": {
+    "ids": [
+      "arxiv-2612.34560",
+      "arxiv-2612.32926",
+      "arxiv-2612.33401",
+      "arxiv-2612.32332",
+      "arxiv-2612.29827",
+      "arxiv-2612.31316",
+      "arxiv-2612.32658",
+      "arxiv-2612.28734",
+      "arxiv-2612.19165"
+    ],
+    "checkedAt": "2026-12-26",
+    "method": "repository importer read-only overview check; no generation requested",
+    "results": "0 complete bilingual overviews found; preserve the previous guides and keep all nine pending visible-page follow-up."
+  },
+  "candidatePapers": [
+    {
+      "arxiv": "2612.41252v1",
+      "title": "Mixture of Earths: A Layer-Selection Framework for Fusing Geospatial Foundation Models",
+      "submittedAt": "2026-12-24T16:54:40Z",
+      "updatedAt": "2026-12-24T16:54:40Z",
+      "url": "http://arxiv.org/abs/2612.41252v1",
+      "authors": [
+        "Georgios Athanasiou",
+        "Carmen Oliver Huidobro",
+        "Christian Lange",
+        "Choukouriyah Arinloye",
+        "Ioannis Papoutsis",
+        "Oscar J Pellicier",
+        "Gustau Camps Valls",
+        "Nikolaos Ioannis Bountos",
+        "Shruti Nath",
+        "Kai Hendrik Cohrs"
+      ],
+      "categories": [
+        "cs.CV"
+      ],
+      "abstract": "Geospatial foundation models (GFMs) capture different aspects of Earth observation data, yet fusing them is fragile: a poorly chosen strategy can perform worse than a single model. We treat every layer of every frozen GFM as one pool of candidate members and propose Mixture of Earths (MoEarths), a framework in which the downstream task decides which members to fuse and how many, by ranking members with the task's labels and choosing their number on validation. We compare its task-driven instances with fixed fusion and with selection by predefined rules or representation similarity, on Tessera, CopernicusFM and DINOv3-SAT, five GEO-Bench-2 tasks and a linear probe. The only family whose methods is not outperformed beyond seed noise by any single-model or concatenation baseline is the task-driven selection. Its best instance, a top-k router with learned gates, improves on it by up to 7.6 mIoU over the best single layer chosen on validation, matches or exceeds every single-model and concatenation baseline on all five tasks, and keeps only the dominant model when one suffices.",
+      "editorialStatus": "screening lead; determine EO/geo-AI relevance"
+    },
+    {
+      "arxiv": "2612.40961v1",
+      "title": "How Much of the Satellite-Poverty Temporal Gap Is Survey Noise? Measuring and Respecting the Label-Noise Ceiling",
+      "submittedAt": "2026-12-24T13:21:00Z",
+      "updatedAt": "2026-12-24T13:21:00Z",
+      "url": "http://arxiv.org/abs/2612.40961v1",
+      "authors": [
+        "Shammo Biswas",
+        "Md. Fahmid-Ul-Alam Juboraj",
+        "Md. Golam Rabiul Alam",
+        "Md. Ashraful Alam"
+      ],
+      "categories": [
+        "cs.CV",
+        "cs.CY",
+        "cs.LG"
+      ],
+      "abstract": "Satellite imagery can map local wealth where household surveys are sparse, but predicting wealth change, which program evaluation and monitoring require, is much harder. We show that much of this gap lies in the labels. Each \"ground truth\" averages the asset index of only about 20 surveyed households, so differencing two rounds compounds their sampling noise while the true signal is far weaker. We introduce SANE (Survey-Anchored Noise Estimation), which estimates the household variance behind this noise from public labels alone and fixes a deep regressor's label-noise variance at each cluster's survey sample size. The estimated variance yields a reliability bound on the $r^2$ any predictor can achieve and a decomposition attributing 30% of the level-to-change gap to sampling noise, and fused survey-satellite estimates have 12.2% lower MSE than the survey's own labels against later surveys at matched locations. Our foundation-model variant, SANE-F, reaches $r^2 = 0.74$ for wealth levels, yet cluster-level change prediction stays near zero across models: ResNet SANE reaches $r^2 = 0.004$ against a reliability bound of 0.678. Aggregated to time-stable districts, where labels are reliable, differenced predictions reach $r^2$ = 0.10-0.20. On SustainBench's five-country LSMS household panel, about half the change-label variance is still sampling noise, and differenced predictions of our DHS-trained models explain essentially none of it. Wealth change should therefore be reported only at scales the survey design supports: detecting a 0.2 SD change requires pooling about 140 clusters per round.",
+      "editorialStatus": "screening lead; determine EO/geo-AI relevance"
+    },
+    {
+      "arxiv": "2612.40959v1",
+      "title": "ComplexLU: An Evidence-Assisted Multi-Modal Dataset for Complex Land-Use Segmentation",
+      "submittedAt": "2026-12-24T13:17:36Z",
+      "updatedAt": "2026-12-24T13:17:36Z",
+      "url": "http://arxiv.org/abs/2612.40959v1",
+      "authors": [
+        "Guanjun Zhou",
+        "Jienan Lyu",
+        "Keyang Zhang",
+        "Yihao Gu",
+        "Junfei Gou",
+        "Yiwen Hu",
+        "Miao Yang",
+        "Jiyao Zhao",
+        "Weihuan Zheng",
+        "Runmin Dong"
+      ],
+      "categories": [
+        "cs.CV"
+      ],
+      "abstract": "Thematic mapping of complex land-use categories is essential for regional planning and sustainable development. However, complex functional regions exhibit diverse spatial configurations and are often characterized by multiple constituent elements, making their identification and delineation challenging using global visual features alone. We introduce ComplexLU, a high-resolution, evidence-assisted multimodal dataset covering 12 foreground functional land-use categories. Each in-domain positive sample is annotated with a region-level semantic mask, localized key-element annotations, and a reasoning description. Based on these annotations, we establish six evaluation protocols covering visual-only segmentation, multi-task segmentation, category-conditioned semantic segmentation, referring-style segmentation, reasoning segmentation, and evidence-assisted referring segmentation. Extensive experiments reveal three key findings. First, under the limited-annotation setting, LLM-based segmentation models generally outperform the evaluated conventional visual segmentation baselines. Second, for functional-region segmentation with explicitly defined target categories, generating explicit reasoning descriptions or intermediate element-mask predictions does not consistently improve final segmentation performance under the evaluated protocols. Third, explicitly supervising local key elements further enhances LLM-based segmentation. Based on this finding, we introduce an element-assisted LLM-based segmentation approach that jointly predicts local element masks and holistic functional-region masks without requiring explicit reasoning-text supervision. This approach improves both segmentation accuracy and cross-region generalization. ComplexLU provides a unified benchmark for developing more accurate and generalizable vision-language models for remote-sensing thematic mapping.",
+      "editorialStatus": "screening lead; determine EO/geo-AI relevance"
+    },
+    {
+      "arxiv": "2612.40624v1",
+      "title": "Identifying Tropical Cyclone Track Equations for the North Indian Ocean from Meteosat-7 Imagery and SINDy",
+      "submittedAt": "2026-12-24T09:02:16Z",
+      "updatedAt": "2026-12-24T09:02:16Z",
+      "url": "http://arxiv.org/abs/2612.40624v1",
+      "authors": [
+        "Naimish Mani B",
+        "Kappagantula Ram Narayan"
+      ],
+      "categories": [
+        "physics.ao-ph"
+      ],
+      "abstract": "Tropical cyclones in the North Indian Ocean (NIO) often make landfall on densely populated coasts, and so predicting their tracks accurately is of great importance. In this work, we study if a small equation can predict the track of a cyclone 24 h ahead, using only geostationary satellite imagery and best-track history. We compute the motion of clouds in Meteosat-7 infrared and water vapour images from 2007 to 2016 using dense optical flow, and average it over concentric rings around the last known position of the storm. Along with a satellite shear proxy, the latitude of the storm and its previous 3 h motion, these form the inputs to Sparse Identification of Nonlinear Dynamics (SINDy). We evaluate our models on 26 NIO cyclones using leave-one-cyclone-out cross-validation. When SINDy is fitted on 3 h steps, it has a mean 24 h track error of 144 km. Fitting the same sparse model on the 24 h error through a differentiable rollout brings this down to 120 km (95% CI: 108 to 134 km), the lowest among the 32 models we tested. A dense linear model trained with the same rollout has a similar error, while all the models fitted on 3 h steps have significantly larger errors. From this, we can infer that the improvement comes from the training objective, and not from the model class. We also find that centring the rings on the future best-track position lowers the error of the 3 h models by up to 21 km, which is a look-ahead bias. All our results are hindcasts, in which the satellite inputs at later rollout steps come from images observed along the best track. Hence, they overstate the skill that can be expected in real time.",
+      "editorialStatus": "screening lead; determine EO/geo-AI relevance"
+    },
+    {
+      "arxiv": "2612.40572v1",
+      "title": "An Onboard Earth-Observation Processing Chain on a Dual-DPU CubeSat Module",
+      "submittedAt": "2026-12-24T08:30:35Z",
+      "updatedAt": "2026-12-24T08:30:35Z",
+      "url": "http://arxiv.org/abs/2612.40572v1",
+      "authors": [
+        "Trong-An Bui",
+        "Wei-Ming Chen",
+        "Shu-Hung Chou",
+        "Fang-Hao Hsu",
+        "Tien-Yu Chang",
+        "Hsin-Piao Lin",
+        "Yang-Lang Chang",
+        "Shih-Hsuan Yang"
+      ],
+      "categories": [
+        "cs.AR",
+        "cs.CV",
+        "eess.IV"
+      ],
+      "abstract": "Neural networks for Earth observation are reported by benchmark accuracy and parameter count, and neither tells whether a model will run on the accelerator a CubeSat carries. This paper reports the deployment of a five-stage onboard processing chain on flight-representative hardware: the processing module of a 1U CubeSat remote-sensing instrument, a Zynq UltraScale+ XCZU4EV device with two physically separate INT8 deep-learning processor unit (DPU) cores. The chain is intended for the next CubeSat mission of the authors' institute, planned for launch in February 2028. Its stages are scene screening, detection and multi-object tracking, learned and reference-guided compression, rule-based downlink gating, and restoration of cloud-covered optical imagery guided by a synthetic-aperture-radar (SAR) image supplied to the module as an input. All results are measurements on the hardware. First, a two-part admission test for fixed-operator accelerators is established: a model is admitted only if it compiles to a single DPU subgraph counted on the device and its device output agrees with the quantizer's bit-level simulation. The second part follows from a fault found in this work, in which a graph that passes every upstream check executes incorrectly on the device; it is traced to an up-sampled tensor with two consumers and removed by a bit-exact workaround. Second, new measurements on the module are reported: two workloads on the two cores each retain at least 98.7% of their stand-alone throughput, and a complete tracking pipeline reaches a tracking accuracy (MOTA) of 74.07 at 1.74 frames/s with the DPU taking one fifth of each frame. Third, a deployment-maturity table and an operator-compatibility matrix record what is measured, compiled only, or cited. The second core provides separation and not speed, and the items still to be characterized before flight are listed.",
+      "editorialStatus": "screening lead; determine EO/geo-AI relevance"
+    },
+    {
+      "arxiv": "2612.40542v1",
+      "title": "Pix2Plan: A Set Prediction Approach for End-to-End Wireframe Parsing using Two-Level Polygon-Junction Matching",
+      "submittedAt": "2026-12-24T08:04:07Z",
+      "updatedAt": "2026-12-24T08:04:07Z",
+      "url": "http://arxiv.org/abs/2612.40542v1",
+      "authors": [
+        "Yeshwanth Kumar Adimoolam",
+        "Charalambos Poullis",
+        "Melinos Averkiou"
+      ],
+      "categories": [
+        "cs.CV"
+      ],
+      "abstract": "Extracting accurate wireframes of built environments from remotely sensed data is essential for several tasks, such as urban reconstruction, mapping, indoor floorplan extraction, and building roof extraction. Despite significant progress in the area, extracting accurate tight-layout wireframes from remotely sensed data remains an open problem. In this paper, we introduce Pix2Plan, a single-stage end-to-end set prediction transformer for wireframe parsing using two-level polygon queries and junction matching. Pix2Plan employs a DETR-style encoder-decoder transformer to predict a set of two-level polygon queries and a global set of junction vertices. The polygon vertex proposals are matched to the predicted junctions in the scene to obtain a wireframe as a planar graph. Thus, Pix2Plan can retrieve the building roof / indoor room polygons in the wireframe in a tight layout. Evaluation on several challenging planar graph datasets demonstrates that Pix2Plan achieves the best roof IoU and corner and angle F1 scores for building roof wireframe extraction, while remaining competitive with existing single-stage methods for indoor floorplan extraction. Source code is available at https://github.com/yeshwanth95/Pix2Plan.",
+      "editorialStatus": "screening lead; determine EO/geo-AI relevance"
+    },
+    {
+      "arxiv": "2612.40468v1",
+      "title": "Maps as Claims: OpenMapTrust for Verifying Open Vector Maps Against Earth Observation Evidence",
+      "submittedAt": "2026-12-24T07:19:20Z",
+      "updatedAt": "2026-12-24T07:19:20Z",
+      "url": "http://arxiv.org/abs/2612.40468v1",
+      "authors": [
+        "Yuzhe Sun",
+        "Zhe Dong",
+        "Haochen Jiang",
+        "Yuchen Ma",
+        "Tianzhu Liu",
+        "Yanfeng Gu"
+      ],
+      "categories": [
+        "cs.CV"
+      ],
+      "abstract": "Disaster response, urban planning, climate risk modeling, and geospatial AI rely on structured vector maps alongside Earth observation imagery. Because authoritative cadastres are costly and unevenly maintained, open vector maps exemplified by OpenStreetMap serve as primary spatial infrastructure for field operations and foundation-model training. Yet collaborative maps offer no object-level guarantees of completeness, alignment, or currency, and treating raw vectors as clean ground truth distorts both representation learning and downstream decisions. We introduce OpenMapTrust, a benchmark and framework that reformulates open-map quality assessment as object-level verification of geographic claims against co-registered overhead imagery, decoupling visible physical agreement from unobservable change timing. Across 19 regions in nine countries, OpenMapTrust pairs 49,786 human-audited OpenStreetMap claims in 2,576 scenes (buildings, omissions, road segments, and junctions) with national aerial and sub-decimeter drone orthophotos, recording verdicts, 30 physical failure causes, certainty, and review effort. Benchmarking 13 frozen foundation models across five paradigms via parameter-free spatial probing over each object and its 12-meter neighborhood reveals a clear cross-domain reversal: fine-stride aerial reconstruction and dense map supervision lead on matched national aerial imagery, open-world multi-scale self-distillation generalizes best across international aerial and drone surveys, and vision-language alignment maintains the most reliable cross-domain calibration. Guided by calibrated uncertainty, selective verification exceeds 91% in-domain and 84% zero-shot accuracy on decidable claims at half coverage while accelerating defect discovery nearly fivefold in-domain and threefold abroad. Project page and demo: https://hityzsun.github.io/OpenMapTrust/",
+      "editorialStatus": "screening lead; determine EO/geo-AI relevance"
+    },
+    {
+      "arxiv": "2612.40454v1",
+      "title": "InstructCD: A Unified Instruction-Following Frameworkfor Remote Sensing Change Detection",
+      "submittedAt": "2026-12-24T07:07:42Z",
+      "updatedAt": "2026-12-24T07:07:42Z",
+      "url": "http://arxiv.org/abs/2612.40454v1",
+      "authors": [
+        "Haoran Wang",
+        "Xu Yang",
+        "Jing Yao",
+        "Yang Zhang",
+        "Zhengchao Chen"
+      ],
+      "categories": [
+        "cs.AI"
+      ],
+      "abstract": "Remote-sensing change detection has diverged into four paradigms: binary, semantic, referring, and reasoning, each addressed by specialized models and increasingly driven by natural-language instructions. Existing unified models cover only part of this spectrum, merging binary and semantic detection or coupling detection with question answering, yet none handles all four paradigms in one model. We present InstructCD, an instruction-following framework that recasts every paradigm as one interface and extends referring change detection to simultaneous multi-category queries. A language query produces a set of <change> tokens, and each token decodes to a mask, so the number and meaning of the outputs follow the instruction. A multimodal large language model generates the queries, a Temporal Scale Adapter encodes pre-change, post-change, and difference evidence, and a Flexible Mask Decoder outputs a variable number of masks. To evaluate these tasks, we build directional semantic queries, the multi-category referring set SECOND-Ref, and InstructCD-29K, a four-level reasoning benchmark whose supervision is recomputed deterministically from ground truth. Under a protocol where every baseline uses the same or a larger image encoder, InstructCD achieves the best primary metric on all four paradigms, and one jointly trained model rivals per-task specialists. Per-target evaluation and shuffled queries confirm each mask matches its category.",
+      "editorialStatus": "screening lead; determine EO/geo-AI relevance"
+    },
+    {
+      "arxiv": "2612.40364v1",
+      "title": "REGISTRAR: Multimodal Remote Sensing Image Registration in the Agentic Era",
+      "submittedAt": "2026-12-24T05:41:25Z",
+      "updatedAt": "2026-12-24T05:41:25Z",
+      "url": "http://arxiv.org/abs/2612.40364v1",
+      "authors": [
+        "Pengyu Dai",
+        "Hongruixuan Chen",
+        "Jian Song",
+        "Clifford Broni-Bediako",
+        "Hao Zheng",
+        "Weihao Xuan",
+        "Yuzeng Chen",
+        "Junshi Xia",
+        "Naoto Yokoya"
+      ],
+      "categories": [
+        "cs.CV"
+      ],
+      "abstract": "Registering sub-meter optical and synthetic aperture radar (SAR) imagery remains a persistent challenge due to fundamental differences in sensor physics and viewing geometry, compounded by spatially varying misalignment from terrain relief. Conventional pipelines lock in tile sizes, feature matchers, and geometric models ahead of time, forcing outputs even when a scene violates those assumptions and leaving human analysts to diagnose failures through close visual inspection and manual revision. To automate this adaptive judgment, we introduce Registrar (REGIStration Through Reasoning, Acting, and Revising), a training-free framework that delegates image registration to large language model (LLM) agents capable of writing code, executing tools, and inspecting imagery. Equipped with interchangeable matchers, a dense displacement field tool, and a full-resolution visual memory, an agent registers each scene dynamically without a prescribed workflow. Evaluated across 15 full sub-meter scenes from BRIGHT and SpaceNet-9 (0.31-0.96 m resolution, up to 33,000 pixels along the longer edge), LLM agents from four vendors improve every scene over delivered georeferencing, reducing mean error at hidden tie points from 49.4 to 10.6-15.8 pixels at a cost of US$2-5 and 50-98 minutes per scene, with the top two agents outperforming tie-point interpolation. Whereas fixed pipelines assembled from the same tools each degrade at least one scene, the agents tailor matching strategies to each scene and visually verify candidate outputs--even rejecting displacement fields with low held-out match error upon detecting terrain distortion. Rather than replacing existing matchers, Registrar maximizes their utility and seamlessly accommodates stronger matchers and LLMs as they emerge. Serving as the baseline for the 2027 IEEE GRSS Data Fusion Contest, our framework ushers multimodal registration into the agentic era.",
+      "editorialStatus": "screening lead; determine EO/geo-AI relevance"
+    },
+    {
+      "arxiv": "2612.40122v1",
+      "title": "VegBench: Evaluating the Ecological Resolution of Geospatial Models with Expert Field Surveys",
+      "submittedAt": "2026-12-24T00:51:28Z",
+      "updatedAt": "2026-12-24T00:51:28Z",
+      "url": "http://arxiv.org/abs/2612.40122v1",
+      "authors": [
+        "Lauren E. Gillespie",
+        "Elena Sierra",
+        "Kevin Valencia",
+        "Sherrie Wang",
+        "Sara Beery"
+      ],
+      "categories": [
+        "cs.LG",
+        "cs.AI"
+      ],
+      "abstract": "Categorizing ecosystems is an important component of both ecological modeling and conservation decision-making. We introduce VegBench, the first geospatial benchmark to focus on how well models recover hierarchical categorization of ecosystems, from coarse groupings (i.e. forest vs. desert) down to fine-scale vegetation types useful for diverse ecological tasks like protecting threatened species and mitigating wildfire. VegBench standardizes decades of expert-collected vegetation classification and accuracy assessment field surveys across the state of California for the purposes of geospatial model benchmarking, spanning 43,227 surveys of 359 vegetation alliances. We utilize VegBench to compare modern geoFMs against remote sensing and environmental covariate baselines, and find that even the best current models can capture broad ecological structure but fall short as ecological resolution approaches the fine-grained distinctions required for conservation decision-making. VegBench offers the geospatial AI community a much needed testbed to assess whether and when models capture ecologically-meaningful variation. The benchmark and codebase are available at https://vegbench.csail.mit.edu",
+      "editorialStatus": "screening lead; determine EO/geo-AI relevance"
+    },
+    {
+      "arxiv": "2612.39907v1",
+      "title": "GeoTENET: When Plans Meet Evidence in Geospatial Agentic Reasoning",
+      "submittedAt": "2026-12-23T19:56:56Z",
+      "updatedAt": "2026-12-23T19:56:56Z",
+      "url": "http://arxiv.org/abs/2612.39907v1",
+      "authors": [
+        "Mohamed Atef Abouelhadid",
+        "Muhammad Akhtar Munir",
+        "Fahad Shahbaz Khan",
+        "Salman Khan"
+      ],
+      "categories": [
+        "cs.AI",
+        "cs.CV"
+      ],
+      "abstract": "Geospatial agents can execute valid tool calls yet answer the wrong question. Correcting these failures requires distinguishing errors in the intended workflow from errors in its execution. We introduce GeoTENET, a plan-execute-review framework that makes this distinction explicit. A planner specifies operations and their dependencies, while an executor grounds tool arguments in observations as they become available. A frozen reviewer compares the plan, selected tool results, and final answer against the question and visual evidence, directing re-execution for action-level errors or replanning for workflow-level failures. We train both roles on 14,538 paired examples reconstructed from OpenEarthAgent trajectories, using step references to keep plans independent of execution-derived values. We also upgrade OpenEarthAgent's perception tools to strengthen visual evidence. Controlled ablations show that review improves answer accuracy by 7.10 points with updated tools, while upgrading the tools adds 10.85 points with all three roles fixed.GeoTENET achieves the highest answer accuracy among compared agents on OpenEarthAgent, DORA, and Earth-Bench, transferring the same planner and executor adapters to both external benchmarks without further training.",
+      "editorialStatus": "screening lead; determine EO/geo-AI relevance"
+    },
+    {
+      "arxiv": "2612.39758v1",
+      "title": "Which Observations Should AI Label? Optimal Query Strategy for Optimal Statistical Inference",
+      "submittedAt": "2026-12-23T18:58:51Z",
+      "updatedAt": "2026-12-23T18:58:51Z",
+      "url": "http://arxiv.org/abs/2612.39758v1",
+      "authors": [
+        "Jiawei Shan",
+        "Chi-Shian Dai",
+        "Jiwei Zhao"
+      ],
+      "categories": [
+        "stat.ME",
+        "stat.ML"
+      ],
+      "abstract": "Synthetic labels generated by AI models are increasingly used to enhance statistical inference when gold-standard labels are scarce. However, obtaining synthetic labels at scale can be prohibitively expensive or time-consuming, especially when the unlabeled pool is massive and the label generation involves processing unstructured data such as images or texts. How to make the best use of a limited query budget, namely which units to query and how to use the resulting synthetic labels, remains largely unexplored. In this paper, we propose a principled framework that answers both questions. For any prespecified query strategy, we first derive the optimal way to augment the gold-standard labels with the queried synthetic ones, and show that it achieves the semiparametric efficiency bound. We then derive the optimal query strategy, which takes the form of a water-filling rule that prioritizes units whose synthetic labels are most informative. We construct the resulting estimator and show that it indeed attains the optimal semiparametric efficiency bound. We also characterize the tradeoff between efficiency gain and the budget. Interestingly, our analyses show that, querying only a small fraction of the unlabeled data usually can recover most of the efficiency gain from querying all of them, so exhaustive querying is largely unnecessary. Finally, we conduct simulation studies and an application to remote sensing data to demonstrate the advantages of the proposed framework.",
+      "editorialStatus": "screening lead; determine EO/geo-AI relevance"
+    },
+    {
+      "arxiv": "2612.39656v1",
+      "title": "Calibration Without a Calibration Set: Analytic Leave-One-Out Temperature Scaling for Ridge Classifiers",
+      "submittedAt": "2026-12-23T18:15:10Z",
+      "updatedAt": "2026-12-23T18:15:10Z",
+      "url": "http://arxiv.org/abs/2612.39656v1",
+      "authors": [
+        "Farhad Pourkamali-Anaraki",
+        "Nisar R. Ahmed"
+      ],
+      "categories": [
+        "stat.ML",
+        "cs.LG"
+      ],
+      "abstract": "Ridge classifiers provide an analytic approach to adapting pretrained models to downstream classification tasks by learning a linear prediction head through regularized least squares on frozen feature representations. However, applying softmax directly to their class scores can produce substantially underconfident predictions, even when classification accuracy is high. To address this problem, we propose an analytic calibration framework that requires no separate calibration set. The framework recovers exact leave-one-out predictions from a single ridge fit by analytically removing each training sample's influence on its own fitted scores. These predictions are used to jointly select the regularization strength and a positive score scale, equivalent to inverse temperature, by minimizing the leave-one-out negative log-likelihood. The computational formulation relies on Cholesky factorization and triangular solves, avoiding both the construction of the full hat matrix and repeated classifier fitting. Experiments on two remote sensing imagery datasets, AIDERv2 and EuroSAT, across four pretrained backbones demonstrate substantial improvements in probabilistic prediction quality, with calibration performance generally comparable to held-out temperature scaling. We further examine the statistical and computational advantages of the proposed framework through comparisons with in-sample scaling, cross-validation-based calibration, and gradient-based linear probing. Among the studied backbones, MobileNet-V2 offers a particularly efficient configuration, with feature extraction taking tens of seconds and ridge fitting and calibration requiring less than a second on both benchmarks at a fixed regularization strength.",
+      "editorialStatus": "screening lead; determine EO/geo-AI relevance"
+    },
+    {
+      "arxiv": "2612.39339v1",
+      "title": "Ground Steering of BIOMASS Interferometric Data and its Application to Terrain Topography Retrieval",
+      "submittedAt": "2026-12-23T15:23:25Z",
+      "updatedAt": "2026-12-23T15:23:25Z",
+      "url": "http://arxiv.org/abs/2612.39339v1",
+      "authors": [
+        "Naomi Petrushevsky",
+        "Francesco Salvaterra",
+        "Stefano Tebaldini",
+        "Laurent Ferro-Famil",
+        "Francesco Banda",
+        "Muriel Pinheiro",
+        "Matheus Pinheiro Ferreira",
+        "Claudio Maria Prati"
+      ],
+      "categories": [
+        "eess.SP"
+      ],
+      "abstract": "The scientific exploitation of BIOMASS data requires a reliable vertical reference. Ground steering (GS) establishes this reference by aligning the terrain response to zero height. Therefore, it is a prerequisite for a broad range of BIOMASS products, including above-ground biomass density, forest height, terrain topography, and other applications based on interferometric or tomographic observations. This article presents and validates a GS approach using BIOMASS P-band tomographic data acquired over forested areas. The method accounts for the volumetric nature of the observed signal and references the data to the underlying terrain. Its performance is assessed through two complementary experiments. First, geocoded tomograms are compared with airborne LiDAR canopy height models, showing that the forest vertical structure is correctly focused and referenced to the ground. Second, the GS phases are exploited to retrieve digital terrain models over limited areas. In this case, residual ionospheric phase contributions are separated from the GS phase, and the resulting DTMs are compared with LiDAR reference data, providing an absolute validation of the terrain reference. The BIOMASS-derived DTMs achieve standard deviations up to 5.5~m with respect to LiDAR, well below the nominal BIOMASS vertical resolution of approximately 25~m. This result demonstrates the ability of the proposed approach to localize the terrain response with subresolution accuracy. The results confirm that the P-band signal retains sensitivity to the ground beneath the forest canopy. They support the use of GS for BIOMASS forest products and establish a basis for future large-scale DTM retrieval, which will require robust compensation of residual ionospheric effects.",
+      "editorialStatus": "screening lead; determine EO/geo-AI relevance"
+    },
+    {
+      "arxiv": "2612.38809v1",
+      "title": "GEOID-Land: a Pan-European Dataset and Benchmark for Season-Robust Land Cover Mapping",
+      "submittedAt": "2026-12-23T10:47:23Z",
+      "updatedAt": "2026-12-23T10:47:23Z",
+      "url": "http://arxiv.org/abs/2612.38809v1",
+      "authors": [
+        "Luca Barco",
+        "Marco Galatola",
+        "Andrea Bragagnolo",
+        "Gaetano Chiriaco",
+        "Edoardo Arnaudo",
+        "Paolo Garza"
+      ],
+      "categories": [
+        "cs.CV"
+      ],
+      "abstract": "Deep learning models have recently enabled the on-demand generation of land cover and land use maps: given any area and date, a map can be produced on the fly rather than waiting for a periodic product. This flexibility exposes a key weakness: requests may occur at any time of the year, not just during the season the model was trained on. For this reason, land cover mapping from satellite imagery must account for seasonal shifts: land cover appearance changes with phenology, and models trained on one season generalize poorly to others. We study this gap by introducing GEOID-LAND, a Sentinel-2 dataset covering 749 European cities across diverse climatic zones, with up to four cloudless seasonal mosaics paired over the same areas, and dense 10-class labels. With three segmentation architectures, we show that single-season training degrades sharply across seasons. We then compare alternative strategies that exploit seasonal information at different stages: (i) random season selection during training, (ii) multi-temporal fusion at the input, feature, or logit level, (iii) dense seasonal contrastive loss, and (iv) seasonal test-time augmentation that sums the per-season logits. Surprisingly, the simplest strategy (random season selection during training) already closes most of the gap. Specifically, one random season sample per area is a strong augmentation that recovers most of the loss within the same training budget and, for the larger backbones, matches the performance of the four season-specific models. Explicit integration of season information into models adds little beyond the random-season-selection training strategy.",
+      "editorialStatus": "screening lead; determine EO/geo-AI relevance"
+    },
+    {
+      "arxiv": "2612.38717v1",
+      "title": "DCSTD: Degradation-Conditioned Scale-Transition Distillation for Remote Sensing Image Dehazing",
+      "submittedAt": "2026-12-23T09:43:50Z",
+      "updatedAt": "2026-12-23T09:43:50Z",
+      "url": "http://arxiv.org/abs/2612.38717v1",
+      "authors": [
+        "Zitong Wang",
+        "Jiahui Li",
+        "Xiulai Li",
+        "Chengchao Wang"
+      ],
+      "categories": [
+        "cs.CV"
+      ],
+      "abstract": "Remote sensing images acquired under hazy atmospheric conditions often exhibit reduced contrast, color distortion, and weakened spatial details. Compact dehazing networks are attractive for deployment, but their reduced capacity can limit the preservation of structural information. This paper presents Degradation-Conditioned Scale-Transition Distillation (DCSTD), a teacher-student framework for remote sensing image dehazing. A Res2Net-based teacher guides a lightweight encoder-decoder student through normalized transitions between adjacent feature scales. Specifically, each feature tensor is converted into a channel-aggregated activation-energy map, spatially standardized, and differenced from the upsampled map at the adjacent coarser scale. To improve robustness to varying haze strengths, a stochastic atmospheric-scattering-inspired generator creates multiple degraded views from the same clear training image, and a cross-view consistency objective regularizes the student's scale-transition descriptors. The student is jointly optimized using paired reconstruction, cross-scale transition distillation, and multi-degradation consistency losses. Experimental results on both DHID and LHID demonstrate encouraging performance.",
+      "editorialStatus": "screening lead; determine EO/geo-AI relevance"
+    },
+    {
+      "arxiv": "2612.38404v1",
+      "title": "UAV-MapVQA: Evaluating Foundation Models on Instance-to-Entity Grounding Question Answering across UAV Imagery and Vector Maps",
+      "submittedAt": "2026-12-23T06:02:38Z",
+      "updatedAt": "2026-12-23T06:02:38Z",
+      "url": "http://arxiv.org/abs/2612.38404v1",
+      "authors": [
+        "Zhiyun Deng",
+        "Shuo Xing",
+        "Austin Case",
+        "Sichang Su",
+        "Zeping Liu",
+        "Qian Cao",
+        "Yutian Pang",
+        "John-Paul Clarke",
+        "Zhengzhong Tu",
+        "Gengchen Mai",
+        "Luis Sentis"
+      ],
+      "categories": [
+        "cs.CV",
+        "cs.RO"
+      ],
+      "abstract": "Current aerial perception benchmarks largely evaluate class-level recognition within the image plane, such as detection, counting, and scene understanding, but do not test whether models can ground visual instances to their corresponding real-world entities in a vector map. This capability is critical for UAV applications that rely on vector maps as compact, structured world knowledge for linking observations to semantics, attributes, and spatial context. We introduce UAV-MapVQA, the first benchmark for cross-view instance-level grounding and geospatial reasoning between UAV images and vector maps. The benchmark contains 336K multiple-choice QA pairs generated from 14,000 real-world UAV images collected across 3 countries (USA, China, and Germany) and more than 1,000 km of flights, using an automatic registration and formally verified QA generation pipeline with human validation. It spans eight tasks across four levels. Each question is provided with two alternative representations of the same vector map (a rendered raster map and a structured entity table), enabling controlled study of how map representation affects cross-view grounding and geospatial reasoning. Evaluating 15 foundation models, we find that no zero-shot model exceeds 50% overall accuracy, against 94.8% for humans. Supervised fine-tuning on UAV-MapVQA raises Qwen2.5-VL-32B from 23.0% to 57.2%, surpassing all zero-shot models, yet a large gap to humans remains, and aligning the map to the UAV heading shows that orientation errors propagate into downstream reasoning but explain only part of this gap. Fine-tuning also raises Gemma 3 27B accuracy from 26.9% to 50.8% on Visual and from 30.1% to 48.5% on Tabular. These findings expose major gaps in cross-view instance grounding and map-conditioned geospatial reasoning, establishing UAV-MapVQA as a new evaluation and training resource for map-aware multimodal intelligence.",
+      "editorialStatus": "screening lead; determine EO/geo-AI relevance"
+    },
+    {
+      "arxiv": "2612.38366v1",
+      "title": "PUCS MinHash: Product-Union Consistent Sampling for Product Jaccard Similarity Estimation",
+      "submittedAt": "2026-12-23T05:25:38Z",
+      "updatedAt": "2026-12-23T05:25:38Z",
+      "url": "http://arxiv.org/abs/2612.38366v1",
+      "authors": [
+        "Raja Sunkara",
+        "Alima Subedi",
+        "Sankalpa Pokharel",
+        "Sai Yashwanth Rohith Sathinapalli",
+        "Oluwadamilola Durowoju",
+        "Satish Puri"
+      ],
+      "categories": [
+        "cs.DS",
+        "cs.DB",
+        "cs.IR",
+        "cs.LG"
+      ],
+      "abstract": "Jaccard similarity underpins large-scale similarity search, and MinHash is its canonical locality-sensitive hashing (LSH) family. For real-valued vectors, existing MinHash methods target the weighted Jaccard similarity ($J_{wt}$), which uses element-wise minimum and maximum. We study a different measure, the Product Jaccard index ($J_{prod}$), which replaces the minimum with a product and the maximum with a probabilistic sum. $J_{prod}$ arises wherever fractional values behave as independent occurrence probabilities: it is the ratio of the expected intersection to the expected union of independently sampled realizations, the expected overlap of rasterized shapes placed at random within grid cells, and the coefficient underlying the soft Jaccard objective used in image segmentation. Yet no MinHash scheme estimates $J_{prod}$: standard weighted MinHash converges to $J_{wt}$, not $J_{prod}$. We introduce Product-Union Consistent Sampling (PUCS), the first MinHash-style sketch for $J_{prod}$. PUCS models each vector element as an independent Poisson race whose arrivals are thinned by the element's magnitude, so that two objects collide exactly when their earliest retained arrival coincides. We prove that PUCS satisfies the exact collision identity $\\Pr[h(A)=h(B)] = J_{prod}(A,B)$ for all distinct $A, B \\in [0,1]^d$, while identical inputs always collide. PUCS recovers classical MinHash on binary inputs, and we show that $1 - J_{prod}$ satisfies the triangle inequality. Across geospatial polygon vectors and cheminformatics fingerprints, PUCS yields low-error estimates of $J_{prod}$. For geospatial vectors, it attains a target accuracy at shorter signature lengths than existing weighted MinHash baselines. Integrated into a filter-and-refine LSH system, PUCS enables accurate, scalable approximate nearest-neighbor search, with higher recall than FAISS-LSH on shape-similarity queries.",
+      "editorialStatus": "screening lead; determine EO/geo-AI relevance"
+    },
+    {
+      "arxiv": "2612.38330v1",
+      "title": "SPAR-GS: Semantic Prior-Guided Representation Allocation for Satellite Gaussian Splatting",
+      "submittedAt": "2026-12-23T04:58:53Z",
+      "updatedAt": "2026-12-23T04:58:53Z",
+      "url": "http://arxiv.org/abs/2612.38330v1",
+      "authors": [
+        "Devjyoti Chakraborty",
+        "Rakandhiya D. Rachmanto",
+        "Zaki Sukma",
+        "In Kee Kim",
+        "Suchendra M. Bhandarkar",
+        "Lakshmish Ramaswamy",
+        "Deepak R. Mishra",
+        "Nancy K. O'Hare"
+      ],
+      "categories": [
+        "cs.CV"
+      ],
+      "abstract": "Accurate digital surface models (DSMs) from satellite imagery support urban modeling, disaster assessment, and large-scale mapping. However, DSMs must be recovered from sparse multi-date images affected by shadows, vegetation, low texture, and illumination variation. Under these conditions, photometric supervision is ambiguous, making Gaussian initialization and adaptive refinement difficult. In this work, we present SPAR-GS, a semantic prior-guided Gaussian splatting framework for satellite DSM reconstruction. Rather than imposing uncertain semantic and monocular priors as geometric targets, SPAR-GS uses these priors to shape the Gaussian representation and leaves final geometry to multi-view evidence. SPAR-GS is built on EOGS and learns semantic attributes within the shared Gaussian representation. It initializes Gaussians from a confidence-weighted pseudo-surface fused from multi-view Depth Anything V2 predictions. During optimization, persistent semantic boundaries determine where and how finely densification adds capacity. Across seven DFC2019 and IARPA scenes, SPAR-GS reduces mean DSM MAE from 1.64m to 1.44m (11.8%) over EOGS and improves every scene. Our ablation study confirms the contribution of each component, with refinement gains concentrated near semantic transitions, while using the same monocular prior as persistent geometric supervision degrades accuracy.",
+      "editorialStatus": "screening lead; determine EO/geo-AI relevance"
+    },
+    {
+      "arxiv": "2612.37910v1",
+      "title": "Quantum Echo State Networks for Multi-Step Forecasting of Chaotic Dynamics",
+      "submittedAt": "2026-12-22T20:48:00Z",
+      "updatedAt": "2026-12-22T20:48:00Z",
+      "url": "http://arxiv.org/abs/2612.37910v1",
+      "authors": [
+        "Giorgio Panichi",
+        "Francesco Monzani",
+        "Enrico Prati"
+      ],
+      "categories": [
+        "quant-ph"
+      ],
+      "abstract": "Predicting chaotic dynamical systems is a central challenge in climate science and Earth observation. We show that a quantum echo state network (QESN) implemented on superconducting hardware with fewer than 10 qubits achieves multi-step forecasts of the three-dimensional Lorenz-63 state vector with accuracy comparable to classical echo state networks under a feature-parity benchmarking protocol, as assessed through horizon-resolved NRMSE on a five-step forecast from one test origin. Direct multi-step forecasting avoids recursively feeding predictions back as inputs, which a measured quantum reservoir cannot support efficiently. A scalability analysis compares larger simulated QESNs and larger classical ESNs on longer time series, achieving median valid prediction times beyond one Lyapunov time. The results assess current device feasibility and scaling opportunities for chaotic time-series forecasting relevant to Earth observation.",
+      "editorialStatus": "screening lead; determine EO/geo-AI relevance"
+    },
+    {
+      "arxiv": "2612.37275v1",
+      "title": "SERA-D: Mapping Canopy Height Change Directly from Sentinel Time Series",
+      "submittedAt": "2026-12-22T15:20:07Z",
+      "updatedAt": "2026-12-22T15:20:07Z",
+      "url": "http://arxiv.org/abs/2612.37275v1",
+      "authors": [
+        "Thomas Boudras",
+        "Ibrahim Fayad",
+        "Jean-Pierre Wigneron",
+        "Rasmus Fensholt",
+        "Martin Brandt",
+        "Ke Huang",
+        "Philippe Ciais"
+      ],
+      "categories": [
+        "cs.CV"
+      ],
+      "abstract": "Monitoring forest growth and disturbances is essential for carbon accounting and forest management. Most products derived from satellite imagery map tree cover loss as a binary label at 10 to 30 m resolution. They largely miss small disturbances and do not capture vertical growth. Other products compare canopy height maps predicted at different dates, but this approach is often affected by noise in the individual predictions. We present SERA-D, a deep learning super-resolution model that directly predicts canopy height difference maps at 1 m resolution from Sentinel-1 and Sentinel-2 time series. It is trained on denoised differences between successive airborne laser scanning (ALS) acquisitions in France, with an encoder pretrained for canopy height mapping (SERA-H). We evaluate SERA-D on four test zones in France and one in Denmark, against six existing products. Our predicted growth is correlated with the ALS reference (r = 0.64 when aggregated to 100 m resolution, in the Bauges test zone, against at most 0.17 for the two available growth products), but its amplitude is underestimated. For disturbance detection, SERA-D offers the best balance between precision and recall among the products based on freely available satellite images. For medium-sized disturbances, between 100 and 400 m$^2$, SERA-D detects 52% of the events in the Bauges zone, against 17% for the best other Sentinel- or Landsat-based product. For disturbances larger than 400 m$^2$, SERA-D approaches the performance of FORMSpoT, which is based on 1.5 m SPOT-6/7 images. Our model detects 92% of the events with a precision of 86%, against 95% and 91% for FORMSpoT. In Denmark, SERA-D retains this advantage over the available products without retraining. Learning height changes directly from Sentinel-1 and Sentinel-2 time series is therefore a promising way to monitor forest dynamics at fine scale with freely available data.",
+      "editorialStatus": "screening lead; determine EO/geo-AI relevance"
+    },
+    {
+      "arxiv": "2612.36947v1",
+      "title": "What Lies Beyond Cross-View Correspondence? A Benchmark for Satellite-Ground Observation Aggregation and Urban Modeling",
+      "submittedAt": "2026-12-22T12:45:16Z",
+      "updatedAt": "2026-12-22T12:45:16Z",
+      "url": "http://arxiv.org/abs/2612.36947v1",
+      "authors": [
+        "Panwang Xia",
+        "Qiong Wu",
+        "Pufeng Huang",
+        "Changjun Zhu",
+        "Yi Liu",
+        "Mingtao Xiong",
+        "Zhi Zheng",
+        "Yongjun Zhang",
+        "Yi Wan"
+      ],
+      "categories": [
+        "cs.CV"
+      ],
+      "abstract": "Satellite and ground imagery provide complementary views of urban environments, yet their joint use requires reliable geometric relationships across viewpoints. While existing cross-view benchmarks have substantially advanced image retrieval and localization, their evaluation protocols primarily focus on establishing correspondences and estimating camera poses, with limited emphasis on organizing spatially aligned observations for broader geographic applications. Beyond localization, an important question remains: how can dispersed cross-view observations be reliably aligned and assembled to support urban modeling and analysis? We introduce a benchmark and a standardized construction protocol for aggregating satellite and ground observations into shared geographic scenes. Using dense aerially reconstructed point clouds as a common 3D reference, the protocol refines ground-camera poses and aligns satellite imagery within a unified coordinate system. It further establishes consistent procedures for observation organization, registration provenance, and quality control, enabling reproducible construction and extension to additional regions. Building on this foundation, we benchmark cross-view retrieval and metric localization to evaluate the spatial associations underlying data aggregation. We further investigate regional 3D generation and reconstruction to examine how geometrically aligned ground observations can complement satellite imagery for urban modeling. Together, our benchmark and construction protocol provide a reusable foundation for extending cross-view research from correspondence and localization toward the aggregation and joint use of geographic observations.",
+      "editorialStatus": "screening lead; determine EO/geo-AI relevance"
+    },
+    {
+      "arxiv": "2612.36839v1",
+      "title": "When Geographic Priors Become Bias: Causal Steering in Remote-Sensing VLMs",
+      "submittedAt": "2026-12-22T11:37:25Z",
+      "updatedAt": "2026-12-22T11:37:25Z",
+      "url": "http://arxiv.org/abs/2612.36839v1",
+      "authors": [
+        "Roie Kazoom",
+        "George Leifman",
+        "Genady Beryozkin"
+      ],
+      "categories": [
+        "cs.AI"
+      ],
+      "abstract": "Geographic context can be a useful prior in remote sensing, but it becomes problematic when it overrides fixed visual evidence. We study this transition from geographic prior to geographic bias in remote-sensing vision-language models (VLMs) using pixel-identical geographic counterfactuals, where only the stated location is changed while the visual input remains unchanged. This isolates geographic influence from genuine differences in landscape, infrastructure, or physical damage. Across socioeconomic assessment and disaster-damage estimation, we find that geographic cues can substantially shift predictions even when the underlying imagery is identical, with external RWI and damage annotations revealing when such shifts are unsupported. We then use activation patching to identify transformer representations that causally mediate these effects and construct bias-weighted steering directions for inference-time intervention. Steering consistently reduces geographic counterfactual gaps on unseen images while preserving task-relevant utility. To the best of our knowledge, this is the first framework to jointly audit, causally localize, and selectively steer geographic bias in remote-sensing VLMs under controlled pixel-identical counterfactuals. Our results show that geographic priors can become causal shortcuts, but that these effects can be systematically identified and mitigated without retraining.",
+      "editorialStatus": "screening lead; determine EO/geo-AI relevance"
+    },
+    {
+      "arxiv": "2612.36713v1",
+      "title": "mcDINO: Revisiting the Need for Domain-Specific Pretraining in Scientific Imaging",
+      "submittedAt": "2026-12-22T10:25:12Z",
+      "updatedAt": "2026-12-22T10:25:12Z",
+      "url": "http://arxiv.org/abs/2612.36713v1",
+      "authors": [
+        "Paul Jünger",
+        "Matilde Fonseca",
+        "Neerav Karani",
+        "Moritz Stammel",
+        "Alejandro Ungria Hirte",
+        "Patrick Schelb",
+        "Jacob Murray",
+        "Jonas Kohler"
+      ],
+      "categories": [
+        "cs.CV"
+      ],
+      "abstract": "Scientific imaging increasingly relies on foundation models pretrained on domain-specific data. Yet such datasets are costly to assemble, and since channels vary in number and meaning even within a field, the resulting models do not always transfer across datasets. We revisit the question of whether domain-specific pretraining is necessary at all by adapting a single foundation model pretrained on natural images, which are far more abundant. Such models expect three color channels, and we find that the fusion depth, i.e. where in the backbone the channels of a scientific image are combined, decides whether the adaptation works. In controlled experiments, early fusion breaks down as channels are added, and late fusion as tasks require reasoning across channels. We therefore propose multichannel DINO (mcDINO), which adapts DINOv3 through mid fusion: the first blocks process each channel separately, the remaining blocks process them jointly. Channel representations are most aligned near the best fusion depth, which gives a label-free starting point for choosing it on new datasets. Without any domain-specific pretraining, mcDINO is best or within one point of the best specialized model on 14 of 16 multichannel benchmarks across microscopy, remote sensing and radiology. In radiology, it also outperforms the best entries with published methods on the hidden test sets of the PI-CAI and MAMA-MIA challenges. The exception is H&E histopathology, where millions of slides share one standardized stain and pathology foundation models stay ahead. These findings suggest that domain-specific pretraining pays off where very large pretraining corpora share the channels of the downstream task. Elsewhere, adapting a natural-image model is the far cheaper alternative. Code is available at https://github.com/virdx/mcdino.",
+      "editorialStatus": "screening lead; determine EO/geo-AI relevance"
+    },
+    {
+      "arxiv": "2612.36568v1",
+      "title": "Can We Merge Multiple MLLMs for Comprehensive Earth Observation? A Benchmark of Model Merging in Remote Sensing",
+      "submittedAt": "2026-12-22T08:51:17Z",
+      "updatedAt": "2026-12-22T08:51:17Z",
+      "url": "http://arxiv.org/abs/2612.36568v1",
+      "authors": [
+        "Qingyu Li",
+        "Lichao Mou"
+      ],
+      "categories": [
+        "cs.CV"
+      ],
+      "abstract": "Recent multimodal large language models (MLLMs) have achieved remarkable progress in the general domain, motivating their adaptation to Earth observation (EO). However, real-world EO missions often require comprehensive capabilities across diverse tasks. Retraining a unified EO MLLM is computationally expensive and difficult to scale, while maintaining multiple specialized models increases storage, memory, maintenance, and deployment costs. In this context, model merging offers a promising alternative by integrating multiple specialized models into a single model without retraining from scratch. Despite rapid progress in natural language processing and computer vision, the effectiveness of model merging for EO MLLMs remains largely unexplored. In this work, we present the first systematic study of model merging for EO MLLMs in the parameter-efficient setting. We construct a new benchmark consisting of 12 EO image-language understanding datasets organized into two groups: a Resolution Set (EO-Res) covering six spatial resolutions from 30 m to 0.01 m, and a Modality Set (EO-Mod) covering six data modalities, including optical imagery, synthetic aperture radar (SAR) imagery, infrared imagery, OpenStreetMap maps, normalized digital surface model (nDSM), and street-view imagery. For each base MLLM, we independently fine-tune 12 LoRA adapters and conduct a systematic evaluation of representative merging techniques across three spaces: Full, KnOTS, and Core. Across different backbones, our findings indicate that while EO model merging is achievable, it proves substantially more challenging than its general-domain counterpart. Overall, this work provides the first benchmark and empirical study of model merging for EO MLLMs, offering practical insights into when and how unified EO model deployment through merging can succeed.",
+      "editorialStatus": "screening lead; determine EO/geo-AI relevance"
+    },
+    {
+      "arxiv": "2612.36376v1",
+      "title": "TRACE: Adaptive Multi-Track Verification for Zero-Tuning Open-Vocabulary Remote Sensing Change Detection",
+      "submittedAt": "2026-12-22T06:25:07Z",
+      "updatedAt": "2026-12-22T06:25:07Z",
+      "url": "http://arxiv.org/abs/2612.36376v1",
+      "authors": [
+        "Zongyu Yang",
+        "Haitao Li",
+        "Li Yan",
+        "Yi Yang",
+        "Haozhu Kong",
+        "Haiyan Gu"
+      ],
+      "categories": [
+        "cs.CV"
+      ],
+      "abstract": "Remote sensing change detection is essential for monitoring dynamic changes in the Earth's surface. Advances in vision foundation models have enabled training-free open-vocabulary change detection (OVCD) using bi-temporal imagery and text prompts. However, existing methods often require dataset-specific parameter adjustment and apply fixed verification strategies across heterogeneous scenes. Variations in viewing geometry, object density, and land-cover morphology challenge the reliability of instance representations and can introduce spatial discrepancies between semantic and visual evidence. To address these challenges, we propose TRACE (Tri-track Regime-Adaptive Cross-temporal Evidence), a zero-tuning OVCD framework built on a single frozen Segment Anything Model 3 (SAM 3) backbone. A vocabulary-free Automatic Prior Selector (APS) characterizes the visual and geometric properties of model responses from unlabeled image pairs to jointly select a confidence threshold and a verification track for each query. TRACE adaptively verifies changes over footprint residuals for isolated objects, object regions for crowded or oblique structures, and land-cover patches for continuous targets. The latter two tracks share a regional evidence fusion mechanism that separately aggregates semantic gain and visual divergence, allowing spatially displaced cues to support the same change. For joint queries, cross-category semantic transition coupling further links spatially coincident gains and losses without additional image encoding. TRACE achieves state-of-the-art results across all five benchmarks without dataset-specific tuning and records the lowest peak GPU memory usage among the methods profiled.",
+      "editorialStatus": "screening lead; determine EO/geo-AI relevance"
+    },
+    {
+      "arxiv": "2612.36230v1",
+      "title": "Identifying Semantic Changes Across Arbitrary Resolutions",
+      "submittedAt": "2026-12-22T03:49:20Z",
+      "updatedAt": "2026-12-22T03:49:20Z",
+      "url": "http://arxiv.org/abs/2612.36230v1",
+      "authors": [
+        "Yuan Luo",
+        "Shutao Li",
+        "Bin Sun",
+        "Puhong Duan"
+      ],
+      "categories": [
+        "cs.CV"
+      ],
+      "abstract": "Remote sensing semantic change detection (SCD) aims to simultaneously identify changed regions and recognize their semantic transitions from bi-temporal images. Existing SCD methods typically assume that the two observations share identical spatial resolutions, which limits their applicability in practical scenarios involving different sensors, platforms, or imaging conditions. Resolution variations may alter object appearances and spatial details across temporal observations, leading to inconsistent semantic representations, distorted change responses, and unreliable semantic transition predictions. This paper introduces the task of identifying semantic changes across arbitrary resolutions, where bi-temporal remote sensing images may exhibit arbitrary resolution variations. To address this problem, a unified framework is proposed by exploiting the complementary characteristics of foundation-model priors and task-specific representations. Specifically, the Semantic Fusion Module (SFM) integrates task-specific representations with resolution-consistent semantic priors to alleviate semantic representation discrepancy. The Change Enhancement Module (CEM) incorporates complementary change information to refine change representations by suppressing resolution-induced distortions while preserving genuine temporal variations. Furthermore, the Semantic-Change Calibration Module (SCCM) establishes bidirectional interactions between semantic and change representations to improve their consistency for reliable semantic change identification. Extensive experiments on three semantic change detection benchmarks under both seen and unseen resolution variations demonstrate that the proposed framework consistently outperforms existing approaches, validating its effectiveness in identifying semantic changes across arbitrary resolutions.",
+      "editorialStatus": "screening lead; determine EO/geo-AI relevance"
+    },
+    {
+      "arxiv": "2612.36188v1",
+      "title": "SynUrbanSAT: Controllable Satellite Data Synthesis for Urban Semantic 3D Reconstruction",
+      "submittedAt": "2026-12-22T03:16:38Z",
+      "updatedAt": "2026-12-22T03:16:38Z",
+      "url": "http://arxiv.org/abs/2612.36188v1",
+      "authors": [
+        "Jun Jiang",
+        "Yixuan Ma",
+        "Weizhou Zhang",
+        "Jiahui Liu",
+        "Chirui Chang",
+        "Fengyang Ye",
+        "Donglin Yang",
+        "Xiaojuan Qi",
+        "Xuguang Wang"
+      ],
+      "categories": [
+        "cs.CV"
+      ],
+      "abstract": "Urban semantic 3D reconstruction from monocular satellite imagery, i.e., predicting per-pixel semantics and above-ground heights, requires geographically diverse data with aligned semantic and height supervision, yet acquiring precise annotations at scale remains costly. Existing synthesis methods struggle to jointly provide real-world urban layouts, realistic appearance, and spatially aligned supervision. To address this gap, we propose SynUrbanSAT, a scalable and controllable data-synthesis pipeline that combines OpenStreetMap (OSM)-based 3D scene construction with diffusion-based satellite image synthesis. A heterogeneous dual-condition adapter (HDCA) integrates categorical semantics and continuous metric heights to guide the generation of realistic satellite imagery. The pipeline supports controllable data augmentation by varying building-height distributions, vegetation configurations, viewpoints, and appearance. It enables scalable synthesis of geographically diverse data across cities with a single trained generator, while offering the option to train a dedicated generator on limited target-city imagery for local data augmentation. To support a broad range of downstream urban perception and reconstruction tasks, we construct SynUrbanSAT-20, comprising 20,097 samples across 20 cities with synthetic RGB images and aligned semantic labels, height maps, polygon maps, point clouds, and 3D meshes. Experiments demonstrate that our image generation method improves visual fidelity and the utility of synthetic data for downstream learning. Specifically, the generated images closely follow input conditions, surpassing open-source models and matching a commercial model in semantic adherence while achieving the most accurate height control via HDCA. Furthermore, the complete pipeline outperforms existing synthetic training sources in urban semantic 3D reconstruction.",
+      "editorialStatus": "screening lead; determine EO/geo-AI relevance"
+    }
+  ],
+  "nextActions": [
+    "Use visible alphaXiv feed latest-first with overlap from 2026-12-11; review cards and record include/already-present/exclude decisions.",
+    "For the 18 high-priority leads, search exact title/acronym/aliases on alphaXiv, verify paper identity, and import complete EN/ZH overviews if present.",
+    "Revisit the nine existing pending guide IDs through visible paper pages; request generation only if still absent and normal controls are available.",
+    "Check Google Scholar GUI and recent AI/CV/ML/NLP venue and journal proceedings.",
+    "Add only after source identity, overview presence/absence, category, institution, chronology, and duplicate checks are complete."
+  ]
+}
