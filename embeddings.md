@@ -20,6 +20,7 @@ Reusable satellite embeddings, aligned multimodal representations, and studies o
 - Towards Consistent Geospatial Representations: Aligning One Encoder to Many Foundation Models. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2610.28313)]
 - Fused Geospatial Embeddings for Compact Neural Representations: A Winning Solution to the Embed2Scale Challenge. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2612.10495) | [Code](https://github.com/KerekesDavid/embed2scale-solution)]
 - PinMix: Image-Guided Coordinate-based Fusion of Geospatial Foundation Representations. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2612.13028) | [Code](https://github.com/yurujaja/pinmix)]
+- Exploring complementarity towards enhanced remote sensing foundation models. GIScience & Remote Sensing'2026. [[Paper](https://doi.org/10.1080/15481603.2026.2775164) | [Code](https://github.com/DavidePiccinini98/Complementarity_of_Remote_Sensing_Foundation_Models)]
 ## Interpretability and Transfer
 
 - From Pixels to Patches: Pooling Strategies for Earth Embeddings. arXiv'2026. [[Paper](https://www.alphaxiv.org/abs/2603.02080)]
